@@ -1,5 +1,5 @@
 [project]
-name = "anzima"
+name = "saudi-laws"
 version = "0.1.0"
 description = "Open Saudi statutes: laws, the decisions they delegate to, and precedents, served over MCP"
 requires-python = ">=3.11"
@@ -10,8 +10,8 @@ dependencies = ["mcp>=2.0"]
 dev = ["pytest"]
 
 [project.scripts]
-anzima = "anzima.cli:main"
-anzima-mcp = "anzima.mcp_server:main"
+saudi-laws = "saudi_laws.cli:main"
+saudi-laws-mcp = "saudi_laws.mcp_server:main"
 
 [build-system]
 requires = ["setuptools>=68"]

@@ -1,4 +1,4 @@
-# أنظمة (anzima)
+# Saudi Laws · الأنظمة السعودية (saudi-laws)
 
 الأنظمة السعودية مفتوحة المصدر: كل مادة بنصها ومصدرها، مربوطة بالقرارات واللوائح اللي تحيل إليها، وبالسوابق القضائية اللي طبّقتها. وتشتغل كخادم MCP تربطه بأي نموذج.
 
@@ -10,13 +10,13 @@ Open Saudi statutes: every article with its source, linked to the regulations an
 
 ```bash
 pip install -e .[dev]
-anzima fetch-boe <رقم_النظام_في_هيئة_الخبراء> <slug>   # من جهاز عادي، مواقع الحكومة ترفض السحابة
-anzima detect <slug>                                    # يستخرج الإحالات («يصدر الوزير»، «تحدد اللائحة»)
-anzima build                                            # يبني build/anzima.db
+saudi-laws fetch-boe <رقم_النظام_في_هيئة_الخبراء> <slug>   # من جهاز عادي، مواقع الحكومة ترفض السحابة
+saudi-laws detect <slug>                                    # يستخرج الإحالات («يصدر الوزير»، «تحدد اللائحة»)
+saudi-laws build                                            # يبني build/saudi-laws.db
 pytest
 ```
 
-إذا ما اشتغل الجلب المباشر: احفظ صفحة النظام من المتصفح ثم `anzima import-boe page.html <id> <slug>`.
+إذا ما اشتغل الجلب المباشر: احفظ صفحة النظام من المتصفح ثم `saudi-laws import-boe page.html <id> <slug>`.
 
 ## ربطه بـ Claude
 
@@ -25,15 +25,15 @@ pytest
 ```json
 {
   "mcpServers": {
-    "anzima": {
-      "command": "anzima-mcp",
-      "env": { "ANZIMA_DB": "/المسار/إلى/build/anzima.db" }
+    "saudi-laws": {
+      "command": "saudi-laws-mcp",
+      "env": { "SAUDI_LAWS_DB": "/المسار/إلى/build/saudi-laws.db" }
     }
   }
 }
 ```
 
-أو كخادم HTTP: `anzima-mcp --http --port 8000`.
+أو كخادم HTTP: `saudi-laws-mcp --http --port 8000`.
 
 ## الأدوات
 

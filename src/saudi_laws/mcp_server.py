@@ -1,8 +1,8 @@
 """MCP server over the built store.
 
-Run:  anzima-mcp                      (stdio, for Claude Desktop / Claude Code / any MCP client)
-      anzima-mcp --http --port 8000   (streamable HTTP, for a hosted public endpoint)
-Env:  ANZIMA_DB  path to anzima.db (default: ./build/anzima.db)
+Run:  saudi-laws-mcp                      (stdio, for Claude Desktop / Claude Code / any MCP client)
+      saudi-laws-mcp --http --port 8000   (streamable HTTP, for a hosted public endpoint)
+Env:  SAUDI_LAWS_DB  path to saudi-laws.db (default: ./build/saudi-laws.db)
 """
 
 from __future__ import annotations
@@ -20,14 +20,14 @@ and published judgments that apply them. Every article returned carries its sour
 Cite the law title and article label from the result; do not cite text the tools did not return.
 Delegation links have a status: only 'verified' links were checked by a person."""
 
-mcp = MCPServer("anzima", instructions=INSTRUCTIONS)
+mcp = MCPServer("saudi-laws", instructions=INSTRUCTIONS)
 _store: Store | None = None
 
 
 def store() -> Store:
     global _store
     if _store is None:
-        _store = Store(Path(os.environ.get("ANZIMA_DB", "build/anzima.db")))
+        _store = Store(Path(os.environ.get("SAUDI_LAWS_DB", "build/saudi-laws.db")))
     return _store
 
 
@@ -71,7 +71,7 @@ def get_precedent(precedent_id: str) -> dict:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(prog="anzima-mcp")
+    ap = argparse.ArgumentParser(prog="saudi-laws-mcp")
     ap.add_argument("--http", action="store_true")
     ap.add_argument("--port", type=int, default=8000)
     args = ap.parse_args()

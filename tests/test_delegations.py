@@ -1,6 +1,6 @@
 # The sentences below are written for the test (patterns seen in Saudi
 # statutes); they are not quoted from any specific law.
-from anzima.delegations import detect
+from saudi_laws.delegations import detect
 
 
 def kinds(text):

@@ -1,7 +1,7 @@
 """Build and query the SQLite store.
 
 Source of truth is the JSON under data/ (reviewable in git). The SQLite file
-is a build artefact: `anzima build` recreates it from scratch.
+is a build artefact: `saudi-laws build` recreates it from scratch.
 
 data/laws/<slug>/law.json          a law, regulation or decision, with its articles
 data/laws/<slug>/delegations.json  delegation clauses found in that law, and what they link to

@@ -4,8 +4,8 @@ from pathlib import Path
 
 import pytest
 
-from anzima import mcp_server
-from anzima.store import Store, build
+from saudi_laws import mcp_server
+from saudi_laws.store import Store, build
 
 DATA = Path(__file__).parent / "fixtures" / "data"
 

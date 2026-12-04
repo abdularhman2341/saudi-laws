@@ -156,6 +156,6 @@ def to_law(boe_id: str, slug: str, page: str, url: str | None = None) -> dict:
 
 
 def fetch(boe_id: str) -> str:
-    req = urllib.request.Request(BASE.format(id=boe_id), headers={"User-Agent": "anzima/0.1 (open statutes)"})
+    req = urllib.request.Request(BASE.format(id=boe_id), headers={"User-Agent": "saudi-laws/0.1 (open statutes)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8")

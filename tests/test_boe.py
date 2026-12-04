@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from anzima.boe import parse, to_law
+from saudi_laws.boe import parse, to_law
 
 PAGE = (Path(__file__).parent / "fixtures" / "boe_sample.html").read_text(encoding="utf-8")
 

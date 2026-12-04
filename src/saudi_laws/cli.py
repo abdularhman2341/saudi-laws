@@ -1,7 +1,7 @@
-"""anzima fetch-boe <boe_id> <slug>   fetch a law from the Bureau of Experts into data/laws/<slug>/
-anzima import-boe <file.html> <boe_id> <slug>   same, from a page saved by hand
-anzima detect <slug>                 find delegation clauses; keeps the status of ones already reviewed
-anzima build                         rebuild build/anzima.db from data/
+"""saudi-laws fetch-boe <boe_id> <slug>   fetch a law from the Bureau of Experts into data/laws/<slug>/
+saudi-laws import-boe <file.html> <boe_id> <slug>   same, from a page saved by hand
+saudi-laws detect <slug>                 find delegation clauses; keeps the status of ones already reviewed
+saudi-laws build                         rebuild build/saudi-laws.db from data/
 """
 
 from __future__ import annotations
@@ -103,7 +103,7 @@ def cmd_link_regulations() -> None:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(prog="anzima")
+    ap = argparse.ArgumentParser(prog="saudi-laws")
     sub = ap.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch-boe"); f.add_argument("boe_id"); f.add_argument("slug")
     i = sub.add_parser("import-boe"); i.add_argument("file"); i.add_argument("boe_id"); i.add_argument("slug")
@@ -115,7 +115,7 @@ def main() -> None:
     d = sub.add_parser("detect"); d.add_argument("slug")
     sub.add_parser("detect-all")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
-    b = sub.add_parser("build"); b.add_argument("--db", default="build/anzima.db")
+    b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
     a = ap.parse_args()
     if a.cmd == "fetch-boe":
         _save_law(a.boe_id, a.slug, boe.fetch(a.boe_id))
