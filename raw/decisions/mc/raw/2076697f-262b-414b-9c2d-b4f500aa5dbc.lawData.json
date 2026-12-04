@@ -1,0 +1,99 @@
+{
+ "errorMessage": null,
+ "success": true,
+ "value": {
+  "id": "2076697f-262b-414b-9c2d-b4f500aa5dbc",
+  "lawTypeId": 1,
+  "nameAr": "تعيين مراجع حسابات للشركات غير الربحية بما في ذلك الشركات غير الربحية متناهية الصغر والصغيرة",
+  "nameEn": null,
+  "issueDate": "12:00:00 21/04/2026",
+  "lawRegulationStatusId": 4,
+  "surveyStartDate": "12:00:00 01/04/2026",
+  "surveyEndDate": "12:00:00 02/04/2026",
+  "summaryAr": null,
+  "summaryEn": null,
+  "relatedLawId": null,
+  "isActive": true,
+  "updatedOn": "10:24:55 01/11/2026",
+  "summaryTitle": "تعيين مراجع حسابات للشركات غير الربحية بما في ذلك الشركات غير الربحية متناهية الصغر والصغيرة",
+  "articles": [
+   {
+    "id": "a67195d8-bcc2-47cf-97a3-b4f500ab89be",
+    "lawId": "2076697f-262b-414b-9c2d-b4f500aa5dbc",
+    "partId": null,
+    "originalArticleId": null,
+    "displayOriginalArticle": false,
+    "nameAr": "المادة الأولى",
+    "nameEn": "Article One",
+    "displayNameAr": "المادة الأولى",
+    "displayNameEn": "Article One",
+    "isLastVersion": true,
+    "articleCode": "a67195d8-bcc2-47cf-97a3-b4f500ab89be",
+    "itemOrder": 1,
+    "attachmentId": null,
+    "updatedOn": null,
+    "article1": [],
+    "article2": null,
+    "attachment": null,
+    "articleContent": {
+     "id": "a67195d8-bcc2-47cf-97a3-b4f500ab89be",
+     "arabicText": "قرار وزاري\r\nإن وزير التجارة\r\nبناءً على الصلاحيات الممنوحة له نظاماً.\r\nوبناء على الأمر السامي رقم (۷۹٤٥۳) وتاريخ ۱٤٤۷/۱۰/۰٦هـ، والفقرة (٤) من المادة (الرابعة والسبعين بعد المائتين) من نظام الشركات الصادر بالمرسوم الملكي رقم (م/۱۳۲) وتاريخ ۱٤٤۳/۱۲/۰۱هـ.\r\nوبناء على ما تقتضيه المصلحة العامة.\r\nيقرر ما يلي:\r\nأولاً: يجب على الشركات غير الربحية - بما في ذلك الشركات غير الربحية متناهية الصغر والصغيرة - تعيين مراجع الحسابات وفق أحكام المادة (الثامنة عشرة) من نظام الشركات، وذلك ابتداءً من السنة المالية الحالية للشركة.\r\nثانياً: ينشر هذا القرار في الجريدة الرسمية، ويعمل به من تاريخ نشره.",
+     "textAr": "قرار وزاري\r\nإن وزير التجارة\r\nبناءً على الصلاحيات الممنوحة له نظاماً.\r\nوبناء على الأمر السامي رقم (۷۹٤٥۳) وتاريخ ۱٤٤۷/۱۰/۰٦هـ، والفقرة (٤) من المادة (الرابعة والسبعين بعد المائتين) من نظام الشركات الصادر بالمرسوم الملكي رقم (م/۱۳۲) وتاريخ ۱٤٤۳/۱۲/۰۱هـ.\r\nوبناء على ما تقتضيه المصلحة العامة.\r\nيقرر ما يلي:\r\nأولاً: يجب على الشركات غير الربحية - بما في ذلك الشركات غير الربحية متناهية الصغر والصغيرة - تعيين مراجع الحسابات وفق أحكام المادة (الثامنة عشرة) من نظام الشركات، وذلك ابتداءً من السنة المالية الحالية للشركة.\r\nثانياً: ينشر هذا القرار في الجريدة الرسمية، ويعمل به من تاريخ نشره.",
+     "textEn": null
+    },
+    "comments": [],
+    "image": [],
+    "englishImage": [],
+    "displayName": "المادة الأولى",
+    "attachments": []
+   }
+  ],
+  "comments": [],
+  "law1": [],
+  "law2": null,
+  "lawType": {
+   "id": 1,
+   "code": "Regulation",
+   "nameAr": "لائحة",
+   "nameEn": "Regulation"
+  },
+  "lawsAttachments": [
+   {
+    "id": "046d0616-921a-4123-9db5-b4f500aa9119",
+    "lawId": "2076697f-262b-414b-9c2d-b4f500aa5dbc",
+    "attachmentId": "66ce98b9-f378-4f66-9753-b4f500aa9118",
+    "attachment": {
+     "id": "66ce98b9-f378-4f66-9753-b4f500aa9118",
+     "fileName": "القرار الوزاري.pdf",
+     "extention": ".pdf",
+     "filePath": null,
+     "contentType": "application/pdf",
+     "attachmentTypeId": 3,
+     "title": "القرار الوزاري",
+     "titleAr": "القرار الوزاري",
+     "titleEn": null,
+     "descriptionAr": null,
+     "descriptionEn": null,
+     "attachmentType": {
+      "id": 3,
+      "code": "RegulationAttachment",
+      "nameAr": "مرفق النظام أو اللائحة",
+      "nameEn": "Regulation / Law Attachment",
+      "allowedFilesExtension": "pdf,doc,docx,jpg,jpeg,bmp,png,pptx,xlsx",
+      "isImage": false,
+      "imageMaxHeight": null,
+      "imageMaxWidth": null,
+      "maxSizeInMegabytes": 2,
+      "isMandatory": true
+     }
+    }
+   }
+  ],
+  "parts": [],
+  "royalDecree": null
+ },
+ "totalItemCount": null,
+ "pageSize": null,
+ "pageNumber": null,
+ "numberOfOccurrences": null
+}
