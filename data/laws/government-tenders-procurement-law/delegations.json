@@ -55,8 +55,11 @@
     "sentence": "يعتمد الوزير نماذج وثائق المنافسات، ووثائق التأهيل المسبق، ونماذج للعقود، ونماذج تقييم أداء المتعاقدين، وأي وثيقة أخرى تتطلبها طبيعة الأعمال أو المشتريات.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-f976dfb191",
+      "article": null
+    },
     "note": null
   },
   {
@@ -223,8 +226,11 @@
     "sentence": "يجوز قبول العروض بالتضامن وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-63fdeab154",
+      "article": null
+    },
     "note": null
   },
   {
@@ -391,8 +397,11 @@
     "sentence": "تكوّن بقرار من رئيس الجهة الحكومية أو من يفوضه لجنة أو أكثر لفتح العروض، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-2ad91668c6",
+      "article": null
+    },
     "note": null
   },
   {
@@ -415,8 +424,11 @@
     "sentence": "تكوّن لجنة أو أكثر بقرار من رئيس الجهة الحكومية أو من يفوضه لفحص العروض، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-63fdeab154",
+      "article": null
+    },
     "note": null
   },
   {
@@ -535,8 +547,11 @@
     "sentence": "للجهة الحكومية أن تدفع للمتعاقد معها دفعة مقدمة مقابل ضمان بنكي مساوٍ لهذه القيمة، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-63fdeab154",
+      "article": null
+    },
     "note": null
   },
   {
@@ -559,8 +574,11 @@
     "sentence": "تغير أسعار المواد أو الخدمات الرئيسة الداخلة في بنود المنافسة والتي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-d51cdb0957",
+      "article": null
+    },
     "note": null
   },
   {
@@ -571,8 +589,11 @@
     "sentence": "توضح اللائحة الشروط والإجراءات اللازمة لتطبيق حكم هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-d51cdb0957",
+      "article": null
+    },
     "note": null
   },
   {
@@ -595,8 +616,11 @@
     "sentence": "لا يجوز للمتعاقد معه التنازل عن العقد أو جزء منه لمقاول أو متعهد أو مورّد آخر إلا بعد الحصول على موافقة مكتوبة من الجهة الحكومية والوزارة، وتوضح اللائحة شروط وضوابط التنازل عن العقد أو جزء منه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-2ad91668c6",
+      "article": null
+    },
     "note": null
   },
   {
@@ -691,8 +715,11 @@
     "sentence": "تحدد اللائحة إجراءات المزايدة وتكوين لجان البيع فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-63fdeab154",
+      "article": null
+    },
     "note": null
   },
   {
@@ -703,8 +730,11 @@
     "sentence": "للجهة الحكومية تأمين بعض احتياجاتها بطريقة الاستئجار، أو استبدال ما لديها من منقولات بأخرى جديدة، وفقاً للضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-987425153c",
+      "article": null
+    },
     "note": null
   },
   {
@@ -745,8 +775,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة أو أكثر من المختصين، لا يقل عددهم عن خمسة ويحدد فيه رئيس اللجنة ونائبه، ويُنص في القرار على عضو احتياطي أو أكثر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-6cec80edde",
+      "article": null
+    },
     "note": null
   },
   {
@@ -757,8 +790,11 @@
     "sentence": "ويصدر الوزير قراراً يحدد قواعد عمل اللجنة وإجراءاتها، ويحدد مكافآت أعضائها وسكرتيرها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-6cec80edde",
+      "article": null
+    },
     "note": null
   },
   {
@@ -769,8 +805,11 @@
     "sentence": "للجهة الحكومية -بعد موافقة الوزير- الاتفاق على التحكيم وفق ما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b0bab8fc40",
+      "article": null
+    },
     "note": null
   },
   {
@@ -781,8 +820,11 @@
     "sentence": "تحدد اللائحة وسائل أخرى لحل النزاعات التي تطرأ أثناء تنفيذ العقود.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b0bab8fc40",
+      "article": null
+    },
     "note": null
   },
   {

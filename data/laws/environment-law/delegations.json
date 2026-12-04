@@ -427,8 +427,11 @@
     "sentence": "تُحظر ممارسة أي نشاط داخل حدود المناطق المحمية، دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-eb722d6d20",
+      "article": null
+    },
     "note": null
   },
   {
@@ -454,8 +457,11 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من الوزير أو رئيس مجلس إدارة الجهة المختصة (بحسب الأحوال)- مجتمعين أو منفردين ضبط مخالفات أحكام النظام واللوائح، والتحقيق فيها وإثباتها، وتحدد اللوائح آليات عملهم؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {
@@ -466,8 +472,11 @@
     "sentence": "وتحدد اللوائح الآليات اللازمة لذلك، وتصنيف المنشآت المشمولة بهذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {
@@ -478,8 +487,11 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {
@@ -490,8 +502,11 @@
     "sentence": "وفقاً لما تحدده اللوائح، وذلك دون إخلال بتطبيق العقوبات الواردة في المادتين (الثامنة والثلاثين) و(الأربعين) من النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {
@@ -502,8 +517,11 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {
@@ -514,8 +532,11 @@
     "sentence": "وذلك وفق ضوابط ومعايير تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {

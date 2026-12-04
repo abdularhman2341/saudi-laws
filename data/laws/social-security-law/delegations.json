@@ -55,8 +55,11 @@
     "sentence": "أن يكون سعودياً مقيماً إقامة دائمة في المملكة، وفقاً لما تحدده اللائحة من ضوابط.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c15441198a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +70,11 @@
     "sentence": "أن تنطبق عليه معايير امتلاك واستخدام الثروة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c15441198a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +85,11 @@
     "sentence": "أن يلتزم باستيفاء متطلبات الوزارة المتعلقة بالصحة، والتعليم، والتأهيل، والخدمة المجتمعية، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c15441198a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +220,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة أو أكثر، لا يقل عدد أعضائها عن (ثلاثة) يكون من بينهم مستشارٌ نظامي، ويحدد القرار رئيس اللجنة، ومكافآت أعضائها، وأمين سرها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-444f03a49c",
+      "article": null
+    },
     "note": null
   },
   {
@@ -223,8 +235,11 @@
     "sentence": "تحدد قواعد وإجراءات عمل اللجنة بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-444f03a49c",
+      "article": null
+    },
     "note": null
   },
   {

@@ -139,8 +139,11 @@
     "sentence": "تعد اللجنة الوطنية - خلال سنة من تاريخ نشر النظام - اللوائح، بما في ذلك لائحة تشتمل على تصنيف مخالفات الكود، وتعتمد بقرار من وزير التجارة والاستثمار رئيس مجلس إدارة الهيئة السعودية للمواصفات والمقاييس والجودة، وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-13c4fd5c66",
+      "article": null
+    },
     "note": null
   }
 ]

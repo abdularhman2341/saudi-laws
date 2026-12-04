@@ -43,8 +43,11 @@
     "sentence": "يجب الحصول على الترخيص أو التصريح اللازم من الوزارة قبل ممارسة أي من الأنشطة السياحية، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-ab4b8b9e4a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +58,11 @@
     "sentence": "تحدد اللائحة الأحكام المنظمة للحصول على التراخيص والتصاريح والمعايير والاشتراطات لممارسة الأنشطة السياحية الداخلة في اختصاص الوزارة، وتصنيف الأنشطة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-ab4b8b9e4a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -214,8 +220,11 @@
     "sentence": "تحدد اللائحة المقابل المالي وفقاً لما يلي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-ab4b8b9e4a",
+      "article": null
+    },
     "note": null
   },
   {

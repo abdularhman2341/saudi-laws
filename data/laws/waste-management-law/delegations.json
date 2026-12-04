@@ -223,8 +223,11 @@
     "sentence": "وذلك وفقاً للضوابط والاشتراطات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7aa346faab",
+      "article": null
+    },
     "note": null
   },
   {

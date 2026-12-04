@@ -7,8 +7,11 @@
     "sentence": "اللجنة: اللجنة المشكلة بقرار من المجلس للنظر في التظلمات من قرارات تسجيل المؤشرات الجغرافية ورفض تسجيلها وشطبها الصادرة عن الهيئة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-71700d5c9b",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "مع مراعاة ضمان المعاملة العادلة للمُنتَجات التي تستخدم عليها تلك المؤشرات، وعدم تضليل مستهلكي هذه المنتجات، وذلك وفقًا للقواعـد التي تحـددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-71700d5c9b",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "أي شروط أخرى تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-71700d5c9b",
+      "article": null
+    },
     "note": null
   },
   {
@@ -199,8 +208,11 @@
     "sentence": "تحدد اللائحة المقابل المالي عن الخدمات التي تقدمها الهيئة بموجب أحكام النظام واللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c58789a380",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +223,11 @@
     "sentence": "يصدر المجلس اللائحة خلال (مائة وثمانين) يومًا من تاريخ نشر النظام.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c58789a380",
+      "article": null
+    },
     "note": null
   }
 ]

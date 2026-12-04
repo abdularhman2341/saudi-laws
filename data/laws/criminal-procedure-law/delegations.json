@@ -22,8 +22,11 @@
     "sentence": "يحدد وزير الداخلية - بناءً على توصية رئيس هيئة التحقيق والادعاء العام - ما يعد من الجرائم الكبيرة الموجبة للتوقيف، وينشر ذلك في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-da18ff4859",
+      "article": null
+    },
     "note": null
   },
   {

@@ -295,8 +295,11 @@
     "sentence": "يجوز للوزير أن يشكل مجلساً للجمعيات وآخر للمؤسسات ، وتحدد اللائحة طريقة تشكيل كل مجلس واختصاصاته وتنظيم شؤونه المالية والإدارية والأحكام الأخرى ذات العلاقة بكل مجلس.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-efc1fc12b3",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +310,11 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (618) وتاريخ 1442/10/20هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-efc1fc12b3",
+      "article": null
+    },
     "note": null
   },
   {

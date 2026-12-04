@@ -67,8 +67,11 @@
     "sentence": "ج - يضع المجلس اللوائح الداخلية للهيئة، وكيفية تعيين الموظفين والمستشارين والمدققين، وأي خبراء آخرين حسبما تقتضي الضرورة، من أجل القيام بالمهام والوظائف المناطة بها، ويحدد المجلس مقدار رواتبهم وتعويضاتهم.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-dad341e885",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +82,11 @@
     "sentence": "ج - يضع المجلس اللوائح الداخلية للهيئة، وكيفية تعيين الموظفين والمستشارين والمدققين، وأي خبراء آخرين حسبما تقتضي الضرورة، من أجل القيام بالمهام والوظائف المناطة بها، ويحدد المجلس مقدار رواتبهم وتعويضاتهم.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-dad341e885",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +97,11 @@
     "sentence": "ويحدد المجلس كيفية تنظيم وظائف الهيئة ومهماتها وأعمالها وتوزيعها فيما بين إدارتها وأقسامها الأخرى.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-dad341e885",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +112,11 @@
     "sentence": "وتحدد لوائح الهيئة الداخلية متطلبات أداء أعمال هذه الإدارات والأقسام، وباستثناء الصلاحيات والمهام التي ينيطها هذا النظام بالمجلس على وجه الحصر، يجوز للمجلس بقرار يتعين نشره أن يفوض أيًّا من مهامه.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-dad341e885",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +127,11 @@
     "sentence": "وتتم تلك المراجعة بناءً على مبادرة المجلس، أو طلب عضو من أعضائه، أو بناءً على طلب طرف في الدعاوى الناشئة في ظل أحكام هذا النظام وطبقًا للقواعد التي تصدرها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-dad341e885",
+      "article": null
+    },
     "note": null
   },
   {

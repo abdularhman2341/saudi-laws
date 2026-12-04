@@ -31,8 +31,11 @@
     "sentence": "وتحدد اللوائح الحد الأعلى لمدة عمل مراجع الحسابات الفرد أو الشركة والشريك فيها المشرف على المراجعة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-58cf4b116e",
+      "article": null
+    },
     "note": null
   },
   {
@@ -667,8 +670,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة في الوزارة من أعضاء لا يقل عددهم عن ثلاثة، ويرأسها ذو تأهيل نظامي، وتختص بالنظر في المخالفات المنصوص عليها في المادة (الثانية والستين بعد المائتين) من النظام، وإيقاع العقوبات بشأنها، وذلك فيما عدا المخالفات المتعلقة بشركات المساهمة المدرجة في السوق المالية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-bffed01b4d",
+      "article": null
+    },
     "note": null
   },
   {
@@ -679,8 +685,11 @@
     "sentence": "ويحق لمن صدر ضده قرار العقوبة التظلم أمام المحكمة المختصة خلال (ثلاثين) يومًا من تاريخ التبليغ به وفقًا لوسائل التبليغ التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-bffed01b4d",
+      "article": null
+    },
     "note": null
   },
   {
@@ -691,8 +700,11 @@
     "sentence": "وتصدر قواعد عمل اللجنة، وتحدد مكافآت رئيسها وأعضائها وأمانتها، بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-bffed01b4d",
+      "article": null
+    },
     "note": null
   },
   {
@@ -703,8 +715,11 @@
     "sentence": "يختص مجلس الهيئة بإيقاع العقوبات المقررة عن المخالفات المنصوص عليها في المادة (الثانية والستين بعد المائتين) من النظام المتعلقة بشركات المساهمة المدرجة في السوق المالية، ويحق لمن صدر ضده قرار من مجلس الهيئة التظلم أمام لجنة الفصل في منازعات الأوراق المالية وفقًا لأحكام نظام السوق المالية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-bffed01b4d",
+      "article": null
+    },
     "note": null
   },
   {
@@ -715,8 +730,11 @@
     "sentence": "يصدر الوزير ومجلس الهيئة -كل فيما يخصه- ما يلزم من ضوابط وقرارات لتنفيذ أحكام النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-58cf4b116e",
+      "article": null
+    },
     "note": null
   },
   {

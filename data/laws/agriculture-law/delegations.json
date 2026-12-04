@@ -226,8 +226,11 @@
     "sentence": "تصنيف المنشآت البيطرية، وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-f7981c5d8a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -466,8 +469,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-f8072ebbad",
+      "article": null
+    },
     "note": null
   }
 ]

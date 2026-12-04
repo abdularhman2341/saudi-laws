@@ -43,8 +43,11 @@
     "sentence": "تُصادر -بحكم قضائي- جميع التبرعات التي جمعت بالمخالفة لأحكام النظام، وتُنفق في أوجه البر التي تحددها اللائحة، مع مراعاة شرط المتبرع إن وجد.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-30f57a659f",
+      "article": null
+    },
     "note": null
   },
   {

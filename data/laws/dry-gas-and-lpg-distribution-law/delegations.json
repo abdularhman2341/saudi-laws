@@ -67,8 +67,11 @@
     "sentence": "تحدد اللوائح ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-70f1ae7468",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +82,11 @@
     "sentence": "1- تعديل ديباجة المادة لتكون بالنص الآتي: \"دون إخلال باختصاصات الجهات الأخرى، تحدد الوزارة في اللوائح ما يكفل تحقيق المصلحة العامة بما في ذلك ما يأتي: .",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-70f1ae7468",
+      "article": null
+    },
     "note": null
   },
   {
@@ -235,8 +241,11 @@
     "sentence": "1 - يتولى النظر في مخالفات أحكام هذا النظام واللائحة التنفيذية واللوائح وشروط الرخصة والتعليمات والقرارات التي تصدرها الهيئة، وإيقاع العقوبات المنصوص عليها في هذا النظام؛",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -247,8 +256,11 @@
     "sentence": "لجنة - أو أكثر - تكوَّن بقرار من المحافظ لمدة ثلاث سنوات قابلة للتجديد، على أن يكون من بينهم اثنان من المختصين في الشريعة أو الأنظمة وخبير في صناعة الغاز، ويحدد القرار من يتولى رئاسة اللجنة على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، وتعتمد من المحافظ.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -259,8 +271,11 @@
     "sentence": "لجنة - أو أكثر - تكوَّن بقرار من المحافظ لمدة ثلاث سنوات قابلة للتجديد، على أن يكون من بينهم اثنان من المختصين في الشريعة أو الأنظمة وخبير في صناعة الغاز، ويحدد القرار من يتولى رئاسة اللجنة على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، وتعتمد من المحافظ.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -271,8 +286,11 @@
     "sentence": "2 - تحدد قواعد عمل اللجنة وإجراءاتها بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -283,8 +301,11 @@
     "sentence": "4 - يُحدّد المحافظ من يتولى التحقيق في مخالفات أحكام هذا النظام من منسوبي الهيئة أو من غيرهم، وتكون لهم صلاحية التفتيش والضبط والاطلاع على دفاتر وسجلات المخالف، والحصول على صورة من الوثائق الثبوتية ذات العلاقة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -295,8 +316,11 @@
     "sentence": "5 - يُصدر المجلس الضوابط الخاصة بضبط مخالفات أحكام هذا النظام وإثباتها والتحقيق فيها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +331,11 @@
     "sentence": "- إحلال عبارة \"يصدرها الوزير\" محل عبارة \"تصدرها الهيئة\"",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -319,8 +346,11 @@
     "sentence": "- إحلال عبارة \"يصدرها الوزير\" محل عبارة \"تصدرها الهيئة\"",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {
@@ -331,8 +361,11 @@
     "sentence": "- تعديل الفقرة (4) لتكون بالنص الآتي: \" يُحدّد الوزير من يتولى التحقيق في مخالفات أحكام هذا النظام من منسوبي الوزارة أو من غيرهم، وتكون لهم صلاحية دخول منشآت المرخص له، وصلاحيات التفتيش والضبط والاطلاع على دفاتر وسجلات المخالف، والحصول على صورة من الوثائق الثبوتية ذات العلاقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b677923816",
+      "article": null
+    },
     "note": null
   },
   {

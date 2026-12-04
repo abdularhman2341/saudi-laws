@@ -115,8 +115,11 @@
     "sentence": "يصدر الوزير اللوائح ولائحة التخصيص خلال مدة لا تتجاوز (ستين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-71a272efc6",
+      "article": null
+    },
     "note": null
   }
 ]

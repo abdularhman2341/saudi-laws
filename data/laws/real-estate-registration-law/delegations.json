@@ -199,8 +199,11 @@
     "sentence": "يقدم ذو الشأن طلب التسجيل أو التأشير في السجل العقاري إلى الجهة المختصة، ويرفق بالطلب المستندات المؤيدة له التي تحددها اللائحة، وعلى الجهة المختصة تدوين الطلب وفقًا لتاريخ تقديمه وساعته على النحو الذي تحدده اللائحة، ويعد طلب التسجيل كأن لم يكن إذا لم يقدم ذو الشأن تلك المستندات خلال (ثلاثين) يوماً من تاريخ تقديم الطلب، ولا يجوز إجراء أي تسجيل إذا تضمن السجل العقاري قيوداً تمنع التصرف في العقار.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-af52bf45e7",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +214,11 @@
     "sentence": "يقدم ذو الشأن طلب التسجيل أو التأشير في السجل العقاري إلى الجهة المختصة، ويرفق بالطلب المستندات المؤيدة له التي تحددها اللائحة، وعلى الجهة المختصة تدوين الطلب وفقًا لتاريخ تقديمه وساعته على النحو الذي تحدده اللائحة، ويعد طلب التسجيل كأن لم يكن إذا لم يقدم ذو الشأن تلك المستندات خلال (ثلاثين) يوماً من تاريخ تقديم الطلب، ولا يجوز إجراء أي تسجيل إذا تضمن السجل العقاري قيوداً تمنع التصرف في العقار.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-af52bf45e7",
+      "article": null
+    },
     "note": null
   },
   {
@@ -223,8 +229,11 @@
     "sentence": "وجب بحثها وفقًا لأسبقية تسجيل الطلب، وذلك على النحو الذي تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-af52bf45e7",
+      "article": null
+    },
     "note": null
   },
   {
@@ -343,8 +352,11 @@
     "sentence": "تصدر الجهة المختصة اللائحة –بالاتفاق مع وزارة العدل- خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها مع نفاذه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-af52bf45e7",
+      "article": null
+    },
     "note": null
   }
 ]

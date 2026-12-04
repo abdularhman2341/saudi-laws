@@ -107,7 +107,7 @@ def _link(decision: dict, data: Path) -> int:
     dels = json.loads(f.read_text(encoding="utf-8"))
     n = 0
     for d in dels:
-        if d["status"] == "detected" and d["num"] in decision["law_articles"] and d["instrument"] == "decision":
+        if d["status"] == "detected" and d["num"] in decision["law_articles"]:
             d["status"], d["target"] = "linked", {"law": decision["slug"], "article": None}
             n += 1
     f.write_text(json.dumps(dels, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
