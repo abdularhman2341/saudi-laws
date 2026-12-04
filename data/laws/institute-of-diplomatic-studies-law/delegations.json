@@ -1,0 +1,62 @@
+[
+  {
+    "id": "institute-of-diplomatic-studies-law/4/1",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم ( 197 ) وتاريخ 29 / 11 / 1417 هـ ، كما يلى :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-diplomatic-studies-law/4/2",
+    "num": "4",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم ( 19 ) وتاريخ 15 / 1 / 1419 هـ ، كما يلى :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-diplomatic-studies-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتصدُر قرارات المجلِس",
+    "sentence": "يعقد المجلِس اجتماعاتِه بناءً على دعوة من رئيسه، ولا يُعتبر انعِقاد المجلِس نِظاميًّا إلا بحضور أغلبية أعضائه على أن يكون من بينِهم الرئيس أو نائبه، وتصدُر قرارات المجلِس بأغلبية أصوات الحاضرين، وفي حالة التساوي يُرجح الجانب الذي صوت معه الرئيس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-diplomatic-studies-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تُحدِّد اللوائح",
+    "sentence": "ج - تُحدِّد اللوائح الداخلية صلاحيات مُدير المعهد ومسئولياته.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-diplomatic-studies-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يُحدِّد المجلِس",
+    "sentence": "يُحدِّد المجلِس برامج المعهد التي يُشترط للالتِحاق بِها سبق الحصول على شهادة جامعية، ويعامل أعضاء هيئة التدريس في هذه البرامج مُعاملة أعضاء هيئة التدريس بجامعة الملك سعود .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

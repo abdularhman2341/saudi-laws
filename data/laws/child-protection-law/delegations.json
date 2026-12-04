@@ -1,0 +1,50 @@
+[
+  {
+    "id": "child-protection-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "5 - الجهات ذات العلاقة : الجهات التي لها علاقة بحماية الطفل، وفقًا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "child-protection-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "child-protection-law/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "3 - تحدد اللائحة إجراءات التبليغ عن حالات الإيذاء والإهمال وكيفية التعامل معها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "child-protection-law/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الشؤون الاجتماعية اللائحة خلال (تسعين) يومًا من تاريخ نشر هذا النظام في الجريدة الرسمية، بعد التنسيق مع وزارة الداخلية ووزارة التربية والتعليم ووزارة الصحة وهيئة حقوق الانسان والجهات الأخرى ذات العلاقة كلٌّ فيما يخصه، ويعمل بها من تاريخ العمل بهذا النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

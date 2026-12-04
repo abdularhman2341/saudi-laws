@@ -1,0 +1,38 @@
+[
+  {
+    "id": "labor-inspection-regulation/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "أ - أن يكون التبديل بقرار من وزير العمل .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "labor-inspection-regulation/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتصدر الوزارة",
+    "sentence": "ى - إعداد تقرير سنوي عن نشاط تفتيش العمل في منطقة اختصاص المكتب ونتائجه وآثاره مع الملحوظات والمقترحات اللازمة في هذا الشأن ، وتصدر الوزارة تعليمات خاصة عن كيفية تنظيم هذين التقريرين والنماذج الواجب استعمالها في هذا المجال.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "labor-inspection-regulation/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تضع الوزارة",
+    "sentence": "تضع الوزارة نماذج محاضر ضبط مخالفات وسجلات التفتيش والتنبيهات والإنذارات والنماذج الأخرى المتعلقة بتنفيذ أحكام هذه اللائحة وأحكام نظام العمل الخاصة بتفتيش العمل ، مع بيان التعليمات اللازمة لكيفية استعمالها وحفظها وتعميمها ، ومن ثم تعميمها على مكاتب العمل، ولا يجوز لها استعمال غير النماذج التي اعتمدتها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

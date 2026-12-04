@@ -1,0 +1,98 @@
+[
+  {
+    "id": "periodic-vehicle-inspection-organization/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "القبول: تقويم تجريه الهيئة في شأن كفاية جهة الفحص في مجال تقديم أعمال الفحص الفني الدوري بناءً على الأحكام ذات الطابع الإداري والفني المحددة في لائحة قبول جهات تقويم المطابقة الصادرة بقرار مجلس إدارة الهيئة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "تتولى الهيئة الترخيص لجهة الفحص بممارسة نشاط الفحص الفني الدوري، وفق النطاقات الجغرافية التي تحددها الهيئة داخل المملكة وبحسب التصنيف الذي تراه، وذلك بعد توافر ما يأتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "هـ- استيفاء المتطلبات والضوابط الواجب توافرها في موقع جهة الفحص وفقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "تتولى الهيئة منح التراخيص اللازمة لجهات الفحص الراغبة في تقديم خدمات الفحص الفني الدوري المتحرك، وتحدد اللائحة الأحكام اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة ترخيص كل جهة فحص على حدة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "يُجرى الفحص الفني الدوري للمركبة والقاطرة والمقطورة ونصف المقطورة وفقاً لما تصدره الهيئة من تعليمات ولوائح فنية ومواصفات قياسية ذات علاقة بها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر الرئيس اللائحة",
+    "sentence": "يصدر الرئيس اللائحة، وذلك خلال (مائة وثمانين) يوماً من تاريخ نشر التنظيم بالجريدة الرسمية، ويعمل بها من تاريخ العمل به.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "periodic-vehicle-inspection-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل تنظيم الفحص الفني الدوري للمركبات، الصادر بقرار مجلس الوزراء رقم (169) وتاريخ 19 / 5 / 1431هـ، ويلغي كل ما يتعارض معه من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "national-transport-safety-centre-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتمتع المركز بالشخصية الاعتبارية العامة، والاستقلال المالي والإداري، ويرتبط تنظيميًّا بالوزير، ويكون مقره الرئيس في مدينة الرياض، وله بقرار من المجلس إنشاء فروع أو مكاتب داخل المملكة بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يُعين ويُعفى من منصبه بقرار من المجلس، ويكون المسؤول عن إدارة المركز وتسيير أعماله، وتتركز مسؤولياته وصلاحياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله على وجه خاص ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يُعين ويُعفى من منصبه بقرار من المجلس، ويكون المسؤول عن إدارة المركز وتسيير أعماله، وتتركز مسؤولياته وصلاحياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله على وجه خاص ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس، والقرارات ذات الصلة بأعمال المركز.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-organization/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "تعيين منسوبي المركز وفقًا لما تحدده اللوائح المعتمدة، والإشراف عليهم.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويُحدد المجلس",
+    "sentence": "لتدقيق حسابات المركز ومعاملاته وبياناته وميزانياته وحسابه الختامي، ويُحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

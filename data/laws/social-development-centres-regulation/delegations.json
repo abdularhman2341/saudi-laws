@@ -1,0 +1,98 @@
+[
+  {
+    "id": "social-development-centres-regulation/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القواعد والقرارات اللازمة لكيفية تكوين اللجان، وتنظيم عملها، وتحديد مدتها، وطريقة اختيار رئيسها وأعضائها، وبيان عددهم، وكيفية إنهائها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "وتحدد القواعد والقرارات التي يصدرها الوزير أقسام كل مركز والمهمات التفصيلية لكل قسم، وواجبات العاملين فيه ومهماتهم.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "وتحدد الوزارة",
+    "sentence": "وتحدد الوزارة فئة كل مركز ولجنة وفق معايير توضحها القواعد والقرارات التي يصدرها الوزير لتنفيذ هذه اللائحة، على أن تحدث بشكل دوري وفق التغييرات التنموية في كل منطقة.",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/11/2",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "وتحدد الوزارة فئة كل مركز ولجنة وفق معايير توضحها القواعد والقرارات التي يصدرها الوزير لتنفيذ هذه اللائحة، على أن تحدث بشكل دوري وفق التغييرات التنموية في كل منطقة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "وتنظم القواعد والقرارات التي يصدرها الوزير لهذه اللائحة طريقة صرف هذه الإعانات.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "وللجنة حق التظلم أمام ديوان المظالم خلال ستين يومًا من تاريخ إبلاغها بقرار الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تلغي هذه اللائحة الصادرة بقرار مجلس الوزراء رقم (15) وتاريخ 11 / 1 / 1386 هـ، وكل ما يتعارض معها من أحكام أو قرارات سابقة.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-development-centres-regulation/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القواعد والقرارات اللازمة لتنفيذ هذه اللائحة، على أن تصدر القواعد في مدة أقصاها تسعون يومًا من تاريخ صدورها، ويعمل بها من تاريخ العمل باللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

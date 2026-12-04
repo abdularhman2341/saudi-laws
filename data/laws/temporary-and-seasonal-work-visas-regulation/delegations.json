@@ -1,0 +1,38 @@
+[
+  {
+    "id": "temporary-and-seasonal-work-visas-regulation/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من وزير",
+    "sentence": "تشكل بقرار من وزير العمل لجنة في وزارة العمل من ثلاثة أعضاء، يكون أحدهم مؤهلاً تأهيلاً نظامياً؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "temporary-and-seasonal-work-visas-regulation/18/2",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "للنظر في المخالفات التي تُضبط، والتوصية بإيقاع عقوبة أو أكثر من العقوبات المنصوص عليها في المادة (السادسة عشرة) من هذه اللائحة بحق المخالفين، وتعتمد توصياتها بقرار من وزير العمل، ولصاحب الشأن التظلم من القرار أمام ديوان المظالم وفقاً لنظامه.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "temporary-and-seasonal-work-visas-regulation/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تنشر هذه اللائحة في الجريدة الرسمية، ويعمل بها من تاريخ نشرها، وتحل محل اللائحة التنظيمية لتأشيرات الأعمال المؤقتة والموسمية، الصادرة بقرار مجلس الوزراء رقم (325) وتاريخ 1428/11/2هـ، وتلغي كل ما يتعارض معها من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

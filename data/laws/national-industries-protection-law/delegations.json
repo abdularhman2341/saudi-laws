@@ -1,0 +1,50 @@
+[
+  {
+    "id": "national-industries-protection-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار مِن وزير",
+    "sentence": "وتُحدَّد أنواع ومقادير الأشياء المذكورة في هذه المادة، بقرار مِن وزير التجارة والصناعة بناءً على توصية المكتب الفني الصناعي بالوزارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industries-protection-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "ويُحدَّد ذلك بقرار من وزير التجارة والصناعة بناءً على توصية المكتب الفني الصناعي بالوزارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industries-protection-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "يجوز أن تُعفى المُنتجات المُعدة للتصدير مِن رسوم التصدير وكافة الضرائب الأُخرى، ويتم ذلك بمرسوم ملكي بناءً على قرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industries-protection-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "كُل مؤسسة تُخالِف أحكام هذا النظام، تُحرم من الميزات المُقرَّرة فيه، ويكون الحِرمان بقرار من مجلس الوزراء بناءً على اقتِراح من وزير التجارة والصناعة .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "non-profit-training-units-rules/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يصدر قرار من المحافظ",
+    "sentence": "أولاً : يصدر قرار من المحافظ بالموافقة المبدئية على إنشاء وحدة التدريب غير الربحية، وتقوم وحدة التدريب بعد ذلك بالتالي :",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "non-profit-training-units-rules/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يصدر قرار من المحافظ",
+    "sentence": "ثانياً : يصدر قرار من المحافظ بالترخيص النهائي لوحدة التدريب بعد استكمال الشروط الواردة في هذه القواعد ، ورفع ميزانية تقديرية لوحدة التدريب يعدها محاسب قانوني مرخص ، وبذلك تكتسب وحدة التدريب الشخصية الاعتبارية .",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "non-profit-training-units-rules/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "ويصدر الوزير",
+    "sentence": "ويصدر الوزير قراراً يحدد طريقة تصفية وحدة التدريب وكيفية التصرف في أموالها ومستنداتها، ويحدد كذلك وحدات التدريب التي تؤول إليها هذه الأموال عند عدم النص على ذلك في النظام الأساس لوحدة التدريب أو عند تعذر تنفيذ ما نص عليه في نظامها .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "non-profit-training-units-rules/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يسري على وحدة التدريب في كل ما لم يرد به نص في هذه القواعد ما يسري على الجمعيات والمؤسسات الخيرية من أحكام وفقاً للائحة الجمعيات والمؤسسات الخيرية الصادرة بقرار مجلس الوزراء رقم (107) وتاريخ 25 /6 /1410هـ ، والقواعد التنفيذية لهذه اللائحة .",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

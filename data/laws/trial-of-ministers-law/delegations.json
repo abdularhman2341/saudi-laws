@@ -1,0 +1,26 @@
+[
+  {
+    "id": "trial-of-ministers-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يحدد رئيس مجلس الوزراء",
+    "sentence": "يحدد رئيس مجلس الوزراء جلسة لمجلس الوزراء لمناقشة تقرير اللجنة خلال خمسة عشر يوما من تاريخ رفع التقرير إليه، وتكون المناقشة في غيبة المتهم.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "trial-of-ministers-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر رئيس مجلس الوزراء",
+    "sentence": "يصدر رئيس مجلس الوزراء قرارا بكف يد المتهم عن العمل إلى أن يفصل في أمره، ويوقف صرف رواتبه منذ صدور القرار بكف اليد.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

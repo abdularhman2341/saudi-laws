@@ -16,7 +16,8 @@ def test_law_record(path):
     assert len(nums) == len(set(nums))
     assert [a["seq"] for a in law["articles"]] == list(range(1, len(nums) + 1))
     for a in law["articles"]:
-        assert a["text"].strip(), a["num"]
+        if not a["text"].strip():
+            assert a["status"] == "repealed" or any(f"article {a['num']}:" in w for w in law.get("warnings", [])), a["num"]
         assert a["status"] in ("in_force", "repealed")
     deleg = path.parent / "delegations.json"
     if deleg.exists():

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "saudi-nationality-law/8/1",
+    "num": "8",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من وزير",
+    "sentence": "( يجوز منح الجنسية العربية السعودية بقرار من وزير الداخلية لمن ولد داخل المملكة العربية السعودية من أب أجنبي وأم سعودية إذا توفرت الشروط التالية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/8/2",
+    "num": "8",
+    "found_in": "amendment:1",
+    "phrase": "بقرار من وزير",
+    "sentence": "- عُدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/88) وتاريخ 1444/6/11هـ، وذلك بإحلال عبارة \"بأمر من رئيس مجلس الوزراء بناءً على اقتراح وزير الداخلية\" محل عبارة \"بقرار من وزير الداخلية\".",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/16/1",
+    "num": "16",
+    "found_in": "amendment:0",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "وتحدد اللائحة التنفيذية الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/21/1",
+    "num": "21",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "\" يجوز – بقرار من مجلس الوزراء – سحب الجنسية العربية السعودية من المتجنس بها خلال السنوات العشر التالية لتجنسه، وذلك بناء على اقتراح من وزير الداخلية في أي من الحالتين الآتيتين:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "ويجوز بقرار من وزير الداخلية أن يرخص لأي موظف آخر في تسلم هذه الإقرارات والإعلانات والطلبات والأوراق.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "بقرار مسبب من وزير",
+    "sentence": "مع عدم الإخلال بأية عقوبة أخرى أشد يعاقب بالحبس مدة لا تتجاوز سنتين أو بغرامة لا تتجاوز ألف ريال عربي سعودي كل من أبدى أمام السلطة المختصة بقصد إثبات الجنسية العربية السعودية له أو لغيره أو بقصد نفيها عنه وعن غيره أقوالا كاذبة أو قدم إليها أوراقا غير صحيحة مع علمه بذلك وتصدر الموافقة بقرار مسبب من وزير الداخلية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية القرارات اللازمة لتنفيذ هذا النظام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-nationality-law/27/2",
+    "num": "27",
+    "found_in": "amendment:0",
+    "phrase": "يصدر وزير",
+    "sentence": "\" يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال مائة وعشرين يوما من تاريخ نشر هذا التعديل، كما يصدر القرارات اللازمة لهذا النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

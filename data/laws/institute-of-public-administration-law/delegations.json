@@ -1,0 +1,122 @@
+[
+  {
+    "id": "institute-of-public-administration-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "معهد الإدارة العامة مؤسسة عامة مستقلة ذات شخصية اعتبارية، ويرتبط إداريًّا بوزير الخدمة المدنية، ومقره الرئيس مدينة الرياض، ويجوز بقرار من مجلس الإدارة إنشاء فروع له في المملكة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يضعها مجلس الإدارة",
+    "sentence": "المعهد جهة مركزية للتدريب والتطوير والاستشارات في المجالات الإدارية للأجهزة الحكومية، ويجوز للمعهد تقديم الخدمات التدريبية والاستشارية والبحثية وأي خدمة علمية أخرى لغير الجهات الحكومية وللجهات الحكومية في بعض الحالات بمقابل مالي وفقًا لضوابط يضعها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يضعها مجلس الإدارة",
+    "sentence": "للمعهد تقديم الخدمات التدريبية والاستشارية والبحثية للدول والمنظمات العربية والإقليمية والدولية وفقًا للإجراءات النظامية، والضوابط التي يضعها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/6/1",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "المادة السادسة عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (543) وتاريخ 1439/10/19هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "وتصدر قرارات المجلس",
+    "sentence": "يجتمع مجلس إدارة المعهد مرة كل ثلاثة أشهر بدعوة من رئيسه، وللرئيس في حالة الضرورة أن يدعو المجلس للانعقاد، وله دعوته بناء على طلب ثلاثة من أعضائه أو بطلب من مدير عام المعهد، ولا يعد اجتماع المجلس صحيحًا إلا إذا حضره ثلثا أعضائه، على أن يكون من بينهم رئيس المجلس أو نائبه، وتصدر قرارات المجلس بثلثي أصوات الحاضرين.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/10/1",
+    "num": "10",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "2 - يُكلف نائب مدير عام المعهد بعمله بقرار من مجلس الإدارة بناءً على ترشيح مدير عام المعهد، ويكون التكليف لمدة (ثلاث سنوات) قابلة للتجديد لمرتين، ويكون الإعفاء بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/10/2",
+    "num": "10",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من المجلس",
+    "sentence": "2 - يُكلف نائب مدير عام المعهد بعمله بقرار من مجلس الإدارة بناءً على ترشيح مدير عام المعهد، ويكون التكليف لمدة (ثلاث سنوات) قابلة للتجديد لمرتين، ويكون الإعفاء بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/10/3",
+    "num": "10",
+    "found_in": "amendment:0",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "6 - يعاون نائب المدير مدير عام المعهد في إدارة شؤون المعهد، وتحدد اللوائح صلاحياته، وعند وجود أكثر من نائب يقوم أقدمهم مقام المدير عند غيابه أو خلو منصبه\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يصدرها من مجلس الإدارة",
+    "sentence": "2 - تطبيق اللوائح وتنفيذ القرارات التي يصدرها من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "institute-of-public-administration-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الإدارة",
+    "sentence": "تودع التبرعات والهبات والوصايا النقدية والمبالغ المحصلة نتيجة ما يقدمه المعهد من خدمات في حساب خاص بالمعهد، يصرف منه ويستثمر وفقًا للقواعد المنظمة لذلك واللوائح التي يعتمدها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

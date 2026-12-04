@@ -1,0 +1,26 @@
+[
+  {
+    "id": "real-estate-development-fund-law-1394/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يحدد رأس مال الصندوق بصفة مبدئية بمبلغ مائتين وخمسين مليون ريال، يجوز زيادته بقرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-development-fund-law-1394/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من وزير",
+    "sentence": "تصدر بقرار من وزير المالية والاقتصاد الوطني بناء على توصية لجنة إدارة الصندوق لائحة تنفيذية، تتضمن قواعد عملها وشروط وطرق تقديم القروض ومواعيد الدفع والسداد والضمانات ، وغير ذلك مما يستلزمه هذا النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

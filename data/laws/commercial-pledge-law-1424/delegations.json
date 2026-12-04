@@ -1,0 +1,38 @@
+[
+  {
+    "id": "commercial-pledge-law-1424/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "عدلت هذه المادة بموجب قرار مجلس الوزراء رقم (358) وتاريخ 25 /12 /1432 هـ ، لتصبح بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "commercial-pledge-law-1424/15/1",
+    "num": "15",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "عدلت هذه المادة بموجب قرار مجلس الوزراء رقم (358) وتاريخ 25 /12 /1432 هـ ، لتصبح بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "commercial-pledge-law-1424/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير التجارة والصناعة اللائحة التنفيذية لهذا النظام خلال تسعين يومًا من تاريخ نشره.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

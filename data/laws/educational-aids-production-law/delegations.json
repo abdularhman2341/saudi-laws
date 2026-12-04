@@ -1,0 +1,26 @@
+[
+  {
+    "id": "educational-aids-production-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "وتحدد اللائحة التنفيذية لهذا النظام المعايير المناسبة لتقدير عدد ساعات الفحص.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "educational-aids-production-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير التربية والتعليم - بعد الاتفاق مع الجهات المعنية- اللائحة التنفيذية لهذا النظام، خلال مائة وثمانين يومًا من تاريخ نشره.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

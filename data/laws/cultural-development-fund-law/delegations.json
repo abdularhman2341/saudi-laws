@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cultural-development-fund-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "يضع المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته عن بُعد، بما في ذلك تحديد إجراءات الدعوة للاجتماعات، وكيفية انعقادها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cultural-development-fund-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للصندوق رئيس تنفيذي، يعين ويعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cultural-development-fund-law/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "وهو المسؤول التنفيذي للصندوق، وتتركز مسؤولياته في حدود ما ينص عليه النظام وما يقرره المجلس من صلاحيات واختصاصات، وله على وجه الخصوص ما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cultural-development-fund-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "000) خمسمائة مليون ريال سعودي، ويجوز تعديل رأس المال بقرار من مجلس الوزراء بناءً على اقتراح من مجلس إدارة صندوق التنمية الوطني.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cultural-development-fund-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الصندوق، ومعاملاته، وبياناته، وميزانيته السنوية، وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

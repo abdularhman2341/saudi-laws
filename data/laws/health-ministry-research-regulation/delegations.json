@@ -1,0 +1,26 @@
+[
+  {
+    "id": "health-ministry-research-regulation/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1 - تشكل لجنة بقرار من الوزير تسمى لجنة اعتماد أولويات البحوث، وتتكون من:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "health-ministry-research-regulation/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القرارات التنفيذية اللازمة لهذه اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

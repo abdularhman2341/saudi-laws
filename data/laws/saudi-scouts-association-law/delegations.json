@@ -1,0 +1,26 @@
+[
+  {
+    "id": "saudi-scouts-association-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يُصدِر المجلِس",
+    "sentence": "يُصدِر المجلِس اللوائح الداخلية اللازِمة للجمعية، كما يُصدِر اللوائح والتعليمات الكشفية والإدارية والمالية، التي تُساعِد الجمعية على تدعيم الحركة وتقدُّمها في نِطاق أحكام هذا النِظام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-scouts-association-law/14/2",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يُصدِر اللوائح",
+    "sentence": "يُصدِر المجلِس اللوائح الداخلية اللازِمة للجمعية، كما يُصدِر اللوائح والتعليمات الكشفية والإدارية والمالية، التي تُساعِد الجمعية على تدعيم الحركة وتقدُّمها في نِطاق أحكام هذا النِظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ports-harbours-and-lighthouses-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يطبق هذا النظام على جميع الموانئ والمرافئ البحرية بالمملكة، وتعين بقرار من وزير الداخلية ووزير المواصلات الحدود الجغرافية لكل ميناء أو مرفأ، والمنطقة التابعة له.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ports-harbours-and-lighthouses-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يضع مجلس الوزراء",
+    "sentence": "يضع مجلس الوزراء القواعد التنظيمية اللازمة لهذا النظام وتنشر قراراته وكذلك اللوائح الصادرة تنفيذا له بجريدة أم القرى.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ports-harbours-and-lighthouses-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "وتقوم وزارة المواصلات بتحصيل الرسوم المعمول بها عن خدمات الموانئ، حتى يتم اعتماد لائحة الرسوم الجديدة بقرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

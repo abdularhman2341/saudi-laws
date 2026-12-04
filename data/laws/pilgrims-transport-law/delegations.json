@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pilgrims-transport-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "1- لا تمنح تأشيرات الحج للقادمين برًّا إلا بعد التثبت من تسديد أجور الخدمات التي تقدم للحجاج من قبل أرباب الطوائف، وذلك وفقًا للتعليمات التي يصدر بها قرار من وزير الحج بعد التنسيق مع الجهة المختصة في كل من وزارة الخارجية ووزارة الداخلية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "pilgrims-transport-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "وتحدد اللائحة التنفيذية لهذا النظام الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "pilgrims-transport-law/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "3 - تحدد اللائحة التنفيذية لهذا النظام إجراءات سير عمل هذه اللجنة، على أن تراعى الظروف الطارئة أو القاهرة لكل مخالف.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "pilgrims-transport-law/18/2",
+    "num": "18",
+    "found_in": "amendment:0",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "3 - تحدد اللائحة التنفيذية لهذا النظام إجراءات سير عمل هذه اللجنة، على أن تراعى الظروف الطارئة أو القاهرة لكل مخالف، وإذا كانت المخالفة تخل بأي حكم من أحكام نظام الطيران المدني، فعليها إحالتها إلى اللجنة المختصة بنظر مخالفات نظام الطيران المدني.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "pilgrims-transport-law/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "1- تحدد اللائحة التنفيذية لهذا النظام الجهة التي تتولى الادعاء عند مخالفة أحكام هذا النظام، كما تحدد القواعد والإجراءات اللازم اتباعها لإثبات المخالفة، وتوقيع الغرامات، وإبلاغ المخالف بها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "pilgrims-transport-law/20/2",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "2 - تحدد اللائحة التنفيذية لهذا النظام الجهات المختصة التي تقوم بتحصيل الغرامات المنصوص عليها في هذا النظام وإيداعها في مؤسسة النقد العربي السعودي .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "pilgrims-transport-law/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية خلال مائة وثمانين يومًا من تاريخ نشر النظام اللائحة التنفيذية لهذا النظام بعد دراستها من قبل لجنة مكونة من ممثلين عن: وزارة الدفاع والطيران ( هيئة الطيران المدني )، ووزارة الداخلية ( المديرية العامة للجوازات )،",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

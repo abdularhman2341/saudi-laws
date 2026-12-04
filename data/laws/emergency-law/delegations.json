@@ -1,0 +1,26 @@
+[
+  {
+    "id": "emergency-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار من رئيس المجلس",
+    "sentence": "أ- يكون للمجلس لجنة تنفيذية يصدر بتشكيلها وتحديد مهماتها قرار من رئيس المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "emergency-law/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "على الجهات العامة والخاصة، وأي جهة أخرى يحددها المجلس، تزويد الهيئة الوطنية لإدارة الطوارئ بأي معلومات أو وثائق تطلبها لأغراض التخطيط أو الاستعداد للحدث الطارئ أو تحديد المخاطر المتعلقة به أو تقييم خطط الاستجابة له وخطط التعافي منه، وتطويرها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

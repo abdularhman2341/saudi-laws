@@ -1,0 +1,38 @@
+[
+  {
+    "id": "council-of-ministers-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يصدر من رئيس مجلس الوزراء",
+    "sentence": "أ - النيابة عن الوزير في مجلس الوزراء لا تكون إلا لوزير آخر وبموجب أمر يصدر من رئيس مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "council-of-ministers-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "مداولات المجلس سرية أما قراراته فالأصل فيها العلنية عدا ما اعتبر منها سريا بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "council-of-ministers-law/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "يحدده لها وينظر المجلس",
+    "sentence": "4 - إنشاء لجان تتحرى عن سير أعمال الوزارات والأجهزة الحكومية الأخرى أو عن قضية معينة وترفع هذه اللجان نتائج تحرياتها إلى المجلس في الوقت الذي يحدده لها وينظر المجلس في نتيجة تحرياتها وله إنشاء لجان للتحقيق على ضوء ذلك والبت في النتيجة مع مراعاة ما تقضي به الأنظمة واللوائح.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

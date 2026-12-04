@@ -1,0 +1,86 @@
+[
+  {
+    "id": "state-revenues-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "8 - أي مصدر آخر يصدر به قرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-revenues-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "يخصص للجهة التي تحقق زيادة في إيراداتها ـ ضمن اعتمادات ميزانيتها ـ ما يقابل (20%) من الزيادة المتحققة في إيراداتها للسنة المالية المنتهية عن السنة السابقة، عدا إيرادات الثروات الطبيعية وبيع العقارات والجزاءات والغرامات، على أن تحدد اللائحة التنفيذية لهذا النظام المبالغ القصوى لكل جهة جبائية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-revenues-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "تمنح مكافأة تشجيعية للموظفين الذين عملوا على تحقيق هذه الزيادة على ألا يتجاوز مقدار المكافأة الممنوحة لكل موظف ثلاثة رواتب في السنة المالية، وتحدد اللائحة ضوابط منح هذه المكافأة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-revenues-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تضع الوزارة",
+    "sentence": "تضع الوزارة ـ مع الجهة ذات العلاقة ـ الإجراءات الكفيلة بتحصيل الإيرادات بما يضمن المحافظة والرقابة عليها، ولها أن تستعين في ذلك بالقطاع الخاص .",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-revenues-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "يجب على الجهة تحصيل جميع الإيرادات المستحقة في مواعيدها المحددة نظاما ووفقا للنماذج والأساليب التي تحددها اللائحة .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-revenues-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "يجب على الجهة خلال السنة المالية قيد الإيرادات عند استحقاقها، وتسجيلها حال تحصيلها وفقا لما تحدده اللائحة .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-revenues-law/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام خلال مدة لا تتجاوز تسعين يوما من تاريخ نشره في الجريدة الرسمية .",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

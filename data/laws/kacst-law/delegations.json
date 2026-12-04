@@ -1,0 +1,98 @@
+[
+  {
+    "id": "kacst-law/4/1",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عٌدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (385) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلِس الوزراء",
+    "sentence": "يكون للمدينة رئيس يعين بأمر ملكي ، كما يكون له نائب أو أكثر يعين بقرار من مجلِس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تقرره الهيئة",
+    "sentence": "رئيس المدينة هو المسئول التنفيذي عن إدارة المدينة في حدود ما يقضي به هذا النظام وما تقرره الهيئة العليا،ويتولى رئيس المدينة الاختصاصات الأخرى الموكولة إليه في هذا النظام أو في قرارات الهيئة العليا.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "3 - الهبات والإعانات والمنح والوصايا التي تقبلها المدينة وفقًا للقواعد التي تضعها الهيئة العليا.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تقرر الهيئة",
+    "sentence": "4 - الموارد الأخرى التي تقرر الهيئة العليا للمدينة إضافتها إلى أموال المدينة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تقرره اللوائح",
+    "sentence": "يكون للمدينة مراقب مالي يعين من قبل الهيئة العليا للقيام بالرقابة السابقة على الصرف وذلك وفقًا لما تقرره اللوائح المالية للمدينة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "وتحدد الهيئة",
+    "sentence": "مع عدم الإخلال بحق ديوان المراقبة العامة في الرقابة على حسابات المدينة تعين الهيئة العليا مراقبًا أو أكثر للحسابات من الأشخاص الطبيعيين الذين تتوفر فيهم شروط مراجعي حسابات الشركات المساهمة ، وتحدد الهيئة العليا مكافأته، ويكون له حقوق مراقب الحسابات في الشركات المساهمة وعليه واجباته، وفي حالة تعدد المراقبين يكونون مسئولين بالتضامن.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "kacst-law/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تُصدر الهيئة",
+    "sentence": "أ - تستمر الصلاحيات المخولة لرئيس المركز طبقًا لنظام المركز الصادر بالمرسوم الملكي رقم م/60 وتاريخ 18/ 12/ 1397هـ لرئيس المدينة حتى تُصدر الهيئة العليا لائحة التنظيم الإداري للمدينة واللوائح المالية والإدارية الأخرى.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "saudi-military-decorations-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجوز تعديل هذه المادة بقرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/2/2",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل الفقرة ( أ ) من البند ( أولا ) من هذه المادة بموجب قرار مجلس الوزراء رقم ( 120 ) وتاريخ 18 / 4 / 1422 هـ ، لتصبح بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/2/3",
+    "num": "2",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل الفقرة (2/أ ) من البند ( ثانيا ) من هذه المادة بموجب قرار مجلس الوزراء رقم ( 240 ) وتاريخ 9 / 7 / 1431 هـ ، لتصبح بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/2/4",
+    "num": "2",
+    "found_in": "amendment:3",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل الفقرة (أ ) من البند ( الثاني عشر ) من هذه المادة بموجب قرار مجلس الوزراء رقم ( 135 ) وتاريخ 16 / 9 / 1411 هـ ، لتصبح على النحو التالي :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/2/5",
+    "num": "2",
+    "found_in": "amendment:4",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم إضافة بند إلي هذه المادة يكون ترتيبه الثالث عشر بموجب قرار مجلس الوزراء رقم ( 140 ) وتاريخ 9 / 5 / 1422 هـ ، وذلك بالنص الآتي :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/2/6",
+    "num": "2",
+    "found_in": "amendment:5",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم إضافة بند إلى هذه المادة ، يكون ترتيبه ( الرابع عشر) وذلك بموجب قرار مجلس الوزراء رقم ( 54 ) وتاريخ 1 / 3 / 1431 هـ ، وذلك بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "تعتمد الرسومات المرفقة بهذا النظام للأنواط العسكرية، وشاراتها، ويجوز تعديلها بقرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تمنح الأنواط العسكرية بقرار من الوزير المختص لمن تتوفر فيه شروط الاستحقاق بموجب مواد هذا النظام ولائحته التنظيمية، وما يصدر بشأن ذلك من تعليمات.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة التنظيمية لهذا النظام القواعد، والإجراءات المتعلقة بكيفية الترشيح لها ومنحها، وكيفية ارتدائها، والتجريد، أو الحرمان المؤقت منها، وجميع ما يتعلق بها وتصدر بقرار من مجلس الوزراء .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-military-decorations-law/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتصدر بقرار من مجلس الوزراء",
+    "sentence": "تحدد اللائحة التنظيمية لهذا النظام القواعد، والإجراءات المتعلقة بكيفية الترشيح لها ومنحها، وكيفية ارتدائها، والتجريد، أو الحرمان المؤقت منها، وجميع ما يتعلق بها وتصدر بقرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "municipal-real-estate-disposal-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر عن رئيس مجلس الوزراء",
+    "sentence": "يتم التصرف وفق لائحة تصدر عن رئيس مجلس الوزراء ، بناء على توصية وزير الداخلية ووزير المالية والاقتصاد الوطني .",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-real-estate-disposal-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "يتم التصرف بناء على قرار من المجلس البلدي، أما البلديات التي لا يوجد لها مجالس بلدية فيتم التصرف بالأموال الخاصة التابعة لها بناء على قرار من وزير الداخلية .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-real-estate-disposal-law/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يتم التصرف بناء على قرار من المجلس البلدي، أما البلديات التي لا يوجد لها مجالس بلدية فيتم التصرف بالأموال الخاصة التابعة لها بناء على قرار من وزير الداخلية .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

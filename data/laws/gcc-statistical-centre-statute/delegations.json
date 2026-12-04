@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gcc-statistical-centre-statute/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار من رئيس مجلس الإدارة",
+    "sentence": "7 - اعتماد الهيكل التنظيمي للمركز ولائحة الموارد البشرية فيه واللوائح التنظيمية الأخرى للمركز بناء على اقتراح المدير العام ويصدر بها قرار من رئيس مجلس الإدارة .",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-statistical-centre-statute/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يكون للمركز مدير عام لمدة أربع سنوات قابلة للتجديد مرة واحدة، ويعين بقرار من مجلس الإدارة ويكون مسؤولاً أمامه، ويتولى تسيير أعمال المركز، وتمثيله في علاقاته مع الغير، وأمام القضاء، ويختص بما يلي :",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-statistical-centre-statute/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الإدارة",
+    "sentence": "يجوز للمركز تحصيل رسوم مقابل الخدمات والأنشطة المقدمة وفق اختصاصاته لغير المراكز الإحصائية بدول المجلس ، ويصدر بتحديد الرسوم قرار من مجلس الإدارة بناء على اقتراح المدير العام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-statistical-centre-statute/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "فيما عدا اللوائح والقرارات التي يختص بإصدارها المجلس الوزاري طبقاً لهذا النظام الأساسي، يصدر مجلس الإدارة اللوائح والقرارات اللازمة لتنفيذ أحكام هذا النظام الأساسي.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

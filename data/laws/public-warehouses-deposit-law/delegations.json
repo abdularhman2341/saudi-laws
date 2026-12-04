@@ -1,0 +1,26 @@
+[
+  {
+    "id": "public-warehouses-deposit-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "ويصدر الترخيص بمزاولة النشاط وزير التجارة أو من يفوضه من مديري فروع وزارة التجارة وفقا للضوابط التي تحددها اللائحة التنفيذية .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-warehouses-deposit-law/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير التجارة والصناعة اللائحة التنفيذية لهذا النظام خلال تسعين يوما من تاريخ نفاذه، كما يصدر القرارات اللازمة لتنفيذ أحكامه.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

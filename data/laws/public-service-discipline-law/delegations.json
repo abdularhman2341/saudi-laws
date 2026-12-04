@@ -1,0 +1,74 @@
+[
+  {
+    "id": "public-service-discipline-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة كيفية التحقيق، وإجراءاته.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-service-discipline-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تشكل لجنة -أو أكثر بحسب الحال- بقرار من الوزير في كل جهة حكومية، تتولى النظر في المخالفات التي يرتكبها الموظفون والتحقيق فيها، وتحدد اللائحة عدد أعضاء كل من اللجان المنصوص عليها في النظام وتشكيلها، وآلية عملها، وإجراءاتها، وطريقة اتخاذ توصياتها، على أن يراعى أن تكون كل لجنة برئاسة متخصص في الأنظمة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-service-discipline-law/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "تشكل لجنة -أو أكثر بحسب الحال- بقرار من الوزير في كل جهة حكومية، تتولى النظر في المخالفات التي يرتكبها الموظفون والتحقيق فيها، وتحدد اللائحة عدد أعضاء كل من اللجان المنصوص عليها في النظام وتشكيلها، وآلية عملها، وإجراءاتها، وطريقة اتخاذ توصياتها، على أن يراعى أن تكون كل لجنة برئاسة متخصص في الأنظمة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-service-discipline-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "للنظر في التوصية بجزاء الفصل ومناسبته، وتعتمد توصياتها بقرار من الوزير، وإذا لم تر اللجنة الأخذ بجزاء الفصل؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-service-discipline-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "بصورة من القرار الصادر عنها بإيقاع الجزاء ضده، وتحدد اللائحة إجراءات ذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-service-discipline-law/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "وتصدر بقرار من وزير",
+    "sentence": "تعد وزارة الموارد البشرية والتنمية الاجتماعية -بالتنسيق مع الهيئة وديوان المظالم- اللائحة، وتصدر بقرار من وزير الموارد البشرية والتنمية الاجتماعية خلال (تسعين) يومًا من تاريخ نشر النظام، ويعمل بها عند نفاذ النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

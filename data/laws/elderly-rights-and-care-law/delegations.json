@@ -1,0 +1,122 @@
+[
+  {
+    "id": "elderly-rights-and-care-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "لا يجوز لدور الرعاية الاجتماعية لكبير السن إيواء كبير السن فيها إلا بعد موافقته، أو بعد صدور حكم قضائي بذلك، أو في الحالات التي تشكل خطورة على حياة كبير السن أو سلامته وفق ضوابط تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "لأغراض تطبيق أحكام النظام، يعد كبير السن محتاجًا إذا كان غير قادر على أن يؤمّن لنفسه ضروريات الحياة كليًّا أو جزئيًّا نتيجة لقصور في قدراته المالية أو البدنية أو النفسية أو العقلية، وتحدد اللائحة الأحكام والضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "فيصرف له من الوزارة ما يساعده على ذلك، وذلك وفقًا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وذلك وفق ما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وذلك وفقًا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وذلك وفقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام الخاصة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكوّن بقرار من الوزير لجنة أو أكثر، لا يقل عدد أعضائها عن (ثلاثة) يكون أحدهم مستشارًا نظاميًّا، تتولى النظر في مخالفة أحكام المواد (الرابعة) و(الحادية عشرة) و(الثالثة عشرة) من النظام، وتوقيع العقوبة المنصوص عليها، وترفع قرارها إلى الوزير أو من يفوضه لاعتماده، ويجوز لمن صدر ضده قرار بالعقوبة التظلم منه أمام المحكمة الإدارية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/20/2",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يتولى من يصدر بتسميته قرار من الوزير ضبط المخالفات المنصوص عليها في الفقرة (1) من هذه المادة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "elderly-rights-and-care-law/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ العمل بالنظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

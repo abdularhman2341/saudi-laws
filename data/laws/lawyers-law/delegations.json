@@ -7,8 +7,11 @@
     "sentence": "تعد وزارة العدل جدولا عاما لقيد أسماء المحامين الممارسين، وآخر لغير الممارسين حسب وقت تاريخ التسجيل، ويجب أن يشتمل الجدولان على البيانات التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "وعلى وزارة العدل نقل اسم المحامي الذي يتوقف عن مزاولة المهنة مدة تزيد على سنة من جدول المحامين الممارسين إلى جدول المحامين غير الممارسين، وفق ضوابط تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +61,11 @@
     "sentence": "يقدم طلب القيد في الجدول وفق أنموذج تحدده اللائحة التنفيذية لهذا النظام، إلى لجنة قيد وقبول المحامين، وتؤلف من :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +76,11 @@
     "sentence": "يصدر الترخيص بمزاولة مهنة المحاماة بعد القيد في الجدول بقرار من وزير العدل ، وفقا لأنموذج تحدده اللائحة التنفيذية لهذا النظام، وتكون مدته خمس سنوات قابلة للتجديد وفقا للشروط المحددة في هذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +91,11 @@
     "sentence": "يصدر الترخيص بمزاولة مهنة المحاماة بعد القيد في الجدول بقرار من وزير العدل ، وفقا لأنموذج تحدده اللائحة التنفيذية لهذا النظام، وتكون مدته خمس سنوات قابلة للتجديد وفقا للشروط المحددة في هذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +106,11 @@
     "sentence": "على المحامي الذي يتوقف عن مزاولة المهنة مدة تزيد على سنة، أن يبلغ وزارة العدل بذلك، وفقا لأنموذج تحدده اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +169,11 @@
     "sentence": "أ- أن تتوافر في غير السعودي شروط القيد في جدول المحامين عدا شرط الجنسية، أو أن يكون مرخصاً له بمزاولة مهنة المحاماة وفق أحكام أي نظام أجنبي آخر ينظم مزاولة مهنة المحاماة وفق المعايير والضوابط التي تبينها اللائحة التنفيذية لهذا النظام في هذا الشأن.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +184,11 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام البيانات الواجب توافرها في هذا السجل\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +199,11 @@
     "sentence": "يصدر وزير العدل اللائحة التنفيذية لهذا النظام، وتنشر في الجريدة الرسمية، كما يصدر القرارات اللازمة لتنفيذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -187,8 +214,11 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام المعايير الواجب توافرها في تلك الدول أو الأقاليم بحسب الحال.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -199,8 +229,11 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام الأحكام اللازمة لما ورد في هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +244,11 @@
     "sentence": "استثناءً من الشرط الوارد في الفقرة (4) من المادة (الخامسة والأربعين) من هذا النظام، لمكتب المحاماة الأجنبي التقدم بطلب ترخيص مؤقت لتقديم خدمات الاستشارات النظامية لمشروع معين في المملكة، على أن يستوفي الطلب المتطلبات التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -223,8 +259,11 @@
     "sentence": "إلى اللجنة المنصوص عليها في المادة (الخامسة) من هذا النظام، وفق النماذج المعدة لذلك، مرافقًا لها جميع المستندات والوثائق التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -247,8 +286,11 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام البيانات الواجب توافرها في هذا السجل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -259,8 +301,11 @@
     "sentence": "تأسيس شركة مهنية مع محامٍ سعودي (أو أكثر) من المقيدين في جدول المحامين الممارسين، وفق نظام الشركات المهنية ووفق الشروط التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -271,8 +316,11 @@
     "sentence": "فتح فرع له (أو أكثر) في المملكة وفق الأحكام التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -283,8 +331,11 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام الأحكام اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -295,8 +346,11 @@
     "sentence": "- تعديل عجز المادة ليكون بالنص الآتي: \"وتحدد اللائحة التنفيذية لهذا النظام الأحكام والضوابط اللازمة لما ورد في هذه المادة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +361,11 @@
     "sentence": "أ- ألا تقل نسبة عدد العاملين السعوديين في المكتب المزاولين للأعمال ذات الطبيعة النظامية عن النسب التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -319,8 +376,11 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام الأحكام اللازمة لما ورد في هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -331,8 +391,11 @@
     "sentence": "ج- تدريب المحامين السعوديين وفق ما تحدده اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -343,8 +406,11 @@
     "sentence": "ويجوز للمكتب الاستعانة بمكتب محاماة خارج المملكة وفق حاجة العمل ولغرض دعمه في تقديم الاستشارات النظامية في المملكة، شريطة ألا تتجاوز الاستشارات النظامية التي تُحال إلى مكتب خارج المملكة عن النسبة التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -355,8 +421,11 @@
     "sentence": "تبين اللائحة التنفيذية لهذا النظام ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

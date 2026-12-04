@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ministers-and-excellent-rank-officials-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يُحدِّد رئيس مجلس الوزراء",
+    "sentence": "يُمنح الوزراء ومن في مرتبتِهم ونواب الوزراء وموظفو المرتبة الممتازة إجازة سنوية يُحدِّد رئيس مجلس الوزراء مُدتها ووقت التمتع بِها.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ministers-and-excellent-rank-officials-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدُر اللائحة التنفيذية",
+    "sentence": "تصدُر اللائحة التنفيذية لهذا النظام بقرار من رئيس مجلس الوزراء .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ministers-and-excellent-rank-officials-law/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس مجلس الوزراء",
+    "sentence": "تصدُر اللائحة التنفيذية لهذا النظام بقرار من رئيس مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

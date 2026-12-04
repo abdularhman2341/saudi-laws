@@ -1,0 +1,74 @@
+[
+  {
+    "id": "public-investment-fund-law-1391/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجوز بقرار من مجلس الوزراء زيادة هذا المبلغ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-investment-fund-law-1391/3/2",
+    "num": "3",
+    "found_in": "amendment:0",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تمت زيادة رأس المال أكثر من مرة كان آخرها ما صدر بقرار مجلس الوزراء رقم (409) وتاريخ 3 / 5 / 1398 هـ ، لتصبح المادة بالنص التالى :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-investment-fund-law-1391/3/3",
+    "num": "3",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجوز بقرار من مجلس الوزراء زيادة هذا المبلغ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-investment-fund-law-1391/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "يرشح مجلس الإدارة أمينًا عامًّا للمجلس يصدر بتعيينه قرار من مجلس الوزراء وتقوم وزارة المالية والاقتصاد الوطني ضمن ميزانيتها بتوفير الخدمات اللازمة لمكتب الأمين العام والموظفين اللازمين سواء من الخبراء أو الباحثين أو المحللين الاقتصاديين أو الكتبة وغيرهم، ويجوز بقرار من مجلس إدارة الصندوق التعاقد بالشروط وبالكيفية التي يراها مناسبة مع أشخاص أو هيئات لتقديم خدمات استشارية أو دراسات لازمة للصندوق.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-investment-fund-law-1391/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرر مجلس الإدارة",
+    "sentence": "لا ينظر الصندوق في طلبات التمويل للمشاريع إلا إذا أرفقت بها دراسات وافية تشمل الجدوى الاقتصادية للمشروع، وبيانًا بالتكاليف مُوضحًا التكاليف المتعلقة بالعملة المحلية والتكاليف المتعلقة بالعملة الأجنبية ومدة التنفيذ، والكيفية المقترحة للتمويل، إلى غير ذلك من البيانات والمعلومات التي يقرر مجلس الإدارة وجوب إرفاقها بالطلب .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-investment-fund-law-1391/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرر مجلس الإدارة",
+    "sentence": "ويجب على الوزارة أو المصلحة الحكومية أو المؤسسة العامة التي موّل الصندوق مشروعًا تابعًا لها أن تقدم للصندوق تقريرًا ماليًّا سنويًّا بالمبالغ المخصصة من الصندوق للمشروع وكيفية صرفها، وآثارها في تقدم المشروع، إلى غير ذلك من البيانات التي يقرر مجلس الإدارة وجوب تضمن الحساب السنوي لها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

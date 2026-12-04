@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الإدارة",
+    "sentence": "، ويجوز أن يكون لها فروع فى دول المجلس وفق الضوابط التى يعتمدها مجلس الإدارة .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "ب - تنتخب الجمعية العمومية أعضاء مجلس الإدارة المشار إليهم في الفقرات 2، 3، 4، 5، 6 من بين أعضائها، وتحدد اللائحة الداخلية آلية وضوابط الانتخاب بما يحقق عدالة تمثيل الدول الأعضاء بمجلس الإدارة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "وتوضح اللائحة",
+    "sentence": "يقوم المجلس بتعيين المرشح الحاصل على أكبر عدد من أصوات الناخبين بعد آخر عضو منتخب لإكمال مدة العضو الأصيل وتوضح اللائحة الداخلية للهيئة أسلوب الإحلال.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "12- تعيين مدير الجهاز التنفيذي للهيئة على أن يكون من مواطني دول مجلس التعاون وممن لهم خبرة عملية في ممارسة المهنة، ويحدد مجلس الإدارة صلاحياته واختصاصاته ومكافآته مع مراعاة ما ورد في المادة 30.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الإدارة",
+    "sentence": "يعينهم مدير الجهاز التنفيذي وفقًا للضوابط التي يعتمدها مجلس الإدارة في هذا الشأن.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "7 - الإشراف على ما تصدره الهيئة من دراسات وأبحاث ومجلات ونشرات ومتابعة إعدادها وطبعها وتوزيعها وذلك ما لم يقرر مجلس الإدارة إسناد الإشراف عليها إلى جهة يتم إنشاؤها لهذا الغرض.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/30/2",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "يقرر مجلس الإدارة",
+    "sentence": "7 - الإشراف على ما تصدره الهيئة من دراسات وأبحاث ومجلات ونشرات ومتابعة إعدادها وطبعها وتوزيعها وذلك ما لم يقرر مجلس الإدارة إسناد الإشراف عليها إلى جهة يتم إنشاؤها لهذا الغرض.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-accounting-and-auditing-organization-statute/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "يقررها مجلس الإدارة",
+    "sentence": "1 - الاشتراكات السنوية التي يقررها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "commercial-books-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "يجوز أن تدون البيانات الخاصة بالدفاتر التجارية عن طريق الحاسب الآلي، وذلك بالنسبة للمؤسسات والشركات التي تستخدم الحاسب الآلي في حساباتها، وتحدد اللائحة التنفيذية الإجراءات والقواعد التي تكفل صحة وسلامة البيانات التي يثبتها الحاسب الآلي.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "commercial-books-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يتولى ضبط ما يقع من مخالفات لأحكام هذا النظام والقرارات الصادرة تنفيذا له موظفون يصدر بتعيينهم قرار من وزير التجارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

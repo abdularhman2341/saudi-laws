@@ -1,0 +1,98 @@
+[
+  {
+    "id": "national-infrastructure-fund-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدده المجلس",
+    "sentence": "مشاريع البنية التحتية: المشاريع والأعمال التي تهدف إلى إنشاء أو تطوير المرافق العامة بجميع قطاعاتها الاقتصادية والاجتماعية، وتشمل قطاع النقل البري والسككي والجوي والبحري، والمياه، والطاقة، والصناعة، والبلديات، والاتصالات وتقنية المعلومات، والصحة، والتعليم، وما يحدده المجلس من قطاعات أخرى ذات صلة بتلك المشاريع والأعمال.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "وللصندوق -بقرار من المجلس- إنشاء فروع ومكاتب له داخل المملكة بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "ويعتمدها المجلس",
+    "sentence": "تقديم التمويل بجميع صوره لمنشآت ومشاريع البنية التحتية، بما في ذلك القروض المباشرة وغير المباشرة والقروض الممتازة والثانوية لتلك المنشآت والمشاريع، بالإضافة إلى أي منتج مكمل للتمويل أو منتجات تمويلية يبتكرها الصندوق ويعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "تقديم الضمانات بجميع أشكالها لمنشآت البنية التحتية وفق الضوابط التي يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للصندوق رئيس تنفيذي، يعين ويعفى من منصبه بقرار من المجلس، ولا يكون القرار نافذاً إلا بعد موافقة مجلس إدارة صندوق التنمية الوطني، ويحدد القرار أجره ومزاياه المالية الأخرى، ويُعد المسؤول التنفيذي عن إدارة شؤون الصندوق.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "وتتركز مسؤولياته في الإشراف على أعمال الصندوق وإدارته، وما يقرره المجلس له من صلاحيات ومهمات، وله بوجه الخصوص ما يلي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "على الصندوق أخذ الضمانات اللازمة لما يقدمه من تمويل مباشر أو غير مباشر وفق الضوابط التي يضعها المجلس، ولا يجوز أن تتجاوز التزاماته المباشرة أو غير المباشرة قيمة أصوله.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-infrastructure-fund-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الصندوق، ومعاملاته، وبياناته، وميزانيته السنوية، وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

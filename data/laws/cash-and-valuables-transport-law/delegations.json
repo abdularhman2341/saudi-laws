@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cash-and-valuables-transport-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "1- تقدم طلبات الحصول على تراخيص مزاولة هذا النشاط ، أو تجديده إلى مديرية الأمن العام، وتحدد اللائحة التنفيذية لهذا النظام الشروط",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "2 - يدفع طالب الترخيص – عند إصدار الترخيص أو تجديده – رسما قدره ألف ريال عن كل سنة، وتحدد اللائحة التنفيذية شروط ذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية – أو من يفوضه – قرارا بالموافقة على مزاولة الجهة طالبة الترخيص للنشاط، وبناء عليه يصدر مدير الأمن العام تراخيص مزاولة النشاط لمدة ثلاث سنوات قابلة للتجديد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "مع عدم الإخلال بصلاحيات الجهات الأخرى المقررة نظاما، تخضع الجهات المرخص لها فيما يتعلق بهذا النشاط للإشراف المباشر من دوائر الأمن العام المختصة في المناطق وفق ما تحدده اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يحدده وزير",
+    "sentence": "يزود طاقم سيارة النقل المستخدمة في هذا النشاط بالأسلحة اللازمة وفقا لما يحدده وزير الداخلية، استنادا إلى الصلاحيات المخولة له بموجب نظام الأسلحة والذخائر.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "1 - تصدر مديرية الأمن العام ترخيصا مستقلا لكل سيارة، على أن تكون جميع السيارات المخصصة لهذا النشاط سواء المستوردة منها، أو المصنعة محليا، مصفحة ومطابقة للمواصفات التي تحددها اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "تحدد اللائحة التنفيذية لهذا النظام أشكال التراخيص والبطاقات والملابس والشعارات والألوان المستخدمة لهذا النشاط .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cash-and-valuables-transport-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال تسعين يوما من تاريخ نشره بالجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

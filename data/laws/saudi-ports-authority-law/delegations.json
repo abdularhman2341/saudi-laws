@@ -1,0 +1,38 @@
+[
+  {
+    "id": "saudi-ports-authority-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر رئيس مجلس الوزراء",
+    "sentence": "يصدر رئيس مجلس الوزراء بناء على اقتراح مجلس إدارة المؤسسة؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-ports-authority-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "يعين مجلس الإدارة مراجع حسابات أو أكثر من المحاسبين القانونيين، يكون له حقوق مراجع الحسابات في الشركات المساهمة وعليه واجباته، وفي حالة تعدد المراجعين يكونون مسئولين بالتضامن، ويحدد مجلس الإدارة مكافأته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-ports-authority-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس مجلس الوزراء",
+    "sentence": "يعهد إلى لجنة تُعَيَّن بقرار من رئيس مجلس الوزراء ، تضم ممثلين عن: وزارة المالية والاقتصاد الوطني ، وديوان المراقبة العامة ، بتقييم أموال المؤسسة في مدة لا تتجاوز ثلاثة أشهر من تاريخ إنشائها، ولها في سبيل تأدية مهمتها أن تستعين بمكتب مراجع حسابات أو أكثر.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

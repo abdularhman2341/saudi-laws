@@ -1,0 +1,26 @@
+[
+  {
+    "id": "general-population-census-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يجرى تعداد عام للسكان في جميع أنحاء المملكة العربية السعودية، يحدد موعد إجرائه بقرار من مجلس الوزراء في موعد لا يتجاوز أربع سنوات من تاريخ صدور هذا النظام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-population-census-law/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (176) وتاريخ 25 / 8 / 1419 هـ .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

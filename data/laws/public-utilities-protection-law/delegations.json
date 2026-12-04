@@ -1,0 +1,98 @@
+[
+  {
+    "id": "public-utilities-protection-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "يطبق هذا النظام على المرافق العامة التالية: المياه والمجاري وتصريف السيول والكهرباء والهاتف والطرق العامة والسكك الحديدية والمرافق الأخرى التي يصدر بتحديدها قرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/1/2",
+    "num": "1",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (46) وتاريخ 30 / 2 / 1420 هـ ، بحيث يضاف اليها النص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "وللجهة المختصة أن تلزم مرتكب المخالفة بإصلاح ما ينتج عن مخالفته أو أن تقوم بالإصلاح على نفقة المخالف، ويرجع عليه في هذه الحالة بكافة المصاريف والنفقات اللازمة لإزالة التعدي وإصلاح الأضرار التي ترتبت عليها، وتحدد مصاريف الإزالة والإصلاح بقرار من الوزير المختص فإن لم يقم بدفعها استوفيت من مستحقاته لدى أية جهة حكومية وإلا تم تحصيلها وفقا لقواعد جباية أموال الدولة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويعتمدها وزير",
+    "sentence": "يتم ضبط مخالفات هذا النظام وإثباتها والتحقيق فيها وفق الإجراءات التي تضعها لجنة تشكل من وزارة الداخلية ، ووزارة الشؤون البلدية والقروية ، ووزارة الزراعة والمياه ، ووزارة المواصلات ، ووزارة الصناعة والكهرباء ووزارة البرق والبريد والهاتف ، ويعتمدها وزير الداخلية .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/12/2",
+    "num": "12",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- إحلال عبارة \"الهيئة العامة للطرق\" محل عبارة \"وزارة النقل والخدمات اللوجستية\" وذلك بموجب قرار مجلس الوزراء رقم (586) وتاريخ 1444/8/22هـ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "ب- يتم تقدير التعويضات وتوقيع الغرامات وتحديد مقدار الغرامة عن كل مخالفة ضمن حدها الأعلى المنصوص عليه في هذا النظام وفق قواعد يصدرها الوزير المختص.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/13/2",
+    "num": "13",
+    "found_in": "amendment:0",
+    "phrase": "يصدرها الوزير",
+    "sentence": "\" ب - تقدر التعويضات ويحدد مقدار الغرامة عن كل مخالفة ضمن حدها المنصوص عليه في هذا النظام وفق قواعد يصدرها الوزير المختص ويصدر قرار التعويض أو التعويض أو الغرامة الوزير المختص أو من يفوضه ويجوز التظلم منه أمام ديوان المظالم خلال (ستين ) يوما من تاريخ إبلاغ المخالف به.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-utilities-protection-law/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "والمادة (الخامسة عشرة) من نظام مصالح المياه والمجاري الصادر بالمرسوم الملكي رقم (م/22) وتاريخ 23 / 6 / 1391 هـ، ولائحة الجزاءات الصادرة تنفيذا لها بقرار مجلس الوزراء رقم (811) وتاريخ 28 / 7 / 1392 هـ، وكل ما يتعارض مع أحكام هذا النظام.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

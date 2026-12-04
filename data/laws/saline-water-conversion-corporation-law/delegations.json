@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saline-water-conversion-corporation-law/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يُقرِّرُها مجلِس الإدارة",
+    "sentence": "تُنشأ مؤسسة تُسمَّى: ( المؤسسة العامة لتحلية المياه المالِحة )، تتمتع بالشخصية الاعتِبارية، وتتبع إدارياً وزير الزِراعة والمياه ، ويكون مقرُها الرئيس في مدينة الرياض، ولها أن تُنشئ فروعاً أو مكاتِب لها في المناطِق أو المُدن التي يُقرِّرُها مجلِس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saline-water-conversion-corporation-law/1/2",
+    "num": "1",
+    "found_in": "amendment:0",
+    "phrase": "يقررها مجلس الإدارة",
+    "sentence": "المؤسسة العامة لتحلية المياه المالحة ، مؤسسة عامة مستقلة تتمتع بالشخصية الاعتبارية ، ولها جميع الحقوق اللازمة لممارسة نشاطها ، وتتبع إداريا وزير المياه والكهرباء ، ومقرها الرئيس في مدينة الرياض ، ولها أن تنشئ فروعا أو مكاتب في المناطق أو المدن التي يقررها مجلس الإدارة .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saline-water-conversion-corporation-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تُحدَّد مُكافآت أعضاء مجلِس الإدارة",
+    "sentence": "تُحدَّد مُكافآت أعضاء مجلِس الإدارة بقرار من مجلِس الوزراء .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saline-water-conversion-corporation-law/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلِس الوزراء",
+    "sentence": "تُحدَّد مُكافآت أعضاء مجلِس الإدارة بقرار من مجلِس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saline-water-conversion-corporation-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يُقرِّر مجلِس الإدارة",
+    "sentence": "د ) الموارد الأُخرى التي يُقرِّر مجلِس الإدارة إضافتها إلى أموال المؤسسة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saline-water-conversion-corporation-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار مِن مجلِس الإدارة",
+    "sentence": "توضع أموال المؤسسة في حِساب مُستقِل، ويُحدَّد الغرض مِنها بقرار مِن مجلِس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saline-water-conversion-corporation-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويُحدِّد المجلِس",
+    "sentence": "مع عدم الإخلال بحق ديوان المُراقبة العامة في الرِّقابة على حسابات المؤسسة، يُعيِّن مجلِس الإدارة مُراقِباً أو أكثر من الأشخاص الطبيعيين مِّمن تتوافر فيهم الشروط النِظامية اللازِمة للتعيين كمُراجعي حِسابات للشركات المُساهِمة ، ويُحدِّد المجلِس مُكافأة المُراقِب، ويكون لهُ حقوق مُراقِب الحِسابات في الشركات المُساهِمة وعليه واجباته، وفي حالة تعدُّد المُراقِبين يكونون مسئولين بالتضامُن.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

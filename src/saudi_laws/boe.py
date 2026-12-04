@@ -90,7 +90,7 @@ def parse(page: str) -> dict:
     return {"meta": meta, "articles": articles}
 
 
-REPEALED = re.compile(r"أُ?لغيت هذه المادة|ألغيت هذه المادة")
+REPEALED = re.compile(r"[أا]ُ?لغيت هذه المادة|إلغاء (?:هذا )?الباب|[أا]ُ?لغي (?:هذا )?الباب")
 
 
 def law_from_parsed(parsed: dict, slug: str, boe_id: str, raw_sha256: str | None = None,

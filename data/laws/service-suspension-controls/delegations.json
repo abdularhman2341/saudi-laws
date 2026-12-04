@@ -1,0 +1,26 @@
+[
+  {
+    "id": "service-suspension-controls/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "يكون إيقاف الخدمات بناءً على سند نظامي، أو قرار من مجلس الوزراء، أو أمر سامٍ، أو أمر قضائي، أو أمر من النيابة العامة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "service-suspension-controls/6/1",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (307) وتاريخ 1445/4/16هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

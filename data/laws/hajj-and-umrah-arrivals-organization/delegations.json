@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hajj-and-umrah-arrivals-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يُحدِّدُه وزير",
+    "sentence": "ب - يحظُر على جميع وسائل النقل في الداخل القيام بنقل القادمين لأداء العُمرة أو الحج أو زيارة المسجد النبوي بين مُدن المملكة عدا نقلِهم بين مكة المُكرمة وجدة والمدينة المُنورة، ويكون ذلك أثناء صلاحية تأشيراتِهم وِفقاً لما يُحدِّدُه وزير الداخلية .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "hajj-and-umrah-arrivals-organization/4/1",
+    "num": "4",
+    "found_in": "amendment:2",
+    "phrase": "يصدر وزير",
+    "sentence": "\"يصدر وزير الداخلية لائحة تتضمن تحديد مدد منع الدخول للمملكة وفتراته لكل من تثبت مخالفته لأحكام نظام الإقامة، والقرارات والتعليمات الملحقة به، وكذلك مخالفي أحكام هذا التنظيم\".",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "hajj-and-umrah-arrivals-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يُصدِرُها وزير",
+    "sentence": "يُعاقب من يُخالِف القواعد التي يُصدِرُها وزير الداخلية بالاتِفاق مع الجهات المعنية وِفقاً للمادة الأولى أعلاه بالسجن مُدة لا تزيد عن سنة وبغرامة لا تتجاوز خمسين ألف ريال أو بإحدى العقوبتين.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "hajj-and-umrah-arrivals-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يصدُر بتوقيع العقوبات قرار من وزير الداخلية ، ويجوز التظلُم من قرار العقوبة أمام ديوان المظالِم خِلال شهر من تاريخ إبلاغه للمحكوم عليه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "hajj-and-umrah-arrivals-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يُصدِر وزير",
+    "sentence": "يُصدِر وزير الداخلية القرارات التنفيذية اللازِمة لهذه القواعد بما في ذلك إجراءات ضبط المُخالفات وإثباتِها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

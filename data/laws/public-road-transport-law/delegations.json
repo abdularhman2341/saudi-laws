@@ -1,0 +1,98 @@
+[
+  {
+    "id": "public-road-transport-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يتم منح التزام النقل العام الجماعي للركاب بمرسوم ملكي ، ويحدد المرسوم مدة الالتزام على أن لا تزيد على خمسة عشر عاما، ويجوز تجديدها أو تمديدها لمدة مماثلة بقرار من مجلس الوزراء بناء على اقتراح وزير المواصلات ، وذلك مع مراعاة النظم النافذة عند التجديد أو التمديد.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "ويحدد وزير",
+    "sentence": "ويحدد وزير المواصلات إجراءات وشروط الترخيص ومدته على ألا تزيد على سنة، ويجوز تجديدها لمدة أو لمدد أخرى.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يشكل وزير",
+    "sentence": "يشكل وزير المواصلات لجنة بكل مدينة من: مدير إدارة النقل بها رئيسا، وعضوية مندوبين عن البلدية والمرور ووزارتي التجارة والصناعة ، والشركة الملتزمة، ويحدد وزير المواصلات بقرار منه كيفية انعقاد اللجنة، ومباشرتها لعملها، وطريقة إصدار توصياتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "ويحدد وزير",
+    "sentence": "يشكل وزير المواصلات لجنة بكل مدينة من: مدير إدارة النقل بها رئيسا، وعضوية مندوبين عن البلدية والمرور ووزارتي التجارة والصناعة ، والشركة الملتزمة، ويحدد وزير المواصلات بقرار منه كيفية انعقاد اللجنة، ومباشرتها لعملها، وطريقة إصدار توصياتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير المواصلات لائحة لتنظيم سيارات الأجرة الصغيرة \" التاكسي\" على نحو يكفل التنسيق بينها وبين تسيير حافلات النقل العام ، ويحقق مصلحة مرفق النقل.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "يحدد وزير المواصلات بقرار منه القواعد المنظمة للترخيص بنقل البضائع والمهمات بالأجر.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "يحدد وزير المواصلات الأجور المختلفة لنقل البضائع والمهمات لوحدة القياس (طن لمسافة كيلو متر).",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-road-transport-law/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير المواصلات اللوائح التنظيمية والتنفيذية المتعلقة بأي حكم من أحكام هذا النظام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

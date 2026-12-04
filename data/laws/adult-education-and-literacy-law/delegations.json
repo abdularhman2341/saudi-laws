@@ -1,0 +1,50 @@
+[
+  {
+    "id": "adult-education-and-literacy-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلِس الوزراء",
+    "sentence": "د - الموارِد الأُخرى التي يتقرر إضافتُها بقرار من مجلِس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "adult-education-and-literacy-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من مجلِس الوزراء",
+    "sentence": "على كُل جهة حُكومية أو مؤسسة عامة أن تقوم بمحو الأُمية بين أفرادِها ومنسوبيها خِلال (6) ست سنوات من نفاذ هذا النِظام، ويجوز عند الضرورة تمديد هذه المُدة بقرار من مجلِس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "adult-education-and-literacy-law/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تصدُر اللوائح",
+    "sentence": "تصدُر اللوائح الخاصة بتنفيذ هذا النِظام بقرار من وزير المعارف .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "adult-education-and-literacy-law/23/2",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "تصدُر اللوائح الخاصة بتنفيذ هذا النِظام بقرار من وزير المعارف .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

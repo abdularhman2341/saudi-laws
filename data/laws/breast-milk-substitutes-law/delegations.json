@@ -1,0 +1,62 @@
+[
+  {
+    "id": "breast-milk-substitutes-law/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكون بقرار من الوزير لجنة أو أكثر من الجهات الآتية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "breast-milk-substitutes-law/19/2",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "ويعتمد الوزير",
+    "sentence": "ويجب أن يكون أحد الأعضاء على الأقل مستشارًا نظاميًّا، وتنظر هذه اللجنة في مخالفة أحكام هذا النظام وإصدار القرارات اللازمة بذلك، ويعتمد الوزير قرارات اللجنة، وتحدد اللائحة التنفيذية لهذا النظام مدة العضوية في هذه اللجنة، وكيفية العمل بها، وتحدد مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "breast-milk-substitutes-law/19/3",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "ويجب أن يكون أحد الأعضاء على الأقل مستشارًا نظاميًّا، وتنظر هذه اللجنة في مخالفة أحكام هذا النظام وإصدار القرارات اللازمة بذلك، ويعتمد الوزير قرارات اللجنة، وتحدد اللائحة التنفيذية لهذا النظام مدة العضوية في هذه اللجنة، وكيفية العمل بها، وتحدد مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "breast-milk-substitutes-law/19/4",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجب أن يكون أحد الأعضاء على الأقل مستشارًا نظاميًّا، وتنظر هذه اللجنة في مخالفة أحكام هذا النظام وإصدار القرارات اللازمة بذلك، ويعتمد الوزير قرارات اللجنة، وتحدد اللائحة التنفيذية لهذا النظام مدة العضوية في هذه اللجنة، وكيفية العمل بها، وتحدد مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "breast-milk-substitutes-law/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير بالتنسيق مع وزير التجارة والصناعة اللائحة والقرارات التنفيذية اللازمة لهذا النظام، خلال تسعين يومًا من تاريخ نشره في الجريدة الرسمية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

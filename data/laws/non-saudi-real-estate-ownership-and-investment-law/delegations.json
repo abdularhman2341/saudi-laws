@@ -1,0 +1,38 @@
+[
+  {
+    "id": "non-saudi-real-estate-ownership-and-investment-law/5/1",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من وزير",
+    "sentence": "ثالثاً : تعتمد العقوبات المشار إليها سابقا بقرار من وزير الداخلية .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "non-saudi-real-estate-ownership-and-investment-law/8/1",
+    "num": "8",
+    "found_in": "amendment:0",
+    "phrase": "تصدر اللائحة التنفيذية",
+    "sentence": "\" المادة التاسعة : تصدر اللائحة التنفيذية لهذا النظام بقرار من مجلس الوزراء.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "non-saudi-real-estate-ownership-and-investment-law/8/2",
+    "num": "8",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "\" المادة التاسعة : تصدر اللائحة التنفيذية لهذا النظام بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

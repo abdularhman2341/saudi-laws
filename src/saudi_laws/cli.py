@@ -114,6 +114,8 @@ def main() -> None:
     k.add_argument("dir"); k.add_argument("--fetched-at")
     d = sub.add_parser("detect"); d.add_argument("slug")
     sub.add_parser("detect-all")
+    q = sub.add_parser("import-qadha", help="Qadha consolidated edition JSON (law + its regulation under each article)")
+    q.add_argument("file"); q.add_argument("law_slug")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
     a = ap.parse_args()
@@ -132,6 +134,14 @@ def main() -> None:
         cmd_detect(a.slug)
     elif a.cmd == "link-regulations":
         cmd_link_regulations()
+    elif a.cmd == "import-qadha":
+        from . import qadha
+        law = json.loads((DATA / "laws" / a.law_slug / "law.json").read_text(encoding="utf-8"))
+        insts, links = qadha.import_edition(json.loads(Path(a.file).read_text(encoding="utf-8")), a.law_slug, law["title"])
+        qadha.write(insts, links, a.law_slug, DATA)
+        for s_, i_ in insts.items():
+            print(f"{s_}: {len(i_['articles'])} مادة {i_['warnings'] or ''}")
+        print(f"{len(links)} روابط مادة بمادة")
     elif a.cmd == "detect-all":
         for f in sorted((DATA / "laws").glob("*/law.json")):
             cmd_detect(f.parent.name)

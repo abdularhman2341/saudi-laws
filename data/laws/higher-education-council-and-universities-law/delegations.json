@@ -1,0 +1,86 @@
+[
+  {
+    "id": "higher-education-council-and-universities-law/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس بالأغلبية المطلقة لأصوات الأعضاء الحاضرين، وإذا تساوت الأصوات يرجح الجانب الذي فيه الرئيس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-education-council-and-universities-law/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "وتُحدد اللوائح",
+    "sentence": "يُعاون الوكلاء مدير الجامعة في إدارة شئونها، وتُحدد اللوائح صلاحيتهم، ويقوم أقدمهم عند تعددهم مقام مدير الجامعة عند غياب أو خلو منصبه.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-education-council-and-universities-law/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس العلمي بالأغلبية المطلقة لأصوات الحاضرين، وإذا تساوت الأصوات يرجح الجانب الذي فيه الرئيس، وتُعتبر القرارات نافِذة ما لم يرد عليها اعتراض من مُدير الجامعة خلال خمسة عشر يومًا من تاريخ وصولها إليه، وإذا اعترض عليها أعادها إلى المجلس العلمي مشفوعة بوجهة نظره لدراستها من جديد، فإذا بقي المجلس على رأيه تحال القرارات المعترض عليها إلى مجلس الجامعة وتنظر في جلسة عادية أو استثنائية، ولمجلس الجامعة تصديق القرارات أو تعديلها أو إلغاؤها، وقراره في ذلك نهائي.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-education-council-and-universities-law/36/1",
+    "num": "36",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يُعين عميد الكلية أو المعهد من أعضاء هيئة التدريس السعوديين المتميزين بالكفاءة العلمية والإدارية بقرار من وزير التعليم العالي بناءً على ترشيح مدير الجامعة، ويكون التعيين لمدة سنتين قابلة للتجديد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-education-council-and-universities-law/39/1",
+    "num": "39",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يُعين عمداء العمادات المساندة من أعضاء هيئة التدريس السعوديين المتميزين بالكفاءة العلمية والإدارية بقرار من وزير التعليم العالي بناءً على ترشيح مدير الجامعة، ويكون التعيين لمدة سنتين قابلة للتجديد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-education-council-and-universities-law/55/1",
+    "num": "55",
+    "found_in": "text",
+    "phrase": "تُحدد بقرار من مجلس الوزراء",
+    "sentence": "تُحدد بقرار من مجلس الوزراء مكافأة مقابل حضور جلسات مجلس التعليم العالي ومجالس الجامعات والمجالس العلمية.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-education-council-and-universities-law/56/1",
+    "num": "56",
+    "found_in": "text",
+    "phrase": "تصدر اللوائح",
+    "sentence": "يستمر العمل باللوائح الجامعية الحالية والقرارات التنظيمية الأخرى فيما لا يتعارض مع هذا النظام إلى أن تصدر اللوائح الجديدة على أن يتم ذلك خلال سنتين على الأكثر من تاريخ العمل بهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

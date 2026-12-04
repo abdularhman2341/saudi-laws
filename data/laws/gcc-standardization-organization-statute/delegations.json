@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gcc-standardization-organization-statute/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "ويجوز إنشاء فروع للهيئة في أية دولة من الدول الأعضاء بقرار من مجلس الإدارة بعد موافقة الدولة المطلوب إنشاء الفرع فيها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-standardization-organization-statute/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "3 - تتخذ القرارات المتعلقة باعتماد اللوائح الفنية الخليجية وتعديل النظام وفتح فروع للهيئة بإجماع الدول الأعضاء، وفيما عدا ذلك تصدر قرارات المجلس في المسائل الموضوعية بإجماع ممثلي الدول الأعضاء الحاضرين، وفي المسائل الإجرائية تصدر قراراته والتوصيات بأغلبية الحاضرين، وعند تساوي الأصوات يرجح الجانب الذي فيه الرئيس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-standardization-organization-statute/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "ويصدر المجلس",
+    "sentence": "5 - يشترط لصحة انعقاد اجتماعات المجلس الفني حضور أغلبية الدول الأعضاء، ويصدر المجلس الفني قراراته وتوصياته بأغلبية أصوات الحاضرين.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-standardization-organization-statute/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تنظم نشاطات الهيئة",
+    "sentence": "4 - مراجعة النظم واللوائح والأدلة والتعليمات التي تنظم نشاطات الهيئة الفنية ورفع التوصيات بشأنها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

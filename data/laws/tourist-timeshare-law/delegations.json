@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tourist-timeshare-law/1/1",
+    "num": "1",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدل تعريف (الهيئة) ليكون (الوزارة: وزارة السياحة)، وذلك بموجب قرار مجلس الوزراء رقم (96) وتاريخ 1442/2/5هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "تحددها اللائحة",
+    "sentence": "\"1- لا تجوز مزاولة نشاط المشاركة بالوقت أو التسويق له قبل الحصول على ترخيص من الهيئة، وذلك وفقاً للشروط التي تحددها اللائحة\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/5/1",
+    "num": "5",
+    "found_in": "amendment:1",
+    "phrase": "تحدده اللائحة",
+    "sentence": "إضافة عبارة \"على أنه يجوز الاتفاق على أن يتحمل المشتري نسبة تسويق - إذا كان المسوق غير البائع ومرخصاً من الهيئة - لا تتجاوز (1%) أو مبلغاً مقطوعاً لا يتجاوز خمسمائة ريال أيهما أقل وذلك وفقاً لما تحدده اللائحة\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/5/2",
+    "num": "5",
+    "found_in": "amendment:2",
+    "phrase": "تحدده اللائحة",
+    "sentence": "إضافة عبارة \"على أنه يجوز الاتفاق على أن يتحمل المشتري نسبة تسويق - إذا كان المسوق غير البائع ومرخصاً من الهيئة - لا تتجاوز (1%) أو مبلغاً مقطوعاً لا يتجاوز خمسمائة ريال أيهما أقل وذلك وفقاً لما تحدده اللائحة\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام المنظمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "قرار من أمين عام الهيئة",
+    "sentence": "يتولى موظفون –يصدر بتعيينهم قرار من أمين عام الهيئة– متابعة أداء المرخص لهم بممارسة هذا النشاط، والتحقق من استيفاء الشروط والضوابط، ولهم في سبيل ذلك الإطلاع على السجلات، والحصول على المعلومات التي يطلبونها، وإن تبين لهم وقوع مخالفات فعليهم ضبطها وإحالتها إلى اللجنة المنصوص عليها في الفقرة (1) من المادة (العاشرة) من هذا النظام.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وذلك للنظر في مخالفات أحكام هذا النظام، وإيقاع العقوبات المنصوص عليها فيه، ويعتمد قرارات هذه اللجنة أمين عام الهيئة، وتحدد اللائحة كيفية عمل هذه اللجنة ومكافآت أعضائها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "tourist-timeshare-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يصدر قرار من مجلس الوزراء",
+    "sentence": "4- تتقاضى الهيئة مقابلًا ماليًّا عن الخدمات التي تقدمها بموجب أحكام هذا النظام، على أن يصدر قرار من مجلس الوزراء بتحديد هذه الخدمات والمقابل المالي بناء على اقتراح من الهيئة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

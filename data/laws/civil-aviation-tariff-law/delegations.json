@@ -1,0 +1,110 @@
+[
+  {
+    "id": "civil-aviation-tariff-law/5/1",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "تحدده اللائحة",
+    "sentence": "\" يستوفى رسم مغادرة مقداره خمسون (50) ريالا على كل فرد يغادر المملكة عبر مطاراتها، ولمجلس الإدارة إعفاء الفئات التي جرى العرف الدولي بإعفائها من هذا الرسم وفقا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "تستوفي الهيئة الأجور المستحقة عن عمليات النقل الجوي ورحلاتها داخل المملكة ومنها وإليها وفقا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تستوفي الهيئة أجورا تحددها اللائحة مقابل إصدار التصاريح الآتية :",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "وفي حالة فقدان أي من التصاريح المحددة في هذه المادة تصدر الجهة المعنية تصريحاً بدلاً منه وفق آلية تحددها اللائحة .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تستوفي الهيئة أجوراٌ تحددها اللائحة مقابل الخدمات الآتية:",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تستوفي الهيئة أجورا تحددها اللائحة عن كل متر ممتد من أنابيب الوقود المعدة لتزويد الطائرات داخل منطقة المطار .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس الهيئة",
+    "sentence": "وتحدد فئة كل مطار بقرار من رئيس الهيئة .",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة قواعد وفئات إيجارات مرافق ومواقع مطارات المملكة، و الضمانات الواجب تقديمها لتسديد الإيجارات في مواعيد استحقاقها .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-aviation-tariff-law/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "يصدر مجلس الإدارة اللائحة، والقرارت اللازمة لتنفيذ أحكام هذا النظام، ويجوز له تفويض بعض الصلاحيات إلى من يراه .",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

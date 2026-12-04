@@ -1,0 +1,122 @@
+[
+  {
+    "id": "engineering-professions-practice-law/1/1",
+    "num": "1",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (250) وتاريخ 1444/4/7هـ، وذلك على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الإدارة",
+    "sentence": "6 - أن يجتاز اختبارات القدرات الفنية في مجال تخصصه، للحصول على الدرجات المهنية، وفقاً للشروط والضوابط التي يصدر بها قرار من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الإدارة",
+    "sentence": "تقدم طلبات الاعتماد المهني إلى اللجنة وفقاً للإجراءات التي يعتمدها مجلس الإدارة، ويتم الاعتماد المهني بعد التحقق من توافر الشروط اللازمة للاعتماد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يحدد مجلس الإدارة",
+    "sentence": "يحدد مجلس الإدارة الدرجات المهنية ومتطلباتها، ومدة الاعتماد المهني وإجراءات تجديده، والمقابل المالي له، على أن يراجع ذلك كل خمس سنوات، وطبقاً لما تحدده اللائحة.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "يحدد مجلس الإدارة الدرجات المهنية ومتطلباتها، ومدة الاعتماد المهني وإجراءات تجديده، والمقابل المالي له، على أن يراجع ذلك كل خمس سنوات، وطبقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "مع مراعاة ما تقضي به الأنظمة ذات الصلة، وما ورد في الفقرة (1) من المادة (الثانية) من النظام، لا يجوز للمكاتب والشركات الهندسية مزاولة أي من المهن الهندسية إلَّا بعد الحصول على الترخيص اللازم من الوزارة، وفقاً لمعايير مزاولة المهنة وشروط التراخيص التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1 - تكوّن بقرار من الوزير لجنة أو أكثر لا يقل عدد أعضائها عن ثلاثة، على أن يكون من بينهم مستشار نظامي؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/12/2",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "وتعتمد بقرار من الوزير",
+    "sentence": "2 - تصدر قرارات اللجنة بأغلبية أعضائها، على أن تكون مسببة، وتعتمد بقرار من الوزير، ولمن صدر ضده قرار الحق في التظلم منه أمام ديوان المظالم وفقاً لنظامه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يتولى ضبط ما يقع من مخالفات لأحكام النظام، ولائحته، موظفون من الهيئة يصدر بتسميتهم قرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "engineering-professions-practice-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير -بالتنسيق مع مجلس الإدارة- اللائحة التنفيذية لهذا النظام خلال تسعين يوماً من تاريخ العمل به، وتنشر في الجريدة الرسمية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

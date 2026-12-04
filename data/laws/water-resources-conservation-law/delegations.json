@@ -1,0 +1,50 @@
+[
+  {
+    "id": "water-resources-conservation-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "ثالثاً : مُتطلبات الزِراعة والصِناعة والعُمران وغيرِها من الأغراض، وتُحدَّد الأولويات في هذه الحالة بقرار من وزير الزِراعة والمياه .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "water-resources-conservation-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يصدُر بتوقيع العقوبات الوارِدة في هذا النِظام قرار من وزير الزِراعة والمياه ، ويتم ضبط مُخالفة هذا النِظام ولوائحه والتحقيق فيها وتنفيذ عقوبتِها وِفقاً للإجراءات التي يُحدِّدُها وزير الداخلية ووزير الزِراعة والمياه .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "water-resources-conservation-law/11/2",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يُحدِّدُها وزير",
+    "sentence": "يصدُر بتوقيع العقوبات الوارِدة في هذا النِظام قرار من وزير الزِراعة والمياه ، ويتم ضبط مُخالفة هذا النِظام ولوائحه والتحقيق فيها وتنفيذ عقوبتِها وِفقاً للإجراءات التي يُحدِّدُها وزير الداخلية ووزير الزِراعة والمياه .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "water-resources-conservation-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يُصدِر وزير",
+    "sentence": "يُصدِر وزير الزِراعة والمياه اللوائح التنفيذية لهذا النِظام، وتسري أحكامُها من تاريخ نشرها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

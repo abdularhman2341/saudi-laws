@@ -1,0 +1,62 @@
+[
+  {
+    "id": "gcc-economic-judicial-commission-statute/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "1 - تتكون الهيئة من إثني عشر قاضياً بحيث ترشح كل دولة قاضيين، يصدر بتعيينهم وتحديد مكافآتهم قرار من المجلس الأعلى، وتكون مدة ولاية أعضاء الهيئة أربع سنوات قابلة للتمديد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-economic-judicial-commission-statute/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "2 - تعقد الهيئة أولى جلساتها خلال ثلاثة أشهر من صدور قرار المجلس الأعلى بتعيين القضاة، لاختيار رئيس لها ونائب للرئيس بالاقتراع السري المباشر، ويترأس أولى الجلسات أكبر القضاة سناً إلى حين اختيار الرئيس ونائبه، ويكون لكل قاض صوت واحد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-economic-judicial-commission-statute/4/3",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تشكلها الهيئة",
+    "sentence": "3 - يكون نظر الدعاوى المرفوعة للهيئة من خلال دائرة أو أكثر تشكلها الهيئة من عدد فردي لا يقل عن ثلاثة قضاة، ويحدد في قرار تشكيلها رئيس الدائرة وأعضاؤها وفقاً لما يحدده النظام الداخلي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-economic-judicial-commission-statute/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "2- إذا فقد أحد قضاة الهيئة شرطاً من الشروط الواجب توافرها لتقلد منصبه في دولته أو بسبب عجزه أو عدم قدرته على القيام بأعباء المنصب, يعفى من منصبة بقرار من المجلس الأعلى بتوصية مسببة من الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-economic-judicial-commission-statute/40/1",
+    "num": "40",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "تقترح الهيئة مشروع النظام الداخلي خلال ستة أشهر من صدور قرار المجلس الأعلى بتعيين القضاة، وتحيله إلى الأمانة العامة لرفعه إلى المجلس الوزاري لإقراره.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

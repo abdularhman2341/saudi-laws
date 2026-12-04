@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gcc-animal-welfare-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "يجب أن تخضع المنشآت للشروط الصحية والفنية التي تحددها اللائحة التنفيذية لهذا القانون (النظام).",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-animal-welfare-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "يجب نقل الحيوانات بطريقة تضمن سلامتها، وعدم تعريضها للإصابات أو الضرر، وتحدد اللائحة التنفيذية لهذا القانون (النظام) الشروط والمواصفات الواجب توفرها في وسائل النقل.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-animal-welfare-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "تحدد اللائحة التنفيذية لهذا القانون (النظام) أسس وضوابط تنظيم المعارض العامة أو المنافسات أو عروض الحيوانات لأغراض تجارية أو أية أغراض أخرى.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-animal-welfare-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "يحظر ترك الحيوانات في غير المكان المخصص لها أو تركها مهملة، ويحق للجهة المختصة التصرف في الحيوانات المهملة أو السائبة طبقا للشروط والضوابط التي تحددها اللائحة التنفيذية لهذا القانون (النظام).",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "universities-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يكون إنشاء الجامعات وفروعها بقرار من مجلس الوزراء بناء على توصية مجلس شؤون الجامعات.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "universities-law/6/1",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- تعديل الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (514) وتاريخ 1447/7/24هـ، وذلك بإحلال عبارة \"نائب وزير التعليم\" محل عبارة \"نائب وزير التعليم للجامعات والبحث والابتكار\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "universities-law/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "يكون لمجلس الجامعة أمين عام من أعضاء هيئة التدريس يصدر بتسميته قرار من المجلس -بناءً على ترشيح من رئيس المجلس- لمدة سنتين قابلة للتجديد مرة واحدة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "universities-law/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس العلمي بأغلبية أصوات الأعضاء الحاضرين على الأقل، وإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع، وتعد قراراته نافذة ما لم يرد عليها اعتراض من رئيس الجامعة خلال (عشرين) يوماً من تاريخ وصولها إليه، فإن اعترض عليها رئيس الجامعة، أعادها إلى المجلس العلمي -مشفوعة بوجهة نظره- لدراستها من جديد، فإن بقي المجلس على رأيه، فتحال القرارات المعترض عليها إلى مجلس الجامعة، وتنظر في أول جلسة عادية أو استثنائية، ولمجلس الجامعة تصديق القرارات أو تعديلها أو إلغاؤها، ويكون قراره في ذلك نهائيًّا.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "universities-law/34/1",
+    "num": "34",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "يعاون النواب رئيس الجامعة في إدارة شؤونها، وتحدد اللوائح صلاحياتهم، ولرئيس الجامعة تكليف أحدهم -عند تعددهم- للقيام بمهمات رئيس الجامعة عند غيابه، ولرئيس مجلس شؤون الجامعات تكليف من يراه من النواب -أو غيرهم- بإدارة الجامعة عند خلو منصب رئيسها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "universities-law/41/1",
+    "num": "41",
+    "found_in": "text",
+    "phrase": "تعتمدها الهيئة",
+    "sentence": "تعمل الجامعة على تحقيق الاعتماد البرامجي من هيئة تقويم التعليم والتدريب، أو من إحدى الهيئات الدولية التي تعتمدها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "universities-law/51/1",
+    "num": "51",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يجوز بقرار من مجلس الوزراء؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

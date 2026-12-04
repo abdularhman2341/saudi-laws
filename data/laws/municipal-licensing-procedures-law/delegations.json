@@ -1,0 +1,98 @@
+[
+  {
+    "id": "municipal-licensing-procedures-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "أ - تصدر الوزارة الترخيص البلدي بعد اكتمال جميع إجراءاته خلال مدة لا تتجاوز عشرة أيام عمل من تاريخ تقديم الطلب، فإن رفض الطلب فيجب أن يكون الرفض مكتوباً ومسبباً، وتكون مخاطبة مقدم الطلب على عنوانه المحدد فيه.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتبين اللائحة",
+    "sentence": "وتبين اللائحة كيفية الحصول على هذه الموافقة ومدتها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "أ - تحدد اللائحة صلاحية من يملك إصدار الترخيص البلدي أو إيقافه أو إلغاءه أو عدم تجديده أو تعديله وفقاً لما تقضي به الأنظمة واللوائح والتعليمات ذات الصلة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة مدة الترخيص البلدي وفقاً لطبيعة النشاط، ويجدد الترخيص لمدة أو لمدد مماثلة بعد التأكد من استيفاء شروطه ومتطلباته.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1 - تكوّن بقرار من الوزير لجان في الأمانات والبلديات - بحسب الحال - للنظر في الآتي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/13/2",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "2 - تحدد اللائحة عدد أعضاء كل لجنة، وصفاتهم، ومدة العضوية، والأعضاء الاحتياطيين، وكيفية إصدار القرارات، والمدد اللازمة للبت في هذه التظلمات والشكاوى، وإجراءات عمل اللجان، ومكافآت أعضائها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "municipal-licensing-procedures-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة خلال تسعين يوماً من تاريخ نشر النظام، وتحدد فيها شروط التراخيص البلدية وضوابطها ونماذجها.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

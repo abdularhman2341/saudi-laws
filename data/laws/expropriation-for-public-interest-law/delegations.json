@@ -1,0 +1,500 @@
+[
+  {
+    "id": "expropriation-for-public-interest-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "أي أعمال أخرى تُحدد على أنها تحقق مصلحة عامة بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة المعايير اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط الخاصة بهذه الفقرة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة المعايير اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/7/4",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط الخاصة بهذه الفقرة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تُشكل في الهيئة",
+    "sentence": "يُدرس الطلب المقدم وفقاً للمادة (السابعة) من النظام من لجنة -أو أكثر- تُشكل في الهيئة تسمى (لجنة نزع ملكية العقارات ووضع اليد المؤقت على العقارات)، تكون برئاسة المحافظ -أو من ينيبه من الأعضاء- وعضوية ممثل من كل من: الهيئة، ووزارة الداخلية، ووزارة المالية، ووزارة الاقتصاد والتخطيط، ووزارة البلديات والإسكان، ووزارة الطاقة، ووزارة الاستثمار، ووزارة العدل، وهيئة كفاءة الإنفاق والمشروعات الحكومية، ويكون أعضاؤها بمرتبة لا تقل عن (الثالثة عشرة) أو ما يعادلها، ولها دعوة ممثل -أو أكثر- من الجهة صاحبة المشروع والجهة المشرفة -إن وجدت- لحضور اجتماعاتها دون أن يكون له حق التصويت.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "ب- التحقق من توافر تكاليف المشروع في ميزانية الجهة صاحبة المشروع أو من الملاءة المالية -بحسب الأحوال- بما يشمل حجز التكاليف وفقاً للآلية التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يُصدِر المجلس",
+    "sentence": "يُصدِر المجلس قواعد عمل لجنة نزع ملكية العقارات ووضع اليد المؤقت على العقارات.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يُصدِر المحافظ",
+    "sentence": "يُصدِر المحافظ قرار البدء في إجراءات نزع الملكية، وذلك في حال موافقة لجنة نزع ملكية العقارات ووضع اليد المؤقت على العقارات وفقاً للإجراءات المنصوص عليها في المادة (الثامنة) من النظام.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "تُعد الجهة صاحبة المشروع أو الجهة المشرفة -بحسب الأحوال- تقريراً بنتيجة حصر مشتملات العقار غير المنقولة الواقع ضمن مخطط المشروع، يتضمن نوع العقار ووصفه الإجمالي ومشتملاته، وغير ذلك مما يمكن أن يكون له أثر في تقدير التعويض، مع توضيح ذلك بالرسوم والمخططات والصور وغيرها من أدوات التوثيق البصرية -عند الحاجة- وذلك وفقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/13/2",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/13/3",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/13/4",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة الأحكام الخاصة بحصر المشتملات غير المنقولة للعقار الواقع ضمن مخطط المشروع، بما في ذلك الأطر الزمنية المتصلة بالتبليغ بتاريخ الحصر، وذلك بما يراعي أنواع العقارات وحالات شغل العقارات من غير مالكيها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تُشكل في الهيئة",
+    "sentence": "تراجع التقارير -المعدة وفقاً للفقرة (3) من المادة (الرابعة عشرة) من النظام- لجنة تُشكل في الهيئة، تُكوَّن من ثلاثة مقيمين معتمدين، على أن يُراعى ألا يقل تصنيفهم المهني عن مستوى المقيمين المشار إليهم في المادة (الرابعة عشرة) من النظام؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/15/2",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "يُحدَّد رئيس اللجنة -المشكلة بالفقرة (1) من هذه المادة- بقرار من المحافظ، وتنعقد بحضور جميع أعضائها.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/15/3",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "قرارٌ من المحافظ",
+    "sentence": "يصدر باعتماد السعر -المشار إليه في الفقرة (4) من هذه المادة- قرارٌ من المحافظ، وتُبلغ به الهيئة الجهة صاحبة المشروع أو الجهة المشرفة -بحسب الأحوال- ومالكي العقارات المقرر نزع ملكيتها، وذلك خلال مدة لا تتجاوز (تسعين) يوماً من تاريخ إحالة التقرير إلى الهيئة وفقاً للفقرة (8) من المادة (الثالثة عشرة) من النظام.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام الخاصة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام الخاصة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "أن تزيد القيمة السوقية لأرض المنحة البديلة بنسبة لا تقل عن (20%) ولا تزيد على (40%) عن القيمة السوقية للأرض المنزوعة ملكيتها، وتحدد اللائحة الأحكام الخاصة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام المتعلقة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/22/2",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تُشكل في الهيئة",
+    "sentence": "تُقدر قابلية الجزء الباقي من العقار ومن البناء ومن الغراس للانتفاع به من عدمه بواسطة لجنة تُشكل في الهيئة بعضوية ممثل عن وزارة البلديات والإسكان، وممثل عن الجهة صاحبة المشروع، وإذا كان العقار زراعياً يُضاف إلى اللجنة ممثل عن وزارة البيئة والمياه والزراعة؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "تحدد الهيئة، بالاتفاق مع الجهة صاحبة المشروع، تاريخ إخلاء العقارات المقرر نزع ملكيتها، وتُبلِغ الهيئة مالكي العقارات المقرر نزع ملكيتها بذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/23/2",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "قرار من المحافظ",
+    "sentence": "تُستكمل إجراءات صرف التعويض -نقداً أو عيناً- قبل التاريخ المحدد للإخلاء، إلا في الحالات الاستثنائية التي يصدر في شأنها قرار من المحافظ، بالاتفاق مع المسؤول الأول في الجهة صاحبة المشروع أو الجهة المشرفة -بحسب الأحوال- وفقاً لما تحدده اللائحة.",
+    "delegate": "governor",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/23/3",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "تُستكمل إجراءات صرف التعويض -نقداً أو عيناً- قبل التاريخ المحدد للإخلاء، إلا في الحالات الاستثنائية التي يصدر في شأنها قرار من المحافظ، بالاتفاق مع المسؤول الأول في الجهة صاحبة المشروع أو الجهة المشرفة -بحسب الأحوال- وفقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/23/4",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة الأحكام الخاصة بالإخلاء بما في ذلك الأطر الزمنية المتصلة بالتبليغ بتاريخ الإخلاء والإخلاء الفعلي وصرف التعويض، وذلك بما يراعي أنواع العقارات وحالات شغل العقارات من غير مالكيها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "ما لم يكن تأخر تسلُّم التعويض بسببهم، وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تُحدد اللائحة",
+    "sentence": "تُحدد اللائحة الأحكام الخاصة بهذه المادة والمادة (السادسة والعشرين) من النظام، بما يشمل مدة وضع اليد المؤقت على العقارات والغرض منه.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/28/1",
+    "num": "28",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام الخاصة بهذه الفقرة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة القواعد المتصلة بإعمال الأحكام الواردة في هذه المادة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "وتُحدد اللائحة",
+    "sentence": "وتُحدد اللائحة الأحكام الخاصة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام المتعلقة بما ورد في هذه المادة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/35/1",
+    "num": "35",
+    "found_in": "text",
+    "phrase": "وتبين اللائحة",
+    "sentence": "وتبين اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/38/1",
+    "num": "38",
+    "found_in": "text",
+    "phrase": "وتعتمد من المجلس",
+    "sentence": "تُعد الهيئة -بالتنسيق مع وزارة الاستثمار وهيئة كفاءة الإنفاق والمشروعات الحكومية- اللائحة، وتعتمد من المجلس، وتصدر بقرار من مجلس الوزراء خلال (مائة وعشرين) يوماً من تاريخ نشر النظام في الجريدة الرسمية.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "expropriation-for-public-interest-law/38/2",
+    "num": "38",
+    "found_in": "text",
+    "phrase": "وتصدر بقرار من مجلس الوزراء",
+    "sentence": "تُعد الهيئة -بالتنسيق مع وزارة الاستثمار وهيئة كفاءة الإنفاق والمشروعات الحكومية- اللائحة، وتعتمد من المجلس، وتصدر بقرار من مجلس الوزراء خلال (مائة وعشرين) يوماً من تاريخ نشر النظام في الجريدة الرسمية.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "expropriation-for-public-interest-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "civil-service-council-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "يضع المجلس نظامه الداخلي، وكذلك نظاما داخليا للديوان العام للخدمة المدنية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-service-council-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "د - ما يتم إسناده إليه مستقبلا من اختصاصات أخرى بقرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

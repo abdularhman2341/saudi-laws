@@ -1,0 +1,26 @@
+[
+  {
+    "id": "allegiance-council-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تشكل الهيئة",
+    "sentence": "تشكل الهيئة مجلسا مؤقتا للحكم من خمسة من أعضائها، ويتولى المجلس إدارة شؤون الدولة، بصفة مؤقتة في الحالات المنصوص عليها في هذا النظام.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "allegiance-council-law/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "يقرره رئيس الهيئة",
+    "sentence": "يعين الملك أمينا عاما للهيئة يتولى استكمال إجراءات توجيه الدعوة لاجتماعاتها، والإشراف على إعداد محاضرها، وقراراتها، وإعلان بيانات اجتماعاتها وفق ما يقرره رئيس الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

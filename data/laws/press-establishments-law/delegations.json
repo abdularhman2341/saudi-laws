@@ -1,0 +1,98 @@
+[
+  {
+    "id": "press-establishments-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "أ - يصدر الوزير الترخيص بإنشاء المؤسسة بعد موافقة رئيس مجلس الوزراء، بناءً على طلب يتقدم به عدد من السعوديين لا يقل عن ثلاثين شخصًا، يتضمن أهداف المؤسسة، وأسماء المؤسسين، ومؤهلاتهم، ومهنهم، وأعمارهم، واسم المؤسسة، والمطبوعات التي ستقوم بإصدارها، واللغة أو اللغات التي ستصدر بها، ورأس مالها، ومركزها الرئيس، وغير ذلك من البيانات التي تحددها الوزارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "أ - يصدر الوزير الترخيص بإنشاء المؤسسة بعد موافقة رئيس مجلس الوزراء، بناءً على طلب يتقدم به عدد من السعوديين لا يقل عن ثلاثين شخصًا، يتضمن أهداف المؤسسة، وأسماء المؤسسين، ومؤهلاتهم، ومهنهم، وأعمارهم، واسم المؤسسة، والمطبوعات التي ستقوم بإصدارها، واللغة أو اللغات التي ستصدر بها، ورأس مالها، ومركزها الرئيس، وغير ذلك من البيانات التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/3/3",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "ب - يجوز بقرار من الوزير الإذن للمؤسسة بإصدار مطبوعات دورية إضافية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "ج - تصدر قرارات المجلس بالأغلبية المطلقة لأصوات الأعضاء الحاضرين، فإذا تساوت الأصوات رجح الجانب الذي صوت معه الرئيس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "أ - انتهاء المدة النظامية لدورة المجلس وفق ما تحدده اللائحة الداخلية للمؤسسة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "يكون لكل مؤسسة مدير عام يتولى تصريف شؤون المؤسسة المالية والإدارية وفق السياسات والتعليمات المنظمة لذلك ويمثل المؤسسة في علاقتها مع الجهات الأخرى في الأمور المالية والإدارية وتحدد اللوائح الداخلية للمؤسسة اختصاصاته وصلاحياته.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "تنشأ بموجب هذا النظام ووفقًا لأحكامه هيئة للصحفيين السعوديين ذات شخصية اعتبارية مستقلة، تعنى بشؤون الصحفيين، وتحدد اللائحة التنفيذية مهماتها واختصاصاتها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "press-establishments-law/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة التنفيذية اللازمة لتنفيذ أحكام هذا النظام، وذلك خلال عام من تاريخ صدوره.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

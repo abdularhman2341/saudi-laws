@@ -1,0 +1,86 @@
+[
+  {
+    "id": "general-audit-bureau-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "4 - كل مؤسسة خاصة أو شركة تساهم الدولة في رأس مالها أو تضمن لها حدا أدنى من الأرباح، على أن تتم الرقابة عليها وفق تنظيم خاص يعده الديوان ويصدر به قرار من مجلس الوزراء يحدد فيه مدى هذه الرقابة بحيث تتناسب مع طبيعة عملها ومدى علاقتها المالية بالدولة، وبحيث لا يعرقل نشاطها.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-audit-bureau-law/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "5 - كل هيئة يكلف الديوان بمراقبة حساباتها بأمر من رئيس مجلس الوزراء أو بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-audit-bureau-law/9/3",
+    "num": "9",
+    "found_in": "amendment:0",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "- إحلال عبارة \"أمر ملكي\" محل عبارة \"قرار من مجلس الوزراء\" ، الواردة في الفقرة (4) وإحلال عبارة \"الملك\" محل عبارة \"رئيس مجلس الوزراء أو بقرار من مجلس الوزراء\" الواردة في الفقر (5).",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-audit-bureau-law/9/4",
+    "num": "9",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "- إحلال عبارة \"أمر ملكي\" محل عبارة \"قرار من مجلس الوزراء\" ، الواردة في الفقرة (4) وإحلال عبارة \"الملك\" محل عبارة \"رئيس مجلس الوزراء أو بقرار من مجلس الوزراء\" الواردة في الفقر (5).",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-audit-bureau-law/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "لا يجوز التجاوز عن أية مخالفة مالية إلا بقرار من مجلس الوزراء بعد أخذ رأي ديوان المراقبة العامة في ذلك.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-audit-bureau-law/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يصرف بدل تفرغ لمن يستحق من موظفي الديوان الفنيين بقرار من مجلس الوزراء بناء على اقتراح رئيس الديوان.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-audit-bureau-law/29/2",
+    "num": "29",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "- إحلال عبارة \"بأمر ملكي\" محل عبارة \"بقرار من مجلس الوزراء\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

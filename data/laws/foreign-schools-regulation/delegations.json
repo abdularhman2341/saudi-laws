@@ -1,0 +1,50 @@
+[
+  {
+    "id": "foreign-schools-regulation/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تنظم هذه اللائحة",
+    "sentence": "تنظم هذه اللائحة وضع المدارس الأجنبية الخاصة بالجاليات المقيمة في المملكة، لتوفير التعليم المناسب لأولادها، ضمن ضوابط محددة، وبما يحقق مواصلة تعليمهم عند عودتهم إلى بلدانهم.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "foreign-schools-regulation/5/1",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (220) وتاريخ 10/ 8/ 1424هـ ، بحيث تصبح المادة بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "foreign-schools-regulation/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكون بالوزارة لجنة بقرار من الوزير برئاسة وكيل الوزارة وعضوية كل من:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "foreign-schools-regulation/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "توقع العقوبة بقرار من الوزير بناءً على ما توصي به اللجنة المنصوص عليها في المادة السابعة عشرة من هذه اللائحة، ويجوز التظلم من القرارات الصادرة بعقوبة الغرامة أو إلغاء الترخيص أمام ديوان المظالم.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

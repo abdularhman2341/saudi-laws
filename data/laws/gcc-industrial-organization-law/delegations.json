@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gcc-industrial-organization-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "المشروعات التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "لطالب الترخيص الصناعي الحصول على الموافقة المبدئية للمشروع الصناعي من الإدارة، وفقا لما تحدده اللائحة، وتكون الموافقة المبدئية لمدة سنة قابلة للتمديد وفقا لما تراه الجهة المختصة مناسبا.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تبينه اللائحة",
+    "sentence": "ُيقدم طلب الترخيص الصناعي إلى الإدارة على النماذج المعدة لذلك، مستوفيا كافة البيانات والمستندات والدراسات المطلوبة وفقا لما تبينه اللائحة، فإذا ما رأت الإدارة ضرورة استيفاء أية معلومات إضافية وجب إخطار مقدم الطلب بذلك، فإن لم يتم تقديمها خلال أسبوع من تاريخ إخطاره اعتبر الطلب كأن لم يكن.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "التقدم سنويا للإدارة بالمعلومات التي تحددها اللائحة، وفقاً للنماذج المعدة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "ينشأ في الإدارة سجل صناعي، وتحدد اللائحة الشروط والإجراءات الخاصة بالقيد في السجل الصناعي.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة بيانات شهادة القيد في السجل الصناعي وإجراءاتها وطريقة الحصول عليها واستخدامها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "يجوز لصاحب المشروع أو ورثته أو المتصرف إليه -بحسب الأحوال-، الحصول على مستخرج من بيانات مشروعه الصناعي المقيدة في السجل الصناعي، وذلك وفقا للإجراءات التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "تُنشر المعلومات والبيانات والإحصائيات المتعلقة بالمشروعات المقيدة في السجل الصناعي وفقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "تصدر اللائحة",
+    "sentence": "تصدر اللائحة، وفقا للإجراءات المتبعة في كل دولة، بعد إقرارها من اللجنة الوزارية، ويسري في شأن تعديلها ذات الإجراءات المنصوص عليها في هذه المادة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "gcc-industrial-organization-law/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "يٌلغى نظام (قانون) التنظيم الصناعي الموحد لدول مجلس التعاون لدول الخليج العربية المقر بقرار المجلس الأعلى في دورته الخامسة والعشرين لعام ٢٠٠٤.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

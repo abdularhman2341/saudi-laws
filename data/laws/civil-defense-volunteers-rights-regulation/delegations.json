@@ -1,0 +1,62 @@
+[
+  {
+    "id": "civil-defense-volunteers-rights-regulation/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تنظم اللائحة",
+    "sentence": "تنظم اللائحة حقوق وواجبات من تقتضي المصلحة العامة الاستعانة بهم من منسوبي الجهات الحكومية (من غير منسوبي المديرية العامة للدفاع المدني)؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-defense-volunteers-rights-regulation/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير -أو من يفوضه- قرار الاستدعاء، ويحدد فيه اسم المستدعى والجهة التي يعمل فيها ومدة الاستدعاء.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-defense-volunteers-rights-regulation/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يحددها الوزير",
+    "sentence": "يكون الاستدعاء الجماعي عن طريق وسائل الإعلام في الحالات التي يحددها الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-defense-volunteers-rights-regulation/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "ويجوز في حالات الضرورة تمديدها إلى أكثر من (ثلاثين) يوماً، وذلك بقرار من الوزير أو من يفوضه، بناءً على طلب تقدمه جهة الاستدعاء.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "civil-defense-volunteers-rights-regulation/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القرارات اللازمة لتنفيذ اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

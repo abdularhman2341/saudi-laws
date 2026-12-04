@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cancelled-registration-vehicles-shops-law/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "يتم تجميع تلك المحلات في مواقع محددة وفق الشروط والإجراءات التي تحددها اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cancelled-registration-vehicles-shops-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "يحظر فتح تلك المحلات قبل الحصول على ترخيص من الجهة المختصة وفق الشروط والإجراءات التي تحددها اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cancelled-registration-vehicles-shops-law/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "يجب على أصحاب تلك المحلات أن يحتفظوا في محلاتهم بمعلومات عن البائع والمشتري وفقًا لما تحدده اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cancelled-registration-vehicles-shops-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "تقوم كل من وزارة الداخلية ووزارة الشؤون البلدية والقروية بأعمال تفتيش على تلك المحلات ومراقبتها، كل فيما يخصه، وفقًا لما تحدده اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "cancelled-registration-vehicles-shops-law/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية بالاتفاق مع وزير الشؤون البلدية والقروية اللائحة التنفيذية لهذا النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

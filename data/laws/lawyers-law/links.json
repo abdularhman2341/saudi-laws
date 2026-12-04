@@ -1,0 +1,1978 @@
+[
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "1"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "1"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "1"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "1"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "2"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "4"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "2"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "8"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "3"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "2"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "5"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "3"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "5"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "4"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "5"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "5"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "5"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "6"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "5"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "7"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "9"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "8"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "9"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "9"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "9"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "10"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "9"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "11"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "9"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "12"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "16"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "17"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "18"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "21"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "22"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "23"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "39"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "40"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "41"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "42"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "10"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "43"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "2"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "3"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "4"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "5"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "6"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "7"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "8"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "29"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "30"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "31"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "32"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "37"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "38"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "11"
+    },
+    "to": {
+      "law": "lawyers-law-circulars",
+      "article": "1"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "13"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "14"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "15"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "33"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "34"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "35"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "15"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "36"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "16"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "20"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "16"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "9"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "16"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "9-bis"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "17"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "9"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "17"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "9-bis"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "41"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "42"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "43"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "44"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "45"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "46"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "18"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "47"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "21-مكرر"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "12"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "21-مكرر"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "13"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "21-مكرر"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "14"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "21-مكرر"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "15"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "23"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "19"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "24"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "23"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "24"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "25"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "27"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "11"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "12"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "13"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "14"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "15"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "16"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "17"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "18"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "19"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "20"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "21"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "22"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "23"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "24"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "25"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "26"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "27"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "26"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "28"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "27"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "26"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "27"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "27"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "28"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "27"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "28"
+    },
+    "to": {
+      "law": "lawyers-law-circulars",
+      "article": "2"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "29"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "84"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "29"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "85"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "29"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "86"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "29"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "87"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "29"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "44"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "29"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "45"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "64"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "65"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "66"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "67"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "68"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "69"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "70"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "30"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "83"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "71"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "72"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "73"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "74"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "75"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "76"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "31"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "77"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "32"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "78"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "33"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "79"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "33"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "80"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "33"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "81"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "33"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "82"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "33"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "10"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "36"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "10"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "37"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "88"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "37"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "45-bis"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "41"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "35"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "41"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "36"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "41"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "37"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "41"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "38"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "41"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "39"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "41"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "40"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "45"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "48"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "45"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "49"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "45"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "50"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "45"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "51"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "45"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "52"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "46"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "62"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "46"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "63"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "47"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "53"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "48"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "56"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "48"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "57"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "49"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "55"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "50"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "58"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "50"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "59"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "51"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "54"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "60"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "61"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "28"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "29"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "30"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "31"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "32"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "33"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "52"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "34"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "55"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "89"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "55"
+    },
+    "to": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "90"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "lawyers-law",
+      "article": "55"
+    },
+    "to": {
+      "law": "lawyers-law-conduct-rules",
+      "article": "46"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  }
+]

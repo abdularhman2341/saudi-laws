@@ -1,0 +1,50 @@
+[
+  {
+    "id": "imams-muezzins-and-mosque-servants-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يكون تعيين موظفي المساجد بقرار من وزير الحج والأوقاف أو من يُنيبُه في ذلك.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "imams-muezzins-and-mosque-servants-law/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يكون توقيع الجزاءات بقرار من وزير الحج والأوقاف أو من يُنيبُه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "imams-muezzins-and-mosque-servants-law/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "بقرار من مجلِس الوزراء",
+    "sentence": "تُحدَّد مُكافآت موظفي المساجد بقرار من مجلِس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "imams-muezzins-and-mosque-servants-law/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يُصدِر وزير",
+    "sentence": "يُصدِر وزير الحج والأوقاف التعليمات اللازِمة لتنفيذ هذا النِظام وفي الحدود المُبينة به.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

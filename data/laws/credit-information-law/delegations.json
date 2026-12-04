@@ -1,0 +1,62 @@
+[
+  {
+    "id": "credit-information-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "4 - تستوفي الشركات مقابلا ماليا لتوفير المعلومات الائتمانية وتبادلها وفق الضوابط التي تحددها اللائحة التنفيذية .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "credit-information-law/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "3 - تحدد اللائحة التنفيذية مدة الحفظ وضوابطه، وكيفية التصرف في تلك المعلومات بعد انتهاء هذه المدة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "credit-information-law/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "تكوَّن بقرار من وزير المالية لجنة أو أكثر للنظر في مخالفات أحكام هذا النظام، وتوقيع العقوبات، والفصل في النزاعات والخلافات التي تنشأ بين المستهلك والأعضاء والشركات، على ألا يقل عدد أعضائها عن (ثلاثة) من أهل الخبرة في هذا المجال، يكون من بينهم مستشار نظامي على الأقل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "credit-information-law/14/2",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "وتحدد اللائحة التنفيذية كيفية عمل هذه اللجنة ومكافأة أعضائها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "credit-information-law/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر محافظ المؤسسة اللائحة التنفيذية",
+    "sentence": "يصدر محافظ المؤسسة اللائحة التنفيذية لهذا النظام خلال (مائة وثمانين) يوما من تاريخ صدوره، وتنشر في الجريدة الرسمية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -50,6 +50,13 @@ CREATE TABLE precedent_cites (
   precedent TEXT NOT NULL REFERENCES precedents(id), law TEXT NOT NULL, num TEXT,
   relation TEXT, quote TEXT
 );
+CREATE TABLE links (
+  from_law TEXT NOT NULL, from_num TEXT NOT NULL, to_law TEXT NOT NULL, to_num TEXT,
+  relation TEXT NOT NULL,              -- implements | related
+  source TEXT, status TEXT NOT NULL    -- linked | verified
+);
+CREATE INDEX links_from ON links(from_law, from_num);
+CREATE INDEX links_to ON links(to_law, to_num);
 CREATE INDEX deleg_law ON delegations(law, num);
 CREATE INDEX deleg_target ON delegations(target_law);
 CREATE INDEX cites_law ON precedent_cites(law, num);
@@ -87,6 +94,13 @@ def build(data_dir: Path, db_path: Path) -> dict:
                            (d["id"], law["slug"], d["num"], d["phrase"], d["sentence"], d["delegate"],
                             d["instrument"], d["status"], t.get("law"), t.get("article"), d.get("note")))
                 counts["delegations"] += 1
+        links_file = law_file.parent / "links.json"
+        if links_file.exists():
+            for k in json.loads(links_file.read_text(encoding="utf-8")):
+                db.execute("INSERT INTO links VALUES (?,?,?,?,?,?,?)",
+                           (k["from"]["law"], k["from"]["article"], k["to"]["law"], k["to"].get("article"),
+                            k["relation"], k.get("source"), k["status"]))
+                counts["links"] = counts.get("links", 0) + 1
     for p_file in sorted((data_dir / "precedents").glob("*.json")):
         p = json.loads(p_file.read_text(encoding="utf-8"))
         db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
@@ -167,6 +181,15 @@ class Store:
         a["delegated_from"] = self._rows(
             """SELECT d.law, d.num, d.sentence, d.status FROM delegations d
                WHERE d.target_law=? AND (d.target_article IS NULL OR d.target_article=?)""", (slug, n))
+        a["implementing_articles"] = self._rows(
+            """SELECT k.to_law AS law, l.title AS law_title, k.to_num AS article, a.label, a.text, k.relation, k.status
+               FROM links k JOIN laws l ON l.slug=k.to_law
+               LEFT JOIN articles a ON a.law=k.to_law AND a.num=k.to_num
+               WHERE k.from_law=? AND k.from_num=? ORDER BY k.relation, k.to_law, a.seq""", (slug, n))
+        a["implements"] = self._rows(
+            """SELECT k.from_law AS law, l.title AS law_title, k.from_num AS article, k.relation, k.status
+               FROM links k JOIN laws l ON l.slug=k.from_law
+               WHERE k.to_law=? AND k.to_num=?""", (slug, n))
         a["precedents"] = self._rows(
             """SELECT p.id, p.court, p.date_hijri, p.publication, p.principle, c.relation, c.quote, p.source_url
                FROM precedent_cites c JOIN precedents p ON p.id=c.precedent
