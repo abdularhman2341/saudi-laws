@@ -45,8 +45,8 @@ def get_law(slug: str) -> dict:
 
 
 @mcp.tool()
-def get_article(law: str, article: int) -> dict:
-    """One article with its text, amendment notes, the delegations it makes
+def get_article(law: str, article: str) -> dict:
+    """One article. article: "26", "21 مكرر" or the heading «المادة السادسة والعشرون». Returns its text, amendment notes, the delegations it makes
     (and which decision/regulation fills each one), what delegates to it, and precedents applying it."""
     return store().get_article(law, article) or {"error": f"no article {article} in '{law}'"}
 

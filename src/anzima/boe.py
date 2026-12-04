@@ -23,6 +23,8 @@ import re
 import urllib.request
 from datetime import datetime, timezone
 
+from .ordinals import article_key
+
 BASE = "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/{id}/1"
 _DIV_TAG = re.compile(r"<(/?)div\b[^>]*>", re.I)
 
@@ -76,8 +78,8 @@ def parse(page: str) -> dict:
         outside = _strip_blocks(inner, "popup-list")
         containers = _blocks(outside, "HTMLContainer")
         text = _text(containers[-1][1]) if containers else ""
-        title_m = re.search(r"<h3[^>]*>(.*?)</h3>", outside, re.S | re.I)
-        title = _text(title_m.group(1)) if title_m else ""
+        heads = [_text(h) for h in re.findall(r"<h3[^>]*>(.*?)</h3>", outside, re.S | re.I)]
+        title = next((h for h in heads if h.lstrip("( ").startswith("المادة")), heads[-1] if heads else "")
         articles.append({
             "n": len(articles) + 1,
             "label": title,
@@ -88,29 +90,51 @@ def parse(page: str) -> dict:
     return {"meta": meta, "articles": articles}
 
 
-def to_law(boe_id: str, slug: str, page: str, url: str | None = None) -> dict:
-    parsed = parse(page)
+REPEALED = re.compile(r"أُ?لغيت هذه المادة|ألغيت هذه المادة")
+
+
+def law_from_parsed(parsed: dict, slug: str, boe_id: str, raw_sha256: str | None = None,
+                    fetched_at: str | None = None, url: str | None = None) -> dict:
+    """Build a law.json record from a parsed page: our own parse() output, or the
+    JSON produced by the statute-sources tools (meta.name/issued/... , articles[].title)."""
     m = parsed["meta"]
+    articles = []
+    for seq, a in enumerate(parsed["articles"], 1):
+        label = a.get("label") or a.get("title") or ""
+        amendments = a.get("amendments", [])
+        num = article_key(label) or str(seq)
+        status = "repealed" if any(REPEALED.search(x) for x in amendments) else "in_force"
+        articles.append({"num": num, "seq": seq, "label": label.strip(" :"), "text": a["text"],
+                         "changed": bool(a.get("changed")), "status": status, "amendments": amendments})
+    nums = [a["num"] for a in articles]
+    if len(set(nums)) != len(nums):
+        raise ValueError(f"duplicate article numbers in {slug}: {[n for n in nums if nums.count(n) > 1]}")
     return {
         "slug": slug,
-        "title": m.get("الاسم", ""),
+        "title": m.get("name") or m.get("الاسم", ""),
         "kind": "law",
         "issuer": None,
-        "status": m.get("الحالة"),
-        "issued_hijri": m.get("تاريخ الإصدار"),
-        "published_hijri": m.get("تاريخ النشر"),
-        "instruments": m.get("أدوات إصدار النظام"),
+        "status": m.get("status") or m.get("الحالة"),
+        "issued_hijri": m.get("issued") or m.get("تاريخ الإصدار"),
+        "published_hijri": m.get("published") or m.get("تاريخ النشر"),
+        "instruments": m.get("instruments") or m.get("أدوات إصدار النظام"),
+        "amending_instruments": m.get("amendment_instruments", []),
         "parent": None,
         "source": {
             "name": "هيئة الخبراء بمجلس الوزراء",
             "url": url or BASE.format(id=boe_id),
             "id": boe_id,
-            "sha256": hashlib.sha256(page.encode("utf-8")).hexdigest(),
-            "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "sha256": raw_sha256,
+            "fetched_at": fetched_at or datetime.now(timezone.utc).isoformat(timespec="seconds"),
         },
-        "note": "نص المادة كما تعرضه الصفحة؛ التعديلات في amendments. قد تعرض الصفحة نصًا معدّلًا بلا سجل.",
-        "articles": parsed["articles"],
+        "note": ("نص المادة كما تعرضه صفحة هيئة الخبراء، وهو في المواد المعدّلة غالبًا النص الأصلي؛ "
+                 "النص المعدّل في ملاحظات التعديل (amendments)، والأحدث آخرها."),
+        "articles": articles,
     }
+
+
+def to_law(boe_id: str, slug: str, page: str, url: str | None = None) -> dict:
+    return law_from_parsed(parse(page), slug, boe_id, hashlib.sha256(page.encode("utf-8")).hexdigest(), url=url)
 
 
 def fetch(boe_id: str) -> str:

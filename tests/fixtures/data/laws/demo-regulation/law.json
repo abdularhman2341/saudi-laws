@@ -1,7 +1,29 @@
 {
-  "slug": "demo-regulation", "title": "قرار وزاري تجريبي بتنظيم مزاولة المهنة", "kind": "decision", "issuer": "الوزير",
-  "status": "ساري", "issued_hijri": "1441/01/01", "published_hijri": null, "instruments": "قرار وزاري رقم 0",
-  "parent": "demo-law", "source": {"name": "test", "url": "about:test", "sha256": null, "fetched_at": null},
+  "slug": "demo-regulation",
+  "title": "قرار وزاري تجريبي بتنظيم مزاولة المهنة",
+  "kind": "decision",
+  "issuer": "الوزير",
+  "status": "ساري",
+  "issued_hijri": "1441/01/01",
+  "published_hijri": null,
+  "instruments": "قرار وزاري رقم 0",
+  "parent": "demo-law",
+  "source": {
+    "name": "test",
+    "url": "about:test",
+    "sha256": null,
+    "fetched_at": null
+  },
   "note": "بيانات اختبار",
-  "articles": [{"n": 1, "label": "المادة الأولى", "text": "تُنظَّم مزاولة المهنة وفق الضوابط الآتية.", "changed": false, "amendments": []}]
+  "articles": [
+    {
+      "label": "المادة الأولى",
+      "text": "تُنظَّم مزاولة المهنة وفق الضوابط الآتية.",
+      "changed": false,
+      "amendments": [],
+      "num": "1",
+      "seq": 1,
+      "status": "in_force"
+    }
+  ]
 }

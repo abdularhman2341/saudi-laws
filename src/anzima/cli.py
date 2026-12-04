@@ -35,9 +35,15 @@ def cmd_detect(slug: str) -> None:
     old = {d["id"]: d for d in json.loads(out_path.read_text(encoding="utf-8"))} if out_path.exists() else {}
     out = []
     for a in law["articles"]:
-        for i, d in enumerate(detect(a["text"]), 1):
-            did = f"{slug}/{a['n']}/{i}"
-            rec = {"id": did, "n": a["n"], **{k: v for k, v in d.to_dict().items() if k not in ("start", "end")},
+        if a.get("status") == "repealed":
+            continue
+        # the amended wording lives in the amendment notes, so scan those too
+        hits = [(d, "text") for d in detect(a["text"])]
+        for k, note in enumerate(a.get("amendments", [])):
+            hits += [(d, f"amendment:{k}") for d in detect(note)]
+        for i, (d, where) in enumerate(hits, 1):
+            did = f"{slug}/{a['num']}/{i}"
+            rec = {"id": did, "num": a["num"], "found_in": where, **{k: v for k, v in d.to_dict().items() if k not in ("start", "end")},
                    "status": "detected", "target": None, "note": None}
             prev = old.get(did)
             if prev and prev["sentence"] == rec["sentence"]:
@@ -52,6 +58,9 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch-boe"); f.add_argument("boe_id"); f.add_argument("slug")
     i = sub.add_parser("import-boe"); i.add_argument("file"); i.add_argument("boe_id"); i.add_argument("slug")
+    j = sub.add_parser("import-json", help="parsed JSON from the statute-sources tools")
+    j.add_argument("file"); j.add_argument("boe_id"); j.add_argument("slug")
+    j.add_argument("--raw-sha256"); j.add_argument("--fetched-at")
     d = sub.add_parser("detect"); d.add_argument("slug")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/anzima.db")
     a = ap.parse_args()
@@ -59,6 +68,11 @@ def main() -> None:
         _save_law(a.boe_id, a.slug, boe.fetch(a.boe_id))
     elif a.cmd == "import-boe":
         _save_law(a.boe_id, a.slug, Path(a.file).read_text(encoding="utf-8"))
+    elif a.cmd == "import-json":
+        parsed = json.loads(Path(a.file).read_text(encoding="utf-8"))
+        law = boe.law_from_parsed(parsed, a.slug, a.boe_id, a.raw_sha256, a.fetched_at)
+        _write(DATA / "laws" / a.slug / "law.json", law)
+        print(f"{a.slug}: {law['title']} — {len(law['articles'])} مادة")
     elif a.cmd == "detect":
         cmd_detect(a.slug)
     elif a.cmd == "build":

@@ -26,6 +26,7 @@ DELEGATES: list[tuple[str, str]] = [
     ("مجلس الهيئه", "board"),
     ("المجلس", "board"),
     ("الوزير", "minister"),
+    ("وزير", "minister"),          # «وزير العدل»
     ("الوزاره", "ministry"),
     ("الهيئه", "authority"),
     ("رئيس الهيئه", "authority"),
@@ -34,13 +35,15 @@ DELEGATES: list[tuple[str, str]] = [
 
 DELEGATES = [(normalize(d), k) for d, k in DELEGATES]
 
-_VERB = r"(?:[وف])?(?:[يت](?:صدر|حدد|بين|نظم|ضع|قرر|عتمد|وضح|ضمن|قضي|حدده)(?:ها|ه|هما|هم)?)"
+_VERB = r"(?:[وف])?(?:[يت](?:صدر|حدد|بين|نظم|ضع|قرر|عتمد|وضح|ضمن|قضي|شكل)(?:ها|ه|هما|هم)?)"
 _BY_DECISION = r"(?:[وف])?(?:بقرار|بموجب قرار|قرار)(?: يصدر(?:ه)?)?(?: من)?"
 _DELEGATE = "|".join(re.escape(d) for d, _ in sorted(DELEGATES, key=lambda x: -len(x[0])))
 
 PATTERN = re.compile(
     rf"(?<!\w)(?P<verb>{_VERB}|{_BY_DECISION})\s+(?:\S+\s+){{0,2}}?(?P<delegate>{_DELEGATE})(?!\w)"
 )
+# «قرار مجلس الوزراء رقم (116)» cites an existing instrument; it does not delegate.
+_CITATION = re.compile(r"^\s*(?:\S+\s+){0,2}?(?:ذي الرقم|رقم|ذو الرقم)")
 _KIND_OF = dict(DELEGATES)
 _SENTENCE_END = re.compile(r"[.؛;\n]")
 
@@ -76,6 +79,8 @@ def detect(text: str) -> list[Delegation]:
         if (start, end) in seen:
             continue
         seen.add((start, end))
+        if m.group("verb").lstrip("وف").startswith("قرار") and _CITATION.match(norm[m.end():]):
+            continue
         delegate = _KIND_OF.get(m.group("delegate"), "other")
         sentence = _sentence(text, start, end)
         if delegate == "executive_regulation" or "لايح" in normalize(sentence):

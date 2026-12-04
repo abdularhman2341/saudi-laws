@@ -33,8 +33,8 @@ def test_regulation_knows_what_delegates_to_it(db):
 
 def test_search_ignores_diacritics_and_hamza(db):
     hits = Store(db).search("الالفاظ")
-    assert [(h["law"], h["n"]) for h in hits] == [("demo-law", 1)]
-    assert Store(db).search("مزاولة المهنة", law="demo-law")[0]["n"] == 2
+    assert [(h["law"], h["num"]) for h in hits] == [("demo-law", "1")]
+    assert Store(db).search("مزاولة المهنة", law="demo-law")[0]["num"] == "2"
 
 
 def test_law_lists_its_decisions(db):
@@ -48,7 +48,7 @@ def test_mcp_tools_end_to_end(db, monkeypatch):
     async def run():
         tools = {t.name for t in await mcp_server.mcp.list_tools()}
         assert tools == {"list_laws", "get_law", "get_article", "search_articles", "find_delegations", "get_precedent"}
-        return await mcp_server.mcp.call_tool("get_article", {"law": "demo-law", "article": 2})
+        return await mcp_server.mcp.call_tool("get_article", {"law": "demo-law", "article": "2"})
 
     result = asyncio.run(run())
     text = json.dumps(result, ensure_ascii=False, default=str)

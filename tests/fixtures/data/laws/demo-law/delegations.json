@@ -1,3 +1,16 @@
-[{"id": "demo-law/2/1", "n": 2, "phrase": "يُصدر الوزير", "sentence": "يُصدر الوزير القرار اللازم لتنظيم مزاولة المهنة.",
-  "delegate": "minister", "instrument": "decision", "status": "verified",
-  "target": {"law": "demo-regulation", "article": null}, "note": null}]
+[
+  {
+    "id": "demo-law/2/1",
+    "phrase": "يُصدر الوزير",
+    "sentence": "يُصدر الوزير القرار اللازم لتنظيم مزاولة المهنة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "verified",
+    "target": {
+      "law": "demo-regulation",
+      "article": null
+    },
+    "note": null,
+    "num": "2"
+  }
+]

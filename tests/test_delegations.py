@@ -36,3 +36,12 @@ def test_sentence_is_cut_from_original_text():
     d = detect(text)[0]
     assert d.sentence == "وتُبيّن اللائحة الحالات المستثناة؛"
     assert text[d.start:d.end] == d.phrase
+
+
+def test_named_minister():
+    assert kinds("ويضع وزير العدل أنموذج إقرار يوقعه طالب القيد.") == [("minister", "decision")]
+    assert kinds("يشكل وزير العدل بقرار منه لجنة أو أكثر.") == [("minister", "decision")]
+
+
+def test_citation_of_existing_decision_is_not_a_delegation():
+    assert detect("قبل صدور قرار مجلس الوزراء ذي الرقم (116) والتاريخ 12 / 7 / 1400 هـ") == []
