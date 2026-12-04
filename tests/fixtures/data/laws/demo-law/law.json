@@ -1,0 +1,10 @@
+{
+  "slug": "demo-law", "title": "نظام تجريبي", "kind": "law", "issuer": null, "status": "ساري",
+  "issued_hijri": "1440/01/01", "published_hijri": "1440/01/10", "instruments": "مرسوم ملكي رقم (م/0)",
+  "parent": null, "source": {"name": "test", "url": "about:test", "sha256": null, "fetched_at": null},
+  "note": "بيانات اختبار وليست نظامًا حقيقيًا",
+  "articles": [
+    {"n": 1, "label": "المادة الأولى", "text": "يُقصد بالأَلفاظ الآتية المعاني المبينة أمامها.", "changed": false, "amendments": []},
+    {"n": 2, "label": "المادة الثانية", "text": "يُصدر الوزير القرار اللازم لتنظيم مزاولة المهنة.", "changed": true, "amendments": ["عُدلت بموجب المرسوم الملكي رقم (م/1)."]}
+  ]
+}
