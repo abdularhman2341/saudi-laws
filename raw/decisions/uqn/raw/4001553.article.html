@@ -1,0 +1,164 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="4001553" />
+        <input type="hidden" id="article_visit_count" value="480" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/decisions-and-regulations/4001553" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=لائحة المتطلبات الاقتصادية الفعلية للمناطق الاقتصادية الخاصة https://www.uqn.gov.sa/decisions-and-regulations/4001553" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=لائحة المتطلبات الاقتصادية الفعلية للمناطق الاقتصادية الخاصة https://www.uqn.gov.sa/decisions-and-regulations/4001553" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+
+                
+                <h1 class="article-title">لائحة المتطلبات الاقتصادية الفعلية للمناطق الاقتصادية الخاصة</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1448-2-24
+                        الموافق
+                        07-08-2026
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <table cellpadding="7" cellspacing="0" dir="ltr"><colgroup></colgroup><tbody><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Chapter One: General Provisions</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>الفصل الأول: أحكام عامة</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article One (1): Definitions</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة الأولى (1): التعريفات</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>A-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Wherever contained herein, the following terms and expressions shall have the meanings ascribed thereto unless the context otherwise requires:</p></td><td dir="rtl"><p>يكون للكلمات والعبارات الآتية –أينما وردت في هذه اللائحة– المعاني المبينة أمام كلٍّ منها ما لم يقتضِ سياق النص خلاف ذلك:</p></td><td dir="rtl"><p>أ-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>1‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Kingdom: The Kingdom of Saudi Arabia.</p></td><td dir="rtl"><p>المملكة: المملكة العربية السعودية.</p></td><td dir="rtl"><p>1‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>2‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Authority: Zakat, Tax and Customs Authority.</p></td><td dir="rtl"><p>الهيئة: هيئة الزكاة والضريبة والجمارك.</p></td><td dir="rtl"><p>2‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>3‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Regulations: Economic Substance Requirements Regulations of Special Economic Zones</p></td><td dir="rtl"><p>اللائحة: لائحة المتطلبات الاقتصادية الفعلية للمناطق الاقتصادية الخاصة.</p></td><td dir="rtl"><p>3‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>4‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Governing Body: Economic Cities and Special Zones Authority.</p></td><td dir="rtl"><p>الجهة المختصة: هيئة المدن والمناطق الاقتصادية الخاصة.</p></td><td dir="rtl"><p>4‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>5‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Statute: The statute of The Governing Body issued by the royal decree No. (A19) dated 10�31431H, and any amendments thereto.</p></td><td dir="rtl"><p>التنظيم: تنظيم الجهة المختصة، الصادر بموجب الأمر الملكي رقم (أ‏/19) وتاريخ 10‏/3‏/1431هـ، وأي تعديلات تطرأ عليه.</p></td><td dir="rtl"><p>5‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>6‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Zone: King Abdullah Economic City's Special Economic Zone, Ras Al-Khair Special Economic Zone, Jazan Special Economic Zone, and Cloud Computing Special Economic Zone established pursuant to Council of Ministers Resolution No. (233) dated 29‏/3‏/1444H..</p></td><td dir="rtl"><p>المنطقة: المنطقة الاقتصادية الخاصة بمدينة الملك عبدالله الاقتصادية، والمنطقة الاقتصادية الخاصة برأس الخير، والمنطقة الاقتصادية الخاصة بجازان، والمنطقة الاقتصادية الخاصة للحوسبة السحابية والمعلوماتية المنشأة بموجب قرار مجلس الوزراء رقم (233) وتاريخ 29‏/3‏/1444هـ.</p></td><td dir="rtl"><p>6‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>7‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Exemptions and Incentives : The tax and customs exemptions and incentives available for the Licensed Entityin the Zone, as referred to in the Statute.</p></td><td dir="rtl"><p>الإعفاءات والحوافز: الإعفاءات والحوافز الضريبية والجمركية المقدمة للمنشأة المرخصة في المنطقة على النحو المشار إليه في التنظيم.</p></td><td dir="rtl"><p>7‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>8‏-</p><p><br> </br></p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Qualified Activities: The activities that shall qualify for the exemptions, incentives, and exceptions approved for the Zone.</p></td><td dir="rtl"><p>الأنشطة المؤهلة: الأنشطة المؤهلة للحصول على الإعفاءات والحوافز والاستثناءات المعتمدة للمنطقة.</p></td><td dir="rtl"><p>8‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>9‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Licensed Entity: Any entity licensed to conduct activities in the Zone in accordance with the Regulations of the Special Economic Zones issued pursuant to Council of Ministers Resolution No. (468) dated 10‏/7‏/1447H.</p></td><td dir="rtl"><p>المنشأة المرخصة: أي منشأة يرخص لها بممارسة الأنشطة في المنطقة بموجب اللوائح التنظيمية للمناطق الاقتصادية الخاصة، الصادرة بموجب قرار مجلس الوزراء رقم (468) وتاريخ 10‏/7‏/1447هـ.</p></td><td dir="rtl"><p>9‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>10‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Economic Substance Requirements: The requirements to be met by the Licensed Entityto verify that it carries out actual economic activities in the Zone, as prescribed in Article Three (3) of these Regulations.</p></td><td dir="rtl"><p>المتطلبات الاقتصادية الفعلية: المتطلبات التي يجب استيفاؤها من قِبل المنشأة المرخصة للتحقق من ممارستها لأنشطة اقتصادية فعلية في المنطقة، والمنصوص عليها ضمن المادة الثالثة (3) من هذه اللائحة.</p></td><td dir="rtl"><p>10‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>11‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Intellectual Property Assets: any intellectual property rights, including copyright and related rights, patents, trademarks, industrial models, plant varieties and layout designs for integrated circuits.</p></td><td dir="rtl"><p>أصول الملكية الفكرية: أي حقوق للملكية الفكرية وتشمل حق المؤلف والحقوق المجاورة وبراءات الاختراع والعلامات التجارية والنماذج الصناعية والأصناف النباتية والتصميمات التخطيطية للدارات المتكاملة.</p></td><td dir="rtl"><p>11‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>12‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Financial Year: The accounting fiscal year of the Licensed Entity.</p></td><td dir="rtl"><p>السنة المالية :السنة الضريبية للمنشأة المرخصة.</p></td><td dir="rtl"><p>12‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>B-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Notwithstanding Paragraph (A) of this Article, any term or expression used in these Regulations which is not defined in this Article shall be defined and interpreted according to the following reference in the order in which they appear:</p><p>1‏- Legislations in force in the zone.</p><p>2‏- Zakat, Tax, and Customs laws in force in the Kingdom.</p><p>3‏- Legislations in force in the Kingdom.</p></td><td dir="rtl"><p>فيما عدا ما نصت عليه الفقرة (أ) من هذه المادة، أي كلمة أو عبارة لم يرد لها تعريف محدد في هذه اللائحة يتم تعريفها وتفسيرها وفقًا للمراجع الآتية وبحسب الترتيب الوارد ذكره:</p><p>1‏- التشريعات المعمول بها في المنطقة.</p><p>2‏- الأنظمة الزكوية والضريبية والجمركية المعمول بها في المملكة.</p><p>3‏- التشريعات المعمول بها في المملكة.</p><p><br> </br></p></td><td dir="rtl"><p>ب-</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Two (2): Purpose of the Regulation</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة الثانية (2): الغرض من اللائحة</p></td></tr><tr><td colspan="2" dir="rtl"><p>This Regulation are for the purpose of prescribing the Economic Substance Requirements to be met by the Licensed Entity in the Zone and its relevant provisions.</p></td><td colspan="3" dir="rtl"><p><a name="_Hlk129788954"></a>تهدف هذه اللائحة إلى تحديد المتطلبات الاقتصادية الفعلية التي يجب استيفاؤها من قِبل المنشأة المرخصة في المنطقة والأحكام ذات الصلة.</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Three (3): Scope of Application of the Regulation</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة الثالثة (3): نطاق سريان اللائحة</p></td></tr><tr><td colspan="2" dir="rtl"><p>The Regulations shall apply to all Licensed Entities to carry out Qualified Activities in the Zone.</p></td><td colspan="3" dir="rtl"><p>تسري اللائحة على كافة المنشآت المرخصة لممارسة الأنشطة المؤهلة في المنطقة.</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Chapter Two: Economic Substance Requirements</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>الفصل الثاني: المتطلبات الاقتصادية الفعلية</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Four (4): Economic Substance Requirements</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة الرابعة (4): المتطلبات الاقتصادية الفعلية</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>A-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Licensed Entityshall meet the following Economic Substance Requirements every year, beginning from the first Financial Year in which the Qualified Activities are carried out:</p></td><td dir="rtl"><p>على المنشأة المرخصة أن تستوفي المتطلبات الاقتصادية الفعلية الآتية بشكل سنوي، وذلك اعتبارًا من أول سنة مالية تمارس فيها الأنشطة المؤهلة:</p></td><td dir="rtl"><p>أ-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>1‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Licensed Entitymust have adequate premises and assets that are suitable for conducting his Qualified Activities in the Zone.</p></td><td dir="rtl"><p>أن يكون لدى المنشأة المرخصة المكان المناسب والأصول المناسبة لممارسة الأنشطة المؤهلة في المنطقة.</p></td><td dir="rtl"><p>1‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>2‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Licensed Entitymust employ an adequate number of full-time employees (who are physically present in the Zone) during the Financial Year, in proportion to the Qualified Activities, shall include personnel with an employment contract with companies contracting with the Licensed Entity.</p></td><td dir="rtl"><p><a name="_GoBack"></a>أن يعمل لدى المنشأة المرخصة عدد كافٍ من الموظفين المتفرغين خلال السنة المالية (المتواجدين فعليًّا في المنطقة)، وذلك بما يتناسب مع الأنشطة المؤهلة، ويشمل ذلك الموظفين العاملين بمقتضى عقد توظيف لدى الشركات المتعاقدة مع المنشأة المرخصة.</p></td><td dir="rtl"><p>2‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>3‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Licensed Entitymust incur operational expenditures in the Zone, which shall be commensurate with the nature of the Qualified Activities carried out.</p></td><td dir="rtl"><p>أن تتكبد المنشأة المرخصة مصاريف تشغيلية في المنطقة، بما يتناسب مع طبيعة الأنشطة المؤهلة التي يتم ممارستها.</p></td><td dir="rtl"><p>3‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>4‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Qualified Activities of the Licensed Entityshall be directed and managed from within the Zone, including:</p></td><td dir="rtl"><p>أن يتم توجيه وإدارة الأنشطة المؤهلة التي تمارسها المنشأة المرخصة من داخل المنطقة، ويشمل ذلك ما يلي:</p></td><td dir="rtl"><p>4‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>a-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Without prejudice subparagraph (1) of item (B) of this Article, The licensed Entity must have at least one of the directors responsible for managing the Qualified Activities residing in the Kingdom.</p></td><td dir="rtl"><p>مع مراعاة ما ورد ضمن الفقرة الفرعية (1) من الفقرة (ب) من هذه المادة، يشترط أن يكون لدى المنشأة المرخصة مدير واحد -كحد أدنى- من المدراء القائمين على إدارة الأنشطة المؤهلة مقيمًا في المملكة.</p></td><td dir="rtl"><p>أ-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>b-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The management must have the necessary qualifications to manage the Qualified Activities.</p></td><td dir="rtl"><p>أن يكون لدى القائمين على الإدارة المؤهلات اللازمة التي تمكنهم من إدارة الأنشطة المؤهلة.</p></td><td dir="rtl"><p>ب-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>c-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>A number of board of directors’ meetings, or any equivalent board in accordance with the legal form of the Licensed Entity, should be held, during which actual and strategic decisions shall be made and recorded in the meeting minutes, in accordance with the Qualified Activities, provided that the quorum of members of the Board of Directors is reached for these meetings in the Kingdom.</p></td><td dir="rtl"><p>عقد عدد من اجتماعات مجلس الإدارة، أو أي مجلس مماثل وفقًا للكيان القانوني للمنشأة المرخصة، يتم من خلالها اتخاذ قرارات فعلية واستراتيجية تدون في محاضر، وذلك بما يتناسب مع الأنشطة المؤهلة، على أن يتم استيفاء النصاب النظامي لحضور أعضاء مجلس الإدارة لهذه الاجتماعات في المملكة.</p></td><td dir="rtl"><p>ج-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>B-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Without prejudice the requirements mentioned in paragraphs (A) of this Article, the Licensed Entitythat conducts intellectual property activities must satisfy the following additional requirements:</p></td><td dir="rtl"><p>دون الإخلال بالمتطلبات المذكورة في الفقرة (أ) من هذه المادة، على المنشأة المرخصة التي تمارس أنشطة الملكية الفكرية أن تستوفي المتطلبات الإضافية الآتية:</p></td><td dir="rtl"><p>ب-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>1‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>At least 50% of the directors managing the Qualified Activities must be residents of the Kingdom.</p></td><td dir="rtl"><p>أن يكون خمسون في المائة (50%) على الأقل من المدراء القائمين على إدارة الأنشطة المؤهلة مقيمين في المملكة.</p></td><td dir="rtl"><p>1‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>2‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Licensed Entitymust provide a detailed business plan demonstrating the commercial rationale for holding the Intellectual Property Assets in the Zone.</p></td><td dir="rtl"><p>أن تقدم المنشأة المرخصة خطة عمل مفصلة توضح الأساس التجاري للاحتفاظ بأصول الملكية الفكرية في المنطقة.</p></td><td dir="rtl"><p>2‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>3‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Licensed Entitymust provide detailed employee information, including level of experience, type of contracts, qualifications, and duration of employment.</p></td><td dir="rtl"><p>أن تقدم المنشأة المرخصة معلومات مفصلة عن العاملين لديها، بما في ذلك مستوى الخبرة ونوع العقود والمؤهلات ومدة التوظيف.</p></td><td dir="rtl"><p>3‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>4‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Making strategic decisions and managing and bearing risks related to Intellectual Property Assets in The Zone.</p></td><td dir="rtl"><p><a name="_Hlk140153374"></a>أن تُتخذ القرارات الاستراتيجية وإدارة وتحمل المخاطر المرتبطة بأصول الملكية الفكرية داخل المنطقة.</p></td><td dir="rtl"><p>4‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>5‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The activity of the Licensed Entitymust not be limited to marketing Intellectual Property Assets.</p></td><td dir="rtl"><p>ألا يقتصر نشاط المنشأة المرخصة على تسويق أصول الملكية الفكرية.</p></td><td dir="rtl"><p>5‏-</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Five (5): Intellectual Property Activities</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة الخامسة (5): أنشطة الملكية الفكرية</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>1‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The intellectual property activities are considered within the Qualified Activities according to the classification issued from the Governing Body.</p></td><td dir="rtl"><p>يُعد نطاق أنشطة الملكية الفكرية ضمن الأنشطة المؤهلة وفقًا لتصنيف الأنشطة المؤهلة الصادر عن الجهة المختصة.</p></td><td dir="rtl"><p>1‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>2‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>Incentives and Exemptions are not applicable to income from intellectual property activities related to marketing intangibles.</p></td><td dir="rtl"><p>لا يتم تطبيق الحوافز والإعفاءات على الدخل الناتج عن أنشطة الملكية الفكرية المتعلقة بتسويق أصول الملكية الفكرية.</p></td><td dir="rtl"><p>2‏-</p></td></tr><tr><td dir="rtl" style="width: 10px;"><p>3‏-</p></td><td colspan="2" dir="rtl" style="width: 333px;"><p>The Governor of the Authority may issue the necessary decisions for the implementation of the provisions of this Article.</p></td><td dir="rtl"><p>لمحافظ الهيئة أن يصدر القرارات اللازمة لتنفيذ أحكام هذه المادة.</p></td><td dir="rtl"><p>3‏-</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Chapter Three: Tax Procedures</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>الفصل الثالث: الإجراءات الضريبية</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Six (6): Economic Substance Requirements Return</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة السادسة (6): إقرار المتطلبات الاقتصادية الفعلية</p></td></tr><tr><td colspan="2" dir="rtl"><p>The Licensed Entitymust file an annual return using the prescribed form provided by the Authority and according to the procedures specified by it, for the purpose of verifying compliance with the Economic Substance Requirement.</p></td><td colspan="3" dir="rtl"><p>على المنشأة المرخصة أن تقدم إقرارًا سنويًّا باستخدام النموذج الذي تعده الهيئة وفقًا للإجراءات المحددة من قبلها، وذلك للتحقق من استيفاء المتطلبات الاقتصادية الفعلية.</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Chapter Four: Final Provisions</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>الفصل الرابع: أحكام ختامية</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Seven (7): Penalties and Violations</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة السابعة (7): المخالفات والعقوبات</p></td></tr><tr><td colspan="2" dir="rtl"><p>In the event of violation of any of Economic Substance Requirements, the penalties issued by the Governing Body shall be applied.</p></td><td colspan="3" dir="rtl"><p>في حال مخالفة المنشأة المرخصة للمتطلبات الاقتصادية الفعلية، تطبق بهذا الشأن العقوبات الصادرة عن الجهة المختصة.</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Eight (8): Guidance</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة الثامنة (8): الإرشادات</p></td></tr><tr><td colspan="2" dir="rtl"><p>The Authority shall issue detailed guidance or explanatory material with respect to the provisions of this Regulations.</p></td><td colspan="3" dir="rtl"><p>تصدر الهيئة إرشادات مفصلة أو مواد توضيحية فيما يتعلق بتطبيق أحكام هذه اللائحة.</p></td></tr><tr><td bgcolor="#ffffff" colspan="2" dir="rtl"><p>Article Nine (9): Effectiveness of the Regulation</p></td><td bgcolor="#ffffff" colspan="3" dir="rtl"><p>المادة التاسعة (9): سريان اللائحة</p></td></tr><tr><td colspan="2" dir="rtl"><p>This Regulation shall be published in the Official Gazette, and deemed effective from the date of its publication.</p></td><td colspan="3" dir="rtl"><p>تُنشر هذه اللائحة في الجريدة الرسمية، وتعد نافذة من تاريخ نشرها.</p></td></tr></tbody></table><p> </p>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                        <div class="article-tags no-print">
+                
+                                                <a href="https://www.uqn.gov.sa/search?query=%D9%84%D8%A7%D8%A6%D8%AD%D8%A9+%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA+%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9+%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A%D8%A9+%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82+%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9+%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9" class="article-tag">لائحة المتطلبات الاقتصادية الفعلية للمناطق الاقتصادية الخاصة</a>
+                                            </div>
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>
