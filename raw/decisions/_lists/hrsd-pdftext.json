@@ -1,0 +1,1442 @@
+{
+ "04042024/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.218,
+   "pdfminer": 0.006
+  },
+  "chars": 8581,
+  "low_quality": false
+ },
+ "071120231/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.119,
+   "pdfminer": 0.002
+  },
+  "chars": 3702,
+  "low_quality": false
+ },
+ "1143587/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.033,
+   "pdfminer": 0.126
+  },
+  "chars": 49787,
+  "low_quality": false
+ },
+ "1169998/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.058,
+   "pdfminer": 0.2
+  },
+  "chars": 5956,
+  "low_quality": false
+ },
+ "1170000/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.05,
+   "pdfminer": 0.188
+  },
+  "chars": 9405,
+  "low_quality": false
+ },
+ "1170010/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.056,
+   "pdfminer": 0.198
+  },
+  "chars": 10714,
+  "low_quality": false
+ },
+ "1170011/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.091,
+   "pdfminer": 0.198
+  },
+  "chars": 9644,
+  "low_quality": false
+ },
+ "1170706/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.171,
+   "pdfminer": 0.005
+  },
+  "chars": 5309,
+  "low_quality": false
+ },
+ "1172483/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.0
+  },
+  "chars": 5840,
+  "low_quality": true
+ },
+ "1203/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.166,
+   "pdfminer": 0.005
+  },
+  "chars": 5982,
+  "low_quality": false
+ },
+ "1204/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.033,
+   "pdfminer": 0.215
+  },
+  "chars": 8310,
+  "low_quality": false
+ },
+ "122603/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 2252,
+  "low_quality": true
+ },
+ "122611/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1595,
+  "low_quality": true
+ },
+ "145268/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1345,
+  "low_quality": true
+ },
+ "1512363210/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.179,
+   "pdfminer": 0.005
+  },
+  "chars": 12206,
+  "low_quality": false
+ },
+ "181120241/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.007,
+   "pdfminer": 0.076
+  },
+  "chars": 20249,
+  "low_quality": false
+ },
+ "231900/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.117,
+   "pdfminer": 0.003
+  },
+  "chars": 26710,
+  "low_quality": false
+ },
+ "232505/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 6840,
+  "low_quality": true
+ },
+ "298498/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 2230,
+  "low_quality": true
+ },
+ "298522/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 2166,
+  "low_quality": true
+ },
+ "315807/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.14,
+   "pdfminer": 0.004
+  },
+  "chars": 1831,
+  "low_quality": false
+ },
+ "70781/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.039,
+   "pdfminer": 0.174
+  },
+  "chars": 14659,
+  "low_quality": false
+ },
+ "7080901/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.026,
+   "pdfminer": 0.01
+  },
+  "chars": 1160,
+  "low_quality": true
+ },
+ "7080901/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.029,
+   "pdfminer": 0.012
+  },
+  "chars": 1193,
+  "low_quality": true
+ },
+ "7080901/file3.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.087,
+   "pdfminer": 0.013
+  },
+  "chars": 965,
+  "low_quality": false
+ },
+ "731753/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.133,
+   "pdfminer": 0.002
+  },
+  "chars": 9885,
+  "low_quality": false
+ },
+ "746029/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.036,
+   "pdfminer": 0.183
+  },
+  "chars": 7385,
+  "low_quality": false
+ },
+ "746687/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.131,
+   "pdfminer": 0.003
+  },
+  "chars": 4994,
+  "low_quality": false
+ },
+ "756520/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.119,
+   "pdfminer": 0.0
+  },
+  "chars": 1559,
+  "low_quality": false
+ },
+ "795474/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.18,
+   "pdfminer": 0.01
+  },
+  "chars": 8163,
+  "low_quality": false
+ },
+ "795476/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.046,
+   "pdfminer": 0.194
+  },
+  "chars": 27708,
+  "low_quality": false
+ },
+ "795477/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.153,
+   "pdfminer": 0.006
+  },
+  "chars": 48383,
+  "low_quality": false
+ },
+ "795483/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.166,
+   "pdfminer": 0.014
+  },
+  "chars": 15995,
+  "low_quality": false
+ },
+ "813383/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.102,
+   "pdfminer": 0.01
+  },
+  "chars": 54776,
+  "low_quality": false
+ },
+ "813564/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.019,
+   "pdfminer": 0.146
+  },
+  "chars": 12697,
+  "low_quality": false
+ },
+ "813564/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.032,
+   "pdfminer": 0.159
+  },
+  "chars": 10287,
+  "low_quality": false
+ },
+ "813564/file3.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.123
+  },
+  "chars": 8072,
+  "low_quality": false
+ },
+ "835528/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.107,
+   "pdfminer": 0.001
+  },
+  "chars": 107830,
+  "low_quality": false
+ },
+ "836903/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.14,
+   "pdfminer": 0.0
+  },
+  "chars": 2265,
+  "low_quality": false
+ },
+ "841018/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.048,
+   "pdfminer": 0.179
+  },
+  "chars": 23781,
+  "low_quality": false
+ },
+ "841018/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.206,
+   "pdfminer": 0.004
+  },
+  "chars": 8470,
+  "low_quality": false
+ },
+ "841018/file4.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.048,
+   "pdfminer": 0.179
+  },
+  "chars": 23781,
+  "low_quality": false
+ },
+ "841045/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.042,
+   "pdfminer": 0.182
+  },
+  "chars": 13302,
+  "low_quality": false
+ },
+ "898436/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.191,
+   "pdfminer": 0.002
+  },
+  "chars": 7640,
+  "low_quality": false
+ },
+ "952023/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.035,
+   "pdfminer": 0.001
+  },
+  "chars": 4467,
+  "low_quality": true
+ },
+ "975211/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.093
+  },
+  "chars": 2707,
+  "low_quality": false
+ },
+ "975255/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.18,
+   "pdfminer": 0.004
+  },
+  "chars": 7526,
+  "low_quality": false
+ },
+ "evidence-091/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.152,
+   "pdfminer": 0.002
+  },
+  "chars": 9563,
+  "low_quality": false
+ },
+ "evidence-092/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.096,
+   "pdfminer": 0.0
+  },
+  "chars": 2507,
+  "low_quality": false
+ },
+ "evidence-093/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.029,
+   "pdfminer": 0.127
+  },
+  "chars": 32035,
+  "low_quality": false
+ },
+ "evidence-094/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1399,
+  "low_quality": true
+ },
+ "evidence-094/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.022,
+   "pdfminer": 0.105
+  },
+  "chars": 10752,
+  "low_quality": false
+ },
+ "evidence-096/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.027,
+   "pdfminer": 0.14
+  },
+  "chars": 9013,
+  "low_quality": false
+ },
+ "evidence-097/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.133,
+   "pdfminer": 0.132
+  },
+  "chars": 2045,
+  "low_quality": false
+ },
+ "evidence-097/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.006,
+   "pdfminer": 0.084
+  },
+  "chars": 12786,
+  "low_quality": false
+ },
+ "evidence-099/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.071,
+   "pdfminer": 0.003
+  },
+  "chars": 7217,
+  "low_quality": false
+ },
+ "evidence-100/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.026,
+   "pdfminer": 0.137
+  },
+  "chars": 9568,
+  "low_quality": false
+ },
+ "evidence-101/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.053,
+   "pdfminer": 0.186
+  },
+  "chars": 20817,
+  "low_quality": false
+ },
+ "evidence-102/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.038,
+   "pdfminer": 0.002
+  },
+  "chars": 9699,
+  "low_quality": true
+ },
+ "evidence-103/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.128
+  },
+  "chars": 6772,
+  "low_quality": false
+ },
+ "evidence-104/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.083,
+   "pdfminer": 0.0
+  },
+  "chars": 245,
+  "low_quality": false
+ },
+ "evidence-106/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.056,
+   "pdfminer": 0.163
+  },
+  "chars": 8393,
+  "low_quality": false
+ },
+ "evidence-107/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1574,
+  "low_quality": true
+ },
+ "evidence-107/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.143,
+   "pdfminer": 0.002
+  },
+  "chars": 14337,
+  "low_quality": false
+ },
+ "evidence-108/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.148
+  },
+  "chars": 10803,
+  "low_quality": false
+ },
+ "evidence-109/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.146
+  },
+  "chars": 10195,
+  "low_quality": false
+ },
+ "evidence-110/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.029,
+   "pdfminer": 0.145
+  },
+  "chars": 7329,
+  "low_quality": false
+ },
+ "evidence-111/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.029,
+   "pdfminer": 0.147
+  },
+  "chars": 8818,
+  "low_quality": false
+ },
+ "evidence-112/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.034,
+   "pdfminer": 0.147
+  },
+  "chars": 8845,
+  "low_quality": false
+ },
+ "evidence-113/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.028,
+   "pdfminer": 0.148
+  },
+  "chars": 8974,
+  "low_quality": false
+ },
+ "evidence-114/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.033,
+   "pdfminer": 0.152
+  },
+  "chars": 8536,
+  "low_quality": false
+ },
+ "evidence-115/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.175,
+   "pdfminer": 0.0
+  },
+  "chars": 8037,
+  "low_quality": false
+ },
+ "evidence-118/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.036,
+   "pdfminer": 0.165
+  },
+  "chars": 11281,
+  "low_quality": false
+ },
+ "evidence-119/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.171,
+   "pdfminer": 0.002
+  },
+  "chars": 19253,
+  "low_quality": false
+ },
+ "evidence-121/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.114,
+   "pdfminer": 0.001
+  },
+  "chars": 8319,
+  "low_quality": false
+ },
+ "evidence-121/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.0
+  },
+  "chars": 1199,
+  "low_quality": true
+ },
+ "evidence-122/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.155,
+   "pdfminer": 0.003
+  },
+  "chars": 73016,
+  "low_quality": false
+ },
+ "evidence-123/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.138,
+   "pdfminer": 0.002
+  },
+  "chars": 8182,
+  "low_quality": false
+ },
+ "evidence-124/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.133,
+   "pdfminer": 0.003
+  },
+  "chars": 8828,
+  "low_quality": false
+ },
+ "evidence-127/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.042,
+   "pdfminer": 0.0
+  },
+  "chars": 5805,
+  "low_quality": true
+ },
+ "evidence-128/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.117,
+   "pdfminer": 0.003
+  },
+  "chars": 10242,
+  "low_quality": false
+ },
+ "evidence-129/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.154
+  },
+  "chars": 8608,
+  "low_quality": false
+ },
+ "evidence-130/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.157,
+   "pdfminer": 0.002
+  },
+  "chars": 8740,
+  "low_quality": false
+ },
+ "evidence-131/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.084,
+   "pdfminer": 0.001
+  },
+  "chars": 10450,
+  "low_quality": false
+ },
+ "evidence-132/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.128,
+   "pdfminer": 0.002
+  },
+  "chars": 9191,
+  "low_quality": false
+ },
+ "evidence-133/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.149,
+   "pdfminer": 0.002
+  },
+  "chars": 9864,
+  "low_quality": false
+ },
+ "evidence-134/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.022,
+   "pdfminer": 0.134
+  },
+  "chars": 10662,
+  "low_quality": false
+ },
+ "evidence-135/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.166,
+   "pdfminer": 0.001
+  },
+  "chars": 13956,
+  "low_quality": false
+ },
+ "evidence-136/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.108,
+   "pdfminer": 0.004
+  },
+  "chars": 4465,
+  "low_quality": false
+ },
+ "evidence-137/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.024,
+   "pdfminer": 0.147
+  },
+  "chars": 7202,
+  "low_quality": false
+ },
+ "evidence-138/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.151,
+   "pdfminer": 0.002
+  },
+  "chars": 9814,
+  "low_quality": false
+ },
+ "evidence-139/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.079,
+   "pdfminer": 0.003
+  },
+  "chars": 12377,
+  "low_quality": false
+ },
+ "evidence-140/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.023,
+   "pdfminer": 0.124
+  },
+  "chars": 9721,
+  "low_quality": false
+ },
+ "evidence-141/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.029,
+   "pdfminer": 0.134
+  },
+  "chars": 7147,
+  "low_quality": false
+ },
+ "evidence-142/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.08,
+   "pdfminer": 0.0
+  },
+  "chars": 2846,
+  "low_quality": false
+ },
+ "evidence-143/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.198,
+   "pdfminer": 0.0
+  },
+  "chars": 27642,
+  "low_quality": false
+ },
+ "evidence-144/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.011,
+   "pdfminer": 0.151
+  },
+  "chars": 12508,
+  "low_quality": false
+ },
+ "evidence-146/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.148,
+   "pdfminer": 0.005
+  },
+  "chars": 13524,
+  "low_quality": false
+ },
+ "evidence-147/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.036,
+   "pdfminer": 0.0
+  },
+  "chars": 18433,
+  "low_quality": true
+ },
+ "evidence-148/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.119,
+   "pdfminer": 0.002
+  },
+  "chars": 12025,
+  "low_quality": false
+ },
+ "evidence-149/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.027,
+   "pdfminer": 0.121
+  },
+  "chars": 14662,
+  "low_quality": false
+ },
+ "evidence-150/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.024,
+   "pdfminer": 0.166
+  },
+  "chars": 8670,
+  "low_quality": false
+ },
+ "evidence-151/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.144,
+   "pdfminer": 0.001
+  },
+  "chars": 13230,
+  "low_quality": false
+ },
+ "evidence-151/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.022,
+   "pdfminer": 0.019
+  },
+  "chars": 5106,
+  "low_quality": true
+ },
+ "evidence-152/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.031,
+   "pdfminer": 0.113
+  },
+  "chars": 10443,
+  "low_quality": false
+ },
+ "evidence-154/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.01,
+   "pdfminer": 0.104
+  },
+  "chars": 49531,
+  "low_quality": false
+ },
+ "evidence-155/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.005,
+   "pdfminer": 0.077
+  },
+  "chars": 41126,
+  "low_quality": false
+ },
+ "evidence-156/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.011,
+   "pdfminer": 0.106
+  },
+  "chars": 24949,
+  "low_quality": false
+ },
+ "evidence-157/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.0
+  },
+  "chars": 1697,
+  "low_quality": true
+ },
+ "evidence-158/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.0
+  },
+  "chars": 8241,
+  "low_quality": true
+ },
+ "evidence-158/file4.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.02,
+   "pdfminer": 0.152
+  },
+  "chars": 4171,
+  "low_quality": false
+ },
+ "evidence-159/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.0
+  },
+  "chars": 4969,
+  "low_quality": true
+ },
+ "evidence-160/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.0,
+   "pdfminer": 0.0
+  },
+  "chars": 4661,
+  "low_quality": true
+ },
+ "evidence-161/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.131,
+   "pdfminer": 0.005
+  },
+  "chars": 6401,
+  "low_quality": false
+ },
+ "evidence-163/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.024,
+   "pdfminer": 0.141
+  },
+  "chars": 4913,
+  "low_quality": false
+ },
+ "evidence-164/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1681680,
+  "low_quality": true
+ },
+ "evidence-165/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.146,
+   "pdfminer": 0.002
+  },
+  "chars": 77523,
+  "low_quality": false
+ },
+ "evidence-166/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.002,
+   "pdfminer": 0.024
+  },
+  "chars": 7957,
+  "low_quality": true
+ },
+ "evidence-167/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.016,
+   "pdfminer": 0.0
+  },
+  "chars": 5059,
+  "low_quality": true
+ },
+ "evidence-167/file5.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.031,
+   "pdfminer": 0.136
+  },
+  "chars": 32273,
+  "low_quality": false
+ },
+ "evidence-168/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.107,
+   "pdfminer": 0.001
+  },
+  "chars": 13529,
+  "low_quality": false
+ },
+ "evidence-169/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.107,
+   "pdfminer": 0.001
+  },
+  "chars": 13529,
+  "low_quality": false
+ },
+ "evidence-171/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.08,
+   "pdfminer": 0.0
+  },
+  "chars": 200,
+  "low_quality": false
+ },
+ "evidence-172/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.129,
+   "pdfminer": 0.004
+  },
+  "chars": 299305,
+  "low_quality": false
+ },
+ "evidence-172/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.129,
+   "pdfminer": 0.004
+  },
+  "chars": 309733,
+  "low_quality": false
+ },
+ "evidence-172/file3.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.128,
+   "pdfminer": 0.004
+  },
+  "chars": 311886,
+  "low_quality": false
+ },
+ "evidence-173/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.137,
+   "pdfminer": 0.002
+  },
+  "chars": 5765,
+  "low_quality": false
+ },
+ "evidence-173/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.133,
+   "pdfminer": 0.0
+  },
+  "chars": 5131,
+  "low_quality": false
+ },
+ "evidence-173/file3.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.157,
+   "pdfminer": 0.004
+  },
+  "chars": 58630,
+  "low_quality": false
+ },
+ "evidence-174/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.062,
+   "pdfminer": 0.0
+  },
+  "chars": 16861,
+  "low_quality": false
+ },
+ "evidence-176/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.017,
+   "pdfminer": 0.111
+  },
+  "chars": 107003,
+  "low_quality": false
+ },
+ "evidence-177/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.054,
+   "pdfminer": 0.002
+  },
+  "chars": 36677,
+  "low_quality": true
+ },
+ "evidence-180/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.009,
+   "pdfminer": 0.112
+  },
+  "chars": 24852,
+  "low_quality": false
+ },
+ "evidence-181/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.192,
+   "pdfminer": 0.001
+  },
+  "chars": 9753,
+  "low_quality": false
+ },
+ "procedure-079/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.054,
+   "pdfminer": 0.192
+  },
+  "chars": 7940,
+  "low_quality": false
+ },
+ "procedure-080/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.137,
+   "pdfminer": 0.0
+  },
+  "chars": 2819,
+  "low_quality": false
+ },
+ "regulation-032/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.016,
+   "pdfminer": 0.161
+  },
+  "chars": 20677,
+  "low_quality": false
+ },
+ "regulation-033/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.052,
+   "pdfminer": 0.166
+  },
+  "chars": 7483,
+  "low_quality": false
+ },
+ "regulation-033/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.083,
+   "pdfminer": 0.185
+  },
+  "chars": 12906,
+  "low_quality": false
+ },
+ "regulation-034/file3.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.001,
+   "pdfminer": 0.056
+  },
+  "chars": 23135,
+  "low_quality": true
+ },
+ "regulation-035/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.162
+  },
+  "chars": 10758,
+  "low_quality": false
+ },
+ "regulation-035/file2.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1275,
+  "low_quality": true
+ },
+ "regulation-037/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.025,
+   "pdfminer": 0.175
+  },
+  "chars": 49037,
+  "low_quality": false
+ },
+ "regulation-038/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 1122,
+  "low_quality": true
+ },
+ "regulation-038/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.057,
+   "pdfminer": 0.243
+  },
+  "chars": 12322,
+  "low_quality": false
+ },
+ "regulation-039/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.032,
+   "pdfminer": 0.178
+  },
+  "chars": 48855,
+  "low_quality": false
+ },
+ "regulation-042/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.039,
+   "pdfminer": 0.167
+  },
+  "chars": 33317,
+  "low_quality": false
+ },
+ "regulation-051/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.043,
+   "pdfminer": 0.201
+  },
+  "chars": 8580,
+  "low_quality": false
+ },
+ "regulation-054/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 832,
+  "low_quality": true
+ },
+ "regulation-054/file2.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.043,
+   "pdfminer": 0.19
+  },
+  "chars": 235210,
+  "low_quality": false
+ },
+ "regulation-057/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.051,
+   "pdfminer": 0.164
+  },
+  "chars": 20973,
+  "low_quality": false
+ },
+ "regulation-061/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.03,
+   "pdfminer": 0.0
+  },
+  "chars": 6720,
+  "low_quality": true
+ },
+ "regulation-068/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.02,
+   "pdfminer": 0.167
+  },
+  "chars": 3245,
+  "low_quality": false
+ },
+ "regulation-069/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.038,
+   "pdfminer": 0.187
+  },
+  "chars": 29551,
+  "low_quality": false
+ },
+ "regulation-070/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.059,
+   "pdfminer": 0.17
+  },
+  "chars": 89147,
+  "low_quality": false
+ },
+ "regulation-072/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.049,
+   "pdfminer": 0.234
+  },
+  "chars": 19844,
+  "low_quality": false
+ },
+ "system-089/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.063,
+   "pdfminer": 0.165
+  },
+  "chars": 109287,
+  "low_quality": false
+ },
+ "system-182/file1.pdf": {
+  "reader": "pdfminer",
+  "scores": {
+   "glyph": 0.037,
+   "pdfminer": 0.202
+  },
+  "chars": 10660,
+  "low_quality": false
+ },
+ "system-183/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0.08,
+   "pdfminer": 0.001
+  },
+  "chars": 14363,
+  "low_quality": false
+ },
+ "violations-077/file1.pdf": {
+  "reader": "glyph",
+  "scores": {
+   "glyph": 0,
+   "pdfminer": 0
+  },
+  "chars": 46598,
+  "low_quality": true
+ }
+}

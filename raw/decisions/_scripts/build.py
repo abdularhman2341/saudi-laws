@@ -43,11 +43,12 @@ def write(issuer, key, rec):
 
 def hrsd():
     tlp = os.path.join(ROOT, "hrsd", "_pages", "textlayer.json"); TL = json.load(open(tlp)) if os.path.exists(tlp) else {}
+    ptp = os.path.join(ROOT, "hrsd", "_pages", "pdftext.json"); PT = json.load(open(ptp, encoding="utf-8")) if os.path.exists(ptp) else {}
     base = os.path.join(ROOT, "hrsd"); done = json.load(open(os.path.join(base, "_pages", "fetched.json"), encoding="utf-8")); n = 0
     for path, r in done.items():
         if not r["status"].startswith("200"): continue
         p = os.path.join(base, r["dir"], "page.html"); s = open(p, encoding="utf-8").read()
-        title = html.unescape(re.findall(r"<title>(.*?)</title>", s, re.S)[0]).replace("| HRSD", "").strip()
+        title = html.unescape(re.findall(r"<title>(.*?)</title>", s, re.S)[0]).replace("| HRSD", "").split(" | وزارة")[0].strip()
         fields = {}
         for m in re.finditer(r'field__label">(.*?)</div>\s*<div[^>]*field__item[^>]*>(.*?)</div>', s, re.S):
             fields.setdefault(m.group(1).strip(), htext(m.group(2)))
@@ -68,7 +69,23 @@ def hrsd():
                "law_slug_basis": "named in title/summary" if law_slugs(title + "\n" + summary) else ("default: HRSD labor-sector page" if r["section"] in ("decision", "violations", "procedure") else None),
                "law_articles": law_articles(summary), "articles": None, "text": summary or None,
                "text_kind": "page summary (the instrument itself is the attached PDF; see text_layer_chars: 0 means scanned)",
-               "fields": fields}
+               "summary": summary or None, "fields": fields}
+        pdf_texts = []
+        for f in files:
+            rel = f"{r['dir']}/{f['file']}"; info = PT.get(rel)
+            if info and not info["low_quality"]:
+                pdf_texts.append((rel, info, re.sub(r"\)(\S{1,20})\(", r"(\1)", open(os.path.join(base, rel[:-4] + ".txt"), encoding="utf-8").read())))
+        if pdf_texts:
+            full = "\n\n".join(t for _, _, t in pdf_texts)
+            rec["text_kind"] = "pdf text layer"
+            rec["pdf_text"] = [{"file": rel, "reader": info["reader"], "word_score": info["scores"][info["reader"]], "chars": len(t)} for rel, info, t in pdf_texts]
+            arts = articles_of(full)
+            if arts: rec["articles"], rec["text"] = arts, None
+            else: rec["text"] = full
+            rec["law_articles"] = law_articles(full[:6000]) or rec["law_articles"]
+        elif files:
+            rec["ocr_pending"] = True
+            rec["ocr_reason"] = "scanned (no text layer)" if all((TL.get(f"{r['dir']}/{f['file']}") or 0) <= 200 for f in files) else "text layer unreadable (broken font map)"
         write("hrsd", r["dir"], rec); n += 1
     return n
 
