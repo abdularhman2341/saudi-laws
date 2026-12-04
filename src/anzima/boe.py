@@ -99,16 +99,28 @@ def law_from_parsed(parsed: dict, slug: str, boe_id: str, raw_sha256: str | None
     JSON produced by the statute-sources tools (meta.name/issued/... , articles[].title)."""
     m = parsed["meta"]
     articles = []
+    warnings: list[str] = []
+    used: set[str] = set()
+    prev = 0
     for seq, a in enumerate(parsed["articles"], 1):
-        label = a.get("label") or a.get("title") or ""
+        label = (a.get("label") or a.get("title") or "").strip(" :")
         amendments = a.get("amendments", [])
-        num = article_key(label) or str(seq)
+        key = article_key(label) if _is_article_heading(label) else None
+        if key is None:
+            key = str(prev + 1)
+            warnings.append(f"seq {seq}: heading «{label}» is not an article heading; numbered {key} from order")
+        if key in used:
+            base, k = key, 2
+            while f"{base}~{k}" in used:
+                k += 1
+            key = f"{base}~{k}"
+            warnings.append(f"seq {seq}: number {base} appears twice on the source page; stored as {key}")
+        used.add(key)
+        digits = re.match(r"\d+", key)
+        prev = int(digits.group()) if digits else prev
         status = "repealed" if any(REPEALED.search(x) for x in amendments) else "in_force"
-        articles.append({"num": num, "seq": seq, "label": label.strip(" :"), "text": a["text"],
+        articles.append({"num": key, "seq": seq, "label": label, "text": a["text"],
                          "changed": bool(a.get("changed")), "status": status, "amendments": amendments})
-    nums = [a["num"] for a in articles]
-    if len(set(nums)) != len(nums):
-        raise ValueError(f"duplicate article numbers in {slug}: {[n for n in nums if nums.count(n) > 1]}")
     return {
         "slug": slug,
         "title": m.get("name") or m.get("الاسم", ""),
@@ -129,8 +141,14 @@ def law_from_parsed(parsed: dict, slug: str, boe_id: str, raw_sha256: str | None
         },
         "note": ("نص المادة كما تعرضه صفحة هيئة الخبراء، وهو في المواد المعدّلة غالبًا النص الأصلي؛ "
                  "النص المعدّل في ملاحظات التعديل (amendments)، والأحدث آخرها."),
+        "warnings": warnings,
         "articles": articles,
     }
+
+
+def _is_article_heading(label: str) -> bool:
+    l = label.lstrip("( ")
+    return l.startswith("المادة") or l.startswith("مادة") or (label.startswith("(") and "الباب" not in l and "الفصل" not in l)
 
 
 def to_law(boe_id: str, slug: str, page: str, url: str | None = None) -> dict:

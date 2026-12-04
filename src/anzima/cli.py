@@ -53,6 +53,55 @@ def cmd_detect(slug: str) -> None:
     print(f"{slug}: {len(out)} إحالة ({sum(d['status'] == 'detected' for d in out)} تنتظر المراجعة)")
 
 
+def cmd_import_dir(src: Path, fetched_at: str | None) -> None:
+    import hashlib
+    ids = dict(line.split()[:2] for line in (src / "laws.txt").read_text(encoding="utf-8").splitlines() if line.strip())
+    failed = []
+    for slug, boe_id in ids.items():
+        f = src / f"boe-{slug}.json"
+        if not f.exists():
+            failed.append((slug, "no json"))
+            continue
+        html_file = src / f"boe-{slug}.html"
+        sha = hashlib.sha256(html_file.read_bytes()).hexdigest() if html_file.exists() else None
+        try:
+            law = boe.law_from_parsed(json.loads(f.read_text(encoding="utf-8")), slug, boe_id, sha, fetched_at)
+        except ValueError as e:
+            failed.append((slug, str(e)))
+            continue
+        if law["title"].startswith("اللائحة"):
+            law["kind"] = "executive_regulation"
+        _write(DATA / "laws" / slug / "law.json", law)
+        print(f"{slug}: {len(law['articles'])}")
+    for slug, why in failed:
+        print(f"FAILED {slug}: {why}")
+
+
+def cmd_link_regulations() -> None:
+    """An executive regulation whose slug is <law>-implementing-regulations belongs to <law>.
+    Each still-unreviewed delegation in <law> that expects an executive regulation is linked
+    to it with status "linked"; a person still has to verify it (and point it at an article)."""
+    for reg_file in sorted((DATA / "laws").glob("*-implementing-regulations/law.json")):
+        reg = json.loads(reg_file.read_text(encoding="utf-8"))
+        parent = reg["slug"].removesuffix("-implementing-regulations")
+        parent_dir = DATA / "laws" / parent
+        if not (parent_dir / "law.json").exists():
+            continue
+        reg["parent"], reg["kind"] = parent, "executive_regulation"
+        _write(reg_file, reg)
+        deleg_file = parent_dir / "delegations.json"
+        if not deleg_file.exists():
+            continue
+        dels = json.loads(deleg_file.read_text(encoding="utf-8"))
+        n = 0
+        for d in dels:
+            if d["status"] == "detected" and d["instrument"] == "executive_regulation":
+                d["status"], d["target"] = "linked", {"law": reg["slug"], "article": None}
+                n += 1
+        _write(deleg_file, dels)
+        print(f"{parent} → {reg['slug']}: {n} linked")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(prog="anzima")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -61,7 +110,11 @@ def main() -> None:
     j = sub.add_parser("import-json", help="parsed JSON from the statute-sources tools")
     j.add_argument("file"); j.add_argument("boe_id"); j.add_argument("slug")
     j.add_argument("--raw-sha256"); j.add_argument("--fetched-at")
+    k = sub.add_parser("import-boe-dir", help="a boe-text folder (laws.txt + boe-<slug>.json/.html)")
+    k.add_argument("dir"); k.add_argument("--fetched-at")
     d = sub.add_parser("detect"); d.add_argument("slug")
+    sub.add_parser("detect-all")
+    sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/anzima.db")
     a = ap.parse_args()
     if a.cmd == "fetch-boe":
@@ -73,8 +126,15 @@ def main() -> None:
         law = boe.law_from_parsed(parsed, a.slug, a.boe_id, a.raw_sha256, a.fetched_at)
         _write(DATA / "laws" / a.slug / "law.json", law)
         print(f"{a.slug}: {law['title']} — {len(law['articles'])} مادة")
+    elif a.cmd == "import-boe-dir":
+        cmd_import_dir(Path(a.dir), a.fetched_at)
     elif a.cmd == "detect":
         cmd_detect(a.slug)
+    elif a.cmd == "link-regulations":
+        cmd_link_regulations()
+    elif a.cmd == "detect-all":
+        for f in sorted((DATA / "laws").glob("*/law.json")):
+            cmd_detect(f.parent.name)
     elif a.cmd == "build":
         db = Path(a.db); db.parent.mkdir(parents=True, exist_ok=True)
         print(build(DATA, db))

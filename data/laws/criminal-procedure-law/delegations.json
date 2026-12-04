@@ -1,0 +1,95 @@
+[
+  {
+    "id": "criminal-procedure-law/69/1",
+    "num": "69",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "2 - للمتهم، والمجني عليه، والمدعي بالحق الخاص، ووكيل كل منهم أو محاميه، أن يحضروا إجراءات التحقيق وفق ما تحدده اللوائح اللازمة لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "criminal-procedure-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law/112/1",
+    "num": "112",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "يحدد وزير الداخلية - بناءً على توصية رئيس هيئة التحقيق والادعاء العام - ما يعد من الجرائم الكبيرة الموجبة للتوقيف، وينشر ذلك في الجريدة الرسمية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law/129/1",
+    "num": "129",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "تختص المحكمة العامة في البلد الذي ليس فيه محكمة جزائية بما تختص به المحكمة الجزائية، ما لم يقرر المجلس الأعلى للقضاء خلاف ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law/139/1",
+    "num": "139",
+    "found_in": "text",
+    "phrase": "تبينه اللائحة",
+    "sentence": "يجب على المتهم في الجرائم الكبيرة أن يحضر بنفسه أمام المحكمة مع عدم الإخلال بحقه في الاستعانة بمن يدافع عنه، وإذا لم يكن لديه المقدرة المالية في الاستعانة بمحامٍ، فله أن يطلب من المحكمة أن تندب له محاميًا للدفاع عنه على نفقة الدولة وفقًا لما تبينه اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "criminal-procedure-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law/182/1",
+    "num": "182",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "كل حكم يجب أن يسجل في سجل الأحكام، ما لم يقرر المجلس الأعلى للقضاء خلاف ذلك، ثم يحفظ في ملف الدعوى، وتسلم صورة مصدقة منه لكل من المتهم والمدعي العام، والمدعي بالحق الخاص إن وجد، وبعد اكتسابه صفة القطعية يبلغ رسميًا لمن ترى المحكمة إبلاغه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law/192/1",
+    "num": "192",
+    "found_in": "text",
+    "phrase": "يحدد المجلس",
+    "sentence": "2 - يحدد المجلس الأعلى للقضاء الأحكام التي يكتفى بتدقيقها من محكمة الاستئناف.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law/220/1",
+    "num": "220",
+    "found_in": "text",
+    "phrase": "يُصدر مجلس الوزراء",
+    "sentence": "يُصدر مجلس الوزراء اللائحة التنفيذية لهذا النظام، وذلك بعد إعدادها من وزارة العدل، ووزارة الداخلية، والمجلس الأعلى للقضاء، وهيئة التحقيق والادعاء العام في مدة لا تتجاوز تسعين يومًا من تاريخ العمل بهذا النظام.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "criminal-procedure-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  }
+]

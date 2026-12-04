@@ -1,0 +1,50 @@
+[
+  {
+    "id": "anti-concealment-law-1425/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "ب - يصدر وزير التجارة والصناعة قرارًا بتسمية الموظفين الذين لهم صفة مأموري الضبط، وتتضمن اللائحة التنفيذية ضوابط اختيارهم والإجراءات التي ينبغي عليهم الالتزام بها في أداء أعمالهم.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "anti-concealment-law-1425/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "تمنح بقرار من وزير التجارة والصناعة مكافأة مالية لا تزيد على (30%) ثلاثين في المائة من الغرامات المحكوم بها المحصلة وفقًا لهذا النظام لمن يكشف أو يبلغ – من غير المختصين – عن المخالفين لأحكام المادة (الأولى) من هذا النظام؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "anti-concealment-law-1425/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يجوز بقرار من مجلس الوزراء – بناء على اقتراح من وزير التجارة والصناعة – وضع قواعد لإعطاء حوافز مالية للعاملين على تطبيق أحكام هذا النظام الذين يبذلون جهودًا بارزة في الكشف عن المخالفات.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "anti-concealment-law-1425/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير التجارة والصناعة بعد الاتفاق مع وزير الداخلية اللائحة التنفيذية لهذا النظام، خلال مائة وثمانين يومًا من تاريخ صدوره.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

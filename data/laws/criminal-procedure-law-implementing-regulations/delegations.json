@@ -1,0 +1,74 @@
+[
+  {
+    "id": "criminal-procedure-law-implementing-regulations/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "تبين لعضو الهيئة",
+    "sentence": "1 - إذا تبين لعضو الهيئة المختص بزيارة السجون وأماكن التوقيف وجود مسجون أو موقوف بصفة غير مشروعة، فعليه الرفع عن ذلك لرئيس دائرة التحقيق التي يتبعها لاتخاذ اللازم وفقاً للمادة (الأربعين) من النظام.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law-implementing-regulations/25/2",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "6 - السجلات المشار إليها في المادة (الثامنة والثلاثين) من النظام تكون ورقية أو إلكترونية، ويكون الاتصال بالمسجونين أو الموقوفين وسماع شكواهم بأي طريقة مناسبة تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law-implementing-regulations/71/1",
+    "num": "71",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- إضافة فقرة تحمل الرقم (3) إلى هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (332) وتاريخ 1440/6/14هـ، وتكون بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law-implementing-regulations/97/1",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "3 - تُدفع أتعاب المحامين المندوبين على نفقة الدولة وفق آلية تضعها الوزارة لصرف استحقاقاتهم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law-implementing-regulations/145/1",
+    "num": "145",
+    "found_in": "text",
+    "phrase": "يصدره المجلس",
+    "sentence": "2 - إذا أعيدت القضية إلى المحكمة بعد نقض الحكم من المحكمة العليا، ولم يكن في المحكمة دائرة مختصة غير من نظرها، فتحال القضية إلى أقرب محكمة مختصة في المنطقة، وذلك دون إخلال بما يصدره المجلس في هذا الشأن.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "criminal-procedure-law-implementing-regulations/179/1",
+    "num": "179",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (718) وتاريخ 1445/8/24هـ، لتصبح بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

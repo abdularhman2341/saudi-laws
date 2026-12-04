@@ -1,0 +1,26 @@
+[
+  {
+    "id": "board-of-grievances-procedure-law/8/1",
+    "num": "8",
+    "found_in": "amendment:0",
+    "phrase": "قرار الوزارة",
+    "sentence": "ويجب أن يكون قرار الوزارة برفض التظلم مسبباً.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "board-of-grievances-procedure-law/62/1",
+    "num": "62",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يلغي هذا النظام قواعد المرافعات والإجراءات أمام ديوان المظالم، الصادرة بقرار مجلس الوزراء رقم (190) وتاريخ 16 /11 / 1409هـ، وكل ما يتعارض معه من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

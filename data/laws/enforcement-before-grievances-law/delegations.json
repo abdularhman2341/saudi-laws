@@ -1,0 +1,74 @@
+[
+  {
+    "id": "enforcement-before-grievances-law/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تُنشأ بقرار من المجلس محكمة أو أكثر -بحسب الحاجة- تؤلف من رئيس وعدد كافٍ من القضاة، وتختص بتنفيذ السند والفصل في منازعة تنفيذه، وتباشر اختصاصاتها من خلال دوائر تكوّن كل منها من قاضٍ واحد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-before-grievances-law/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام المتعلقة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-before-grievances-law/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "يرفع طلب التنفيذ بصحيفة يودعها طالب التنفيذ لدى المحكمة المختصة، على أن تتضمن الصحيفة: بيانات رافع الطلب أو من يمثله، وبيانات السند، وأية بيانات أو مرفقات أخرى تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-before-grievances-law/34/1",
+    "num": "34",
+    "found_in": "text",
+    "phrase": "ويصدر المجلس",
+    "sentence": "ويصدر المجلس الضوابط اللازمة لذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-before-grievances-law/35/1",
+    "num": "35",
+    "found_in": "text",
+    "phrase": "ويصدر المجلس",
+    "sentence": "ويصدر المجلس الضوابط اللازمة لذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-before-grievances-law/37/1",
+    "num": "37",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس اللائحة خلال (ثلاثين) يومًا من تاريخ العمل بالنظام، على أن تنشر في الجريدة الرسمية، ويعمل بها بعد نشرها.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

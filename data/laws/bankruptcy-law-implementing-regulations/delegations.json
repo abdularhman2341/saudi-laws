@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bankruptcy-law-implementing-regulations/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "قواعد إدارة الاجتماعات: قواعد يصدرها الوزير لإدارة الاجتماعات المتعلقة بإجراءات الإفلاس.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "bankruptcy-law-implementing-regulations/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- إضافة فقرة فرعية إلى الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (171) وتاريخ 1443/3/20هـ، بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "bankruptcy-law-implementing-regulations/97/1",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "1 - يصدر الوزير -بالتنسيق مع وزير العدل- القواعد المنظمة لإجراءات الإفلاس العابرة للحدود.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "bankruptcy-law-implementing-regulations/97/2",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "2- يصدر الوزير قواعد إدارة الاجتماعات.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "bankruptcy-law-implementing-regulations/97/3",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "3- يصدر وزير العدل بالاتفاق مع المجلس الأعلى للقضاء القواعد المنظمة لإجراءات قضايا الإفلاس، على أن تتضمن إجراءات النظر في الطلبات وإصدار الأحكام والقرارات والاعتراض عليها ونفاذها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "bankruptcy-law-implementing-regulations/97/4",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "4 - يصدر وزير العدل -بالتنسيق مع لجنة الإفلاس- قواعد أتعاب الأمناء والخبراء.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

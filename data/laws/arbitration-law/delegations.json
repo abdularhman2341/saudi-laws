@@ -1,0 +1,32 @@
+[
+  {
+    "id": "arbitration-law/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "1- يجب عند اختيار المحكم إبرام عقد مستقل معه توضح فيه أتعابه، وتودع نسخة من العقد لدى الجهة التي تحددها اللائحة التنفيذية لهذا النظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "arbitration-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  },
+  {
+    "id": "arbitration-law/56/1",
+    "num": "56",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الوزراء",
+    "sentence": "يصدر مجلس الوزراء اللائحة التنفيذية لهذا النظام.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "linked",
+    "target": {
+      "law": "arbitration-law-implementing-regulations",
+      "article": null
+    },
+    "note": null
+  }
+]

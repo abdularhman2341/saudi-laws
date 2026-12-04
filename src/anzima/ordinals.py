@@ -18,6 +18,9 @@ _TENS = {
     "الخمسون": 50, "الخمسين": 50, "الستون": 60, "الستين": 60, "السبعون": 70, "السبعين": 70,
     "الثمانون": 80, "الثمانين": 80, "التسعون": 90, "التسعين": 90,
 }
+_HUNDREDS = {"مايه": 100, "ميه": 100, "مايتان": 200, "مايتين": 200, "ميتان": 200, "ميتين": 200,
+             "ثلاثمايه": 300, "اربعمايه": 400, "خمسمايه": 500, "ستمايه": 600, "سبعمايه": 700,
+             "ثمانمايه": 800, "تسعمايه": 900}
 _SUFFIXES = ("مكرر", "مكررا", "مكرره")
 
 
@@ -29,12 +32,14 @@ def article_key(heading: str) -> str | None:
     if not value:
         for w in words:
             w2 = w[1:] if w.startswith("و") and w[1:] in _TENS else w
-            if w2 in _UNITS and value % 10 == 0:
+            if w2 in _UNITS and value % 100 == 0:
                 value += _UNITS[w2]
             elif w2 in ("عشره", "عشر"):
                 value += 10
             elif w2 in _TENS:
                 value += _TENS[w2]
+            elif (w2[2:] if w2.startswith("ال") else w2) in _HUNDREDS:
+                value += _HUNDREDS[w2[2:] if w2.startswith("ال") else w2]
     if not value:
         return None
     suffix = next((s for s in _SUFFIXES if s in words), None)

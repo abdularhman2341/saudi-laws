@@ -1,0 +1,50 @@
+[
+  {
+    "id": "judicial-costs-law-implementing-regulations/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يحددها وزير",
+    "sentence": "تصدر الإدارة المختصة -التي يحددها وزير العدل- التقدير النهائي لمبلغ التكاليف القضائية للدعوى بعد انتهائها، ويبلغ المكلف بأداء هذه التكاليف، ولا يُحصل مبلغ التكاليف من المكلف إلا بعد انتهاء مدة الاعتراض على التقدير أو صدور قرار في شأن اعتراضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "judicial-costs-law-implementing-regulations/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يحددها وزير",
+    "sentence": "فيما عدا طلب النقض وطلب التماس إعادة النظر، تصدر الإدارة المختصة -التي يحددها وزير العدل- التقدير النهائي لمبلغ التكاليف القضائية للطلب بعد البت فيه، ويبلغ المكلف بأداء هذه التكاليف، ولا يُحصل مبلغ التكاليف من المكلف إلا بعد انتهاء مدة الاعتراض على التقدير أو صدور قرار في شأن اعتراضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "judicial-costs-law-implementing-regulations/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير العدل بالتنسيق مع رئيس المجلس الأعلى للقضاء ما يلزم في شأن إجراءات الاعتراض على قرار الإدارة المختصة بتحديد مبلغ التكاليف القضائية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "judicial-costs-law-implementing-regulations/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير العدل ما يلزم من قرارات لتنفيذ أحكام اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]
