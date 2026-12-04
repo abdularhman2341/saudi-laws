@@ -1,0 +1,799 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.7, maximum-scale=1.0, user-scalable=no">    
+    <link rel="shortcut icon" type="image/x-icon" href="/Content/images/favicon.ico">
+    <link rel="icon" type="image/ico" href="/Content/images/favicon.ico" />
+
+    <link href='/Content/css/bootstrap-rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-grid.rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-utilities.rtl.min.css' rel="stylesheet" type="text/css" />
+
+    <link href="/Content/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="/Content/css/colorbox.css" rel="stylesheet" />
+    <link id="sitecss" href='/Content/css/main-rtl.css?d=03082026' rel="stylesheet" type="text/css" />
+    <link id="sitecss" href='/Content/new/css/forntend-rtl.css?d=07012025' rel="stylesheet" type="text/css" />
+    <!--<link href='~/Content/css/fonts-rtl.css' rel="stylesheet" type="text/css" />-->
+
+
+    <link href="/Content/new/css/styles.css" rel="stylesheet" />
+    <link href="/Content/new/css/app-styles.css?v=1" rel="stylesheet" />
+
+    <script type="text/javascript">
+//<![CDATA[
+window["_csrf_"] = "0836d11b2c84e0004a878bcaaea5912bc9fb0c811e2ed2f5507eec2def1ade57b67a4d1eb313377a5ea0578470b65dc478e909aff3653fa0700d98476ee14064930427dcd0a92f03c1b6624e2ddfa103278bce3fb7eb654d791069f09f7b22579b9b2e543363a33d39611f860dd55d10fc292557bee1ccfeb44744e867f60c770b06584f3ecd99de4716b53e49688aa48dd642c26d5927411156fac57fc578b9b5b614ff51bb5a5c335a9cb3b0f274cbe65460fb65cd834ba8329df19c500e6154abac33b64e542cca93e5b74baabe483f523a2c9380054cb9d8323c47dd716905ad4a31e9022a79";
+//]]>
+</script><script type="text/javascript" src="/TSbd/081f4722beab200019ef1d247accd6ba203032a1b2c0d0df02243e2cd9c2216945e05715d883a449?type=2"></script><script src="/Scripts/jquery-3.4.1.min.js"></script>
+    <script>var ROOT_URL = '' || '';</script>
+    <title>
+        نظام الموانئ والمرافئ والمنائر البحرية
+    </title>
+    <script src="/Scripts/fontawesome-all.js"></script>
+</head>
+
+<body>
+    <main class="inner-page">
+        <header class="page-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-3 d-flex align-items-center">
+                        <a href="http://www.boe.gov.sa" class="page-header__logo" title="الصفحة الرئيسية">
+                            <img alt="header-logo" src='/Content/new/images/logo.svg' />
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-9 d-flex flex-column justify-content-center">
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end align-items-center gap-2 gap-lg-3 mb-3">
+                                <a href="/BoeLaws/Laws/Search" target="_blank" class="header-search-btn">
+                                    <img src="/Content/new/images/search-systems-icon.svg" alt="search-systems-icon" />
+                                    <span>البحث في الوثائق النظامية</span>
+                                </a>
+                                    <a href="https://laws.boe.gov.sa/Identity/Account/Login/" class="header-login-btn">
+                                        <img src="/Content/new/images/user-login-icon.svg" alt="user-login-icon" />
+                                        <span>تسجيل الدخول</span>
+                                    </a>
+                                <a class="language-switcher switch-lang" href="JavaScript:void(0);" id="lang-switcher" title="English">EN</a>
+
+                                <div class="page-settings-dropdown">
+                                    <a class="page-settings-dropdown__btn" href="#" title="اعدادات الصفحة"></a>
+                                    <div class="page-settings-dropdown__menu">
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">حجم الخط</h5>
+                                            <div class="font-resize-btns">
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--increaser" title="زيادة حجم الخط">+</button>
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--decreaser" title="تقليل حجم الخط">-</button>
+                                            </div>
+                                        </div>
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">اللون الرمادي</h5>
+                                            <a class="grayscale-switcher" href="#" title="التبديل إلى اللون الرمادي"></a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="title-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 d-flex flex-column mb-5 mb-md-0">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="page-title">نظام الموانئ والمرافئ والمنائر البحرية</h1>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+                        <div class="page-actions">
+                            <div class="share-page-dropdown">
+                                <a class="page-actions__btn page-actions__btn--share" href="#" title="نشر الصفحة"></a>
+                                <div class="share-page-dropdown__menu">
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="x_share" title="نشر الصفحة على منصة إكس">
+                                        <img src="/Content/new/images/social-media-icons/x.svg" alt="x" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="linkedin_share" title="نشر الصفحة على لينكدان">
+                                        <img src="/Content/new/images/social-media-icons/linkedin.svg" alt="linkedin" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="facebook_share" title="نشر الصفحة على فيسبوك">
+                                        <img src="/Content/new/images/social-media-icons/facebook.svg" alt="facebook" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="whatsApp_share" title="نشر الصفحة على واتس اب">
+                                        <img src="/Content/new/images/social-media-icons/whatsapp.svg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <a class="page-actions__btn page-actions__btn--email" href="#!" title="إرسال لصديق" id="mail_share"></a>
+                            <a class="page-actions__btn page-actions__btn--print" href="javascript:void(0);" title="طباعة الصفحة" onclick="window.print();" id="page_print"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">الوثائق النظامية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">أنظمة عادية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">المواصلات والاتصالات</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">نظام الموانئ والمرافئ والمنائر البحرية</a></li>
+
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="inner-page-content" id="wrapper">
+            <div class="container">
+                <div class="row">
+                    <div id="page-content-wrapper" class="col-12">
+                        
+
+<div id="CustomValidationSummary"></div>
+
+
+<input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" />
+
+<div class="app_inner_pages_bg" id="ele2">
+    <div class="app_inner_pages_container">
+            <h1 class="system_title mb-5">نظام الموانئ والمرافئ والمنائر البحرية</h1>
+            <div class="system_details_box mb-4">
+                <div class="browse_count">
+                    <span>عدد مرات التصفح</span><strong><span>85713</span></strong>
+                    <a href="#" id="LawsSubscription" class="ancReportIssue px-3" data-lawid="b680a5b2-1ed3-4014-9f49-a9a700f2e298">
+                        <i class="fas fa-envelope-open"></i>
+                        <span>طلب اشعار</span>
+                    </a>
+                    
+                </div>
+                <div class="col system_brief">
+                    <h4 class="mb-4">نبذة عن النظام</h4>
+                    <div class="HTMLContainer">
+                        <big>يتضمن النظام الآتى :</big><br>
+وزارة المواصلات تدير الموانئ والمنائر بالمملكة -  الأمور التي يصدر وزير المواصلات اللوائح اللازمة لتنظيمها – تعيين وزير المواصلات الأشخاص الذي يعهد لهم ضبط الوقائع المخالفة لأحكام هذا النظام – عقوبات مخالفة هذا النظام أو اللوائح التي تصدر تنفيذًا له.
+                    </div>
+                    <br />
+                </div>
+
+                <div class="col system_info">
+                    <div>
+                        <label for="">الاسم</label> <span>نظام الموانئ والمرافئ والمنائر البحرية</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ الإصدار</label>
+                        <span> 1394/01/01 هـ  الموافق : 24/01/1974 مـ</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ النشر</label>
+                        <span>
+                            1394/01/01  هـ الموافق : 24/01/1974 مـ
+                        </span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">الحالة</label>
+
+                                <span>لاغي</span>
+                        
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">أدوات إصدار النظام</label>
+                        <ul>
+                                <li><a href="/BoeLaws/Laws/Viewer/f48a574e-a648-4f91-b808-64e7977fdf26?lawId=b680a5b2-1ed3-4014-9f49-a9a700f2e298">مرسوم ملكي رقم م/27 بتاريخ 24 / 6 / 1394</a></li>
+                                <li><a href="/BoeLaws/Laws/Viewer/02c1e515-7165-41e7-bfe7-f4002493fac2?lawId=b680a5b2-1ed3-4014-9f49-a9a700f2e298">قرار مجلس الوزراء رقم 934 بتاريخ 19 / 6 / 1394</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+            <form id="frmSearch" action="/BoeLaws/Laws/SearchDetails/" method="get">
+                <link href="/Content/new/css/searchprint.css" rel="stylesheet" />
+                <div class="search_results_filter">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-lg-6">
+                            <label for="">
+                                البحث في النظام
+                                <span data-toggle="tooltip" data-placement="top" title="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم">
+                                    <i class="fas fa-info-circle"></i>
+                                </span>
+                            </label>
+                            <input class="form_control" data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Query" data-val-regex-pattern="^[^&lt;>{}]+$" id="queryInput" name="Query" placeholder="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم" type="text" value="" />
+                            <span class="field-validation-valid text-danger help-block" data-valmsg-for="Query" data-valmsg-replace="true"></span>
+                        </div>
+                        <div class="col-12 d-flex justify-content-end gap-3">
+                            <button class="btn btn-primary">تصفية النتائج</button>
+                            <button type="button" class="btn btn-outline-primary" id="clearResultBtn">مسح النتائج</button>
+                        </div>
+                    </div>
+                </div>
+                <input data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Id" data-val-regex-pattern="^[^&lt;>{}]+$" id="Id" name="Id" type="hidden" value="b680a5b2-1ed3-4014-9f49-a9a700f2e298" />
+            </form>
+            <h1 class="system_title system_terms_title">نـــص النظـــام</h1>
+            <div class="system_terms_tools">
+                <div class="legend">
+                    <span class="modified"><i></i>مادة معدلة</span>
+                    <span class="canceled"><i></i>مادة ملغية</span>
+                </div>
+                <a href="/BoeLaws/Laws/Viewer/44269591-7042-4016-bb15-be6068a566ab?lawId=b680a5b2-1ed3-4014-9f49-a9a700f2e298" target="_blank">
+                    <img src='/Content/new/images/sys-icons/document-icon.svg' alt="document-icon" />
+                    <span>اصل الوثيقة</span>
+                </a>
+                
+
+
+
+                <a href="#" id="ancPrintLaw">
+                    <img src='/Content/new/images/sys-icons/print-icon.svg' alt="print-icon" />
+                    <span>طباعة</span>
+                </a>
+                <a href="#" id="ancReportIssue" class="ancReportIssue" data-lawid="b680a5b2-1ed3-4014-9f49-a9a700f2e298">
+                    <img src='/Content/new/images/sys-icons/report-icon.svg' alt="report-icon" />
+                    <span>الملاحظات والتعليقات</span>
+                </a>
+
+
+                <a id="ancLawPrevVersions" data-versions="0" href="#" class="inactive">
+                    <img src='/Content/new/images/sys-icons/versions-icon.svg' alt="versions-icon" />
+                    <span>الإصدارات</span>
+                </a>
+                <i class="fas fa-globe"></i>
+                <span>اللغات</span>
+                <select data-lawRelatedCode="b680a5b2-1ed3-4014-9f49-a9a700f2e298" id="ddlLawLanguages" name="LanguageId"><option selected="selected" value="1">العربية</option>
+<option value="2">الإنجليزية  (English)</option>
+</select>
+
+            </div>
+
+<div class="system_terms_textbox" id="divLawText">
+    <div>
+        <h3 class="center">نظام الموانئ والمرافئ والمنائر البحرية</h3>
+        <h3 class="center">1394 هـ</h3>
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">مرسوم ملكي رقم م/27 بتاريخ 24 / 6 / 1394</h4>
+            <div class="HTMLContainer">
+                <p><p>بعون الله تعالى<br />
+نحن فيصل بن عبد العزيز آل سعود<br />
+ملك المملكة العربية السعودية&nbsp;<br />
+بعد الاطلاع على المادتين (١٩) و (٢٠) من نظام مجلس الوزراء الصادر بالمرسوم الملكي رقم (٣٨) وتاريخ ٢٢ / ١٠ / ١٣٧٧ هـ<br />
+وبعد الاطلاع على نظام مديرية مصلحة خفر السواحل وتوابعها الصادر بالأمر السامي رقم (٣١٨ /٢١٨) وتاريخ ٢٩ / ١ / ١٣٥٣ هـ<br />
+وبعد الاطلاع على قرار مجلس الوزراء رقم (٩٣٤) وتاريخ ١٩ / ٦ / ١٣٩٤ هـ<br />
+<strong>رسمنا بما هو آت:</strong><br />
+أولاً - الموافقة على نظام الموانئ والمرافئ والمنائر البحرية بالصيغة المرافقة لهذا.<br />
+ثانياً - على كل من: نائب رئيس مجلس الوزراء ووزير الداخلية ووزير المواصلات تنفيذ مرسومنا هذا.</p></p>
+            </div>
+
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">قرار مجلس الوزراء رقم 934 بتاريخ 19 / 6 / 1394</h4>
+            <p><p>إن مجلس الوزراء&nbsp;<br />
+بعد الاطلاع على المعاملة المرافقة لهذا الواردة من ديوان رئاسة مجلس الوزراء برقم (٧٩٠٨) في ٢٢ / ٣ / ١٣٩٤ هـ، المشتملة على خطاب معالي وزير المواصلات رقم (٦١٦) في ١٧ / ٣ / ١٣٩٤ هـ، المتضمن أنه يرفق بخطابه المحضر المنظم من قبل اللجنة المشكلة من كل من: معالي وزير المواصلات ومعالي وزير الإعلام ومعالي وزير الدولة ورئيس هيئة التأديب وسعادة مدير عام سلاح الحدود والسواحل ، مشتملا على مشروع نظام الموانئ والمرافئ والمنائر البحرية بالصيغة التي انتهى إليها والقواعد التنظيمية الخاصة به.<br />
+ويرجو اتخاذ اللازم لذلك.<br />
+وبعد الاطلاع على المحضر المذكور<br />
+<strong>يقرر ما يلي:</strong><br />
+أولاً - الموافقة على مشروع نظام الموانئ والمرافئ والمنائر البحرية بالصيغة المرافقة لهذا.<br />
+ثانياً - وقد نظم مشروع مرسوم ملكي بذلك صورته مرافقة لهذا.<br />
+ثالثاً - تقوم وزارة المواصلات بإدارة الموانئ والمرافئ والمنائر بالمملكة، باستثناء ما أنيطت إدارته منها بقرار من مجلس الوزراء بجهات أخرى، وفي هذه الحالة تحل الجهة المعنية محل وزارة المواصلات في تنفيذ أحكام النظام ولوائحه.&nbsp;<br />
+رابعا - يصدر وزير المواصلات اللوائح اللازمة لتنظيم أي أمر من الأمور الواردة فيما يلي، على أن لا تنطوي هذه اللوائح على ما يتعارض مع الاتفاقات الدولية التي انضمت إليها المملكة، والقواعد الملاحية المتعارف عليها دوليا، وأنظمة الحجر الصحي الدولية. وهذه الأمور هي:<br />
+١ - استخدام الجمهور للمرافق ومعدات وممتلكات الموانئ والمرافئ والتصريح للتوكيلات البحرية بمباشرة نشاطها داخل مناطق الموانئ والمرافئ.<br />
+٢ - جميع الأعمال والإجراءات والترتيبات المتعلقة بشحن وتفريغ البضائع العادية والخطرة من وسائط النقل البحرية وإليها، وكذلك نقلها وتخزينها داخل منطقة الميناء أو المرفأ وسحبها من أماكن تخزينها، وتحديد المسئولية في حالات نقصها أو تلفها أو هلاكها وفقا للأنظمة المعمول بها وبالاشتراك مع الدوائر المعنية عند الاقتضاء.<br />
+٣ - المحافظة على سلامة ونظافة الموانئ والمرافئ وممراتها الملاحية وأحواضها، وعلى سلامة المنائر.<br />
+٤ - استعمال الأنوار وإشارات النداء وإشعال النار.<br />
+٥ - الملاحة داخل الحدود البحرية للموانئ والمرافئ والممرات الملاحية المؤدية إليها وإلى المنائر، ويشمل ذلك دخول وسائط النقل البحرية والموانئ والمرافئ ورسوها على المراسي والأرصفة، وتحديد إجراءات ومواعيد وأمكنة رسوها وترتيبات مباشرة الوسائط المذكور عملها وإقلاعها ومغادرتها.<br />
+٦ - الحصول على وسائط النقل البحرية القادمة والمغادرة (ووكالاتها إن وجدت) على جميع المعلومات المتعلقة بها واللازمة لترتيب إجراءات دخولها الموانئ والمرافئ ورسوها فيها ومغادرتها إياها.<br />
+٧ - استخدام وسائط النقل البحرية للصفارات وأبواق الإنذار وأجهزة اللاسلكي داخل حدود الموانئ والمرافئ.<br />
+٨ - اتخاذ الإجراءات اللازمة للتحقق من استيفاء وسائط النقل البحرية لشروط السلامة والأمن وتدقيق وثائقها وشهاداتها.<br />
+٩ - إثبات ملكية وسائط النقل البحرية والتصرفات التي ترد عليها، وما يوقع على هذه الوسائط من إجراءات الحجز والرهن، وما يتقرر من حقوق الامتياز عليها، وكذلك تنظيم إجراءات رفع علم المملكة عليها.<br />
+١٠ - تسجيل سفن وبواخر أعالي البحار التي ترفع علم المملكة، وتقدير حمولتها المسجلة وحمولتها الدولية، وتحديد خطوط الشحن لها (الغاطس)، وإصدار الشهادات والوثائق الخاصة بذلك.<br />
+١١ - إصدار شهادات السلامة والصلاحية للملاحة لسفن وبواخر أعالي البحار طبقا لما تقضي به الأصول البحرية المتعارف عليها. وإصدار شهادات الصلاحية للملاحة بالنسبة لوسائط النقل البحرية الأخرى بما في ذلك مراكب الصيد التي تعمل في المياه الإقليمية وداخل موانئ ومرافئ المملكة، وكذلك شهادات الصلاحية لمراكب النزهة بجميع أنواعها، وتسجيل وترقيم الوسائط والمراكب المذكورة، وصرف الرخص اللازمة لها بالاستناد إلى تلك الشهادات<br />
+١٢ - عمليات الإرشاد ومهنة المرشدين.<br />
+١٣ - عمليات تموين السفن ومزاولة الباعة المتجولين وغيرهم من عمال الشحن والنقل والتفريغ لنشاطهم داخل حدود الموانئ والمرافئ وإصدار الرخص اللازمة لهم.<br />
+١٤ - الإجراءات الواجبة الاتباع في حالات التصادم البحري والكوارث البحرية الأخرى كالحريق والغرق، بما في ذلك التحقيق في الحوادث المذكورة بالاشتراك مع الجهات المختصة وتحرير المحاضر اللازمة والتصديق على التقارير البحرية.<br />
+١٥ - المنتشلات والحطام البحري داخل حدود الموانئ والمرافئ.<br />
+١٦ - تحديد شروط مزاولة المهنة لكل من الربابنة والضباط والمهندسين والوقادين والبحارة والصيادين والغواصين وغيرهم من العاملين في البحر، وإصدار الرخص لهم.<br />
+١٧ - إصدار تذاكر السفر البحرية بعد الرجوع لدوائر الأمن المختصة، وتضمن اللوائح التي يصدرها وزير المواصلات العقوبات المعينة لكل مخالفة في حدود العقوبات المنصوص عليها في المادة (٢) من النظام.<br />
+خامساً - أ - يعين وزير المواصلات بقرار منه الأشخاص الذين يعهد إليهم بإجراءات ضبط الوقائع المخالفة لأحكام هذا النظام واللوائح الصادرة تنفيذا له، والتحقيقات اللازمة فيها، والتحفظ على أدلة ثبوتها، وذلك على أن تتم هذه الإجراءات بالاشتراك مع قوة أمن الميناء أو المرفأ وسلاح الحدود والسواحل والجمارك.<br />
+وترفع التحقيقات المذكورة لوزير المواصلات أو من ينيبه مشفوعة بتوصيات هيئة التحقيق بالجزاءات المقترحة أو بالحفظ أو بغير ذلك.<br />
+ب - لهيئة التحقيق صلاحية توقيف المتهم بارتكاب مخالفة أو منعه من مغادرة المملكة للمدة اللازمة لإكمال إجراءات التحقيق، أو لثلاثة أيام، أي المدتين أقل. ولوزير المواصلات بناء على طلب هيئة التحقيق مد مدة التوقيف أو المنع من مغادرة المملكة، على أن يكون الطلب كتابة ومشفوعا بملخص التهمة المنسوبة للمتهم ومبررات الطلب، على أن لا تتجاوز المدة الممدة ثلاثين يوما إلا في المخالفات التي يمكن فيها توقيع جزاء السجن لمدة تتجاوز ستة أشهر، فعندئذ يجوز تمديد المدة إلى ما يكمل تسعين يوما. وفي جميع الحالات يجوز لهيئة التحقيق بدلا من توقيف المتهم أو منعه من مغادرة المملكة إلزامه بتقديم كفالة مالية لا تتجاوز الحد الأقصى للعقوبة المقررة. وللجنة التحقيق كذلك الحق في إصدار أمر بإخلاء سبيل المتهم الموقوف بكفالة أو بغير كفالة، إذا رأت عدم لزوم استمرار توقيفه.<br />
+ج - تخصص الكفالات المالية لتغطية مصاريف إزالة المخالفة ثم لتسديد الغرامة المالية التي يحكم بها، وتحسم مدة التوقيف من مدة السجن التي يحكم بها على المخالف.<br />
+فإذا حكم عليه بغرامة مالية فقط فتحسم مائة ريال عن كل يوم من مدة التوقيف .<br />
+د - لوزير المواصلات أو من ينيبه الأمر بإكمال التحقيق من قبل المحققين المذكورين في الفقرة (أ) السابقة، وفق ما قد يبديه من ملاحظات، وله البت&nbsp;بما يراه في التوصيات المقترحة، وذلك في غير حالة التوصية بتوقيع جزاء السجن، ففي هذه الحالة، وكذلك في حالة اختياره عدم البت في التوصية؛ يحيل التحقيقات للجان المحاكمة المتهمين.<br />
+سادساً - تشكل لجان خاصة لمحاكمة المخالفين لأحكام نظام الموانئ والمرافئ والمنائر، أو لأحكام هذا القرار، أو أحكام اللوائح والقرارات الصادرة تنفيذا له. وتتكون كل لجنة من: مستشار يختاره وزير المواصلات ، ومستشار يختاره وزير الداخلية ، ومستشار يختاره وزير المالية والاقتصاد الوطني . على أن ينضم إلى كل لجنة خبير بحري يعينه وزير المواصلات إذا كانت المخالفة من المخالفات البحرية.<br />
+وتعتبر مخالفة بحرية: كل مخالفة تترتب على الإخلال بقواعد الملاحة البحرية داخل الحدود البحرية للميناء أو المرفأ أو في الممرات الملاحية المؤدية إليه أو إلى الموانئ والمرافئ، أو التحرك بداخلها، أو الرسو فيها أو إقلاعها ومغادرتها، أو بقواعد الإرشاد، أو بشروط السلامة والأمن الواجب توافرها في الباخرة أو السفينة.<br />
+سابعاً - تختص اللجان المذكورة كذلك - منضما إليها الخبير البحري المشار إليه - بتحديد المسئولية في حالة المصادمات والكوارث البحرية التي تقع في المياه الإقليمية السعودية، وبالحكم فيما يمكن أن يكون قد صاحبها من مخالفات لأحكام هذا النظام أو لوائحه، بدون أن يخل ذلك بتوقيع أي جزاء أشد مقرر في الأنظمة الأخرى، وذلك من قبل الدوائر المختصة. ويتم البت في المطالبات والمنازعات الناشئة عن المصادمات والكوارث المذكورة: من قبل السلطات القضائية أو الإدارية المعنية.<br />
+ثامناً - يحدد عدد اللجان المشار إليها في الفقرتين (سادسا وسابعا) السابقتين، ونطاق صلاحية كل لجنة منها، ومن يعهد إليه بمهام الرئاسة فيها؛ بقرار من وزير المواصلات .<br />
+تاسعاً - للجنة المحاكمة الحق في تمديد مدة التوقيف أو في إخلاء سبيل المتهم الموقوف بكفالة أو بدون كفالة، كما أن لها الحق في إصدار أمر بضبط وتوقيف المتهم غير الموقوف إذا تخلف عن حضور إحدى جلسات المحاكمة بدون عذر وبعد إعلانه إعلانا صحيحا، وذلك حتى تتم إجراءات المحاكمة.<br />
+عاشراً - يحضر المتهم جلسات المحاكمة بنفسه، وله الاستعانة بمحامٍ أو مستشار قانوني مصرح له بمزاولة العمل بالمملكة، لمعاونته في الدفاع. ولكل هؤلاء حق الاطلاع على محاضر الضبط والتحقيق، وغيرها من أوراق المعاملة، واستنساخ صور منها، وكذلك حق مناقشة شهود الإثبات واستدعاء شهود نفي ومناقشتهم أثناء نظر القضية، وحق إبداء الدفاع أمام اللجنة شفاهة وكتابة.<br />
+حادي عشر - تصدر اللجنة قرارها بالإجماع، أو بالأغلبية المطلقة.<br />
+ثاني عشر - يصدر وزير المواصلات قرارا ببيان الإجراءات الواجبة الاتباع من قبل لجان المحاكمة، لتحديد مواعيد الجلسات وإعلان المتهمين بالحضور، ولنظر القضايا، وبتحديد البيانات التي يجب أن تشتمل عليها القرارات التي تصدرها، وذلك كله بما لا ينطوي على إخلال بالأحكام المشار إليها في هذا النظام.<br />
+ثالث عشر - تختص وزارة المواصلات بالإشراف على تنفيذ جميع القرارات النهائية الصادرة بالتطبيق لأحكام الفقرات السابقة، وذلك بالتعاون مع الجهات المختصة حسب الاقتضاء.<br />
+رابع عشر - يعمل بهذا القرار بعد ستة أشهر من تاريخ نشره بجريدة أم القرى.<br />
+ولما ذكر حرر</p>
+
+<p style="text-align:left"><strong>النائب الثاني لرئيس مجلس الوزراء</strong></p></p>
+
+        <div style="text-align: center"> <h1 class="system_title">نظام الموانئ والمرافئ والمنائر البحرية</h1></div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة الأولى: 
+</h3>
+                <div class="HTMLContainer">
+                    يطبق هذا النظام على جميع الموانئ والمرافئ البحرية بالمملكة، وتعين بقرار من  <span ClusterID=35> وزير الداخلية </span>    <span ClusterID=538> ووزير المواصلات </span>    الحدود الجغرافية لكل ميناء أو مرفأ، والمنطقة التابعة له. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة الثانية: 
+</h3>
+                <div class="HTMLContainer">
+                    كل مخالفة لأحكام هذا النظام أو اللوائح التي تصدر تنفيذا له تتم إزالتها في جميع الحالات، <big>ويجازى مرتكبها بواحدة أو أكثر من العقوبات الآتية:</big>
+<br />أ - الإيقاف عن العمل مؤقتا لمدة لا تتجاوز سنة.<br />ب - سحب  <span ClusterID=1445> الرخصة </span>    والحرمان من مزاولة العمل نهائيا.<br />ج - غرامة أقصاها خمسون ألف ريال.<br />د - السجن لمدة أقصاها خمس سنوات. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة الثالثة:</h3>
+                <div class="HTMLContainer">
+                    <p>تسقط الدعوى ضد المتهم بمضي ثلاث سنوات على تاريخ وقوع المخالفة المنسوبة إليه، وتنقطع هذه المدة بأي إجراء من إجراءات التحقيق أو المحاكمة، وتسري المدة من جديد ابتداء من آخر إجراء، ويسقط الجزاء بعد مضي خمس سنوات على تاريخ صدور القرار النهائي به دون تنفيذه.</p>
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة الرابعة: 
+</h3>
+                <div class="HTMLContainer">
+                    القرارات الصادرة بتوقيع جزاء تعتبر نهائية وواجبة التنفيذ بانقضاء ثلاثين يوما على تاريخ إشعار صاحب الشأن بها دون أن يتظلم منها، ويستثنى من ذلك القرارات المشتملة على توقيع جزاء السجن، فلا يجوز تنفيذها إلا بعد تصديق  <span ClusterID=11> رئيس مجلس الوزراء </span>    عليها. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة الخامسة: 
+</h3>
+                <div class="HTMLContainer">
+                    لكل من صدر بحقه قرار بتوقيع جزاء بمقتضى أحكام النظام واللوائح الصادرة تنفيذا له؛ التظلم من قرار الجزاء بدعوى مخالفته للأحكام المذكورة، على أن يكون التظلم مكتوبا ومشتملا على الأسباب المؤيدة له، وأن يقدم  <span ClusterID=109> لديوان المظالم </span>    خلال مدة الثلاثين يوما المشار إليها في المادة (4) السابقة. ويفصل  <span ClusterID=109> ديوان المظالم </span>    مباشرة في التظلم، ثم يرفع النتيجة  <span ClusterID=11> لرئيس مجلس الوزراء </span>    للنظر. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة السادسة: 
+</h3>
+                <div class="HTMLContainer">
+                    يضع  <span ClusterID=79> مجلس الوزراء </span>    القواعد التنظيمية اللازمة لهذا النظام وتنشر قراراته وكذلك اللوائح الصادرة تنفيذا له بجريدة أم القرى. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة السابعة: 
+</h3>
+                <div class="HTMLContainer">
+                    يحل هذا النظام محل نظام  <span ClusterID=559> مديرية مصلحة خفر السواحل وتوابعها </span>    في كل ما يتعلق بالموانئ والمرافئ والمنائر، ويلغي كل ما يتعارض معه من الأنظمة الأخرى. وتقوم  <span ClusterID=139> وزارة المواصلات </span>    بتحصيل  <span ClusterID=901> الرسوم </span>    المعمول بها عن خدمات الموانئ، حتى يتم اعتماد لائحة  <span ClusterID=901> الرسوم </span>    الجديدة بقرار من  <span ClusterID=79> مجلس الوزراء </span>   . 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate canceled-article">
+                <h3 class="center">المادة الثامنة: 
+</h3>
+                <div class="HTMLContainer">
+                    على  <span ClusterID=546> نائب رئيس مجلس الوزراء </span>    والوزراء المعنيين؛ تنفيذ هذا النظام كلٌّ فيما يخصه. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+
+    </div>
+</div>            <div class="d-flex justify-content-center">
+            </div>
+            <div class="white_gradient"></div>
+            <div style="display: none;" id="divReportIssueContainer">
+                
+
+
+
+
+<form action="/BoeLaws/Laws/ReportIssue" enctype="multipart/form-data" id="frmReportIssue" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="b680a5b2-1ed3-4014-9f49-a9a700f2e298" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>        <div class="row g-2 mt-5">
+                <div class="col-12 col-md-6">
+                    <label for="SenderName">الإسم</label>
+                    <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="SenderName" name="SenderName" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="SenderName" data-valmsg-replace="true"></span>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="Email">البريد الإلكتروني</label>
+                    <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                </div>
+            <div class="col-12 col-md-6">
+                <label for="Phone">رقم الجوال</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل رقم الجوال لا يجب ان يزيد عن 10" data-val-length-max="10" data-val-regex="رقم هاتف غير صحيح" data-val-regex-pattern="^(05)[0-9]{8}$" data-val-required="حقل رقم الجوال مطلوب" id="Phone" name="Phone" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Phone" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ReportIssueTypeId">النوع</label>
+                <select class="form_control ReportIssue" data-val="true" data-val-number="حقل النوع يجب أن يكون رقم." data-val-required="حقل النوع مطلوب" id="ddlReportIssueType" name="ReportIssueTypeId"><option value="">- اختر -</option>
+<option value="5">تعليق</option>
+<option value="1">خطأ لغوي </option>
+<option value="2">خطأ في مادة</option>
+<option value="3">خطأ في تاريخ </option>
+<option value="4">أخرى</option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ReportIssueTypeId" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ArticleId">المادة</label>
+                <select class="form_control ReportIssue" id="ddlArticle" name="ArticleId"><option value="">- اختر -</option>
+<option value="d9f1e2fd-7920-4562-8493-a9a700f2e35c">المادة الأولى: 
+ </option>
+<option value="ea95a884-0d05-4d06-b3be-a9a700f2e35c">المادة الثانية: 
+ </option>
+<option value="6b14289f-01ba-4c53-94f9-a9a700f2e35c">المادة الثالثة: </option>
+<option value="a039ec25-af80-413e-a70f-a9a700f2e35c">المادة الرابعة: 
+ </option>
+<option value="e6ca4ec3-5052-41b6-9b56-a9a700f2e35d">المادة الخامسة: 
+ </option>
+<option value="c5494f57-0d1f-4f8c-85cd-a9a700f2e35d">المادة السادسة: 
+ </option>
+<option value="25c3532d-fb39-46a8-9ccd-a9a700f2e35d">المادة السابعة: 
+ </option>
+<option value="a6ef8150-127f-4f24-b98b-a9a700f2e35d">المادة الثامنة: 
+ </option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ArticleId" data-valmsg-replace="true"></span>
+                <span id="lblArticlevalidation" style="display: none;color: red" class="text-danger help-block">حقل المادة مطلوب</span>
+            </div>
+
+            <div class="col-12">
+                <label for="Description">الوصف</label>
+                <textarea class="form_control" cols="20" data-val="true" data-val-length="حجم النص لحقل الوصف لا يجب ان يزيد عن 4000" data-val-length-max="4000" data-val-regex="لا يسمح بكتابة سكريبت في حقل الوصف" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الوصف مطلوب" id="Description" name="Description" rows="2">
+</textarea>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Description" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captcha27OU' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captcha27OU' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                
+                <input class="btn btn-primary" id="btnSaveReportIssue" type="submit" value="إرسال" />
+            </div>
+        </div>
+</form>
+
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha27OU = new CaptchaWidget('divCaptchaContainer_captcha27OU', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha27OU.load(); 
+                    }); </script>
+ 
+            </div>
+            <div style="display: none;" id="divSubscripeContainer">
+                
+
+
+<div>
+
+<form action="/BoeLaws/Laws/LawsSubscription" enctype="multipart/form-data" id="frmSubscriptionb680a5b2-1ed3-4014-9f49-a9a700f2e298" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="b680a5b2-1ed3-4014-9f49-a9a700f2e298" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>    <div class="row g-2 mt-5">
+
+            <div class="col-12 col-md-6">
+                <label for="Name">الإسم</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="Name" name="Name" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Name" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 col-md-6">
+                <label for="Email">البريد الإلكتروني</label>
+                <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+            </div>
+        <div class="col-12">
+            <label for="LogNotificationIdTypes">يرجى اختيار الحدث ليصلكم اشعار بذلك على البريد الإلكتروني</label>
+            <div><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="2" />اضافة</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="3" />تعديل</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="4" />حذف</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="5" />أبلغني حين توافر النظام باللغة الإنجليزية</label></div>
+            <span class="field-validation-valid text-danger help-block" data-valmsg-for="PostedTypes" data-valmsg-replace="true"></span>
+        </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captchaYHYU' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captchaYHYU' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+                    <div class="col-12">
+                <label class="checkbox-inline" for="agreement-b680a5b2-1ed3-4014-9f49-a9a700f2e298">
+                    <input type="checkbox" id="agreement-b680a5b2-1ed3-4014-9f49-a9a700f2e298" class="chk-agreement" />
+                    إشعار إخلاء مسؤولية:
+الإخطارات المرسلة عبر خدمة الاشتراك قد تتأخر لأسباب فنية خارجة عن إرادتنا. الهيئة غير مسؤولة عن أي أضرار أو خسائر ناتجة عن التأخير أو عدم وصول الإخطارات، وكذلك عن دقة أو اكتمال محتواها.
+المستخدم مسؤول عن المتابعة والتحقق من المعلومات، ولا تعد الإخطارات بديلاً عن المتابعة الشخصية.
+باستخدام الخدمة، أنت توافق على شروط إخلاء المسؤولية وتدرك حدود الخدمة والمسؤوليات المتعلقة بها
+                </label>
+                <span class="text-danger help-block">يجب الموافقة على إشعار إخلاء المسؤولية لتتمكن من الاستمرار</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                <input class="btn btn-primary btnSubscription" id="btnSubscription" type="submit" data-lawid='b680a5b2-1ed3-4014-9f49-a9a700f2e298' disabled value="إرسال" />
+            </div>
+    </div>
+</form>
+</div>
+<script>
+    $(document).ready(function () {
+        $('input[type="checkbox"][id="agreement-b680a5b2-1ed3-4014-9f49-a9a700f2e298"]').change(function () {
+            var isChecked = $(this).is(':checked');
+            $('input[type="checkbox"][id="agreement-b680a5b2-1ed3-4014-9f49-a9a700f2e298"]').prop('checked', isChecked);
+
+            if (this.checked) {
+                $('.modal .btnSubscription').prop('disabled', false);
+            } else {
+                $('.modal .btnSubscription').prop('disabled', true);
+            }
+        });
+    });
+</script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha27OU = new CaptchaWidget('divCaptchaContainer_captcha27OU', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha27OU.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaYHYU = new CaptchaWidget('divCaptchaContainer_captchaYHYU', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaYHYU.load(); 
+                    }); </script>
+ 
+            </div>
+            <div id="divAddReportIssueSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة البلاغ بنجاح. شكرا لمشاركتكم
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseReportIssue" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAddSubscriptionSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة الاشتراك بنجاح. شكرا لمشاركتكم 
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseSubscription" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAAddVisitorFavoriteSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة النظام للمفضلة بنجاح
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseAddToFavorite" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div style="display: none;" id="divPrevVersionsContainer" class="popup-list">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>
+                                الإصدار
+                            </th>
+                            <th>
+                                تاريخ النظام
+                            </th>
+
+                            <th>
+                                الحالة
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    </tbody>
+
+                </table>
+
+            </div>
+    </div>
+</div>
+
+<a href="#" style="display:block" title="الملاحظات والتعليقات" class="ancReportIssue ancReportIssueTemp" data-lawid="b680a5b2-1ed3-4014-9f49-a9a700f2e298">
+    <i class="fas fa-comments"></i>
+</a>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="divOverlay" class="loader-overlay">
+            <div class="loader-overlay-shape"></div>
+            <div class="loader-overlay-text" id="dvOverLayText"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <div class="container">
+                <div class="page-footer__top">
+                    <div class="row justify-content-center">
+                        <a class="page-footer__logo" href="/" title="الرئيسية">
+                            <img src="/Content/new/images/logo-white.svg" alt="logo-white" />
+                        </a>
+                    </div>
+                </div>
+                <div class="page-footer__bottom">
+                    <div class="row">
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-start mb-3 mb-lg-0">
+                            <span class="copyrights">جميع الحقوق محفوظة © <span class="copyrights__year">2026 - 1448</span></span>
+                        </div>
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-end">
+                            <ul class="page-footer__bottom__links" id="footer-bottom-links">
+                                <li><a href='http://www.boe.gov.saar/Pages/Privacy.aspx' title="سياسة الخصوصية">سياسة الخصوصية</a></li>
+                                <li><a href='http://www.boe.gov.saar/Pages/TermsOfUse.aspx' title="شروط الاستخدام">شروط الاستخدام</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="scroll-to-top-btn" title="الصعود لأعلى الصفحة">
+                <img src="/Content/new/images/arrow-top-icon.svg" alt="go to top" />
+            </a>
+        </footer>
+
+    </main>
+    <script src="/Scripts/bootstrap.min.js"></script>
+    <script src="/Scripts/fontawesome-all.js"></script>
+    <script src="/Scripts/jquery.hoverIntent.minified.js"></script>
+    <script src="/Scripts/jquery.slicknav.js"></script>
+    <script src="/Scripts/slick.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="/Scripts/tabso.js"></script>
+
+    <script type="text/javascript" src="/EmbeddedResources/v1.0/Scripts/common.js"></script>
+
+    <script src="/Scripts/App/frontend-custom.js"></script>
+    <script src="/Scripts/App/frontend.js"></script>
+    <script src="/Scripts/jQuery.print.js"></script>
+    
+    <script src="/Scripts/jquery.validate.js"></script>
+<script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+
+    <link href="/Content/css/jquery.modal.min.css" rel="stylesheet" />
+    <script src="/Scripts/jquery.modal.min.js"></script>
+    <script src="/Scripts/App/app-frontend.lawdetails.js"></script>
+    <script type="text/javascript">
+
+        //$("img").hide();
+        //$("#imglogo").show();
+        //$(".img-captcha").show();
+
+        document.getElementById('clearResultBtn').addEventListener('click', function () {
+            document.getElementById('queryInput').value = '';
+            document.getElementById('frmSearch').action = '/BoeLaws/Laws/SearchDetails/?Query=';
+            document.getElementById('frmSearch').submit();
+        });
+
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+
+            var keywordsInput = $("#queryInput").val();
+            // Get keywords from the textbox separated by commas
+            var keywords = $.map(keywordsInput.split("،"), $.trim);
+            $(".search_result_item").each(function () {
+                var content = $(this).html();
+
+                keywords.forEach(function (keyword, index) {
+                    //    content = content.replace(new RegExp('(?<!\\p{L}\\p{M}*|[\\p{N}_])(?:' + keyword + ')(?![\\p{L}\\p{N}_])', 'igu'),
+                    //        '<span class="highlight key-background-color-' + index +'">$&</span>');
+                    content = content.replaceAll(keyword, '<span class="highlight key-background-color-' + index + '">' + keyword + '</span>')
+                });
+                $(this).html(content);
+            });
+        });
+
+    </script>
+
+
+    
+    <script src="/Content/new/js/scripts.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-132578258-1"></script>
+
+    <script type="text/javascript">
+        $(function () {
+            $('#LawsNotifications').click(function (e) {
+                e.preventDefault();
+                $("#divNotificationContainer").modal({
+                    escapeClose: false,
+                    clickClose: false,
+                    showClose: true,
+                    closeText: ''
+                });
+            });
+        });
+		$('header img, footer img').removeAttr('style')
+		localStorage.setItem('portalUrl', 'http://www.boe.gov.sa');
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-132578258-1');
+    </script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha27OU = new CaptchaWidget('divCaptchaContainer_captcha27OU', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha27OU.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaYHYU = new CaptchaWidget('divCaptchaContainer_captchaYHYU', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaYHYU.load(); 
+                    }); </script>
+</body>
+
+</html>

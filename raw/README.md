@@ -1,0 +1,6 @@
+# raw
+
+Source material as fetched, before any loading into `data/`. Files here are stored byte for byte (`raw/.gitattributes`: `-text`).
+
+- `boe-all/`: the Bureau of Experts (laws.boe.gov.sa) catalogue, fetched one page at a time on 2026-12-04: 361 instruments (basic laws, ordinary laws, regulations and the like). Per instrument `boe-<slug>.json` (meta + articles: title, changed, text, amendments) and `boe-<slug>.html` (the page's raw bytes). `_index.json` holds every instrument's meta with its catalogue tab and group; `laws.txt` maps slug to BOE id. `text` is the article as the page shows it; amendments are in `amendments`. Not fetched: the 151 entries of the catalogue's "تنظيمات" tab, and 11 pages with no articles (7 "item not found", 1 site error, 3 without article blocks).
+- `qadha/`: the Qadha (Saudi Scientific Judicial Society) edition of the Lawyers Law with its Implementing Regulation (1446H) and the Professional Conduct Rules, updated 1447/07/25H: the PDF, the extracted JSON (law articles with the regulation articles and rules printed under each), the article-by-article comparison with the BOE record, and the two scripts that made them (they import `scripts/statutes/actualtext_reader.py` from the legal-training-platform repository).

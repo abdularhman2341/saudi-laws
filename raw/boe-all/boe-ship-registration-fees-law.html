@@ -1,0 +1,1076 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.7, maximum-scale=1.0, user-scalable=no">    
+    <link rel="shortcut icon" type="image/x-icon" href="/Content/images/favicon.ico">
+    <link rel="icon" type="image/ico" href="/Content/images/favicon.ico" />
+
+    <link href='/Content/css/bootstrap-rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-grid.rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-utilities.rtl.min.css' rel="stylesheet" type="text/css" />
+
+    <link href="/Content/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="/Content/css/colorbox.css" rel="stylesheet" />
+    <link id="sitecss" href='/Content/css/main-rtl.css?d=03082026' rel="stylesheet" type="text/css" />
+    <link id="sitecss" href='/Content/new/css/forntend-rtl.css?d=07012025' rel="stylesheet" type="text/css" />
+    <!--<link href='~/Content/css/fonts-rtl.css' rel="stylesheet" type="text/css" />-->
+
+
+    <link href="/Content/new/css/styles.css" rel="stylesheet" />
+    <link href="/Content/new/css/app-styles.css?v=1" rel="stylesheet" />
+
+    <script type="text/javascript">
+//<![CDATA[
+window["_csrf_"] = "08e897fcdd84e000f81d4fbc4e018fd0c9fb0c811e2ed2f5ce0b9db02c31bebb264511e8a1c0713d161d8751c6758b18ff161ffa355592ffe842914c58f0cd72c20eaca8102c8e128e99289624268e8035900f8c83a1ba66746d0cb38c2877908291bdb0fff2f59f118df45e0684a5ef3bd88075480136a2da6bb75d3d155eac68f1b432058cd837efe684748b4affe41318ce7647484d570031d37ec760d513553456e1f27efc384bfadb7158c35840c5af5230c9260e39848122a2c0f7dfa7b8042a8a5835c02e21de59f1058751b08b138455e7b725540d0477a420e1bdbb2ae044a0a2d8be75";
+//]]>
+</script><script type="text/javascript" src="/TSbd/081f4722beab200019ef1d247accd6ba203032a1b2c0d0df02243e2cd9c2216945e05715d883a449?type=2"></script><script src="/Scripts/jquery-3.4.1.min.js"></script>
+    <script>var ROOT_URL = '' || '';</script>
+    <title>
+        نظام رسوم تسجيل السفن والوحدات العائمة
+    </title>
+    <script src="/Scripts/fontawesome-all.js"></script>
+</head>
+
+<body>
+    <main class="inner-page">
+        <header class="page-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-3 d-flex align-items-center">
+                        <a href="http://www.boe.gov.sa" class="page-header__logo" title="الصفحة الرئيسية">
+                            <img alt="header-logo" src='/Content/new/images/logo.svg' />
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-9 d-flex flex-column justify-content-center">
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end align-items-center gap-2 gap-lg-3 mb-3">
+                                <a href="/BoeLaws/Laws/Search" target="_blank" class="header-search-btn">
+                                    <img src="/Content/new/images/search-systems-icon.svg" alt="search-systems-icon" />
+                                    <span>البحث في الوثائق النظامية</span>
+                                </a>
+                                    <a href="https://laws.boe.gov.sa/Identity/Account/Login/" class="header-login-btn">
+                                        <img src="/Content/new/images/user-login-icon.svg" alt="user-login-icon" />
+                                        <span>تسجيل الدخول</span>
+                                    </a>
+                                <a class="language-switcher switch-lang" href="JavaScript:void(0);" id="lang-switcher" title="English">EN</a>
+
+                                <div class="page-settings-dropdown">
+                                    <a class="page-settings-dropdown__btn" href="#" title="اعدادات الصفحة"></a>
+                                    <div class="page-settings-dropdown__menu">
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">حجم الخط</h5>
+                                            <div class="font-resize-btns">
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--increaser" title="زيادة حجم الخط">+</button>
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--decreaser" title="تقليل حجم الخط">-</button>
+                                            </div>
+                                        </div>
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">اللون الرمادي</h5>
+                                            <a class="grayscale-switcher" href="#" title="التبديل إلى اللون الرمادي"></a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="title-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 d-flex flex-column mb-5 mb-md-0">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="page-title">نظام رسوم تسجيل السفن والوحدات العائمة</h1>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+                        <div class="page-actions">
+                            <div class="share-page-dropdown">
+                                <a class="page-actions__btn page-actions__btn--share" href="#" title="نشر الصفحة"></a>
+                                <div class="share-page-dropdown__menu">
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="x_share" title="نشر الصفحة على منصة إكس">
+                                        <img src="/Content/new/images/social-media-icons/x.svg" alt="x" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="linkedin_share" title="نشر الصفحة على لينكدان">
+                                        <img src="/Content/new/images/social-media-icons/linkedin.svg" alt="linkedin" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="facebook_share" title="نشر الصفحة على فيسبوك">
+                                        <img src="/Content/new/images/social-media-icons/facebook.svg" alt="facebook" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="whatsApp_share" title="نشر الصفحة على واتس اب">
+                                        <img src="/Content/new/images/social-media-icons/whatsapp.svg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <a class="page-actions__btn page-actions__btn--email" href="#!" title="إرسال لصديق" id="mail_share"></a>
+                            <a class="page-actions__btn page-actions__btn--print" href="javascript:void(0);" title="طباعة الصفحة" onclick="window.print();" id="page_print"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">الوثائق النظامية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">أنظمة عادية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">المال والرقابة</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">نظام رسوم تسجيل السفن والوحدات العائمة</a></li>
+
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="inner-page-content" id="wrapper">
+            <div class="container">
+                <div class="row">
+                    <div id="page-content-wrapper" class="col-12">
+                        
+
+<div id="CustomValidationSummary"></div>
+
+
+<input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" />
+
+<div class="app_inner_pages_bg" id="ele2">
+    <div class="app_inner_pages_container">
+            <h1 class="system_title mb-5">نظام رسوم تسجيل السفن والوحدات العائمة</h1>
+            <div class="system_details_box mb-4">
+                <div class="browse_count">
+                    <span>عدد مرات التصفح</span><strong><span>73813</span></strong>
+                    <a href="#" id="LawsSubscription" class="ancReportIssue px-3" data-lawid="59d8016f-daa9-463b-8a5d-a9a700f2d3eb">
+                        <i class="fas fa-envelope-open"></i>
+                        <span>طلب اشعار</span>
+                    </a>
+                    
+                </div>
+                <div class="col system_brief">
+                    <h4 class="mb-4">نبذة عن النظام</h4>
+                    <div class="HTMLContainer">
+                        <big> يتضمن النظام ما يلي :  </big> 
+<br>تعاريف لبعض الكلمات والمصطلحات، بيان بمقدار الرسوم التي تستوفيها وزارة المواصلات على الخدمات التي تقدمها.
+<br> يصدر وزير المواصلات القرارات والتعليمات اللازمة لإنفاذ هذا النظام، ويعمل بالنظام بعد ستين يومًا من تاريخ نشره في الجريدة الرسمية.
+                    </div>
+                    <br />
+                </div>
+
+                <div class="col system_info">
+                    <div>
+                        <label for="">الاسم</label> <span>نظام رسوم تسجيل السفن والوحدات العائمة</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ الإصدار</label>
+                        <span> 1419/02/02 هـ  الموافق : 27/05/1998 مـ</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ النشر</label>
+                        <span>
+                            1419/02/25  هـ الموافق : 19/06/1998 مـ
+                        </span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">الحالة</label>
+
+                                <span>ساري</span>
+                        
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">أدوات إصدار النظام</label>
+                        <ul>
+                                <li><a href="/BoeLaws/Laws/Viewer/ecee4a11-86da-4f28-9f31-41e58d57163b?lawId=59d8016f-daa9-463b-8a5d-a9a700f2d3eb">مرسوم ملكي رقم م/4 بتاريخ 2 / 2 / 1419</a></li>
+                                <li><a href="/BoeLaws/Laws/Viewer/7325c5a8-537d-43f8-bf5b-5bb1fe46bebf?lawId=59d8016f-daa9-463b-8a5d-a9a700f2d3eb">قرار مجلس الوزراء رقم 35 بتاريخ 29 / 1 / 1419</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+            <form id="frmSearch" action="/BoeLaws/Laws/SearchDetails/" method="get">
+                <link href="/Content/new/css/searchprint.css" rel="stylesheet" />
+                <div class="search_results_filter">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-lg-6">
+                            <label for="">
+                                البحث في النظام
+                                <span data-toggle="tooltip" data-placement="top" title="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم">
+                                    <i class="fas fa-info-circle"></i>
+                                </span>
+                            </label>
+                            <input class="form_control" data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Query" data-val-regex-pattern="^[^&lt;>{}]+$" id="queryInput" name="Query" placeholder="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم" type="text" value="" />
+                            <span class="field-validation-valid text-danger help-block" data-valmsg-for="Query" data-valmsg-replace="true"></span>
+                        </div>
+                        <div class="col-12 d-flex justify-content-end gap-3">
+                            <button class="btn btn-primary">تصفية النتائج</button>
+                            <button type="button" class="btn btn-outline-primary" id="clearResultBtn">مسح النتائج</button>
+                        </div>
+                    </div>
+                </div>
+                <input data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Id" data-val-regex-pattern="^[^&lt;>{}]+$" id="Id" name="Id" type="hidden" value="59d8016f-daa9-463b-8a5d-a9a700f2d3eb" />
+            </form>
+            <h1 class="system_title system_terms_title">نـــص النظـــام</h1>
+            <div class="system_terms_tools">
+                <div class="legend">
+                    <span class="modified"><i></i>مادة معدلة</span>
+                    <span class="canceled"><i></i>مادة ملغية</span>
+                </div>
+                <a href="/BoeLaws/Laws/Viewer/c37f1a88-ac36-43ae-a5e3-7a6cd8de773d?lawId=59d8016f-daa9-463b-8a5d-a9a700f2d3eb" target="_blank">
+                    <img src='/Content/new/images/sys-icons/document-icon.svg' alt="document-icon" />
+                    <span>اصل الوثيقة</span>
+                </a>
+                
+
+
+
+                <a href="#" id="ancPrintLaw">
+                    <img src='/Content/new/images/sys-icons/print-icon.svg' alt="print-icon" />
+                    <span>طباعة</span>
+                </a>
+                <a href="#" id="ancReportIssue" class="ancReportIssue" data-lawid="59d8016f-daa9-463b-8a5d-a9a700f2d3eb">
+                    <img src='/Content/new/images/sys-icons/report-icon.svg' alt="report-icon" />
+                    <span>الملاحظات والتعليقات</span>
+                </a>
+
+
+                <a id="ancLawPrevVersions" data-versions="0" href="#" class="inactive">
+                    <img src='/Content/new/images/sys-icons/versions-icon.svg' alt="versions-icon" />
+                    <span>الإصدارات</span>
+                </a>
+                <i class="fas fa-globe"></i>
+                <span>اللغات</span>
+                <select data-lawRelatedCode="59d8016f-daa9-463b-8a5d-a9a700f2d3eb" id="ddlLawLanguages" name="LanguageId"><option selected="selected" value="1">العربية</option>
+<option value="2">الإنجليزية  (English)</option>
+</select>
+
+            </div>
+
+<div class="system_terms_textbox" id="divLawText">
+    <div>
+        <h3 class="center">نظام رسوم تسجيل السفن والوحدات العائمة</h3>
+        <h3 class="center">1419 هـ</h3>
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">مرسوم ملكي رقم م/4 بتاريخ 2 / 2 / 1419</h4>
+            <div class="HTMLContainer">
+                <p><p>بعون الله تعالى<br />
+نحن فهد بن عبد العزيز آل سعود<br />
+ملك المملكة العربية السعودية<br />
+بناء على المادتين العشرين والسبعين من النظام الأساسي للحكم الصادر بالأمر الملكي رقم (أ/٩٠) وتاريخ ٢٧ / ٨ / ١٤١٢ هـ.<br />
+وبناء على المادة العشرين من نظام مجلس الوزراء الصادر بالأمر الملكي رقم (أ/١٣) وتاريخ ٣ / ٣ / ١٤١٤ هـ.<br />
+وبناء على المادة الثامنة عشرة من نظام مجلس الشورى الصادر بالأمر الملكي رقم (أ/٩١) وتاريخ ٢٧ / ٨ / ١٤١٢ هـ .<br />
+وبعد الاطلاع على نظام الموانئ والمرافئ والمنائر البحرية الصادر بالمرسوم الملكي رقم (م/٢٧) وتاريخ ٢٤ / ٦ / ١٣٩٦ هـ .<br />
+وبعد الاطلاع على قرار مجلس الشورى رقم (٢٤ / ٢٧ / ١٧ ) وتاريخ ١٥ / ٦ / ١٤١٧ هـ .<br />
+وبعد الاطلاع على قرار مجلس الوزراء رقم (٣٥) وتاريخ ١٩ / ١ / ١٤١٩ هـ .<br />
+<strong>رسمنا بما هو آت :</strong><br />
+أولا - الموافقة على نظام رسوم تسجيل السفن والوحدات العائمة بالصيغة المرفقة بهذا.<br />
+ثانيا - على سمو نائب رئيس مجلس الوزراء والوزراء كل فيما يخصه تنفيذ مرسومنا هذا.</p>
+
+<p style="text-align:left"><strong>التوقيع<br />
+فهد بن عبد العزيز</strong></p></p>
+            </div>
+
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">قرار مجلس الوزراء رقم 35 بتاريخ 29 / 1 / 1419</h4>
+            <p><p>إن مجلس الوزراء<br />
+بعد الاطلاع على المعاملة الواردة من ديوان رئاسة مجلس الوزراء برقم (٧ / ١٠١٩٥/ ر) وتاريخ ٢١ / ٧ / ١٤١٧ هـ، المشتملة على خطاب معالي وزير المواصلات بالنيابة رقم (١٣٣٢) وتاريخ ٢٧ / ٨ / ١٤٠٤ هـ، بشأن الرسوم المقترحة لتسجيل ومعاينة السفن والوحدات البحرية.<br />
+وبعد الاطلاع على المحضرين رقم (٨) وتاريخ ١٦ / ١ / ١٤٠٧ هـ، ورقم (١٢٢) وتاريخ ٩ / ٨ / ١٤٠٨ هـ، المعدين في هيئة الخبراء.<br />
+وبعد النظر في قرار مجلس الشورى رقم (٢٤ / ٢٧ / ١٧ ) وتاريخ ١٥ / ٦ / ١٤١٧ هـ.<br />
+وبعد الاطلاع على المحضر رقم (٢٢٩) وتاريخ ١٣ / ١٠ / ١٤١٨ هـ، المعد في هيئة الخبراء.<br />
+وبعد الاطلاع على توصية اللجنة العامة لمجلس الوزراء رقم (٦٤٥) وتاريخ ١٨ / ١١ / ١٤١٨ هـ.<br />
+<strong>يقرر:</strong><br />
+الموافقة على نظام رسوم تسجيل السفن والوحدات العائمة بالصيغة المرفقة بهذا.<br />
+وقد أعد مشروع مرسوم ملكي بذلك صيغته مرفقة بهذا.</p>
+
+<p style="text-align:left"><strong>التوقيع<br />
+فهد بن عبدالعزيز<br />
+رئيس مجلس الوزراء</strong></p></p>
+
+        <div style="text-align: center"> <h1 class="system_title">نظام رسوم تسجيل السفن والوحدات العائمة</h1></div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الأولى: تعاريف
+</h3>
+                <div class="HTMLContainer">
+                    <p>يقصد بالألفاظ التالية المعاني الموضحة قرين كل منها، ما لم يقتض النص خلاف ذلك:
+<br><big> 1 - الوزارة : </big> وزارة المواصلات.
+<br><big> 2 - السفينة : </big> كل عائمة تستخدم في عمليات النقل، طبقا للأنظمة المعمول بها دوليا.
+<br><big> 3 - الوحدات العائمة :</big> 
+<div style="margin-right:15px;"> أ - قوارب الصيد: هي الواسطة العائمة التي تستخدم بغرض صيد الأسماك وخلافها من الأحياء المائية المصرح بصيدها.<br />ب - قوارب النزهة: هي الواسطة العائمة التي تستخدم لغرض النزهة.<br />ج - الرافعات والحفارات: هي معدات ثقيلة عائمة تستخدم في رفع الأحمال داخل الميناء، وعمليات الحفر والتنقيب.<br />د - وحدات الخدمة: هي الواسطة العائمة المسيرة آليا، وتعمل داخل حدود الميناء والمياه الإقليمية.<br />هـ -الصنادل والمواعين: هي واسطة عائمة غير مسيرة آليا، ويتم قطرها بواسطة وحدات عائمة أخرى، ومخصصة لنقل البضائع من السفن التي لا ترسو على أرصفة الميناء.<br />و -قوارب شراعية أو بالمجداف: هي الواسطة العائمة غير المسيرة آليا، التي تستخدم للنزهة أو للصيد.</div>
+<big> 4 - شهادة تسجيل السفينة : </big> وثيقة تصدرها الوزارة تثبت ملكية السفينة وجنسيتها واسمها الخاص بها الذي يميزها عن غيرها.
+<br><big> 5 - شهادة السلامة : </big> وثيقة تصدرها الوزارة أو هيئات التصنيف الدولية المعتمدة بالمملكة والمفوضة من قبل الوزارة، تثبت صلاحية السفينة وأجهزتها ومدى توفر وسائل السلامة لها، وذلك وفقا للاتفاقيات الدولية وما تقتضي به الأنظمة.
+<br><big> 6 - ترخيص الملاحة للسفينة : </big> وثيقة تصدرها الوزارة تثبت صلاحية السفينة للملاحة، وذلك بعد معاينة السفينة وفحصها والتأكد من توفر شروط المعاهدات والاتفاقيات الدولية بها.
+<br><big> 7 - شهادة شطب السفينة : </big> وثيقة تصدرها الوزارة، تثبت شطب السفينة من سجل السفن بالمملكة.
+<br><big> 8 - شهادة تسجيل مؤقتة للسفينة : </big> وثيقة تصدرها الوزارة تثبت ملكية السفينة وجنسيتها واسمها لفترة زمنية محددة.
+<br><big> 9 - تسجيل رهن السفينة : </big> قيد الرهن وإشهاره في سجل السفينة وفي شهادة تسجيلها من قبل الوزارة.
+<br><big> 10- سجل الخدمة للعاملين في السفن : </big> وثيقة تصدرها الوزارة تثبت هوية أفراد طاقم السفينة ومهنهم وخدماتهم البحرية.
+<br><big> 11 - ترخيص مزاولة أعمال النقل البحري : </big> وثيقة تصدرها الوزارة لمزاولة أعمال النقل بالسفن. 
+<br><big> 12 - ترخيص مزاولة بيع تذاكر سفر الركاب بالسفينة : </big> وثيقة تصدرها الوزارة للترخيص بمزاولة بيع تذاكر سفر الركاب بالسفينة.
+<br><big> 13 - بطاقة مراقب (مساح) سفن : </big> وثيقة تصدرها الوزارة تخول لحاملها دخول السفينة لإجراء عمليات الكشف والمعاينة.
+<br><big> 14 - سند الملكية : </big> وثيقة تصدرها الوزارة لإثبات ملكية الوحدات العائمة المعفاة من التسجيل في سجل السفن، وتثبت هذه الوثيقة ملكية الوحدة العائمة وجنسيتها واسمها.
+<br><big> 15 - رخصة العمل : </big> وثيقة تصدرها الوزارة للوحدة العائمة تثبت صلاحيتها للعمل والإبحار بالشروط المبينة بتلك الوثيقة.</p>
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الثانية:</h3>
+                <div class="HTMLContainer">
+                    <p>تستوفي الوزارة رسوماً مُقابِل الخدمات التي تُقدِمُها، والوثائق التي تُصدِرُها على النحو الآتي:</p>
+
+<table border="1" cellpadding="1" cellspacing="1" style="width:500px">
+	<tbody>
+		<tr>
+			<td style="border-color:windowtext; vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:14.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">الرقم</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:14.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">نوع الخِـدمة</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:14.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">اسم الوثيقـة</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:14.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مِقـدار الرسم</span></span></strong></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">1</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">تسجيل سفينة لأول مرة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة تسجيل سفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ثلاثة ريالات عن كُل طن صافي من حمولة السفينة بحد أقصى خمسة عشرة ألف ريال</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">2</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">التسجيل المؤقت للسفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة مؤقتة لتسجيل سفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ألف ريال عن كُل ثلاثة أشهُر</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">3</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">تسجيل السفينة المؤجرة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة تسجيل سفينة مؤجرة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ريال واحد عن كُل طن بحد أقصى خمسة آلاف ريال</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">4</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">تسجيل رهن السفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">خمسمائة ريال</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">5</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">التعديل في شهادة تسجيل السفينة بما في ذلك تغيير اسمها أو نقل مُلكيتها</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">خمسمائة ريال</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">6</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">نقل تسجيل السفينة بين مكاتب التسجيل المُعتمدة في المملكة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدون مُقابِل</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">7</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شطب السفينة من سجل السُفن</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة شطب سفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مائة ريال</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">8</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">الشطب المؤقت لسفينة سعودية من سجِل السُفن</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدون مُقابِل</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">9</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة السلامة للسفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة السلامة للسفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">خمسمائة ريال سنوياً من السفينة التي</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">لا</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">تزيد</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">حمولتِها</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">الصافية على خمسة آلاف طن وألف ريال للسفينة التي حمولتِها الصافية تزيد على خمسة آلاف طن</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">10</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص المِلاحة للسفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص المِلاحة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">خمسمائة ريال سنوياً</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">11</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">سجل الخدمة للعاملين بالسفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">سجل خدمة العاملين بالسفينة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدون مُقابِل</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">12</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص مُراقِب (مساح) سُفن</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بطاقة مُراقِب سُفن</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدون مُقابِل</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">13</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص مُزاولة أعمال النقل البحريِّ</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص مُزاولة أعمال النقل البحريِّ</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">خمسمائة ريال عن كُل ثلاث سنوات</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">14</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مُزاولة</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بيع</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">تذاكِر</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">سفر</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">الرُكاب بالسُفن</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ترخيص مُزاولة أعمال النقل البحريِّ</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">خمسمائة ريال عن كُل ثلاث سنوات</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">15</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادات تأهيل بحريِّة</span></span></strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">:</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">15/1 شهادة أعالي البِحار (رُبان)</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">15/2 شهادة كبير المُهندسين بالسفينة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">15/3 شهادة ضابِط بحريِّ مِلاحة أو هندسة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة أعالي البِحار (رُبان)</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة كبير المُهندسين بالسفينة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">شهادة ضابِط بحريِّ مِلاحة أو هندسة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدون مُقابِل</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">16</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">قيد تملِّك وحِدة بحريِّة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:135.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">سند مُلكية وحِدة عائمة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:153.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدون مُقابِل</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخص عمل الوحِدات العائمة</span></span></strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">:</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/1</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">وحِدة الخدمة العائمة المُسيرة آلياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/2 قوارِب النُزهة والرياضة المُسيرة آلياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/3 القوارِب الشراعية أو بالمجداف</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/4 قوارِب الصيد الشراعية</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/5 قوارِب الصيد المُسيرة آلياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/6</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">القاطِرات</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">والرافِعات</span></span> <span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">والكراكات والحفارات</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:11px; margin-right:41px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">17/7 المواعين والصناديل</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:139.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">رُخصة عمل وحِدة عائمة</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:149.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ثلاثمائة ريال سنوياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ثلاثمائة ريال سنوياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مائة ريال سنوياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مائة ريال سنوياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ثلاثمائة ريال سنوياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">ثلاثمائة ريال سنوياً</span></span></span></span></p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify">&nbsp;</p>
+
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مائتا ريال سنوياً</span></span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="vertical-align:top; width:32.4pt">
+			<p dir="RTL" style="margin-left:-12px; text-align:center"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">18</span></span></strong></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:180.0pt">
+			<p dir="RTL" style="margin-left:11px; margin-right:5px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">بدل المفقودات أو التالِف من الشهادات</span></span></span></span></p>
+			</td>
+			<td style="vertical-align:top; width:139.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:11px; text-align:justify">&nbsp;</p>
+			</td>
+			<td style="vertical-align:top; width:149.0pt">
+			<p dir="RTL" style="margin-left:5px; margin-right:4px; text-align:justify"><span style="font-size:12pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:13.0pt"><span style="font-family:&quot;Simplified Arabic&quot;,serif">مائة ريال</span></span></span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الثالثة: 
+</h3>
+                <div class="HTMLContainer">
+                    يصدر وزير المواصلات القرارات والتعليمات اللازمة لإنفاذ هذا النظام.
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الرابعة: 
+</h3>
+                <div class="HTMLContainer">
+                    <p>يعمل بهذا النظام بعد ستين يوما من تاريخ نشره بالجريدة الرسمية، ويلغي كل ما يتعارض معه من أحكام.
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+
+    </div>
+</div>            <div class="d-flex justify-content-center">
+            </div>
+            <div class="white_gradient"></div>
+            <div style="display: none;" id="divReportIssueContainer">
+                
+
+
+
+
+<form action="/BoeLaws/Laws/ReportIssue" enctype="multipart/form-data" id="frmReportIssue" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="59d8016f-daa9-463b-8a5d-a9a700f2d3eb" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>        <div class="row g-2 mt-5">
+                <div class="col-12 col-md-6">
+                    <label for="SenderName">الإسم</label>
+                    <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="SenderName" name="SenderName" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="SenderName" data-valmsg-replace="true"></span>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="Email">البريد الإلكتروني</label>
+                    <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                </div>
+            <div class="col-12 col-md-6">
+                <label for="Phone">رقم الجوال</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل رقم الجوال لا يجب ان يزيد عن 10" data-val-length-max="10" data-val-regex="رقم هاتف غير صحيح" data-val-regex-pattern="^(05)[0-9]{8}$" data-val-required="حقل رقم الجوال مطلوب" id="Phone" name="Phone" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Phone" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ReportIssueTypeId">النوع</label>
+                <select class="form_control ReportIssue" data-val="true" data-val-number="حقل النوع يجب أن يكون رقم." data-val-required="حقل النوع مطلوب" id="ddlReportIssueType" name="ReportIssueTypeId"><option value="">- اختر -</option>
+<option value="5">تعليق</option>
+<option value="1">خطأ لغوي </option>
+<option value="2">خطأ في مادة</option>
+<option value="3">خطأ في تاريخ </option>
+<option value="4">أخرى</option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ReportIssueTypeId" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ArticleId">المادة</label>
+                <select class="form_control ReportIssue" id="ddlArticle" name="ArticleId"><option value="">- اختر -</option>
+<option value="0661e296-786e-4e71-89fa-a9a700f2d4b7">المادة الأولى: تعاريف
+ </option>
+<option value="22e9404a-fd98-40ba-b6b4-a9a700f2d4b7">المادة الثانية: </option>
+<option value="7e8f9eda-51f7-480d-97dd-a9a700f2d4b7">المادة الثالثة: 
+ </option>
+<option value="5da7eb4a-ce79-4cd3-a674-a9a700f2d4b7">المادة الرابعة: 
+ </option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ArticleId" data-valmsg-replace="true"></span>
+                <span id="lblArticlevalidation" style="display: none;color: red" class="text-danger help-block">حقل المادة مطلوب</span>
+            </div>
+
+            <div class="col-12">
+                <label for="Description">الوصف</label>
+                <textarea class="form_control" cols="20" data-val="true" data-val-length="حجم النص لحقل الوصف لا يجب ان يزيد عن 4000" data-val-length-max="4000" data-val-regex="لا يسمح بكتابة سكريبت في حقل الوصف" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الوصف مطلوب" id="Description" name="Description" rows="2">
+</textarea>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Description" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captchaMRP8' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captchaMRP8' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                
+                <input class="btn btn-primary" id="btnSaveReportIssue" type="submit" value="إرسال" />
+            </div>
+        </div>
+</form>
+
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaMRP8 = new CaptchaWidget('divCaptchaContainer_captchaMRP8', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaMRP8.load(); 
+                    }); </script>
+ 
+            </div>
+            <div style="display: none;" id="divSubscripeContainer">
+                
+
+
+<div>
+
+<form action="/BoeLaws/Laws/LawsSubscription" enctype="multipart/form-data" id="frmSubscription59d8016f-daa9-463b-8a5d-a9a700f2d3eb" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="59d8016f-daa9-463b-8a5d-a9a700f2d3eb" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>    <div class="row g-2 mt-5">
+
+            <div class="col-12 col-md-6">
+                <label for="Name">الإسم</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="Name" name="Name" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Name" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 col-md-6">
+                <label for="Email">البريد الإلكتروني</label>
+                <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+            </div>
+        <div class="col-12">
+            <label for="LogNotificationIdTypes">يرجى اختيار الحدث ليصلكم اشعار بذلك على البريد الإلكتروني</label>
+            <div><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="2" />اضافة</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="3" />تعديل</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="4" />حذف</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="5" />أبلغني حين توافر النظام باللغة الإنجليزية</label></div>
+            <span class="field-validation-valid text-danger help-block" data-valmsg-for="PostedTypes" data-valmsg-replace="true"></span>
+        </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captcha0RHD' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captcha0RHD' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+                    <div class="col-12">
+                <label class="checkbox-inline" for="agreement-59d8016f-daa9-463b-8a5d-a9a700f2d3eb">
+                    <input type="checkbox" id="agreement-59d8016f-daa9-463b-8a5d-a9a700f2d3eb" class="chk-agreement" />
+                    إشعار إخلاء مسؤولية:
+الإخطارات المرسلة عبر خدمة الاشتراك قد تتأخر لأسباب فنية خارجة عن إرادتنا. الهيئة غير مسؤولة عن أي أضرار أو خسائر ناتجة عن التأخير أو عدم وصول الإخطارات، وكذلك عن دقة أو اكتمال محتواها.
+المستخدم مسؤول عن المتابعة والتحقق من المعلومات، ولا تعد الإخطارات بديلاً عن المتابعة الشخصية.
+باستخدام الخدمة، أنت توافق على شروط إخلاء المسؤولية وتدرك حدود الخدمة والمسؤوليات المتعلقة بها
+                </label>
+                <span class="text-danger help-block">يجب الموافقة على إشعار إخلاء المسؤولية لتتمكن من الاستمرار</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                <input class="btn btn-primary btnSubscription" id="btnSubscription" type="submit" data-lawid='59d8016f-daa9-463b-8a5d-a9a700f2d3eb' disabled value="إرسال" />
+            </div>
+    </div>
+</form>
+</div>
+<script>
+    $(document).ready(function () {
+        $('input[type="checkbox"][id="agreement-59d8016f-daa9-463b-8a5d-a9a700f2d3eb"]').change(function () {
+            var isChecked = $(this).is(':checked');
+            $('input[type="checkbox"][id="agreement-59d8016f-daa9-463b-8a5d-a9a700f2d3eb"]').prop('checked', isChecked);
+
+            if (this.checked) {
+                $('.modal .btnSubscription').prop('disabled', false);
+            } else {
+                $('.modal .btnSubscription').prop('disabled', true);
+            }
+        });
+    });
+</script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaMRP8 = new CaptchaWidget('divCaptchaContainer_captchaMRP8', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaMRP8.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha0RHD = new CaptchaWidget('divCaptchaContainer_captcha0RHD', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha0RHD.load(); 
+                    }); </script>
+ 
+            </div>
+            <div id="divAddReportIssueSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة البلاغ بنجاح. شكرا لمشاركتكم
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseReportIssue" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAddSubscriptionSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة الاشتراك بنجاح. شكرا لمشاركتكم 
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseSubscription" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAAddVisitorFavoriteSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة النظام للمفضلة بنجاح
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseAddToFavorite" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div style="display: none;" id="divPrevVersionsContainer" class="popup-list">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>
+                                الإصدار
+                            </th>
+                            <th>
+                                تاريخ النظام
+                            </th>
+
+                            <th>
+                                الحالة
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    </tbody>
+
+                </table>
+
+            </div>
+    </div>
+</div>
+
+<a href="#" style="display:block" title="الملاحظات والتعليقات" class="ancReportIssue ancReportIssueTemp" data-lawid="59d8016f-daa9-463b-8a5d-a9a700f2d3eb">
+    <i class="fas fa-comments"></i>
+</a>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="divOverlay" class="loader-overlay">
+            <div class="loader-overlay-shape"></div>
+            <div class="loader-overlay-text" id="dvOverLayText"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <div class="container">
+                <div class="page-footer__top">
+                    <div class="row justify-content-center">
+                        <a class="page-footer__logo" href="/" title="الرئيسية">
+                            <img src="/Content/new/images/logo-white.svg" alt="logo-white" />
+                        </a>
+                    </div>
+                </div>
+                <div class="page-footer__bottom">
+                    <div class="row">
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-start mb-3 mb-lg-0">
+                            <span class="copyrights">جميع الحقوق محفوظة © <span class="copyrights__year">2026 - 1448</span></span>
+                        </div>
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-end">
+                            <ul class="page-footer__bottom__links" id="footer-bottom-links">
+                                <li><a href='http://www.boe.gov.saar/Pages/Privacy.aspx' title="سياسة الخصوصية">سياسة الخصوصية</a></li>
+                                <li><a href='http://www.boe.gov.saar/Pages/TermsOfUse.aspx' title="شروط الاستخدام">شروط الاستخدام</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="scroll-to-top-btn" title="الصعود لأعلى الصفحة">
+                <img src="/Content/new/images/arrow-top-icon.svg" alt="go to top" />
+            </a>
+        </footer>
+
+    </main>
+    <script src="/Scripts/bootstrap.min.js"></script>
+    <script src="/Scripts/fontawesome-all.js"></script>
+    <script src="/Scripts/jquery.hoverIntent.minified.js"></script>
+    <script src="/Scripts/jquery.slicknav.js"></script>
+    <script src="/Scripts/slick.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="/Scripts/tabso.js"></script>
+
+    <script type="text/javascript" src="/EmbeddedResources/v1.0/Scripts/common.js"></script>
+
+    <script src="/Scripts/App/frontend-custom.js"></script>
+    <script src="/Scripts/App/frontend.js"></script>
+    <script src="/Scripts/jQuery.print.js"></script>
+    
+    <script src="/Scripts/jquery.validate.js"></script>
+<script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+
+    <link href="/Content/css/jquery.modal.min.css" rel="stylesheet" />
+    <script src="/Scripts/jquery.modal.min.js"></script>
+    <script src="/Scripts/App/app-frontend.lawdetails.js"></script>
+    <script type="text/javascript">
+
+        //$("img").hide();
+        //$("#imglogo").show();
+        //$(".img-captcha").show();
+
+        document.getElementById('clearResultBtn').addEventListener('click', function () {
+            document.getElementById('queryInput').value = '';
+            document.getElementById('frmSearch').action = '/BoeLaws/Laws/SearchDetails/?Query=';
+            document.getElementById('frmSearch').submit();
+        });
+
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+
+            var keywordsInput = $("#queryInput").val();
+            // Get keywords from the textbox separated by commas
+            var keywords = $.map(keywordsInput.split("،"), $.trim);
+            $(".search_result_item").each(function () {
+                var content = $(this).html();
+
+                keywords.forEach(function (keyword, index) {
+                    //    content = content.replace(new RegExp('(?<!\\p{L}\\p{M}*|[\\p{N}_])(?:' + keyword + ')(?![\\p{L}\\p{N}_])', 'igu'),
+                    //        '<span class="highlight key-background-color-' + index +'">$&</span>');
+                    content = content.replaceAll(keyword, '<span class="highlight key-background-color-' + index + '">' + keyword + '</span>')
+                });
+                $(this).html(content);
+            });
+        });
+
+    </script>
+
+
+    
+    <script src="/Content/new/js/scripts.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-132578258-1"></script>
+
+    <script type="text/javascript">
+        $(function () {
+            $('#LawsNotifications').click(function (e) {
+                e.preventDefault();
+                $("#divNotificationContainer").modal({
+                    escapeClose: false,
+                    clickClose: false,
+                    showClose: true,
+                    closeText: ''
+                });
+            });
+        });
+		$('header img, footer img').removeAttr('style')
+		localStorage.setItem('portalUrl', 'http://www.boe.gov.sa');
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-132578258-1');
+    </script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaMRP8 = new CaptchaWidget('divCaptchaContainer_captchaMRP8', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaMRP8.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha0RHD = new CaptchaWidget('divCaptchaContainer_captcha0RHD', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha0RHD.load(); 
+                    }); </script>
+</body>
+
+</html>

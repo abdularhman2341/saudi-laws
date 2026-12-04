@@ -1,0 +1,967 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.7, maximum-scale=1.0, user-scalable=no">    
+    <link rel="shortcut icon" type="image/x-icon" href="/Content/images/favicon.ico">
+    <link rel="icon" type="image/ico" href="/Content/images/favicon.ico" />
+
+    <link href='/Content/css/bootstrap-rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-grid.rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-utilities.rtl.min.css' rel="stylesheet" type="text/css" />
+
+    <link href="/Content/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="/Content/css/colorbox.css" rel="stylesheet" />
+    <link id="sitecss" href='/Content/css/main-rtl.css?d=03082026' rel="stylesheet" type="text/css" />
+    <link id="sitecss" href='/Content/new/css/forntend-rtl.css?d=07012025' rel="stylesheet" type="text/css" />
+    <!--<link href='~/Content/css/fonts-rtl.css' rel="stylesheet" type="text/css" />-->
+
+
+    <link href="/Content/new/css/styles.css" rel="stylesheet" />
+    <link href="/Content/new/css/app-styles.css?v=1" rel="stylesheet" />
+
+    <script type="text/javascript">
+//<![CDATA[
+window["_csrf_"] = "0813bf14fa84e000965e5d650a2fc9afc9fb0c811e2ed2f57bdfeee27402c9567a619df261c727982abcbd11aae4cc5e3fe919bffc236e98f4d30660421d0f01cd614ba5974723504c48be99a073f65e38b540a3159ca7620214032b4dbbb88e37470be90755f5e47d923892d8d40a66e0f103102650831aa8c8699c8cce93d245fbee0ad1bc86ee92659d0266a61d4694c8f42bc6a1910e27932438b4d850106cbaa2f0d1906de9e0b57507deed198cf2380b86f2bdc9ecf53dab1da0f2f073c1fb0b9e23847dcfa94c9086e6bc12bad1875ec2c725861f1506d2efa64f1bef202fa509e0a9ed42";
+//]]>
+</script><script type="text/javascript" src="/TSbd/081f4722beab200019ef1d247accd6ba203032a1b2c0d0df02243e2cd9c2216945e05715d883a449?type=2"></script><script src="/Scripts/jquery-3.4.1.min.js"></script>
+    <script>var ROOT_URL = '' || '';</script>
+    <title>
+        نظام معهد الإدارة العامة
+    </title>
+    <script src="/Scripts/fontawesome-all.js"></script>
+</head>
+
+<body>
+    <main class="inner-page">
+        <header class="page-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-3 d-flex align-items-center">
+                        <a href="http://www.boe.gov.sa" class="page-header__logo" title="الصفحة الرئيسية">
+                            <img alt="header-logo" src='/Content/new/images/logo.svg' />
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-9 d-flex flex-column justify-content-center">
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end align-items-center gap-2 gap-lg-3 mb-3">
+                                <a href="/BoeLaws/Laws/Search" target="_blank" class="header-search-btn">
+                                    <img src="/Content/new/images/search-systems-icon.svg" alt="search-systems-icon" />
+                                    <span>البحث في الوثائق النظامية</span>
+                                </a>
+                                    <a href="https://laws.boe.gov.sa/Identity/Account/Login/" class="header-login-btn">
+                                        <img src="/Content/new/images/user-login-icon.svg" alt="user-login-icon" />
+                                        <span>تسجيل الدخول</span>
+                                    </a>
+                                <a class="language-switcher switch-lang" href="JavaScript:void(0);" id="lang-switcher" title="English">EN</a>
+
+                                <div class="page-settings-dropdown">
+                                    <a class="page-settings-dropdown__btn" href="#" title="اعدادات الصفحة"></a>
+                                    <div class="page-settings-dropdown__menu">
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">حجم الخط</h5>
+                                            <div class="font-resize-btns">
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--increaser" title="زيادة حجم الخط">+</button>
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--decreaser" title="تقليل حجم الخط">-</button>
+                                            </div>
+                                        </div>
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">اللون الرمادي</h5>
+                                            <a class="grayscale-switcher" href="#" title="التبديل إلى اللون الرمادي"></a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="title-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 d-flex flex-column mb-5 mb-md-0">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="page-title">نظام معهد الإدارة العامة</h1>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+                        <div class="page-actions">
+                            <div class="share-page-dropdown">
+                                <a class="page-actions__btn page-actions__btn--share" href="#" title="نشر الصفحة"></a>
+                                <div class="share-page-dropdown__menu">
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="x_share" title="نشر الصفحة على منصة إكس">
+                                        <img src="/Content/new/images/social-media-icons/x.svg" alt="x" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="linkedin_share" title="نشر الصفحة على لينكدان">
+                                        <img src="/Content/new/images/social-media-icons/linkedin.svg" alt="linkedin" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="facebook_share" title="نشر الصفحة على فيسبوك">
+                                        <img src="/Content/new/images/social-media-icons/facebook.svg" alt="facebook" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="whatsApp_share" title="نشر الصفحة على واتس اب">
+                                        <img src="/Content/new/images/social-media-icons/whatsapp.svg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <a class="page-actions__btn page-actions__btn--email" href="#!" title="إرسال لصديق" id="mail_share"></a>
+                            <a class="page-actions__btn page-actions__btn--print" href="javascript:void(0);" title="طباعة الصفحة" onclick="window.print();" id="page_print"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">الوثائق النظامية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">أنظمة عادية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">التعليم والعلوم</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">نظام معهد الإدارة العامة</a></li>
+
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="inner-page-content" id="wrapper">
+            <div class="container">
+                <div class="row">
+                    <div id="page-content-wrapper" class="col-12">
+                        
+
+<div id="CustomValidationSummary"></div>
+
+
+<input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" />
+
+<div class="app_inner_pages_bg" id="ele2">
+    <div class="app_inner_pages_container">
+            <h1 class="system_title mb-5">نظام معهد الإدارة العامة</h1>
+            <div class="system_details_box mb-4">
+                <div class="browse_count">
+                    <span>عدد مرات التصفح</span><strong><span>152350</span></strong>
+                    <a href="#" id="LawsSubscription" class="ancReportIssue px-3" data-lawid="7797548e-f8c5-4042-a383-a9a700f1fe68">
+                        <i class="fas fa-envelope-open"></i>
+                        <span>طلب اشعار</span>
+                    </a>
+                    
+                </div>
+                <div class="col system_brief">
+                    <h4 class="mb-4">نبذة عن النظام</h4>
+                    <div class="HTMLContainer">
+                        <big>يتضمن النظام مايلى :</big><br>
+إنشاء المعهد وتحديد أغراضه وبيان صلاحياته، بيان ما يتعلق بالشئون الإدارة والمالية للمعهد.
+                    </div>
+                    <br />
+                </div>
+
+                <div class="col system_info">
+                    <div>
+                        <label for="">الاسم</label> <span>نظام معهد الإدارة العامة</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ الإصدار</label>
+                        <span> 1426/08/02 هـ  الموافق : 06/09/2005 مـ</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ النشر</label>
+                        <span>
+                            1426/09/11  هـ الموافق : 14/10/2005 مـ
+                        </span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">الحالة</label>
+
+                                <span>ساري</span>
+                        
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">أدوات إصدار النظام</label>
+                        <ul>
+                                <li><a href="/BoeLaws/Laws/Viewer/c83cc496-8c95-4888-8eeb-ff1057d87589?lawId=7797548e-f8c5-4042-a383-a9a700f1fe68">مرسوم ملكي رقم م/49 بتاريخ 2 / 8 / 1426</a></li>
+                                <li><a href="/BoeLaws/Laws/Viewer/1f703bad-fb63-4fc1-927d-486af1f3d2e5?lawId=7797548e-f8c5-4042-a383-a9a700f1fe68">قرار مجلس الوزراء رقم 201 بتاريخ 1 / 8 / 1426</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+            <form id="frmSearch" action="/BoeLaws/Laws/SearchDetails/" method="get">
+                <link href="/Content/new/css/searchprint.css" rel="stylesheet" />
+                <div class="search_results_filter">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-lg-6">
+                            <label for="">
+                                البحث في النظام
+                                <span data-toggle="tooltip" data-placement="top" title="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم">
+                                    <i class="fas fa-info-circle"></i>
+                                </span>
+                            </label>
+                            <input class="form_control" data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Query" data-val-regex-pattern="^[^&lt;>{}]+$" id="queryInput" name="Query" placeholder="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم" type="text" value="" />
+                            <span class="field-validation-valid text-danger help-block" data-valmsg-for="Query" data-valmsg-replace="true"></span>
+                        </div>
+                        <div class="col-12 d-flex justify-content-end gap-3">
+                            <button class="btn btn-primary">تصفية النتائج</button>
+                            <button type="button" class="btn btn-outline-primary" id="clearResultBtn">مسح النتائج</button>
+                        </div>
+                    </div>
+                </div>
+                <input data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Id" data-val-regex-pattern="^[^&lt;>{}]+$" id="Id" name="Id" type="hidden" value="7797548e-f8c5-4042-a383-a9a700f1fe68" />
+            </form>
+            <h1 class="system_title system_terms_title">نـــص النظـــام</h1>
+            <div class="system_terms_tools">
+                <div class="legend">
+                    <span class="modified"><i></i>مادة معدلة</span>
+                    <span class="canceled"><i></i>مادة ملغية</span>
+                </div>
+                <a href="/BoeLaws/Laws/Viewer/29c05617-a33a-4f4d-9587-8b9698d063a2?lawId=7797548e-f8c5-4042-a383-a9a700f1fe68" target="_blank">
+                    <img src='/Content/new/images/sys-icons/document-icon.svg' alt="document-icon" />
+                    <span>اصل الوثيقة</span>
+                </a>
+                
+
+
+
+                <a href="#" id="ancPrintLaw">
+                    <img src='/Content/new/images/sys-icons/print-icon.svg' alt="print-icon" />
+                    <span>طباعة</span>
+                </a>
+                <a href="#" id="ancReportIssue" class="ancReportIssue" data-lawid="7797548e-f8c5-4042-a383-a9a700f1fe68">
+                    <img src='/Content/new/images/sys-icons/report-icon.svg' alt="report-icon" />
+                    <span>الملاحظات والتعليقات</span>
+                </a>
+
+
+                <a id="ancLawPrevVersions" data-versions="0" href="#" class="inactive">
+                    <img src='/Content/new/images/sys-icons/versions-icon.svg' alt="versions-icon" />
+                    <span>الإصدارات</span>
+                </a>
+                <i class="fas fa-globe"></i>
+                <span>اللغات</span>
+                <select data-lawRelatedCode="7797548e-f8c5-4042-a383-a9a700f1fe68" id="ddlLawLanguages" name="LanguageId"><option selected="selected" value="1">العربية</option>
+<option value="2">الإنجليزية  (English)</option>
+</select>
+
+            </div>
+
+<div class="system_terms_textbox" id="divLawText">
+    <div>
+        <h3 class="center">نظام معهد الإدارة العامة</h3>
+        <h3 class="center">1426 هـ</h3>
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">مرسوم ملكي رقم م/49 بتاريخ 2 / 8 / 1426</h4>
+            <div class="HTMLContainer">
+                <p><p>بعون الله تعالى<br />
+نحن عبد الله بن عبد العزيز آل سعود<br />
+ملك المملكة العربية السعودية<br />
+بناء على المادة (السبعين) من النظام الأساسي للحكم، الصادر بالأمر الملكي رقم (أ/٩٠) وتاريخ ٢٧/ ٨/ ١٤١٢هـ.<br />
+وبناء على المادة (العشرين) من نظام مجلس الوزراء، الصادر بالأمر الملكي رقم (أ/١٣) وتاريخ ٣/ ٣/ ١٤١٤هـ.<br />
+وبناء على المادة (الثامنة عشرة) من نظام مجلس الشورى، الصادر بالأمر الملكي رقم (أ/٩١) وتاريخ ٢٧/ ٨/ ١٤١٢هـ.<br />
+وبعد الاطلاع على قرار مجلس الشورى رقم (٧٣/ ٦٠) وتاريخ ٢٦/ ١٢/ ١٤٢٥هـ.<br />
+وبعد الاطلاع على قرار مجلس الوزراء رقم (٢٠١) وتاريخ ١/ ٨/ ١٤٢٦هـ.<br />
+<strong>رسمنا بما هو آت:</strong><br />
+أولاً : الموافقة على نظام معهد الإداة العامة، وذلك بالصيغة المرافقة.<br />
+ثانياً : على سمو نائب رئيس مجلس الوزراء والوزراء&ndash; كل فيما يخصه&ndash; تنفيذ مرسومنا هذا.</p>
+
+<p style="text-align:left"><strong>عبد الله بن عبد العزيز</strong></p>
+
+<p>&nbsp;</p></p>
+            </div>
+
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">قرار مجلس الوزراء رقم 201 بتاريخ 1 / 8 / 1426</h4>
+            <p><p>&nbsp;</p>
+
+<p>إن مجلس الوزراء<br />
+بعد الاطلاع على المعاملة الواردة من ديوان رئاسة مجلس الوزراء برقم ٤١٩٨/ ب وتاريخ ٢/ ٢/ ١٤٢٦ هـ، المشتملة على خطاب معالي وزير الخدمة المدنية رئيس مجلس إدارة معهد الإدارة العامة رقم ٢٩١٠٨ وتاريخ ١٤/ ٩/ ١٤٢٣هـ في شأن المشروع الجديد للمعهد.<br />
+وبعد الاطلاع على نظام معهد الإدارة العامة الصادر بالمرسوم الملكي رقم (٩٣) وتاريخ ٢٤/ ١٠/ ١٣٨٠هـ.<br />
+وبعد النظر في قرار مجلس الشورى قم (٧٣ /٦٠) وتاريخ ٢٦/ ١٢/ ١٤٢٥هـ.<br />
+وبعد الاطلاع على المحضر رقم (١٨٦) وتاريخ ١٣/ ٥/ ١٤٢٦هـ، المعد في هيئة الخبراء.<br />
+وبعد على الاطلاع على توصية اللجنة العامة لمجلس الوزراء رقم (٣١٥) وتاريخ ٥/ ٦/ ١٤٢٦هـ.</p>
+
+<p><strong>يقرر:</strong><br />
+الموافقة على نظام معهد الإدارة العامة، وذلك بالصيغة المرافقة.<br />
+وقد أعد مشروع مرسوم ملكي بذلك صيغته مرافقة لهذا.</p>
+
+<h3 style="text-align:left"><strong>رئيس مجلس الوزراء</strong></h3></p>
+
+        <div style="text-align: center"> <h1 class="system_title">نظام معهد الإدارة العامة</h1></div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الأولى: 
+</h3>
+                <div class="HTMLContainer">
+                     معهد الإدارة العامة مؤسسة عامة مستقلة ذات شخصية اعتبارية، ويرتبط إداريًّا بوزير الخدمة المدنية، ومقره الرئيس مدينة الرياض، ويجوز بقرار من مجلس الإدارة إنشاء فروع له في المملكة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الثانية: 
+</h3>
+                <div class="HTMLContainer">
+                     المعهد جهة مركزية للتدريب والتطوير والاستشارات في المجالات الإدارية للأجهزة الحكومية، ويجوز للمعهد تقديم الخدمات التدريبية والاستشارية والبحثية وأي خدمة علمية أخرى لغير الجهات الحكومية وللجهات الحكومية في بعض الحالات بمقابل مالي وفقًا لضوابط يضعها مجلس الإدارة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الثالثة: 
+</h3>
+                <div class="HTMLContainer">
+                     يهدف المعهد إلى الإسهام في تحقيق التنمية الإدارية ومواجهة التحديات الإدارية القائمة والمستقبلية بما يخدم قضايا التنمية الشاملة في المملكة، <big>وذلك من خلال تحقيق الأهداف الآتية:</big>
+<br />1 -  رفع كفاية موظفي الدولة وإعدادهم علميًّا وعمليًّا لتحمل مسؤولياتهم وممارسة صلاحياتهم على نحو يكفل النهوض بمستوى الإدارة ويدعم قواعد التنمية الإدارية.<br />2 - دعم جهود الإصلاح والتطوير الإداري.<br />3 - تقديم المشورة في المجالات الإدارية التي تعرضها عليه الوزارات والأجهزة الحكومية الأخرى.<br />4 - إثراء الفكر الإداري عن طريق التأليف وإجراء البحوث والدراسات الإدارية وترجمة الأعمال العلمية المتميزة ذات الصلة بالتنمية الإدارية. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الرابعة: 
+</h3>
+                <div class="HTMLContainer">
+                    <big> للمعهد - في سبيل تحقيق أهدافه - اتخاذ الوسائل المناسبة، وبخاصة ما يأتي:</big>
+<br />1 - وضع برامج تدريبية للمستويات الوظيفية المختلفة في القطاع الحكومي وتنفيذها.
+<br />2 - وضع برامج إعدادية في المجالات الإدارية، وفقًا لاحتياجات سوق العمل.<br />3 - عقد الحلقات التطبيقية واللقاءات العلمية للمستويات الإدارية العليا.<br />4 - عقد المؤتمرات والندوات المتعلقة بقضايا التنمية الإدارية.<br />5 - تقديم الخدمات الاستشارية لأجهزة الدولة والمساعدة على تطبيقها.<br />6 - تشجيع التأليف وإعداد البحوث والدراسات الإدارية ذات الصلة بالتنمية الإدارية ونشرها.<br />7 - نقل النتاج الفكري العالمي المتميز في المجالات ذات الصلة بنشاطات المعهد إلى اللغة العربية.<br />8 - تبويب الوثائق الإدارية الحكومية وتصنيفها وتيسير سبل الاستفادة منها.<br />9 - الاشتراك في عضوية المعاهد والمؤسسات والهيئات الإقليمية والعربية والدولية ذات الاهتمام بالتنمية الإدارية.<br />10 - المشاركة في المؤتمرات والندوات واللقاءات المتعلقة بالتنمية الإدارية داخل المملكة وخارجها.<br />11 - ابتعاث أعضاء هيئة التدريب وإيفادهم للدراسة والتدريب في المجالات ذات العلاقة بنشاطات المعهد. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الخامسة: 
+</h3>
+                <div class="HTMLContainer">
+                     للمعهد تقديم الخدمات التدريبية والاستشارية والبحثية للدول والمنظمات العربية والإقليمية والدولية وفقًا للإجراءات النظامية، والضوابط التي يضعها مجلس الإدارة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center"> المادة السادسة: 
+</h3>
+                <div class="HTMLContainer">
+                    <big>أ - يكون للمعهد مجلس إدارة يشكل على النحو الآتي:</big>
+<table>
+<tr><td style="width: 388px;">1 – وزير الخدمة المدنية 			</td><td>رئيساً</td></tr>
+<tr><td>2- مدير عام المعهد </td><td>عضواً ونائباً للرئيس</td></tr>
+<tr><td>3- ممثل عن وزارة التعليم العالي 	</td><td>عضواً</td></tr>
+<tr><td>4 - ممثل عن المؤسسة العامة للتعليم الفني والتدريب المهني  </td><td>عضواً</td></tr>
+<tr><td>5- ممثل عن وزارة الخدمة  المدنية  </td><td>عضواً</td></tr>
+<tr><td>6- ممثل عن وزارة الاقتصاد والتخطيط   	 </td><td>عضواً</td></tr>
+<tr><td>7 - ممثل عن وزارة المالية 		</td><td>عضواً</td></tr>
+</table>
+ب - يختار الوزير أو الرئيس المختص من يمثل جهته في المجلس، ويجب أن يكون من أصحاب الاختصاص في مجال نشاطات المعهد، وألا تقل مرتبة من يمثل الجهة الحكومية عن المرتبة الرابعة عشرة. 
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="eaced436-1e69-48e1-b872-a9a700f1ff12" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="eaced436-1e69-48e1-b872-a9a700f1ff12 popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة السادسة:</h3>
+                                    <div class="HTMLContainer">
+                                        <p>المادة السادسة عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (543) وتاريخ 1439/10/19هـ.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/1272d66f-26df-4575-a039-aa1c0172b922?attachmentTitle=المادة السادسة:" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center"> المادة السابعة: 
+</h3>
+                <div class="HTMLContainer">
+                     مجلس إدارة المعهد هو السلطة العليا المشرفة على شؤون المعهد وتصريف أموره، <big>وله في سبيل ذلك - على وجه الخصوص - ما يأتي :</big>
+<br />1 - وضع السياسة العامة للمعهد ومتابعة تنفيذها.<br />2 - إصدار اللوائح والقرارات التنفيذية الخاصة بنظام سير العمل في المعهد من النواحي الفنية والإدارية والمالية.<br />3 - إصدار اللوائح المنظمة للمكافآت لمختلف نشاطات المعهد وتحديد فئاتها وقواعد صرفها.<br />4 - إقرار خطط المعهد.<br />5 - تعيين موظفي المعهد من المرتبة الحادية عشرة إلى المرتبة الرابعة عشرة وترقيتهم، وكذلك أعضاء هيئة التدريب من حملة درجة الدكتوراه من السعوديين، وتطبيق كل ما تقضي به الأنظمة واللوائح والتعليمات بشأنهم.
+<br />6  - وضع سياسات ابتعاث وإيفاد موظفي المعهد وأعضاء هيئة التدريب للدراسة.<br />7 - الموافقة على انضمام المعهد إلى عضوية الاتحادات والهيئات والمؤسسات الإقليمية  والعربية والدولية ذات الصلة بالتنمية الإدارية، وفقًا للإجراءات النظامية.<br />8 - الموافقة على تقديم المعهد  للخدمات التدريبية والاستشارية والبحثية للدول والمنظمات العربية والإقليمية والدولية، وفقًا للإجراءات النظامية.<br />9 - إقرار مشروع ميزانية المعهد وحسابه الختامي.<br />10 - اعتماد التقرير السنوي لإنجازات المعهد.<br />11 - قبول التبرعات والهبات والوصايا والأوقاف والمنح العلمية التي تقدم للمعهد. 
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="7050947a-8f43-4ad6-bac0-a9a700f1ff12" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="7050947a-8f43-4ad6-bac0-a9a700f1ff12 popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة السابعة:</h3>
+                                    <div class="HTMLContainer">
+                                        <p style="text-align:justify">المادة السابعة عُدلت هذه الفقرة لتكون بالنص الآتي:<br />
+&quot;2- إقرار اللوائح المنظمة لأوضاع موظفي المعهد الوظيفية بالاتفاق مع وزارة المالية ووزارة الخدمة المدنية، وإصدار اللوائح والقرارات التنفيذية الخاصة بنظام سير العمل في المعهد من النواحي الفنية والإدارية والمالية&quot;.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/065239f5-f44e-4313-85d3-aa1c01734c50?attachmentTitle=المادة السابعة:" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الثامنة: 
+</h3>
+                <div class="HTMLContainer">
+                     لمجلس إدارة المعهد تفويض بعض صلاحياته إلى مدير عام المعهد. ويجوز للمجلس أن يكون من بين أعضائه أو من غيرهم لجنة أو أكثر تتولى دراسة ما يراه من موضوعات. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة التاسعة: 
+</h3>
+                <div class="HTMLContainer">
+                    يجتمع مجلس إدارة المعهد مرة كل ثلاثة أشهر بدعوة من رئيسه، وللرئيس في حالة الضرورة أن يدعو المجلس للانعقاد، وله دعوته بناء على طلب ثلاثة من أعضائه أو بطلب من مدير عام المعهد، ولا يعد اجتماع المجلس صحيحًا إلا إذا حضره ثلثا أعضائه، على أن يكون من بينهم رئيس المجلس أو نائبه، وتصدر قرارات المجلس بثلثي أصوات الحاضرين. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center"> المادة العاشرة: 
+</h3>
+                <div class="HTMLContainer">
+                     يكون للمعهد مدير عام بالمرتبة الممتازة، يعين بأمر ملكي بناء على اقتراح من رئيس مجلس الإدارة.
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="019eb7ed-4909-414d-8fc8-a9a700f1ff12" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="019eb7ed-4909-414d-8fc8-a9a700f1ff12 popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة العاشرة:</h3>
+                                    <div class="HTMLContainer">
+                                        تم إضافة مادة جديدة (المادة العاشرة مكرر) لهذا النظام بموجب المرسوم الملكي رقم (م/ 33) بتاريخ 12/ 4/ 1438هـ، <big>تكون بالنص الآتي:</big><br> 
+"المادة العاشرة مكرر:<br>
+1 - يكون لمدير عام المعهد نائب أو أكثر يحدد عددهم مجلس إدارة المعهد من أعضاء هيئة التدريب ممن هم بدرجة أستاذ  مشارك على الأقل، واستثناءً من ذلك يجوز لمجلس الإدارة تكليف من يراه منهم ممن لا يحمل درجة أستاذ مشارك.<br> 
+2 - يُكلف نائب مدير عام المعهد بعمله بقرار من مجلس الإدارة بناءً على ترشيح مدير عام المعهد، ويكون التكليف لمدة (ثلاث سنوات) قابلة للتجديد لمرتين، ويكون الإعفاء بقرار من المجلس. <br>
+3 - يُمنح نائب المدير راتب الدرجة الأولى من المرتبة (الخامسة عشرة) والميزات المقررة لشاغلها، فإذا كان راتبه يفوق راتبها، فيتقاضى راتبه مع ما يستحقه من علاوات وترقيات ولو تجاوز ذلك الدرجة الأخيرة من المرتبة (الخامسة عشرة). <br>
+4 - عند ترك نائب المدير لمنصبه يصرف له راتبه بحسب كادر أعضاء هيئة التدريب، فإن كان أقل مما يتقاضاه أثناء تكليفه فيصرف له الفرق حتى يتلاشى بالعلاوة والترقية. <br>
+5 - يطبق على نائب المدير أثناء تكليفه القواعد المتعلقة بالعلاوات والترقيات الخاصة بأعضاء هيئة التدريب من الخاضعين للائحة المنظمة لشؤون منسوبي الجامعات السعوديين من أعضاء هيئة التدريس ومن في حكمهم.<br> 
+6 - يعاون نائب المدير مدير عام المعهد في إدارة شؤون المعهد، وتحدد اللوائح صلاحياته، وعند وجود أكثر من نائب يقوم أقدمهم مقام المدير عند غيابه أو خلو منصبه".
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/68493d4f-3c82-4d8d-b6f0-3579e8aa2d92?attachmentTitle=المادة العاشرة:" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الحادية عشرة: 
+</h3>
+                <div class="HTMLContainer">
+                    <big>يتولى مدير عام المعهد إدارته وتصريف شؤونه، وله على وجه الخصوص ما يلي:</big>
+<br />1 - تمثيل المعهد في علاقاته وصلاته بالغير.<br />2 -  تطبيق اللوائح وتنفيذ القرارات التي يصدرها من مجلس الإدارة.<br />3 - إعداد خطط المعهد.
+<br />4 - إعداد مشاريع اللوائح والقرارات التنفيذية الخاصة بنظام سير العمل في المعهد.<br />5 - تعيين موظفي المعهد من المرتبة العاشرة فما دون وترقيتهم ونقلهم، وتكليفهم وإعارتهم، وتطبيق كل ما تقضي به الأنظمة واللوائح والتعليمات بشأنهم.<br />6 - ابتعاث موظفي المعهد وأعضاء هيئة التدريب للدراسة، وفقًا للقواعد المنظمة لذلك.<br />7 - الموافقة على مشاركة موظفي المعهد وأعضاء هيئة التدريب في المؤتمرات والندوات العلمية والبرامج والحلقات التدريبية والزيارات ذات العلاقة بأهداف المعهد واختصاصاته في الداخل والخارج، وفقًا للأنظمة واللوائح.<br />8 - الموافقة على عقد المعهد الندوات واللقاءات العلمية المتعلقة بالتنمية الإدارية.<br />9 - إعداد مشروع ميزانية المعهد السنوية وحسابه الختامي.<br />10 - إعدد التقرير السنوي عن إنجازات المعهد.<br />11 - الصرف في حدود الميزانية المعتمدة، وفقًا للوائح والتعليمات المنظمة لذلك.<br />12 - تكليف من يقوم بأعمال سكرتارية مجلس الإدارة من بين موظفي المعهد، ويجوز لمدير عام المعهد تفويض بعض صلاحياته إلى من يراه من المسؤولين في المعهد. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الثانية عشرة: 
+</h3>
+                <div class="HTMLContainer">
+                    يكون للمعهد ميزانية مستقلة تصدر ضمن الميزانية العامة للدولة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الثالثة عشرة: 
+</h3>
+                <div class="HTMLContainer">
+                     <big>تتكون موارد المعهد مما يأتي:</big>
+<br />1 - الاعتمادات التي تخصص له في الميزانية العامة للدولة.<br />2 - الأموال العينية المخصصة للمعهد.<br />3 - الإيرادات التي يحصل عليها المعهد مقابل نتاجه العلمي، وخدماته الاستشارية والتدريبية والبحثية.<br />4 - ريع أملاكه وما ينتج من التصرف فيها.<br />5 - التبرعات والهبات والوصايا والأوقاف.<br />6 - الموارد المالية الأخرى التي يقرها مجلس الإدارة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة الرابعة عشرة: 
+</h3>
+                <div class="HTMLContainer">
+                    تودع التبرعات والهبات والوصايا النقدية والمبالغ المحصلة نتيجة ما يقدمه المعهد من خدمات في حساب خاص بالمعهد، يصرف منه ويستثمر وفقًا للقواعد المنظمة لذلك واللوائح التي يعتمدها مجلس الإدارة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center"> المادة الخامسة عشرة: 
+</h3>
+                <div class="HTMLContainer">
+                    <big> يخضع موظفو المعهد لما يأتي:</big>
+<br />1 - أعضاء هيئة التدريب من حملة درجة الدكتوراه؛ للائحة المنظمة لشؤون منسوبي الجامعات السعوديين من أعضاء هيئة التدريس ومن في حكمهم.<br />2 - أعضاء هيئة التدريب الذين لا يحملون درجة الدكتوراه؛ للائحة الوظائف التعليمية.<br />3 - من لم يُشَر إليهم في الفقرتين (1)  و(2) من هذه المادة يخضعون لنظام الخدمة المدنية ولوائحه. 
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="1bfb1746-2c63-4434-a4b8-a9a700f1ff3b" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="1bfb1746-2c63-4434-a4b8-a9a700f1ff3b popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة الخامسة عشرة:</h3>
+                                    <div class="HTMLContainer">
+                                        <p>المادة الخامسة عشرة عُدلت هذه المادة لتكون بالنص الآتي:<br />
+&quot;يخضع موظفو المعهد للوائح المنظمة لأوضاعهم الوظيفية&quot;.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/ccfb2e59-bb33-40b6-9c6b-aa1c0174028d?attachmentTitle=المادة الخامسة عشرة:" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة السادسة عشرة: 
+</h3>
+                <div class="HTMLContainer">
+                     مع عدم الإخلال برقابة ديوان المراقبة العامة؛ يعين مجلس الإدارة مراقبًا أو أكثر للحسابات ممن تتوافر فيهم الشروط النظامية، وتكون لهم حقوق المراقب المالي في الشركات المساهمة وعليهم ما عليه من واجبات. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center"> المادة السابعة عشرة: </h3>
+                <div class="HTMLContainer">
+                    يحل هذا النظام محل نظام معهد الإدارة العامة الصادر بالمرسوم الملكي رقم 93 وتاريخ 24/ 10/ 1380هـ وجميع التعديلات الصادرة عليه، ويلغي ما يتعارض معه من أحكام، ويعمل به من تاريخ نشره فى الجريدة الرسمية. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+
+    </div>
+</div>            <div class="d-flex justify-content-center">
+            </div>
+            <div class="white_gradient"></div>
+            <div style="display: none;" id="divReportIssueContainer">
+                
+
+
+
+
+<form action="/BoeLaws/Laws/ReportIssue" enctype="multipart/form-data" id="frmReportIssue" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="7797548e-f8c5-4042-a383-a9a700f1fe68" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>        <div class="row g-2 mt-5">
+                <div class="col-12 col-md-6">
+                    <label for="SenderName">الإسم</label>
+                    <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="SenderName" name="SenderName" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="SenderName" data-valmsg-replace="true"></span>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="Email">البريد الإلكتروني</label>
+                    <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                </div>
+            <div class="col-12 col-md-6">
+                <label for="Phone">رقم الجوال</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل رقم الجوال لا يجب ان يزيد عن 10" data-val-length-max="10" data-val-regex="رقم هاتف غير صحيح" data-val-regex-pattern="^(05)[0-9]{8}$" data-val-required="حقل رقم الجوال مطلوب" id="Phone" name="Phone" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Phone" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ReportIssueTypeId">النوع</label>
+                <select class="form_control ReportIssue" data-val="true" data-val-number="حقل النوع يجب أن يكون رقم." data-val-required="حقل النوع مطلوب" id="ddlReportIssueType" name="ReportIssueTypeId"><option value="">- اختر -</option>
+<option value="5">تعليق</option>
+<option value="1">خطأ لغوي </option>
+<option value="2">خطأ في مادة</option>
+<option value="3">خطأ في تاريخ </option>
+<option value="4">أخرى</option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ReportIssueTypeId" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ArticleId">المادة</label>
+                <select class="form_control ReportIssue" id="ddlArticle" name="ArticleId"><option value="">- اختر -</option>
+<option value="ea53d8e0-58e0-4569-b653-a9a700f1ff12"> المادة الأولى: 
+ </option>
+<option value="5e2bdd05-340f-43bc-b961-a9a700f1ff12"> المادة الثانية: 
+ </option>
+<option value="a8ff0a26-3633-4821-8422-a9a700f1ff12"> المادة الثالثة: 
+ </option>
+<option value="fd109fe2-7aa9-41b0-a349-a9a700f1ff12"> المادة الرابعة: 
+ </option>
+<option value="166f8385-7d84-4438-96df-a9a700f1ff12"> المادة الخامسة: 
+ </option>
+<option value="eaced436-1e69-48e1-b872-a9a700f1ff12"> المادة السادسة: 
+ </option>
+<option value="7050947a-8f43-4ad6-bac0-a9a700f1ff12"> المادة السابعة: 
+ </option>
+<option value="fb0db20f-b593-4c98-98ea-a9a700f1ff12"> المادة الثامنة: 
+ </option>
+<option value="574af77d-80f6-4cd1-8b0d-a9a700f1ff12"> المادة التاسعة: 
+ </option>
+<option value="019eb7ed-4909-414d-8fc8-a9a700f1ff12"> المادة العاشرة: 
+ </option>
+<option value="51ae6d8a-24f0-4139-8df7-a9a700f1ff3b"> المادة الحادية عشرة: 
+ </option>
+<option value="e09ddb53-05d3-41f0-a5a1-a9a700f1ff3b"> المادة الثانية عشرة: 
+ </option>
+<option value="f4ebb04b-a669-4797-957b-a9a700f1ff3b"> المادة الثالثة عشرة: 
+ </option>
+<option value="a43af916-8994-42cb-8127-a9a700f1ff3b"> المادة الرابعة عشرة: 
+ </option>
+<option value="1bfb1746-2c63-4434-a4b8-a9a700f1ff3b"> المادة الخامسة عشرة: 
+ </option>
+<option value="f8158a9f-a68c-49bf-b1c5-a9a700f1ff3b"> المادة السادسة عشرة: 
+ </option>
+<option value="96ee6c70-c303-45a7-a472-a9a700f1ff3b"> المادة السابعة عشرة:  </option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ArticleId" data-valmsg-replace="true"></span>
+                <span id="lblArticlevalidation" style="display: none;color: red" class="text-danger help-block">حقل المادة مطلوب</span>
+            </div>
+
+            <div class="col-12">
+                <label for="Description">الوصف</label>
+                <textarea class="form_control" cols="20" data-val="true" data-val-length="حجم النص لحقل الوصف لا يجب ان يزيد عن 4000" data-val-length-max="4000" data-val-regex="لا يسمح بكتابة سكريبت في حقل الوصف" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الوصف مطلوب" id="Description" name="Description" rows="2">
+</textarea>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Description" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captcha4WOY' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captcha4WOY' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                
+                <input class="btn btn-primary" id="btnSaveReportIssue" type="submit" value="إرسال" />
+            </div>
+        </div>
+</form>
+
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha4WOY = new CaptchaWidget('divCaptchaContainer_captcha4WOY', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha4WOY.load(); 
+                    }); </script>
+ 
+            </div>
+            <div style="display: none;" id="divSubscripeContainer">
+                
+
+
+<div>
+
+<form action="/BoeLaws/Laws/LawsSubscription" enctype="multipart/form-data" id="frmSubscription7797548e-f8c5-4042-a383-a9a700f1fe68" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="7797548e-f8c5-4042-a383-a9a700f1fe68" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>    <div class="row g-2 mt-5">
+
+            <div class="col-12 col-md-6">
+                <label for="Name">الإسم</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="Name" name="Name" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Name" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 col-md-6">
+                <label for="Email">البريد الإلكتروني</label>
+                <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+            </div>
+        <div class="col-12">
+            <label for="LogNotificationIdTypes">يرجى اختيار الحدث ليصلكم اشعار بذلك على البريد الإلكتروني</label>
+            <div><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="2" />اضافة</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="3" />تعديل</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="4" />حذف</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="5" />أبلغني حين توافر النظام باللغة الإنجليزية</label></div>
+            <span class="field-validation-valid text-danger help-block" data-valmsg-for="PostedTypes" data-valmsg-replace="true"></span>
+        </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captchaGYP6' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captchaGYP6' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+                    <div class="col-12">
+                <label class="checkbox-inline" for="agreement-7797548e-f8c5-4042-a383-a9a700f1fe68">
+                    <input type="checkbox" id="agreement-7797548e-f8c5-4042-a383-a9a700f1fe68" class="chk-agreement" />
+                    إشعار إخلاء مسؤولية:
+الإخطارات المرسلة عبر خدمة الاشتراك قد تتأخر لأسباب فنية خارجة عن إرادتنا. الهيئة غير مسؤولة عن أي أضرار أو خسائر ناتجة عن التأخير أو عدم وصول الإخطارات، وكذلك عن دقة أو اكتمال محتواها.
+المستخدم مسؤول عن المتابعة والتحقق من المعلومات، ولا تعد الإخطارات بديلاً عن المتابعة الشخصية.
+باستخدام الخدمة، أنت توافق على شروط إخلاء المسؤولية وتدرك حدود الخدمة والمسؤوليات المتعلقة بها
+                </label>
+                <span class="text-danger help-block">يجب الموافقة على إشعار إخلاء المسؤولية لتتمكن من الاستمرار</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                <input class="btn btn-primary btnSubscription" id="btnSubscription" type="submit" data-lawid='7797548e-f8c5-4042-a383-a9a700f1fe68' disabled value="إرسال" />
+            </div>
+    </div>
+</form>
+</div>
+<script>
+    $(document).ready(function () {
+        $('input[type="checkbox"][id="agreement-7797548e-f8c5-4042-a383-a9a700f1fe68"]').change(function () {
+            var isChecked = $(this).is(':checked');
+            $('input[type="checkbox"][id="agreement-7797548e-f8c5-4042-a383-a9a700f1fe68"]').prop('checked', isChecked);
+
+            if (this.checked) {
+                $('.modal .btnSubscription').prop('disabled', false);
+            } else {
+                $('.modal .btnSubscription').prop('disabled', true);
+            }
+        });
+    });
+</script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha4WOY = new CaptchaWidget('divCaptchaContainer_captcha4WOY', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha4WOY.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaGYP6 = new CaptchaWidget('divCaptchaContainer_captchaGYP6', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaGYP6.load(); 
+                    }); </script>
+ 
+            </div>
+            <div id="divAddReportIssueSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة البلاغ بنجاح. شكرا لمشاركتكم
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseReportIssue" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAddSubscriptionSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة الاشتراك بنجاح. شكرا لمشاركتكم 
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseSubscription" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAAddVisitorFavoriteSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة النظام للمفضلة بنجاح
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseAddToFavorite" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div style="display: none;" id="divPrevVersionsContainer" class="popup-list">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>
+                                الإصدار
+                            </th>
+                            <th>
+                                تاريخ النظام
+                            </th>
+
+                            <th>
+                                الحالة
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    </tbody>
+
+                </table>
+
+            </div>
+    </div>
+</div>
+
+<a href="#" style="display:block" title="الملاحظات والتعليقات" class="ancReportIssue ancReportIssueTemp" data-lawid="7797548e-f8c5-4042-a383-a9a700f1fe68">
+    <i class="fas fa-comments"></i>
+</a>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="divOverlay" class="loader-overlay">
+            <div class="loader-overlay-shape"></div>
+            <div class="loader-overlay-text" id="dvOverLayText"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <div class="container">
+                <div class="page-footer__top">
+                    <div class="row justify-content-center">
+                        <a class="page-footer__logo" href="/" title="الرئيسية">
+                            <img src="/Content/new/images/logo-white.svg" alt="logo-white" />
+                        </a>
+                    </div>
+                </div>
+                <div class="page-footer__bottom">
+                    <div class="row">
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-start mb-3 mb-lg-0">
+                            <span class="copyrights">جميع الحقوق محفوظة © <span class="copyrights__year">2026 - 1448</span></span>
+                        </div>
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-end">
+                            <ul class="page-footer__bottom__links" id="footer-bottom-links">
+                                <li><a href='http://www.boe.gov.saar/Pages/Privacy.aspx' title="سياسة الخصوصية">سياسة الخصوصية</a></li>
+                                <li><a href='http://www.boe.gov.saar/Pages/TermsOfUse.aspx' title="شروط الاستخدام">شروط الاستخدام</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="scroll-to-top-btn" title="الصعود لأعلى الصفحة">
+                <img src="/Content/new/images/arrow-top-icon.svg" alt="go to top" />
+            </a>
+        </footer>
+
+    </main>
+    <script src="/Scripts/bootstrap.min.js"></script>
+    <script src="/Scripts/fontawesome-all.js"></script>
+    <script src="/Scripts/jquery.hoverIntent.minified.js"></script>
+    <script src="/Scripts/jquery.slicknav.js"></script>
+    <script src="/Scripts/slick.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="/Scripts/tabso.js"></script>
+
+    <script type="text/javascript" src="/EmbeddedResources/v1.0/Scripts/common.js"></script>
+
+    <script src="/Scripts/App/frontend-custom.js"></script>
+    <script src="/Scripts/App/frontend.js"></script>
+    <script src="/Scripts/jQuery.print.js"></script>
+    
+    <script src="/Scripts/jquery.validate.js"></script>
+<script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+
+    <link href="/Content/css/jquery.modal.min.css" rel="stylesheet" />
+    <script src="/Scripts/jquery.modal.min.js"></script>
+    <script src="/Scripts/App/app-frontend.lawdetails.js"></script>
+    <script type="text/javascript">
+
+        //$("img").hide();
+        //$("#imglogo").show();
+        //$(".img-captcha").show();
+
+        document.getElementById('clearResultBtn').addEventListener('click', function () {
+            document.getElementById('queryInput').value = '';
+            document.getElementById('frmSearch').action = '/BoeLaws/Laws/SearchDetails/?Query=';
+            document.getElementById('frmSearch').submit();
+        });
+
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+
+            var keywordsInput = $("#queryInput").val();
+            // Get keywords from the textbox separated by commas
+            var keywords = $.map(keywordsInput.split("،"), $.trim);
+            $(".search_result_item").each(function () {
+                var content = $(this).html();
+
+                keywords.forEach(function (keyword, index) {
+                    //    content = content.replace(new RegExp('(?<!\\p{L}\\p{M}*|[\\p{N}_])(?:' + keyword + ')(?![\\p{L}\\p{N}_])', 'igu'),
+                    //        '<span class="highlight key-background-color-' + index +'">$&</span>');
+                    content = content.replaceAll(keyword, '<span class="highlight key-background-color-' + index + '">' + keyword + '</span>')
+                });
+                $(this).html(content);
+            });
+        });
+
+    </script>
+
+
+    
+    <script src="/Content/new/js/scripts.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-132578258-1"></script>
+
+    <script type="text/javascript">
+        $(function () {
+            $('#LawsNotifications').click(function (e) {
+                e.preventDefault();
+                $("#divNotificationContainer").modal({
+                    escapeClose: false,
+                    clickClose: false,
+                    showClose: true,
+                    closeText: ''
+                });
+            });
+        });
+		$('header img, footer img').removeAttr('style')
+		localStorage.setItem('portalUrl', 'http://www.boe.gov.sa');
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-132578258-1');
+    </script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha4WOY = new CaptchaWidget('divCaptchaContainer_captcha4WOY', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha4WOY.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaGYP6 = new CaptchaWidget('divCaptchaContainer_captchaGYP6', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaGYP6.load(); 
+                    }); </script>
+</body>
+
+</html>
