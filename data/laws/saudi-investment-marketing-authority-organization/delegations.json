@@ -1,0 +1,62 @@
+[
+  {
+    "id": "saudi-investment-marketing-authority-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "يضع المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته عن بعد، بما في ذلك تحديد إجراءات الدعوة للاجتماعات وكيفية انعقادها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-investment-marketing-authority-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يُعيَّن ويعفى من منصبه بقرار من المجلس بناءً على ترشيح من الرئيس، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-investment-marketing-authority-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يُعيَّن ويعفى من منصبه بقرار من المجلس بناءً على ترشيح من الرئيس، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-investment-marketing-authority-organization/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "التعاقد مع الخبراء والمستشارين وبيوت الخبرة بما يخدم أهداف الهيئة واختصاصاتها، وفقًا لما تحدده لوائح الهيئة، والإجراءات النظامية المتبعة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-investment-marketing-authority-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

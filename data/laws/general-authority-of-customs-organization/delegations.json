@@ -1,0 +1,50 @@
+[
+  {
+    "id": "general-authority-of-customs-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "8- ثلاثة من القطاع الخاص يعينون بقرار من مجلس الوزراء، بناءً على ترشيح من رئيس المجلس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-customs-organization/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ثانياً: يجب ألا تقل مرتبة ممثلي الأجهزة الحكومية عن المرتبة (الرابعة عشرة) أو ما يعادلها، وفيما عدا رئيس المجلس والمحافظ، تكون عضوية المجلس ثلاث سنوات قابلة للتجديد مرة واحدة فقط، وتحدد مكافآت الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-customs-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يعتمده المجلس",
+    "sentence": "5- الإشراف على سير العمل في الهيئة، وإدارة الأمور الجمركية وجميع الإجراءات المتعلقة بتسيير أعمال الهيئة وما يعتمده المجلس في المجال الإداري والمالي والفني للهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-customs-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمحافظ نائب (أو أكثر) يعينون بقرار من المجلس بناء على ترشيح من المحافظ ويتولون الأعمال والصلاحيات المنوطة بوظائفهم أو التي يفوضهم المحافظ بها في حدود ما تقضي به الأنظمة واللوائح المعمول بها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

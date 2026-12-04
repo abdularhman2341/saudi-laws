@@ -1,0 +1,62 @@
+[
+  {
+    "id": "national-transport-safety-centre-arrangements/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتمتع المركز بالشخصية الاعتبارية العامة، والاستقلال المالي والإداري، ويرتبط تنظيميًّا بالوزير، ويكون مقره الرئيس في مدينة الرياض، وله بقرار من المجلس إنشاء فروع أو مكاتب داخل المملكة بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يُعين ويُعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة المركز وتسيير أعماله، وتتركز مسؤولياته وصلاحياته في حدود ما تنص عليه الترتيبات، وما يقرره المجلس، وله على وجه الخصوص ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يُعين ويُعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة المركز وتسيير أعماله، وتتركز مسؤولياته وصلاحياته في حدود ما تنص عليه الترتيبات، وما يقرره المجلس، وله على وجه الخصوص ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-arrangements/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس، والقرارات ذات الصلة بأعمال المركز.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-transport-safety-centre-arrangements/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويُحدد المجلس",
+    "sentence": "لتدقيق حسابات المركز ومعاملاته وبياناته وميزانياته وحسابه الختامي، ويُحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

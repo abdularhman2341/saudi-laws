@@ -1,0 +1,62 @@
+[
+  {
+    "id": "general-housing-authority-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "تهدف الهيئة إلى توفير السكن المناسب وفق الخيارات الملائمة لاحتياجات المواطنين، ووفق برامج تضعها الهيئة، وبخاصة ما يلي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-housing-authority-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "3 - وضع البرامج المختلفة والكافية من أجل توفير السكن المناسب لذوي الدخول المتوسطة وما دون ذلك وفقا للمعايير والاعتبارات الموضوعية في هذا الشأن التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-housing-authority-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "و - أربعة أعضاء من المتخصصين وذوي الخبرة في مجال عمل الهيئة، يعينون بقرار من مجلس الوزراء ، بناء على اقتراح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-housing-authority-organization/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "3 - تحدد مكافآت حضور جلسات المجلس للرئيس والأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-housing-authority-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "1 - الإشراف على منسوبي الهيئة طبقا للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "general-authority-for-media-regulation-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "إقرار المقابل المالي لما تصدره الهيئة من تراخيص لممارسة الأنشطة الإعلامية، ولما تقدمه من خدمات وأعمال يرى المجلس استحصال مقابل مالي عنها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-media-regulation-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-media-regulation-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-media-regulation-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "diriyah-gate-development-authority-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس ، ويحدد القرار أجره ومزاياه المالية، وهو المسؤول التنفيذي عن إدارة الهيئة، وتتركز مسؤولياته في حدود هذا التنظيم، ويمارس الاختصاصات التالية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "diriyah-gate-development-authority-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "تعيين العاملين في الهيئة والإشراف عليهم طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

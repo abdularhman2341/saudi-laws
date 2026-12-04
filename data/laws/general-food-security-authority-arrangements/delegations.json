@@ -1,0 +1,50 @@
+[
+  {
+    "id": "general-food-security-authority-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمؤسسة محافظ بالمرتبة الممتازة، يُعين بناءً على ترشيح من الوزير، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود ما تنص عليه الترتيبات التنظيمية وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "التعاقد مع المكاتب الاستشارية وبيوت الخبرة والخبراء، في حدود نشاط الهيئة، ووفقاً لما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-arrangements/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة في الرقابة على حسابات الهيئة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من الأشخاص ذوي الصفة الطبيعية أو الاعتبارية المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وميزانياتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-arrangements/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تحل هذه الترتيبات التنظيمية محل تنظيم المؤسسة العامة للحبوب، الصادر بقرار مجلس الوزراء رقم (328) وتاريخ 2 / 8 / 1437هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

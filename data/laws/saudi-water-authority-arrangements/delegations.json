@@ -1,0 +1,98 @@
+[
+  {
+    "id": "saudi-water-authority-arrangements/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "الرخصة: وثيقة تصدرها الهيئة لشخص للقيام بأي نشاط من أنشطة تقديم الخدمات بناء على الأحكام النظامية ذات الصلة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "التصريح: وثيقة تصدرها الهيئة فيما يتصل بأعمال الإعداد -بما في ذلك إعداد الخطط والقيام بالدراسات- قبل الشروع في أعمال إنشاء أي نشاط من أنشطة تقديم الخدمات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "إقرار الضوابط والاشتراطات اللازمة لما تصدره الهيئة من تراخيص ذات صلة بالأنشطة المرتبطة بمجالات اختصاصها، وفقاً للأحكام النظامية ذات الصلة، ومتابعة تنفيذها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "إقرار الضوابط الخاصة بإدارة أنشطة تقديم الخدمة في الحالات الضرورية، وفقاً للأحكام النظامية ذات الصلة وبحسب القواعد والإجراءات والضوابط التي تضعها الهيئة على نشاط أي شخص يخالف الأحكام النظامية ذات الصلة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعيَّن بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية والوظيفية الأخرى، ويُعَد المسؤول عن إدارة الهيئة وتسيير أعمالها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "الإشراف على إعداد الضوابط والاشتراطات اللازمة لما تصدره الهيئة من تراخيص ذات صلة بالأنشطة المرتبطة بمجالات اختصاصها، ورفعها إلى المجلس.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "الإشراف على سير العمل في الهيئة طبقًا للوائحها وخططها وبرامجها المعتمدة، ومتابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-water-authority-arrangements/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه بعد اعتماده من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

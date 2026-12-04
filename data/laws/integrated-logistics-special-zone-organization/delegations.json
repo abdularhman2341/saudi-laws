@@ -1,0 +1,26 @@
+[
+  {
+    "id": "integrated-logistics-special-zone-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "لا يعد غير المقيم الممارس لنشاط ذي صلة مباشرة بالبضائع أو البضائع الأخرى الموجودة داخل المنطقة مالكًا لمنشأة دائمة في المملكة، وذلك فيما يتصل بتطبيق نظام ضريبة الدخل الصادر بالمرسوم الملكي رقم (م/1) وتاريخ 1425/1/15هـ، مع مراعاة الضوابط والشروط التي تصدرها الهيئة العامة للزكاة والدخل وفقًا للمادة (العاشرة) من التنظيم.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "integrated-logistics-special-zone-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تُصدر الهيئة",
+    "sentence": "تُصدر الهيئة العامة للزكاة والدخل الضوابط والشروط الخاصة بضريبة الدخل التي تطبق على المنشآت القائمة داخل المنطقة التي تمارس أنشطتها داخل المنطقة بما يتوافق مع أحكام التنظيم وأهداف المنطقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

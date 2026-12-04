@@ -1,0 +1,62 @@
+[
+  {
+    "id": "general-authority-for-foreign-trade-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "وللمجلس تشكيل لجان -دائمة أو مؤقتة- من أعضائه أو من غيرهم، يعهد إليها بما يراه من مهمات، ويحدِّد في قرار تشكيل كل لجنة رئيسها وأعضاءها واختصاصاتها، ويكون لها الاستعانة بمن تراه لتأدية المهمات الموكولة إليها، ما لم يقرر المجلس غير ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-foreign-trade-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يحدده رئيس المجلس",
+    "sentence": "تعقد اجتماعات المجلس في مقر الهيئة برئاسة رئيس المجلس أو من ينيبه من ممثلي الأجهزة الحكومية الأعضاء، ويجوز انعقاد المجلس في أي مكان آخر يحدده رئيس المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-foreign-trade-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يكون للمجلس أمين عام من بين منسوبي الهيئة يختاره رئيس المجلس بناء على ترشيح المحافظ، ويحدد المجلس مهماته ومكافأته، ويعهد إليه أن يدوِّن -في سجل خاص- آراء أعضاء المجلس وتصويتهم والقرارات المتخذة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-foreign-trade-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "الإشراف على سير عمل الهيئة، والعاملين فيها، وفقاً للصلاحيات المنوطة به وما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-foreign-trade-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يُعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه (أتعابهم).",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

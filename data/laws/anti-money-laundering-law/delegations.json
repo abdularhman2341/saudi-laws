@@ -7,8 +7,11 @@
     "sentence": "المؤسسات المالية: كل من يزاول واحداً (أو أكثر) من الأنشطة أو العمليات المالية -التي تحددها اللائحة- لمصلحة عميل أو نيابة عنه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "الأعمال والمهن غير المالية المحددة: أي من الأعمال التجارية أو المهنية التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "العميل: من يقوم -أو يَشْرع في القيام- بأي من الأعمال التي تحددها اللائحة مع إحدى المؤسسات المالية أو الأعمال والمهن غير المالية المحددة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +52,11 @@
     "sentence": "وتحدد اللائحة الحالات التي تطبق فيها هذه التدابير وأنواعها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +67,11 @@
     "sentence": "فإن تبين لها أي من ذلك، فعليها تطبيق تدابير إضافية وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +82,11 @@
     "sentence": "التقيّد بالتدابير المناسبة للحد من المخاطر المحتمل وقوعها من هذه العلاقة وفقاً لما تحدده اللائحة، وأن تتأكّد من أن هذه المؤسسات لا تسمح بأن يستخدم حساباتها بنك صوري.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +97,11 @@
     "sentence": "2- تحدد اللائحة ما يجب أن تتضمنه السياسات والإجراءات والضوابط الداخلية لمكافحة غسل الأموال التي تضعها المؤسسات المالية، والأعمال والمهن غير المالية المحددة، والمنظمات غير الهادفة إلى الربح، بموجب الفقرة (1 / أ) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +112,11 @@
     "sentence": "2- تحدد اللائحة ما يجب أن تتضمنه السياسات والإجراءات والضوابط الداخلية لمكافحة غسل الأموال التي تضعها المؤسسات المالية، والأعمال والمهن غير المحددة، بموجب الفقرة (1/أ) من هذه المادة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +127,11 @@
     "sentence": "ويحدد رئيس أمن الدولة الهيكل التنظيمي للإدارة العامة للتحريات المالية، وتحدد اللائحة اختصاصاتها ومهماتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +142,11 @@
     "sentence": "3- لمصلحة الجمارك العامة -عند مخالفة عدم الإقرار أو الإقرار الكاذب, وعدم الاشتباه بارتباطها بجريمة غسل أموال أو جريمة أصلية- فرض غرامة وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +157,11 @@
     "sentence": "5- تحدّد اللائحة القواعد والإجراءات المتعلقة بالإقرار وصلاحيات مصلحة الجمارك العامة في تنفيذ موجباته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +172,11 @@
     "sentence": "للسلطات المختصة -بناءً على طلب من محكمة أو سلطة مختصة في دولة أخرى تربطها بالمملكة اتفاقية سارية أو تبعاً لمبدأ المعاملة بالمثل- أن تُقدم المساعدة في التحقيقات والادعاءات والإجراءات المرتبطة بغسل الأموال والجرائم الأصلية بما في ذلك -على سبيل المثال لا الحصر- المساعدة في تعقّب الأموال أو المتحصلات أو الوسائط المرتبطة بجريمة غسل الأموال أو الجريمة الأصلية والتحفظ عليها ومصادرتها واستردادها أو التسليم المراقب وفق الأنظمة المعمول بها في المملكة، على أن تبين اللائحة أنواع المساعدة الإضافية التي يمكن تقديمها، والشروط التي يجب أن تلبيها الدولة الطالبة، والإجراءات التي يجب تطبيقها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +187,11 @@
     "sentence": "يجوز تسلم المتهم أو المحكوم عليه في جريمة غسل الأموال من دولة أخرى وتسليمه إليها، على أن يكون التسليم إعمالاً لاتفاقية سارية بين المملكة والدولة الطالبة، أو بناءً على مبدأ المعاملة بالمثل، وإذا رفض طلب تسليم مطلوب في تلك الجريمة, فتحاكمه المحاكم المختصة في المملكة، ويستعان في هذا الشأن بالتحقيقات التي تقدمها الدولة طالبة التسليم, وتوضح اللائحة آلية التسلم والتسليم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +202,11 @@
     "sentence": "وتوضح اللائحة آليات تنفيذ تلك الطلبات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-money-laundering-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

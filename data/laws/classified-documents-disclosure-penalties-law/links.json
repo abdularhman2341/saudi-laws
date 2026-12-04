@@ -1,0 +1,80 @@
+[
+  {
+    "from": {
+      "law": "classified-documents-disclosure-penalties-law",
+      "article": "2"
+    },
+    "to": {
+      "law": "classified-documents-disclosure-penalties-law-implementing-regulations",
+      "article": "1"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "classified-documents-disclosure-penalties-law",
+      "article": "2"
+    },
+    "to": {
+      "law": "classified-documents-disclosure-penalties-law-conduct-rules",
+      "article": "13"
+    },
+    "relation": "related",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "classified-documents-disclosure-penalties-law",
+      "article": "4"
+    },
+    "to": {
+      "law": "classified-documents-disclosure-penalties-law-implementing-regulations",
+      "article": "2"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "classified-documents-disclosure-penalties-law",
+      "article": "4"
+    },
+    "to": {
+      "law": "classified-documents-disclosure-penalties-law-implementing-regulations",
+      "article": "3"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "classified-documents-disclosure-penalties-law",
+      "article": "4"
+    },
+    "to": {
+      "law": "classified-documents-disclosure-penalties-law-implementing-regulations",
+      "article": "4"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  },
+  {
+    "from": {
+      "law": "classified-documents-disclosure-penalties-law",
+      "article": "12"
+    },
+    "to": {
+      "law": "classified-documents-disclosure-penalties-law-implementing-regulations",
+      "article": "5"
+    },
+    "relation": "implements",
+    "source": "qadha-edition",
+    "status": "linked"
+  }
+]

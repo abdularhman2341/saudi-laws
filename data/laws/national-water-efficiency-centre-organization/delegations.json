@@ -1,0 +1,62 @@
+[
+  {
+    "id": "national-water-efficiency-centre-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يرتبط المركز تنظيميًّا بالوزير، ويتمتع بالشخصية الاعتبارية والاستقلال المالي والإداري، ويكون مقره الرئيس في مدينة الرياض، ويجوز بقرار من المجلس -بحسب الحاجة- إنشاء فروع أو مكاتب له داخل المملكة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-water-efficiency-centre-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "اثنان من المتخصصين وذوي الخبرة في مجال عمل المركز، يعينان بقرار من مجلس الوزراء -بناءً على ترشيح من الوزير- لمدة (ثلاث) سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-water-efficiency-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعيّن بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون هو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم واللوائح وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-water-efficiency-centre-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعيّن بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون هو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم واللوائح وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-water-efficiency-centre-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاصات الديوان العام للمحاسبة في الرقابة على حسابات المركز وعملياته، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من الأشخاص ذوي الصفة الطبيعية أو الاعتبارية المُرخَّص لهم بالعمل في المملكة، ويحدد المجلس أتعابه (أتعابهم)، ويُرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

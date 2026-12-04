@@ -1,0 +1,98 @@
+[
+  {
+    "id": "roads-general-authority-arrangements/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تتمتع الهيئة بالشخصية الاعتبارية العامة، والاستقلال المالي والإداري، وترتبط تنظيميًّا بالوزير، ويكون مقرها الرئيس في مدينة الرياض، ولها بقرار من المجلس إنشاء فروع أو مكاتب داخل المملكة بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "إسناد بعض مهماتها إلى جهات حكومية، وذلك بالاتفاق مع الجهة المسند إليها، أو إلى القطاع الخاص، وفق ضوابط يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ثلاثة من القطاع الخاص من ذوي العلاقة بقطاع الطرق، يصدر بتعيينهم قرار من مجلس الوزراء بناءً على ترشيح من الوزير، وتكون مدة عضويتهم (ثلاث) سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة الهيئة وتسيير أعمالها، وتتركز مسؤولياته وصلاحياته في حدود ما تنص عليه الترتيبات التنظيمية، وما يقرره المجلس، وله على وجه الخصوص ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة الهيئة وتسيير أعمالها، وتتركز مسؤولياته وصلاحياته في حدود ما تنص عليه الترتيبات التنظيمية، وما يقرره المجلس، وله على وجه الخصوص ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس، أو القرارات ذات الصلة بأعمال الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "الإشراف على منسوبي الهيئة، ومباشرة الاختصاصات والصلاحيات المالية والإدارية الممنوحة له وفقًا للترتيبات التنظيمية وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "roads-general-authority-arrangements/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

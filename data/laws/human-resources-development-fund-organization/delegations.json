@@ -1,0 +1,110 @@
+[
+  {
+    "id": "human-resources-development-fund-organization/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت مدة تحمل الصندوق لمن دعمهم الصندوق مسبقاً في مدينتي ( مكة المكرمة، و المدينة المنورة ) لتكون ثلاث سنوات بدلاً من سنتين، وذلك بموجب قرار مجلس الوزراء رقم (297) وتاريخ 1444/4/21هـ، وتكون وفقاً للآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يُقرِّر مجلِس الإدارة",
+    "sentence": "3 - المِنح والهِبات والمُساعدات والأوقاف التي يُقرِّر مجلِس الإدارة قبولِها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يُقرِّرُها مجلِس الإدارة",
+    "sentence": "2 - تُمول نفقات الصندوق الإدارية لِكُل سنة من إيراداتِه، على ألاَّ تتجاوز تلك النفقات نِسبة مُحدَّدة من إيراداتِه يُقرِّرُها مجلِس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "4 - ثلاثة أعضاء يُمثِلون القِطاع الخاص يُرشحُهم وزير التِجارة، ويصدُر بتعيينهم قرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/6/2",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "عدل البند (أولأ) من هذه المادة بموجب قرار مجلس الوزراء رقم (246) وتاريخ 4 / 9 / 1425 هـ ، ليكون بالنص التالى :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/6/3",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "3 - ثلاثة أعضاء يمثلون القطاع الخاص يرشحهم وزير التجارة والصناعة، ويصدر بتعيينهم قرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/6/4",
+    "num": "6",
+    "found_in": "amendment:2",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ، وذلك بإضافة عبارة \" وصندوق التنمية الوطني\" إلى عجز الفقرة (2) من البند (أولاً).",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/6/5",
+    "num": "6",
+    "found_in": "amendment:3",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (123) وتاريخ 1442/2/19هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "human-resources-development-fund-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "ويُحدِّد مجلِس الإدارة",
+    "sentence": "5 - إصدار ميزانية تقديرية لنشاط الصندوق ونفقاتِه الإدارية لِكُلِ سنة مالية، ويُحدِّد مجلِس الإدارة القواعِد التي تُّتبع في حال نقص الإيرادات أو زيادة المصروفات عمَّا هو مُقدر.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

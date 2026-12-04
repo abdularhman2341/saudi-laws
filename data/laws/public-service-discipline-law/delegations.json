@@ -7,8 +7,11 @@
     "sentence": "وتحدد اللائحة كيفية التحقيق، وإجراءاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "public-service-discipline-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "تشكل لجنة -أو أكثر بحسب الحال- بقرار من الوزير في كل جهة حكومية، تتولى النظر في المخالفات التي يرتكبها الموظفون والتحقيق فيها، وتحدد اللائحة عدد أعضاء كل من اللجان المنصوص عليها في النظام وتشكيلها، وآلية عملها، وإجراءاتها، وطريقة اتخاذ توصياتها، على أن يراعى أن تكون كل لجنة برئاسة متخصص في الأنظمة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "public-service-discipline-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "تشكل لجنة -أو أكثر بحسب الحال- بقرار من الوزير في كل جهة حكومية، تتولى النظر في المخالفات التي يرتكبها الموظفون والتحقيق فيها، وتحدد اللائحة عدد أعضاء كل من اللجان المنصوص عليها في النظام وتشكيلها، وآلية عملها، وإجراءاتها، وطريقة اتخاذ توصياتها، على أن يراعى أن تكون كل لجنة برئاسة متخصص في الأنظمة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "public-service-discipline-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +64,11 @@
     "sentence": "بصورة من القرار الصادر عنها بإيقاع الجزاء ضده، وتحدد اللائحة إجراءات ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "public-service-discipline-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +79,11 @@
     "sentence": "تعد وزارة الموارد البشرية والتنمية الاجتماعية -بالتنسيق مع الهيئة وديوان المظالم- اللائحة، وتصدر بقرار من وزير الموارد البشرية والتنمية الاجتماعية خلال (تسعين) يومًا من تاريخ نشر النظام، ويعمل بها عند نفاذ النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "public-service-discipline-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "general-food-security-authority-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "اعتماد المعايير والإجراءات والضوابط والاشتراطات لتخزين السلع الاستراتيجية، وما تصدره الهيئة من تراخيص وفقاً لاختصاصها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى من منصبه بقرار من المجلس، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى من منصبه بقرار من المجلس، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "التعاقد مع المكاتب الاستشارية وبيوت الخبرة والخبراء، في حدود نشاط الهيئة، ووفقاً لما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-food-security-authority-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة في الرقابة على حسابات الهيئة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من الأشخاص ذوي الصفة الطبيعية أو الاعتبارية المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وميزانياتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

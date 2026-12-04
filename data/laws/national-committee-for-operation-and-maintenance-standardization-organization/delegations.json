@@ -1,0 +1,26 @@
+[
+  {
+    "id": "national-committee-for-operation-and-maintenance-standardization-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الوزراء",
+    "sentence": "يجب على إدارات المشاريع والتشغيل والصيانة والإدارات المعنية في الأجهزة الحكومية التقيد بقرارات اللجنة التي يعتمدها مجلس الوزراء، ويجب على الأجهزة الرقابية - كل فيما يخصه - التأكد من قيام الإدارات في الأجهزة الحكومية بتنفيذ تلك القرارات.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-committee-for-operation-and-maintenance-standardization-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "ويعتمدها وزير",
+    "sentence": "يعتمد ضمن ميزانية وزارة المالية بند خاص باسم (اللجنة الوطنية لتقنين أعمال التشغيل والصيانة وتقييسها)، ويصرف منه - وفق ضوابط تقترحها اللجنة ويعتمدها وزير المالية - على أعمال اللجنة ومكافآت أعضائها وأمانتها وفرق العمل والدور الاستشارية وفقاً للأنظمة واللوائح المالية المعمول بها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

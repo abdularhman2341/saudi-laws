@@ -43,8 +43,11 @@
     "sentence": "وتحدد اللائحة أحكام هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +58,11 @@
     "sentence": "وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +73,11 @@
     "sentence": "على ‌الشركة غير السعودية، أو الكيان غير السعودي غير الربحي، أو الكيان غير السعودي الذي يحدد بقرار من مجلس الوزراء -المشار إليهم في الفقرات (2) و(3) و(4) من تعريف غير السعودي- التسجيل لدى الجهة المختصة قبل تملك العقار أو اكتساب الحقوق العينية الأخرى على العقار في المملكة، وذلك وفق ما تحدده اللائحة.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +88,11 @@
     "sentence": "على ‌الشركة غير السعودية، أو الكيان غير السعودي غير الربحي، أو الكيان غير السعودي الذي يحدد بقرار من مجلس الوزراء -المشار إليهم في الفقرات (2) و(3) و(4) من تعريف غير السعودي- التسجيل لدى الجهة المختصة قبل تملك العقار أو اكتساب الحقوق العينية الأخرى على العقار في المملكة، وذلك وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +103,11 @@
     "sentence": "تحدد اللائحة جدولاً بالمخالفات والعقوبات المقررة لها بناء على أحكام النظام واللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +142,11 @@
     "sentence": "يصدر مجلس الوزراء اللائحة -بناءً على اقتراح من مجلس إدارة الهيئة وموافقة مجلس الشؤون الاقتصادية والتنمية- خلال (مائة وثمانين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +157,11 @@
     "sentence": "تحدد اللائحة:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "non-saudi-real-estate-ownership-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

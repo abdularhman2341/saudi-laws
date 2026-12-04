@@ -1,0 +1,62 @@
+[
+  {
+    "id": "national-centre-for-mental-health-promotion-organization/5/1",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت الفقرة (1) و (3) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (338) وتاريخ 1443/6/15هـ، وذلك على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-mental-health-promotion-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز مدير عام يُعين في منصبه ويعفى منه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون هو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله بوجه خاص ممارسة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-mental-health-promotion-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز مدير عام يُعين في منصبه ويعفى منه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون هو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله بوجه خاص ممارسة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-mental-health-promotion-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "تعيين منسوبي المركز، والإشراف عليهم، وإنهاء خدماتهم، وفقاً للصلاحيات الممنوحة له وما تحدده اللوائح والأنظمة ذات العلاقة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-mental-health-promotion-organization/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

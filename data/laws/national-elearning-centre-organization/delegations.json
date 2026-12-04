@@ -1,0 +1,74 @@
+[
+  {
+    "id": "national-elearning-centre-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يشكل برئاسة الوزير",
+    "sentence": "1- يكون للمركز مجلس إدارة يشكل برئاسة الوزير، وعضوية كل من:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-elearning-centre-organization/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "3- يعين الأعضاء المنصوص عليهم في الفقرات (ز)، (ح)، (ط) من الفقرة (1) بقرار من مجلس الوزراء بناء على اقتراح من الوزير، وتكون مدة العضوية ثلاث سنوات قابلة للتجديد مرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-elearning-centre-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "3- تصدر قرارات المجلس بأغلبية أصوات الحاضرين، وعند تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-elearning-centre-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يعين مدير عام للمركز -بقرار من المجلس- ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-elearning-centre-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يعين مدير عام للمركز -بقرار من المجلس- ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-elearning-centre-organization/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات المركز ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود ديوان المراقبة العامة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

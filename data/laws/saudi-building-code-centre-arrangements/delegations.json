@@ -1,0 +1,74 @@
+[
+  {
+    "id": "saudi-building-code-centre-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية، ويكون إعفاؤه من منصبه بقرار من المجلس، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-building-code-centre-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية، ويكون إعفاؤه من منصبه بقرار من المجلس، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-building-code-centre-arrangements/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية، ويكون إعفاؤه من منصبه بقرار من المجلس، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-building-code-centre-arrangements/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-building-code-centre-arrangements/8/5",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "التعاقد مع الخبراء والمختصين والمستشارين في المجالات ذات العلاقة بأهداف المركز، وفقاً لما تحدده اللوائح المعتمدة للمركز.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-building-code-centre-arrangements/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاصات الديوان العام للمحاسبة بالرقابة على حسابات المركز وعملياته، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات المركز ومعاملاته وبياناته ويحدد المجلس أتعابه، ويُرفع تقرير مراجع الحسابات إلى المجلس، مع تزويد الديوان العام للمحاسبة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

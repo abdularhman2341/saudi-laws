@@ -1,0 +1,74 @@
+[
+  {
+    "id": "radio-and-television-authority-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ح - عضوان من أصحاب الرأي والخبرة في مجال نشاط الهيئة، يعينان بقرار من مجلس الوزراء بناء على اقتراح من الوزير، وتكون عضويتهما لمدة ثلاث سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "radio-and-television-authority-organization/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدد مكافآت أعضاء المجلس",
+    "sentence": "2- تحدد مكافآت أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "radio-and-television-authority-organization/6/3",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "2- تحدد مكافآت أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "radio-and-television-authority-organization/7/1",
+    "num": "7",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء (741) وتاريخ 1442/12/24هـ، لتكون بالنص الآتي: \"إقرار الهيكل والدليل التنظيمي للهيئة\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "radio-and-television-authority-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة بالرقابة على حسابات وعمليات الهيئة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم رسميًّا بالعمل في المملكة، لتدقيق حسابات ومعاملات الهيئة وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس مكافآته، وعند تعدد مراجعي الحسابات، فإنهم يكونون مسؤولين بالتضامن عن أعمالهم أمام الهيئة، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود ديوان المراقبة العامة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "radio-and-television-authority-organization/16/1",
+    "num": "16",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء (741) وتاريخ 1442/12/24هـ، لتكون بالنص الآتي: \"يخضع منسوبو الهيئة لأحكام نظام العمل ونظام التأمينات الاجتماعية\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

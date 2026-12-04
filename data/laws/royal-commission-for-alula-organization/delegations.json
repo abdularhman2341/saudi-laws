@@ -1,0 +1,86 @@
+[
+  {
+    "id": "royal-commission-for-alula-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "على جميع الوزارات والأجهزة الحكومية الأخرى- التي تمارس أعمالاً أو تقدم خدمات تتعلق بالمجالات المحددة في النطاق الجغرافي- تنفيذ ما تصدره الهيئة من قرارات وتعليمات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-alula-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "تحديد المقابل المالي نظير التراخيص والتصاريح التي تصدرها الهيئة وما تقدمه الهيئة من أعمال وخدمات في النطاق الجغرافي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-alula-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "يجوز للمجلس أن يصدر قراراته بالتمرير، وذلك وفقاً للائحة يصدرها المجلس لتنظيم أعماله.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-alula-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "تعيين العاملين في الهيئة، والإشراف عليهم طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-alula-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "على الرغم من أي نصٍ آخر، يكون تحديد مناطق المحميات الطبيعية والمواقع الأثرية والتراثية والأماكن السياحية العامة في النطاق الجغرافي بقرار من المجلس حصراً، ويختص المجلس بإعداد خطط وإجراءات تطوير تلك المناطق والمواقع والأماكن واستثمارها وفق ما يقرره من أحكام وشروط.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-alula-organization/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يحدده المجلس",
+    "sentence": "وعلى تلك الجهات تفويض ممثليها بممارسة الصلاحيات التي تضمن سرعة تقديم الخدمات وفق ما يحدده المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-alula-organization/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانياتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود المجلس الديوان العام للمحاسبة بنسخة من التقرير بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

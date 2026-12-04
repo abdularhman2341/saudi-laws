@@ -19,8 +19,11 @@
     "sentence": "يخصص للجهة التي تحقق زيادة في إيراداتها ـ ضمن اعتمادات ميزانيتها ـ ما يقابل (20%) من الزيادة المتحققة في إيراداتها للسنة المالية المنتهية عن السنة السابقة، عدا إيرادات الثروات الطبيعية وبيع العقارات والجزاءات والغرامات، على أن تحدد اللائحة التنفيذية لهذا النظام المبالغ القصوى لكل جهة جبائية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +34,11 @@
     "sentence": "تمنح مكافأة تشجيعية للموظفين الذين عملوا على تحقيق هذه الزيادة على ألا يتجاوز مقدار المكافأة الممنوحة لكل موظف ثلاثة رواتب في السنة المالية، وتحدد اللائحة ضوابط منح هذه المكافأة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +61,11 @@
     "sentence": "يجب على الجهة تحصيل جميع الإيرادات المستحقة في مواعيدها المحددة نظاما ووفقا للنماذج والأساليب التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +76,11 @@
     "sentence": "يجب على الجهة خلال السنة المالية قيد الإيرادات عند استحقاقها، وتسجيلها حال تحصيلها وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +91,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام خلال مدة لا تتجاوز تسعين يوما من تاريخ نشره في الجريدة الرسمية .",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

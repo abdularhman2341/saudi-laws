@@ -1,0 +1,110 @@
+[
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (57) وتاريخ 20 / 1 / 1442هـ، لتكون بالنص الآتي: \"تتمتع الهيئة بالشخصية الاعتبارية العامة والاستقلال المالي والإداري، ويكون تحديد الارتباط التنظيمي لها بأمر من رئيس مجلس الوزراء بناءً على اقتراح من مجلس الشؤون الاقتصادية والتنمية\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "13- ثلاثة من المهتمين بموضوع الملكية الفكرية من الجهات غير الحكومية, يعينون بقرار من مجلس الوزراء بناء على اقتراح من رئيس المجلس",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجب ألاَّ تقل مراتب ممثلي الأجهزة الحكومية عن (الرابعة عشرة) أو ما يعادلها، وتكون مدة عضويتهم في المجلس ثلاث سنوات قابلة للتجديد مرة واحدة, وتحدد مكافآتهم بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/4/3",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (57) وتاريخ 20 / 1 / 1442هـ، لتكون بالنص الآتي: \"رئيس يعين بأمر من رئيس مجلس الوزراء بناءً على اقتراح من مجلس الشؤون الاقتصادية والتنمية\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/4/4",
+    "num": "4",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (621) وتاريخ 1442/10/20هـ، لتكون بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس, ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "8- اقتراح اللوائح اللازمة لتسيير العمل في الهيئة، واعتماد إجراءات العمل المبنية على اللوائح والقرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "17- التعاقد مع الخبراء والمستشارين وفقاً لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-authority-for-intellectual-property-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة بالرقابة على حسابات الهيئة وعملياتها، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

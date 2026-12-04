@@ -1,0 +1,62 @@
+[
+  {
+    "id": "medical-cities-and-specialist-hospitals-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "4 - تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين، فإن تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "medical-cities-and-specialist-hospitals-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "ب - الهبات والإعانات والمنح والوصايا والأوقاف التي يقبلها كل منها وفقاً للقواعد التي يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "medical-cities-and-specialist-hospitals-organization/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "هـ - أي مورد آخر يقرر المجلس إضافته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "medical-cities-and-specialist-hospitals-organization/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يكون لكل مدينة طبية ومستشفى تخصصي مدير عام تنفيذي يصدر بتكليفه قرار من الوزير، يتولى إدارة المدينة الطبية أو المستشفى التخصصي وتصريف شؤونه، وله في سبيل ذلك على وجه خاص ما يأتي :",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "medical-cities-and-specialist-hospitals-organization/11/2",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "وللمدير العام التنفيذي تفويض بعض المسؤولين في المدينة الطبية أو المستشفى التخصصي في بعض صلاحياته وفقاً لما تقتضيه مصلحة العمل وطبقاً للقواعد التي يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

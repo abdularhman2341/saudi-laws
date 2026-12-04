@@ -1,0 +1,74 @@
+[
+  {
+    "id": "general-authority-of-zakat-and-income-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يصدر من الهيئة",
+    "sentence": "4 - العمل على نشر الوعي لدى المكلفين وتقوية درجة التزامهم الطوعي، والتأكد من التزامهم بما يصدر من الهيئة من تعليمات وضوابط في مجال اختصاصها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-zakat-and-income-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "7 - اثنان من المتخصصين وذوي الخبرة في مجال عمل الهيئة، يعينان بقرار من مجلس الوزراء بناء على اقتراح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-zakat-and-income-organization/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجب ألاَّ تقل مرتبة ممثلي الأجهزة الحكومية عن المرتبة (الرابعة عشرة) أو ما يعادلها، وتكون مدة عضوية الأعضاء المشار إليهم في الفقرات (2، 3، 4، 5، 6، 7) في المجلس ثلاث سنوات قابلة للتجديد مرة واحدة، وتحدد مكافآت الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-zakat-and-income-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة محافظ بالمرتبة (الممتازة) وهو المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس،",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-zakat-and-income-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمحافظ نائب (أو أكثر)، يعينون بقرار من المجلس بناءً على ترشيح المحافظ، ويتولون الأعمال والصلاحيات التي يفوضها المحافظ إليهم في حدود ما يقضي به التنظيم واللوائح والإجراءات المعتمدة الخاصة بالهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-zakat-and-income-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة، يعين المجلس مراجع حسابات خارجي (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "يتولى المدير العام إدارة المركز وتصريف شؤونه، وفقاً للاختصاصات والصلاحيات المحددة له التي يصدر بها قرار من المجلس، وله على وجه خاص ما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "1 - التحضير لاجتماعات اللجنة الإدارية ومتابعة تنفيذ توصياتها بعد أن يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "3 - الإشراف على المركز ومنسوبيه طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/5/4",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "11 - أي مهمة أو اختصاص يصدر في شأنه قرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يشكل رئيس المجلس",
+    "sentence": "يشكل رئيس المجلس \"لجنة إدارية\" للمركز من الخبراء والمختصين من ممثلين عن القطاعات الصحية الحكومية والقطاع الخاص في المملكة في مجال الجودة وسلامة المريض وسلامة المنشآت الصحية برئاسة المدير العام يتم ترشح أعضائها من المجلس، تتولى ما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ب - المقابل المالي الذي يتقاضاه المركز عن الأعمال والخدمات التي يقدمها ضمن اختصاصه، وفقاً لما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس القرارات اللازمة لتنفيذ هذا التنظيم.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

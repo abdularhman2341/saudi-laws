@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saudi-travel-and-tourism-association-organization/1/1",
+    "num": "1",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدل تعريف (الهيئة) ليكون: (الوزارة: وزارة السياحة)، وذلك بموجب قرار مجلس الوزراء رقم (96) وتاريخ 1442/2/5هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-travel-and-tourism-association-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تنشأ بمقتضى هذا التنظيم جمعية تسمى الجمعية السعودية للسفر والسياحة، وهي جمعية مهنية ذات شخصية اعتبارية وذمة مالية مستقلة، تعمل تحت إشراف الهيئة، ومقرها الرئيس مدينة الرياض، ولها - بقرار من المجلس - إنشاء فروع أو مكاتب في مدن أخرى داخل المملكة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-travel-and-tourism-association-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "1- تعقد الجمعية العمومية برئاسة الرئيس - أو من ينيبه - اجتماعاً مرة كل عام في مدة لا تتجاوز (3) ثلاثة أشهر من تاريخ انتهاء السنة المالية للجمعية، ولها عقد اجتماعات استثنائية عند الحاجة بدعوة من المجلس أو بناءً على طلب (5%) خمسة في المائة من الأعضاء، وتعقد الاجتماعات في مقر الجمعية الرئيس، ويجوز بناءً على قرار من المجلس عقدها في مكان آخر.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-travel-and-tourism-association-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "1- يتكون المجلس من عشرة من الأعضاء الأساسيين، تنتخبهم الجمعية العمومية، وتحدد اللوائح الداخلية للجمعية الإجراءات اللازمة لذلك وما يشترط في المرشحين.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-travel-and-tourism-association-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "5 - تصدر قرارات المجلس بأغلبية أصوات الحاضرين ، فإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الجلسة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-travel-and-tourism-association-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يكون للجمعية جهاز من المدير وعدد كاف من الموظفين، يتولى القيام بالمهمات التنفيذية (الفنية والمالية والإدارية) ويشرف المدير على الجهاز، ويحدد المجلس صلاحياته ومسؤولياته وحقوقه وواجباته والشروط التي يجب توافرها فيه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-travel-and-tourism-association-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "1- يجوز بقرار من مجلس الوزراء حل الجمعية بناءً على مقتضيات المصلحة العامة، أو بناءً على توصية من الجمعية العمومية تصدر بأغلبية ثلثي أعضائها.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

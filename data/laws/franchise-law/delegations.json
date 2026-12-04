@@ -7,8 +7,11 @@
     "sentence": "أي اتفاقيات أو ترتيبات أخرى تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "تقيَّد اتفاقية الامتياز ووثيقة الإفصاح لدى الوزارة، وتحدد اللائحة الإجراءات المنظمة للقيد والوثائق والمعلومات الواجب تقديمها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "على مانح الامتياز تزويد صاحب الامتياز بنسخة من وثيقة الإفصاح وفقاً لما تحدده اللائحة قبل (أربعة عشر) يوماً على الأقل من إبرام اتفاقية الامتياز أو من تاريخ دفع صاحب الامتياز أي مقابل في شأن الامتياز، أيهما أسبق.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +52,11 @@
     "sentence": "فعليه تضمين هذه المعلومات في وثيقة الإفصاح ومراعاة استيفائها للأحكام والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +67,11 @@
     "sentence": "ك- أي بند آخر تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +82,11 @@
     "sentence": "تحدد اللائحة الأحكام المتصلة بأنشطة الدعاية والتسويق المتعلقة بالامتياز.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +97,11 @@
     "sentence": "أي حالة أخرى تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +112,11 @@
     "sentence": "إذا لم يرد -كتابة- على الطلب المكتوب المقدم إليه في هذا الشأن من صاحب الامتياز، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +127,11 @@
     "sentence": "انقضاء اتفاقية استخدام أي علامة تجارية أو اسم تجاري مرتبط بأعمال الامتياز، وتحدد اللائحة إجراءات ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +178,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (مائة وثمانين) يوماً من تاريخ نشر النظام، ويعمل بها من تاريخ العمل به, على أن تتضمن ما يأتي:",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "franchise-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "public-health-authority-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "اعتماد مختبرات الصحة العامة والمختبرات التي تُمارِس أنشطة تدخل في أي من مجالات الصحة العامة، وفقًا للضوابط التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-organization/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "الموافقة على إنشاء مختبرات للصحة العامة الخاصة بالأمان البيولوجي من المستويين الثالث والرابع، وتشغيلها، وفقًا للتصنيف والضوابط التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-organization/4/3",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "إنشاء قاعدة بيانات خاصة بالأمراض -المعدية وغير المعدية- والأوبئة ومخاطر الصحة العامة، وغيرها من مجالات الصحة العامة، وتبادل المعلومات في شأنها مع الجهات ذات العلاقة، وفق حوكمة يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى من منصبه بقرار من المجلس، ويحدد فيه أجره ومزاياه المالية الأخرى، يتولى إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى من منصبه بقرار من المجلس، ويحدد فيه أجره ومزاياه المالية الأخرى، يتولى إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "وللرئيس التنفيذي تفويض بعض اختصاصاته وصلاحياته إلى من يراه من منسوبي الهيئة، وفق ما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة بالرقابة على حسابات الهيئة وعملياتها، يعين المجلس مراجع حسابات خارجيًّا معتمدًا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

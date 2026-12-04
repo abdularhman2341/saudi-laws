@@ -1,0 +1,62 @@
+[
+  {
+    "id": "social-charity-fund-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ج - خمسة أعضاء من القطاع الخاص أو ممن لهم اهتمامات بالمجال الاجتماعي، يصدر بتعيينهم قرار من مجلس الوزراء بناءً على ترشيح من رئيس مجلس إدارة الصندوق.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-charity-fund-organization/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يحدد رئيس مجلس الإدارة",
+    "sentence": "2 - يحدد رئيس مجلس الإدارة من ينوب عنه في رئاسة اجتماعات المجلس من الأعضاء عند غيابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-charity-fund-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر قرارات مجلس الإدارة",
+    "sentence": "3 - تصدر قرارات مجلس الإدارة بأغلبية الأعضاء الحاضرين، وفي حال التساوي يرجح الجانب الذي يصوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-charity-fund-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويضع المجلس",
+    "sentence": "تنشأ بقرار من مجلس إدارة الصندوق لجنة تنفيذية تتكون من رئيس وأربعة أعضاء، ويضع المجلس لائحتها وكيفية ممارسة عملها.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-charity-fund-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "2 - تسري على الصندوق - فيما يتعلق بالأمور المالية - الأحكام المنصوص عليها في لائحة المؤسسات والجمعيات الخيرية، الصادرة بقرار مجلس الوزراء رقم (107) وتاريخ 25 / 6 / 1410 هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "saudi-post-corporation-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "6 - ثلاثة أعضاء من القطاع الخاص يرشحهم الوزير، ويصدر بتعيينهم قرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-post-corporation-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمؤسسة رئيس بالمرتبة الممتازة، يعين بأمر ملكي بناء على ترشيح الوزير، وهو المسئول التنفيذي عن إدارة المؤسسة، وتتركز مسئولياته في حدود ما ينص عليه هذا التنظيم، وما يقرره المجلس، ويمارس الرئيس بوجه خاص الصلاحيات والمهام الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

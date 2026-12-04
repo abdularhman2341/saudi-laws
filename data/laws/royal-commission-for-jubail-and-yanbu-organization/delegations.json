@@ -1,0 +1,50 @@
+[
+  {
+    "id": "royal-commission-for-jubail-and-yanbu-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "ترصد الدولة سنويا الأموال اللازمة لتنفيذ خطة التجهيزات الأساسية بالمنطقتين بعد إقرارها من مجلس الوزراء وتوضع باسم الهيئة في حساب مستقل، ويحدد الصرف منها بقرار من مجلس الإدارة دون التقيد بإجراءات الصرف المتبعة في الأجهزة الحكومية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-jubail-and-yanbu-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يعيّن لكل منطقة من منطقتي الهيئة بقرار من مجلس الوزراء مدير عام في المرتبة الخامسة عشرة بناء على ترشيح من رئيس مجلس الإدارة تكون مهمته تنفيذ قرارات مجلس الإدارة ورفع توصياته بشأنها.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-jubail-and-yanbu-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "يصدر مجلس الإدارة اللوائح الإدارية والمالية اللازمة دون التقيد بالقواعد المالية والإدارية المعمول بها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "royal-commission-for-jubail-and-yanbu-organization/9/2",
+    "num": "9",
+    "found_in": "amendment:0",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "- عُّدلت هذه المادة لتكون بالنص الآتي: \"دون إخلال بنظام المنافسات والمشتريات الحكومية، يصدر مجلس الإدارة اللوائح الإدارية والمالية اللازمة دون التقيد بالقواعد المالية والإدارية المعمول بها\"، وذلك بموجب صدور المرسوم الملكي رقم (م/23) وتاريخ 1442/2/21هـ.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

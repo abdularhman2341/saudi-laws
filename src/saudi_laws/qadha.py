@@ -21,28 +21,50 @@ KINDS = {
 }
 
 
-def import_edition(edition: dict, law_slug: str, law_title: str, titles: dict[str, str] | None = None) -> tuple[dict[str, dict], list[dict]]:
+def import_edition(edition: dict, law_slug: str | None, law_titles: dict[str, str],
+                   existing: set[str] = frozenset()) -> tuple[dict[str, dict], list[dict], list[str]]:
+    """law_slug: the BOE law for a single-law edition; for multi-law editions each
+    article carries its own boe_slug. Articles with no BOE law are skipped and counted.
+    An instrument slug that already exists from the Bureau of Experts is linked to, not overwritten."""
     meta = edition["meta"]
     source = {"name": meta.get("publisher", "قضاء"), "url": meta["source_url"], "sha256": meta["sha256"],
               "edition_date": meta.get("edition_date"), "fetched_at": None}
     instruments: dict[str, dict] = {}
     links: list[dict] = []
+    skipped: list[str] = []
     for art in edition["articles"]:
-        law_num = article_key(art["law_article_heading"])
+        owner = art.get("boe_slug") or law_slug
+        if not owner or owner not in law_titles:
+            skipped.append(art.get("law_title") or art.get("law_article_heading", ""))
+            continue
+        law_num = article_key(art["law_article_heading"]) or art["law_article_heading"]
+        unnumbered = 0
         for item in art["regulation_items"]:
-            suffix, kind, default_title = KINDS[item["kind"]]
-            slug = f"{law_slug}-{suffix}"
+            suffix, kind, default_title = KINDS.get(item["kind"], ("other-rules", "rules", "ضوابط وقواعد ذات صلة"))
+            slug = f"{owner}-{suffix}"
+            num = item.get("number")
+            if num in (None, "None", ""):
+                if item["kind"] == "circular":
+                    num = None
+                else:
+                    unnumbered += 1
+                    num = f"{unnumbered}/{law_num}"   # item k printed under law article n
+            links.append({"from": {"law": owner, "article": law_num}, "to": {"law": slug, "article": num},
+                          "relation": "implements" if kind == "executive_regulation" else "related",
+                          "source": "qadha-edition", "status": "linked"})
+            if slug in existing:
+                continue
             inst = instruments.setdefault(slug, {
-                "slug": slug, "title": (titles or {}).get(item["kind"], f"{default_title} — {law_title}"),
+                "slug": slug, "title": f"{default_title} — {law_titles[owner]}",
                 "kind": kind, "issuer": None, "status": "ساري", "issued_hijri": None, "published_hijri": None,
-                "instruments": None, "parent": law_slug, "source": source,
+                "instruments": None, "parent": owner, "source": source,
                 "note": f"من نسخة قضاء المجمّعة ({meta.get('edition_date')})، مستخرجة من PDF.",
-                "warnings": [], "articles": [], "_seen": {},
+                "warnings": [], "articles": [], "_seen": {}, "_byhead": {},
             })
-            num = str(item["number"]) if item.get("number") is not None else None
             if num is None:  # circulars carry no number: key them by heading
-                inst.setdefault("_byhead", {})
                 num = inst["_byhead"].setdefault(item.get("heading"), str(len(inst["_byhead"]) + 1))
+                links[-1]["to"]["article"] = num
+            num = str(num)
             seen = inst["_seen"]
             if num in seen:
                 if seen[num] != item["text"]:
@@ -54,22 +76,23 @@ def import_edition(edition: dict, law_slug: str, law_title: str, titles: dict[st
                 inst["articles"].append({"num": num, "seq": 0, "label": item.get("heading") or num,
                                          "text": item["text"], "changed": False, "status": "in_force",
                                          "amendments": [], "page": item.get("page")})
-            links.append({"from": {"law": law_slug, "article": law_num}, "to": {"law": slug, "article": num},
-                          "relation": "implements" if kind == "executive_regulation" else "related",
-                          "source": "qadha-edition", "status": "linked"})
     for inst in instruments.values():
-        inst.pop("_seen")
-        inst.pop("_byhead", None)
-        inst["articles"].sort(key=lambda a: (int(a["num"]) if a["num"].isdigit() else 10**6, a["num"]))
+        inst.pop("_seen"); inst.pop("_byhead")
         for i, a in enumerate(inst["articles"], 1):
             a["seq"] = i
-    return instruments, links
+    return instruments, links, skipped
 
 
-def write(instruments: dict[str, dict], links: list[dict], law_slug: str, data: Path) -> None:
+def write(instruments: dict[str, dict], links: list[dict], data: Path) -> None:
     for slug, inst in instruments.items():
         p = data / "laws" / slug / "law.json"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(inst, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    p = data / "laws" / law_slug / "links.json"
-    p.write_text(json.dumps(links, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    by_law: dict[str, list] = {}
+    for k in links:
+        by_law.setdefault(k["from"]["law"], []).append(k)
+    for slug, ls in by_law.items():
+        p = data / "laws" / slug / "links.json"
+        old = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+        keep = [k for k in old if k.get("source") != "qadha-edition"]
+        p.write_text(json.dumps(keep + ls, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

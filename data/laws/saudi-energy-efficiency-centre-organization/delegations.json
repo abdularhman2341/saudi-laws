@@ -1,0 +1,110 @@
+[
+  {
+    "id": "saudi-energy-efficiency-centre-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ثلاثة من المتخصصين وذوي الخبرة في مجال عمل المركز، يعينون بقرار من مجلس الوزراء بناءً على ترشيح من الرئيس لمدة (ثلاث) سنوات قابلة للتجديد لمرة",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "وتحدد مكافآت حضور جلسات المجلس بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/5/3",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- إضافة ممثل من وزارة الصناعة والثروة المعدنية إلى عضوية مجلس إدارة المركز، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس كيفية تنظيم مهمات المركز وأعماله وتوزيعها بين إداراته وأقسامه الأخرى، ويجوز للمجلس تفويض أيٍّ من اختصاصاته أو بعضها إلى من يراه من المسؤولين في المركز وفق ما يقتضيه سير العمل فيها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز مدير عام يُعين بقرار من المجلس, ويحدد القرار أجره ومزاياه المالية الأخرى, ويكون هو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس, ويمارس الاختصاصات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز مدير عام يُعين بقرار من المجلس, ويحدد القرار أجره ومزاياه المالية الأخرى, ويكون هو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس, ويمارس الاختصاصات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "6- متابعة تنفيذ لوائح المركز والقرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاصات ديوان المراقبة العامة بالرقابة على حسابات المركز وعملياته، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من الأشخاص ذوي الصفة الطبيعية أو الاعتبارية المُرخَّص لهم بالعمل في المملكة، ويحدد المجلس أتعابه (أتعابهم).",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-energy-efficiency-centre-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "1- يحل التنظيم محل تنظيم المركز السعودي لكفاءة الطاقة، الصادر بقرار مجلس الوزراء رقم (16) وتاريخ 1433/1/17هـ, ويلغي كل ما يتعارض معه من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

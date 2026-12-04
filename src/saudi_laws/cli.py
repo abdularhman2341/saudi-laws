@@ -102,6 +102,20 @@ def cmd_link_regulations() -> None:
         print(f"{parent} → {reg['slug']}: {n} linked")
 
 
+def cmd_import_qadha(file: Path, law_slug: str | None) -> None:
+    from . import qadha
+    titles, existing = {}, set()
+    for f in (DATA / "laws").glob("*/law.json"):
+        law = json.loads(f.read_text(encoding="utf-8"))
+        titles[law["slug"]] = law["title"]
+        if (law.get("source") or {}).get("name") == "هيئة الخبراء بمجلس الوزراء":
+            existing.add(law["slug"])
+    insts, links, skipped = qadha.import_edition(json.loads(file.read_text(encoding="utf-8")), law_slug, titles, existing)
+    qadha.write(insts, links, DATA)
+    print(f"{file.name}: {len(insts)} instruments, {len(links)} links"
+          + (f", {len(skipped)} articles with no BOE law skipped" if skipped else ""))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(prog="saudi-laws")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -116,6 +130,8 @@ def main() -> None:
     sub.add_parser("detect-all")
     q = sub.add_parser("import-qadha", help="Qadha consolidated edition JSON (law + its regulation under each article)")
     q.add_argument("file"); q.add_argument("law_slug")
+    qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
+    qd.add_argument("dir")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
     a = ap.parse_args()
@@ -135,13 +151,11 @@ def main() -> None:
     elif a.cmd == "link-regulations":
         cmd_link_regulations()
     elif a.cmd == "import-qadha":
-        from . import qadha
-        law = json.loads((DATA / "laws" / a.law_slug / "law.json").read_text(encoding="utf-8"))
-        insts, links = qadha.import_edition(json.loads(Path(a.file).read_text(encoding="utf-8")), a.law_slug, law["title"])
-        qadha.write(insts, links, a.law_slug, DATA)
-        for s_, i_ in insts.items():
-            print(f"{s_}: {len(i_['articles'])} مادة {i_['warnings'] or ''}")
-        print(f"{len(links)} روابط مادة بمادة")
+        cmd_import_qadha(Path(a.file), a.law_slug)
+    elif a.cmd == "import-qadha-dir":
+        mp = json.loads((Path(a.dir) / "_map.json").read_text(encoding="utf-8"))
+        for pdf in mp:
+            cmd_import_qadha(Path(a.dir) / pdf.replace(".pdf", ".json"), None)
     elif a.cmd == "detect-all":
         for f in sorted((DATA / "laws").glob("*/law.json")):
             cmd_detect(f.parent.name)

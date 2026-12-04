@@ -1,0 +1,74 @@
+[
+  {
+    "id": "king-abdulaziz-foundation-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "2- يصدر بتحديد الجهات الحكومية المشار إليها في الفقرة (ب/1) وتعيين الأعضاء المشار إليهم في الفقرة (ج/1) قرار من مجلس الوزراء بناء على ترشيح الرئيس، وتكون مدة عضويتهم ثلاث سنوات.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-foundation-organization/5/2",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- تعديل الفقرة (2) وذلك بموجب قرار مجلس الوزراء رقم (686) وتاريخ 1445/8/17هـ، لتصبح فقرتين بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-foundation-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للدارة رئيس تنفيذي يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول التنفيذي عن إدارة الدارة، وتتركز مسؤولياته في حدود ما ينص عليه هذا التنظيم، وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-foundation-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للدارة رئيس تنفيذي يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول التنفيذي عن إدارة الدارة، وتتركز مسؤولياته في حدود ما ينص عليه هذا التنظيم، وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-foundation-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-foundation-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الدارة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود ديوان المراقبة العامة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

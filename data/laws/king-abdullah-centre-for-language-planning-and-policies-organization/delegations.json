@@ -1,0 +1,50 @@
+[
+  {
+    "id": "king-abdullah-centre-for-language-planning-and-policies-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتمتع المركز بالشخصية الاعتبارية والاستقلال المالي والإداري، ويكون مقره في مدينة الرياض، وله –بقرار من المجلس– إنشاء فروع أو مكاتب تابعة له بحسب الحاجة، ويرتبط تنظيمياً بالمجمع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdullah-centre-for-language-planning-and-policies-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يعين المجلس مديراً عاماً من ذوي الكفاية والخبرة، ويكون المسؤول عن المركز، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم ولوائحه، وما يقرره المجلس، وله على وجه الخصوص:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdullah-centre-for-language-planning-and-policies-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تشكل في المركز -بقرار من المجلس- لجنة استشارية من خمسة أشخاص على الأقل غير متفرغين، يساعدون المدير العام، وتكون من مهمات هذه اللجنة المساعدة فيما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdullah-centre-for-language-planning-and-policies-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل تنظيم مركز الملك عبد الله بن عبد العزيز الدولي لخدمة اللغة العربية الموافق عليه بقرار مجلس الوزراء (104) وتاريخ 6 / 4 / 1431هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

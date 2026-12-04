@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saudi-esports-federation-authority-arrangements/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "إقرار الضوابط والاشتراطات اللازمة، لما تصدره الهيئة من تراخيص ذات الصلة بالأنشطة المرتبطة في مجالات اختصاصاتها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-esports-federation-authority-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعّين ويعفى بقرار من المجلس، ويحدد قرار تعيينه أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، وترتكز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-esports-federation-authority-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعّين ويعفى بقرار من المجلس، ويحدد قرار تعيينه أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، وترتكز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-esports-federation-authority-arrangements/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "إعداد الضوابط والاشتراطات اللازمة، لما تصدره الهيئة من تراخيص ذات صلة بالأنشطة المرتبطة بمجالات اختصاصاتها، ورفعها إلى المجلس، للنظر في إقرارها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-esports-federation-authority-arrangements/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-esports-federation-authority-arrangements/8/5",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "التعاقد مع المكاتب الاستشارية وبيوت الخبرة والخبراء في حدود نشاط الهيئة، ووفقاً لما تحدده اللوائح المعتمدة للهيئة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-esports-federation-authority-arrangements/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "saudi-press-agency-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس المجلس",
+    "sentence": "ويجوز للمجلس، بقرار من رئيس المجلس أو نائبه، عقد الاجتماع في أي مكان آخر داخل المملكة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-press-agency-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للوكالة رئيس يعين على المرتبة الممتازة، ويعد المسؤول عن إدارة شؤونها، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى على وجه خاص الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-press-agency-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الوكالة ومعاملاتها وميزانياتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-press-agency-organization/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ينشر التنظيم في الجريدة الرسمية، ويعمل به من تاريخ نشره، ويحل محل تنظيم وكالة الأنباء السعودية الصادر بقرار مجلس الوزراء رقم (303) وتاريخ 11 / 9 / 1433هـ ، ويلغي كل ما يتعارض معه من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -119,6 +119,8 @@ def law_from_parsed(parsed: dict, slug: str, boe_id: str, raw_sha256: str | None
         digits = re.match(r"\d+", key)
         prev = int(digits.group()) if digits else prev
         status = "repealed" if any(REPEALED.search(x) for x in amendments) else "in_force"
+        if not a["text"].strip() and status != "repealed":
+            warnings.append(f"article {key}: the source page shows no text for this article")
         articles.append({"num": key, "seq": seq, "label": label, "text": a["text"],
                          "changed": bool(a.get("changed")), "status": status, "amendments": amendments})
     return {

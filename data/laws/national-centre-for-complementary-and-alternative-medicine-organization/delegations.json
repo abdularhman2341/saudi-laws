@@ -1,0 +1,50 @@
+[
+  {
+    "id": "national-centre-for-complementary-and-alternative-medicine-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "تشكل - بقرار من وزير الصحة - لجنة استشارية من المسؤولين، أو المختصين، أو المهتمين بالطب البديل والتكميلي.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-complementary-and-alternative-medicine-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "2 - متابعة تنفيذ التوصيات التي تصدرها اللجنة الاستشارية بعد اعتمادها بقرار من وزير الصحة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-complementary-and-alternative-medicine-organization/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "4 - الإشراف على المركز ومنسوبيه طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-complementary-and-alternative-medicine-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الصحة القرارات اللازمة لتنفيذ هذا التنظيم.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "saudi-quality-society-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتبين اللائحة",
+    "sentence": "وتبين اللائحة تفاصيل تلك المهمات، على ألا تتداخل مع مهمات واختصاصات الوزارات والهيئات والجهات الأخرى المنصوص عليها نظاماً .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-quality-society-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتبين اللائحة",
+    "sentence": "وتبين اللائحة شروط العضوية ومعاييرها، أما إيقاف عضو المجلس أو إسقاطه فيكون بعد موافقة ثلثي أعضاء المجلس واعتماد الوزير لها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-quality-society-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وتعقد الجمعية العمومية اجتماعاتها العادية مرة كل سنة ، وتعقد اجتماعاتها الاستثنائية وفق ما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-quality-society-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "1- يتكون المجلس من عشرة أعضاء من الأعضاء الأساسيين تنتخبهم الجمعية العمومية، وتحدد اللائحة الإجراءات اللازمة لذلك وما يشترط في المرشحين، ويتولى المجلس اختيار الرئيس ونائبه من بين أعضائه بالاقتراع السري في أول اجتماع له .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-quality-society-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "وتصدر قرارات المجلس",
+    "sentence": "4- تعقد الاجتماعات بحضور أغلبية الأعضاء، على أن يكون من بينهم الرئيس ، أو نائبه ، وتصدر قرارات المجلس بأغلبية أصوات الحاضرين، فإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الإجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

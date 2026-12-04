@@ -1,0 +1,50 @@
+[
+  {
+    "id": "saudi-patient-safety-centre-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتصدر قرارات مجلس الإدارة",
+    "sentence": "وتصدر قرارات مجلس الإدارة بأغلبية أصوات الحاضرين.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-patient-safety-centre-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يكون للمركز مدير عام متفرغ، يتم اختياره بقرار من مجلس الإدارة، لا تقل مرتبته عن (الرابعة عشرة) أو ما يعادلها، ويتولى المدير العام إدارة المركز وتصريف شؤونه، وفقاً للاختصاصات والصلاحيات المنصوص عليها في هذا التنظيم وما يقرره مجلس الإدارة، وله على وجه خاص ما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-patient-safety-centre-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره مجلس الإدارة",
+    "sentence": "يكون للمركز مدير عام متفرغ، يتم اختياره بقرار من مجلس الإدارة، لا تقل مرتبته عن (الرابعة عشرة) أو ما يعادلها، ويتولى المدير العام إدارة المركز وتصريف شؤونه، وفقاً للاختصاصات والصلاحيات المنصوص عليها في هذا التنظيم وما يقرره مجلس الإدارة، وله على وجه خاص ما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-patient-safety-centre-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرره مجلس الإدارة",
+    "sentence": "ب- المقابل المالي الذي يتقاضاه عن الأعمال والخدمات التي يقدمها ضمن اختصاصه، وفقاً لما يقرره مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

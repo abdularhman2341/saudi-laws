@@ -1,0 +1,86 @@
+[
+  {
+    "id": "technical-and-vocational-training-corporation-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ز - أربعة أعضاء من ذوي الخبرة من القطاع الخاص، يصدر بتعيينهم قرار من مجلس الوزراء بناء على اقتراح من وزير العمل بعد التشاور مع مجلس الغرف التجارية والصناعية السعودية.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "technical-and-vocational-training-corporation-organization/4/2",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (469) وتاريخ 20/ 7/ 1438هـ، لتكون بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "technical-and-vocational-training-corporation-organization/4/3",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ح – خمسة أعضاء من ذوي الخبرة من القطاع الخاص، يرفع بأسمائهم وزير التعليم بناءً على اقتراح من وزير التجارة والاستثمار بالتشاور مع مجلس الغرف التجارية والصناعية السعودية، ويصدر بتعيينهم قرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "technical-and-vocational-training-corporation-organization/4/4",
+    "num": "4",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "technical-and-vocational-training-corporation-organization/4/5",
+    "num": "4",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "technical-and-vocational-training-corporation-organization/4/6",
+    "num": "4",
+    "found_in": "amendment:2",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (745) وتاريخ 1442/12/24هـ، وذلك بإضافة ممثل من الهيئة السعودية للمدن الصناعية ومناطق التقنية إلى عضوية مجلس إدارة المؤسسة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "technical-and-vocational-training-corporation-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "4 - تصدر قرارات المجلس بأغلبية أصوات الحاضرين، وفي حالة تساوي الأصوات يرجح الجانب الذي يصوت معه رئيس الاجتماع، ولا يجوز للعضو تفويض شخص آخر للتصويت عنه عند غيابه، وللعضو تسجيل وجهة نظره المخالفة لرأي أغلبية الأعضاء في المحضر المعد لضبط مداولات المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

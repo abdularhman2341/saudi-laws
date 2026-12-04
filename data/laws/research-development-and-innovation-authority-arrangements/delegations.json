@@ -1,0 +1,62 @@
+[
+  {
+    "id": "research-development-and-innovation-authority-arrangements/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "اعتماد لائحة التراخيص التي تصدرها الهيئة والمقابل المالي لها.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "research-development-and-innovation-authority-arrangements/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "اقتراح مشروع لائحة التراخيص التي تصدرها الهيئة والمقابل المالي لها، ورفعها إلى المجلس لاعتمادها.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "research-development-and-innovation-authority-arrangements/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تقضي به اللوائح",
+    "sentence": "تشكيل لجان وفرق عمل (دائمة أو مؤقتة) وفقاً لما تقضي به اللوائح المعتمدة من الهيئة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "research-development-and-innovation-authority-arrangements/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمحافظ نائب أو أكثر يُعيّن بقرار من المجلس، بناءً على ترشيح من المحافظ.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "research-development-and-innovation-authority-arrangements/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويُحدِّد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويُحدِّد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزوَّد الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

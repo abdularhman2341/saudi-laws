@@ -7,8 +7,11 @@
     "sentence": "لمجلس الإدارة استحداث برامج ادخارية اختيارية بالتنسيق مع الجهات ذات العلاقة، وفق الأحكام التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +34,11 @@
     "sentence": "يكون خضوع الفئات المبينة أدناه لأحكام فروع التأمينات الاجتماعية بناءً على ما يقرره مجلس الإدارة ووفقاً للأحكام التي تحددها اللائحة، وهم:",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +49,11 @@
     "sentence": "يكون خضوع الفئات المبينة أدناه لأحكام فروع التأمينات الاجتماعية بناءً على ما يقرره مجلس الإدارة ووفقاً للأحكام التي تحددها اللائحة، وهم:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +64,11 @@
     "sentence": "تحدد اللائحة الآتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +79,11 @@
     "sentence": "تحسب الاشتراكات لكل فرع من فروع التأمينات الاجتماعية على أساس الأجر أو الراتب الأساس، وللائحة إضافة أي عناصر وبدلات أخرى يتقاضاها المشترك على ألا يقل ما تحسب الاشتراكات على أساسه عن الحد الأدنى للأجور أو الرواتب الذي تحدده الجهة المختصة، وتحدد اللائحة المعيار الذي تحسب على أساسه الاشتراكات للمشتركين بصورة اختيارية، كما تحدد اللائحة كيفية حساب تلك الاشتراكات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +94,11 @@
     "sentence": "تحسب الاشتراكات لكل فرع من فروع التأمينات الاجتماعية على أساس الأجر أو الراتب الأساس، وللائحة إضافة أي عناصر وبدلات أخرى يتقاضاها المشترك على ألا يقل ما تحسب الاشتراكات على أساسه عن الحد الأدنى للأجور أو الرواتب الذي تحدده الجهة المختصة، وتحدد اللائحة المعيار الذي تحسب على أساسه الاشتراكات للمشتركين بصورة اختيارية، كما تحدد اللائحة كيفية حساب تلك الاشتراكات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +121,11 @@
     "sentence": "يجب على صاحب العمل أن يقدم إلى المؤسسة -وفق الطريقة التي تحددها– بيانات بالأجور أو الرواتب الخاضعة للاشتراك وذلك خلال المهلة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +136,11 @@
     "sentence": "يلتزم صاحب العمل بدفع كامل مبالغ الاشتراكات المستحقة عنه وعن المشترك خلال المهلة التي تحددها اللائحة، وهو وحده المسؤول تجاه المؤسسة عن دفعها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +151,11 @@
     "sentence": "يلتزم المشترك بصورة اختيارية بدفع كامل مبلغ الاشتراكات المستحقة عنه خلال المهلة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +166,11 @@
     "sentence": "وتحدد اللائحة الحالات التي يمكن فيها الإعفاء من الغرامات كلها أو بعضها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +193,11 @@
     "sentence": "وتحدد اللائحة القواعد والآلية اللازمة لتطبيق هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +208,11 @@
     "sentence": "وتحدد اللائحة كيفية دفع الاشتراكات والغرامات المستحقة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -187,8 +223,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -199,8 +238,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -247,8 +289,11 @@
     "sentence": "وتحدد اللائحة القواعد اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -259,8 +304,11 @@
     "sentence": "إذا انتهت مدة اشتراك صاحب المعاش من عمله الأخير فإنه يعاد احتساب معاشه وفق أحكام الفقرة (1) من المادة (السابعة عشرة) من النظام، وتحدد اللائحة القواعد اللازمة لتطبيق هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -271,8 +319,11 @@
     "sentence": "وتحدد اللائحة القواعد والإجراءات اللازمة لتطبيق هذه الفقرات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -283,8 +334,11 @@
     "sentence": "يزاد معاش العجز غير المهني بنسبة (50 %) إذا كان العاجز يحتاج إلى مساعدة غيره للقيام بأعباء حياته العادية -وفق ما تثبته اللجنة الطبية المختصة- على ألا يتجاوز مبلغ الزيادة الحد الأقصى الذي تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -295,8 +349,11 @@
     "sentence": "وتحدد اللائحة الأحكام والقواعد والمستندات اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +364,11 @@
     "sentence": "أ - إذا كانت مدة الاشتراك (60) شهراً فأكثر، يحق للمشترك الحصول على تعويض محسوب على أساس مجموع الاشتراكات المؤداة من صاحب العمل والمشترك عن مدة اشتراكه، بعد إعادة تثمينها -بما لا يقل عن مجموع الاشتراكات المؤداة من صاحب العمل والمشترك-، وله الخيار في الحصول على التعويض على دفعات شهرية أو دفعة واحدة وفق الأحكام التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -331,8 +391,11 @@
     "sentence": "وتحدد اللائحة القواعد والإجراءات اللازمة لتنفيذ هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -343,8 +406,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -355,8 +421,11 @@
     "sentence": "تحدد اشتراكات فرع الأخطار المهنية والتعويضات الإضافية بـ (2 %) من الأجر أو الراتب الخاضع للاشتراك، يتحملها صاحب العمل، ويجوز -بقرار من مجلس الإدارة- ولفترة محددة زيادة هذه النسبة بما لا يتجاوز الضعف بالنسبة لأصحاب العمل الذين يرفضون التقيد بالتعليمات الصادرة في موضوع سلامة المشتركين وصحتهم، وتحدد اللائحة القواعد والاجراءات اللازمة لتطبيق حكم هذه الفقرة.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -367,8 +436,11 @@
     "sentence": "تحدد اشتراكات فرع الأخطار المهنية والتعويضات الإضافية بـ (2 %) من الأجر أو الراتب الخاضع للاشتراك، يتحملها صاحب العمل، ويجوز -بقرار من مجلس الإدارة- ولفترة محددة زيادة هذه النسبة بما لا يتجاوز الضعف بالنسبة لأصحاب العمل الذين يرفضون التقيد بالتعليمات الصادرة في موضوع سلامة المشتركين وصحتهم، وتحدد اللائحة القواعد والاجراءات اللازمة لتطبيق حكم هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -391,8 +463,11 @@
     "sentence": "وتحدد اللائحة القواعد اللازمة لتطبيق هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -415,8 +490,11 @@
     "sentence": "تحدد اللائحة المدد القصوى التي يجب أن تظهر خلالها أعراض المرض المهني، وذلك في الحالات التي تظهر فيها أعراض المرض على المشترك بعد توقفه عن العمل، وكذلك طرق ومهل الإبلاغ عن إصابات العمل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -427,8 +505,11 @@
     "sentence": "لا تستحق التعويضات المشار إليها في الفقرة (1) من هذه المادة إلا إذا كانت الإصابة قد وقعت بعد إتمام إجراءات تسجيل المشترك لدى المؤسسة، أو خلال المهلة التي تحددها اللائحة لصاحب العمل لتسجيل مشتركيه، أو خلال المهلة التي تحددها اللائحة للمشترك لطلب تسجيل نفسه إذا امتنع صاحب العمل أو تراخى عن تسجيله.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -439,8 +520,11 @@
     "sentence": "لا تستحق التعويضات المشار إليها في الفقرة (1) من هذه المادة إلا إذا كانت الإصابة قد وقعت بعد إتمام إجراءات تسجيل المشترك لدى المؤسسة، أو خلال المهلة التي تحددها اللائحة لصاحب العمل لتسجيل مشتركيه، أو خلال المهلة التي تحددها اللائحة للمشترك لطلب تسجيل نفسه إذا امتنع صاحب العمل أو تراخى عن تسجيله.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -451,8 +535,11 @@
     "sentence": "تقدم العناية الطبية من قبل المستشفيات والمراكز الطبية والعيادات التي تحددها المؤسسة.\n\nوتحدد اللائحة القواعد والإجراءات اللازمة لتطبيق أحكام هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -463,8 +550,11 @@
     "sentence": "تحدد اللائحة الأحكام اللازمة لتقدير البدل اليومي للعاملين الذين لا يتقاضون أجورهم أو رواتبهم على أساس شهري.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -475,8 +565,11 @@
     "sentence": "تحدد اللائحة كيفية دفع البدلات اليومية ومواعيدها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -499,8 +592,11 @@
     "sentence": "وتحدد اللائحة أحكام احتساب متوسط الأجر أو الراتب للعاملين الذين لا يتقاضون أجورهم أو رواتبهم على أساس شهري.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -511,8 +607,11 @@
     "sentence": "يزاد مبلغ العائدة المستحقة بنسبة (50 %) إذا كان المصاب يحتاج لمعونة غيره بشكل دائم للقيام بأعباء حياته اليومية -وفق ما تثبته اللجنة الطبية المختصة- على ألا يتجاوز مبلغ هذه الزيادة الحد الأقصى الذي تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -523,8 +622,11 @@
     "sentence": "في حال حدوث إصابة جديدة أو انتكاسة أو مضاعفة لإصابة سابقة لمشترك سبق أن استفاد بموجبها من تعويض مقطوع تطبيقاً لأحكام الفقرة (3) من المادة (الخامسة والثلاثين) من النظام، يستحق عائدة شهرية إذا كان مجموع نسب العجز يؤدي إلى اعتباره صاحب عائدة عجز جزئي مستديم وفقاً لحكم الفقرة (2) من المادة (الخامسة والثلاثين) من النظام، على أن تسترد المؤسسة قيمة التعويض المقطوع الذي سبق أن تم صرفه له وذلك بالحسم من العائدة الشهرية مقسطاً وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -535,8 +637,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -547,8 +652,11 @@
     "sentence": "يحق للمشتركة في حال الولادة الحصول على تعويض الأمومة لمدة (3) أشهر -ويزاد شهر إضافي في حال إنجاب طفل مريض او من ذوي الإعاقة وتتطلب حالته الصحية مرافقاً مستمراً له وفق المستندات والضوابط التي تحددها اللائحة- إذا توافر لديها الشرطان الآتيان:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -559,8 +667,11 @@
     "sentence": "وتحدد اللائحة القواعد والإجراءات اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -571,8 +682,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -583,8 +697,11 @@
     "sentence": "يجوز تعديل الاشتراكات الواردة في الفقرة (1) من هذه المادة بقرار من مجلس الوزراء -بعد إبداء مجلس الإدارة رأيه وفق آلية تحددها اللائحة- بنسبة لا تزيد على (2 %) من الأجر الخاضع للاشتراك ولا تقل عن (0,5 %) من هذا الأجر، على أن يتحمل صاحب العمل نصف الاشتراك الشهري المحدد ويتحمل المشترك النصف الآخر.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -595,8 +712,11 @@
     "sentence": "يجوز تعديل الاشتراكات الواردة في الفقرة (1) من هذه المادة بقرار من مجلس الوزراء -بعد إبداء مجلس الإدارة رأيه وفق آلية تحددها اللائحة- بنسبة لا تزيد على (2 %) من الأجر الخاضع للاشتراك ولا تقل عن (0,5 %) من هذا الأجر، على أن يتحمل صاحب العمل نصف الاشتراك الشهري المحدد ويتحمل المشترك النصف الآخر.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -607,8 +727,11 @@
     "sentence": "ح- أن يقوم بالتسجیل بعد ترك العمل الخاضع للنظام خلال المهلة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -619,8 +742,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق ما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -631,8 +757,11 @@
     "sentence": "إذا أوقف صرف التعویض في أي من الحالات المحددة في الفقرة الفرعية (ج) من الفقرة (1) من هذه المادة ثم زال المانع الذي أوقف الصرف بمقتضاه، فیستأنف الصرف من أول الشهر التالي لتاريخ إشعار المؤسسة بزوال ذلك المانع على أن يتم الإشعار خلال المهلة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -667,8 +796,11 @@
     "sentence": "يجوز للمؤسسة وقف البدلات اليومية والعائدات ومعاش العجز غير المهني إذا ثبت رفض المشترك -دون عذر مشروع ووفق ما تحدده اللائحة- الخضوع للعـلاج أو الفحوص الطبية اللازمة أو التقيد بالتعليمات الطبية التي تتطلبها حالته الصحية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -679,8 +811,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق ما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -691,8 +826,11 @@
     "sentence": "تحدد اللائحة إجراءات ومواعيد صرف التعويضات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -703,8 +841,11 @@
     "sentence": "ثالثاَ: فيما عدا الحالات الواردة في البندين (أولاً) و(ثانياً) من هذه المادة، لا يجوز الجمع بين أكثر من تعويض إلا في الحالات والحدود التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -715,8 +856,11 @@
     "sentence": "استثناء من الفقرة (1) من هذه المادة، للمؤسسة حق امتياز في استيفاء مستحقاتها من التعويضات النقدية المنصوص عليها في هذا النظام على جميع الدائنين، وتحسم مباشرة من التعويضات النقدية المستحقة على ألا تتجاوز نسبة الحسم (25 %) من التعويض، ويجوز الحسم أكثر من هذه النسبة - وفق ما تحدده اللائحة - إذا كان التعويض مقطوعاً أو دفعة واحدة أو دفعات شهرية أو كانت مستحقات المؤسسة ناشئة عن تقديم بيانات غير صحيحة أو إهمال أو تقصير في تقديم البيانات والمستندات للمؤسسة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -727,8 +871,11 @@
     "sentence": "تحدد اللائحة الأحكام اللازمة لتطبيق الفقرتين (1) و(2) من هذه المادة؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -739,8 +886,11 @@
     "sentence": "يقوم بمراقبة تطبيق أحكام النظام واللائحة مفتشون يصدر بتسميتهم قرار من المحافظ.",
     "delegate": "governor",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -751,8 +901,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -763,8 +916,11 @@
     "sentence": "يجوز منح مكافأة مالية لمن يساعد -من المفتشين أو من غيرهم- في الكشف عن أي من مخالفات أحكام النظام واللائحة، وذلك وفق القواعد التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -787,8 +943,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق هذه المادة",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -823,8 +982,11 @@
     "sentence": "يصدر مجلس الإدارة اللائحة، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

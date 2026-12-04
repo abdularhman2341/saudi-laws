@@ -1,0 +1,62 @@
+[
+  {
+    "id": "national-centre-for-plant-pest-and-animal-disease-control-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتمتع المركز بالشخصية الاعتبارية والاستقلال المالي والإداري، ويرتبط تنظيمياً (بالوزير)، ويكون مقره الرئيس في مدينة الرياض، ويجوز بقرار من المجلس إنشاء فروع أو مكاتب له داخل المملكة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-plant-pest-and-animal-disease-control-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الإدارة",
+    "sentence": "ثلاثة (أعضاء) من المختصين وذوي الخبرة في مجال عمل المركز ومن القطاع الخاص، يرشحهم الوزير ويصدر بتعيينهم قرار من مجلس الإدارة، وتكون مدة عضويتهم (ثلاث) سنوات قابلة للتجديد مرة واحدة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-plant-pest-and-animal-disease-control-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يكون تعيينه وإعفاؤه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، وهو المسؤول عن إدارة المركز، وتتركز مسؤولياته في حدود التنظيم واللوائح الصادرة بموجبه، وما يقرره المجلس، ويمارس الاختصاصات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-plant-pest-and-animal-disease-control-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يكون تعيينه وإعفاؤه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، وهو المسؤول عن إدارة المركز، وتتركز مسؤولياته في حدود التنظيم واللوائح الصادرة بموجبه، وما يقرره المجلس، ويمارس الاختصاصات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-plant-pest-and-animal-disease-control-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات المركز ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

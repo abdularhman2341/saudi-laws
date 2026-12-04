@@ -1,0 +1,38 @@
+[
+  {
+    "id": "higher-equestrian-authority-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ثلاثة من الخبراء أو المختصين في مجالات الفروسية، يعينون بقرار من مجلس الوزراء بناء على اقتراح من رئيس المجلس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-equestrian-authority-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة أمين عام يُعين ويُعفي بقرار من المجلس يحدد فيه أجره ومزاياه المالية الأخرى، وهو المسؤول التنفيذي عن إدارة الهيئة وتمثيلها أمام القضاء - أو من يفوضه - والجهات الحكومية والمؤسسات والهيئات الأخرى ذات العلاقة، وغيرها من الجهات داخل المملكة وخارجها، وتتركز مسؤولياته في حدود أحكام التنظيم وما يمنحه المجلس من صلاحيات ، وللمجلس أن يفوض بعض اختصاصاته إلى من يراه من منسوبي الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-equestrian-authority-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة على حسابات الهيئة وعملياتها، يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

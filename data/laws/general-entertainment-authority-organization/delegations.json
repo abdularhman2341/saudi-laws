@@ -1,0 +1,62 @@
+[
+  {
+    "id": "general-entertainment-authority-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "2- خمسة من المهتمين والمتخصصين ومن ذوي الخبرة في المجالات ذات العلاقة بعمل الهيئة، يتم تعيينهم بقرار من مجلس الوزراء بناء على اقتراح من رئيس مجلس الشؤون الاقتصادية والتنمية.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-entertainment-authority-organization/4/2",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "-عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (577) وتاريخ 1441/9/5هـ، لتكون بالنص الآتي: \"عدد لا يقل عن ثلاثة يمثلون جهات حكومية ذات علاقة بعمل الهيئة، لا تقل مرتبة أي منهم عن المرتبة الرابعة عشرة أو ما يعادلها، وتحدد تلك الجهات بقرار من مجلس الشؤون الاقتصادية والتنمية بناءً على اقتراح من المجلس\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-entertainment-authority-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يُعيَّن ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-entertainment-authority-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-entertainment-authority-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

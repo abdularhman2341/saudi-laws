@@ -7,8 +7,11 @@
     "sentence": "الوضع المهيمن: وضع تكون من خلاله المنشأة - أو مجموعة منشآت - مسيطرة على نسبة معينة من السوق التي تمارس نشاطها فيها أو قادرة على التأثير فيها، أو بهما معاً، وتحدد اللائحة تلك النسبة وفقاً لمعايير يقرها المجلس.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "التركز الاقتصادي: كل عمل ينشأ منه نقل كلي أو جزئي لملكية أصول أو حقوق أو أسهم أو حصص أو التزامات منشأة إلى منشأة أخرى، أو الجمع بين إدارتين أو أكثر في إدارة مشتركة، وذلك وفقاً لما تحدده اللائحة من ضوابط ومعايير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "وتحدد اللائحة الضوابط الواجب مراعاتها في تطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +64,11 @@
     "sentence": "يجب على المنشآت الراغبة في المشاركة في عملية التركز الاقتصادي إبلاغ الهيئة قبل (تسعين) يوماً على الأقل من إتمامها إن تجاوز إجمالي قيمة المبيعات السنوية للمنشآت الراغبة في المشاركة في التركز الاقتصادي مبلغاً تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +79,11 @@
     "sentence": "يجوز للمجلس -بناء على توصية من لجنة فنية يشكلها لهذا الغرض- الموافقة على طلب المنشأة إعفاءها من أي حكم من أحكام المواد (الخامسة) و(السادسة) و(السابعة) من النظام، إن كان من شأن ذلك أن يؤدي إلى تحسن أداء السوق، أو تحسين أداء المنشآت من حيث جودة المنتج أو التطور التقني أو الكفاية الإبداعية أو بهما معاً، على أن يحقق ذلك فائدة للمستهلك تفوق آثار الحد من حرية المنافسة، وذلك وفقاً للشروط والضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +94,11 @@
     "sentence": "1- تحدد اللائحة الإجراءات الواجب اتباعها للإبلاغ عن التركز الاقتصادي، بما في ذلك محتواه والمعلومات والمستندات المطلوبة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +133,11 @@
     "sentence": "2- لا يجوز للرئيس أو المحافظ أو أحد الأعضاء الاطلاع على مداولة تتعلق بقضية -أو موضوع- أو المشاركة فيها إذا كان له فيها مصلحة أو علاقة، أو كان بينه وبين أحد الأطراف صلة قرابة أو نسب، أو كان قد مثل أحد الأشخاص المعنيين، وتبين اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +172,11 @@
     "sentence": "ولهم الإثبات في قضايا المنافسة بجميع طرق الإثبات، بما في ذلك: البيانات الإلكترونية والصادرة من الحاسب الآلي، وتسجيلات الــهاتف، ومـــراسلات جهاز الفاكس، والبريد الإلكتروني، وتحدد اللائحة اختصاصاتهم وقواعد عملهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +187,11 @@
     "sentence": "للهيئة طلب تزويدها بتقارير دورية عن المنشآت العاملة في السوق من الجهات الرسمية ذات العلاقة، أو عند الاقتضاء، على أن توضح اللائحة ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +202,11 @@
     "sentence": "1 - يشكَّل بقرار من المجلس -بناءً على ترشيح الرئيس- لجنة من المختصين من خمسة أعضاء، لمدة ثلاث سنوات قابلة للتجديد، على أن يكون من بينهم ثلاثة أعضاء متخصصين في الأنظمة على الأقل، تختص بالفصل في مخالـفات النظام واللائحة - ما عدا المخالفات المشار إليها في الفقرة (1) من المادة (الثانية عشرة)، والمادة (الرابعة والعشرين) - وإيقاع العقوبات المنصوص عليها في النظام.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -187,8 +217,11 @@
     "sentence": "وتنعقد اللجنة وتصدر قراراتها بالأغلبية، وتكون مسببة، وتحدد اللائحة قواعد عمل اللجنة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -199,8 +232,11 @@
     "sentence": "5 - يصدر المجلس قراراً يحدد الحالات التي يكون فيها النشر الوارد في الفقرة (4) من هذه المادة جوازيًّا، وتحدد اللائحة الضوابط الواجب مراعاتها في القرار.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +247,11 @@
     "sentence": "5 - يصدر المجلس قراراً يحدد الحالات التي يكون فيها النشر الوارد في الفقرة (4) من هذه المادة جوازيًّا، وتحدد اللائحة الضوابط الواجب مراعاتها في القرار.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -235,8 +274,11 @@
     "sentence": "وتحدد اللائحة القواعد اللازمة لتطبيق هذه التدابير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -247,8 +289,11 @@
     "sentence": "وتحدد اللائحة الضوابط والاشتراطات اللازمة لذلك، وآليات تعويض المتضررين.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -259,8 +304,11 @@
     "sentence": "يصدر المجلس اللائحة خلال (مائة وثمانين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "competition-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

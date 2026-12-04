@@ -1,0 +1,98 @@
+[
+  {
+    "id": "authority-for-persons-with-disabilities-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويعين الرئيس من أعضاء المجلس من ينوب عنه في رئاسة الجلسة، ويجب ألاّ تقل مرتبة ممثلي الأجهزة الحكومية عن المرتبة (الرابعة عشرة)، أو ما يعادلها، وتحدد مكافآت الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "ويصدر قرار من مجلس الوزراء",
+    "sentence": "ويصدر قرار من مجلس الوزراء بتسمية الأشخاص المشار إليهم في الفقرتين (7، 8) من هذه المادة .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يصدر رئيس المجلس",
+    "sentence": "8- يصدر رئيس المجلس القواعد اللازمة لعمل المجلس وكيفية انعقاد اجتماعاته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقره مجلس الإدارة، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للرئيس التنفيذي نائب (أو أكثر) يعين بقرار من المجلس بناء على ترشيح الرئيس التنفيذي؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "ويحدد قرار المجلس",
+    "sentence": "يتولى القيام بالأعمال وفقاً للصلاحيات التي يمنحه إياها الرئيس التنفيذي في حدود ما يقضي به التنظيم، ويحدد قرار المجلس أجره ومزاياه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة بالرقابة على حسابات وعمليات الهيئة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود ديوان المراقبة العامة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "authority-for-persons-with-disabilities-organization/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس اللائحة التنفيذية لهذا التنظيم خلال ستين يوماً من تاريخ نشره ويعمل بها من تاريخ العمل بالتنظيم.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

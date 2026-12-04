@@ -19,8 +19,11 @@
     "sentence": "2- تحدد اللائحة طريقة التسجيل في المؤسسة لكل من أصحاب العمل والمشتركين الخاضعين لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +34,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة من ممثلين عن الوزارة والمؤسسة، تتولى مهمة التنسيق بين الجهتين في شأن تنفيذ أحكام هذا النظام، وتحدد اللائحة القواعد التي تنظم عمل هذه اللجنة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +49,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة من ممثلين عن الوزارة والمؤسسة، تتولى مهمة التنسيق بين الجهتين في شأن تنفيذ أحكام هذا النظام، وتحدد اللائحة القواعد التي تنظم عمل هذه اللجنة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +64,11 @@
     "sentence": "- عٌدلت هذه المادة لتكون بالنص الآتي: \" تحدد الاشتراكات في هذا النظام بقرار من مجلس الشؤون الاقتصادية والتنيمة بناءً على اقتراح من الوزير بعد إبداء مجلس الإدارة رأيه وفق آلية تحددها اللائحة، بنسبة لا تزيد على (2%) من الأجر الخاضع للاشتراكات ولا تقل عن (0.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +103,11 @@
     "sentence": "2 - تحدد اللائحة الأحكام اللازمة لتطبيق الفقرة السابقة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +130,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لتطبيق الفقرتين السابقتين.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +145,11 @@
     "sentence": "تحدد اللائحة كيفية حساب أشهر الاشتراك التي تسجل لمصلحة المشترك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +160,11 @@
     "sentence": "تحدد اللائحة إجراءات دفع مبالغ التعويض وأوقاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +187,11 @@
     "sentence": "يصدر الوزير اللائحة - بناءً على موافقة مجلس الإدارة - خلال ستين يوماً من تاريخ نشر هذا النظام، وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

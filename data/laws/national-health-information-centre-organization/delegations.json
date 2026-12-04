@@ -1,0 +1,50 @@
+[
+  {
+    "id": "national-health-information-centre-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "15 - المهمات الأخرى التي يعتمدها المجلس في مجال اختصاصه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-health-information-centre-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ب - المقابل المالي الذي يتقاضاه المركز عن الأعمال والخدمات التي يقدمها ضمن اختصاصه، وفقاً لما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-health-information-centre-organization/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "3 - تودع إيرادات المركز المنصوص عليها في الفقرتين (2/ ج) و(2/ د) من هذه المادة في أحد البنوك المحلية، ويصرف منها وفقا للقواعد والإجراءات التي يحددها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-health-information-centre-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس القرارات اللازمة لتنفيذ هذا التنظيم.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

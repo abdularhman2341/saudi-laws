@@ -1,0 +1,38 @@
+[
+  {
+    "id": "king-abdullah-city-for-atomic-and-renewable-energy-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "ولها بقرار من المجلس إنشاء فروع أو مكاتب داخل المملكة أو خارجها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdullah-city-for-atomic-and-renewable-energy-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمدينة رئيس تنفيذي، يُعَيَّن ويُعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون هو المسؤول عن إدارة المدينة، وتتركز مسؤولياته في حدود التنظيم واللوائح الصادرة بناءً عليه، ويمارس الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdullah-city-for-atomic-and-renewable-energy-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاصات الديوان العام للمحاسبة، يعيّن المجلس مراجع حسابات خارجيّاً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات المدينة، ومعاملاتها، وبياناتها، وميزانيتها السنوية، وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,8 +7,11 @@
     "sentence": "وفقًا لما تحدده اللائحة، ويشمل على الأخص الآتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "توفر الوزارة للمستثمر -وفقًا لما تحدده اللائحة- أي معلومات أو بيانات إحصائية متاحة، وتقدم له الخدمات اللازمة لتسهيل أي إجراءات متعلقة باستثماره، وتسعى لمعالجة الشكاوى التي يتقدم بها، وفقًا لإجراءات واضحة وشفافة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "دون إخلال بما تقضي به الأنظمة ذات العلاقة، يكون منح المحفزات الاستثمارية للمستثمر من الجهة المختصة وفقًا لمعايير استحقاق موضوعية محددة وعادلة، وتحدد اللائحة الأحكام اللازمة لإنفاذ ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +52,11 @@
     "sentence": "وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +67,11 @@
     "sentence": "على الجهة المختصة تزويد الوزارة بما تحتاجه من معلومات أو بيانات لإنشاء السجل المنصوص عليه في الفقرة (1) من هذه المادة أو تحديثه، ووفقًا للآلية التي تحددها اللائحة، وللوزارة التواصل مع الجهة المختصة في سبيل استكمال أي متطلبات لإنشاء ذلك السجل أو تحديثه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +82,11 @@
     "sentence": "للوزارة الحق في إيقاف أي استثمار أجنبي لحماية الأمن الوطني، على أن يكون قرارها في الإيقاف مبنيًّا على أساس موضوعي وبما يتمشى مع التزامات المملكة بموجب الاتفاقيات الدولية التي تكون طرفًا فيها، ووفقًا للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +97,11 @@
     "sentence": "تقوم الوزارة بإبلاغه -بأي وسيلة تحددها- لإزالة تلك المخالفة خلال مدة زمنية تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +112,11 @@
     "sentence": "تحدد اللائحة المخالفات الجسيمة، وإجراءات ضبط المخالفات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +139,11 @@
     "sentence": "تحدد اللائحة قواعد عمل اللجنة وإجراءاتها، ويحدد الوزير -بقرار منه- مكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +154,11 @@
     "sentence": "تحدد اللائحة قواعد عمل اللجنة وإجراءاتها، ويحدد الوزير -بقرار منه- مكافآت أعضائها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +181,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (مائة وثمانين) يومًا من تاريخ نشر النظام، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

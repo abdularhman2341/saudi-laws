@@ -19,8 +19,11 @@
     "sentence": "وتحدد اللائحة التنفيذية الضوابط اللازمة لتنفيذ هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +130,11 @@
     "sentence": "4 - الإشراف على منسوبي الهيئة طبقا للصلاحيات الممنوحة له وما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +157,11 @@
     "sentence": "وتحدد اللائحة التنفيذية الضوابط اللازمة لذلك وكيفية توزيع العائد وتكوين الاحتياطيات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +172,11 @@
     "sentence": "2- يلغي هذا النظام كل ما يتعارض معه من أحكام عدا نظام مجلس الأوقاف الأعلى الصادر بالمرسوم الملكي ذي الرقم (م/ 35 ) والتاريخ 18 / 7 / 1386هـ، ولائحة تنظيم الأوقاف الخيرية الصادرة بقرار مجلس الوزراء ذي الرقم (80 ) والتاريخ 29 /1 / 1393هـ.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +187,11 @@
     "sentence": "يصدر رئيس مجلس الإدارة (وزير العدل) اللائحة التنفيذية لهذا النظام.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

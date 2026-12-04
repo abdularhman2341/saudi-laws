@@ -1,0 +1,110 @@
+[
+  {
+    "id": "national-industrial-development-centre-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتمتع المركز بالشخصية الاعتبارية المستقلة، ويتمتع بالاستقلال المالي والإداري، ويرتبط تنظيميًّا بالوزير، ويكون مقره الرئيس في مدينة الرياض، وله إنشاء فروع ومكاتب حسب الحاجة بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "قرار من مجلس الوزراء بناءً على اقتراح من رئيس المجلس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "وللمجلس تشكيل لجان -دائمة أو مؤقتة- من أعضائه أو من غيرهم، يعهد إليها بما يراه من مهمات ويكون لها الاستعانة بمن تراه لتأدية المهمات المكلفة بها، ما لم يقرر المجلس غير ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس بأغلبية أصوات أعضائه الحاضرين، وعند تساوي الأصوات يرجح الجانب الذي يصوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمجلس أمين سر، يعين وتحدد اختصاصاته ومكافأته بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يكون تعيينه وإعفاؤه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، وهو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما يبينه التنظيم وما يقرره المجلس، ويمارس الاختصاصات التالية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يكون تعيينه وإعفاؤه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، وهو المسؤول التنفيذي عن إدارة المركز، وتتركز مسؤولياته في حدود ما يبينه التنظيم وما يقرره المجلس، ويمارس الاختصاصات التالية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/10/3",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-industrial-development-centre-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات المركز ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

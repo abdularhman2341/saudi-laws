@@ -19,8 +19,11 @@
     "sentence": "تحال طلبات التنفيذ وفق قواعد التوزيع التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +34,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +61,11 @@
     "sentence": "وتبين اللائحة الشروط والضوابط والإجراءات المتعلقة بتسجيل الكمبيالات والسندات لأمر في تلك المنصات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +88,11 @@
     "sentence": "تحدد اللائحة الإجراءات اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +115,11 @@
     "sentence": "وتحدد اللائحة الأحكام والإجراءات اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +130,11 @@
     "sentence": "وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +145,11 @@
     "sentence": "تحدد اللائحة الحالات التي يجب فيها أن يخطر الدائن المدين بأداء الحق محل السند التنفيذي قبل قيد طلب التنفيذ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +160,11 @@
     "sentence": "تقيّد الإدارة المختصة طلب التنفيذ بعد تحققها من استيفائه المتطلبات المنصوص عليها في النظام واللائحة، وذلك وفقًا للإجراءات والنماذج التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +175,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +190,11 @@
     "sentence": "وعلى المأمور بالإفصاح أن يستجيب لذلك خلال مدة لا تتجاوز (عشرة) أيام عمل من تاريخ إبلاغه به عبر الوسيلة المناسبة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +205,11 @@
     "sentence": "إعداد قواعد بيانات بملكية الأموال الثابتة أو المنقولة وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -187,8 +220,11 @@
     "sentence": "للمحكمة -إضافةً إلى ما سبق ذكره في الفقرة (2) من هذه المادة- فرض غرامة لا تزيد على (خمسة آلاف) ريال يوميًّا على المنفذ ضده عن كل يوم يمضي دون إتمام التنفيذ، على ألا تتجاوز حدًّا تحدد اللائحة مقداره.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -199,8 +235,11 @@
     "sentence": "تحدد اللائحة الآليات التي يجوز للمحكمة اتخاذها لإنفاذ الإجراءات المنصوص عليها في الفقرتين (2) و(3) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +250,11 @@
     "sentence": "ب- إذا كان مجموع الدين أو الديون محل التنفيذ من المبالغ اليسيرة وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -223,8 +265,11 @@
     "sentence": "تحدد اللائحة الضوابط اللازمة لإنفاذ ما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -235,8 +280,11 @@
     "sentence": "وتحدد اللائحة الضوابط اللازمة لما ورد في هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -247,8 +295,11 @@
     "sentence": "على المطلوب للاستجواب -وفقًا لما ورد في الفقرة (1) من هذه المادة- أن يستجيب لذلك خلال مدة لا تتجاوز (ثلاثة) أيام عمل من تاريخ إبلاغه بالأمر عبر الوسيلة المناسبة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -259,8 +310,11 @@
     "sentence": "تحدد اللائحة ضوابط وإجراءات تتبع الأموال المنصوص عليه في هذا الفصل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -271,8 +325,11 @@
     "sentence": "وتحدد اللائحة الإجراءات اللازمة لإنفاذ ما ورد في هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -283,8 +340,11 @@
     "sentence": "وتبين اللائحة الضوابط المتعلقة بما ورد في هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +367,11 @@
     "sentence": "وتحدد اللائحة الأحكام والإجراءات اللازمة لإنفاذ ما ورد في الفقرات (1) و(2) و(3) (4) و(5) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -319,8 +382,11 @@
     "sentence": "تحدد اللائحة إجراءات الحجز على الأموال، وإيداعها، وإدارتها، والحراسة عليها، بما في ذلك إجراءات الحجز على الأموال التي تستحق للمدين مستقبلاً.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -331,8 +397,11 @@
     "sentence": "وتحدد اللائحة الأحكام المتعلقة بما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -343,8 +412,11 @@
     "sentence": "فيما عدا ما ورد في المادة (التاسعة والعشرين) من النظام وما تحدده اللائحة، تباع الأموال المحجوزة عن طريق المزاد العلني.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -355,8 +427,11 @@
     "sentence": "تحدد اللائحة الأحكام اللازمة لما ورد في الفقرات (1) و(2) و(3) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -367,8 +442,11 @@
     "sentence": "تفتح الوزارة حسابات مصرفية وصناديق للأمانات لغرض التنفيذ، ويكون إيداع حصيلة التنفيذ وصرفها وإدارة الحسابات المصرفية وصناديق الأمانات وفق الضوابط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -379,8 +457,11 @@
     "sentence": "تبين اللائحة -بالتنسيق مع البنك المركزي السعودي- الأحكام والإجراءات المتعلقة بمشاركة البنوك -وما في حكمها- في إجراءات التنفيذ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -391,8 +472,11 @@
     "sentence": "إذا كانت حصيلة التنفيذ كافية للوفاء بحقوق طالبي التنفيذ الحاجزين ومن يُعَدُّ طرفًا في إجراءات التنفيذ وفقًا لأحكام النظام، فتأمر المحكمة بتوزيع حصيلة التنفيذ بينهم وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -403,8 +487,11 @@
     "sentence": "تأمر المحكمة بتوزيع الحصيلة بينهم مع مراعاة تقديم الديون الممتازة المتعلقة بأي منهم على سائر الديون وفقًا للأحكام النظامية المنظمة لذلك والضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -415,8 +502,11 @@
     "sentence": "ب- تفرض المحكمة غرامة لا تزيد على (عشرة آلاف) ريال يوميًّا على المنفذ ضده عن كل يوم يمضي دون إتمام التنفيذ، على ألا تتجاوز حدًّا تحدد اللائحة مقداره.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -427,8 +517,11 @@
     "sentence": "وتحدد اللائحة الضوابط والإجراءات اللازمة لما ورد في هذه المادة، بما في ذلك ضوابط وإجراءات إخلاء العقار والتصرف بالمنقولات الموجودة فيه إذا لم يتسلمها مالكها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -439,8 +532,11 @@
     "sentence": "تبين اللائحة إجراءات التنفيذ في مسائل الأحوال الشخصية المتضمنة دفع أموال بشكل دوري.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -451,8 +547,11 @@
     "sentence": "تسري أحكام التنفيذ المباشر على الممتنع عن التنفيذ في مسائل الأحوال الشخصية وفق ضوابط تحددها اللائحة يراعى فيها طبيعة مسائل الأحوال الشخصية وظروف التنفيذ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -463,8 +562,11 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لإنفاذ ما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -475,8 +577,11 @@
     "sentence": "تسري أحكام التنفيذ المباشر -في التنفيذ على الشخصية الاعتبارية الخاصة- على المتسبب في إعاقة التنفيذ من منسوبي الشخصية الاعتبارية الخاصة وفق الضوابط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -487,8 +592,11 @@
     "sentence": "مع مراعاة ما ورد في الفقرة (1) من هذه المادة، تبين اللائحة الأحكام والإجراءات المتعلقة بالتنفيذ على الشخصية الاعتبارية الخاصة وفقًا لأحكام النظام والأنظمة ذات الصلة، وبما يتفق مع طبيعة التنفيذ على هذه الشخصية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -499,8 +607,11 @@
     "sentence": "على طالب التنفيذ إنهاء طلبه بعد استيفاء الحق محل السند التنفيذي، وذلك خلال المدة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -511,8 +622,11 @@
     "sentence": "تحدد اللائحة الضوابط والإجراءات اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -523,8 +637,11 @@
     "sentence": "تفصل المحكمة في منازعة التنفيذ وفقًا للأحكام المنظمة للدعاوى المستعجلة والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -547,8 +664,11 @@
     "sentence": "لكل ذي مصلحة أن يتظلم من الأوامر والقرارات المتعلقة بإجراءات التنفيذ -التي تحددها اللائحة- الصادرة من المحكمة أو الإدارة المختصة أو القطاع الخاص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -559,8 +679,11 @@
     "sentence": "يكون التظلم والفصل فيه لدى رئيس المحكمة أو من يحدده المجلس، خلال (عشرة) أيام عمل من اليوم التالي لتاريخ إتاحة الاطلاع على القرار أو الأمر وفق ما تحدده اللائحة.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -571,8 +694,11 @@
     "sentence": "يكون التظلم والفصل فيه لدى رئيس المحكمة أو من يحدده المجلس، خلال (عشرة) أيام عمل من اليوم التالي لتاريخ إتاحة الاطلاع على القرار أو الأمر وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -607,8 +733,11 @@
     "sentence": "وتبين اللائحة صلاحياتهم وكذلك الإجراءات والضوابط التي يتعين عليهم التقيد بها في أداء مهماتهم وممارسة صلاحياتهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -655,8 +784,11 @@
     "sentence": "يجوز -بقرار من الوزير- أن تسند إجراءات التنفيذ المنصوص عليها في النظام واللائحة إلى الإدارة المختصة، أو الجهة المختصة بعد الاتفاق معها، أو القطاع الخاص.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -679,8 +811,11 @@
     "sentence": "تحدد اللائحة الأحكام والإجراءات اللازمة لما ورد في الفقرة (1) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -691,8 +826,11 @@
     "sentence": "ويُعد من مقدمي خدمات التنفيذ: وكيل البيع القضائي، والحارس القضائي، ومقدم خدمة استرداد الأصول، ومقدم خدمة تتبع الأموال، ومقدم خدمات تنفيذ أحكام الزيارة في مسائل الأحوال الشخصية، وغيرهم ممن تبينهم اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -703,8 +841,11 @@
     "sentence": "يصدر الوزير لائحة تنظم أعمال مقدمي خدمات التنفيذ، بما في ذلك تحديد اختصاصاتهم، وأحكام الترخيص لهم، والضمان المالي المطلوب لذلك، وقواعد تأهيلهم، وواجباتهم، والقواعد والإجراءات المتعلقة بضبط مخالفاتهم، وسياسات تحديد الأجور التي يتقاضونها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -715,8 +856,11 @@
     "sentence": "تصدر الوزارة ما يلزم للعمل بأحكام النظام واللائحة من أدلة إجرائية وقرارات ونماذج.",
     "delegate": "ministry",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -727,8 +871,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (مائة وثمانين) يومًا من تاريخ صدور النظام، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "state-properties-general-authority-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "وتحدد مكافآتهم بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-properties-general-authority-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "وفق ضوابط يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-properties-general-authority-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة محافظ بالمرتبة الممتازة، ويُعد المسؤول التنفيذي عن إدارتها، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم واللوائح الصادرة بناءً عليه، وما يقرره المجلس وله على وجه الخصوص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "state-properties-general-authority-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة في الرقابة على حسابات الهيئة، يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويُزود الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

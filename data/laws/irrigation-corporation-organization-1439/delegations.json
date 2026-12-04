@@ -1,0 +1,74 @@
+[
+  {
+    "id": "irrigation-corporation-organization-1439/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "ويحدد رئيس المجلس",
+    "sentence": "ويحدد رئيس المجلس من ينوب عنه من الأعضاء ممثلي الأجهزة الحكومية لرئاسة المجلس، ويجب ألا تقل مرتبة ممثلي الأجهزة الحكومية عن المرتبة (الرابعة عشرة)، أو ما يعادلها، وتحدد مكافآت الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "irrigation-corporation-organization-1439/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويحدد رئيس المجلس من ينوب عنه من الأعضاء ممثلي الأجهزة الحكومية لرئاسة المجلس، ويجب ألا تقل مرتبة ممثلي الأجهزة الحكومية عن المرتبة (الرابعة عشرة)، أو ما يعادلها، وتحدد مكافآت الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "irrigation-corporation-organization-1439/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "ويصدر قرار من مجلس الوزراء",
+    "sentence": "ويصدر قرار من مجلس الوزراء بتعيين العضوين المشار إليهما في الفقرة (6) بناء على ترشيح من رئيس المجلس, وتكون عضويتهما لمدة (ثلاث) سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "irrigation-corporation-organization-1439/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمؤسسة رئيس يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه، ويكون المسؤول التنفيذي عن إدارة المؤسسة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "irrigation-corporation-organization-1439/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمؤسسة رئيس يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه، ويكون المسؤول التنفيذي عن إدارة المؤسسة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "irrigation-corporation-organization-1439/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "4- تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

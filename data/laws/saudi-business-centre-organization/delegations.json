@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saudi-business-centre-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يشكل برئاسة وزير",
+    "sentence": "يكون للمركز مجلس إدارة يشكل برئاسة وزير التجارة والاستثمار وعضوية كل من:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-business-centre-organization/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "11- ثلاثة من القطاع الخاص من المتخصصين وذوي الخبرة في مجال عمل المركز، يعينون بقرار من مجلس الوزراء بناءً على ترشيح من الرئيس لمدة (ثلاث) سنوات قابلة للتجديد لمرة واحدة (أعضاء).",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-business-centre-organization/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "وتحدد مكافآت حضور جلسات المجلس بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-business-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعين في منصبه ويعفى منه بقرار من المجلس, ويحدد القرار أجره ومزاياه المالية الأخرى.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-business-centre-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ويُعد المسؤول عن إدارة شؤون المركز, وتتركز مسؤولياته في حدود ما ينص عليه التنظيم, وما يقرره المجلس, ويتولى المهمات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-business-centre-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "6- متابعة تنفيذ لوائح المركز والقرارات التي يصدرها المجلس, وكذلك الإشراف على إعداد التقارير الدورية عن أعمال المركز وخططه وبرامجه ومنجزاته ونشاطاته، وعرضها على المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-business-centre-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاصات ديوان المراقبة العامة في الرقابة على حسابات المركز، يعيّن المجلس مراجع حسابات خارجيًّا (أو أكثر) من الأشخاص ذوي الصفة الطبيعية أو الاعتبارية المرخص لهم بالعمل في المملكة، لتدقيق حسابات المركز ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي, ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

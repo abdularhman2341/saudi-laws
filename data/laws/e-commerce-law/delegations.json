@@ -7,8 +7,11 @@
     "sentence": "إذا لم يكن للممارس ذي الشخصية الطبيعية مقر عمل، يكون المقر المعتد به محل إقامته النظامي، وتحدد اللائحة المعايير والشروط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "إذا حدث خطأ من المستهلك في خطاب إلكتروني ولم تتح له تقنية الاتصال تداركه، فله أن يبلغ موفر الخدمة بموضع الخطأ فور علمه به خلال المهلة التي تحددها اللائحة، ويعد هذا الإبلاغ تداركاً للخطأ إن لم يكن قد استفاد من منتج موفر الخدمة أو خدمته أو حصل على منفعة من أي منهما.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +37,11 @@
     "sentence": "وتحدد اللائحة البيانات الشخصية التي يجب المحافظة على خصوصيتها وفقاً لأهميتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +52,11 @@
     "sentence": "د- البيانات الأخرى التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +67,11 @@
     "sentence": "ز- البيانات الأخرى التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +82,11 @@
     "sentence": "وتحدد اللائحة الضوابط اللازمة للبيانات التي يلتزم موفر الخدمة بتقديمها وفقاً لطبيعة كل عملية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -79,8 +97,11 @@
     "sentence": "على موفر الخدمة تقديم فاتورة إلى المستهلك بعد إبرام العقد مبين فيها تكاليف شراء كل منتج أو تقديم خدمة، وإجمالي السعر شاملاً جميع الرسوم أو الضرائب أو المبالغ الإضافية المتعلقة بالتسليم إن وجدت، وتاريخ التسليم ومكانه، وذلك وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +112,11 @@
     "sentence": "ج- البيانات الأخرى التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +127,11 @@
     "sentence": "د- البيانات الأخرى التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -115,8 +142,11 @@
     "sentence": "ز- الحالات الأخرى التي تحددها اللائحة وفق ما تستدعيه طبيعة المنتجات أو الخدمات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +157,11 @@
     "sentence": "على التاجر أن يُقيِّد محله الإلكتروني في السجل التجاري وفقاً لنظام السجل التجاري، وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +172,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة (أو أكثر) تتولى النظر في مخالفات أحكام النظام أو اللائحة وتوقيع العقوبات المنصوص عليها في المادة (الثامنة عشرة) من النظام، على ألاّ يقل عدد أعضائها عن (ثلاثة) ويكون من بينهم مستشار نظامي على الأقل، وتصدر قرارات اللجنة بالأغلبية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +199,11 @@
     "sentence": "يتولى موظفون -يصدر بتعيينهم قرار من الوزير- أعمال الرقابة والتفتيش على تعاملات التجارة الإلكترونية وضبط مخالفات أحكام النظام واللائحة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +214,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية, ويعمل بها من تاريخ العمل به.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "e-commerce-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

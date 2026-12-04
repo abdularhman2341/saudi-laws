@@ -1,0 +1,50 @@
+[
+  {
+    "id": "national-centre-for-government-resource-systems-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين، وفي حال تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-government-resource-systems-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعين ويعفى من منصبه بقرار من المجلس يحدد فيه أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة المركز وأعماله اليومية، وله على وجه الخصوص ممارسة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-government-resource-systems-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات المركز ومعاملاته وبياناته وميزانيته السنوية، وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-centre-for-government-resource-systems-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل الترتيبات التنظيمية للمركز الوطني لنظم الموارد الحكومية، الصادرة بقرار مجلس الوزراء رقم (682) وتاريخ 19 / 11 / 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

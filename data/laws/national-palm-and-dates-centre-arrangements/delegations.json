@@ -1,0 +1,38 @@
+[
+  {
+    "id": "national-palm-and-dates-centre-arrangements/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتصدر قرارات المجلس",
+    "sentence": "لا تكون اجتماعات المجلس صحيحة إلا بحضور أغلبية الأعضاء على الأقل، على أن يكون من بينهم الرئيس أو نائبه، وتصدر قرارات المجلس بأغلبية أصوات الحاضرين على الأقل، فإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع، ولا يجوز لعضو المجلس الامتناع عن التصويت، ولا تفويض عضو آخر بالتصويت نيابةً عنه عند غيابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-palm-and-dates-centre-arrangements/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعين ويعفى بقرار من المجلس يحدد فيه أجره ومزاياه المالية الأخرى، ويتولى إدارة شؤون المركز، وله على وجه الخصوص ما يلي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-palm-and-dates-centre-arrangements/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "الصرف من الميزانية المعتمدة، واتخاذ الإجراءات المالية، وفقاً للأنظمة ولما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "consumer-protection-association-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "2 - فيما عدا الحالتين (أ) و (ب) يصدر بفقدان العضوية قرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/13/1",
+    "num": "13",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل صدر الفقرة (2) من هذه المادة بموجب قرار مجلس الوزراء رقم (226) وتاريخ 18/ 4/ 1438هـ ، لتكون بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/14/1",
+    "num": "14",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (226) وتاريخ 18/ 4/ 1438هـ ، وذلك :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "تكون للجمعية أمانة عامة تتولى أعمال سكرتارية الجمعية وأجهزتها، يرأسها أمين عام يعينه المجلس، ويكون هو المسؤول التنفيذي عن إدارة الجمعية وفقًا لهذا التنظيم وما يقرره المجلس، وعليه بوجه خاص القيام بما يأتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "يشكل المجلس اللجان الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "2 - تودع الجمعية أموالها النقدية باسمها لدى أحد البنوك في المملكة، ولا يسحب من هذه الأموال إلا بتوقيع اثنين من المسؤولين في الجمعية، وتحدد اللوائح الداخلية هذين المسؤولين.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/21/1",
+    "num": "21",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (226) وتاريخ 18/ 4/ 1438هـ ، وذلك :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "consumer-protection-association-organization/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل هذا التنظيم محل تنظيم جمعية حماية المستهلك، الصادر بقرار مجلس الوزراء رقم (3) وتاريخ 12/ 1 /1429هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

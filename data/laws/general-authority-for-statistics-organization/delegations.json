@@ -1,0 +1,110 @@
+[
+  {
+    "id": "general-authority-for-statistics-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "1- يشكل المجلس على النحو التالي:أ - وزير الاقتصاد والتخطيط.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يعينان بقرار من مجلس الوزراء بناء على ترشيح من رئيس مجلس الإدارة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/7/3",
+    "num": "7",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت هذه المادة من التنظيم بموجب قرار مجلس الوزراء رقم (212) وتاريخ 15 / 3 / 1441هـ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/7/4",
+    "num": "7",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (745) وتاريخ 23 / 11 / 1441هـ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/8/1",
+    "num": "8",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- إضافة فقرة تحمل الرقم (12) إلى هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (198) وتاريخ 1442/3/24هـ، وتكون بالنص الآتي: \"إقرار اللوائح الإدارية واللوائح المالية التي تسير عليها الهيئة، على أن يكون إقرار اللوائح المالية والأحكام ذات الأثر المالي في اللوائح الإدارية بالاتفاق مع وزارة المالية ووزارة الموارد البشرية والتنمية الاجتماعية\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "1 - الإشراف على منسوبي الهيئة طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر من المجلس",
+    "sentence": "9 - متابعة تنفيذ القرارات التي تصدر من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/10/3",
+    "num": "10",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من المجلس",
+    "sentence": "- عُدل صدر هذه المادة، وذلك بإحلال عبارة \"يكون للهيئة رئيس يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى\" محل عبارة \"يكون للهيئة رئيس بالمرتبة الممتازة\".",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-for-statistics-organization/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (198) وتاريخ 1442/3/24هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

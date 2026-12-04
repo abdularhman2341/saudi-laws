@@ -7,8 +7,11 @@
     "sentence": "وتحدد اللائحة الأحكام المتعلقة بهذه المادة، مع مراعاة الحالات التي يكون فيها منح الأدوات أو حيازتها قد تم بحسن نية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +58,11 @@
     "sentence": "تحدد اللائحة معايير اختيار الموظفين الذين لهم صفة الضبط الجنائي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +73,11 @@
     "sentence": "تحدد اللائحة الضوابط والإجراءات التي يتعين على من لهم صفة الضبط الجنائي التقيد بها في أداء مهماتهم وممارسة الصلاحيات المنصوص عليها في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +100,11 @@
     "sentence": "للوزارة أن تطلب من النيابة العامة منع سفر من يشتبه في ارتكابه أيًّا من الجرائم المنصوص عليها في النظام، وتحدد اللائحة ضوابط وحالات ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +115,11 @@
     "sentence": "يترتب على الحكم بإدانة غير السعودي بارتكاب أيّ من الجرائم -المنصوص عليها في المادة (الثالثة) من النظام- إبعاده عن المملكة ومنعه من دخولها وفقًا للأنظمة والقواعد ذات العلاقة وما تحدده اللائحة، وذلك بعد تنفيذ الحكم القضائي في حقه وأداء ما عليه من رسوم وضرائب والتزامات أخرى وفقًا لما تقرره المحكمة الجزائية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -127,8 +142,11 @@
     "sentence": "يحق لمن صدر في حقه قرار بالعقوبة التظلم منه أمام المحكمة الإدارية خلال (ستين) يومًا من تاريخ إبلاغه بالقرار وفقًا لوسائل الإبلاغ التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +169,11 @@
     "sentence": "وتحدد اللائحة الإجراءات الواجب اتباعها للإبلاغ عن الجرائم والمخالفات المنصوص عليها في النظام، وضوابط صرف المكافآت، وآلية قسمتها إذا تعدد المبلّغون.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -163,8 +184,11 @@
     "sentence": "يصدر الوزير -بالاتفاق مع وزير الداخلية- اللائحة خلال (مائة وثمانين) يومًا من تاريخ نشر النظام، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

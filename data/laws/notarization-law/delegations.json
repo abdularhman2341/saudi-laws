@@ -31,8 +31,11 @@
     "sentence": "وتحدد اللائحة نوع الخبرة الواردة في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -55,8 +58,11 @@
     "sentence": "أن يجتاز دورة تدريبية متخصصة في مجال التوثيق وفق ضوابط تحددها اللائحة، ما لم يكن قد عمل -مدة لا تقل عن سنة- قاضياً أو كاتب عدل أو محامياً أو مستشاراً شرعيًا أو نظاميًا أو درّس الفقه أو أصوله أو الأنظمة في إحدى كليات المملكة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +73,11 @@
     "sentence": "إفراغ صكوك الملكية العقارية، وفقاً لما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -91,8 +100,11 @@
     "sentence": "يجب على كل موثق أن يتخذ مكتباً لمزاولة مهنته وفقًا لما تحدده اللائحة، ويجوز تكوين شركة مهنية للتوثيق وفقاً لما يقضي به نظام الشركات المهنية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -103,8 +115,11 @@
     "sentence": "يُعهد إلى المأذون بتوثيق عقود النكاح إذا كان كلا طرفيه سعوديين، أو غير سعوديين، وذلك وفقاً لما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -139,8 +154,11 @@
     "sentence": "تكون مدة الرخصة خمس سنوات قابلة للتجديد، وتحدد اللائحة الإجراءات والضوابط الواجب اتخاذها عند إصدار الرخصة، أو تجديدها، أو إعادة إصدارها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -151,8 +169,11 @@
     "sentence": "تقيد الرخص في الجدول لدى الإدارة المختصة، وتبين اللائحة كيفية القيد، وما يدرج فيه من بيانات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -175,8 +196,11 @@
     "sentence": "على كاتب العدل والمرخص له كتابة إقرارات ذوي الشأن بعد التحقق من أهليتهم وصفاتهم وهوياتهم، والتثبت من المستندات المقدمة منهم، وأنها صالحة للاعتماد عليها، وتبين اللائحة الإجراءات والمستندات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -187,8 +211,11 @@
     "sentence": "تبين اللائحة إجراءات التوثيق لدى كتابة العدل، ولدى المرخص له.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -199,8 +226,11 @@
     "sentence": "تُحفظ أوعية التوثيق في كتابة العدل ولدى المرخص لهم، وتحدد اللائحة ضوابط ذلك، وإجراءات تسليم أوعية التوثيق، ونسخ العقود الموثقة، والإدارات المختصة بتسلمها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -211,8 +241,11 @@
     "sentence": "تتولى الإدارة المختصة التفتيش والرقابة على كاتب العدل والتحقيق معه في الأعمال ذات العلاقة بالتوثيق، وذلك وفقًا للإجراءات المنظمة لذلك التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -223,8 +256,11 @@
     "sentence": "تتولى الإدارة المختصة التفتيش والرقابة على المرخص له والتحقيق معه، وذلك وفقاً للإجراءات المنظمة لذلك التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -259,8 +295,11 @@
     "sentence": "يؤشر في الجدول بالقرار النهائي الصادر بالعقوبة، ولمن ألغيت رخصته بعد مضي خمس سنوات من تاريخ صدور القرار طلب إعادة قيد اسمه في الجدول، والترخيص له، وتحدد اللائحة الإجراءات الواجب اتخاذها لإعادة القيد.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -295,8 +334,11 @@
     "sentence": "تحدد اللائحة مقابلاً مالياً لا يقل عن مائة ريال ولا يزيد على خمسة آلاف ريال عن أي من أعمال التوثيق التي يقوم بها المرخص له.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +349,11 @@
     "sentence": "يصدر الوزير -بعد التنسيق مع المجلس الأعلى للقضاء- اللائحة خلال مائة وثمانين يومًا من تاريخ صدور النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "notarization-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

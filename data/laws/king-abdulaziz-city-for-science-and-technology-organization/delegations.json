@@ -1,0 +1,38 @@
+[
+  {
+    "id": "king-abdulaziz-city-for-science-and-technology-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمدينة رئيس تنفيذي، يُعيّن ويُعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون هو المسؤول عن إدارة المدينة، وتتركز مسؤولياته وصلاحياته في حدود ما ينص عليه التنظيم وما يقرره أو يفوضه به المجلس، وله -على وجه الخصوص- ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-city-for-science-and-technology-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "الإشراف على الكيانات التابعة للمدينة وفقاً للوائح التي يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-abdulaziz-city-for-science-and-technology-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويُحدِّد المجلس",
+    "sentence": "لتدقيق حسابات المدينة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويُحدِّد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزوَّد الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

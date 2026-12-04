@@ -19,8 +19,11 @@
     "sentence": "وتحدد اللائحة الأحكام المتعلقة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-before-grievances-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +34,11 @@
     "sentence": "يرفع طلب التنفيذ بصحيفة يودعها طالب التنفيذ لدى المحكمة المختصة، على أن تتضمن الصحيفة: بيانات رافع الطلب أو من يمثله، وبيانات السند، وأية بيانات أو مرفقات أخرى تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-before-grievances-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   },
   {
@@ -67,8 +73,11 @@
     "sentence": "يصدر المجلس اللائحة خلال (ثلاثين) يومًا من تاريخ العمل بالنظام، على أن تنشر في الجريدة الرسمية، ويعمل بها بعد نشرها.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "enforcement-before-grievances-law-implementing-regulations",
+      "article": null
+    },
     "note": null
   }
 ]

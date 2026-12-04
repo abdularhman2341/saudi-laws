@@ -1,0 +1,26 @@
+[
+  {
+    "id": "petroleum-studies-and-research-centre-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجوز بقرار من مجلس الوزراء نقل مقره إلى مكان آخر في المملكة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "petroleum-studies-and-research-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "4 - الإشراف على العاملين في المركز طبقًا للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

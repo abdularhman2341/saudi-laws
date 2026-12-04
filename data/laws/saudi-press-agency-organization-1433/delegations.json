@@ -1,0 +1,50 @@
+[
+  {
+    "id": "saudi-press-agency-organization-1433/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "و - عضوان من أصحاب الرأي والخبرة ، يعينان بقرار من مجلس الوزراء بناءً على اقتراح من الوزير، وتكون عضويتهما لمدة ثلاث سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-press-agency-organization-1433/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد مكافآت أعضاء المجلس",
+    "sentence": "2 - تحدد مكافآت أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-press-agency-organization-1433/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "2 - تحدد مكافآت أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-press-agency-organization-1433/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة بالرقابة على حسابات وعمليات الوكالة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم رسميًّا بالعمل في المملكة، لتدقيق حسابات ومعاملات الوكالة وبياناتها وميزانيتها السنوية وحسابها الختامي ويحدد المجلس مكافآته، وعند تعدد مراجعي الحسابات، فإنهم يكونون مسؤولين بالتضامن عن أعمالهم أمام الوكالة، ويرفع تقرير مراجع الحسابات للمجلس، ويزود ديوان المراقبة العامة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

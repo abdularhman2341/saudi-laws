@@ -1,0 +1,86 @@
+[
+  {
+    "id": "general-authority-of-civil-aviation-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "البتّ في طلبات ممارسة أعمال الوساطة ذات العلاقة بقطاع الطيران المدني، وفقًا للإجراءات التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-civil-aviation-organization/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "إصدار تصاريح الرحلات الجوية المجدولة والعارضة والخاصة بما في ذلك الرحلات العسكرية والدبلوماسية، وفقًا للضوابط والإجراءات التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-civil-aviation-organization/4/3",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "البتّ في طلبات تقديم الخدمات الاستشارية ذات العلاقة بقطاع الطيران المدني وفقًا للإجراءات التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-civil-aviation-organization/4/4",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "الإشراف على إدارة استخدام ترددات الاتصال الجوي المرخصة للاستخدام في مجال الطيران المدني، وفقًا للضوابط التي تضعها الهيئة، والتنسيق في ذلك مع الجهات ذات العلاقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-civil-aviation-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس يعين ويعفى من منصبه بقرار من المجلس، ويحدد فيه أجره ومزاياه المالية الأخرى، ويعدّ المسؤول الأول عن إدارة شؤون الهيئة، وتتركز مسؤولياته وصلاحياته في حدود ما ينصُّ عليه التنظيم وما يقرره أو يفوضه به المجلس، وله -على وجه الخصوص- ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-civil-aviation-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "التعاقد مع الخبراء والمستشارين وبيوت الخبرة في حدود أهداف الهيئة، ووفقًا لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-authority-of-civil-aviation-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدّد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة وتعاملاتها المالية وميزانيتها السنوية وحسابها الختامي، ويحدّد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

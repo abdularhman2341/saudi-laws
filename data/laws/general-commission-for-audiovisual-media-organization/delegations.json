@@ -1,0 +1,98 @@
+[
+  {
+    "id": "general-commission-for-audiovisual-media-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ح- اثنان من ذوي الخبرة في شؤون الإعلام يعينان بقرار من مجلس الوزراء بناء على اقتراح من الوزير، وتكون مدة عضويتهما ثلاث سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدد مكافآت أعضاء المجلس",
+    "sentence": "3- تحدد مكافآت أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/6/3",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "3- تحدد مكافآت أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/6/4",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تم تعديل الفقرتين (ج/1) ، و(2) من هذه المادة بموجب قرار مجلس الوزراء رقم (129) وتاريخ 3 / 4 /1435هـ ، لتكونا بالصيغتين الآتيتين:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/6/5",
+    "num": "6",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تعديل الفقرة (1) من المادة السادسة عدلت هذه الفقرة بموجب قرار مجلس الوزراء رقم 265 وتاريخ 1439/5/27 هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/6/6",
+    "num": "6",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تعديل الفقرة (2) من المادة السادسة عدلت هذه الفقرة بموجب قرار مجلس الوزراء رقم 265 وتاريخ 1439/5/27 هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/10/1",
+    "num": "10",
+    "found_in": "amendment:0",
+    "phrase": "بقرار من المجلس",
+    "sentence": "\"يكون للهيئة رئيس تنفيذي يُعين ويُعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية\".",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "general-commission-for-audiovisual-media-organization/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة بالرقابة على حسابات وعمليات الهيئة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم رسميًّا بالعمل في المملكة، لتدقيق حسابات ومعاملات الهيئة وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس مكافآته، وعند تعدد مراجعي الحسابات فإنهم يكونون مسؤولين بالتضامن عن أعمالهم أمام الهيئة، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود ديوان المراقبة العامة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

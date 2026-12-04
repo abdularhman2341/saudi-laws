@@ -1,0 +1,74 @@
+[
+  {
+    "id": "expenditure-efficiency-and-government-projects-authority-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس بموافقة أغلبية أعضائه على الأقل، وعند تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expenditure-efficiency-and-government-projects-authority-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس بناء على ترشيح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expenditure-efficiency-and-government-projects-authority-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس بناء على ترشيح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويكون المسؤول عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expenditure-efficiency-and-government-projects-authority-organization/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "تعيين العاملين في الهيئة والإشراف عليهم، وفقاً لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expenditure-efficiency-and-government-projects-authority-organization/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "التعاقد مع الخبراء والمستشارين وبيوت الخبرة ذات الكفاءات المتميزة في حدود أهداف الهيئة، ووفقاً لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "expenditure-efficiency-and-government-projects-authority-organization/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

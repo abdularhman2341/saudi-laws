@@ -1,0 +1,62 @@
+[
+  {
+    "id": "higher-authority-for-equestrian-clubs-establishment/4/1",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدلت هذه المادة الخاصة بتكشيل مجلس إدارة الهيئة، وذلك بموجب قرار مجلس الوزراء رقم (135) وتاريخ 1442/2/26هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-authority-for-equestrian-clubs-establishment/5/1",
+    "num": "5",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدل عجز هذه المادة، وذلك بإضافة عبارة (أو نائبه) بعد عبارة (وللمجلس تفويض رئيسه)، وذلك بموجب قرار مجلس الوزراء رقم (135) وتاريخ 1442/2/26هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-authority-for-equestrian-clubs-establishment/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من الهيئة",
+    "sentence": "ويتم تحديدها بقرار من الهيئة العليا.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-authority-for-equestrian-clubs-establishment/6/2",
+    "num": "6",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُّدلت الفقرة (1) من هذه المادة وذلك بإحلال عبارة (أو نائبه) محل عبارة (أو من ينيبه)، وذلك بموجب قرار مجلس الوزراء رقم (135) وتاريخ 1442/2/26هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "higher-authority-for-equestrian-clubs-establishment/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يكون لكل ناد للفروسية مدير عام، يعين بقرار من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "saudi-organic-farming-association-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "ب - يحدد وزير الزراعة الجهة ذات الاختصاص والإجراءات اللازمة لتنفيذ ما ورد في بنود الفقرة السابقة من هذه المادة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-organic-farming-association-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وتعقد الجمعية العمومية اجتماعاتها العادية مرة كل سنة، وتعقد اجتماعاتها الاستثنائية وفق ما تحدده اللائحة الداخلية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-organic-farming-association-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "1 - يتكون مجلس إدارة الجمعية من عشرة من الأعضاء الأساسيين، تنتخبهم الجمعية العمومية، وتحدد اللائحة الداخلية الإجراءات اللازمة لذلك وما يشترط في المرشحين، ويتولى مجلس الإدارة المنتخب اختيار رئيس المجلس ونائبه من بين أعضائه بالاقتراع السري.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-organic-farming-association-organization/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "5 - تصدر قرارات المجلس بأغلبية أصوات الحاضرين، فإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الجلسة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

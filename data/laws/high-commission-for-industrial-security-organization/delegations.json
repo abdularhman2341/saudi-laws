@@ -1,0 +1,86 @@
+[
+  {
+    "id": "high-commission-for-industrial-security-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "العمل مع الجهات ذات العلاقة لمواءمة معايير الهيئة مع ضوابط الفسح والترخيص والاستيراد والبيع والاستثمارات في مجالات الأمن الصناعي التي تحددها الهيئة، ومتابعة الالتزام بها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "high-commission-for-industrial-security-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته وآليات إصدار قراراته، بما في ذلك قواعد الاجتماعات عن بُعد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "high-commission-for-industrial-security-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة محافظ بمرتبة وزير، يعيّن بناءً على ترشيح الرئيس، ويكون المسؤول التنفيذي عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويمارس المحافظ بوجه خاص الصلاحيات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "high-commission-for-industrial-security-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "الإشراف على منسوبي الهيئة وفقاً للصلاحيات المخولة له وما تحدده اللوائح المنظمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "high-commission-for-industrial-security-organization/7/3",
+    "num": "7",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- تعديل صدر المادة وذلك بموجب قرار مجلس الوزراء رقم (659) وتاريخ 1444/9/20هـ، وذلك بإحلال عبارة \"يكون للهيئة محافظ بالمرتبة الممتازة\" محل عبارة \"يكون للهيئة محافظ بمرتبة وزير\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "high-commission-for-industrial-security-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يحدده المجلس",
+    "sentence": "تسري على منسوبي الهيئة العسكريين أنظمة الخدمة العسكرية ولوائحها، ونظام التقاعد العسكري، ويتمتعون بكل مزايا منسوبي الهيئة وفقاً لما يحدده المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "high-commission-for-industrial-security-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة في الرقابة على حسابات الهيئة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

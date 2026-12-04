@@ -1,0 +1,62 @@
+[
+  {
+    "id": "public-health-authority-arrangements/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "تحديد أولويات نقل التقنية الخاصة بصناعة الأدوية واللقاحات والأمصال وتطويرها، وبخاصة المضادة للفيروسات، وذلك بحسب الأولويات الصحية التي تحددها الهيئة، بالتنسيق مع الجهات ذات العلاقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-arrangements/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ل- (ثلاثة) من المتخصصين وذوي الخبرة في مجال عمل الهيئة، يعينون بقرار من مجلس الوزراء بناء على ترشيح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-arrangements/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى بقرار من المجلس، ويحدد فيه أجره ومزاياه المالية الأخرى، يتولى إدارة شؤون الهيئة، وله على وجه خاص ما يلي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-arrangements/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "الصرف من الميزانية المعتمدة، واتخاذ الإجراءات المالية وفقاً للأنظمة ولما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "public-health-authority-arrangements/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "وللرئيس التنفيذي تفويض بعض اختصاصاته وصلاحياته إلى من يراه من منسوبي الهيئة، وفق ما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

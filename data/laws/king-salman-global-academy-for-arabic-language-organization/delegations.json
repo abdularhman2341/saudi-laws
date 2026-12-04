@@ -1,0 +1,38 @@
+[
+  {
+    "id": "king-salman-global-academy-for-arabic-language-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون مقر المجمع الرئيس في مدينة الرياض، وله -بقرار من المجلس- إنشاء فروع أو مكاتب تابعة له بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-salman-global-academy-for-arabic-language-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمجمع أمين عام من المختصين في اللغة العربية وعلومها يُعين بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-salman-global-academy-for-arabic-language-organization/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يُقرره المجلس",
+    "sentence": "ويتولى إدارة المجمع في حدود ما يقضي به التنظيم، وما يُقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

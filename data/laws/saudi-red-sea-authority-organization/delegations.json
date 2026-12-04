@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saudi-red-sea-authority-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "إصدار التراخيص والتصاريح اللازمة لتنظيم الأنشطة الملاحية والأنشطة البحرية والأعمال المتعلقة بهما في النطاق الجغرافي، وفق متطلبات واشتراطات يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-red-sea-authority-organization/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "إسناد بعض مهماتها إلى جهات حكومية، وذلك بالاتفاق مع الجهة المسند إليها، أو إلى القطاع الخاص أو إلى القطاع غير الربحي وفق ضوابط يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-red-sea-authority-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "اعتماد المتطلبات والاشتراطات المتعلقة بالتراخيص والتصاريح التي تصدرها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-red-sea-authority-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين، وفي حال تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-red-sea-authority-organization/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمجلس أمين من منسوبي الهيئة يعين بقرار من المجلس بناءً على ترشيح الرئيس التنفيذي للهيئة، يتولى الإعداد لاجتماعات المجلس وإبلاغ أعضائه بمواعيدها وإعداد محاضره ومشاريع قراراته، وما يكلفه به المجلس أو الرئيس من مهمات.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-red-sea-authority-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي -يرشحه الرئيس- يُعيَّن ويعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-red-sea-authority-organization/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

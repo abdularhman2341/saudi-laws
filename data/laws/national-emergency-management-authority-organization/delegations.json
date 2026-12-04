@@ -1,0 +1,98 @@
+[
+  {
+    "id": "national-emergency-management-authority-organization/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "ولها أن تنشئ فروعاً ومكاتب داخل المملكة أو خارجها بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "ما لم يقرر المجلس غير ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة محافظ بمرتبة وزير، ونائب بالمرتبة الممتازة، ويعين المحافظ ونائبه بناء على اقتراح من رئيس المجلس ويعد المحافظ المسؤول عن إدارة الهيئة وتسيير أعمالها، والإشراف على سير عمل المراكز، وتتركز مسؤولياته وصلاحياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله على وجه الخصوص ممارسة الصلاحيات التالية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يقررها المجلس",
+    "sentence": "إصدار القرارات اللازمة لتفعيل خطط الطوارئ الوطنية وفقاً للقواعد والسياسات التي يقررها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس للمركز الاختصاصات اللازمة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس للمركز الاختصاصات اللازمة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "national-emergency-management-authority-organization/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

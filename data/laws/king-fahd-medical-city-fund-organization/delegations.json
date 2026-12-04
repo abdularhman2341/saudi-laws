@@ -1,0 +1,74 @@
+[
+  {
+    "id": "king-fahd-medical-city-fund-organization/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "يشكل المجلس على النحو التالي :",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-fahd-medical-city-fund-organization/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يحدده وزير",
+    "sentence": "5 ـ مندوب من وزارة الصحة يحدده وزير الصحة عضواً",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-fahd-medical-city-fund-organization/3/3",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يحدده وزير",
+    "sentence": "6 ـ مندوب من وزارة المالية يحدده وزير المالية عضواً",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-fahd-medical-city-fund-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين في الاجتماع، وعند تساوي الأصوات يرجح الجانب الذي صوّت معه الرئيس .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-fahd-medical-city-fund-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس أميناً عاماً له ومحاسباً للصندوق، ويحدد المجلس اختصاصاتهما وحقوقهما.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "king-fahd-medical-city-fund-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يحدده المجلس",
+    "sentence": "يفتح للصندوق حساب في أحد البنوك المحلية وتودع فيه الإيرادات ويصرف منه وفقاً لما يحدده المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

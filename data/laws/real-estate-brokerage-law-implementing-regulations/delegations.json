@@ -1,0 +1,110 @@
+[
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تضع الهيئة",
+    "sentence": "1- تضع الهيئة دليلًا لتصنيف التراخيص التي تصدرها، وفقًا لمعايير محددة يصدرها المجلس.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "1- تضع الهيئة دليلًا لتصنيف التراخيص التي تصدرها، وفقًا لمعايير محددة يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "3- أن يكون المدير المسؤول مؤهلًا لممارسة النشاط وفق ما تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "4- تصدر الهيئة الترخيص لطالبه، أو ترفض الترخيص مع ذكر مسببات الرفض وإفادة مقدم الطلب بذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتصدر الهيئة",
+    "sentence": "استيفاء المقابل المالي لذلك، وتصدر الهيئة الترخيص بعد اكتمال الطلب.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "2- تكون بيانات السجل متاحة للاستعلام، وفق ما تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر عن الهيئة",
+    "sentence": "9- الالتزام بما يصدر عن الهيئة من ضوابط ومعايير وأدلة متعلقة بتنظيم الأنشطة العقارية ذات العلاقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "تضع الهيئة",
+    "sentence": "4- تضع الهيئة القواعد المُنظمَة لتخويل استلام الضمان المالي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-brokerage-law-implementing-regulations/20/2",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "تحددهم الهيئة",
+    "sentence": "6- يكون الخبير المتخصص وفق أحكام النظام، من المقيمين المعتمدين الذين تحددهم الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

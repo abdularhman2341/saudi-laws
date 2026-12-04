@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ministry-of-sport-organization/2/1",
+    "num": "2",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وحذف الفقرة (9) من هذا التنظيم وذلك بموجب قرار مجلس الوزراء رقم (313) وتاريخ 1443/6/8هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ministry-of-sport-organization/3/1",
+    "num": "3",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- تعديل الفقرة (3) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (313) وتاريخ 1443/6/8هـ، لتكون بالنص الآتي: \"إقرار اللوائح المنظمة لإقامة منشآت ومرافق ممارسة الأنشطة الرياضية، وإقامة الفعاليات الرياضية ومراكز ومعاهد التدريب الرياضي\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ministry-of-sport-organization/3/2",
+    "num": "3",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- تعديل الفقرة (2) وذلك بموجب قرار مجلس الوزراء رقم (255) وتاريخ 1446/3/21هـ، لتصبح بالنص الآتي: \"إقرار اللوائح المالية والإدارية، وغيرها من اللوائح الداخلية اللازمة لتسيير العمل في الوزارة، على أن يكون إقرار اللوائح الإدارية بالاتفاق مع وزارة الموارد البشرية والتنمية الاجتماعية، ويكون إقرار اللوائح المالية والأحكام ذات الأثر المالي في اللوائح الأخرى بالاتفاق مع وزارة المالية، وبما لا يتعارض مع القواعد والأحكام المنظمة لذلك\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "ministry-of-sport-organization/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل تنظيم الهيئة العامة للرياضة، الصادر بقرار مجلس الوزراء رقم (211) وتاريخ 15 / 3 / 1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "invest-saudi-marketing-authority-arrangements/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تتمتع الهيئة بالشخصية الاعتبارية وبالاستقلال المالي والإداري، وترتبط تنظيميًّا بالوزير، ويكون مقرها الرئيس في مدينة الرياض، ولها بقرار من المجلس إنشاء فروع أو مكاتب داخل المملكة وخارجها بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "invest-saudi-marketing-authority-arrangements/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تضعه الوزارة",
+    "sentence": "تهدف الهيئة إلى تحقيق التكامل والتعاون بين الجهات والارتقاء بجميع الأعمال والخدمات ذات الصلة بتسويق الاستثمار، وتسويق المملكة لتكون وجهة استثمارية، وإبراز الفرص الاستثمارية في كافة القطاعات، وتعزيز وتوحيد جهود القطاعين العام والخاص في هذا الشأن، وضمان وجود الركائز والدعائم اللازمة من برامج ومشروعات وحوافز لتشجيع وتسهيل الاستثمار بما يعود بالنفع على الاقتصاد الوطني، وذلك في ضوء ما تضعه الوزارة وفقاً لاختصاصاتها من سياسات عامة وخطط وبرامج تطويرية للاستثمار.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "invest-saudi-marketing-authority-arrangements/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "يضع المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته عن بعد، بما في ذلك تحديد إجراءات الدعوة للاجتماعات وكيفية انعقادها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "invest-saudi-marketing-authority-arrangements/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يُعيَّن ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "invest-saudi-marketing-authority-arrangements/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يُعيَّن ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "invest-saudi-marketing-authority-arrangements/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

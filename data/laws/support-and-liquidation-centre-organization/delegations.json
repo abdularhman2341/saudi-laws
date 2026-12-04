@@ -1,0 +1,74 @@
+[
+  {
+    "id": "support-and-liquidation-centre-organization/4/1",
+    "num": "4",
+    "found_in": "amendment:0",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (685) وتاريخ 1443/11/29هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب ( هـ ) بالنص الآتي: \"هـ- ممثل لديوان المظالم\" ، وإعادة ترتيب الفقرات الفرعية للفقرة (1) تبعاً لذلك.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "support-and-liquidation-centre-organization/4/2",
+    "num": "4",
+    "found_in": "amendment:1",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "- تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (364) وتاريخ 1447/5/20هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب (و) بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "support-and-liquidation-centre-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتصدر قرارات المجلس",
+    "sentence": "وتصدر قرارات المجلس بأغلبية أصوات الحاضرين، وفي حالة تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "support-and-liquidation-centre-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود هذا التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "support-and-liquidation-centre-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود هذا التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "support-and-liquidation-centre-organization/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "نسبة لا تتجاوز (5%) من إجمالي حصيلة التصفية أو البيع مما يسند إليه من الجهات القضائية والحكومية شاملة جميع الأتعاب اللازمة لعملية التصفية أو البيع, وتحدد النسبة لكل مهمة بقرار من المجلس، وذلك ما لم تحدد الجهة القضائية المختصة مقابلاً عن ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "saudi-space-agency-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للوكالة رئيس تنفيذي يعين بقرار من المجلس، ويحدد قرار التعيين أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الوكالة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-space-agency-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للوكالة رئيس تنفيذي يعين بقرار من المجلس، ويحدد قرار التعيين أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الوكالة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-space-agency-organization/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "د- تعيين العاملين في الوكالة والإشراف عليهم وإنهاء خدماتهم، وفقًا لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-space-agency-organization/7/4",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "هـ- إصدار الأوامر بمصروفات الوكالة وفقًا للميزانية السنوية المعتمدة ولوائح الوكالة، والتوقيع على العقود ومذكرات التفاهم وغيرها وفقًا لما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-space-agency-organization/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة في الرقابة على حسابات الوكالة وعملياتها، يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حساباتها ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه بعد اعتماده من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-space-agency-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل الترتيبات التنظيمية للهيئة السعودية للفضاء، الصادرة بقرار مجلس الوزراء رقم (209) وتاريخ 25 / 4 / 1440هــ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

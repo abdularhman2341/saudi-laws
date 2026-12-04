@@ -1,0 +1,26 @@
+[
+  {
+    "id": "saudi-centre-for-organ-transplantation-organization/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "3 - تودع إيرادات المركز المنصوص عليها في (ب) و(ج) من الفقرة (2) من هذه المادة في أحد البنوك المحلية، ويصرف منها وفقاً للقواعد والإجراءات التي يحددها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-organ-transplantation-organization/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس القرارات اللازمة لتنفيذ هذا التنظيم.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمجلس أمين يعيّن ويعفى بقرار من المجلس بناءً على ترشيح من الرئيس، ويتولى أمانة المجلس، والإعداد للاجتماعات، وتسجيل المحاضر والمداولات والقرارات، ويحضر اجتماعات المجلس دون أن يكون له حق التصويت.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعيّن ويعفى بقرار من المجلس، ويُعد المسؤول عن إدارة شؤون المركز وتسيير أعماله، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعيّن ويعفى بقرار من المجلس، ويُعد المسؤول عن إدارة شؤون المركز وتسيير أعماله، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "متابعة تنفيذ لوائح المركز والقرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس مراجع حسابات خارجيًّا (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات المركز ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه بعد اعتماده من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل كل من تنظيم المركز الوطني للتنافسية، الصادر بقرار مجلس الوزراء رقم (212) وتاريخ 25 / 4 / 1440هـ، وتنظيم المركز السعودي للأعمال الاقتصادية، الصادر بقرار مجلس الوزراء رقم (456) وتاريخ 11 / 8 / 1440هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "saudi-centre-for-competitiveness-and-business-organization/15/2",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل كل من تنظيم المركز الوطني للتنافسية، الصادر بقرار مجلس الوزراء رقم (212) وتاريخ 25 / 4 / 1440هـ، وتنظيم المركز السعودي للأعمال الاقتصادية، الصادر بقرار مجلس الوزراء رقم (456) وتاريخ 11 / 8 / 1440هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]
