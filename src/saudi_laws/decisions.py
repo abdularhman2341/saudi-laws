@@ -1,0 +1,114 @@
+"""Import ministerial / council / authority decisions and link them to the
+delegation clauses they fill.
+
+Input: one JSON per decision (from raw/decisions/<issuer>/):
+  {title, issuer, number, date_hijri, date_gregorian, source_url, sha256,
+   law_slug, law_articles: [..], articles: [{num, label, text}] | text}
+
+A decision becomes an instrument (kind "decision", parent = law_slug). When it
+names the law articles it implements, each still-unreviewed delegation in those
+articles is linked to it with status "linked"; a person verifies it later.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from pathlib import Path
+
+from .ordinals import article_key
+
+
+def slugify(issuer: str, number, date: str | None, title: str, url: str | None = None) -> str:
+    base = url or f"{issuer}-{number or ''}-{date or ''}-{title}"
+    h = hashlib.sha1(base.encode("utf-8")).hexdigest()[:10]
+    iss = re.sub(r"[^a-z0-9]+", "-", (issuer or "decision").lower()).strip("-") or "decision"
+    return f"decision-{iss}-{h}"
+
+
+def to_law(d: dict, issuer_dir: str) -> dict:
+    arts = d.get("articles") or []
+    if not arts and d.get("text"):
+        arts = [{"num": "1", "label": "نص القرار", "text": d["text"]}]
+    articles = []
+    seen = set()
+    for i, a in enumerate(arts, 1):
+        num = str(a.get("num") or article_key(a.get("label") or "") or i)
+        while num in seen:
+            num += "~2"
+        seen.add(num)
+        articles.append({"num": num, "seq": i, "label": a.get("label") or num, "text": a.get("text") or "",
+                         "changed": False, "status": "in_force", "amendments": []})
+    return {
+        "slug": d.get("slug") or slugify(issuer_dir, d.get("number"), d.get("date_hijri"), d.get("title", ""), d.get("source_url")),
+        "title": d.get("title", ""),
+        "kind": "decision",
+        "issuer": d.get("issuer"),
+        "status": d.get("status") or "ساري",
+        "issued_hijri": d.get("date_hijri"),
+        "published_hijri": None,
+        "instruments": [x for x in [d.get("instrument") or (d.get("number") not in (None, "None") and f"رقم {d['number']}"),
+                                    d.get("date_gregorian")] if x],
+        "parent": d.get("law_slug"),
+        "law_articles": _articles(d),
+        "source": {"name": d.get("issuer") or issuer_dir, "url": d.get("source_url"), "sha256": d.get("sha256"),
+                   "fetched_at": d.get("fetched_at")},
+        "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+        "warnings": ([] if any(a["text"].strip() for a in articles) else ["decision text not extracted"])
+                    + [f"article {a['num']}: no text on the source page" for a in articles if not a["text"].strip()],
+        "articles": articles or [{"num": "1", "seq": 1, "label": "نص القرار", "text": "", "changed": False,
+                                  "status": "in_force", "amendments": []}],
+    }
+
+
+def _articles(d: dict) -> list[str]:
+    """law_articles may be plain numbers or {article: «الثامنة والعشرين», law, law_slug}.
+    Keep those that belong to the decision's own law."""
+    out = []
+    for x in d.get("law_articles") or []:
+        if isinstance(x, dict):
+            if x.get("law_slug") not in (None, d.get("law_slug")):
+                continue
+            k = article_key(str(x.get("article", "")))
+        else:
+            k = article_key(str(x)) or str(x)
+        if k and k not in out:
+            out.append(k)
+    return out
+
+
+def import_dir(src: Path, data: Path) -> dict:
+    counts = {"decisions": 0, "with_law": 0, "linked_delegations": 0}
+    for f in sorted(src.rglob("*.json")):
+        if f.name.startswith("_"):
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(d, dict) or "title" not in d:
+            continue
+        law = to_law(d, f.parent.parent.name if f.parent.name == "json" else f.parent.name)
+        if law["parent"] and not (data / "laws" / law["parent"] / "law.json").exists():
+            law["warnings"].append(f"law {law['parent']} not in the dataset")
+            law["parent"] = None
+        p = data / "laws" / law["slug"] / "law.json"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(law, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        counts["decisions"] += 1
+        if law["parent"]:
+            counts["with_law"] += 1
+            counts["linked_delegations"] += _link(law, data)
+    return counts
+
+
+def _link(decision: dict, data: Path) -> int:
+    f = data / "laws" / decision["parent"] / "delegations.json"
+    if not f.exists() or not decision["law_articles"]:
+        return 0
+    dels = json.loads(f.read_text(encoding="utf-8"))
+    n = 0
+    for d in dels:
+        if d["status"] == "detected" and d["num"] in decision["law_articles"] and d["instrument"] == "decision":
+            d["status"], d["target"] = "linked", {"law": decision["slug"], "article": None}
+            n += 1
+    f.write_text(json.dumps(dels, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return n

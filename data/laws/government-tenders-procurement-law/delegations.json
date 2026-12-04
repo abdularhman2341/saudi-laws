@@ -715,8 +715,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة أو أكثر من المختصين، لا يقل عددهم عن خمسة ويحدد فيه رئيس اللجنة ونائبه، ويُنص في القرار على عضو احتياطي أو أكثر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b0bab8fc40",
+      "article": null
+    },
     "note": null
   },
   {
@@ -727,8 +730,11 @@
     "sentence": "ويصدر الوزير قراراً يحدد قواعد عمل اللجنة وإجراءاتها، ويحدد مكافآت أعضائها وسكرتيرها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-b0bab8fc40",
+      "article": null
+    },
     "note": null
   },
   {
@@ -787,8 +793,11 @@
     "sentence": "يصدر مجلس الوزراء اللوائح المشار إليها في هذه المادة خلال (مائة وعشرين) يوماً، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-2ad91668c6",
+      "article": null
+    },
     "note": null
   },
   {

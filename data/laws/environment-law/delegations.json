@@ -439,8 +439,11 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من الوزير أو رئيس مجلس إدارة الجهة المختصة (بحسب الأحوال)- مجتمعين أو منفردين ضبط مخالفات أحكام النظام واللوائح، والتحقيق فيها وإثباتها، وتحدد اللوائح آليات عملهم؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-7dd32fdebd",
+      "article": null
+    },
     "note": null
   },
   {
@@ -607,8 +610,11 @@
     "sentence": "يُصدر الوزير اللوائح خلال مدة لا تتجاوز (مائة وثمانين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-d3fb69e23a",
+      "article": null
+    },
     "note": null
   }
 ]

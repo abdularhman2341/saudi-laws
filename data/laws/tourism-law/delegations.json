@@ -67,8 +67,11 @@
     "sentence": "تحدد بقرار من الوزير -بعد التنسيق مع الجهات ذات العلاقة- المعايير والاشتراطات الإضافية لإصدار التراخيص والتصاريح والموافقات اللازمة لممارسة الأنشطة السياحية التكميلية والمتخصصة والرقابة عليها من قبل الجهات ذات الاختصاص في الوجهات السياحية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-ab4b8b9e4a",
+      "article": null
+    },
     "note": null
   },
   {
@@ -307,8 +310,11 @@
     "sentence": "يُصدر الوزير جدولاً يوضح تصنيف المخالفات وما يقابلها من العقوبات -المنصوص عليها في الفقرة (1) من هذه المادة- ومقدارها ومدتها، يراعى فيها التدرج في العقوبة، على أن يضمن الجدول المخالفات التي لا يتجاوز مقدار الغرامة فيها عشرة آلاف ريال التي يتم إصدارها فوريًّا من المفتش المختص عند ضبطها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1a60012af3",
+      "article": null
+    },
     "note": null
   },
   {
@@ -319,8 +325,11 @@
     "sentence": "يجوز التظلم عما يصدر من الوزارة من قرارات أمام المحكمة الإدارية، خلال (ستين) يوماً من تاريخ الإبلاغ بالقرار.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1a60012af3",
+      "article": null
+    },
     "note": null
   },
   {

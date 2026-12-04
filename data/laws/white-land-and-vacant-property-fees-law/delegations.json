@@ -406,8 +406,11 @@
     "sentence": "\"المادة الرابعة عشرة: يشكل مجلس الوزراء اللجنة الوزارية، وتتولى الإشراف على تنفيذ النظام، واقتراح ما تراه مناسباً في شأنه، ورفع تقرير سنوي بذلك لمجلس الوزراء\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-d0412e959f",
+      "article": null
+    },
     "note": null
   }
 ]

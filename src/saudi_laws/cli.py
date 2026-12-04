@@ -130,6 +130,8 @@ def main() -> None:
     sub.add_parser("detect-all")
     q = sub.add_parser("import-qadha", help="Qadha consolidated edition JSON (law + its regulation under each article)")
     q.add_argument("file"); q.add_argument("law_slug")
+    dd = sub.add_parser("import-decisions", help="raw/decisions folder (one JSON per decision)")
+    dd.add_argument("dir")
     qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
     qd.add_argument("dir")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
@@ -152,6 +154,9 @@ def main() -> None:
         cmd_link_regulations()
     elif a.cmd == "import-qadha":
         cmd_import_qadha(Path(a.file), a.law_slug)
+    elif a.cmd == "import-decisions":
+        from . import decisions
+        print(decisions.import_dir(Path(a.dir), DATA))
     elif a.cmd == "import-qadha-dir":
         mp = json.loads((Path(a.dir) / "_map.json").read_text(encoding="utf-8"))
         for pdf in mp:

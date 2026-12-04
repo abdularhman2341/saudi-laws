@@ -19,8 +19,11 @@
     "sentence": "وتصدر قرارات المجلس بأغلبية أعضاء المجلس على الأقل، وفي حالة التساوي يرجح الجانب الذي صوت معه رئيس الجلسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-90df3b1dee",
+      "article": null
+    },
     "note": null
   },
   {

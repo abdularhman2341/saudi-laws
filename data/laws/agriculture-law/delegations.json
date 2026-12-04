@@ -211,8 +211,11 @@
     "sentence": "بالطريقة التي تحددها الوزارة، ويشمل ذلك الكائنات الفطرية.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-f7981c5d8a",
+      "article": null
+    },
     "note": null
   },
   {

@@ -76,8 +76,11 @@
     "sentence": "ح- العقود والمحررات التي لها حكم السندات التنفيذية بموجب نظام أو قرار صادر من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-69e7b0e666",
+      "article": null
+    },
     "note": null
   },
   {
@@ -355,8 +358,11 @@
     "sentence": "ما يصدر به قرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-69e7b0e666",
+      "article": null
+    },
     "note": null
   },
   {
@@ -709,8 +715,11 @@
     "sentence": "ويجوز لرئيس المحكمة أو من يحدده المجلس -بحسب الحال- إيقاف تنفيذ الأمر أو القرار المتظّلم منه متى تحققت المصلحة في ذلك إلى حين البت في التظلم، ويترتب على إيقاف تنفيذ الأمر أو القرار توقف جميع الإجراءات والمهل المتعلقة به.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-69e7b0e666",
+      "article": null
+    },
     "note": null
   },
   {
@@ -721,8 +730,11 @@
     "sentence": "دون إخلال بالأحكام النظامية ذات العلاقة، يتولى ضبط الجرائم -المنصوص عليها في هذا الباب- موظفون أو عاملون من: الوزارة، أو من أي من الجهات العامة الأخرى، الذين يصدر بتسميتهم قرار من الوزير، وتكون لهم صفة الضبط الجنائي.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-69e7b0e666",
+      "article": null
+    },
     "note": null
   },
   {
