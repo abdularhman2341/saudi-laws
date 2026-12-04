@@ -1,0 +1,940 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.7, maximum-scale=1.0, user-scalable=no">    
+    <link rel="shortcut icon" type="image/x-icon" href="/Content/images/favicon.ico">
+    <link rel="icon" type="image/ico" href="/Content/images/favicon.ico" />
+
+    <link href='/Content/css/bootstrap-rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-grid.rtl.min.css' rel="stylesheet" type="text/css" />
+    <link href='/Content/new/css/bootstrap-utilities.rtl.min.css' rel="stylesheet" type="text/css" />
+
+    <link href="/Content/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="/Content/css/colorbox.css" rel="stylesheet" />
+    <link id="sitecss" href='/Content/css/main-rtl.css?d=03082026' rel="stylesheet" type="text/css" />
+    <link id="sitecss" href='/Content/new/css/forntend-rtl.css?d=07012025' rel="stylesheet" type="text/css" />
+    <!--<link href='~/Content/css/fonts-rtl.css' rel="stylesheet" type="text/css" />-->
+
+
+    <link href="/Content/new/css/styles.css" rel="stylesheet" />
+    <link href="/Content/new/css/app-styles.css?v=1" rel="stylesheet" />
+
+    <script type="text/javascript">
+//<![CDATA[
+window["_csrf_"] = "089f09254684e0007fb0c6d2a7c1b862f9db19f42721a7a5c6d6d1b4842197117992f43cea42dba2769e87dc22c28e5c1ef359f58d43b91a0fe9ff9d56dd5d2d82e2e410533614302b78d0e9e8dff603fc78568c0486c9ebdf10454f170626b26c3bbcb5c2abe45eaefc90124ad167b91c4d494d99f8c1e6fdfdad29b284679bcda736f4a2c3d9fe907151f52110e69182b4ea5e9c1c1606b32e5750cbead52e8049f89b4f2c5affc129d1b40eda11c540a55f9bd1801f8807bfb7e1b964f65a0f53f9edd647385961f55379c84b0f5c965f794d04c5b6f4b8923e10613cc26df28af00ccbc899dd";
+//]]>
+</script><script type="text/javascript" src="/TSbd/081f4722beab200048b6b1dd79b32dc964a41a232c552d06c80f90f827a9a57a2e2cca5736f87a4d?type=2"></script><script src="/Scripts/jquery-3.4.1.min.js"></script>
+    <script>var ROOT_URL = '' || '';</script>
+    <title>
+        تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين
+    </title>
+    <script src="/Scripts/fontawesome-all.js"></script>
+</head>
+
+<body>
+    <main class="inner-page">
+        <header class="page-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-3 d-flex align-items-center">
+                        <a href="http://www.boe.gov.sa" class="page-header__logo" title="الصفحة الرئيسية">
+                            <img alt="header-logo" src='/Content/new/images/logo.svg' />
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-9 d-flex flex-column justify-content-center">
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end align-items-center gap-2 gap-lg-3 mb-3">
+                                <a href="/BoeLaws/Laws/Search" target="_blank" class="header-search-btn">
+                                    <img src="/Content/new/images/search-systems-icon.svg" alt="search-systems-icon" />
+                                    <span>البحث في الوثائق النظامية</span>
+                                </a>
+                                    <a href="https://laws.boe.gov.sa/Identity/Account/Login/" class="header-login-btn">
+                                        <img src="/Content/new/images/user-login-icon.svg" alt="user-login-icon" />
+                                        <span>تسجيل الدخول</span>
+                                    </a>
+                                <a class="language-switcher switch-lang" href="JavaScript:void(0);" id="lang-switcher" title="English">EN</a>
+
+                                <div class="page-settings-dropdown">
+                                    <a class="page-settings-dropdown__btn" href="#" title="اعدادات الصفحة"></a>
+                                    <div class="page-settings-dropdown__menu">
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">حجم الخط</h5>
+                                            <div class="font-resize-btns">
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--increaser" title="زيادة حجم الخط">+</button>
+                                                <button type="button" class="font-resize-btns__item font-resize-btns--decreaser" title="تقليل حجم الخط">-</button>
+                                            </div>
+                                        </div>
+                                        <div class="page-settings-dropdown__menu__item">
+                                            <h5 class="page-settings-dropdown__menu__title">اللون الرمادي</h5>
+                                            <a class="grayscale-switcher" href="#" title="التبديل إلى اللون الرمادي"></a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 d-flex justify-content-end">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="title-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 d-flex flex-column mb-5 mb-md-0">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h1 class="page-title">تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين</h1>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+                        <div class="page-actions">
+                            <div class="share-page-dropdown">
+                                <a class="page-actions__btn page-actions__btn--share" href="#" title="نشر الصفحة"></a>
+                                <div class="share-page-dropdown__menu">
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="x_share" title="نشر الصفحة على منصة إكس">
+                                        <img src="/Content/new/images/social-media-icons/x.svg" alt="x" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="linkedin_share" title="نشر الصفحة على لينكدان">
+                                        <img src="/Content/new/images/social-media-icons/linkedin.svg" alt="linkedin" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="facebook_share" title="نشر الصفحة على فيسبوك">
+                                        <img src="/Content/new/images/social-media-icons/facebook.svg" alt="facebook" />
+                                    </a>
+                                    <a href="#!" class="share-page-dropdown__menu__item" target="_blank" id="whatsApp_share" title="نشر الصفحة على واتس اب">
+                                        <img src="/Content/new/images/social-media-icons/whatsapp.svg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <a class="page-actions__btn page-actions__btn--email" href="#!" title="إرسال لصديق" id="mail_share"></a>
+                            <a class="page-actions__btn page-actions__btn--print" href="javascript:void(0);" title="طباعة الصفحة" onclick="window.print();" id="page_print"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">الوثائق النظامية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">تنظيمات، وترتيبات تنظيمية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">الأمن الداخلي والأحوال المدنية والأنظمة الجنائية</a></li>
+    <li class="breadcrumb-item"><a href="/BoeLaws/Laws/Folders/1">تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين</a></li>
+
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="inner-page-content" id="wrapper">
+            <div class="container">
+                <div class="row">
+                    <div id="page-content-wrapper" class="col-12">
+                        
+
+<div id="CustomValidationSummary"></div>
+
+
+<input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" />
+
+<div class="app_inner_pages_bg" id="ele2">
+    <div class="app_inner_pages_container">
+            <h1 class="system_title mb-5">تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين</h1>
+            <div class="system_details_box mb-4">
+                <div class="browse_count">
+                    <span>عدد مرات التصفح</span><strong><span>181221</span></strong>
+                    <a href="#" id="LawsSubscription" class="ancReportIssue px-3" data-lawid="62d14b10-5bee-46e9-870a-a9a700f19762">
+                        <i class="fas fa-envelope-open"></i>
+                        <span>طلب اشعار</span>
+                    </a>
+                    
+                </div>
+                <div class="col system_brief">
+                    <h4 class="mb-4">نبذة عن النظام</h4>
+                    <div class="HTMLContainer">
+                        <big>يتضمن التنظيم : </big><br>
+معاني الألفاظ والعبارات الواردة به، وينشأ بموجب هذا التنظيم صندوق للشهداء والمصابين والأسرى والمفقودين، مقر الصندوق الرياض. <br>
+يهدف الصندوق إلى مساعدة المحتاجين من أسر الشهداء والمصابين والأسرى والمفقودين. <br>
+للصندوق مجلس أمناء، المجلس يرسم السياسة العامة له ويشرف على تنفيذها، يكون الأمين العام للصندوق مسؤولاً عن متابعة تنفيذ قرارات المجلس، وللصندوق موارد، يضع المجلس الضوابط اللازمة للصرف من العائدات السنوية لأوقاف الصندوق واستثماراته، ترسل الجهة التي يتبعها الشهيد أو غيره معلومات كاملة عنه وعن أسرته، السنة المالية للصندوق هي السنة المالية للدولة.
+                    </div>
+                    <br />
+                        <div dir="ltr">
+                            <h4>Law name</h4>
+                            <div dir="ltr" class="HTMLContainer">
+                                Statute of the Fund for Martyrs, Wounded Persons, POWs, and MIAs
+                            </div>
+                        </div>
+                        <div dir="ltr">
+                            <h4>Law description</h4>
+
+
+                            <div dir="ltr" class="HTMLContainer">
+
+                                The Statue includes:
+This law covers definitions and the establishment of a fund for martyrs, wounded persons, POWs, and MIAs, headquartered in Riyadh. The fund aims to assist needy family members and legal dependents of these individuals. It will be governed by a Board of Trustees responsible for setting general policy and overseeing its execution, while the Secretary General will manage day-to-day implementation of Board decisions. The fund's resources will be managed under controls set by the Board for disbursements from annual endowment and investment revenues. Affiliated entities must provide complete details on affected individuals and their families to the Ministry of Interior. Finally, the fund's fiscal year will align with the State's fiscal year.
+                            </div>
+                        </div>
+                </div>
+
+                <div class="col system_info">
+                    <div>
+                        <label for="">الاسم</label> <span>تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ الإصدار</label>
+                        <span> 1436/08/14 هـ  الموافق : 01/06/2015 مـ</span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">تاريخ النشر</label>
+                        <span>
+                            1436/09/16  هـ الموافق : 03/07/2015 مـ
+                        </span>
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">الحالة</label>
+
+                                <span>ساري</span>
+                        
+                    </div>
+                    <span class="clr"></span>
+                    <div>
+                        <label for="">أدوات إصدار النظام</label>
+                        <ul>
+                                <li><a href="/BoeLaws/Laws/Viewer/a32e54b7-6fd1-4448-a7a8-1b1ecbfd55f9?lawId=62d14b10-5bee-46e9-870a-a9a700f19762">قرار مجلس الوزراء رقم 366 بتاريخ 14 / 8 / 1436</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+            <form id="frmSearch" action="/BoeLaws/Laws/SearchDetails/" method="get">
+                <link href="/Content/new/css/searchprint.css" rel="stylesheet" />
+                <div class="search_results_filter">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-6 col-lg-6">
+                            <label for="">
+                                البحث في النظام
+                                <span data-toggle="tooltip" data-placement="top" title="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم">
+                                    <i class="fas fa-info-circle"></i>
+                                </span>
+                            </label>
+                            <input class="form_control" data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Query" data-val-regex-pattern="^[^&lt;>{}]+$" id="queryInput" name="Query" placeholder="بإمكانك البحث بأكثر من كلمة بإضافة فاصلة بينهم" type="text" value="" />
+                            <span class="field-validation-valid text-danger help-block" data-valmsg-for="Query" data-valmsg-replace="true"></span>
+                        </div>
+                        <div class="col-12 d-flex justify-content-end gap-3">
+                            <button class="btn btn-primary">تصفية النتائج</button>
+                            <button type="button" class="btn btn-outline-primary" id="clearResultBtn">مسح النتائج</button>
+                        </div>
+                    </div>
+                </div>
+                <input data-val="true" data-val-regex="لا يسمح بكتابة سكريبت في حقل Id" data-val-regex-pattern="^[^&lt;>{}]+$" id="Id" name="Id" type="hidden" value="62d14b10-5bee-46e9-870a-a9a700f19762" />
+            </form>
+            <h1 class="system_title system_terms_title">نـــص النظـــام</h1>
+            <div class="system_terms_tools">
+                <div class="legend">
+                    <span class="modified"><i></i>مادة معدلة</span>
+                    <span class="canceled"><i></i>مادة ملغية</span>
+                </div>
+                <a href="/BoeLaws/Laws/Viewer/1b65bc2f-4ac9-4208-b3c2-3ee643f68d72?lawId=62d14b10-5bee-46e9-870a-a9a700f19762" target="_blank">
+                    <img src='/Content/new/images/sys-icons/document-icon.svg' alt="document-icon" />
+                    <span>اصل الوثيقة</span>
+                </a>
+                
+
+                    <a href="/Files/Download/?attId=bcb37c40-4d72-4b51-a432-b11600d66d68" target="_blank">
+                        <img src='/Content/new/images/sys-icons/document-icon.svg' alt="document-icon" />
+                        <span>Translated document</span>
+                    </a>
+
+
+                <a href="#" id="ancPrintLaw">
+                    <img src='/Content/new/images/sys-icons/print-icon.svg' alt="print-icon" />
+                    <span>طباعة</span>
+                </a>
+                <a href="#" id="ancReportIssue" class="ancReportIssue" data-lawid="62d14b10-5bee-46e9-870a-a9a700f19762">
+                    <img src='/Content/new/images/sys-icons/report-icon.svg' alt="report-icon" />
+                    <span>الملاحظات والتعليقات</span>
+                </a>
+
+
+                <a id="ancLawPrevVersions" data-versions="0" href="#" class="inactive">
+                    <img src='/Content/new/images/sys-icons/versions-icon.svg' alt="versions-icon" />
+                    <span>الإصدارات</span>
+                </a>
+                <i class="fas fa-globe"></i>
+                <span>اللغات</span>
+                <select data-lawRelatedCode="62d14b10-5bee-46e9-870a-a9a700f19762" id="ddlLawLanguages" name="LanguageId"><option selected="selected" value="1">العربية</option>
+<option value="2">الإنجليزية  (English)</option>
+</select>
+
+            </div>
+
+<div class="system_terms_textbox" id="divLawText">
+    <div>
+        <h3 class="center">تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين</h3>
+        <h3 class="center">1436 هـ</h3>
+
+
+
+            <p class="center">بسم الله الرحمن الرحيم</p>
+            <h4 class="center">قرار مجلس الوزراء رقم 366 بتاريخ 14 / 8 / 1436</h4>
+            <p><p>إن مجلس الوزراء<br />
+بعد الاطلاع على المعاملة الواردة من الديوان الملكي برقم ٥٠٦٩٨ وتاريخ ١١ / ١٢ / ١٤٣٥هـ، في شأن مشروع تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين.&nbsp;<br />
+وبعد الاطلاع على مشروع التنظيم المشار إليه.&nbsp;<br />
+بعد الاطلاع على المحاضر رقم (١٢٢) وتاريخ ١٥ / ٣ / ١٤٣١هـ، ورقم (٢٢٧) وتاريخ ١٢ / ٤ / ١٤٣٥هـ، ورقم (٥٠٩) وتاريخ ٦ / ٨ / ١٤٣٥هـ، ورقم (٣٤٧) وتاريخ ٢ / ٧ / ١٤٣٦هـ، المعدة في هيئة الخبراء بمجلس الوزراء.&nbsp;<br />
+وبعد الاطلاع على توصية اللجنة العامة لمجلس الوزراء رقم (١١٩٣) وتاريخ ٢٩ / ٧ / ١٤٣٦هـ.&nbsp;<br />
+<strong>يقرر</strong><br />
+الموافقة على تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين، بالصيغة المرافقة.</p>
+
+<p style="text-align:left"><strong>رئيس مجلس الوزراء</strong></p></p>
+
+        <div style="text-align: center"> <h1 class="system_title">تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين</h1></div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center">المادة الأولى : التعريفات : 
+</h3>
+                <div class="HTMLContainer">
+                    <big> الوزير: </big>  وزير الداخلية.<br /><big> الصندوق: </big> صندوق الشهداء والمصابين والأسرى والمفقودين.<br /><big> المجلس: </big> مجلس أمناء الصندوق.<br /><big> الشهيد: </big>من توفي من العسكريين أو المدنيين بسبب الحرب مع العدو أو أثناء التمارين العسكرية وحفظ الأمن أو أثناء عمليات إنقاذ الأرواح أو الممتلكات في حالات الاحتجاز أو الحرائق. ويشمل ذلك الطلبة العسكريين الذين يكلفون بمهمات مماثلة، وكل موظف عام عسكري أو مدني أو متعاقد سعودي أو أي فرد من أفراد أسرهم - سواء داخل المملكة أو خارجها - توفي بسبب أعمال إرهابية أو بسبب استهدافه بقصد الإساءة إلى المملكة. ويدخل في حكم الشهيد من أصيب من هؤلاء بعجز تتجاوز نسبته (70%).<br /><big> المفقود: </big>من فقد من العسكريين بسبب الحرب مع العدو أو أثناء التمارين العسكرية وحفظ الأمن، ولم تعلم حياته أو مماته. ويشمل ذلك المدنيين والطلبة العسكريين الذين يكلفون بمهمات مماثلة.<br /><big> الأسير: </big>العسكري الذي يحتجز قسرًا بسبب الحرب مع العدو أو أثناء التمارين العسكرية وحفظ الأمن ويثبت وجوده على قيد الحياة. ويشمل ذلك المدنيين والطلبة العسكريين الذين يكلفون بمهمات مماثلة. <br /><big> المصاب: </big>من أصيب من العسكريين أو المدنيين بعجز نسبته (70%) فأقل بسبب الحرب مع العدو أو أثناء التمارين العسكرية وحفظ الأمن، أو أثناء عمليات إنقاذ الأرواح أو الممتلكات في حالات الاحتجاز أو الحرائق. ويشمل ذلك من أصيب من الطلبة العسكريين الذين يكلفون بمهمات مماثلة، وكل موظف عام عسكري أو مدني أو متعاقد سعودي أو أي فرد من أفراد أسرهم - سواء داخل المملكة أو خارجها - أصيب بسبب أعمال إرهابية أو بسبب استهدافه بقصد الإساءة إلى المملكة.<br /><big> أسرة الشهيد، أسرة المفقود، أسرة الأسير: </big> <br />الوالدان، والزوجات، والأبناء، والبنات، ومن يعولهم شرعاً. <br /><big> التنظيم: </big>تنظيم الصندوق. <br />
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="ceeb9e47-6cad-4da3-aff0-a9a700f19819" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="ceeb9e47-6cad-4da3-aff0-a9a700f19819 popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة الأولى : التعريفات :</h3>
+                                    <div class="HTMLContainer">
+                                        <p>تعريف الوزير من المادة (الأولى) * عُدل التعريف ليكون بالنص الآتي:<br />
+&quot;الوزير: وزير الدفاع&quot;.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/66de474c-549c-4b8c-9116-aa1c01702900?attachmentTitle=المادة الأولى : التعريفات :" target="_blank" class="hidden-print"></a>
+                                </div>
+                                <div class="article_item_popup">
+                                    <h3>المادة الأولى : التعريفات :</h3>
+                                    <div class="HTMLContainer">
+                                        <p>&bull; تعريف الوزير في المادة الأولى<br />
+- حذف هذا التعريف بموجب قرار مجلس الوزراء رقم (707) وتاريخ 26/ 12/ 1440هـ.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/f9645276-cb8f-4a08-89c9-aae100cb4859?attachmentTitle=المادة الأولى : التعريفات :" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center">المادة الثانية : 
+</h3>
+                <div class="HTMLContainer">
+                    ينشأ بموجب هذا التنظيم صندوق للشهداء والمصابين والأسرى والمفقودين، يتمتع بالشخصية الاعتبارية والاستقلال المالي والإداري، ويكون مرتبطاً بالوزير. 
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="be1a6c07-5451-4c79-939b-a9a700f19819" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="be1a6c07-5451-4c79-939b-a9a700f19819 popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة الثانية : 
+</h3>
+                                    <div class="HTMLContainer">
+                                        <p>إحلال عبارة (سمو نائب رئيس مجلس الوزراء) محل كلمة (الوزير) بموجب قرار مجلس الوزراء رقم (707) وتاريخ 26/ 12/ 1440هـ.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/7a122a43-f591-4844-abb0-aae100d05385?attachmentTitle=المادة الثانية : 
+" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الثالثة : 
+</h3>
+                <div class="HTMLContainer">
+                    مقر الصندوق الرئيس في مدينة الرياض، ويجوز إنشاء فروع أو مكاتب له داخل المملكة بقرار من مجلس الأمناء. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الرابعة :  
+</h3>
+                <div class="HTMLContainer">
+                    يهدف الصندوق إلى مساعدة المحتاجين من أسر الشهداء والمصابين والأسرى والمفقودين، ومن يعولونهم شرعاً، والقيام بأعمال خيرية يعود أجرها وثوابها لهم، وذلك وفقاً للأحكام الواردة في هذا التنظيم . 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate changed-article">
+                <h3 class="center">المادة الخامسة : 
+</h3>
+                <div class="HTMLContainer">
+                    يكون للصندوق مجلس أمناء برئاسة الوزير وعضوية وزير الشؤون الإسلامية والأوقاف والدعوة والإرشاد، ووزير المالية، ووزير الشؤون الاجتماعية، ويعين الرئيس بقرار منه أربعة أعضاء آخرين على الأقل من المشهود لهم بالإسهام في المجال الخيري. 
+                </div>
+                <div class="article_btns">
+
+
+                        <a href="#" data-articleid="9b89d77a-171e-40ea-bd7c-a9a700f19819" class="ancArticlePrevVersions hidden-print"><i class="fas fa-edit hidden-print"></i>تعديلات المادة</a>
+                        <div style="display: none;" class="9b89d77a-171e-40ea-bd7c-a9a700f19819 popup-list ">
+                                <div class="article_item_popup">
+                                    <h3>المادة الخامسة :</h3>
+                                    <div class="HTMLContainer">
+                                        <p style="text-align:justify">* عُدلت المادة لتكون بالنص الآتي:<br />
+&quot;يكون للصندوق مجلس أمناء برئاسة الوزير، وعضوية وزير الداخلية، ووزير الحرس الوطني، ووزير الشؤون الإسلامية والدعوة والإرشاد، ووزير المالية، ووزير العمل والتنمية الاجتماعية، ويعين الرئيس بقرار منه أربعة أعضاء آخرين -على الأقل- من المشهود لهم بالإسهام في المجال الخيري&quot;.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/63dda844-ae3b-4560-884c-aa1c0170b1f8?attachmentTitle=المادة الخامسة :" target="_blank" class="hidden-print"></a>
+                                </div>
+                                <div class="article_item_popup">
+                                    <h3>المادة الخامسة :</h3>
+                                    <div class="HTMLContainer">
+                                        <p>&nbsp;إحلال عبارة (سمو نائب رئيس مجلس الوزراء) محل كلمة (الوزير) بموجب قرار مجلس الوزراء رقم (707) وتاريخ 26/ 12/ 1440هـ.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/b962572e-7aca-4250-98df-aae100d0afe3?attachmentTitle=المادة الخامسة :" target="_blank" class="hidden-print"></a>
+                                </div>
+                                <div class="article_item_popup">
+                                    <h3>المادة الخامسة : 
+</h3>
+                                    <div class="HTMLContainer">
+                                        <p><strong>- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (195) وتاريخ 1444/3/15هـ ، وذلك بإحلال عبارة </strong>&quot;يكون للصندوق مجلس أمناء يعين رئيسه بقرار من مجلس الوزراء&quot; <strong>محل عبارة</strong> &quot;يكون للصندوق مجلس أمناء برئاسة سمو نائب رئيس مجلس الوزراء&quot;.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/780d27ed-6064-4941-82a9-af34011f7f77?attachmentTitle=المادة الخامسة : 
+" target="_blank" class="hidden-print"></a>
+                                </div>
+                                <div class="article_item_popup">
+                                    <h3>المادة الخامسة : 
+</h3>
+                                    <div class="HTMLContainer">
+                                        <p><strong>- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (119) وتاريخ 1446/2/2هـ، وذلك بإضافة وزير الدفاع ورئيس أمن الدولة إلى عضوية مجلس أمناء الصندوق</strong> لتصبح المادة بالنص الآتي: &quot;يكون للصندوق مجلس أمناء يعين رئيسه بقرار من مجلس الوزراء، ويكون أعضاؤه: وزير الداخلية، ووزير الحرس الوطني، ووزير الدفاع، ووزير الشؤون الإسلامية والدعوة والإرشاد، ووزير المالية، ووزير الموارد البشرية والتنمية الاجتماعية، ورئيس أمن الدولة، ويعين الرئيس بقرار من أربعة أعضاء آخرين -على الأقل- من المشهود لهم بالإسهام في المجال الخيري&quot;.</p>
+                                    </div>
+                                        <a href="/BoeLaws/Laws/Viewer/63f2933d-ebc5-4dab-8c2a-b1d300af5553?attachmentTitle=المادة الخامسة : 
+" target="_blank" class="hidden-print"></a>
+                                </div>
+                        </div>
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة السادسة : 
+</h3>
+                <div class="HTMLContainer">
+                    المجلس هو السلطة العليا في الصندوق، وهو الذي يرسم السياسة العامة له ويشرف على تنفيذها ، <big>وله على وجه خاص ما يلي : </big>
+<br />1 - الصرف من الصندوق وفق أحكام هذا التنظيم. <br />2 - تحديد الأوعية التي تستثمر فيها أموال الصندوق ونسب الاستثمار في كل منها.<br />3 - شراء العقارات، وتسجيلها وقفاً باسم الصندوق بالطرق الشرعية لدى الجهات المختصة، وتنميتها، وتحصيل إيراداتها، وإنفاقها في الأوجه المحددة في هذا التنظيم.<br />4 - تحديد الأوجه التي يصرف فيها ريع عائدات الصندوق، ووضع الضوابط اللازمة لذلك.<br />5 - إصدار لوائح الصندوق المالية والإدارية.<br />6 - قبول الهبات والتبرعات والوصايا والأوقاف. <br />7 - إقرار خطة تنمية موارد الصندوق واستثمار أمواله.<br />8 - إنشاء فروع أو مكاتب للصندوق داخل المملكة. <br />9 - تعيين أمين عام الصندوق، وتحديد صلاحياته وحقوقه. <br />10 - تعيين مراقب حسابات للصندوق، وتحديد أتعابه.<br />11 - إقرار الحساب الختامي للصندوق، وتقرير مراقب الحسابات.<br />12 - النظر في التقرير السنوي للصندوق ونشاطه خلال السنة المالية المنتهية، تمهيداً لرفعه إلى رئيس مجلس الوزراء. <br />13 - اعتماد الميزانية العمومية السنوية، وحساب الإيرادات والمصروفات، وأي قائمة أخرى تخص الوضع المالي للصندوق.<br />14 - تشكيل لجان دائمة أو مؤقتة من بين أعضائه أو من غيرهم يعهد إليها القيام بمهمات محددة. <br />15 - الاستعانة بمن يراه من الخبراء والمستشارين للقيام ببعض الأعمال أو إجراء ما يراه من دراسات وبحوث. <br />	وللمجلس أن يفوض بعض صلاحياته إلى الأمين العام أو إلى من يراه المجلس. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة السابعة : 
+</h3>
+                <div class="HTMLContainer">
+                     1 - يجتمع المجلس برئاسة الرئيس أو من ينيبه مرة على الأقل كل ثلاثة أشهر، أو كلما دعت الحاجة إلى ذلك بناء على دعوة من رئيسه، أو بناء على طلب ثلاثة على الأقل من أعضائه. ويشترط لصحة اجتماع المجلس حضور أغلبية الأعضاء على أن يكون من بينهم الرئيس أو من ينيبه.<br />2 - تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين، وفي حالة التساوي يرجح الجانب الذي صوت رئيس الجلسة معه، ويجوز في الأمور العاجلة أن يصدر المجلس قراراته بطريق عرضها على الأعضاء متفرقين (بالتمرير) ما لم يطلب أحد الأعضاء - كتابة - اجتماع المجلس للمداولة فيها ، على أن تعرض هذه القرارات على المجلس في أول اجتماع تالٍ لها. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الثامنة :  
+</h3>
+                <div class="HTMLContainer">
+                     1 - يكون الأمين العام للصندوق مسؤولاً عن متابعة تنفيذ قرارات المجلس، وعن سير عمل الصندوق، وإدارة شؤون موظفيه، وحفظ الصكوك والسجلات والقيود الخاصة به، وتمثيله أمام الغير. <br />2 - يحضر الأمين العام جلسات المجلس دون أن يكون له حق التصويت، ويتولى عرض الموضوعات المدرجة على جدول الأعمال، والإشراف على إعداد القرارات اللازمة. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة التاسعة :  
+</h3>
+                <div class="HTMLContainer">
+                     <big>تتكون موارد الصندوق مما يلي :</big>
+ <br />1 - الأموال التي تقدمها الدولة له. <br />2 - التبرعات والهبات والوصايا والأوقاف التي يقبلها المجلس. <br />3 - عوائد استثمار أمواله. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة العاشرة : 
+</h3>
+                <div class="HTMLContainer">
+                    تودع جميع أموال الصندوق في حساب خاص لدى مؤسسة النقد العربي السعودي، ولا يجوز صرف أي مبلغ من حساب الصندوق إلا بتوقيع من رئيس المجلس أو من يفوضه بذلك، بناءً على قرار من المجلس. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الحادية عشرة :  
+</h3>
+                <div class="HTMLContainer">
+                    يضع المجلس الضوابط اللازمة للصرف من العائدات السنوية لأوقاف الصندوق واستثماراته، <big>على أن يراعى في ذلك ما يأتي :</big>
+ <br />1 - يصرف من غلة كل وقف ما يلزم لحفظه من ترميم وإصلاح وصيانة. <br />2 - يخصص ما لا يقل عن (75%) من العائدات السنوية لمساعدة المحتاجين من أسر الشهداء والمصابين والأسرى والمفقودين والذين يعولونها شرعاً. وإذا توافر ما يزيد على ذلك، فيصرف منه في الأعمال الخيرية وأعمال البر داخل المملكة وفق الأنظمة والتعليمات. <br />3 - يخصص ما لا يزيد على (25%) من العائدات السنوية في استثمارات إضافية للمساعدة على تطوير إمكانات الصندوق ودعم قدراته المالية. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الثانية عشرة : 
+</h3>
+                <div class="HTMLContainer">
+                    للمجلس تفويض الأمين العام بسحب مبالغ معينة لصرفها في الوجوه التي يحددها المجلس وفقاً للأحكام الواردة في هذا التنظيم. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الثالثة عشرة : 
+</h3>
+                <div class="HTMLContainer">
+                    ترسل الجهة التي يتبعها الشهيد أو المصاب أو الأسير أو المفقود معلومات كاملة عنه وعن أسرته إلى وزارة الداخلية لتقرير ما تراه في شأنه وأسرته وفقاً لما ينص عليه هذا التنظيم. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الرابعة عشرة : 
+</h3>
+                <div class="HTMLContainer">
+                    السنة المالية للصندوق هي السنة المالية للدولة، واستثناءً من ذلك تبدأ السنة المالية الأولى من بدء أعمال الصندوق وتنتهي بنهاية السنة المالية التالية. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+            <div class="article_item no_alternate ">
+                <h3 class="center">المادة الخامسة عشرة : 
+</h3>
+                <div class="HTMLContainer">
+                    ينشر هذا التنظيم في الجريدة الرسمية، ويعمل به من تاريخ نشره، ويلغي كل ما يتعارض معه من أحكام. 
+                </div>
+                <div class="article_btns">
+
+
+                </div>
+
+            </div>
+
+    </div>
+</div>            <div class="d-flex justify-content-center">
+            </div>
+            <div class="white_gradient"></div>
+            <div style="display: none;" id="divReportIssueContainer">
+                
+
+
+
+
+<form action="/BoeLaws/Laws/ReportIssue" enctype="multipart/form-data" id="frmReportIssue" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="62d14b10-5bee-46e9-870a-a9a700f19762" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>        <div class="row g-2 mt-5">
+                <div class="col-12 col-md-6">
+                    <label for="SenderName">الإسم</label>
+                    <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="SenderName" name="SenderName" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="SenderName" data-valmsg-replace="true"></span>
+                </div>
+                <div class="col-12 col-md-6">
+                    <label for="Email">البريد الإلكتروني</label>
+                    <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                    <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                </div>
+            <div class="col-12 col-md-6">
+                <label for="Phone">رقم الجوال</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل رقم الجوال لا يجب ان يزيد عن 10" data-val-length-max="10" data-val-regex="رقم هاتف غير صحيح" data-val-regex-pattern="^(05)[0-9]{8}$" data-val-required="حقل رقم الجوال مطلوب" id="Phone" name="Phone" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Phone" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ReportIssueTypeId">النوع</label>
+                <select class="form_control ReportIssue" data-val="true" data-val-number="حقل النوع يجب أن يكون رقم." data-val-required="حقل النوع مطلوب" id="ddlReportIssueType" name="ReportIssueTypeId"><option value="">- اختر -</option>
+<option value="5">تعليق</option>
+<option value="1">خطأ لغوي </option>
+<option value="2">خطأ في مادة</option>
+<option value="3">خطأ في تاريخ </option>
+<option value="4">أخرى</option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ReportIssueTypeId" data-valmsg-replace="true"></span>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <label for="ArticleId">المادة</label>
+                <select class="form_control ReportIssue" id="ddlArticle" name="ArticleId"><option value="">- اختر -</option>
+<option value="ceeb9e47-6cad-4da3-aff0-a9a700f19819">المادة الأولى : التعريفات : 
+ </option>
+<option value="be1a6c07-5451-4c79-939b-a9a700f19819">المادة الثانية : 
+ </option>
+<option value="851a05f3-d751-429d-8aa3-a9a700f19819">المادة الثالثة : 
+ </option>
+<option value="72ccc339-aa17-471f-8f88-a9a700f19819">المادة الرابعة :  
+ </option>
+<option value="9b89d77a-171e-40ea-bd7c-a9a700f19819">المادة الخامسة : 
+ </option>
+<option value="0df4e838-8ffb-46e1-b569-a9a700f1981a">المادة السادسة : 
+ </option>
+<option value="576f19c2-c9d5-4817-a198-a9a700f1981a">المادة السابعة : 
+ </option>
+<option value="a9f11971-f1ea-4986-bc3e-a9a700f1981a">المادة الثامنة :  
+ </option>
+<option value="b1168cc3-0ec2-4d12-bc98-a9a700f1981a">المادة التاسعة :  
+ </option>
+<option value="a6206a5b-f29f-4289-ac74-a9a700f1981a">المادة العاشرة : 
+ </option>
+<option value="e68a80dc-efe5-471d-8383-a9a700f1981a">المادة الحادية عشرة :  
+ </option>
+<option value="9a3193fb-3461-4101-8690-a9a700f1981a">المادة الثانية عشرة : 
+ </option>
+<option value="b41a0ee3-df9c-42ae-8994-a9a700f1981a">المادة الثالثة عشرة : 
+ </option>
+<option value="94414581-fc51-4592-a7ff-a9a700f1981a">المادة الرابعة عشرة : 
+ </option>
+<option value="9ee5a77f-9ad5-4225-9641-a9a700f1981a">المادة الخامسة عشرة : 
+ </option>
+</select>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="ArticleId" data-valmsg-replace="true"></span>
+                <span id="lblArticlevalidation" style="display: none;color: red" class="text-danger help-block">حقل المادة مطلوب</span>
+            </div>
+
+            <div class="col-12">
+                <label for="Description">الوصف</label>
+                <textarea class="form_control" cols="20" data-val="true" data-val-length="حجم النص لحقل الوصف لا يجب ان يزيد عن 4000" data-val-length-max="4000" data-val-regex="لا يسمح بكتابة سكريبت في حقل الوصف" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الوصف مطلوب" id="Description" name="Description" rows="2">
+</textarea>
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Description" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captchaR5QN' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captchaR5QN' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                
+                <input class="btn btn-primary" id="btnSaveReportIssue" type="submit" value="إرسال" />
+            </div>
+        </div>
+</form>
+
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaR5QN = new CaptchaWidget('divCaptchaContainer_captchaR5QN', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaR5QN.load(); 
+                    }); </script>
+ 
+            </div>
+            <div style="display: none;" id="divSubscripeContainer">
+                
+
+
+<div>
+
+<form action="/BoeLaws/Laws/LawsSubscription" enctype="multipart/form-data" id="frmSubscription62d14b10-5bee-46e9-870a-a9a700f19762" method="post"><div id="CustomValidationSummary"></div><input data-val="true" data-val-required="حقل النظام/اللائحة مطلوب" id="LawId" name="LawId" type="hidden" value="62d14b10-5bee-46e9-870a-a9a700f19762" /><input data-val="true" data-val-number="حقل LanguageId يجب أن يكون رقم." id="LanguageId" name="LanguageId" type="hidden" value="1" /><div id="CustomValidationSummary"></div>    <div class="row g-2 mt-5">
+
+            <div class="col-12 col-md-6">
+                <label for="Name">الإسم</label>
+                <input class="form_control" data-val="true" data-val-length="حجم النص لحقل الإسم لا يجب ان يزيد عن 250" data-val-length-max="250" data-val-regex="لا يسمح بكتابة سكريبت في حقل الإسم" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل الإسم مطلوب" id="Name" name="Name" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Name" data-valmsg-replace="true"></span>
+            </div>
+            <div class="col-12 col-md-6">
+                <label for="Email">البريد الإلكتروني</label>
+                <input class="form_control" data-val="true" data-val-email="صيغة البريد الإلكتروني غير صحيحة" data-val-length="حجم النص لحقل البريد الإلكتروني لا يجب ان يزيد عن 50" data-val-length-max="50" data-val-regex="لا يسمح بكتابة سكريبت في حقل البريد الإلكتروني" data-val-regex-pattern="^[^&lt;>{}]+$" id="Email" name="Email" type="text" value="" />
+                <span class="field-validation-valid text-danger help-block" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+            </div>
+        <div class="col-12">
+            <label for="LogNotificationIdTypes">يرجى اختيار الحدث ليصلكم اشعار بذلك على البريد الإلكتروني</label>
+            <div><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="2" />اضافة</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="3" />تعديل</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="4" />حذف</label><label class="checkbox-inline"><input name="PostedTypes" type="checkbox" value="5" />أبلغني حين توافر النظام باللغة الإنجليزية</label></div>
+            <span class="field-validation-valid text-danger help-block" data-valmsg-for="PostedTypes" data-valmsg-replace="true"></span>
+        </div>
+            <div class="col-12 app_captcha">
+                <div id='divCaptchaContainer_captcha965X' class='captcha-box'>
+	                <div class='col-md-6'>
+		                <div class='form-group form-group-lg'>
+                            <label class='control-label' for='Captcha'>رمز التحقق</label>
+			                <input autocomplete="off" class="input-validation-error form-control captcha-input" data-val="true" data-val-length="حجم النص لحقل رمز التحقق لا يجب ان يزيد عن 6" data-val-length-max="6" data-val-regex="لا يسمح بكتابة سكريبت في حقل رمز التحقق" data-val-regex-pattern="^[^&lt;>{}]+$" data-val-required="حقل رمز التحقق مطلوب" id="Captcha" name="Captcha" placeholder="" type="text"></input>
+		                </div>
+		                <div class='form-group'>
+			                <div class='captcha-img'>
+				                <img class='img-captcha' src='/EmbeddedResources/Captcha/Image/captcha965X' alt='captcha-image'>
+			                </div>
+			                <a href='#' class='captcha-refresh img-captcha-reload'><i class='fas fa-sync'></i></a>
+                        </div>
+<span class="field-validation-valid text-danger help-block captcha-danger" data-valmsg-for="Captcha" data-valmsg-replace="true"></span>
+	                </div>
+                </div>
+                <span id="lblCaptchavalidation" style="display: none;color: red" class="text-danger help-block">قيمة الرمز المدخل غير صحيح</span>
+            </div>
+                    <div class="col-12">
+                <label class="checkbox-inline" for="agreement-62d14b10-5bee-46e9-870a-a9a700f19762">
+                    <input type="checkbox" id="agreement-62d14b10-5bee-46e9-870a-a9a700f19762" class="chk-agreement" />
+                    إشعار إخلاء مسؤولية:
+الإخطارات المرسلة عبر خدمة الاشتراك قد تتأخر لأسباب فنية خارجة عن إرادتنا. الهيئة غير مسؤولة عن أي أضرار أو خسائر ناتجة عن التأخير أو عدم وصول الإخطارات، وكذلك عن دقة أو اكتمال محتواها.
+المستخدم مسؤول عن المتابعة والتحقق من المعلومات، ولا تعد الإخطارات بديلاً عن المتابعة الشخصية.
+باستخدام الخدمة، أنت توافق على شروط إخلاء المسؤولية وتدرك حدود الخدمة والمسؤوليات المتعلقة بها
+                </label>
+                <span class="text-danger help-block">يجب الموافقة على إشعار إخلاء المسؤولية لتتمكن من الاستمرار</span>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-3">
+                <input class="btn btn-primary btnSubscription" id="btnSubscription" type="submit" data-lawid='62d14b10-5bee-46e9-870a-a9a700f19762' disabled value="إرسال" />
+            </div>
+    </div>
+</form>
+</div>
+<script>
+    $(document).ready(function () {
+        $('input[type="checkbox"][id="agreement-62d14b10-5bee-46e9-870a-a9a700f19762"]').change(function () {
+            var isChecked = $(this).is(':checked');
+            $('input[type="checkbox"][id="agreement-62d14b10-5bee-46e9-870a-a9a700f19762"]').prop('checked', isChecked);
+
+            if (this.checked) {
+                $('.modal .btnSubscription').prop('disabled', false);
+            } else {
+                $('.modal .btnSubscription').prop('disabled', true);
+            }
+        });
+    });
+</script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaR5QN = new CaptchaWidget('divCaptchaContainer_captchaR5QN', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaR5QN.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha965X = new CaptchaWidget('divCaptchaContainer_captcha965X', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha965X.load(); 
+                    }); </script>
+ 
+            </div>
+            <div id="divAddReportIssueSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة البلاغ بنجاح. شكرا لمشاركتكم
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseReportIssue" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAddSubscriptionSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة الاشتراك بنجاح. شكرا لمشاركتكم 
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseSubscription" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div id="divAAddVisitorFavoriteSuccess" style="display: none;">
+                <h3 class="text-center mb-4">
+                    تم إضافة النظام للمفضلة بنجاح
+                </h3>
+                <div class="modal-footer text-center">
+                    <input class="app_btn" id="btnCloseAddToFavorite" type="submit" value="إغلاق" />
+                </div>
+            </div>
+            <div style="display: none;" id="divPrevVersionsContainer" class="popup-list">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>
+                                الإصدار
+                            </th>
+                            <th>
+                                تاريخ النظام
+                            </th>
+
+                            <th>
+                                الحالة
+                            </th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    </tbody>
+
+                </table>
+
+            </div>
+    </div>
+</div>
+
+<a href="#" style="display:block" title="الملاحظات والتعليقات" class="ancReportIssue ancReportIssueTemp" data-lawid="62d14b10-5bee-46e9-870a-a9a700f19762">
+    <i class="fas fa-comments"></i>
+</a>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div id="divOverlay" class="loader-overlay">
+            <div class="loader-overlay-shape"></div>
+            <div class="loader-overlay-text" id="dvOverLayText"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="page-footer">
+            <div class="container">
+                <div class="page-footer__top">
+                    <div class="row justify-content-center">
+                        <a class="page-footer__logo" href="/" title="الرئيسية">
+                            <img src="/Content/new/images/logo-white.svg" alt="logo-white" />
+                        </a>
+                    </div>
+                </div>
+                <div class="page-footer__bottom">
+                    <div class="row">
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-start mb-3 mb-lg-0">
+                            <span class="copyrights">جميع الحقوق محفوظة © <span class="copyrights__year">2026 - 1448</span></span>
+                        </div>
+                        <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center justify-content-lg-end">
+                            <ul class="page-footer__bottom__links" id="footer-bottom-links">
+                                <li><a href='http://www.boe.gov.saar/Pages/Privacy.aspx' title="سياسة الخصوصية">سياسة الخصوصية</a></li>
+                                <li><a href='http://www.boe.gov.saar/Pages/TermsOfUse.aspx' title="شروط الاستخدام">شروط الاستخدام</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="scroll-to-top-btn" title="الصعود لأعلى الصفحة">
+                <img src="/Content/new/images/arrow-top-icon.svg" alt="go to top" />
+            </a>
+        </footer>
+
+    </main>
+    <script src="/Scripts/bootstrap.min.js"></script>
+    <script src="/Scripts/fontawesome-all.js"></script>
+    <script src="/Scripts/jquery.hoverIntent.minified.js"></script>
+    <script src="/Scripts/jquery.slicknav.js"></script>
+    <script src="/Scripts/slick.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="/Scripts/tabso.js"></script>
+
+    <script type="text/javascript" src="/EmbeddedResources/v1.0/Scripts/common.js"></script>
+
+    <script src="/Scripts/App/frontend-custom.js"></script>
+    <script src="/Scripts/App/frontend.js"></script>
+    <script src="/Scripts/jQuery.print.js"></script>
+    
+    <script src="/Scripts/jquery.validate.js"></script>
+<script src="/Scripts/jquery.validate.unobtrusive.js"></script>
+
+    <link href="/Content/css/jquery.modal.min.css" rel="stylesheet" />
+    <script src="/Scripts/jquery.modal.min.js"></script>
+    <script src="/Scripts/App/app-frontend.lawdetails.js"></script>
+    <script type="text/javascript">
+
+        //$("img").hide();
+        //$("#imglogo").show();
+        //$(".img-captcha").show();
+
+        document.getElementById('clearResultBtn').addEventListener('click', function () {
+            document.getElementById('queryInput').value = '';
+            document.getElementById('frmSearch').action = '/BoeLaws/Laws/SearchDetails/?Query=';
+            document.getElementById('frmSearch').submit();
+        });
+
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+
+            var keywordsInput = $("#queryInput").val();
+            // Get keywords from the textbox separated by commas
+            var keywords = $.map(keywordsInput.split("،"), $.trim);
+            $(".search_result_item").each(function () {
+                var content = $(this).html();
+
+                keywords.forEach(function (keyword, index) {
+                    //    content = content.replace(new RegExp('(?<!\\p{L}\\p{M}*|[\\p{N}_])(?:' + keyword + ')(?![\\p{L}\\p{N}_])', 'igu'),
+                    //        '<span class="highlight key-background-color-' + index +'">$&</span>');
+                    content = content.replaceAll(keyword, '<span class="highlight key-background-color-' + index + '">' + keyword + '</span>')
+                });
+                $(this).html(content);
+            });
+        });
+
+    </script>
+
+
+    
+    <script src="/Content/new/js/scripts.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-132578258-1"></script>
+
+    <script type="text/javascript">
+        $(function () {
+            $('#LawsNotifications').click(function (e) {
+                e.preventDefault();
+                $("#divNotificationContainer").modal({
+                    escapeClose: false,
+                    clickClose: false,
+                    showClose: true,
+                    closeText: ''
+                });
+            });
+        });
+		$('header img, footer img').removeAttr('style')
+		localStorage.setItem('portalUrl', 'http://www.boe.gov.sa');
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-132578258-1');
+    </script>
+
+<script id="402511743" src="/EmbeddedResources/v1/Widgets/Captcha/CaptchaWidget.js"></script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captchaR5QN = new CaptchaWidget('divCaptchaContainer_captchaR5QN', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captchaR5QN.load(); 
+                    }); </script>
+<script type="text/javascript" language="javascript"> $(function () { 
+                        var captchaWidLoader_captcha965X = new CaptchaWidget('divCaptchaContainer_captcha965X', '/EmbeddedResources/Captcha/Image/');
+                        captchaWidLoader_captcha965X.load(); 
+                    }); </script>
+</body>
+
+</html>

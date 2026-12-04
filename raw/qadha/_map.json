@@ -1,0 +1,1287 @@
+{
+ "qadha-arms-and-ammunition-law.pdf": {
+  "title": "نظام الأسلحة والذخائر ولائحته التنفيذية مع الفهارس",
+  "edition_date": "8 شوّال 1445هـ (date of the editor's introduction)",
+  "sha256": "be798049df9bd0f23ba9185a672b98e0509cef14aa493848af464da743047481",
+  "counts": {
+   "law_articles": 63,
+   "items_by_kind": {
+    "regulation": 19
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 0
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 11,
+    "articles": 63,
+    "boe_slug": "arms-and-ammunition-law",
+    "match_score": 0.988,
+    "boe_title": "نظام الأسلحة والذخائر",
+    "boe_issued": "1426/07/25 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 63,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/71) وتاريخ 1444/6/1هـ",
+    "verdicts": {
+     "same as BOE text": 51,
+     "differs": 10,
+     "same as BOE latest amendment": 2
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-board-of-grievances-procedure-law.pdf": {
+  "title": "نظام المرافعات أمام ديوان المظالم ولائحته التنفيذية",
+  "edition_date": "1445/12/23هـ",
+  "sha256": "415e0eaed7d8967dd45f47ef06e7eb0b42228121ed38f3de493b9b75ff69a9a1",
+  "counts": {
+   "law_articles": 104,
+   "items_by_kind": {
+    "regulation": 109
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 108
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 26,
+    "articles": 63,
+    "boe_slug": "board-of-grievances-procedure-law",
+    "match_score": 0.81,
+    "boe_title": "نظام المرافعات أمام ديوان المظالم",
+    "boe_issued": "1435/01/22 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 63,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/43) وتاريخ 1443/5/26هـ",
+    "verdicts": {
+     "same as BOE text": 52,
+     "differs": 11
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 1,
+    "first_page": 73,
+    "articles": 41,
+    "boe_slug": null,
+    "match_score": 0.03,
+    "note": "no BOE match:  | للمحكمة عند الاقتضاء ندب خبير أو ثلاثة."
+   }
+  ]
+ },
+ "qadha-commercial-franchise-law.pdf": {
+  "title": "نظام الامتياز التجاري ولائحته التنفيذية وملحقاته",
+  "edition_date": null,
+  "sha256": "4c767a39e97f74557fb1130c9c669711ca3408a6424aed005bed7d9b401b63cb",
+  "counts": {
+   "law_articles": 35,
+   "items_by_kind": {
+    "regulation": 18
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 16
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 14,
+    "articles": 18,
+    "boe_slug": "franchise-law",
+    "match_score": 1.0,
+    "boe_title": "نظام الامتياز التجاري",
+    "boe_issued": "1441/02/09 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 27,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 12,
+     "differs": 6
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 1,
+    "first_page": 51,
+    "articles": 17,
+    "boe_slug": null,
+    "match_score": 0.083,
+    "note": "no BOE match: التعريفات | مع مراعاة ما ورد في المادة (الأولى) من نظام الامتياز التجاري الصادر بالمرسوم الملكي رقم (م"
+   }
+  ]
+ },
+ "qadha-competition-law.pdf": {
+  "title": "نظام المنافسة ولائحته التنفيذية",
+  "edition_date": "1441/01/25هـ",
+  "sha256": "a20900ccb45bdd7978e5e2477aa6e7ecd616566c55039dd7ee8f693a4faddbd7",
+  "counts": {
+   "law_articles": 28,
+   "items_by_kind": {
+    "regulation": 103
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 90
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 11,
+    "articles": 28,
+    "boe_slug": "competition-law",
+    "match_score": 0.992,
+    "boe_title": "نظام المنافسة",
+    "boe_issued": "1440/06/29 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 28,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 26,
+     "differs": 2
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-e-commerce-law.pdf": {
+  "title": "نظام التجارة الإلكترونية ولائحته التنفيذية",
+  "edition_date": "1448/2/1هـ",
+  "sha256": "bad37bbfce6961fc45456c7b5f2c85dadb125e8f7d36241c577d008ec0bb89eb",
+  "counts": {
+   "law_articles": 26,
+   "items_by_kind": {
+    "regulation": 20
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 20
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 12,
+    "articles": 26,
+    "boe_slug": "e-commerce-law",
+    "match_score": 0.976,
+    "boe_title": "نظام التجارة الإلكترونية",
+    "boe_issued": "1440/11/07 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 26,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 23,
+     "differs": 3
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-enforcement-before-board-of-grievances-law.pdf": {
+  "title": "نظام التنفيذ أمام ديوان المظالم ولائحته التنفيذية",
+  "edition_date": "1445/11/24هـ",
+  "sha256": "1bb0f66d912b859c4b1b75fd90ffd519b86ba210f9bbe62ecb448afe6ee3c267",
+  "counts": {
+   "law_articles": 37,
+   "items_by_kind": {
+    "regulation": 132
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 116
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 14,
+    "articles": 37,
+    "boe_slug": "enforcement-before-grievances-law",
+    "match_score": 1.0,
+    "boe_title": "نظام التنفيذ أمام ديوان المظالم",
+    "boe_issued": "1443/01/27 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 37,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 37
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-enforcement-law.pdf": {
+  "title": "نظام التنفيذ ولائحته التنفيذية",
+  "edition_date": null,
+  "sha256": "ace931fd91e4591379c653e65389d1fd78fa0f0780be40579e7ea5d39a43e5a9",
+  "counts": {
+   "law_articles": 65,
+   "items_by_kind": {
+    "regulation": 72
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 54
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 18,
+    "articles": 65,
+    "boe_slug": "enforcement-law-new",
+    "match_score": 0.99,
+    "boe_title": "نظام التنفيذ",
+    "boe_issued": "1447/11/03 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 65,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 53,
+     "differs": 12
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-expropriation-for-public-interest-law.pdf": {
+  "title": "نظام نزع ملكية العقارات للمنفعة العامة ولوائحه التنفيذية",
+  "edition_date": null,
+  "sha256": "c6014fe1270932b815c4b4f2bf84cc541bab8cf2e92e369f4d5d61024e8fd6cc",
+  "counts": {
+   "law_articles": 27,
+   "items_by_kind": {
+    "regulation": 28
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 25
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 18,
+    "articles": 27,
+    "boe_slug": null,
+    "match_score": 0.072,
+    "note": "no BOE match:  | يجوز للوزارات والمصالح الحكومية وغيرها من الأجهزة ذوات الشخصية المعنوية العامة نزع ملكية ا"
+   }
+  ]
+ },
+ "qadha-investment-law.pdf": {
+  "title": "نظام الاستثمار ولائحته التنفيذية",
+  "edition_date": "9 ذو القعدة 1446هـ (date of the editor's introduction)",
+  "sha256": "53dc64ba74056502ee0ceac5bf43e699f372cf7aa5e16431d9cd533441780682",
+  "counts": {
+   "law_articles": 16,
+   "items_by_kind": {
+    "regulation": 45
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 37
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 14,
+    "articles": 16,
+    "boe_slug": "investment-law",
+    "match_score": 1.0,
+    "boe_title": "نظام الاستثمار",
+    "boe_issued": "1446/01/16 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 16,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 16
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-judicial-costs-law.pdf": {
+  "title": "نظام التكاليف القضائية ولائحته التنفيذية",
+  "edition_date": "1444/8/1هـ",
+  "sha256": "178c9c73304dadd2072bb62de149b1bdea41cac13c1bc2d5fa41ef68d21b2488",
+  "counts": {
+   "law_articles": 23,
+   "items_by_kind": {
+    "regulation": 17
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 17
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 10,
+    "articles": 23,
+    "boe_slug": "judicial-costs-law",
+    "match_score": 1.0,
+    "boe_title": "نظام التكاليف القضائية",
+    "boe_issued": "1443/01/30 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 23,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 22,
+     "differs": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-lawyers-law-with-regulations.pdf": {
+  "title": "نظام المحاماة ولوائحه التنفيذية",
+  "edition_date": "1447/07/25هـ",
+  "sha256": "f96f233d740f8ffac61cde5ddb3ac45cc1eb31ecee262c9ea9fb0c17fbd2398f",
+  "counts": {
+   "law_articles": 56,
+   "items_by_kind": {
+    "regulation": 99,
+    "conduct_rule": 51,
+    "circular": 2
+   },
+   "distinct_numbered_by_kind": {
+    "circular": 0,
+    "regulation": 90,
+    "conduct_rule": 48
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 16,
+    "articles": 56,
+    "boe_slug": "lawyers-law",
+    "match_score": 0.722,
+    "boe_title": "نظام المحاماة",
+    "boe_issued": "1422/07/28 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 56,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/21) وتاريخ 1447/1/26هـ",
+    "verdicts": {
+     "same as BOE text": 45,
+     "differs": 6,
+     "same as BOE latest amendment": 4,
+     "repealed in both": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-minors-property-authority-law.pdf": {
+  "title": "نظام الهيئة العامة للولاية على أموال القاصرين ومن في حكمهم",
+  "edition_date": "1446/12/28هـ",
+  "sha256": "c8fb5aa3d3e6b7c846f9299d098c4b1b7ccb26a425c69568a9955ae6479f7792",
+  "counts": {
+   "law_articles": 33,
+   "items_by_kind": {
+    "regulation": 41
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 40
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 15,
+    "articles": 33,
+    "boe_slug": "minors-property-authority-law",
+    "match_score": 0.817,
+    "boe_title": "نظام الهيئة العامة للولاية على أموال القاصرين ومن فى حكمهم",
+    "boe_issued": "1427/03/13 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 41,
+    "boe_latest_amendment": "قرار مجلس الوزراء رقم (11) وتاريخ 1439/1/6هـ",
+    "verdicts": {
+     "same as BOE text": 18,
+     "differs": 14,
+     "same as BOE latest amendment": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-non-saudi-real-estate-ownership-law.pdf": {
+  "title": "نظام تملك غير السعوديين للعقار ولائحته التنفيذية",
+  "edition_date": null,
+  "sha256": "eb434d059046db41a52cb5103202c77c9b688f596cc207af4c5913c11afd6653",
+  "counts": {
+   "law_articles": 15,
+   "items_by_kind": {
+    "regulation": 15
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 14
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 17,
+    "articles": 15,
+    "boe_slug": "non-saudi-real-estate-ownership-law",
+    "match_score": 0.991,
+    "boe_title": "نظام تملك غير السعوديين للعقار",
+    "boe_issued": "1447/01/19 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 15,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 12,
+     "differs": 3
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-notarization-law.pdf": {
+  "title": "نظام التوثيق ولائحته التنفيذية",
+  "edition_date": "1447/9/1هـ",
+  "sha256": "182142ea1c530c6d4569ec9a205e4016269517909f1a05a737c3d68000d91993",
+  "counts": {
+   "law_articles": 57,
+   "items_by_kind": {
+    "regulation": 30
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 30
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 13,
+    "articles": 57,
+    "boe_slug": "notarization-law",
+    "match_score": 0.982,
+    "boe_title": "نظام التوثيق",
+    "boe_issued": "1441/11/19 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 57,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/21) وتاريخ 1447/1/26هـ",
+    "verdicts": {
+     "same as BOE text": 48,
+     "differs": 8,
+     "same as BOE latest amendment": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-off-plan-real-estate-sale-and-lease-law.pdf": {
+  "title": "نظام بيع وتأجير مشروعات عقارية على الخارطة",
+  "edition_date": null,
+  "sha256": "4a404f97e839ad9eac450a07a58b59fd203ad99ba1a38154349a789ba9510ebc",
+  "counts": {
+   "law_articles": 30,
+   "items_by_kind": {
+    "regulation": 49
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 49
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 15,
+    "articles": 30,
+    "boe_slug": "off-plan-real-estate-sale-and-lease-law",
+    "match_score": 1.0,
+    "boe_title": "نظام بيع وتأجير مشروعات عقارية على الخارطة",
+    "boe_issued": "1445/03/10 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 30,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 29,
+     "differs": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-oversight-and-anti-corruption-authority-law.pdf": {
+  "title": "نظام هيئة الرقابة ومكافحة الفساد مع الفهارس",
+  "edition_date": null,
+  "sha256": "eb039835de449a28c292f404f35858505845d4b318e4e13b384e6692452bf8bf",
+  "counts": {
+   "law_articles": 24,
+   "items_by_kind": {},
+   "distinct_numbered_by_kind": {}
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 19,
+    "articles": 24,
+    "boe_slug": "oversight-and-anti-corruption-authority-law",
+    "match_score": 1.0,
+    "boe_title": "نظام هيئة الرقابة ومكافحة الفساد",
+    "boe_issued": "1446/01/23 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 24,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 24
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-personal-data-protection-law.pdf": {
+  "title": "نظام حماية البيانات الشخصية ولوائحه التنفيذية",
+  "edition_date": "1445/11/14هـ",
+  "sha256": "a85c4de3aa61091dce91847d9a028780ebaa0b633c3a5e17118ae6d4a0e6419b",
+  "counts": {
+   "law_articles": 50,
+   "items_by_kind": {
+    "regulation": 38
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 38
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 18,
+    "articles": 43,
+    "boe_slug": "personal-data-protection-law",
+    "match_score": 0.832,
+    "boe_title": "نظام حماية البيانات الشخصية",
+    "boe_issued": "1443/02/09 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 43,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/148) وتاريخ 1444/9/5هـ",
+    "verdicts": {
+     "differs": 15,
+     "same as BOE text": 18,
+     "same as BOE latest amendment": 10
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 1,
+    "first_page": 69,
+    "articles": 7,
+    "boe_slug": null,
+    "match_score": 0.078,
+    "note": "no BOE match: التعريفات | تكون للكلمات والعبارات الواردة في هذه اللائحة المعاني الموضحة أمام كل منها في المادة (الأو"
+   }
+  ]
+ },
+ "qadha-public-office-and-funds-crimes-laws.pdf": {
+  "title": "أنظمة جرائم الوظيفة العامة والأموال",
+  "edition_date": null,
+  "sha256": "39ac3a58310e965795d0ad3f104510a029f0a1abfbe5f2f47710945b5e56f4ee",
+  "counts": {
+   "law_articles": 269,
+   "items_by_kind": {
+    "regulation": 71,
+    "conduct_rule": 1
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 21,
+    "conduct_rule": 1
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 23,
+    "articles": 24,
+    "boe_slug": "oversight-and-anti-corruption-authority-law",
+    "match_score": 1.0,
+    "boe_title": "نظام هيئة الرقابة ومكافحة الفساد",
+    "boe_issued": "1446/01/23 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 24,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 23,
+     "differs": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 1,
+    "first_page": 62,
+    "articles": 25,
+    "boe_slug": "public-service-discipline-law",
+    "match_score": 1.0,
+    "boe_title": "نظام الانضباط الوظيفي",
+    "boe_issued": "1443/02/08 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 25,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 24,
+     "differs": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 2,
+    "first_page": 77,
+    "articles": 23,
+    "boe_slug": null,
+    "match_score": 0.094,
+    "note": "no BOE match:  | لأغراض هذه المدونة، يقصد بالألفاظ والعبارات الآتية المعاني الموضحة أمام كل منها: 1 - المدو"
+   },
+   {
+    "group": 3,
+    "first_page": 95,
+    "articles": 25,
+    "boe_slug": "anti-bribery-law",
+    "match_score": 1.0,
+    "boe_title": "نظام مكافحة الرشوة",
+    "boe_issued": "1412/12/29 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 23,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/38) وتاريخ 1443/4/27هـ",
+    "verdicts": {
+     "same as BOE text": 15,
+     "differs": 7,
+     "no BOE article with this number": 2,
+     "same as BOE latest amendment": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 4,
+    "first_page": 103,
+    "articles": 30,
+    "boe_slug": "forgery-crimes-penal-law",
+    "match_score": 1.0,
+    "boe_title": "النظام الجزائي لجرائم التزوير",
+    "boe_issued": "1435/02/18 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 30,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 30
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 5,
+    "first_page": 117,
+    "articles": 12,
+    "boe_slug": "classified-documents-disclosure-penalties-law",
+    "match_score": 1.0,
+    "boe_title": "نظام عقوبات نشر الوثائق والمعلومات السرية وإفشائها",
+    "boe_issued": "1432/05/08 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 12,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 12
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 6,
+    "first_page": 124,
+    "articles": 3,
+    "boe_slug": null,
+    "match_score": 0.031,
+    "note": "no BOE match:  | يعاقب بغرامة مالية لا تقل عن ألف ريال ولا تزيد عن عشرة آلاف ريال: 1- الموظفون الرسميون الذ"
+   },
+   {
+    "group": 7,
+    "first_page": 132,
+    "articles": 27,
+    "boe_slug": null,
+    "match_score": 0.077,
+    "note": "no BOE match:  | لأغراض تطبيق أحكام هذا النظام القانون يكون للكلمات والعبارات التالية المعنى المبين قرين كل"
+   },
+   {
+    "group": 8,
+    "first_page": 146,
+    "articles": 51,
+    "boe_slug": "anti-money-laundering-law",
+    "match_score": 0.983,
+    "boe_title": "نظام مكافحة غسل الأموال",
+    "boe_issued": "1439/02/05 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 52,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/223) وتاريخ 1447/10/27هـ",
+    "verdicts": {
+     "differs": 7,
+     "same as BOE text": 44
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 9,
+    "first_page": 210,
+    "articles": 19,
+    "boe_slug": "anti-concealment-law",
+    "match_score": 1.0,
+    "boe_title": "نظام مكافحة التستر",
+    "boe_issued": "1442/01/01 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 20,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 19
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 10,
+    "first_page": 234,
+    "articles": 4,
+    "boe_slug": null,
+    "match_score": 0.074,
+    "note": "no BOE match:  | تكون للكلمات والعبارات الواردة في هذه القواعد المعاني المبينة أمام كل منها في المادة (الأو"
+   },
+   {
+    "group": 11,
+    "first_page": 325,
+    "articles": 11,
+    "boe_slug": "anti-financial-fraud-and-breach-of-trust-law",
+    "match_score": 1.0,
+    "boe_title": "نظام مكافحة الاحتيال المالي وخيانة الأمانة",
+    "boe_issued": "1442/09/10 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 11,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 10,
+     "differs": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 12,
+    "first_page": 330,
+    "articles": 15,
+    "boe_slug": "counterfeiting-currency-penal-law",
+    "match_score": 0.731,
+    "boe_title": "النظام الجزائي الخاص بتزييف وتقليد النقود",
+    "boe_issued": "1379/07/20 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 15,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/48) وتاريخ 2 / 8 / 1426 هـ",
+    "verdicts": {
+     "same as BOE text": 13,
+     "differs": 2
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-real-estate-brokerage-law.pdf": {
+  "title": "نظام الوساطة العقارية ولوائحه التنفيذية والتنظيمية مع الفهارس",
+  "edition_date": "1446/02/20هـ",
+  "sha256": "c24ccadd61ed827a7066ffed10fac0e4a046e4fb25f27ff2cf61b62f1bc8775f",
+  "counts": {
+   "law_articles": 46,
+   "items_by_kind": {
+    "regulation": 27
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 27
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 13,
+    "articles": 24,
+    "boe_slug": "real-estate-brokerage-law",
+    "match_score": 1.0,
+    "boe_title": "نظام الوساطة العقارية",
+    "boe_issued": "1443/11/30 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 24,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 24
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 1,
+    "first_page": 41,
+    "articles": 10,
+    "boe_slug": null,
+    "match_score": 0.086,
+    "note": "no BOE match:  | 1- يكون للألفاظ والمصطلحات الواردة في هذه اللائحة المعاني المُبينة أمام كل منها في المادة "
+   },
+   {
+    "group": 2,
+    "first_page": 46,
+    "articles": 12,
+    "boe_slug": null,
+    "match_score": 0.097,
+    "note": "no BOE match:  | 1- يكون للألفاظ والمصطلحات الواردة في هذه اللائحة المعاني المُبينة أمام كل منها في المادة "
+   }
+  ]
+ },
+ "qadha-real-estate-contributions-law.pdf": {
+  "title": "نظام المساهمات العقارية ولائحته التنفيذية",
+  "edition_date": null,
+  "sha256": "6fa53f9f32faec5b8b54696ef9ecc1b91b11b3fe8aa614b6db9e0be7fff73255",
+  "counts": {
+   "law_articles": 49,
+   "items_by_kind": {
+    "regulation": 40
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 40
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 14,
+    "articles": 38,
+    "boe_slug": "real-estate-contributions-law",
+    "match_score": 1.0,
+    "boe_title": "نظام المساهمات العقارية",
+    "boe_issued": "1444/12/28 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 38,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 38
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 1,
+    "first_page": 40,
+    "articles": 7,
+    "boe_slug": null,
+    "match_score": 0.181,
+    "note": "no BOE match:  | لغرض تطبيق هذه الضوابط، يقصد بالعبارات والألفاظ الآتية - أينما وردت فيه- المعاني المبينة أ"
+   },
+   {
+    "group": 2,
+    "first_page": 45,
+    "articles": 4,
+    "boe_slug": null,
+    "match_score": 0.056,
+    "note": "no BOE match:  | يؤهل المطورون العقاريون بناء على المعايير الآتية: 1- القدرات المالية. 2- القدرات الفنية. 3"
+   }
+  ]
+ },
+ "qadha-real-estate-units-ownership-subdivision-and-management-law.pdf": {
+  "title": "نظام ملكية الوحدات العقارية وفرزها وإدارتها",
+  "edition_date": null,
+  "sha256": "ea3ad17514e3b6aea494e6be35150c5fd69c4c384d18771e2f5b55c29c0a50d4",
+  "counts": {
+   "law_articles": 33,
+   "items_by_kind": {
+    "regulation": 34
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 34
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 11,
+    "articles": 33,
+    "boe_slug": "real-estate-units-ownership-subdivision-and-management-law",
+    "match_score": 0.994,
+    "boe_title": "نظام ملكية الوحدات العقارية وفرزها وإدارتها",
+    "boe_issued": "1441/07/02 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 33,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "differs": 4,
+     "same as BOE text": 29
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-social-insurance-law.pdf": {
+  "title": "نظام التأمينات الاجتماعية ولوائحه",
+  "edition_date": "1431/8/22هـ",
+  "sha256": "9eb023911411fa113526e3abad97bc4cf49d9506e5e1f22e78fc928a2ba67e27",
+  "counts": {
+   "law_articles": 172,
+   "items_by_kind": {
+    "regulation": 95
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 82
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 29,
+    "articles": 6,
+    "boe_slug": null,
+    "match_score": 0.077,
+    "note": "no BOE match:  | يعمل باللوائح الآتي بيانها المرفقة بهذا القرار. بشأن تنفيذ أحكام نظام التأمينات الاجتماعية"
+   },
+   {
+    "group": 1,
+    "first_page": 33,
+    "articles": 68,
+    "boe_slug": "social-insurance-law-1421",
+    "match_score": 0.951,
+    "boe_title": "نظام التأمينات الاجتماعية 1421هـ",
+    "boe_issued": "1421/09/03 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 71,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/81) وتاريخ 1445/5/19هـ",
+    "verdicts": {
+     "differs": 32,
+     "same as BOE text": 36
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 2,
+    "first_page": 131,
+    "articles": 6,
+    "boe_slug": null,
+    "match_score": 0.096,
+    "note": "no BOE match:  | في مجال التعريف بالمصطلحات الواردة في هذه اللائحة يرجع إلى معانيها الواردة في المادة (2) م"
+   },
+   {
+    "group": 3,
+    "first_page": 292,
+    "articles": 63,
+    "boe_slug": "social-insurance-law",
+    "match_score": 1.0,
+    "boe_title": "نظام التأمينات الاجتماعية",
+    "boe_issued": "1445/12/26 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 63,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 33,
+     "differs": 30
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 4,
+    "first_page": 430,
+    "articles": 29,
+    "boe_slug": "unemployment-insurance-law",
+    "match_score": 0.94,
+    "boe_title": "نظام التأمين ضد التعطل عن العمل",
+    "boe_issued": "1435/03/12 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 29,
+    "boe_latest_amendment": "قرار مجلس الوزراء رقم (419) وتاريخ 1442/7/25هـ",
+    "verdicts": {
+     "differs": 7,
+     "same as BOE text": 22
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-state-property-leasing-law.pdf": {
+  "title": "نظام استئجار الدولة للعقار ولائحته التنفيذية",
+  "edition_date": "1445/8/24هـ",
+  "sha256": "faddeac5210fa38b44fa2fc746907f5217e19ddfe69215c5b3a85dab059c1a22",
+  "counts": {
+   "law_articles": 30,
+   "items_by_kind": {
+    "regulation": 80
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 80
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 11,
+    "articles": 30,
+    "boe_slug": "state-property-leasing-law",
+    "match_score": 0.938,
+    "boe_title": "نظام استئجار الدولة للعقار",
+    "boe_issued": "1443/12/28 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 31,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 22,
+     "differs": 8
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   }
+  ]
+ },
+ "qadha-state-revenues-law.pdf": {
+  "title": "نظام إيرادات الدولة ولائحته التنفيذية",
+  "edition_date": null,
+  "sha256": "10a292523b34e8fa8401330ef7d755e91dd3ba85caa603e0206e2cbb9e6208fe",
+  "counts": {
+   "law_articles": 61,
+   "items_by_kind": {
+    "regulation": 172
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 65
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 26,
+    "articles": 30,
+    "boe_slug": null,
+    "match_score": 0.231,
+    "note": "no BOE match:  | يقصد بالعبارات والمصطلحات الآتية -أينما وردت في هذا النظام- المعاني المبينة أمام كلٍ منها،"
+   },
+   {
+    "group": 1,
+    "first_page": 43,
+    "articles": 31,
+    "boe_slug": "state-revenues-law",
+    "match_score": 1.0,
+    "boe_title": "نظام إيرادات الدولة",
+    "boe_issued": "1431/11/18 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 32,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/5) وتاريخ 2 /1 /1440 هـ",
+    "verdicts": {
+     "same as BOE text": 27,
+     "differs": 3,
+     "same as BOE latest amendment": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ },
+ "qadha-white-land-and-vacant-property-fees-law.pdf": {
+  "title": "نظام رسوم الأراضي البيضاء والعقارات الشاغرة",
+  "edition_date": null,
+  "sha256": "48f6147753fd4ac0379216697612789f397a18cd7968dd06c2a41a0fc80e256f",
+  "counts": {
+   "law_articles": 26,
+   "items_by_kind": {
+    "regulation": 21,
+    "other_rules": 1
+   },
+   "distinct_numbered_by_kind": {
+    "other_rules": 0,
+    "regulation": 0
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 17,
+    "articles": 14,
+    "boe_slug": "white-land-and-vacant-property-fees-law",
+    "match_score": 0.186,
+    "boe_title": "نظام رسوم الأراضي البيضاء والعقارات الشاغرة",
+    "boe_issued": "1437/02/12 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 15,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/244) وتاريخ 1446/11/7هـ",
+    "verdicts": {
+     "differs": 12,
+     "same as BOE text": 2
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 1,
+    "first_page": 37,
+    "articles": 12,
+    "boe_slug": "white-land-and-vacant-property-fees-law",
+    "match_score": 0.702,
+    "boe_title": "نظام رسوم الأراضي البيضاء والعقارات الشاغرة",
+    "boe_issued": "1437/02/12 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 15,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/244) وتاريخ 1446/11/7هـ",
+    "verdicts": {
+     "same as BOE text": 11,
+     "differs": 1
+    },
+    "older_than_boe_articles": [
+     "المادة السادسة",
+     "المادة السابعة",
+     "المادة الثامنة",
+     "المادة التاسعة",
+     "المادة الحادية عشرة",
+     "المادة الثانية عشرة",
+     "المادة الثالثة عشرة",
+     "المادة الرابعة عشرة"
+    ],
+    "includes_latest_boe_amendment": false
+   }
+  ]
+ },
+ "qadha-zakat-vat-real-estate-transaction-tax-laws.pdf": {
+  "title": "أنظمة الزكاة وضريبة القيمة المضافة والتصرفات العقارية",
+  "edition_date": null,
+  "sha256": "ecfa8e4dbe32d7dfaf1e013a9fb78cac1b9f845694985f0e209bc1ba8bd38f50",
+  "counts": {
+   "law_articles": 293,
+   "items_by_kind": {
+    "regulation": 121
+   },
+   "distinct_numbered_by_kind": {
+    "regulation": 88
+   }
+  },
+  "groups": [
+   {
+    "group": 0,
+    "first_page": 10,
+    "articles": 4,
+    "boe_slug": "zakat-collection-law",
+    "match_score": 0.969,
+    "boe_title": "نظام جباية الزكاة",
+    "boe_issued": "1370/01/01 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 4,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 3,
+     "differs": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 1,
+    "first_page": 15,
+    "articles": 124,
+    "boe_slug": null,
+    "match_score": 0.121,
+    "note": "no BOE match: التعريفات | 1- يقصد بالألفاظ والعبارات الآتية -أينما وردت- في اللائحة المعاني المبينة أمام كل منها، ما"
+   },
+   {
+    "group": 2,
+    "first_page": 83,
+    "articles": 9,
+    "boe_slug": null,
+    "match_score": 0.068,
+    "note": "no BOE match:  | يقصد بالألفاظ والمصطلحات الآتية - أينما وردت في هذه القواعد المعاني المبينة أمام كل منها م"
+   },
+   {
+    "group": 3,
+    "first_page": 113,
+    "articles": 53,
+    "boe_slug": "value-added-tax-law",
+    "match_score": 0.907,
+    "boe_title": "نظام ضريبة القيمة المضافة",
+    "boe_issued": "1438/11/02 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 53,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م / 52) وتاريخ 28 / 4 / 1441هـ",
+    "verdicts": {
+     "differs": 16,
+     "same as BOE latest amendment": 2,
+     "same as BOE text": 35
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   },
+   {
+    "group": 4,
+    "first_page": 238,
+    "articles": 20,
+    "boe_slug": "real-estate-transaction-tax-law",
+    "match_score": 0.983,
+    "boe_title": "نظام ضريبة التصرفات العقارية",
+    "boe_issued": "1446/03/19 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 20,
+    "boe_latest_amendment": null,
+    "verdicts": {
+     "same as BOE text": 15,
+     "differs": 5
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": null
+   },
+   {
+    "group": 5,
+    "first_page": 250,
+    "articles": 17,
+    "boe_slug": null,
+    "match_score": 0.263,
+    "note": "no BOE match:  | تكون للكلمات والعبارات التالية، حيثما وردت بهذه اللائحة المعاني الموضحة أمام كل منها، ما ل"
+   },
+   {
+    "group": 6,
+    "first_page": 264,
+    "articles": 51,
+    "boe_slug": null,
+    "match_score": 0.078,
+    "note": "no BOE match: تعريفات | يقصد بالعبارات والمصطلحات الآتية -أينما وردت في هذه القواعد- المعاني المبيّنة أمام كل منها"
+   },
+   {
+    "group": 7,
+    "first_page": 292,
+    "articles": 15,
+    "boe_slug": "white-land-and-vacant-property-fees-law",
+    "match_score": 0.305,
+    "boe_title": "نظام رسوم الأراضي البيضاء والعقارات الشاغرة",
+    "boe_issued": "1437/02/12 هـ",
+    "boe_status": "ساري",
+    "boe_articles": 15,
+    "boe_latest_amendment": "المرسوم الملكي رقم (م/244) وتاريخ 1446/11/7هـ",
+    "verdicts": {
+     "differs": 14,
+     "same as BOE text": 1
+    },
+    "older_than_boe_articles": [],
+    "includes_latest_boe_amendment": true
+   }
+  ]
+ }
+}
