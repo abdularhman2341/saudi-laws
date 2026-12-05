@@ -17,11 +17,12 @@ def ocr_page(args):
 if __name__ == "__main__":
     only = sys.argv[1:]
     for jp in sorted(glob.glob(os.path.join(ROOT, "*", "*.json"))):
+        if os.path.basename(os.path.dirname(jp)).startswith("_"): continue
         j = json.load(open(jp, encoding="utf-8"))
         f = (j.get("raw") or {}).get("file", "")
         if not f.endswith(".pdf") or j.get("ocr") or j.get("text_kind") != "ocr_pending": continue
         if only and not any(o in jp for o in only): continue
-        p = os.path.join(os.path.dirname(jp), f); n = fitz.open(p).page_count
+        p = j["raw"].get("local_copy") or os.path.join(os.path.dirname(jp), f); n = fitz.open(p).page_count
         with cf.ProcessPoolExecutor(4) as ex:
             pages = dict(ex.map(ocr_page, [(p, i) for i in range(n)]))
         txt = "\n".join(pages[i] for i in range(n)); txt = re.sub(r"[ \t]+", " ", txt); txt = re.sub(r"\n\s*\n+", "\n", txt).strip()

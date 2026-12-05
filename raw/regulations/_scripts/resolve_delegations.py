@@ -25,6 +25,7 @@ def held_docs():
                      "number": norm_num(str(j.get("number") or "")), "year": year(str(j.get("instrument_date_hijri") or j.get("date_hijri") or "")),
                      "title": j.get("title", ""), "kind": "decision"})
     for f in glob.glob(os.path.join(ROOT, "*", "*.json")):
+        if os.path.basename(os.path.dirname(f)).startswith("_"): continue
         j = json.load(open(f, encoding="utf-8"))
         docs.append({"path": os.path.relpath(f, RAW).replace("\\", "/"), "parent": j.get("parent"),
                      "number": norm_num(str(j.get("number") or "")), "year": year(str(j.get("date") or "")),
