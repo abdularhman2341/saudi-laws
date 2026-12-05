@@ -184,6 +184,16 @@
    },
    {
     "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28551.json",
+    "title": "لائحة فحوصات اللياقة المهنية والأمراض غير المعدية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-10-24",
+    "url": "https://www.uqn.gov.sa/details?p=28551",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
     "file": "decisions\\uqn-old\\json\\28771.json",
     "title": "اعتماد لائحة تنظيم العمل في المهن ذات المخاطر العالية",
     "kind": "قرارات وزارية",
@@ -657,6 +667,26 @@
     "url": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27254.json",
+    "title": "تعديل قرار مجلس الوزراء رقم 532 وتاريخ 1445/7/4هـ",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-07-11",
+    "url": "https://www.uqn.gov.sa/details?p=27254",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27535.json",
+    "title": "تعديل تنظيم صندوق التنمية الوطني",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-10-17",
+    "url": "https://www.uqn.gov.sa/details?p=27535",
+    "law_articles": [],
+    "primary": false
    }
   ]
  },
@@ -759,7 +789,29 @@
  "board-of-grievances-procedure-law": {
   "name": "نظام المرافعات أمام ديوان المظالم",
   "status": "ساري",
-  "regulations": [],
+  "regulations": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27275.json",
+    "title": "قواعد نظر دعاوى إلغاء القرارات المتعلقة بتطبيق أحكام أوامر الطوارئ",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27275",
+    "law_articles": [
+     {
+      "article": "الرابعة والعشرين",
+      "law": "نظام الطوارئ الصادر بالمرسوم الملكي رقم",
+      "law_slug": "emergency-law"
+     },
+     {
+      "article": "السادسة",
+      "law": "نظام المرافعات أمام ديوان المظالم",
+      "law_slug": "board-of-grievances-procedure-law"
+     }
+    ],
+    "primary": true
+   }
+  ],
   "decisions": []
  },
  "board-of-grievances-law": {
@@ -1180,6 +1232,72 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002570",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27343.json",
+    "title": "تعديل تعليمات الحسابات الاستثمارية والقواعد المنظمة للاستثمار الأجنبي في الأوراق المالية والفقرة (ج) من المادة التاسعة والثلاثين من لائحة مؤسسات السوق المالية",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27343",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27345.json",
+    "title": "إضافة فقرة إلى المادة الخامسة عشرة من قواعد طرح الأوراق المالية والالتزامات المستمرة وتعريف إلى قائمة المصطلحات المستخدمة في لوائح هيئة السوق المالية وقواعدها",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27345",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27346.json",
+    "title": "القواعد المنظمة للاستثمار الأجنبي في الأوراق المالية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27346",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27414.json",
+    "title": "اعتماد لائحة المقاصة النهائية وترتيبات الضمان المرتبطة بها",
+    "kind": "هيئات",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27414",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27415.json",
+    "title": "لائحة المقاصة النهائية وترتيبات الضمان المرتبطة بها",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27415",
+    "law_articles": [
+     {
+      "article": "الرابعة عشرة بعد المئتين",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     },
+     {
+      "article": "الثانية",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     },
+     {
+      "article": "الرابعة عشرة بعد المائتين",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     }
+    ],
+    "primary": false
    }
   ],
   "decisions": [
@@ -1259,6 +1377,32 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002167",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27293.json",
+    "title": "نظام تملك غير السعوديين للعقار",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27293",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27344.json",
+    "title": "تعليمات الحسابات الاستثمارية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27344",
+    "law_articles": [
+     {
+      "article": "الثلاثين",
+      "law": "نظام والمادة التاسعة والعشرين من لائحة مؤسسات السوق المالية",
+      "law_slug": null
+     }
+    ],
+    "primary": false
    }
   ]
  },
@@ -1481,6 +1625,26 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002380",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27308.json",
+    "title": "تعديل أنظمة التوثيق والتحكيم والمحاماة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27308",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28601.json",
+    "title": "الموافقة على الأحكام النظامية الخاصة بضبط العلاقة بين المؤجر والمستأجر",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-07",
+    "url": "https://www.uqn.gov.sa/details?p=28601",
+    "law_articles": [],
+    "primary": true
    }
   ]
  },
@@ -1692,6 +1856,26 @@
    },
    {
     "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27293.json",
+    "title": "نظام تملك غير السعوديين للعقار",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27293",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28621.json",
+    "title": "الموافقة على نقل صلاحية إصدار تراخيص مهنة الاستشارات الكيميائية من وزارة التجارة إلى وزارة الطاقة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28621",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
     "file": "decisions\\uqn-old\\json\\28785.json",
     "title": "مرسوم ملكي رقم (م/140) وتاريخ 1447/07/16هـ",
     "kind": "مراسيم ملكية",
@@ -1857,7 +2041,18 @@
  "enforcement-before-grievances-law": {
   "name": "نظام التنفيذ أمام ديوان المظالم",
   "status": "ساري",
-  "regulations": [],
+  "regulations": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27295.json",
+    "title": "تعديل وحذف في اللائحة التنفيذية لنظام التنفيذ أمام ديوان المظالم",
+    "kind": "هيئات",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27295",
+    "law_articles": [],
+    "primary": true
+   }
+  ],
   "decisions": [
    {
     "source": "uqn",
@@ -1896,6 +2091,42 @@
     "url": "https://mc.gov.sa/ar/Regulations/pages/details.aspx?lawId=8315eeb4-4daa-4070-a844-a82300c5e268",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27308.json",
+    "title": "تعديل أنظمة التوثيق والتحكيم والمحاماة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27308",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27309.json",
+    "title": "مرسوم ملكي رقم (م/21) وتاريخ 1447 /01 /26هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27309",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
    }
   ]
  },
@@ -1928,6 +2159,32 @@
     "url": "https://mc.gov.sa/ar/Regulations/pages/details.aspx?lawId=b0d2e8b7-55e2-4dee-9816-a98700b3b1b7",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27415.json",
+    "title": "لائحة المقاصة النهائية وترتيبات الضمان المرتبطة بها",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27415",
+    "law_articles": [
+     {
+      "article": "الرابعة عشرة بعد المئتين",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     },
+     {
+      "article": "الثانية",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     },
+     {
+      "article": "الرابعة عشرة بعد المائتين",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     }
+    ],
+    "primary": false
    }
   ],
   "decisions": [
@@ -2038,6 +2295,42 @@
      }
     ],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27308.json",
+    "title": "تعديل أنظمة التوثيق والتحكيم والمحاماة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27308",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27309.json",
+    "title": "مرسوم ملكي رقم (م/21) وتاريخ 1447 /01 /26هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27309",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
    }
   ]
  },
@@ -2413,6 +2706,32 @@
     "date": "2020-04-12",
     "url": "https://mc.gov.sa/ar/Regulations/pages/details.aspx?lawId=a2327497-58d7-49dc-acf1-ac6300e9a389",
     "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27415.json",
+    "title": "لائحة المقاصة النهائية وترتيبات الضمان المرتبطة بها",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27415",
+    "law_articles": [
+     {
+      "article": "الرابعة عشرة بعد المئتين",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     },
+     {
+      "article": "الثانية",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     },
+     {
+      "article": "الرابعة عشرة بعد المائتين",
+      "law": "نظام الإفلاس",
+      "law_slug": "bankruptcy-law"
+     }
+    ],
     "primary": true
    }
   ],
@@ -2797,6 +3116,42 @@
      }
     ],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28583.json",
+    "title": "الموافقة على تمديد صلاحية معالي وزير المالية في الاستثناء من أحكام نظام المنافسات والمشتريات الحكومية",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-10-31",
+    "url": "https://www.uqn.gov.sa/details?p=28583",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28584.json",
+    "title": "مرسوم ملكي رقم (م/86) وتاريخ 1447/05/05هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-10-31",
+    "url": "https://www.uqn.gov.sa/details?p=28584",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
    }
   ]
  },
@@ -2818,6 +3173,26 @@
     "kind": "decision",
     "date": "2017-08-21",
     "url": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/ministerial-decisions/122595",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27429.json",
+    "title": "الموافقة على برنامج الجمعيات الادخارية الاختيارية للمشمولين بالأنظمة التأمينية التي تديرها المؤسسة العامة للتأمينات الاجتماعية",
+    "kind": "قرارات وزارية",
+    "date": "2025-09-08",
+    "url": "https://www.uqn.gov.sa/details?p=27429",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27535.json",
+    "title": "تعديل تنظيم صندوق التنمية الوطني",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-10-17",
+    "url": "https://www.uqn.gov.sa/details?p=27535",
     "law_articles": [],
     "primary": true
    }
@@ -3704,6 +4079,369 @@
     "kind": "مراسيم ملكية",
     "date": "2026-12-04",
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002548",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27148.json",
+    "title": "صدور عدد من الأوامر الملكية بتعيين وإعفاء مسؤولين",
+    "kind": "أوامر ملكية",
+    "date": "2025-05-08",
+    "url": "https://www.uqn.gov.sa/details?p=27148",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27270.json",
+    "title": "مرسوم ملكي رقم (م/6) وتاريخ 1447/01/13هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27270",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     },
+     {
+      "article": "الحادية والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     },
+     {
+      "article": "الحادية والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27291.json",
+    "title": "مرسوم ملكي رقم (م/14) وتاريخ 1447/01/19هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27291",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27309.json",
+    "title": "مرسوم ملكي رقم (م/21) وتاريخ 1447 /01 /26هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27309",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27340.json",
+    "title": "مرسوم ملكي رقم (م/29) وتاريخ 10 /02/ 1447هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27340",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27422.json",
+    "title": "مرسوم ملكي رقم (م/50) وتاريخ 1447/03/02هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27422",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     },
+     {
+      "article": "الرابعة والسبعين",
+      "law": "نظام المرور",
+      "law_slug": "traffic-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27459.json",
+    "title": "مرسوم ملكي رقم (م/56) وتاريخ 1447/03/12هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27459",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27464.json",
+    "title": "مرسوم ملكي رقم (م/58) وتاريخ 1447/03/15هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27464",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28584.json",
+    "title": "مرسوم ملكي رقم (م/86) وتاريخ 1447/05/05هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-10-31",
+    "url": "https://www.uqn.gov.sa/details?p=28584",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28600.json",
+    "title": "مرسوم ملكي رقم (م/73) وتاريخ  02/04/1447هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-11-07",
+    "url": "https://www.uqn.gov.sa/details?p=28600",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28619.json",
+    "title": "مرسوم ملكي رقم (م/89) وتاريخ 1447/05/12هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28619",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28660.json",
+    "title": "مرسوم ملكي رقم (م/102) وتاريخ 1447/05/26هـ",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-28",
+    "url": "https://www.uqn.gov.sa/details?p=28660",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28702.json",
+    "title": "مرسوم ملكي رقم (م/122) وتاريخ 1447/06/10هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28702",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28705.json",
+    "title": "مرسوم ملكي رقم (م/121) وتاريخ  1447/06/10هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28705",
     "law_articles": [
      {
       "article": "السبعين",
@@ -4810,6 +5548,432 @@
    },
    {
     "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27191.json",
+    "title": "الموافقة على تنظيم الهيئة العامة للطيران المدني",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-05-23",
+    "url": "https://www.uqn.gov.sa/details?p=27191",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27270.json",
+    "title": "مرسوم ملكي رقم (م/6) وتاريخ 1447/01/13هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27270",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     },
+     {
+      "article": "الحادية والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     },
+     {
+      "article": "الحادية والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27291.json",
+    "title": "مرسوم ملكي رقم (م/14) وتاريخ 1447/01/19هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27291",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27309.json",
+    "title": "مرسوم ملكي رقم (م/21) وتاريخ 1447 /01 /26هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27309",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27340.json",
+    "title": "مرسوم ملكي رقم (م/29) وتاريخ 10 /02/ 1447هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27340",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27385.json",
+    "title": "مرسوم ملكي رقم (م/51) وتاريخ 1447/03/02هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-29",
+    "url": "https://www.uqn.gov.sa/details?p=27385",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الحادية عشرة",
+      "law": "نظام الغرف التجارية الصادر بالمرسوم الملكي رقم",
+      "law_slug": "chambers-of-commerce-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27422.json",
+    "title": "مرسوم ملكي رقم (م/50) وتاريخ 1447/03/02هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27422",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     },
+     {
+      "article": "الرابعة والسبعين",
+      "law": "نظام المرور",
+      "law_slug": "traffic-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27423.json",
+    "title": "إحلال عبارة وزارة البلديات والإسكان محل عبارة وزارة الشؤون البلدية والقروية والإسكان",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27423",
+    "law_articles": [
+     {
+      "article": "24",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27459.json",
+    "title": "مرسوم ملكي رقم (م/56) وتاريخ 1447/03/12هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27459",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27464.json",
+    "title": "مرسوم ملكي رقم (م/58) وتاريخ 1447/03/15هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27464",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28582.json",
+    "title": "تعديل تعريف الوزير الوارد في المادة الأولى من نظام مهنة المحاسبة والمراجعة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-10-31",
+    "url": "https://www.uqn.gov.sa/details?p=28582",
+    "law_articles": [
+     {
+      "article": "24",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الأولى",
+      "law": "نظام مهنة المحاسبة والمراجعة -الصادر بالمرسوم الملكي رقم",
+      "law_slug": "accounting-and-auditing-profession-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28584.json",
+    "title": "مرسوم ملكي رقم (م/86) وتاريخ 1447/05/05هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-10-31",
+    "url": "https://www.uqn.gov.sa/details?p=28584",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28600.json",
+    "title": "مرسوم ملكي رقم (م/73) وتاريخ  02/04/1447هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-11-07",
+    "url": "https://www.uqn.gov.sa/details?p=28600",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28619.json",
+    "title": "مرسوم ملكي رقم (م/89) وتاريخ 1447/05/12هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28619",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28660.json",
+    "title": "مرسوم ملكي رقم (م/102) وتاريخ 1447/05/26هـ",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-28",
+    "url": "https://www.uqn.gov.sa/details?p=28660",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28702.json",
+    "title": "مرسوم ملكي رقم (م/122) وتاريخ 1447/06/10هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28702",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28705.json",
+    "title": "مرسوم ملكي رقم (م/121) وتاريخ  1447/06/10هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28705",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
     "file": "decisions\\uqn-old\\json\\28746.json",
     "title": "مرسوم ملكي رقم (م/125) وتاريخ 1447/07/08هـ",
     "kind": "مراسيم ملكية",
@@ -4924,6 +6088,16 @@
   "status": "ساري",
   "regulations": [],
   "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27148.json",
+    "title": "صدور عدد من الأوامر الملكية بتعيين وإعفاء مسؤولين",
+    "kind": "أوامر ملكية",
+    "date": "2025-05-08",
+    "url": "https://www.uqn.gov.sa/details?p=27148",
+    "law_articles": [],
+    "primary": false
+   },
    {
     "source": "uqn-old",
     "file": "decisions\\uqn-old\\json\\28842.json",
@@ -5219,6 +6393,16 @@
     "url": "https://www.uqn.gov.sa/details?p=27421",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27421.json",
+    "title": "إضافة وتعديل بعض مواد اللائحة التنفيذية لنظام المتفجرات والمفرقعات",
+    "kind": "قرارات وزارية",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27421",
+    "law_articles": [],
+    "primary": true
    }
   ],
   "decisions": []
@@ -5299,6 +6483,53 @@
     "date": "2026-08-21",
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001678",
     "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27420.json",
+    "title": "تعديل المادة الرابعة والسبعين من نظام المرور",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27420",
+    "law_articles": [
+     {
+      "article": "الرابعة والسبعين",
+      "law": "نظام المرور",
+      "law_slug": "traffic-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27422.json",
+    "title": "مرسوم ملكي رقم (م/50) وتاريخ 1447/03/02هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27422",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     },
+     {
+      "article": "الرابعة والسبعين",
+      "law": "نظام المرور",
+      "law_slug": "traffic-law"
+     }
+    ],
     "primary": false
    }
   ]
@@ -5382,6 +6613,26 @@
     "title": "المادة الثانية من اللائحة التنفيذية لنظام الحراسة الأمنية المدنية الخاصة",
     "kind": "decision",
     "date": null,
+    "url": "https://www.uqn.gov.sa/details?p=27176",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27175.json",
+    "title": "تعديل المادة الثانية من اللائحة التنفيذية لنظام الحراسة الأمنية المدنية الخاصة",
+    "kind": "قرارات وزارية",
+    "date": "2025-05-16",
+    "url": "https://www.uqn.gov.sa/details?p=27175",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27176.json",
+    "title": "المادة الثانية من اللائحة التنفيذية لنظام الحراسة الأمنية المدنية الخاصة",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-05-16",
     "url": "https://www.uqn.gov.sa/details?p=27176",
     "law_articles": [],
     "primary": true
@@ -5523,6 +6774,22 @@
     "date": "2026-07-10",
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001359",
     "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27344.json",
+    "title": "تعليمات الحسابات الاستثمارية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27344",
+    "law_articles": [
+     {
+      "article": "الثلاثين",
+      "law": "نظام والمادة التاسعة والعشرين من لائحة مؤسسات السوق المالية",
+      "law_slug": null
+     }
+    ],
     "primary": true
    }
   ]
@@ -5687,13 +6954,61 @@
     "url": "https://mc.gov.sa/ar/Regulations/pages/details.aspx?lawId=74c1ece6-e321-4dce-a33b-a9ed009c2ef0",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27344.json",
+    "title": "تعليمات الحسابات الاستثمارية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27344",
+    "law_articles": [
+     {
+      "article": "الثلاثين",
+      "law": "نظام والمادة التاسعة والعشرين من لائحة مؤسسات السوق المالية",
+      "law_slug": null
+     }
+    ],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27370.json",
+    "title": "نزع ملكية العقارات الخاصة المعترضة لمشروع المنفعة العامة",
+    "kind": "هيئات",
+    "date": "2025-08-22",
+    "url": "https://www.uqn.gov.sa/details?p=27370",
+    "law_articles": [],
+    "primary": true
    }
   ]
  },
  "emergency-law": {
   "name": "نظام الطوارئ",
   "status": "ساري",
-  "regulations": [],
+  "regulations": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27275.json",
+    "title": "قواعد نظر دعاوى إلغاء القرارات المتعلقة بتطبيق أحكام أوامر الطوارئ",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27275",
+    "law_articles": [
+     {
+      "article": "الرابعة والعشرين",
+      "law": "نظام الطوارئ الصادر بالمرسوم الملكي رقم",
+      "law_slug": "emergency-law"
+     },
+     {
+      "article": "السادسة",
+      "law": "نظام المرافعات أمام ديوان المظالم",
+      "law_slug": "board-of-grievances-procedure-law"
+     }
+    ],
+    "primary": false
+   }
+  ],
   "decisions": []
  },
  "premium-residency-law": {
@@ -5726,6 +7041,16 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001678",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27293.json",
+    "title": "نظام تملك غير السعوديين للعقار",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27293",
+    "law_articles": [],
+    "primary": false
    }
   ]
  },
@@ -6170,6 +7495,48 @@
     "url": "https://mc.gov.sa/ar/Regulations/pages/details.aspx?lawId=bef61bb3-be8b-451b-9f77-a81e00ac45eb",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27385.json",
+    "title": "مرسوم ملكي رقم (م/51) وتاريخ 1447/03/02هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-29",
+    "url": "https://www.uqn.gov.sa/details?p=27385",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الحادية عشرة",
+      "law": "نظام الغرف التجارية الصادر بالمرسوم الملكي رقم",
+      "law_slug": "chambers-of-commerce-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27386.json",
+    "title": "يجوز لوزير التجارة تعيين جميع أعضاء مجلس إدارة الغرفة التجارية وفق شروط",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-08-29",
+    "url": "https://www.uqn.gov.sa/details?p=27386",
+    "law_articles": [
+     {
+      "article": "الحادية عشرة",
+      "law": "نظام الغرف التجارية الصادر بالمرسوم الملكي رقم",
+      "law_slug": "chambers-of-commerce-law"
+     }
+    ],
+    "primary": true
    }
   ]
  },
@@ -6239,9 +7606,67 @@
      }
     ],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27312.json",
+    "title": "تعديل في اللائحة التنفيذية لنظام مهنة المحاسبة والمراجعة",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27312",
+    "law_articles": [
+     {
+      "article": "الثانية والعشرين",
+      "law": "نظام مهنة المحاسبة والمراجعة",
+      "law_slug": "accounting-and-auditing-profession-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27320.json",
+    "title": "تعديل بعض مواد القواعد المنظمة لخدمات المحاسبة",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-08",
+    "url": "https://www.uqn.gov.sa/details?p=27320",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27324.json",
+    "title": "تعديل بعض مواد القواعد المنظمة لخدمات محاسبة الزكاة والضريبة",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-08",
+    "url": "https://www.uqn.gov.sa/details?p=27324",
+    "law_articles": [],
+    "primary": true
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28582.json",
+    "title": "تعديل تعريف الوزير الوارد في المادة الأولى من نظام مهنة المحاسبة والمراجعة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-10-31",
+    "url": "https://www.uqn.gov.sa/details?p=28582",
+    "law_articles": [
+     {
+      "article": "24",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الأولى",
+      "law": "نظام مهنة المحاسبة والمراجعة -الصادر بالمرسوم الملكي رقم",
+      "law_slug": "accounting-and-auditing-profession-law"
+     }
+    ],
+    "primary": true
+   }
+  ]
  },
  "privatization-law": {
   "name": "نظام التخصيص",
@@ -6272,6 +7697,32 @@
     "date": null,
     "url": "https://momah.gov.sa/sites/default/files/2025-10/allayht%20altnfydhyt%20lnzam%20tsnyf%20almqawlyn.pdf",
     "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27424.json",
+    "title": "تعديل اللائحة التنفيذية لنظام تصنيف المقاولين",
+    "kind": "قرارات وزارية",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27424",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27425.json",
+    "title": "اللائحة التنفيذية لنظام تصنيف المقاولين",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-09-05",
+    "url": "https://www.uqn.gov.sa/details?p=27425",
+    "law_articles": [
+     {
+      "article": "الرابعة عشرة",
+      "law": "نظام فإن على المفتشين للقيام بالمهام الموكلة إليهم ما يلي:",
+      "law_slug": null
+     }
+    ],
     "primary": true
    }
   ],
@@ -6383,7 +7834,44 @@
   "name": "نظام الإحصاء",
   "status": "ساري",
   "regulations": [],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27339.json",
+    "title": "نظام الإحصاء",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27339",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27340.json",
+    "title": "مرسوم ملكي رقم (م/29) وتاريخ 10 /02/ 1447هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27340",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   }
+  ]
  },
  "geographical-indications-protection-law": {
   "name": "نظام حماية المؤشرات الجغرافية",
@@ -6432,7 +7920,60 @@
     "primary": true
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28660.json",
+    "title": "مرسوم ملكي رقم (م/102) وتاريخ 1447/05/26هـ",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-28",
+    "url": "https://www.uqn.gov.sa/details?p=28660",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28661.json",
+    "title": "الموافقة على نظام حماية المؤشرات الجغرافية",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-28",
+    "url": "https://www.uqn.gov.sa/details?p=28661",
+    "law_articles": [
+     {
+      "article": "الخامسة والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28662.json",
+    "title": "نظام حماية المؤشرات الجغرافية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-11-28",
+    "url": "https://www.uqn.gov.sa/details?p=28662",
+    "law_articles": [],
+    "primary": true
+   }
+  ]
  },
  "saudi-decorations-law": {
   "name": "نظام الأوسمة السعودية",
@@ -6528,7 +8069,71 @@
   "name": "نظام مقدمي خدمة حجاج الخارج",
   "status": "ساري",
   "regulations": [],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28619.json",
+    "title": "مرسوم ملكي رقم (م/89) وتاريخ 1447/05/12هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28619",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28620.json",
+    "title": "الموافقة على تعديل بعض مواد نظام مقدمي خدمة حجاج الخارج",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28620",
+    "law_articles": [
+     {
+      "article": "العاشرة",
+      "law": "نظام مقدمي خدمة حجاج الخارج",
+      "law_slug": "foreign-pilgrims-service-providers-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28623.json",
+    "title": "تعديل بعض مواد نظام مقدمي خدمة حجاج الخارج",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28623",
+    "law_articles": [
+     {
+      "article": "الأولى",
+      "law": "نظام ممارسة تقديم الخدمة بنفسها",
+      "law_slug": null
+     },
+     {
+      "article": "الأولى",
+      "law": "نظام للحجاج- يراعى فيه احتياج الحاج",
+      "law_slug": null
+     }
+    ],
+    "primary": true
+   }
+  ]
  },
  "roads-and-buildings-law": {
   "name": "نظام الطرق والمباني",
@@ -6574,7 +8179,28 @@
  "municipalities-and-villages-law": {
   "name": "نظام البلديات والقرى",
   "status": "ساري",
-  "regulations": [],
+  "regulations": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27252.json",
+    "title": "لائحة انتخابات رؤساء الحِرف والمهن ونوابهم",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-11",
+    "url": "https://www.uqn.gov.sa/details?p=27252",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27253.json",
+    "title": "اعتماد لائحة انتخابات رؤساء الحرف والمهن ونوابهم",
+    "kind": "قرارات وزارية",
+    "date": "2025-07-11",
+    "url": "https://www.uqn.gov.sa/details?p=27253",
+    "law_articles": [],
+    "primary": true
+   }
+  ],
   "decisions": []
  },
  "public-utilities-protection-law": {
@@ -6598,7 +8224,18 @@
   "name": "نظام تملك غير السعوديين للعقار واستثماره",
   "status": "ساري",
   "regulations": [],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27292.json",
+    "title": "الموافقة على نظام تملك غير السعوديين للعقار",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27292",
+    "law_articles": [],
+    "primary": true
+   }
+  ]
  },
  "real-estate-units-ownership-and-subdivision-law": {
   "name": "نظام ملكية الوحدات العقارية وفرزها",
@@ -6697,6 +8334,22 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002511",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27368.json",
+    "title": "اعتماد اللائحة التنفيذية لرسوم الأراضي البيضاء",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-22",
+    "url": "https://www.uqn.gov.sa/details?p=27368",
+    "law_articles": [
+     {
+      "article": "الثالثة عشرة",
+      "law": "نظام -المشار إليه- بموجب محضرها رقم",
+      "law_slug": null
+     }
+    ],
+    "primary": true
    }
   ],
   "decisions": [
@@ -6776,7 +8429,18 @@
  "waste-management-law": {
   "name": "نظام إدارة النفايات",
   "status": "ساري",
-  "regulations": [],
+  "regulations": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27315.json",
+    "title": "الموافقة على اعتماد الضوابط والأدلة الفنية لنظام إدارة النفايات ولائحته التنفيذية",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27315",
+    "law_articles": [],
+    "primary": true
+   }
+  ],
   "decisions": [
    {
     "source": "uqn",
@@ -6820,6 +8484,38 @@
      {
       "article": "الثانية والعشرين",
       "law": "نظام إدارة النفايات -الصادر بالمرسوم الملكي رقم",
+      "law_slug": "waste-management-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27313.json",
+    "title": "اعتماد الضوابط والأدلة الفنية لإدارة نفايات مسالخ المواشي والدواجن والاشتراطات للمبادرات التطوعية في قطاع إدارة النفايات",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27313",
+    "law_articles": [
+     {
+      "article": "السادسة",
+      "law": "نظام إدارة النفايات",
+      "law_slug": "waste-management-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27314.json",
+    "title": "الموافقة على اعتماد الملحق رقم (1) للدليل الفني لتصميم وإنشاء وتشغيل المرادم",
+    "kind": "قرارات وزارية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27314",
+    "law_articles": [
+     {
+      "article": "العاشرة",
+      "law": "نظام إدارة النفايات",
       "law_slug": "waste-management-law"
      }
     ],
@@ -6869,7 +8565,18 @@
   "name": "نظام الوساطة العقارية",
   "status": "ساري",
   "regulations": [],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28601.json",
+    "title": "الموافقة على الأحكام النظامية الخاصة بضبط العلاقة بين المؤجر والمستأجر",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-11-07",
+    "url": "https://www.uqn.gov.sa/details?p=28601",
+    "law_articles": [],
+    "primary": false
+   }
+  ]
  },
  "state-property-leasing-law": {
   "name": "نظام استئجار الدولة للعقار",
@@ -6937,7 +8644,64 @@
     "primary": true
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27291.json",
+    "title": "مرسوم ملكي رقم (م/14) وتاريخ 1447/01/19هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27291",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27293.json",
+    "title": "نظام تملك غير السعوديين للعقار",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27293",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27296.json",
+    "title": "إلغاء المادة الخامسة عشرة من تنظيم هيئة المدن والمناطق الاقتصادية الخاصة",
+    "kind": "أوامر ملكية",
+    "date": "2025-07-25",
+    "url": "https://www.uqn.gov.sa/details?p=27296",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27342.json",
+    "title": "الموافقة على استخدام الهوية الرقمية للسماح لغير السعوديين غير المقيمين في المملكة بتملك العقار في المملكة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-08-15",
+    "url": "https://www.uqn.gov.sa/details?p=27342",
+    "law_articles": [],
+    "primary": true
+   }
+  ]
  },
  "expropriation-for-public-interest-law": {
   "name": "نظام نزع ملكية العقارات للمصلحة العامة ووضع اليد المؤقت على العقارات",
@@ -6964,7 +8728,60 @@
     "primary": true
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27459.json",
+    "title": "مرسوم ملكي رقم (م/56) وتاريخ 1447/03/12هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27459",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27460.json",
+    "title": "الموافقة على نظام نزع ملكية العقارات للمصلحة العامة ووضع اليد المؤقت على العقارات",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27460",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27461.json",
+    "title": "نظام نزع ملكية العقارات للمصلحة العامة ووضع اليد المؤقت على العقارات",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-09-19",
+    "url": "https://www.uqn.gov.sa/details?p=27461",
+    "law_articles": [
+     {
+      "article": "الرابعة عشرة",
+      "law": "نظام والمتوافقة مع معايير وأدلة التقييم",
+      "law_slug": null
+     }
+    ],
+    "primary": true
+   }
+  ]
  },
  "military-retirement-law": {
   "name": "نظام التقاعد العسكري",
@@ -7036,6 +8853,46 @@
    },
    {
     "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27148.json",
+    "title": "صدور عدد من الأوامر الملكية بتعيين وإعفاء مسؤولين",
+    "kind": "أوامر ملكية",
+    "date": "2025-05-08",
+    "url": "https://www.uqn.gov.sa/details?p=27148",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27256.json",
+    "title": "تعيين الدكتور ماجد بن إبراهيم الفياض مستشارا بالديوان الملكي بالمرتبة الممتازة",
+    "kind": "أوامر ملكية",
+    "date": "2025-07-09",
+    "url": "https://www.uqn.gov.sa/details?p=27256",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27349.json",
+    "title": "صدور أوامر ملكية بإعفاء مسؤولين",
+    "kind": "أوامر ملكية",
+    "date": "2025-08-17",
+    "url": "https://www.uqn.gov.sa/details?p=27349",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28553.json",
+    "title": "تعيين فضيلة الشيخ الدكتور صالح بن فوزان الفوزان مفتيا عاما للمملكة العربية السعودية",
+    "kind": "أوامر ملكية",
+    "date": "2025-10-22",
+    "url": "https://www.uqn.gov.sa/details?p=28553",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
     "file": "decisions\\uqn-old\\json\\28842.json",
     "title": "أوامر ملكية بتعيين وإعفاء مسؤولين",
     "kind": "أوامر ملكية",
@@ -7055,7 +8912,18 @@
  "civil-service-law": {
   "name": "نظام الخدمة المدنية",
   "status": "ساري",
-  "regulations": [],
+  "regulations": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27436.json",
+    "title": "قواعد تحديد درجات إركاب الموظفين والعاملين في الأجهزة العامة من مدنيين وعسكريين",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-09-12",
+    "url": "https://www.uqn.gov.sa/details?p=27436",
+    "law_articles": [],
+    "primary": true
+   }
+  ],
   "decisions": [
    {
     "source": "uqn",
@@ -7091,6 +8959,16 @@
       "law_slug": "council-of-ministers-law"
      }
     ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27254.json",
+    "title": "تعديل قرار مجلس الوزراء رقم 532 وتاريخ 1445/7/4هـ",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-07-11",
+    "url": "https://www.uqn.gov.sa/details?p=27254",
+    "law_articles": [],
     "primary": true
    }
   ]
@@ -7366,7 +9244,81 @@
     "primary": true
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27188.json",
+    "title": "الموافقة على الكود السعودي لمصادر المياه واستخداماتها",
+    "kind": "قرارات وزارية",
+    "date": "2025-05-23",
+    "url": "https://www.uqn.gov.sa/details?p=27188",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27189.json",
+    "title": "الكود السعودي لمصادر المياه واستخداماتها",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-05-23",
+    "url": "https://www.uqn.gov.sa/details?p=27189",
+    "law_articles": [
+     {
+      "article": "الخامسة عشرة",
+      "law": "نظام الأساسي للحكم نصّت على أنَّه: «لا يجوز منح امتياز أو اس",
+      "law_slug": null
+     },
+     {
+      "article": "الثانية والعشرين",
+      "law": "نظام الأساسي للحكم نصت على أن «يتم تحقيق التنمية الاقتصادية ",
+      "law_slug": null
+     },
+     {
+      "article": "الثانية والثلاثون",
+      "law": "نظام الأساسي للحكم على أن: «تعمل الدولة على المحافظة على الب",
+      "law_slug": null
+     },
+     {
+      "article": "الأولى",
+      "law": "نظام المياه",
+      "law_slug": "water-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27276.json",
+    "title": "الموافقة على ضوابط إصدار رخص حفر الآبار الجديدة على الرف الرسوبي",
+    "kind": "قرارات وزارية",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27276",
+    "law_articles": [
+     {
+      "article": "التاسعة",
+      "law": "نظام المياه الصادر بالمرسوم الملكي رقم",
+      "law_slug": "water-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27277.json",
+    "title": "الموافقة على تمديد مهلة الحصول على رخص استخدام مصادر المياه الجوفية",
+    "kind": "قرارات وزارية",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27277",
+    "law_articles": [
+     {
+      "article": "التاسعة",
+      "law": "نظام المياه الصادر بالمرسوم الملكي رقم",
+      "law_slug": "water-law"
+     }
+    ],
+    "primary": true
+   }
+  ]
  },
  "environment-law": {
   "name": "نظام البيئة",
@@ -7556,6 +9508,37 @@
     "kind": "لوائح وأنظمة",
     "date": "2026-10-09",
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002063",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27212.json",
+    "title": "اعتماد دليل ضوابط المنشآت الواقعة بأسواق النفع العام للخضار والفواكه واللحوم والبيض والأسماك",
+    "kind": "قرارات وزارية",
+    "date": "2025-06-27",
+    "url": "https://www.uqn.gov.sa/details?p=27212",
+    "law_articles": [
+     {
+      "article": "السادسة والثلاثين",
+      "law": "نظام الزراعة الصادر بالمرسوم الملكي رقم",
+      "law_slug": "agriculture-law"
+     },
+     {
+      "article": "الخامسة والثلاثين",
+      "law": "نظام الزراعة",
+      "law_slug": "agriculture-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27218.json",
+    "title": "ضوابط المنشآت الواقعة بأسواق النفع العام للخضار والفواكه واللحوم والبيض والأسماك",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-06-27",
+    "url": "https://www.uqn.gov.sa/details?p=27218",
     "law_articles": [],
     "primary": true
    }
@@ -7765,13 +9748,72 @@
     "primary": false
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27308.json",
+    "title": "تعديل أنظمة التوثيق والتحكيم والمحاماة",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27308",
+    "law_articles": [],
+    "primary": false
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27309.json",
+    "title": "مرسوم ملكي رقم (م/21) وتاريخ 1447 /01 /26هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-08-01",
+    "url": "https://www.uqn.gov.sa/details?p=27309",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": false
+   }
+  ]
  },
  "personal-status-law": {
   "name": "نظام الأحوال الشخصية",
   "status": "ساري",
   "regulations": [],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28623.json",
+    "title": "تعديل بعض مواد نظام مقدمي خدمة حجاج الخارج",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-11-14",
+    "url": "https://www.uqn.gov.sa/details?p=28623",
+    "law_articles": [
+     {
+      "article": "الأولى",
+      "law": "نظام ممارسة تقديم الخدمة بنفسها",
+      "law_slug": null
+     },
+     {
+      "article": "الأولى",
+      "law": "نظام للحجاج- يراعى فيه احتياج الحاج",
+      "law_slug": null
+     }
+    ],
+    "primary": false
+   }
+  ]
  },
  "antiquities-museums-and-urban-heritage-law": {
   "name": "نظام الآثار والمتاحف والتراث العمراني",
@@ -8120,7 +10162,24 @@
   "name": "نظام الهيئة العامة للغذاء والدواء",
   "status": "ساري",
   "regulations": [],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27152.json",
+    "title": "تعديل المادة (السادسة) من نظام الهيئة العامة للغذاء والدواء",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-05-09",
+    "url": "https://www.uqn.gov.sa/details?p=27152",
+    "law_articles": [
+     {
+      "article": "السادسة",
+      "law": "نظام الهيئة العامة للغذاء والدواء -الصادر بالمرسوم الملكي رق",
+      "law_slug": "food-and-drug-authority-law"
+     }
+    ],
+    "primary": true
+   }
+  ]
  },
  "research-ethics-on-living-creatures-law": {
   "name": "نظام أخلاقيات البحث على المخلوقات الحية",
@@ -8585,6 +10644,48 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002397",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27209.json",
+    "title": "اعتماد تعديل وثيقة دليل تقديم الخدمة الكهربائية",
+    "kind": "هيئات",
+    "date": "2025-06-20",
+    "url": "https://www.uqn.gov.sa/details?p=27209",
+    "law_articles": [
+     {
+      "article": "الرابعة",
+      "law": "نظام الكهرباء",
+      "law_slug": "electricity-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27249.json",
+    "title": "دليل معايير مستوى الخدمة الكهربائية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-07-11",
+    "url": "https://www.uqn.gov.sa/details?p=27249",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27250.json",
+    "title": "اعتماد تعديل وثيقة دليل معايير مستوى الخدمة الكهربائية",
+    "kind": "هيئات",
+    "date": "2025-07-11",
+    "url": "https://www.uqn.gov.sa/details?p=27250",
+    "law_articles": [
+     {
+      "article": "الرابعة",
+      "law": "نظام الكهرباء",
+      "law_slug": "electricity-law"
+     }
+    ],
+    "primary": true
    }
   ]
  },
@@ -8829,6 +10930,16 @@
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002326",
     "law_articles": [],
     "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27371.json",
+    "title": "قواعد المستفيد الحقيقي للجمعيات والمؤسسات الأهلية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-08-22",
+    "url": "https://www.uqn.gov.sa/details?p=27371",
+    "law_articles": [],
+    "primary": true
    }
   ],
   "decisions": [
@@ -8869,6 +10980,42 @@
     "kind": "الديوان الملكي",
     "date": "2026-11-06",
     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4002314",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27271.json",
+    "title": "تكون وزارة التعليم هي الجهة المشرفة فنياً على جمعية الكشافة العربية السعودية",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-07-18",
+    "url": "https://www.uqn.gov.sa/details?p=27271",
+    "law_articles": [
+     {
+      "article": "الخامسة",
+      "law": "نظام الجمعية الأساسي",
+      "law_slug": null
+     },
+     {
+      "article": "الحادية والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     },
+     {
+      "article": "الحادية والعشرين",
+      "law": "نظام المشار إليه في البند",
+      "law_slug": null
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\27533.json",
+    "title": "الموافقة على إنشاء مؤسسة مركز الرياض للتقنية الحيوية",
+    "kind": "هيئات",
+    "date": "2025-10-17",
+    "url": "https://www.uqn.gov.sa/details?p=27533",
     "law_articles": [],
     "primary": true
    }
@@ -9905,7 +12052,54 @@
     "primary": false
    }
   ],
-  "decisions": []
+  "decisions": [
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28702.json",
+    "title": "مرسوم ملكي رقم (م/122) وتاريخ 1447/06/10هـ",
+    "kind": "مراسيم ملكية",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28702",
+    "law_articles": [
+     {
+      "article": "السبعين",
+      "law": "نظام الأساسي للحكم",
+      "law_slug": null
+     },
+     {
+      "article": "العشرين",
+      "law": "نظام مجلس الوزراء",
+      "law_slug": "council-of-ministers-law"
+     },
+     {
+      "article": "الثامنة عشرة",
+      "law": "نظام مجلس الشورى",
+      "law_slug": "shura-council-law"
+     }
+    ],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28703.json",
+    "title": "الموافقة على مشروع نظام الرقابة المالية",
+    "kind": "قرارات مجلس الوزراء",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28703",
+    "law_articles": [],
+    "primary": true
+   },
+   {
+    "source": "uqn-old",
+    "file": "decisions\\uqn-old\\json\\28704.json",
+    "title": "مشروع نظام الرقابة المالية",
+    "kind": "لوائح وأنظمة",
+    "date": "2025-12-12",
+    "url": "https://www.uqn.gov.sa/details?p=28704",
+    "law_articles": [],
+    "primary": true
+   }
+  ]
  },
  "automobile-syndicate-law": {
   "name": "نظام نقابة السيارات",
