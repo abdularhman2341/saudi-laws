@@ -89,35 +89,56 @@ def hrsd():
         write("hrsd", r["dir"], rec); n += 1
     return n
 
+def uqn_rec(p, raw_page, url):
+    s = open(p, encoding="utf-8").read()
+    h1 = re.findall(r'<h1 class="article-title">(.*?)</h1>', s, re.S)
+    if not h1: return None
+    crumbs = re.findall(r'breadcrumbs-section" title="([^"]*)"', s)
+    date = re.findall(r'date-item">\s*<span>\s*([^<]*)', s)
+    sub = re.findall(r'article-subtitle">(.*?)</p>', s, re.S)
+    i = s.find('id="article-content"'); j = s.find("</article>", i)
+    body = htext(s[s.find(">", i) + 1:j]) if i >= 0 else ""
+    att = re.findall(r'(?:href|src)="(https://www\.uqn\.gov\.sa/cdn/\?url=[^"]+)"', s[i:j] if i >= 0 else "")
+    subtitle = htext(sub[0]) if sub else ""
+    dh = dg = None
+    if date:
+        m = re.match(r"\s*(\d{4})-(\d+)-(\d+)\s+الموافق\s+(\d+)-(\d+)-(\d{4})", date[0])
+        if m: dh = f"{m.group(1)}/{int(m.group(2)):02d}/{int(m.group(3)):02d}"; dg = f"{m.group(6)}-{int(m.group(5)):02d}-{int(m.group(4)):02d}"
+    m = re.search(r"^(.*?)\s+رقم\s*\(?\s*([^)\s]+)\s*\)?\s*(?:و?تاريخ|في)\s*([0-9/‏ ]+)", (subtitle or htext(h1[0])).translate(AR))
+    title = htext(h1[0]); cat = crumbs[-1] if crumbs else None
+    ls = law_slugs(title + chr(10) + body[:3000])
+    return {"title": title, "issuer": m.group(1).strip() if m else None, "instrument": subtitle or None, "category": cat, "crumbs": crumbs,
+            "number": m.group(2) if m else None, "date_hijri": dh, "date_gregorian": dg, "date_kind": "gazette publication",
+            "instrument_date_hijri": re.sub(r"[^0-9/]", "", m.group(3)) if m else None,
+            "source_url": url, "sha256": sha(p), "raw": {"page": raw_page, "attachments": att},
+            "law_slug": ls[0] if ls else None, "law_slugs": ls, "law_articles": law_articles(body), "articles": articles_of(body), "text": body or None}
+
 def uqn():
     base = os.path.join(ROOT, "uqn"); n = 0; cats = {}
     for fn in sorted(os.listdir(os.path.join(base, "_pages", "pages"))):
         id_ = fn[:-5]
         if not id_.isdigit(): continue
-        p = os.path.join(base, "_pages", "pages", fn); s = open(p, encoding="utf-8").read()
-        h1 = re.findall(r'<h1 class="article-title">(.*?)</h1>', s, re.S)
-        if not h1: continue
-        crumbs = re.findall(r'breadcrumbs-section" title="([^"]*)"', s)
-        date = re.findall(r'date-item">\s*<span>\s*([^<]*)', s)
-        sub = re.findall(r'article-subtitle">(.*?)</p>', s, re.S)
-        i = s.find('id="article-content"'); j = s.find("</article>", i)
-        body = htext(s[s.find(">", i) + 1:j]) if i >= 0 else ""
-        att = re.findall(r'(?:href|src)="(https://www\.uqn\.gov\.sa/cdn/\?url=[^"]+)"', s[i:j] if i >= 0 else "")
-        subtitle = htext(sub[0]) if sub else ""
-        dh = dg = None
-        if date:
-            m = re.match(r"\s*(\d{4})-(\d+)-(\d+)\s+الموافق\s+(\d+)-(\d+)-(\d{4})", date[0])
-            if m: dh = f"{m.group(1)}/{int(m.group(2)):02d}/{int(m.group(3)):02d}"; dg = f"{m.group(6)}-{int(m.group(5)):02d}-{int(m.group(4)):02d}"
-        m = re.search(r"^(.*?)\s+رقم\s*\(?\s*([^)\s]+)\s*\)?\s*(?:و?تاريخ|في)\s*([0-9/\u200f ]+)", (subtitle or htext(h1[0])).translate(AR))
-        title = htext(h1[0]); cat = crumbs[-1] if crumbs else None; cats[cat] = cats.get(cat, 0) + 1
-        ls = law_slugs(title + "\n" + body[:3000])
-        rec = {"title": title, "issuer": m.group(1).strip() if m else None, "instrument": subtitle or None, "category": cat,
-               "number": m.group(2) if m else None, "date_hijri": dh, "date_gregorian": dg, "date_kind": "gazette publication",
-               "instrument_date_hijri": re.sub(r"[^0-9/]", "", m.group(3)) if m else None,
-               "source_url": f"https://www.uqn.gov.sa/decisions-and-regulations/{id_}", "sha256": sha(p), "raw": {"page": f"_pages/pages/{fn}", "attachments": att},
-               "law_slug": ls[0] if ls else None, "law_slugs": ls, "law_articles": law_articles(body), "articles": articles_of(body), "text": body or None}
+        rec = uqn_rec(os.path.join(base, "_pages", "pages", fn), f"_pages/pages/{fn}", f"https://www.uqn.gov.sa/decisions-and-regulations/{id_}")
+        if not rec: continue
+        rec.pop("crumbs"); cats[rec["category"]] = cats.get(rec["category"], 0) + 1
         write("uqn", id_, rec); n += 1
     return n, cats
+
+LEGAL_CRUMBS = ("قرارات وأنظمة",)
+LEGAL_NEWS = ("أوامر ملكية",)
+def uqn_old():
+    """Old-site items (details?p=<id>): keep the decisions-and-regulations section and royal orders."""
+    base = os.path.join(ROOT, "uqn", "_old"); n = 0; cats = {}; skipped = 0
+    for fn in sorted(os.listdir(os.path.join(base, "pages"))):
+        id_ = fn.split(".")[0]
+        p = os.path.join(base, "pages", fn); s = open(p, encoding="utf-8").read()
+        crumbs = re.findall(r'breadcrumbs-section" title="([^"]*)"', s)
+        if not crumbs or not (crumbs[0] in LEGAL_CRUMBS or crumbs[-1] in LEGAL_NEWS): skipped += 1; continue
+        rec = uqn_rec(p, f"_old/pages/{fn}", f"https://www.uqn.gov.sa/details?p={id_}")
+        if not rec: skipped += 1; continue
+        k = " > ".join(rec["crumbs"]); cats[k] = cats.get(k, 0) + 1
+        write("uqn-old", id_, rec); n += 1
+    return n, skipped, cats
 
 def mc():
     base = os.path.join(ROOT, "mc"); n = 0
