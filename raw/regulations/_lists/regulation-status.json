@@ -1,0 +1,2635 @@
+[
+ {
+  "parent": "accounting-and-auditing-profession-law",
+  "title": "نظام مهنة المحاسبة والمراجعة",
+  "status": "found",
+  "documents": [
+   "ncar/accounting-and-auditing-profession-law-er.json",
+   "socpa/accounting-and-auditing-profession-law-er-b.json",
+   "socpa/accounting-and-auditing-profession-law-er.json",
+   "uqn/accounting-and-auditing-profession-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "accredited-valuers-law",
+  "title": "نظام المقيمين المعتمدين",
+  "status": "found",
+  "documents": [
+   "ncar/accredited-valuers-law-er.json",
+   "taqeem/accredited-valuers-law-er.json",
+   "taqeem/accredited-valuers-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "adult-education-and-literacy-law",
+  "title": "نظام تعليم الكبار ومحو الأمية في المملكة العربية السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "BOE catalogue index (raw/boe-all/_index.json) + held decisions hrsd/uqn",
+   "web search (uqn.gov.sa, hrsd.gov.sa, issuing ministry site)"
+  ],
+  "reason": "not online; law (1392) says regulations issued by the minister; none found on moe.gov.sa or BOE"
+ },
+ {
+  "parent": "agriculture-law",
+  "title": "نظام الزراعة",
+  "status": "found",
+  "documents": [
+   "ncar/agriculture-law-er.json",
+   "uqn/agriculture-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "aids-prevention-and-patients-rights-law",
+  "title": "نظام الوقاية من متلازمة العوز المناعي المكتسب (الإيدز) وحقوق المصابين وواجباتهم",
+  "status": "found",
+  "documents": [
+   "moh/aids-prevention-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "alimony-fund-organization",
+  "title": "تنظيم صندوق النفقة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.moj.gov.sa",
+   "laws.boe.gov.sa",
+   "moj.gov.sa",
+   "web search"
+  ],
+  "reason": "regulation exists (board decision) but only unofficial copies found (almutairilaw, qanoniah, almirkaz); no official moj/boe/uqn file located"
+ },
+ {
+  "parent": "animal-feed-law",
+  "title": "نظام الأعلاف",
+  "status": "found",
+  "documents": [
+   "ncar/animal-feed-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "anti-commercial-fraud-law",
+  "title": "نظام مكافحة الغش التجاري",
+  "status": "found",
+  "documents": [
+   "ncar/anti-commercial-fraud-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\9d89fa47-4ddf-4e07-9f5f-a81e00dbe40e.json"
+  ]
+ },
+ {
+  "parent": "anti-smoking-law",
+  "title": "نظام مكافحة التدخين",
+  "status": "found",
+  "documents": [
+   "ncar/anti-smoking-law-er.json",
+   "sfda/anti-smoking-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "antiquities-museums-and-urban-heritage-law",
+  "title": "نظام الآثار والمتاحف والتراث العمراني",
+  "status": "found",
+  "documents": [
+   "uqn/antiquities-museums-and-urban-heritage-law-er.json",
+   "uqn/antiquities-museums-and-urban-heritage-law-fund-er.json",
+   "uqn/antiquities-museums-and-urban-heritage-law-inspection-er.json",
+   "uqn/antiquities-museums-and-urban-heritage-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "audiovisual-media-law",
+  "title": "نظام الإعلام المرئي والمسموع",
+  "status": "found",
+  "documents": [
+   "ncar/audiovisual-media-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "beekeeping-law",
+  "title": "نظام تربية النحل",
+  "status": "found",
+  "documents": [
+   "ncar/beekeeping-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "border-security-law",
+  "title": "نظام أمن الحدود",
+  "status": "found",
+  "documents": [
+   "ncar/border-security-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "breast-milk-substitutes-law",
+  "title": "نظام تداول بدائل حليب الأم",
+  "status": "found",
+  "documents": [
+   "moh/breast-milk-substitutes-law-er.json",
+   "moh/breast-milk-substitutes-law-q1.json",
+   "ncar/breast-milk-substitutes-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "cancelled-registration-vehicles-shops-law",
+  "title": "نظام محلات بيع المركبات الملغى تسجيلها",
+  "status": "found",
+  "documents": [
+   "momah/cancelled-registration-vehicles-shops-law-q1.json",
+   "momah/cancelled-registration-vehicles-shops-requirements.json",
+   "ncar/cancelled-registration-vehicles-shops-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "capital-market-law",
+  "title": "نظام السوق المالية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "cma.gov.sa RulesRegulations/Regulations (web search)",
+   "laws.boe.gov.sa / boe-all index",
+   "cma.org.sa booklet"
+  ],
+  "reason": "no single implementing regulation; art. 6 empowers CMA to issue many regulations (listed on cma.gov.sa/RulesRegulations/Regulations). Held uqn items for the law are CMA regulations/rules, not an ER of the law"
+ },
+ {
+  "parent": "car-and-motorcycle-clubs-law",
+  "title": "نظام أندية السيارات والدراجات النارية",
+  "status": "found",
+  "documents": [
+   "ncar/car-and-motorcycle-clubs-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "cash-and-valuables-transport-law",
+  "title": "نظام مزاولة نقل النقود والمعادن الثمينة والمستندات ذات القيمة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "web search moi.gov.sa/uqn"
+  ],
+  "reason": "regulation (Ministry of Interior) not found on an official site; only third-party copies"
+ },
+ {
+  "parent": "certified-public-accountants-law",
+  "title": "نظام المحاسبين القانونيين",
+  "status": "found",
+  "documents": [
+   "ncar/certified-public-accountants-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "chambers-of-commerce-law",
+  "title": "نظام الغرف التجارية",
+  "status": "found",
+  "documents": [
+   "ncar/chambers-of-commerce-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\1028082c-dec7-4685-ab5a-ad9700d34ac0.json"
+  ]
+ },
+ {
+  "parent": "chemicals-import-and-management-law",
+  "title": "نظام استيراد المواد الكيميائية وإدارتها ( نظام إدارة المواد الكيميائية )",
+  "status": "found",
+  "documents": [
+   "uqn/chemicals-import-and-management-law-er.json",
+   "uqn/chemicals-import-and-management-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "child-protection-law",
+  "title": "نظام حماية الطفل",
+  "status": "found",
+  "documents": [
+   "ncar/child-protection-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/hrsd/json/regulation-039.json"
+  ]
+ },
+ {
+  "parent": "civil-associations-and-foundations-law",
+  "title": "نظام الجمعيات والمؤسسات الأهلية",
+  "status": "found",
+  "documents": [
+   "ncar/civil-associations-and-foundations-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/uqn/json/4000284.json"
+  ]
+ },
+ {
+  "parent": "civil-aviation-law",
+  "title": "نظام الطيران المدني",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "gaca.gov.sa laws and regulations category pages",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "GACA publishes only the tariff ER, economic regulations and GACARs; no general ER of the Civil Aviation Law found"
+ },
+ {
+  "parent": "civil-aviation-tariff-law",
+  "title": "نظام تعريفة الطيران المدني",
+  "status": "found",
+  "documents": [
+   "gaca/civil-aviation-tariff-law-er.json",
+   "ncar/civil-aviation-tariff-law-er.json",
+   "uqn/civil-aviation-tariff-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "civil-defense-volunteers-rights-regulation",
+  "title": "لائحة حقوق وواجبات من يستعان بهم في أعمال الدفاع المدني وعلاقتهم بجهاتهم",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/boe-all/boe-civil-defense-volunteers-rights-regulation.json"
+  ]
+ },
+ {
+  "parent": "civil-service-law",
+  "title": "نظام الخدمة المدنية",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/decisions/hrsd/json/regulation-070.json"
+  ]
+ },
+ {
+  "parent": "civil-status-law",
+  "title": "نظام الأحوال المدنية",
+  "status": "found",
+  "documents": [
+   "ncar/civil-status-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "commercial-books-law",
+  "title": "نظام الدفاتر التجارية",
+  "status": "found",
+  "documents": [
+   "ncar/commercial-books-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\b77b189a-f91d-4dce-8c4c-a845008bea33.json"
+  ]
+ },
+ {
+  "parent": "commercial-courts-law",
+  "title": "نظام المحاكم التجارية",
+  "status": "found",
+  "documents": [
+   "moj/commercial-courts-law-er-draft.json",
+   "ncar/commercial-courts-law-er.json",
+   "qadha/commercial-courts-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "commercial-data-law",
+  "title": "نظام البيانات التجارية",
+  "status": "found",
+  "documents": [
+   "ncar/commercial-data-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\099a4fc7-0d23-4061-95ab-a84000a668d5.json"
+  ]
+ },
+ {
+  "parent": "commercial-pledge-law",
+  "title": "نظام الرهن التجاري",
+  "status": "found",
+  "documents": [
+   "ncar/commercial-pledge-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\3a9d38bf-d6a9-4ff7-bf78-a8420091d085.json"
+  ]
+ },
+ {
+  "parent": "commercial-register-law",
+  "title": "نظام السجل التجاري",
+  "status": "found",
+  "documents": [
+   "ncar/commercial-register-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\d6e0b33d-c923-41fd-9687-b2b900c646f3.json"
+  ]
+ },
+ {
+  "parent": "commission-for-promotion-of-virtue-and-prevention-of-vice-organization",
+  "title": "تنظيم الرئاسة العامة لهيئة الأمر بالمعروف والنهي عن المنكر",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "web search"
+  ],
+  "reason": "organizational instrument; regulation not published online"
+ },
+ {
+  "parent": "communications-space-and-technology-commission-organization",
+  "title": "تنظيم هيئة الاتصالات والفضاء والتقنية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "companies-law",
+  "title": "نظام الشركات",
+  "status": "found",
+  "documents": [
+   "ncar/companies-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\e60d5bd9-f5f0-490e-9ead-af8e00edd48d.json"
+  ]
+ },
+ {
+  "parent": "competition-law-1425",
+  "title": "نظام المنافسة",
+  "status": "found",
+  "documents": [
+   "ncar/competition-law-1425-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "consumer-protection-association-organization",
+  "title": "تنظيم جمعية حماية المستهلك",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "contractors-classification-law",
+  "title": "نظام تصنيف المقاولين",
+  "status": "found",
+  "documents": [
+   "momah/contractors-classification-law-q1.json",
+   "ncar/contractors-classification-law-er.json",
+   "uqn/contractors-classification-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "cooperative-health-insurance-law",
+  "title": "نظام الضمان الصحي التعاوني",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "ia.gov.sa regulations page and sitemap",
+   "web search cchi.gov.sa/moh.gov.sa",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "regulation (amended 2009 by Minister of Health) not found on an official site; only third-party copies (qanoniah)"
+ },
+ {
+  "parent": "cooperative-insurance-companies-control-law",
+  "title": "نظام مراقبة شركات التأمين التعاوني",
+  "status": "found",
+  "documents": [
+   "ia/cooperative-insurance-companies-control-law-er.json",
+   "ncar/cooperative-insurance-companies-control-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "cooperative-societies-law",
+  "title": "نظام الجمعيات التعاونية",
+  "status": "found",
+  "documents": [
+   "ncar/cooperative-societies-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "copyright-law",
+  "title": "نظام حماية حقوق المؤلف",
+  "status": "found",
+  "documents": [
+   "ncar/copyright-law-er.json",
+   "uqn/copyright-law-er.json",
+   "uqn/copyright-law-er2.json",
+   "uqn/copyright-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "cosmetic-products-law",
+  "title": "نظام منتجات التجميل",
+  "status": "found",
+  "documents": [
+   "ncar/cosmetic-products-law-er.json",
+   "sfda/cosmetic-products-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "credit-information-law",
+  "title": "نظام المعلومات الائتمانية",
+  "status": "found",
+  "documents": [
+   "ncar/credit-information-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "digital-government-authority-organization",
+  "title": "تنظيم هيئة الحكومة الرقمية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "diriyah-gate-development-authority-organization",
+  "title": "تنظيم هيئة تطوير بوابة الدرعية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "documents-and-archives-law",
+  "title": "نظام الوثائق والمحفوظات",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "ncar / uqn"
+  ],
+  "reason": "not found online in official source; search returned only the law and third-party copies"
+ },
+ {
+  "parent": "domestic-pilgrims-service-law",
+  "title": "نظام خدمة حجاج الداخل",
+  "status": "found",
+  "documents": [
+   "haj/domestic-pilgrims-service-law-er.json",
+   "ncar/domestic-pilgrims-service-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "dry-gas-and-lpg-distribution-law",
+  "title": "نظام توزيع الغاز الجاف وغاز البترول السائل للأغراض السكنية والتجارية",
+  "status": "found",
+  "documents": [
+   "moenergy/dry-gas-and-lpg-distribution-law-er.json",
+   "ncar/dry-gas-and-lpg-distribution-law-er.json",
+   "uqn/dry-gas-and-lpg-distribution-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "economic-cities-and-special-zones-authority-organization",
+  "title": "تنظيم هيئة المدن الاقتصادية ( هيئة المدن والمناطق الاقتصادية الخاصة)",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "educational-aids-production-law",
+  "title": "نظام إنتاج المواد التعليمية المساعدة وتسويقها",
+  "status": "found",
+  "documents": [
+   "ncar/educational-aids-production-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "elderly-rights-and-care-law",
+  "title": "نظام حقوق كبير السن ورعايته",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/decisions/hrsd/json/1172483.json"
+  ]
+ },
+ {
+  "parent": "electricity-law",
+  "title": "نظام الكهرباء",
+  "status": "found",
+  "documents": [
+   "uqn/electricity-law-er-authority.json",
+   "uqn/electricity-law-er-ministry.json",
+   "uqn/electricity-law-q1.json",
+   "uqn/electricity-law-q2.json",
+   "uqn/electricity-law-q3.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "electronic-transactions-law",
+  "title": "نظام التعاملات الإلكترونية",
+  "status": "found",
+  "documents": [
+   "mcit/electronic-transactions-law-q1.json",
+   "ncar/electronic-transactions-law-er.json",
+   "uqn/electronic-transactions-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "employment-difficulty-allowance-organization",
+  "title": "تنظيم المخصص المالي لصعوبة الحصول على عمل",
+  "status": "found",
+  "documents": [
+   "ncar/employment-difficulty-allowance-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "energy-supplies-law",
+  "title": "نظام إمدادات الطاقة",
+  "status": "found",
+  "documents": [
+   "uqn/energy-supplies-law-allocation-regulation.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "enforcement-law-1433",
+  "title": "نظام التنفيذ 1433هـ",
+  "status": "found",
+  "documents": [
+   "moj/enforcement-law-1433-er-1434.json",
+   "moj/enforcement-law-1433-er.json",
+   "moj/enforcement-law-1433-q1.json",
+   "ncar/enforcement-law-1433-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "engineering-professions-practice-law",
+  "title": "نظام مزاولة المهن الهندسية",
+  "status": "found",
+  "documents": [
+   "ncar/engineering-professions-practice-law-er.json",
+   "uqn/engineering-professions-practice-law-er.json",
+   "uqn/engineering-professions-practice-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "enlisted-personnel-service-law",
+  "title": "نظام خدمة الأفراد",
+  "status": "found",
+  "documents": [
+   "ncar/enlisted-personnel-service-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "environment-law",
+  "title": "نظام البيئة",
+  "status": "found",
+  "documents": [
+   "uqn/environment-law-fees-er.json",
+   "uqn/environment-law-marine-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "expenditure-efficiency-and-government-projects-authority-organization",
+  "title": "هيئة كفاءة الإنفاق والمشروعات الحكومية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "explosives-and-fireworks-law",
+  "title": "نظام المتفجرات والمفرقعات",
+  "status": "found",
+  "documents": [
+   "ncar/explosives-and-fireworks-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "family-affairs-council-organization",
+  "title": "تنظيم مجلس شؤون الأسرة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "fertilization-embryo-and-infertility-units-law",
+  "title": "نظام وحدات الإخصاب والأجنة وعلاج العقم",
+  "status": "found",
+  "documents": [
+   "moh/fertilization-embryo-and-infertility-units-law-q2.json",
+   "moh/fertilization-units-law-er.json",
+   "ncar/fertilization-embryo-and-infertility-units-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "finance-companies-control-law",
+  "title": "نظام مراقبة شركات التمويل",
+  "status": "found",
+  "documents": [
+   "ncar/finance-companies-control-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "finance-lease-law",
+  "title": "نظام الايجار التمويلي",
+  "status": "found",
+  "documents": [
+   "ncar/finance-lease-law-er.json",
+   "sama/finance-lease-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "financial-control-law",
+  "title": "نظام الرقابة المالية",
+  "status": "found",
+  "documents": [
+   "ncar/financial-control-law-er.json",
+   "uqn/financial-control-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "flour-mills-law",
+  "title": "نظام مطاحن إنتاج الدقيق",
+  "status": "found",
+  "documents": [
+   "ncar/flour-mills-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "food-law",
+  "title": "نظام الغذاء",
+  "status": "found",
+  "documents": [
+   "ncar/food-law-er.json",
+   "sfda/food-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "foreign-pilgrims-service-providers-law",
+  "title": "نظام مقدمي خدمة حجاج الخارج",
+  "status": "found",
+  "documents": [
+   "haj/foreign-pilgrims-service-providers-law-er.json",
+   "ncar/foreign-pilgrims-service-providers-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "foreign-schools-regulation",
+  "title": "لائحة المدارس الأجنبية",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/boe-all/boe-foreign-schools-regulation.json"
+  ]
+ },
+ {
+  "parent": "fundraising-law",
+  "title": "نظام جمع التبرعات",
+  "status": "found",
+  "documents": [
+   "ncar/fundraising-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/uqn/json/4000948.json"
+  ]
+ },
+ {
+  "parent": "gcc-accounting-and-auditing-organization-statute",
+  "title": "النظام الأساسي لهيئة المحاسبة والمراجعة لدول مجلس التعاون",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "gcc-agricultural-quarantine-law",
+  "title": "نظام (قانون) الحجر الزراعي لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "mewa/gcc-agricultural-quarantine-law-er.json",
+   "ncar/gcc-agricultural-quarantine-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-animal-welfare-law",
+  "title": "قانون (نظام) الرفق بالحيوان لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "gccsg/gcc-animal-welfare-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-anti-dumping-countervailing-safeguard-law",
+  "title": "القانون \"النظام\" الموحد لمكافحة الإغراق والتدابير التعويضية والوقائية لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "gccsg/gcc-anti-dumping-countervailing-safeguard-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-common-customs-law",
+  "title": "نظام (قانون) الجمارك الموحد لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "ncar/gcc-common-customs-law-er.json",
+   "zatca/gcc-common-customs-law-er.json",
+   "zatca/gcc-common-customs-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-industrial-organization-law",
+  "title": "نظام (قانون) التنظيم الصناعي الموحد لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "gccsg/gcc-industrial-organization-law-er.json",
+   "ncar/gcc-industrial-organization-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-patents-law",
+  "title": "نظام براءات الاختراع لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "gccpo/gcc-patents-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-trademarks-law",
+  "title": "قانون (نظام) العلامات التجارية لدول مجلس التعاون لدول الخليج العربية",
+  "status": "found",
+  "documents": [
+   "ncar/gcc-trademarks-law-er.json",
+   "saip/gcc-trademarks-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "gcc-unified-mining-law",
+  "title": "القانون (النظام) الموحد للتعدين لدول مجلس التعاون",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "gcc-sg.org digital library and energy pages",
+   "laws.boe.gov.sa page",
+   "web search"
+  ],
+  "reason": "GCC unified mining law published (gcc-sg.org, 2013) without an implementing regulation found online; Saudi mining regulation belongs to the national Mining Investment Law"
+ },
+ {
+  "parent": "general-authority-for-awqaf-law",
+  "title": "نظام الهيئة العامة للأوقاف",
+  "status": "found",
+  "documents": [
+   "awqaf/general-authority-for-awqaf-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "general-authority-for-military-industries-organization",
+  "title": "تنظيم الهيئة العامة للصناعات العسكرية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "general-authority-for-statistics-organization",
+  "title": "تنظيم الهيئة العامة للإحصاء",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "general-authority-of-civil-aviation-organization",
+  "title": "تنظيم الهيئة العامة للطيران المدني",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "general-authority-of-civil-aviation-organization-1426",
+  "title": "تنظيم الهيئة العامة للطيران المدني 1426هـ",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "general-housing-authority-organization",
+  "title": "تنظيم الهيئة العامة للإسكان",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "general-real-estate-authority-organization",
+  "title": "تنظيم الهيئة العامة للعقار",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "geographical-indications-protection-law",
+  "title": "نظام حماية المؤشرات الجغرافية",
+  "status": "found",
+  "documents": [
+   "ncar/geographical-indications-protection-law-er.json",
+   "uqn/geographical-indications-protection-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "government-tenders-procurement-law",
+  "title": "نظام المنافسات و المشتريات الحكومية",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/decisions/uqn/json/4002573.json"
+  ]
+ },
+ {
+  "parent": "government-tenders-procurement-law-1427",
+  "title": "نظام المنافسات والمشتريات الحكومية",
+  "status": "found",
+  "documents": [
+   "ncar/government-tenders-procurement-law-1427-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "handicrafts-law",
+  "title": "نظام الحرف والصناعات اليدوية",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/decisions/uqn/json/4000428.json"
+  ]
+ },
+ {
+  "parent": "health-law",
+  "title": "النظام الصحي",
+  "status": "draft_only",
+  "documents": [
+   "moh/health-law-q1.json"
+  ],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "moh.gov.sa e-participation, rules pages",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "only a draft ER on MOH e-participation (consultation 2022); no final text online found"
+ },
+ {
+  "parent": "health-professions-practice-law",
+  "title": "نظام مزاولة المهن الصحية",
+  "status": "found",
+  "documents": [
+   "moh/health-professions-practice-law-er.json",
+   "moh/health-professions-practice-law-q1.json",
+   "ncar/health-professions-practice-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "health-surveillance-at-points-of-entry-law",
+  "title": "نظام المراقبة الصحية في منافذ الدخول",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "moh.gov.sa",
+   "laws.boe.gov.sa",
+   "uqn.gov.sa",
+   "web search"
+  ],
+  "reason": "no official copy found"
+ },
+ {
+  "parent": "high-commission-for-industrial-security-organization",
+  "title": "تنظيم الهيئة العليا للأمن الصناعي",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "higher-education-council-and-universities-law",
+  "title": "نظام مجلس التعليم العالي والجامعات",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "moe.gov.sa rules page",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "law repealed/replaced by Universities Law; old ER archived, not retrievable"
+ },
+ {
+  "parent": "housing-support-organization",
+  "title": "تنظيم الدعم السكني",
+  "status": "found",
+  "documents": [
+   "momah/housing-support-organization-er.json",
+   "ncar/housing-support-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "human-organ-donation-law",
+  "title": "نظام التبرع بالأعضاء البشرية",
+  "status": "found",
+  "documents": [
+   "uqn/human-organ-donation-law-er.json",
+   "uqn/human-organ-donation-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "hydrocarbon-materials-law",
+  "title": "نظام المواد الهيدروكربونية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "moenergy.gov.sa regulations page (Angular SPA; page loads documents by API, not probed)",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "ER not retrievable from static pages"
+ },
+ {
+  "parent": "income-tax-law",
+  "title": "نظام ضريبة الدخل",
+  "status": "found",
+  "documents": [
+   "ncar/income-tax-law-er.json",
+   "zatca/income-tax-law-er.json",
+   "zatca/income-tax-law-q1.json",
+   "zatca/income-tax-law-q2.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "institute-of-diplomatic-studies-law",
+  "title": "نظام معهد الدراسات الدبلوماسية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "institute-of-public-administration-law",
+  "title": "نظام معهد الإدارة العامة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "organizational instrument; none published online"
+ },
+ {
+  "parent": "international-dates-council-statute",
+  "title": "النظام الأساسي للمجلس الدولي للتمور",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "job-seekers-allowance-organization",
+  "title": "تنظيم إعانة البحث عن عمل",
+  "status": "found",
+  "documents": [
+   "hrdf/job-seekers-allowance-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "job-seekers-allowance-organization-1432",
+  "title": "تنظيم إعانة البحث عن عمل 1432هـ",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "hrdf.org.sa",
+   "laws.boe.gov.sa",
+   "web search"
+  ],
+  "reason": "organization superseded by the 1442 organization (job-seekers-allowance-organization); its regulation was replaced, no separate older regulation found online"
+ },
+ {
+  "parent": "kacst-law",
+  "title": "نظام مدينة الملك عبد العزيز للعلوم والتقنية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "king-abdulaziz-foundation-law",
+  "title": "نظام دارة الملك عبد العزيز",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "king-abdulaziz-foundation-organization",
+  "title": "تنظيم دارة الملك عبدالعزيز",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "king-abdulaziz-quality-award-arrangements",
+  "title": "الترتيبات التنظيمية لجائزة الملك عبد العزيز للجودة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "king-abdullah-international-centre-for-arabic-language-organization",
+  "title": "تنظيم مركز الملك عبد الله بن عبد العزيز الدولي لخدمة اللغة العربية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "king-faisal-specialist-hospital-statute",
+  "title": "النظام الأساس لمستشفى الملك فيصل التخصصي ومركز الأبحاث (مؤسسة مستقلة ذات طبيعة خاصة وغير هادفة للربح)",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "king-khaled-eye-specialist-hospital-statute",
+  "title": "النظام الأساس لمستشفى الملك خالد التخصصي للعيون ومركز الأبحاث (مؤسسة مستقلة ذات طبيعة خاصة وغير هادفة للربح)",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "king-salman-park-foundation-organization",
+  "title": "تنظيم مؤسسة حديقة الملك سلمان",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "king-saud-university-statute",
+  "title": "النظام الأساس لجامعة الملك سعود (مؤسسة أكاديمية مستقلة غير هادفة للربح)",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "labor-law",
+  "title": "نظام العمل",
+  "status": "found",
+  "documents": [
+   "ncar/labor-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/hrsd/json/regulation-054.json"
+  ]
+ },
+ {
+  "parent": "legal-deposit-law",
+  "title": "نظام الإيداع",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "web search kfnl.gov.sa / uqn / boe",
+   "boe-all index"
+  ],
+  "reason": "no implementing regulation found online on an official site"
+ },
+ {
+  "parent": "livestock-law",
+  "title": "نظام الثروة الحيوانية",
+  "status": "found",
+  "documents": [
+   "ncar/livestock-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "manuscript-heritage-protection-law",
+  "title": "نظام حماية التراث المخطوط في المملكة العربية السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "not online"
+ },
+ {
+  "parent": "maritime-commercial-law",
+  "title": "النظام البحري التجاري",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "tga.gov.sa and uqn.gov.sa searches",
+   "web search"
+  ],
+  "reason": "no ER of the Maritime Commercial Law found; only unrelated maritime regulations"
+ },
+ {
+  "parent": "medical-devices-law",
+  "title": "نظام الأجهزة والمستلزمات الطبية",
+  "status": "found",
+  "documents": [
+   "ncar/medical-devices-law-er.json",
+   "uqn/medical-devices-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "mental-health-care-law",
+  "title": "نظام الرعاية الصحية النفسية",
+  "status": "found",
+  "documents": [
+   "moh/mental-health-care-law-er.json",
+   "moh/mental-health-care-law-q1.json",
+   "ncar/mental-health-care-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "meteorology-law",
+  "title": "نظام الأرصاد",
+  "status": "found",
+  "documents": [
+   "ncar/meteorology-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "metrology-and-calibration-law",
+  "title": "نظام القياس والمعايرة",
+  "status": "found",
+  "documents": [
+   "ncar/metrology-and-calibration-law-er.json",
+   "saso/metrology-and-calibration-law-er.json",
+   "saso/metrology-and-calibration-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "military-colleges-law",
+  "title": "نظام الكليات العسكرية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "mod.gov.sa MilitaryRegulations page",
+   "web search (firecrawl)"
+  ],
+  "reason": "none found; no PDF links on mod.gov.sa page"
+ },
+ {
+  "parent": "military-industries-corporation-organization",
+  "title": "تنظيم المؤسسة العامة للصناعات العسكرية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "military-uniform-and-equipment-law",
+  "title": "نظام الملابس والتجهيزات العسكرية الفردية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "mod.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "none found online"
+ },
+ {
+  "parent": "mining-investment-law",
+  "title": "نظام الاستــثمار التعديني.",
+  "status": "found",
+  "documents": [
+   "ncar/mining-investment-law-er.json",
+   "uqn/mining-investment-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "ministers-and-excellent-rank-officials-law",
+  "title": "نظام الوزراء ونواب الوزراء وموظفي المرتبة الممتازة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "BOE catalogue index (raw/boe-all/_index.json) + held decisions hrsd/uqn",
+   "web search (uqn.gov.sa, hrsd.gov.sa, issuing ministry site)"
+  ],
+  "reason": "no implementing regulation published; none found"
+ },
+ {
+  "parent": "movable-assets-security-rights-law",
+  "title": "نظام ضمان الحقوق بالأموال المنقولة",
+  "status": "found",
+  "documents": [
+   "ncar/movable-assets-security-rights-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json/a2327497-58d7-49dc-acf1-ac6300e9a389.json"
+  ]
+ },
+ {
+  "parent": "municipal-councils-law",
+  "title": "نظام المجالس البلدية",
+  "status": "found",
+  "documents": [
+   "momah/municipal-councils-law-er.json",
+   "momah/municipal-councils-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "municipal-licensing-procedures-law",
+  "title": "نظام إجراءات التراخيص البلدية",
+  "status": "found",
+  "documents": [
+   "momah/municipal-licensing-procedures-law-er.json",
+   "momah/municipal-licensing-procedures-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "municipal-solid-waste-management-law",
+  "title": "نظام إدارة النفايات البلدية الصلبة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "momah.gov.sa regulations list; mwan.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "no separate regulation found; waste-management-law-er (mwan) supersedes the sector"
+ },
+ {
+  "parent": "municipalities-and-villages-law",
+  "title": "نظام البلديات والقرى",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "momah.gov.sa regulations list",
+   "web search (firecrawl)"
+  ],
+  "reason": "no implementing regulation published as one instrument; momah publishes topical lawaih only"
+ },
+ {
+  "parent": "national-centre-for-complementary-and-alternative-medicine-organization",
+  "title": "تنظيم المركز الوطني للطب البديل والتكميلي",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "national-centre-for-mental-health-promotion-organization",
+  "title": "تنظيم المركز الوطني لتعزيز الصحة النفسية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "national-centre-for-social-studies-and-research-organization",
+  "title": "تنظيم المركز الوطني للدراسات والبحوث الاجتماعية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "national-events-centre-arrangements",
+  "title": "الترتيبات التنظيمية لمركز الفعاليات (المركز الوطني للفعاليات)",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "national-transport-safety-centre-organization",
+  "title": "تنظيم المركز الوطني لسلامة النقل",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "non-saudi-real-estate-ownership-and-investment-law",
+  "title": "نظام تملك غير السعوديين للعقار واستثماره",
+  "status": "found",
+  "documents": [
+   "rega/non-saudi-real-estate-ownership-and-investment-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "nuclear-and-radiological-control-law",
+  "title": "نظام الرقابة على الاستخدامات النووية والاشعاعية",
+  "status": "found",
+  "documents": [
+   "ncar/nuclear-and-radiological-control-law-er.json",
+   "nrrc/nuclear-and-radiological-control-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "nuclear-damage-civil-liability-law",
+  "title": "نظام المسؤولية المدنية عن الأضرار النووية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "nrrc.gov.sa legal framework page",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "NRRC lists only the law, no ER"
+ },
+ {
+  "parent": "nuisance-and-hazardous-activities-law",
+  "title": "نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "momah.gov.sa, uqn.gov.sa, mewa.gov.sa",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "Basic ER exists (Civil Defense/Interior) but only unofficial copy (qanoniah.com) found; no official URL"
+ },
+ {
+  "parent": "officers-service-law",
+  "title": "نظام خدمة الضباط",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "BOE catalogue index (raw/boe-all/_index.json) + held decisions hrsd/uqn",
+   "web search (uqn.gov.sa, hrsd.gov.sa, issuing ministry site)"
+  ],
+  "reason": "military regulation not published officially online"
+ },
+ {
+  "parent": "organic-agriculture-law",
+  "title": "نظام الزراعة العضوية",
+  "status": "found",
+  "documents": [
+   "mewa/organic-agriculture-law-er.json",
+   "ncar/organic-agriculture-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "oversight-and-anti-corruption-authority-law",
+  "title": "نظام هيئة الرقابة ومكافحة الفساد",
+  "status": "found",
+  "documents": [
+   "uqn/oversight-and-anti-corruption-authority-law-powers-rules.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "patents-designs-law",
+  "title": "نظام براءات الاختراع والتصميمات التخطيطية للدارات المتكاملة والأصناف النباتية والنماذج الصناعية",
+  "status": "found",
+  "documents": [
+   "ncar/patents-designs-law-er.json",
+   "saip/ip-compendium-er.json",
+   "saip/patents-designs-law-q1.json",
+   "saip/patents-designs-law-q2.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "payments-and-payment-services-law",
+  "title": "نظام المدفوعات وخدماتها",
+  "status": "found",
+  "documents": [
+   "sama/payments-and-payment-services-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "periodic-vehicle-inspection-organization",
+  "title": "تنظيم الفحص الفني الدوري للمركبات",
+  "status": "found",
+  "documents": [
+   "ncar/periodic-vehicle-inspection-organization-er.json",
+   "saso/periodic-vehicle-inspection-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "petroleum-and-petrochemical-products-law",
+  "title": "نظام المواد البترولية والبتروكيماوية",
+  "status": "found",
+  "documents": [
+   "moenergy/petroleum-and-petrochemical-products-law-er.json",
+   "ncar/petroleum-and-petrochemical-products-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "petroleum-studies-and-research-centre-organization",
+  "title": "التنظيم الخاص بمركز الدراسات والبحوث البترولية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "pharmaceutical-and-herbal-establishments-law",
+  "title": "نظام المنشآت والمستحضرات الصيدلانية والعشبية",
+  "status": "found",
+  "documents": [
+   "uqn/pharma-herbal-establishments-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "pilgrims-transport-law",
+  "title": "نظام نقل الحجاج إلى المملكة وإعادتهم إلى بلادهم",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "haj.gov.sa",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "not online"
+ },
+ {
+  "parent": "plant-genetic-resources-law",
+  "title": "نظام التعامل مع الموارد الوراثية النباتية للأغذية والزراعة",
+  "status": "found",
+  "documents": [
+   "ncar/plant-genetic-resources-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "postal-law",
+  "title": "نظام البريد",
+  "status": "found",
+  "documents": [
+   "ncar/postal-law-er.json",
+   "uqn/postal-law-er.json",
+   "uqn/postal-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "postal-law-1406",
+  "title": "نظام البريد 1406هـ",
+  "status": "found",
+  "documents": [
+   "ncar/postal-law-1406-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "precious-metals-and-gemstones-law",
+  "title": "نظام المعادن الثمينة والأحجار الكريمة",
+  "status": "found",
+  "documents": [
+   "ncar/precious-metals-and-gemstones-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json/88480123-b058-4319-9c7f-b3790137f24d.json"
+  ]
+ },
+ {
+  "parent": "premium-residency-centre-organization",
+  "title": "تنظيم مركز الإقامة المميزة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "pr.gov.sa",
+   "web search"
+  ],
+  "reason": "the Premium Residency regulation found (pr.gov.sa, English) belongs to the Premium Residency Law, not this organizational instrument; belongs to another group"
+ },
+ {
+  "parent": "premium-residency-law",
+  "title": "نظام الإقامة المميزة",
+  "status": "found",
+  "documents": [
+   "ncar/premium-residency-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "press-and-publications-law",
+  "title": "نظام المطبوعات والنشر",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "moc.gov.sa",
+   "gmedia.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "original ER (1422) not found on an official site; only amendments to it on uqn (not the full text)"
+ },
+ {
+  "parent": "press-establishments-law",
+  "title": "نظام المؤسسات الصحفية",
+  "status": "found",
+  "documents": [
+   "ncar/press-establishments-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "prison-and-detention-law",
+  "title": "نظام السجن والتوقيف",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "uqn / moi"
+  ],
+  "reason": "not found online in official source; only the law text found"
+ },
+ {
+  "parent": "private-civil-security-guard-law",
+  "title": "نظام الحراسة الأمنية المدنية الخاصة",
+  "status": "found",
+  "documents": [
+   "ncar/private-civil-security-guard-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "private-health-institutions-law",
+  "title": "نظام المؤسسات الصحية الخاصة",
+  "status": "found",
+  "documents": [
+   "moh/private-health-institutions-law-er.json",
+   "moh/private-health-institutions-law-q1.json",
+   "ncar/private-health-institutions-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "private-laboratories-law",
+  "title": "نظام المختبرات الخاصة",
+  "status": "found",
+  "documents": [
+   "ncar/private-laboratories-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json/5f54d75c-52df-48cb-8864-abfd004fc481.json"
+  ]
+ },
+ {
+  "parent": "privatization-law",
+  "title": "نظام التخصيص",
+  "status": "found",
+  "documents": [
+   "ncar/privatization-law-er.json",
+   "uqn/privatization-law-er.json",
+   "uqn/privatization-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "product-safety-law",
+  "title": "نظام سلامة المنتجات",
+  "status": "found",
+  "documents": [
+   "saso/product-safety-law-q1.json",
+   "saso/product-safety-law-q2.json",
+   "uqn/product-safety-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "protection-from-abuse-law",
+  "title": "نظام الحماية من الإيذاء",
+  "status": "found",
+  "documents": [
+   "ncar/protection-from-abuse-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/hrsd/json/70781.json"
+  ]
+ },
+ {
+  "parent": "protection-of-whistleblowers-witnesses-experts-victims-law",
+  "title": "نظام حماية المبلغين والشهود والخبراء والضحايا",
+  "status": "found",
+  "documents": [
+   "ncar/protection-of-whistleblowers-witnesses-experts-victims-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/uqn/json/4001171.json"
+  ]
+ },
+ {
+  "parent": "public-funds-officers-law",
+  "title": "نظام وظائف مباشرة الأموال العامة",
+  "status": "found",
+  "documents": [
+   "moj/public-funds-officers-law-q1.json",
+   "ncar/public-funds-officers-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "public-pension-agency-organization",
+  "title": "تنظيم المؤسسة العامة للتقاعد",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "web search"
+  ],
+  "reason": "regulations found are of the Retirement Law (different law); no regulation of the organization published"
+ },
+ {
+  "parent": "public-prosecution-law",
+  "title": "نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة )",
+  "status": "found",
+  "documents": [
+   "moj/public-prosecution-law-staff-rules.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "public-warehouses-deposit-law",
+  "title": "نظام الإيداع في المخازن العامة",
+  "status": "found",
+  "documents": [
+   "ncar/public-warehouses-deposit-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json/6ed2a4b9-89ac-4ed2-a193-a8220108a706.json"
+  ]
+ },
+ {
+  "parent": "railways-law",
+  "title": "نظام الخطوط الحديدية",
+  "status": "found",
+  "documents": [
+   "uqn/railways-law-er.json",
+   "uqn/railways-law-q1.json",
+   "uqn/railways-law-q2.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "real-estate-finance-law",
+  "title": "نظام التمويل العقاري",
+  "status": "found",
+  "documents": [
+   "ncar/real-estate-finance-law-er.json",
+   "sama/real-estate-finance-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "real-estate-registration-law",
+  "title": "نظام التسجيل العيني للعقار",
+  "status": "found",
+  "documents": [
+   "ncar/real-estate-registration-law-er.json",
+   "rega/real-estate-registration-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "real-estate-registration-law-1423",
+  "title": "نظام التسجيل العيني للعقار 1423هـ",
+  "status": "found",
+  "documents": [
+   "ncar/real-estate-registration-law-1423-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "real-estate-transaction-tax-law",
+  "title": "نظام ضريبة التصرفات العقارية",
+  "status": "found",
+  "documents": [
+   "ncar/real-estate-transaction-tax-law-er.json",
+   "zatca/real-estate-transaction-tax-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "red-sea-coral-reefs-and-turtles-corporation-organization",
+  "title": "تنظيم المؤسسة العامة للمحافظة على الشعب المرجانية والسلاحف في البحر الأحمر",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "web search"
+  ],
+  "reason": "internal regulations, not published online"
+ },
+ {
+  "parent": "regions-and-cities-development-authorities-organization",
+  "title": "تنظيم هيئات تطوير المناطق والمدن واللائحة المالية لهيئات تطوير المناطق والمدن واللائحة الإدارية لهيئات تطوير المناطق والمدن",
+  "status": "already_held",
+  "documents": [],
+  "held": [
+   "raw/boe-all/boe-regions-and-cities-development-authorities-organization.json"
+  ]
+ },
+ {
+  "parent": "regions-law",
+  "title": "نظام المناطق",
+  "status": "found",
+  "documents": [
+   "ncar/regions-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "research-development-and-innovation-authority-arrangements",
+  "title": "الترتيبات التنظيمية لهيئة تنمية البحث والتطوير والابتكار",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "research-ethics-on-living-creatures-law",
+  "title": "نظام أخلاقيات البحث على المخلوقات الحية",
+  "status": "found",
+  "documents": [
+   "ncar/research-ethics-on-living-creatures-law-er.json",
+   "uqn/research-ethics-law-er.json",
+   "uqn/research-ethics-on-living-creatures-law-q1.json",
+   "uqn/research-ethics-on-living-creatures-law-q2.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "retirement-and-social-insurance-benefits-exchange-law",
+  "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+  "status": "found",
+  "documents": [
+   "ncar/retirement-and-social-insurance-benefits-exchange-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "rights-of-persons-with-disabilities-law",
+  "title": "نظام حقوق الأشخاص ذوي الإعاقة",
+  "status": "found",
+  "documents": [
+   "ncar/rights-of-persons-with-disabilities-law-er.json",
+   "uqn/rights-of-persons-with-disabilities-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "roads-general-authority-arrangements",
+  "title": "الترتيبات التنظيمية للهيئة العامة للطرق",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "royal-commission-for-alula-organization",
+  "title": "تنظيم الهيئة الملكية لمحافظة العلا",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "royal-commission-for-makkah-and-holy-sites-arrangements",
+  "title": "الترتيبات التنظيمية للهيئة الملكية لمدينة مكة المكرمة والمشاعر المقدسة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "royal-institute-of-traditional-arts-arrangements",
+  "title": "الترتيبات التنظيمية للمعهد الملكي للفنون التقليدية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "royal-institute-of-traditional-arts-organization",
+  "title": "تنظيم المعهد الملكي للفنون التقليدية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-accreditation-centre-organization",
+  "title": "تنظيم المركز السعودي للاعتماد",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "web search"
+  ],
+  "reason": "internal administrative and financial regulations, not published online"
+ },
+ {
+  "parent": "saudi-arabian-general-investment-authority-organization",
+  "title": "تنظيم الهيئة العامة للاستثمار",
+  "status": "found",
+  "documents": [
+   "ncar/saudi-arabian-general-investment-authority-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "saudi-authority-for-intellectual-property-organization",
+  "title": "تنظيم الهيئة السعودية للملكية الفكرية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-bar-association-organization",
+  "title": "تنظيم الهيئة السعودية للمحامين",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.moj.gov.sa",
+   "sba.gov.sa regulations library",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "the executive regulation found belongs to the Legal Profession Law, not this organization; sba.gov.sa lists membership/committees regulations only"
+ },
+ {
+  "parent": "saudi-building-code-centre-arrangements",
+  "title": "الترتيبات التنظيمية للمركز السعودي لكود البناء",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-building-code-law",
+  "title": "نظام تطبيق كود البناء السعودي",
+  "status": "found",
+  "documents": [
+   "momah/saudi-building-code-law-er.json",
+   "momah/saudi-building-code-law-q1.json",
+   "ncar/saudi-building-code-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "saudi-central-board-for-accreditation-of-healthcare-institutions-organization",
+  "title": "تنظيم المركز السعودي لاعتماد المنشآت الصحية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-contractors-authority-organization",
+  "title": "تنظيم الهيئة السعودية للمقاولين",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "momah.gov.sa",
+   "web search"
+  ],
+  "reason": "only the Contractors Classification Law regulation found (different law); no regulation of the authority's organization published"
+ },
+ {
+  "parent": "saudi-council-of-engineers-law",
+  "title": "نظام الهيئة السعودية للمهندسين",
+  "status": "found",
+  "documents": [
+   "saudieng/saudi-council-of-engineers-law-er.json",
+   "saudieng/saudi-council-of-engineers-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "saudi-esports-federation-authority-arrangements",
+  "title": "الترتيبات التنظيمية للهيئة السعودية للألعاب والرياضات الإلكترونية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-export-development-authority-organization",
+  "title": "تنظيم هيئة تنمية الصادرات السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "saudiexports.gov.sa",
+   "web search"
+  ],
+  "reason": "organization requires board to issue regulation within 60 days; none found published online"
+ },
+ {
+  "parent": "saudi-geological-survey-organization",
+  "title": "التنظيم الخاص بهيئة المساحة الجيولوجية السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-industrial-cities-and-technology-zones-authority-organization",
+  "title": "تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية",
+  "status": "found",
+  "documents": [
+   "ncar/saudi-industrial-cities-and-technology-zones-authority-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "saudi-military-decorations-law",
+  "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+  "status": "found",
+  "documents": [
+   "uqn/saudi-military-decorations-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "saudi-nationality-law",
+  "title": "نظام الجنسية العربية السعودية",
+  "status": "found",
+  "documents": [
+   "ncar/saudi-nationality-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "saudi-organic-farming-association-organization",
+  "title": "تنظيم الجمعية السعودية للزراعة العضوية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-ports-general-authority-organization",
+  "title": "تنظيم الهيئة العامة للموانئ",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-quality-society-organization",
+  "title": "تنظيم الجمعية السعودية للجودة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "web search"
+  ],
+  "reason": "society internal regulation, not published online"
+ },
+ {
+  "parent": "saudi-scouts-association-law",
+  "title": "نظام جمعية الكشافة العربية السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "BOE catalogue index (raw/boe-all/_index.json) + held decisions hrsd/uqn",
+   "web search (uqn.gov.sa, hrsd.gov.sa, issuing ministry site)"
+  ],
+  "reason": "organizational instrument; no implementing regulation found (newer basic law m/83 of 1439 exists)"
+ },
+ {
+  "parent": "saudi-scouts-association-statute",
+  "title": "النظام الأساس لجمعية الكشافة العربية السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-space-agency-organization",
+  "title": "تنظيم وكالة الفضاء السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-standards-metrology-and-quality-organization",
+  "title": "تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-tour-guides-association-organization",
+  "title": "تنظيم الجمعية السعودية للمرشدين السياحيين",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-tourism-accommodation-association-organization",
+  "title": "تنظيم الجمعية السعودية لمرافق الإيواء السياحي",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudi-travel-and-tourism-association-organization",
+  "title": "تنظيم الجمعية السعودية للسفر والسياحة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "saudia-airlines-corporation-law",
+  "title": "نظام المؤسسة العامة للخطوط الجوية العربية السعودية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "security-surveillance-cameras-law",
+  "title": "نظام استخدام كاميرات المراقبة الأمنية",
+  "status": "found",
+  "documents": [
+   "ncar/security-surveillance-cameras-law-er.json",
+   "uqn/security-surveillance-cameras-law-er.json",
+   "uqn/security-surveillance-cameras-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "sharia-procedure-law",
+  "title": "نظام المرافعات الشرعية",
+  "status": "found",
+  "documents": [
+   "moj/sharia-procedure-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "shura-council-law",
+  "title": "نظام مجلس الشورى",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "shura.gov.sa"
+  ],
+  "reason": "internal rules of Shura Council not found as an ER on the searched sites"
+ },
+ {
+  "parent": "significant-financial-institutions-resolution-law",
+  "title": "نظام معالجة المنشآت المالية المهمة",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa / boe-all index (no regulation held)",
+   "web search: rulebook.sama.gov.sa lists the regulation",
+   "sama.gov.sa (connection reset)"
+  ],
+  "reason": "site refused: SAMA rulebook robots.txt disallows all crawling and sama.gov.sa resets connections; regulation exists on rulebook.sama.gov.sa (finance-companies regulation 179/MFC dated 1447/07/22 replaces 2/MFC; SIFI regulation is a Council of Ministers regulation, draft consulted 2023)"
+ },
+ {
+  "parent": "social-insurance-law-1421",
+  "title": "نظام التأمينات الاجتماعية 1421هـ",
+  "status": "found",
+  "documents": [
+   "ncar/social-insurance-law-1421-er.json",
+   "uqn/social-insurance-1445-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "social-security-law",
+  "title": "نظام الضمان الاجتماعي",
+  "status": "found",
+  "documents": [
+   "ncar/social-security-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/hrsd/json/841018.json"
+  ]
+ },
+ {
+  "parent": "sports-track-foundation-organization",
+  "title": "تنظيم مؤسسة المسار الرياضي",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "standards-and-quality-law",
+  "title": "نظام المواصفات والجودة",
+  "status": "found",
+  "documents": [
+   "saso/standards-and-quality-law-er.json",
+   "saso/standards-and-quality-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "statistics-law",
+  "title": "نظام الإحصاء",
+  "status": "found",
+  "documents": [
+   "stats/statistics-law-er.json",
+   "stats/statistics-law-violations-committee-rules.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "supreme-economic-council-organization",
+  "title": "تنظيم المجلس الاقتصادي الأعلى",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ },
+ {
+  "parent": "telecommunications-and-information-technology-law",
+  "title": "نظام الاتصالات وتقنية المعلومات",
+  "status": "found",
+  "documents": [
+   "ncar/telecommunications-and-information-technology-law-er.json",
+   "uqn/telecommunications-and-information-technology-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "tourism-law",
+  "title": "نظام السياحة",
+  "status": "found",
+  "documents": [
+   "mt/tourism-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "tourist-timeshare-law",
+  "title": "نظام المشاركة بالوقت فى الوحدات العقارية السياحية",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); mt.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "published in Umm al-Qura issue 4754 but no official online text found; only third-party copies"
+ },
+ {
+  "parent": "trade-names-law",
+  "title": "نظام الأسماء التجارية",
+  "status": "found",
+  "documents": [
+   "ncar/trade-names-law-er.json"
+  ],
+  "held": [
+   "raw/decisions/mc/json\\d4b90f92-47c4-405c-8b06-b2b900d45564.json"
+  ]
+ },
+ {
+  "parent": "trade-remedies-in-international-trade-law",
+  "title": "نظام المعالجات التجارية في التجارة الدولية",
+  "status": "found",
+  "documents": [
+   "ncar/trade-remedies-in-international-trade-law-er.json",
+   "uqn/trade-remedies-in-international-trade-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "trademarks-law",
+  "title": "نظام العلامات التجارية",
+  "status": "found",
+  "documents": [
+   "ncar/trademarks-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "traffic-law",
+  "title": "نظام المرور",
+  "status": "found",
+  "documents": [
+   "ncar/traffic-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "travel-documents-law",
+  "title": "نظام وثائق السفر",
+  "status": "found",
+  "documents": [
+   "ncar/travel-documents-law-er.json",
+   "uqn/travel-documents-law-q1.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "treated-wastewater-reuse-law",
+  "title": "نظام مياه الصرف الصحي المعالجة وإعادة استخدامها",
+  "status": "found",
+  "documents": [
+   "ncar/treated-wastewater-reuse-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "umrah-and-prophets-mosque-visitors-services-organization",
+  "title": "تنظيم خدمات المعتمرين وزوار المسجد النبوي الشريف القادمين من خارج المملكة",
+  "status": "found",
+  "documents": [
+   "ncar/umrah-and-prophets-mosque-visitors-services-organization-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "universities-law",
+  "title": "نظام الجامعات",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "moe.gov.sa rules page",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "ER not found online"
+ },
+ {
+  "parent": "waste-management-law",
+  "title": "نظام إدارة النفايات",
+  "status": "found",
+  "documents": [
+   "mwan/waste-management-law-er.json",
+   "ncar/waste-management-law-er.json"
+  ],
+  "held": []
+ },
+ {
+  "parent": "water-and-electricity-regulatory-authority-organization",
+  "title": "تنظيم هيئة تنظيم المياه والكهرباء ( الهيئة السعودية لتنظيم الكهرباء )",
+  "status": "not_found",
+  "documents": [],
+  "held": [],
+  "searched": [
+   "laws.boe.gov.sa page and BOE catalogue (no regulation listed)",
+   "issuing body site / web search"
+  ],
+  "reason": "organizational instrument (تنظيم / ترتيبات تنظيمية / نظام أساس); no implementing regulation published; internal regulations are not online"
+ }
+]

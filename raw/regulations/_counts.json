@@ -1,0 +1,60 @@
+{
+ "laws_needing_regulation": 240,
+ "regulation_status": {
+  "found": 135,
+  "not_found": 97,
+  "already_held": 7,
+  "draft_only": 1
+ },
+ "documents": 637,
+ "documents_by_kind": {
+  "rules": 10,
+  "decision": 385,
+  "executive_regulation": 242
+ },
+ "documents_by_text_kind": {
+  "pdf text layer": 103,
+  "ocr_pending": 373,
+  "ocr": 83,
+  "html": 77,
+  "doc": 1
+ },
+ "documents_by_issuer": {
+  "ncar": 483,
+  "uqn": 68,
+  "moh": 14,
+  "momah": 11,
+  "moj": 8,
+  "saso": 7,
+  "zatca": 6,
+  "sama": 4,
+  "saip": 4,
+  "gccsg": 3,
+  "sfda": 3,
+  "haj": 2,
+  "mewa": 2,
+  "moenergy": 2,
+  "socpa": 2,
+  "taqeem": 2,
+  "rega": 2,
+  "saudieng": 2,
+  "stats": 2,
+  "awqaf": 1,
+  "gaca": 1,
+  "gccpo": 1,
+  "hrdf": 1,
+  "ia": 1,
+  "mcit": 1,
+  "qadha": 1,
+  "mt": 1,
+  "mwan": 1,
+  "nrrc": 1
+ },
+ "delegations": 5013,
+ "delegations_by_status": {
+  "filled_by_regulation_candidate": 2816,
+  "linked": 477,
+  "pending": 1704,
+  "named_not_held": 16
+ }
+}
