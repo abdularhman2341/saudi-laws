@@ -1,0 +1,68 @@
+[
+ {
+  "parent": "documents-and-archives-law",
+  "title": "نظام الوثائق والمحفوظات",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "ncar / uqn"
+  ],
+  "reason": "not found online in official source; search returned only the law and third-party copies"
+ },
+ {
+  "parent": "prison-and-detention-law",
+  "title": "نظام السجن والتوقيف",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "uqn / moi"
+  ],
+  "reason": "not found online in official source; only the law text found"
+ },
+ {
+  "parent": "public-funds-officers-law",
+  "title": "نظام وظائف مباشرة الأموال العامة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "mof.gov.sa (Arabic PDF 404)"
+  ],
+  "reason": "regulation exists (MoF decision 2821 of 1436/9/7 per third-party sites) but no official PDF found; only qanoniah copy"
+ },
+ {
+  "parent": "public-prosecution-law",
+  "title": "نظام هيئة التحقيق والادعاء العام",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "uqn / pp.gov.sa"
+  ],
+  "reason": "no implementing regulation found; staff regulation (CoM 406/1437) exists at adlm.moj.gov.sa/attach/1484.pdf"
+ },
+ {
+  "parent": "real-estate-registration-law-1423",
+  "title": "نظام التسجيل العيني للعقار 1423هـ",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "rega.gov.sa"
+  ],
+  "reason": "law superseded; regulation saved under real-estate-registration-law instead"
+ },
+ {
+  "parent": "oversight-and-anti-corruption-authority-law",
+  "title": "نظام هيئة الرقابة ومكافحة الفساد",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.moj.gov.sa / moj.gov.sa",
+   "web search (official sites)",
+   "uqn"
+  ],
+  "reason": "no general executive regulation found; related powers rules saved (kind rules)"
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "parent": "border-security-law",
+  "title": "نظام أمن الحدود",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "moi.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "no regulation found online"
+ },
+ {
+  "parent": "civil-status-law",
+  "title": "نظام الأحوال المدنية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); moi.gov.sa; my.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "not online as official text: only third-party copies (qanoniah etc.); moi.gov.sa is a JS app with no regulation files; ncar.gov.sa holds it behind an SPA API (not probed); uqn holds only amendments (details?p=19573, 19574)"
+ },
+ {
+  "parent": "explosives-and-fireworks-law",
+  "title": "نظام المتفجرات والمفرقعات",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); eparticipation.my.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "full regulation not online from official site; only consultation page (legal-consultation-63284) and uqn amendments (details?p=27421)"
+ },
+ {
+  "parent": "military-colleges-law",
+  "title": "نظام الكليات العسكرية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "mod.gov.sa MilitaryRegulations page",
+   "web search (firecrawl)"
+  ],
+  "reason": "none found; no PDF links on mod.gov.sa page"
+ },
+ {
+  "parent": "military-uniform-and-equipment-law",
+  "title": "نظام الملابس والتجهيزات العسكرية الفردية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "mod.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "none found online"
+ },
+ {
+  "parent": "municipal-solid-waste-management-law",
+  "title": "نظام إدارة النفايات البلدية الصلبة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "momah.gov.sa regulations list; mwan.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "no separate regulation found; waste-management-law-er (mwan) supersedes the sector"
+ },
+ {
+  "parent": "municipalities-and-villages-law",
+  "title": "نظام البلديات والقرى",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "momah.gov.sa regulations list",
+   "web search (firecrawl)"
+  ],
+  "reason": "no implementing regulation published as one instrument; momah publishes topical lawaih only"
+ },
+ {
+  "parent": "premium-residency-law",
+  "title": "نظام الإقامة المميزة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); my.gov.sa; prc.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "not online as official text: only third-party copies (qanoniah etc.); moi.gov.sa is a JS app with no regulation files; ncar.gov.sa holds it behind an SPA API (not probed); uqn holds amendments to the law only (24353-24355)"
+ },
+ {
+  "parent": "private-civil-security-guard-law",
+  "title": "نظام الحراسة الأمنية المدنية الخاصة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); eparticipation.my.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "full original regulation not online officially; uqn has only article 2 as amended (details?p=27176, 27175)"
+ },
+ {
+  "parent": "regions-law",
+  "title": "نظام المناطق",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); moi.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "none found online"
+ },
+ {
+  "parent": "saudi-military-decorations-law",
+  "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "laws.boe.gov.sa; mod.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "organizational regulation is part of the instrument itself; none separate"
+ },
+ {
+  "parent": "saudi-nationality-law",
+  "title": "نظام الجنسية العربية السعودية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); moi.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "not online as official text: only third-party copies (qanoniah etc.); moi.gov.sa is a JS app with no regulation files; ncar.gov.sa holds it behind an SPA API (not probed); uqn holds only the deletion of art. 28 (details?p=21583)"
+ },
+ {
+  "parent": "tourist-timeshare-law",
+  "title": "نظام المشاركة بالوقت فى الوحدات العقارية السياحية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); mt.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "published in Umm al-Qura issue 4754 but no official online text found; only third-party copies"
+ },
+ {
+  "parent": "traffic-law",
+  "title": "نظام المرور",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); moi.gov.sa; my.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "not online as official text: only third-party copies (qanoniah etc.); moi.gov.sa is a JS app with no regulation files; ncar.gov.sa holds it behind an SPA API (not probed); uqn holds only amendments (4001172, 4001174, details?p=19821, 20843); BOE has it as page images"
+ },
+ {
+  "parent": "travel-documents-law",
+  "title": "نظام وثائق السفر",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (attachments are page images only)",
+   "uqn.gov.sa (Official Gazette search); moi.gov.sa; ncar.gov.sa",
+   "web search (firecrawl)"
+  ],
+  "reason": "1447 regulation (decision 4203) listed on ncar.gov.sa but its file is behind an SPA API (not probed); not saved"
+ }
+]

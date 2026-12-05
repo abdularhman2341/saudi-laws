@@ -1,0 +1,81 @@
+[
+ {
+  "parent": "health-law",
+  "title": "النظام الصحي",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "moh.gov.sa e-participation, rules pages",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "only a draft ER on MOH e-participation (consultation 2022); no final text online found"
+ },
+ {
+  "parent": "flour-mills-law",
+  "title": "نظام مطاحن إنتاج الدقيق",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "sfda.gov.sa, uqn.gov.sa, mewa.gov.sa, gfsa",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "ER not found online; only a draft amendment (2025) mentioned in press; held by General Food Security Authority"
+ },
+ {
+  "parent": "treated-wastewater-reuse-law",
+  "title": "نظام مياه الصرف الصحي المعالجة وإعادة استخدامها",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "mewa.gov.sa rules library, uqn.gov.sa",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "ER not located as standalone document; mewa only has treated-wastewater standards (StandardsForTreatedWastewater.pdf) and the Water Law ER"
+ },
+ {
+  "parent": "nuisance-and-hazardous-activities-law",
+  "title": "نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "momah.gov.sa, uqn.gov.sa, mewa.gov.sa",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "Basic ER exists (Civil Defense/Interior) but only unofficial copy (qanoniah.com) found; no official URL"
+ },
+ {
+  "parent": "press-establishments-law",
+  "title": "نظام المؤسسات الصحفية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa / boe-all index",
+   "media.gov.sa, gcam.gov.sa, uqn.gov.sa",
+   "web search (Arabic title + اللائحة التنفيذية)"
+  ],
+  "reason": "ER exists (M/5144 of 1422) but only unofficial copy (qanoniah.com) found; no official URL"
+ },
+ {
+  "parent": "animal-feed-law",
+  "title": "نظام الأعلاف",
+  "kind": "executive_regulation",
+  "searched": [
+   "sfda.gov.sa (HTML pages refused by WAF; two PDFs were other documents)",
+   "laws.boe.gov.sa",
+   "uqn.gov.sa (penalties table only)",
+   "web search"
+  ],
+  "reason": "official copy not reached; sfda listing pages refused"
+ },
+ {
+  "parent": "health-surveillance-at-points-of-entry-law",
+  "title": "نظام المراقبة الصحية في منافذ الدخول",
+  "kind": "executive_regulation",
+  "searched": [
+   "moh.gov.sa",
+   "laws.boe.gov.sa",
+   "uqn.gov.sa",
+   "web search"
+  ],
+  "reason": "no official copy found"
+ }
+]

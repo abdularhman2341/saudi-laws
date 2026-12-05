@@ -1,0 +1,33 @@
+[
+ {
+  "parent": "cancelled-registration-vehicles-shops-law",
+  "title": "نظام محلات بيع المركبات الملغى تسجيلها",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa / raw/boe-all index",
+   "web search (momah, moi, uqn)"
+  ],
+  "reason": "not online; only municipal requirements PDF saved as kind rules"
+ },
+ {
+  "parent": "competition-law-1425",
+  "title": "نظام المنافسة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa (law status لاغي)",
+   "web search gac.gov.sa / WIPO listing"
+  ],
+  "reason": "law repealed by competition law M/75 of 1440; its 2006 regulation (decision 13/2006) is also repealed and not published on an official site; current regulation (GAC decision 337 of 1441) belongs to the new law slug"
+ },
+ {
+  "parent": "trademarks-law",
+  "title": "نظام العلامات التجارية",
+  "kind": "executive_regulation",
+  "searched": [
+   "saip.gov.sa laws page and IP compendium PDF",
+   "uqn.gov.sa web search",
+   "web search (only WIPO Lex lists the 2002 decision 1723)"
+  ],
+  "reason": "Saudi 2002 regulation (MoC decision 1723) not on an official site; SAIP publishes the GCC trademark law and its regulation instead (held by another worker as saip/gcc-trademarks-law-er and inside saip/ip-compendium-er p.216+)"
+ }
+]

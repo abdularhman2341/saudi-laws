@@ -1,0 +1,261 @@
+[
+ {
+  "parent": "audiovisual-media-law",
+  "title": "نظام الإعلام المرئي والمسموع",
+  "kind": "executive_regulation",
+  "searched": [
+   "gmedia.gov.sa executive-regulations page (JS app, no static link)",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "ER issued by ministerial decision 16927 of 4/3/1440 and published in Umm al-Qura; official text not retrievable from gmedia (SPA) or uqn search; only unofficial mirrors found"
+ },
+ {
+  "parent": "beekeeping-law",
+  "title": "نظام تربية النحل",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "mewa.gov.sa rules library"
+  ],
+  "reason": "no separate ER found; beekeeping is covered by a chapter in the Agriculture Law ER (see agriculture-law-er)"
+ },
+ {
+  "parent": "car-and-motorcycle-clubs-law",
+  "title": "نظام أندية السيارات والدراجات النارية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "not online as an official document"
+ },
+ {
+  "parent": "civil-aviation-law",
+  "title": "نظام الطيران المدني",
+  "kind": "executive_regulation",
+  "searched": [
+   "gaca.gov.sa laws and regulations category pages",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "GACA publishes only the tariff ER, economic regulations and GACARs; no general ER of the Civil Aviation Law found"
+ },
+ {
+  "parent": "educational-aids-production-law",
+  "title": "نظام إنتاج المواد التعليمية المساعدة وتسويقها",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "moe.gov.sa",
+   "web search"
+  ],
+  "reason": "not found online"
+ },
+ {
+  "parent": "general-authority-for-awqaf-law",
+  "title": "نظام الهيئة العامة للأوقاف",
+  "kind": "executive_regulation",
+  "searched": [
+   "awqaf.gov.sa rules page via search",
+   "uqn.gov.sa search"
+  ],
+  "reason": "only sub-regulations (investment products, stewardship, revival of unknown waqfs) found; no ER titled as such"
+ },
+ {
+  "parent": "higher-education-council-and-universities-law",
+  "title": "نظام مجلس التعليم العالي والجامعات",
+  "kind": "executive_regulation",
+  "searched": [
+   "moe.gov.sa rules page",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "law repealed/replaced by Universities Law; old ER archived, not retrievable"
+ },
+ {
+  "parent": "hydrocarbon-materials-law",
+  "title": "نظام المواد الهيدروكربونية",
+  "kind": "executive_regulation",
+  "searched": [
+   "moenergy.gov.sa regulations page (Angular SPA; page loads documents by API, not probed)",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "ER not retrievable from static pages"
+ },
+ {
+  "parent": "institute-of-diplomatic-studies-law",
+  "title": "نظام معهد الدراسات الدبلوماسية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "institute-of-public-administration-law",
+  "title": "نظام معهد الإدارة العامة",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "organizational instrument; none published online"
+ },
+ {
+  "parent": "kacst-law",
+  "title": "نظام مدينة الملك عبد العزيز للعلوم والتقنية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "king-abdulaziz-foundation-law",
+  "title": "نظام دارة الملك عبد العزيز",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "livestock-law",
+  "title": "نظام الثروة الحيوانية",
+  "kind": "executive_regulation",
+  "searched": [
+   "uqn.gov.sa search",
+   "mewa.gov.sa rules library",
+   "web search"
+  ],
+  "reason": "no separate ER; livestock provisions are a part of the Agriculture Law ER (agriculture-law-er)"
+ },
+ {
+  "parent": "manuscript-heritage-protection-law",
+  "title": "نظام حماية التراث المخطوط في المملكة العربية السعودية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "not online"
+ },
+ {
+  "parent": "maritime-commercial-law",
+  "title": "النظام البحري التجاري",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "tga.gov.sa and uqn.gov.sa searches",
+   "web search"
+  ],
+  "reason": "no ER of the Maritime Commercial Law found; only unrelated maritime regulations"
+ },
+ {
+  "parent": "meteorology-law",
+  "title": "نظام الأرصاد",
+  "kind": "executive_regulation",
+  "searched": [
+   "ncm.gov.sa SysDocs page lists the ER pdf",
+   "uqn.gov.sa search",
+   "web search"
+  ],
+  "reason": "site returned HTTP 503 on repeated tries (not 403/429); ER pdf is listed at https://www.ncm.gov.sa/Ar/MediaCenter/Reports/Pages/SysDocs.aspx and should be retried later"
+ },
+ {
+  "parent": "nuclear-damage-civil-liability-law",
+  "title": "نظام المسؤولية المدنية عن الأضرار النووية",
+  "kind": "executive_regulation",
+  "searched": [
+   "nrrc.gov.sa legal framework page",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "NRRC lists only the law, no ER"
+ },
+ {
+  "parent": "pilgrims-transport-law",
+  "title": "نظام نقل الحجاج إلى المملكة وإعادتهم إلى بلادهم",
+  "kind": "executive_regulation",
+  "searched": [
+   "haj.gov.sa",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "not online"
+ },
+ {
+  "parent": "plant-genetic-resources-law",
+  "title": "نظام التعامل مع الموارد الوراثية النباتية للأغذية والزراعة",
+  "kind": "executive_regulation",
+  "searched": [
+   "mewa.gov.sa",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "ER approved with law by cabinet decision 555 of 1439 but no published text found"
+ },
+ {
+  "parent": "postal-law-1406",
+  "title": "نظام البريد 1406هـ",
+  "kind": "executive_regulation",
+  "searched": [
+   "cst.gov.sa postal page (404)",
+   "uqn.gov.sa search"
+  ],
+  "reason": "old law replaced by the new Postal Law; no ER found"
+ },
+ {
+  "parent": "press-and-publications-law",
+  "title": "نظام المطبوعات والنشر",
+  "kind": "executive_regulation",
+  "searched": [
+   "moc.gov.sa",
+   "gmedia.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "original ER (1422) not found on an official site; only amendments to it on uqn (not the full text)"
+ },
+ {
+  "parent": "saudia-airlines-corporation-law",
+  "title": "نظام المؤسسة العامة للخطوط الجوية العربية السعودية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search"
+  ],
+  "reason": "organizational instrument; none published"
+ },
+ {
+  "parent": "shura-council-law",
+  "title": "نظام مجلس الشورى",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa",
+   "uqn.gov.sa search",
+   "shura.gov.sa"
+  ],
+  "reason": "internal rules of Shura Council not found as an ER on the searched sites"
+ },
+ {
+  "parent": "universities-law",
+  "title": "نظام الجامعات",
+  "kind": "executive_regulation",
+  "searched": [
+   "moe.gov.sa rules page",
+   "uqn.gov.sa search",
+   "laws.boe.gov.sa"
+  ],
+  "reason": "ER not found online"
+ }
+]
