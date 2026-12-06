@@ -132,6 +132,13 @@ def load_index(out):
     return done
 
 
+def has_model(raw):
+    try:
+        return bool(json.loads(raw.decode("utf-8")).get("model"))
+    except (ValueError, AttributeError):
+        return False
+
+
 def phase_details(out, p, items, done, after_each):
     os.makedirs(os.path.join(out, "details"), exist_ok=True)
     todo = [it for it in items if it["id"] not in done]
@@ -139,16 +146,17 @@ def phase_details(out, p, items, done, after_each):
     for k, it in enumerate(todo, 1):
         jid = it["id"]
         url = f"{API}/Judgements/get-details?id={urllib.parse.quote(jid, safe='')}&lang=ar&IdentityNumber="
-        code, raw = p.call("GET", url)
+        for attempt in range(4):  # the gateway sometimes answers 200 with no model; it works on a later try
+            code, raw = p.call("GET", url)
+            if code != 200 or has_model(raw):
+                break
+            log(f"empty answer for {it.get('judgementNumber')}, retry {attempt + 1} in {20 * 2 ** attempt}s: {raw[:150]!r}")
+            time.sleep(20 * 2 ** attempt)
         rec = {"id": jid, "file": sha1(jid) + ".json", "status": code, "court_type": it.get("courtType"),
                "number": it.get("judgementNumber"), "date_h": it.get("judgementDate"),
                "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
         if code == 200:
-            ok = False
-            try:
-                ok = bool(json.loads(raw.decode("utf-8")).get("model"))
-            except ValueError:
-                pass
+            ok = has_model(raw)
             rec["sha256"] = hashlib.sha256(raw).hexdigest()
             rec["status"] = 200 if ok else "empty"
             if ok:
@@ -259,6 +267,8 @@ def main():
 
     try:
         phase_details(a.out, p, items, done, after_each)
+        if len(done) < len(items):  # one more pass over the ones that came back empty
+            phase_details(a.out, p, items, done, after_each)
         log("END: all listed judgments fetched")
         if not a.no_push:
             package_and_push(a.out, a.repo, a.branch, a.shard, items, done, final=True)
