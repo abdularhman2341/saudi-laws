@@ -15,6 +15,8 @@ import re
 import sqlite3
 from pathlib import Path
 
+from .consolidate import consolidate
+
 from .normalize import index_key, normalize, search_key
 from .ordinals import article_key
 
@@ -33,6 +35,8 @@ CREATE TABLE articles (
   changed INTEGER NOT NULL DEFAULT 0,
   status TEXT NOT NULL DEFAULT 'in_force',   -- in_force | repealed
   amendments TEXT NOT NULL DEFAULT '[]',     -- the source's amendment notes, which carry the amended wording
+  current_text TEXT,                   -- wording after the latest amendment, when it could be built (see consolidate.py)
+  consolidation TEXT,                  -- original | auto_whole | repealed | needs_review
   PRIMARY KEY (law, num)
 );
 CREATE VIRTUAL TABLE articles_fts USING fts5(law UNINDEXED, num UNINDEXED, key);
@@ -80,9 +84,10 @@ def build(data_dir: Path, db_path: Path) -> dict:
         )
         counts["laws"] += 1
         for a in law["articles"]:
-            db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?)",
+            cur, how = consolidate(a)
+            db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
                        (law["slug"], a["num"], a["seq"], a.get("label"), a["text"], int(a.get("changed", False)),
-                        a.get("status", "in_force"), json.dumps(a.get("amendments", []), ensure_ascii=False)))
+                        a.get("status", "in_force"), json.dumps(a.get("amendments", []), ensure_ascii=False), cur, how))
             db.execute("INSERT INTO articles_fts VALUES (?,?,?)",
                        (law["slug"], a["num"], index_key(' '.join([law['title'], a.get('label') or '', a['text'], *a.get('amendments', [])]))))
             counts["articles"] += 1
@@ -128,7 +133,9 @@ def build(data_dir: Path, db_path: Path) -> dict:
 
 
 AMENDED_NOTE = ("text is the wording the source shows; for an amended article this is usually the original. "
-                "The amendments carry the amended wording, latest last. Read both before stating the current rule.")
+                "The amendments carry the amended wording, latest last. current_text is the wording after the latest "
+                "amendment when it was built automatically (consolidation auto_whole, not reviewed by a person); when "
+                "consolidation is needs_review, read the notes to apply a partial amendment.")
 
 
 def article_num(num) -> str:

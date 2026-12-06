@@ -72,3 +72,12 @@ def test_precedents_from_judgment_text(tmp_path):
     assert counts["with_cites"] == 1
     p = json.loads((data / "precedents/moj-0000.jsonl").read_text(encoding="utf-8").splitlines()[0])
     assert {(c["law"], c["article"]) for c in p["cites"]} == {("demo-law", "2"), ("demo-law", "1")}
+
+
+def test_consolidate_whole_and_partial():
+    from saudi_laws.consolidate import consolidate
+    whole = {"text": "النص الأصلي", "amendments": ['عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/1) وتاريخ 1440/1/1هـ، لتكون بالنص الآتي: "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس."']}
+    assert consolidate(whole) == ("يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس.", "auto_whole")
+    part = {"text": "x", "amendments": ['عُدلت الفقرة (ب) من هذه المادة لتكون بالنص الآتي: "ب- شيء آخر طويل بما يكفي للاختبار"']}
+    assert consolidate(part) == (None, "needs_review")
+    assert consolidate({"text": "y", "amendments": []}) == ("y", "original")
