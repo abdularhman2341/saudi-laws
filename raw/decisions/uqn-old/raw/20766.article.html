@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="11573" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=20766" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=القواعد الخاصة بتنظيم شؤون الخبرة أمام المحاكم https://www.uqn.gov.sa/details?p=20766" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=القواعد الخاصة بتنظيم شؤون الخبرة أمام المحاكم https://www.uqn.gov.sa/details?p=20766" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-العدل.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-العدل.jpg" alt="القواعد الخاصة بتنظيم شؤون الخبرة أمام المحاكم" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">القواعد الخاصة بتنظيم شؤون الخبرة أمام المحاكم</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-4-03
+                        الموافق
+                        28-10-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center"><strong>(أحكام عامة)</strong></p><breakline></breakLine><strong>المادة الأولى:</strong><breakline></breakLine>يقصد بالألفاظ الآتية -أينما وردت في هذه القواعد- المعاني المبينة أمامها ما لم يقتضِ السياق خلاف ذلك:<breakline></breakLine><strong>النظام:</strong> نظام الإثبات.<breakline></breakLine><strong>القواعد:</strong> القواعد الخاصة بتنظيم شؤون الخبرة أمام المحاكم.<breakline></breakLine><strong>الوزارة:</strong> وزارة العدل.<breakline></breakLine><strong>الوزير:</strong> وزير العدل.<breakline></breakLine><strong>الوحدة:</strong> الوحدة المختصة بشؤون الخبرة.<breakline></breakLine><strong>الخبير:</strong> الشخص المرخص بالخبرة وفق أحكام القواعد.<breakline></breakLine><strong>القائمة:</strong> قائمة الخبراء المرخصين.<breakline></breakLine><strong>المادة الثانية:</strong><breakline></breakLine>تسري القواعد على الخبراء الذين يتولون أعمال الخبرة أمام الجهات القضائية، وفقاً لنظام الإثبات.<breakline></breakLine><strong>المادة الثالثة:</strong><breakline></breakLine>1- لا يجوز أن يتولى أعمال الخبرة أي خبير غير مدرج في القائمة، وفق أحكام القواعد.<breakline></breakLine>2- يجوز إسناد أعمال الخبرة إلى جهة حكومية، وتسري عليها الإجراءات النظامية ذات العلاقة.<breakline></breakLine>(الوحدة المختصة بشؤون الخبرة)<breakline></breakLine><strong>المادة الرابعة:</strong><breakline></breakLine>تنشأ في الوزارة وحدة مختصة بشؤون الخبرة، تتولى كافة المسائل المتصلة بها.<breakline></breakLine><strong>المادة الخامسة:</strong><breakline></breakLine>تتولى الوحدة -بالإضافة إلى المهام المنصوص عليها في القواعد- الآتي:<breakline></breakLine>1- الترخيص للخبراء.<breakline></breakLine>2- تصنيف الخبراء، وإعداد قوائم خاصة بهم.<breakline></breakLine>3- تقييم الخبراء، والتفتيش على أعمالهم.<breakline></breakLine>4- التحقيق في الشكاوى المقدمة على الخبراء.<breakline></breakLine>5- إعداد البرامج اللازمة لرفع كفاءة الخبراء.<breakline></breakLine>6- إصدار الأدلة المنظمة لأعمال الخبراء.<breakline></breakLine>7- إصدار معايير ترشيح الخبراء.<breakline></breakLine>8- إصدار النماذج ذات الصلة بأعمال الخبراء.<breakline></breakLine>9- التنسيق مع الإدارات المختصة بالخبرة في الجهات القضائية.<breakline></breakLine>10- إبداء المقترحات اللازمة لتعزيز فعالية تنفيذ أعمال الخبرة وجودتها، بما في ذلك إعداد الدراسات والأبحاث.<breakline></breakLine>11- المراجعة الدورية للقواعد ذات الصلة، والتنسيق مع الجهات ذات العلاقة، واقتراح ما تراه من تعديلات، ورفعها للوزير.<breakline></breakLine>12- إقامة الأنشطة، والمشاركة في الفعاليات ذات الصلة.<breakline></breakLine>13- تنظيم المبادرات الهادفة إلى رفع مستوى الوعي بالخبرة.<breakline></breakLine>14- أي اختصاص آخر يسند إليها من الوزير فيما يتعلق بالخبرة.<breakline></breakLine><strong>المادة السادسة:</strong><breakline></breakLine>تعد الوحدة الآتي:<breakline></breakLine>1- تصنيف الخبراء بحسب التخصص، ولها الاستعانة بالهيئات المهنية.<breakline></breakLine>2- قائمة الخبراء المرخصين في كل تخصص، وفقاً لمؤهلاتهم وخبراتهم.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(الترخيص للخبراء)</strong></p><breakline></breakLine><strong>المادة السابعة:</strong><breakline></breakLine>يشترط للترخيص للشخص ذي الصفة الطبيعية الآتي:<breakline></breakLine>1- أن يكون مرخصاً في التخصص المهني المتصل بتصنيف الخبرة، وأن يمضي على ترخيصه مدة لا تقل عن (ثلاث سنوات)، وأن يكون ترخيصه ساري المفعول.<breakline></breakLine>2- أن يكون حسن السيرة والسلوك.<breakline></breakLine>3- ألا يكون قد صدر بحقه قرار تأديبي في مجال عمله -ما لم يمض على صدور القرار مدة (مائة وثمانين) يوماً-.<breakline></breakLine>4- ألا يكون قد صدر بحقه حكم جزائي في جريمة مخلة بالشرف والأمانة -ما لم يكن رد له اعتباره-.<breakline></breakLine>5- أن يجتاز البرنامج التأهيلي المعد من قبل الوحدة.<breakline></breakLine>6- أن يجتاز الاختبار الذي تعده الوحدة.<breakline></breakLine>7- تقديم وثيقة تأمين سارية المفعول لصالح الوحدة، طيلة مدة الترخيص ضد المسؤولية عن الأخطاء المهنية، صادرة عن إحدى شركات التأمين المرخص لها بالعمل في المملكة، وتحدد الوحدة ما تشمله وثيقة التأمين، وكيفية التنفيذ على الوثيقة.<breakline></breakLine>8- أن يتعهد بالالتزام بما ورد في المادة (التاسعة عشرة) من القواعد.<breakline></breakLine>9- أن يؤدي المقابل المالي المقرر للترخيص.<breakline></breakLine>10- أي شروط أخرى تقررها الوحدة في هذا الشأن.<breakline></breakLine><strong>المادة الثامنة:</strong><breakline></breakLine>مع مراعاة الأنظمة ذات الصلة، يجوز الترخيص للشخص ذي الصفة الاعتبارية، بالشروط الآتية:<breakline></breakLine>1- تقديم وثيقة تأمين سارية المفعول لصالح الوحدة، طيلة مدة الترخيص ضد المسؤولية عن الأخطاء المهنية، صادرة عن إحدى شركات التأمين المرخص لها بالعمل في المملكة، وتحدد الوحدة ما تشمله وثيقة التأمين، وكيفية التنفيذ على الوثيقة.<breakline></breakLine>2- أن يؤدي المقابل المالي المقرر للترخيص.<breakline></breakLine>3- أن يكون من يتولى أعمال الخبرة من الخبراء المرخصين، وفقاً للمادة (السابعة) من القواعد.<breakline></breakLine>4- أي شروط أخرى تقررها الوحدة في هذا الشأن.<breakline></breakLine><strong>المادة التاسعة:</strong><breakline></breakLine>يجوز للوحدة الترخيص لخبراء في تخصص لا يوجد فيه ترخيص مهني، بما في ذلك الترخيص لأصحاب الخبرات النادرة، ومن هم على دراية بالعرف المتبع في نشاط أو حرفة أو مجال معين، على أن تحدد الوحدة شروط الترخيص، وإجراءاته.<breakline></breakLine><strong>المادة العاشرة:</strong><breakline></breakLine>تعد الوحدة برنامجاً خاصاً لتأهيل الخبراء وفقاً لتخصصاتهم، ولها الاستعانة بالهيئات المهنية.<breakline></breakLine><strong>المادة الحادية عشرة:</strong><breakline></breakLine>تعد الوحدة الاختبار الخاص بالترخيص.<breakline></breakLine><strong>المادة الثانية عشرة:</strong><breakline></breakLine>يقدم طلب الترخيص للشخص ذي الصفة الطبيعية وفق النموذج الذي تعده الوحدة، مرافقاً له الآتي:<breakline></breakLine>1- نسخة من الترخيص المهني في التخصص الذي يطلب الترخيص فيه.<breakline></breakLine>2- نسخة من شهادة اجتياز البرنامج التأهيلي.<breakline></breakLine>3- نسخة من شهادة اجتياز الاختبار.<breakline></breakLine>4- نسخة من التعهد بالالتزامات الواردة في المادة (التاسعة عشرة) من القواعد.<breakline></breakLine>5- تعهد بعدم صدور أي قرار تأديبي بحقه خلال مدة (مائة وثمانين) يوماً.<breakline></breakLine>6- تعهد بعدم صدور أي حكم جزائي بحقه في جريمة مخلة بالشرف والأمانة -ما لم يكن رد له اعتباره-.<breakline></breakLine>7- وثيقة التأمين.<breakline></breakLine>8- أي مستندات أخرى تقررها الوحدة.<breakline></breakLine><strong>المادة الثالثة عشرة:</strong><breakline></breakLine>يقدم طلب الترخيص للشخص ذي الصفة الاعتبارية وفق النموذج الذي تعده الوحدة، مرافقاً له الآتي:<breakline></breakLine>1- نسخة من عقد التأسيس، ونسخة من شهادة التسجيل.<breakline></breakLine>2- نسخة من ترخيص من يتولى أعمال الخبرة.<breakline></breakLine>3- وثيقة التأمين.<breakline></breakLine>4- أي مستندات أخرى تقررها الوحدة.<breakline></breakLine><strong>المادة الرابعة عشرة:</strong><breakline></breakLine>دون الإخلال بالأنظمة ذات العلاقة، والمعايير المهنية في التخصص المرخص فيه، يجوز الترخيص للخبير في أكثر من تخصص.<breakline></breakLine><strong>المادة الخامسة عشرة:</strong><breakline></breakLine>تصدر الوحدة قراراً بالترخيص خلال (ثلاثين) يوماً من تاريخ اكتمال الطلب إذا كان مستوفياً للشروط، وإذا لم يكن مستوفياً للشروط فتصدر قراراً مسبباً بالرفض، ولمقدم الطلب التظلم من القرار أمام المحكمة الإدارية، خلال (ثلاثين) يوماً من تاريخ إبلاغه به.<breakline></breakLine><strong>المادة السادسة عشرة:</strong><breakline></breakLine>1- يصدر الترخيص متضمناً البيانات الآتية:<breakline></breakLine>أ- بيانات المرخص له.<breakline></breakLine>ب- التخصص المرخص فيه.<breakline></breakLine>ج- أي بيانات أخرى تقررها الوحدة.<breakline></breakLine>2- يدرج المرخص له في القائمة فور صدور الترخيص.<breakline></breakLine>3- تكون مدة الترخيص (خمس سنوات) قابلة للتجديد.<breakline></breakLine><strong>المادة السابعة عشرة:</strong><breakline></breakLine>يشترط لتجديد الترخيص ما يأتي:<breakline></breakLine>1- تقديم طلب التجديد قبل انتهاء مدة الترخيص بثلاثين يوماً على الأقل.<breakline></breakLine>2- استمرار توافر شروط الترخيص في مقدم الطلب.<breakline></breakLine>3- اجتياز ما تحدده الوحدة من اختبارات، ودورات تدريبية.<breakline></breakLine>4- أن يؤدي المقابل المالي المقرر للتجديد.<breakline></breakLine><strong>المادة الثامنة عشرة:</strong><breakline></breakLine>ينتهي الترخيص في إحدى الحالات الآتية:<breakline></breakLine>1- انتهاء مدة الترخيص.<breakline></breakLine>2- شطب الترخيص.<breakline></breakLine>3- انتهاء مدة الترخيص المهني.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(التزامات الخبير)</strong></p><breakline></breakLine><strong>المادة التاسعة عشرة:</strong><breakline></breakLine>يلتزم الخبير بالآتي:<breakline></breakLine>1- التقيد بالأنظمة السارية، واللوائح والقواعد ذات الصلة.<breakline></breakLine>2- التقيد بالمعايير الفنية، والأخلاقيات المهنية ذات الصلة بالتخصص المهني المرخص فيه.<breakline></breakLine>3- أن يؤدي مهمته بكل دقة وأمانة وإخلاص وحياد وموضوعية.<breakline></breakLine>4- مباشرة المهمة التي يكلف بها، والتقيد بالمهل، والحضور أمام المحكمة في المواعيد المحددة.<breakline></breakLine>5- عدم إفشاء البيانات والمعلومات التي يطلع عليها بحكم مهمته، والمحافظة على سريتها حتى بعد انتهاء مهمته، إلا في الأحوال المقررة نظاماً.<breakline></breakLine>6- أداء الأعمال وإنجازها، وإيداع تقارير الخبرة، في المواعيد المقررة.<breakline></breakLine>7- الاحتفاظ بصورة طبق الأصل عن التقارير التي يعدها.<breakline></breakLine>8- إعادة ما تسلمه من أوراق أو مستندات أو غيرها فور انتهاء مهمته.<breakline></breakLine>9- عدم مباشرة أعمال الخبرة في الحالات المنصوص عليها في المادة (العشرين) من القواعد.<breakline></breakLine>10- التقيد بكافة ما يصدر من الوحدة بشأن قواعد العمل ورفع المهارات، بما في ذلك البرامج التدريبية التي تنظمها الوحدة.<breakline></breakLine>11- تزويد الوحدة وإطلاعها على ما تطلبه منه في سبيل الرقابة على عمله، والتقييم.<breakline></breakLine>12- إخطار الوحدة -خلال خمسة أيام- بأي تعديل أو تغيير يطرأ على عنوانه، أو بيانات الترخيص، وكل ما يؤثر في استمرار الترخيص.<breakline></breakLine>13- أي التزامات أخرى تقررها الوحدة في هذا الشأن.<breakline></breakLine><strong>المادة العشرون:</strong><breakline></breakLine>يحظر على الخبير مباشرة أعمال الخبرة في الحالات الآتية:<breakline></breakLine>1- الدعاوى التي يكون له علاقة بها أو مصلحة، أو يكون فيها وكيلاً لأحد الخصوم، أو وصياً عليه، أو ولياً، أو ناظر وقف، أو من في حكمهم، أو كان يعمل عند أحد الخصوم، أو كانت له خصومة مع أحدهم؛ ما لم تكن هذه الخصومة قد أقيمت بعد تعيين الخبير بقصد رده.<breakline></breakLine>2- الدعاوى التي يكون فيها أحد الخصوم قريباً له أو صهراً إلى الدرجة الرابعة.<breakline></breakLine>3- الدعاوى التي سبق أن أبدى فيها رأياً.<breakline></breakLine><strong>المادة الحادية والعشرون:</strong><breakline></breakLine>يكون الخبير مستقلاً في أداء عمله، ولا يجوز التعرض له بما يؤثر على رأيه.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(التفتيش على أعمال الخبراء)</strong></p><breakline></breakLine><strong>المادة الثانية والعشرون:</strong><breakline></breakLine>1- يخصص في الوحدة عدد كاف من الموظفين، يتولون الآتي:<breakline></breakLine>أ- التفتيش الدوري على أعمال الخبراء.<breakline></breakLine>ب- التحقيق في الشكاوى.<breakline></breakLine>ج- التحقيق الذي يسبق البدء في إجراءات التأديب.<breakline></breakLine>2- يكون للمفتش صلاحية التفتيش والضبط وأي إجراء يتطلبه عمله فيما يتصل بأعمال الخبراء، ويجب على الخبير تمكين المفتش من أعماله.<breakline></breakLine><strong>المادة الثالثة والعشرون:</strong><breakline></breakLine>تتلقى الوحدة كافة الشكاوى المتصلة بعمل الخبير أو مخالفته لالتزاماته، ولها التحقيق فيها، وطلب إفادة الخبير عنها، والتصرف في الشكوى بحفظها أو إحالتها إلى اللجنة المختصة المنصوص عليها في المادة (الخامسة والعشرين) من القواعد.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(إجراءات تأديب الخبراء)</strong></p><breakline></breakLine><strong>المادة الرابعة والعشرون:</strong><breakline></breakLine>يجب أن يسبق نظر الدعوى التأديبية وإيقاع العقوبة تحقيق تجريه الوحدة.<breakline></breakLine><strong>المادة الخامسة والعشرون:</strong><breakline></breakLine>1- تنشأ بقرار من الوزير لجنة للنظر في المخالفات وإيقاع العقوبات المنصوص عليها في القواعد.<breakline></breakLine>2- تُكوّن اللجنة من ثلاثة أعضاء، على أن يكون رئيسها من المختصين في الشريعة أو الأنظمة.<breakline></breakLine>3- تصدر قرارات اللجنة بالأغلبية.<breakline></breakLine><strong>المادة السادسة والعشرون:</strong><breakline></breakLine>1- دون إخلال بأي عقوبة أخرى منصوص عليها في نظام آخر؛ يوقع على الخبير أي من العقوبات الآتية:<breakline></breakLine>أ- الإنذار.<breakline></breakLine>ب- غرامة لا تزيد على عشرة آلاف ريال.<breakline></breakLine>ج- تعليق الترخيص لمدة لا تزيد على سنتين.<breakline></breakLine>د- شطب الترخيص.<breakline></breakLine>2- يجوز الترخيص لمن عوقب بالشطب متى توافرت فيه الشروط المذكورة في المادة (السابعة) من القواعد، وانقضت مدة لا تقل عن ثلاث سنوات من تاريخ الشطب.<breakline></breakLine><strong>المادة السابعة والعشرون:</strong><breakline></breakLine>لا يكون قرار اللجنة نهائياً إلا بعد اعتماده من الوزير.<breakline></breakLine><strong>المادة الثامنة والعشرون:</strong><breakline></breakLine>يجوز التظلم من القرار بعد اعتماده خلال (ثلاثين) يوماً أمام المحكمة الإدارية.<breakline></breakLine><strong>المادة التاسعة والعشرون:</strong><breakline></breakLine>تبلغ الجهات القضائية، والجهة المهنية المرخصة للخبير بنسخة من القرار النهائي بالعقوبة.<breakline></breakLine><strong>المادة الثلاثون:</strong><breakline></breakLine>يترتب على القرار النهائي الصادر بعقوبة الشطب الآتي:<breakline></breakLine>1- إلغاء ترخيص الخبير.<breakline></breakLine>2- إزالة اسم الخبير من القائمة.<breakline></breakLine><strong>المادة الحادية والثلاثون:</strong><breakline></breakLine>يترتب على القرار النهائي الصادر بعقوبة تعليق الترخيص إزالة اسم الخبير من القائمة مؤقتاً، مع استمراره في العمل الذي سبق تكليفه به.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(أحكام ختامية)</strong></p><breakline></breakLine><strong>المادة الثانية والثلاثون:</strong><breakline></breakLine>تستمر الجهات القضائية بالاستعانة بالخبراء وفق إجراءاتها الحالية، إلى حين اعتماد القائمة من الوحدة وفق القواعد.<breakline></breakLine><strong>المادة الثالثة والثلاثون:</strong><breakline></breakLine>يصدر الوزير القرارات التنفيذية ذات الصلة بالوحدة بما في ذلك الآتي:<breakline></breakLine>1- إنشاء الوحدة.<breakline></breakLine>2- اعتماد الدليل التنظيمي للوحدة.<breakline></breakLine>3- تحديد المقابل المالي لما يأتي:<breakline></breakLine>أ- البرنامج التأهيلي.<breakline></breakLine>ب- الاختبار.<breakline></breakLine>ج- الترخيص وتجديده.<breakline></breakLine><strong>المادة الرابعة والثلاثون:</strong><breakline></breakLine>1- تعد الوحدة الإجراءات اللازمة لعملها، وتعتمد من الوزير.<breakline></breakLine>2- تعد الوحدة النماذج اللازمة لعملها.
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

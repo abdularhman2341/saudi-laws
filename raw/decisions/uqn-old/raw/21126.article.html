@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="12644" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=21126" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=لائحة لجنة النظر في مخالفات نظام السياحة ولوائحه https://www.uqn.gov.sa/details?p=21126" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=لائحة لجنة النظر في مخالفات نظام السياحة ولوائحه https://www.uqn.gov.sa/details?p=21126" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-السياحة.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-السياحة.jpg" alt="لائحة لجنة النظر في مخالفات نظام السياحة ولوائحه" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">لائحة لجنة النظر في مخالفات نظام السياحة ولوائحه</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-6-01
+                        الموافق
+                        25-12-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center"><strong>الفصل الأول: التعريفات</strong></p><breakline></breakLine><strong>المادة الأولى:<breakline></breakLine></strong>يقصد بالكلمات والعبارات الآتية -أينما وردت في هذه اللائحة- المعاني الموضحة أمام كل منها، ما لم يقضِ سياق النص خلاف ذلك:<breakline></breakLine><strong>النظام</strong>: نظام السياحة.<breakline></breakLine><strong>اللائحة</strong>: لائحة لجنة النظر في مخالفات نظام السياحة ولوائحه.<breakline></breakLine><strong>الوزارة</strong>: وزارة السياحة.<breakline></breakLine><strong>الوزير:</strong> وزير السياحة.<breakline></breakLine><strong>اللجنة</strong>: لجنة النظر في مخالفات النظام ولوائحه المنصوص عليها في الفقرة (1) من المادة (الخامسة عشرة) من النظام.<breakline></breakLine><strong>الأمانة:</strong> الأمانة العامة للجنة.<breakline></breakLine><strong>مفتش السياحة</strong>: من صدر في شأنه -منفرداً أو مع غيره- قرار من الوزير؛ بتولي مهمات التفتيش وفق النظام ولوائحه.<breakline></breakLine><strong>تقرير الزيارة:</strong> وثيقة -ورقية أو إلكترونية- تتضمن نتائج التفتيش.<breakline></breakLine><strong>المخالفة:</strong> كل واقعة تخالف النظام ولوائحه.<breakline></breakLine><strong>المخالف:</strong> مرتكب المخالفة سواء أكان ذا شخصية طبيعية أو اعتبارية.<breakline></breakLine><strong>جدول المخالفات والعقوبات:</strong> جدول يصدر بقرار من الوزير يوضح مخالفات النظام واللوائح وتصنيفها، وما يقابلها من العقوبات المنصوص عليها في النظام ومقدارها ومدتها.<breakline></breakLine><strong>الضرر:</strong> الخسائر المالية التي لحقت المتضرر نتيجة المخالفة.<breakline></breakLine><strong>التعويض:</strong> قيمة تدفع لجبر الضرر الناتج عن المخالفة، ومنها تكاليف تصحيح الأوضاع وإعادة التأهيل التي يدفعها المخالف حال تعذر إعادة التأهيل.<breakline></breakLine><strong>إعادة التأهيل:</strong> كل إجراء أو تدبير من شأنه إزالة الضرر الذي وقع نتيجة المخالفة أو التقليل من آثاره، وإعادة الوضع إلى ما كان عليه إن أمكن.<breakline></breakLine><strong>الأنشطة السياحية:</strong> ما يخضع لاختصاص الوزارة، ويشمل الإرشاد السياحي، وخدمات السفر والسياحة، وإدارة مرافق الضيافة أو تشغيلها، وتقديم الاستشارات السياحية والأنشطة التجريبية ونحوها، التي تحددها لوائح النظام، وما يحدد -بقرار من مجلس الوزراء- إخضاعه للترخيص من قبل الوزارة.<breakline></breakLine><strong>الوسائل التقنية</strong>: الوسائل الإلكترونية التي تعتمدها الوزارة لغرض تنفيذ النظام واللائحة.<breakline></breakLine><strong>أدلة الإجراءات</strong>: وثيقة تتضمن التعليمات، أو الإرشادات، أو المعايير، أو غيرها لتحديد الإجراءات التفصيلية المكملة للائحة، وفق النظام ولوائحه.<breakline></breakLine><strong>العنوان الرسمي:</strong> العنوان المسجل في الترخيص أو التصريح، أو العنوان الوطني، أو وسائل التواصل الخاصة بممارس النشاط -بمختلف أنواعها- التي تحصلت عليها الوزارة.<breakline></breakLine> <breakline></breakLine><p style="text-align: center"><strong>الفصل الثاني: تكوين اللجنة والعضوية فيها</strong></p><breakline></breakLine> <breakline></breakLine><strong>المادة الثانية:<breakline></breakLine></strong>1- تكوّن -بقرار من الوزير- لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة)، يكون أحدهم مختصاً في الأنظمة، ويحدّد القرار رئيس اللجنة ونائبه والأعضاء الاحتياطيين إن وجدوا، وتبدأ أعمالها من التاريخ المحدد في القرار.<breakline></breakLine>2- تكون مدة العضوية في اللجنة (ثلاث) سنوات قابلة للتجديد بقرار من الوزير.<breakline></breakLine>3- للوزير أن يحدد في قرار تكوين اللجنة اختصاصها بنظر المخالفات ذات الصلة بنشاط أو أكثر من الأنشطة السياحية، أو بنظر المخالفات التي ترتكب في حدود مكانية معينة.<breakline></breakLine><strong>المادة الثالثة:<breakline></breakLine></strong>1- تنتهي عضوية عضو اللجنة بوفاته، أو بقرار من الوزير في إحدى الحالات الآتية:<breakline></breakLine>أ- اعتذار العضو عن الاستمرار في عضوية اللجنة.<breakline></breakLine>ب- تغيّب العضو عن خمس جلسات متتالية، أو عن ثمانٍ متفرقة؛ دون عذر مقبول.<breakline></breakLine>ج- تعارض مصالحه مع مهمّاته ومسؤولياته في اللجنة.<breakline></breakLine>2- يحل نائب رئيس اللجنة محل رئيس اللجنة في حال تغيُّبه في كل ما يلزم لتسيير عمل اللجنة.<breakline></breakLine>3- يُعاد تكوين اللجنة بقرار من الوزير إذا أصبح عدد الأعضاء لا يحقق النصاب النظامي المحدد في المادة (الثانية) من اللائحة.<breakline></breakLine><strong>المادة الرابعة:<breakline></breakLine></strong>يحدد الوزير بقرار منه الآتي:<breakline></breakLine>1- مكافآت أعضاء اللجنة وآلية صرفها واستحقاقه.<breakline></breakLine>2- تحديد الحدّين الأدنى والأعلى للمخالفات التي تدرس خلال كل جلسة.<breakline></breakLine><strong>المادة الخامسة:<breakline></breakLine></strong>يلتزم عضو اللجنة بالآتي:<breakline></breakLine>1- ألا يفشي سراً من الأسرار التي اطّلع عليها بحكم عمله ولو بعد انتهاء عضويته في اللجنة.<breakline></breakLine>2- الإفصاح إذا كان له علاقة، قرابة (حتى الدرجة الرابعة)، أو مصلحة أو نزاع مع المخالف، والامتناع عن النظر في المخالفة، ويثبت ذلك في محضر الجلسة.<breakline></breakLine>وعلى رئيس اللجنة إذا انطبقت عليه أو على أحد أعضاء اللجنة أي من الحالات المذكورة في الفقرة (٢) من هذه المادة، وليس له عضو احتياطي، الرفع عن الموضوع للوزير؛ لاتخاذ ما يلزم لتكليف عضو بديل عنه، أو إحالة المخالفة للجنة أخرى -إن وجدت-.<breakline></breakLine><strong>المادة السادسة:<breakline></breakLine></strong>يتولى رئيس اللجنة المهمات الآتية:<breakline></breakLine>1- توزيع الأعمال والمهمات بين أعضاء اللجنة وتنظيمها بما يضمن إنجازهم لها.<breakline></breakLine>2- إدارة جلسات اللجنة بما يتوافق مع أحكام اللائحة.<breakline></breakLine>3- مخاطبة الوزارة أو الجهات المعنية الأخرى لطلب المستندات أو الإيضاحات اللازمة بشأن الموضوعات المعروضة أمام اللجنة.<breakline></breakLine>4- الرفع للوزير -أو من يفوضه- بأي عوائق تواجه عمل اللجنة والمقترحات لمعالجتها.<breakline></breakLine><p style="text-align: center"><strong>الفصل الثالث: اختصاصات اللجنة وصلاحياتها</strong></p><breakline></breakLine><strong>المادة السابعة:<breakline></breakLine></strong>تختص اللجنة بالنظر في الآتي:<breakline></breakLine>1- مخالفات أحكام النظام ولوائحه وإيقاع العقوبات الواردة في المادة (السادسة عشرة) من النظام، عدا الغرامات الفورية التي تصدر فورياً من مفتش السياحة وفقاً لجدول المخالفات والعقوبات.<breakline></breakLine>2- إلزام المخالف بإزالة المخالفة بحسب نوعها وطبيعتها خلال مدة مناسبة تحددها اللجنة.<breakline></breakLine>3- إلزام المخالف بإعادة التأهيل الناتج عن الفعل الضار نتيجة المخالفة -إن وُجد- بحسب طبيعتها وما ينتج عنها من ضرر خلال مدة مناسبة تحددها اللجنة.<breakline></breakLine>4- إلزام المخالف بدفع التعويضات عن الضرر الناتج عن المخالفة -إن وُجد- بحسب طبيعتها وما ينتج عنها.<breakline></breakLine>5- إلزام المخالف بإعادة المبالغ أو المكاسب التي تحصل عليها نتيجة المخالفة إلى أصحابها، أو توريدها إلى الخزينة العامة للدولة.<breakline></breakLine>6- إحالة أي واقعة أو مخالفة أو جريمة خارجة عن اختصاصها إلى الجهة المختصة.<breakline></breakLine><strong>المادة الثامنة:<breakline></breakLine></strong>للجنة الصلاحيات الآتية:<breakline></breakLine>1- فرض غرامة عن كل يوم يستمر فيه المخالف في مخالفته بعد إبلاغه بقرار اللجنة، على أن يبدأ احتسابها من التاريخ المحدّد في قرار اللجنة، ويراعى في ذلك طبيعة المخالفة المرتكبة وخطورتها في كل حالة، والظروف المشددة والمخفّفة.<breakline></breakLine>2- مضاعفة العقوبة الموقعة على المخالف في حال تكرار المخالفة وفقاً لجدول المخالفات والعقوبات، وتعد المخالفة مكررة إذا وقعت خلال سنة من تاريخ ارتكاب المخالفة السابقة لها.<breakline></breakLine>3- النص على نشر منطوق القرار -الصادر بتحديد العقوبة- على نفقة المخالف وفقاً للنظام، على أن يتضمن النشر العناصر الآتية:<breakline></breakLine>أ-  بيانات المخالف، والعلامة التجارية -إن وجدت-.<breakline></breakLine>ب-  المخالفة المرتكبة.<breakline></breakLine>ج-  العقوبة.<breakline></breakLine>وللجنة إضافة أي عنصر لم يرد في هذه الفقرة في حدود الأنظمة ذات الصلة.<breakline></breakLine><strong>المادة التاسعة:<breakline></breakLine></strong>للجنة في سبيل أداء مهماتها الآتي:<breakline></breakLine>1- طلب الإفادة من قطاعات الوزارة وإداراتها، أو من الجهات الأخرى عن أي وثائق، أو بيانات، أو معلومات، أو دراسات ذات صلة بالموضوعات المعروضة أمامها.<breakline></breakLine>2- إجراء المعاينة اللازمة للنظر في الموضوعات المعروضة أمامها، أو ندب واحد أو أكثر من أعضائها لذلك، على أن يُعِدّ تقريراً بالنتائج يسلم للجنة خلال (5) أيام عمل من التاريخ المحدد للمعاينة.<breakline></breakLine>3- دعوة المفتش محرر تقرير الزيارة، أو الشخص المحرر في شأنه التقرير، أو غيرهم، لسماع أقوالهم أو للإفادة المكتوبة أو الإلكترونية بشأن الموضوعات المعروضة أمامها، وفي حال تعذّر ذلك لأي سبب، يجوز لرئيس اللجنة تأجيل النظر في الموضوع إلى حين سماع الأقوال أو ورود الإفادة.<breakline></breakLine>4- الاستعانة بخبير فني، أو متخصص لتقديم المشورة أو الرأي عن الموضوعات المنظورة على اللجنة، دون أن يكون له حق التصويت على قرارات اللجنة، ويتحمل صاحب الشأن جميع التكاليف ذات الصلة بذلك في حال ثبوت المخالفة.<breakline></breakLine><p style="text-align: center"><strong>الفصل الرابع: جلسات اللجنة وقراراتها</strong></p><breakline></breakLine><strong>المادة العاشرة:<breakline></breakLine></strong>1- تعقد اللجنة جلساتها بشكل سري في المقر المحدد لها، ولها أن تعقد جلساتها خارجه متى دعت الحاجة إلى ذلك، ويجوز لها عقد الجلسات واتخاذ القرارات بالوسائل التقنية.<breakline></breakLine>2- لا تنعقد الجلسة إلا بحضور (ثلاثة) أعضاء على الأقل، على أن يكون من بينهم رئيس اللجنة أو نائبه، ولا يجوز لغير أعضائها حضور الجلسات إلا بموافقة رئيس اللجنة.<breakline></breakLine><strong>المادة الحادية عشرة:<breakline></breakLine></strong>1- يعدّ لكل جلسة محضر يُذكر فيه الأعضاء الحاضرون وتاريخ الجلسة ووقت افتتاحها ومكان انعقادها، والموضوعات المنظورة أمامها والإجراءات والوقائع التي تمّت مداولتها أثناء الجلسة، وما اتخذته من قرارات.<breakline></breakLine>2- على رئيس اللجنة والأعضاء الحاضرين ومن أدلى بأقواله في الجلسة التوقيع على محضر الجلسة، ويعتدّ بالتوقيع الإلكتروني حال استخدامه.<breakline></breakLine><strong>المادة الثانية عشرة:<breakline></breakLine></strong>تصدر اللجنة قراراتها بأغلبية أصوات أعضائها الحاضرين على الأقل، وعند تساوي الأصوات يرجح الجانب الذي صوّت معه رئيس الجلسة، ويجوز لمن يتبنى من الأعضاء رأياً مخالفاً أن يثبته في محضر الجلسة مدعّماً بالأسباب.<breakline></breakLine><strong>المادة الثالثة عشرة:<breakline></breakLine></strong>1- على اللجنة الالتزام بما ورد في جدول المخالفات والعقوبات عند النظر في المخالفات.<breakline></breakLine>2- على اللجنة عند نظر المخالفة الرجوع لسجلاتها ولسجلات الأمانة لمعرفة ما إذا كان المخالف قد سبق له أن ارتكب المخالفة نفسها، وما تم اتخاذه في شأنها وذلك لأخذ تكرار العقوبة بالاعتبار عند تحديد العقوبة ومضاعفتها، وتُعدّ المخالفة مكررة إذا وقعت خلال سنة من تاريخ ثبوت ارتكاب المخالفة السابقة.<breakline></breakLine><strong>المادة الرابعة عشرة:<breakline></breakLine></strong>تعتمد الأمانة نموذجاً موحداً لقرارات اللجنة متضمناً العناصر الأساسية الآتية:<breakline></breakLine>1- اسم المخالف وبياناته الأساسية -منها رقم هويته أو سجله التجاري- ورقم الترخيص أو التصريح الصادر من الوزارة -إن وجد-، والعلامة التجارية -إن وجدت-، ورقم وتاريخ تقرير الزيارة.<breakline></breakLine>2- النص النظامي الذي تمت مخالفته، ووصفاً دقيقاً للمخالفة المرتكبة، وملخص الوقائع ذات الصلة فيها، ومنطوق القرار وأسبابه.<breakline></breakLine>3- رقم القرار وتاريخه، وتوقيع رئيس اللجنة، ويعتد بالتوقيع الإلكتروني حال استخدامه.<breakline></breakLine>4- النص على حق المخالف في الاعتراض على قرار العقوبة وفقاً للإجراءات المنظمة لذلك.<breakline></breakLine>5- النص على مهلة تحددها اللجنة لإزالة المخالفة -إن وجدت-، ووجوب قيام المخالف بإشعار الوزارة فور تنفيذ مضمون القرار.<breakline></breakLine>6- النص على تحديد التاريخ الذي يبدأ منه احتساب غرامة الاستمرار في ارتكاب المخالفة، وتحديد مقدارها -إن وجدت-.<breakline></breakLine>وللجنة الحق في إضافة أي عنصر لم يرد في هذه المادة.<breakline></breakLine><strong>المادة الخامسة عشرة:<breakline></breakLine></strong>مع مراعاة الفقرتين (6،5) من المادة (الرابعة عشرة) من اللائحة، يكون التحقق من تنفيذ القرار -الصادر بتحديد العقوبة- من خلال مفتش السياحة عند إشعار المخالف للوزارة بالتنفيذ، أو بعد انتهاء المهلة المحددة في القرار -الصادر بتحديد العقوبة-، على أن يكون إثبات التنفيذ من عدمه في تقرير الزيارة.<breakline></breakLine><p style="text-align: center"><strong>الفصل الخامس: الأعمال الإدارية والفنية اللازمة لأعمال اللجنة</strong></p><breakline></breakLine><strong><breakline></breakLine></strong><strong>المادة</strong> <strong>السادسة عشرة:<breakline></breakLine></strong>تكوّن بقرار من الوزير -أو من يفوضه- أمانة عامة للجنة، ويحدد القرار أمينها وتبعيتها الإدارية، وتتولى مساندة اللجنة وتقديم الدعم الكامل في الأعمال الإدارية والفنية، ويخصص لها عدد كافٍ من الموظفين.<breakline></breakLine><strong>المادة السابعة عشرة:<breakline></breakLine></strong>تتولى الأمانة العامة تقديم الخدمات الإدارية والفنية اللازمة لإنجاز أعمال اللجنة، ومن ذلك الآتي:<breakline></breakLine>1- تلقي الموضوعات التي تحال إلى اللجنة أو تُوجّه إليها، وقيدها، وإشعار رئيس اللجنة بها.<breakline></breakLine>2- فحص الموضوعات بعد قيدها، وطلب استكمال ما يلزم من بيانات ومرفقات في شأنها، والتنسيق حيال ذلك مع رئيس اللجنة عند الحاجة.<breakline></breakLine>3- التحضير -وفق ما يقرره رئيس اللجنة بهذا الشأن- لنظر الموضوعات التي تختص بها اللجنة بعد استكمال البيانات والمرفقات المتعلقة بها.<breakline></breakLine>4- تنظيم جدول أعمال اللجنة واجتماعاتها، ودعوة الأعضاء لها، بالتنسيق مع رئيس اللجنة.<breakline></breakLine>5- إعداد محاضر اللجنة، وقراراتها، وخطاباتها؛ وفق النماذج التي تعتمد لذلك، وحفظها.<breakline></breakLine>6- اتخاذ الإجراءات اللازمة لحفظ تقرير الزيارة ومرفقاته، أو إعادته للوزارة أو إحالته إلى الجهات المختصة، وفق ما تقرره اللجنة.<breakline></breakLine>7- تصدير قرار العقوبة.<breakline></breakLine>8- القيام بتبليغ المخالف وأصحاب الشأن بقرار العقوبة الصادر من اللجنة على العنوان الرسمي.<breakline></breakLine>9- أرشفة جميع ما يرد للجنة ويصدر عنها، وأحكام المحكمة المختصة الصادرة في شأن قراراتها، في سجل خاص بذلك.<breakline></breakLine>10- إعداد خطابات اللجنة الموجهة لقطاعات الوزارة وإداراتها، أو الجهات الأخرى.<breakline></breakLine>11- إفادة الإدارات المختصة في الوزارة عن قرارات اللجنة وملحقاتها، والتنسيق في ذلك مع رئيس اللجنة.<breakline></breakLine>12- القيام بالأعمال الإدارية والفنية الأخرى التي تُسند إليها، مما يدخل في اختصاصها.<breakline></breakLine><strong>المادة الثامنة عشرة:<breakline></breakLine></strong>دون إخلال بالأنظمة ذات العلاقة، إن لم تتحصل الوزارة على العنوان الرسمي للمخالف المطلوب تبليغه أو تعذّر تبليغه، فللوزارة من خلال الأمانة تبليغه بأي طريقة أخرى يتحقق بها التبليغ.<breakline></breakLine><strong>المادة التاسعة عشرة:<breakline></breakLine></strong>على الأمانة إعداد تقرير تفصيلي يعرض على الوزير بشكل سنوي، يتضمن منجزات اللجنة، والتوصيات المقترحة لتطوير أدائها وتسهيل أعمالها.<breakline></breakLine><p style="text-align: center"><strong>الفصل السادس: أحكام عامة</strong></p><breakline></breakLine><strong>المادة العشرون:<breakline></breakLine></strong>تطبق اللجنة قواعد وإجراءات إعادة التأهيل ودفع التعويضات عن الضرر الناتج من المخالفة، التي يعتمدها الوزير -أو من يفوضه-.<breakline></breakLine><strong>المادة الحادية والعشرون:<breakline></breakLine></strong>تصدر أدلة الإجراءات اللازمة لتنفيذ أحكام اللائحة بقرار من الوزير أو من يفوضه -بناء على اقتراح الوزارة- وتحدّث بالطريقة نفسها، وتنشر في الموقع الإلكتروني الرسمي للوزارة ويعمل بها من تاريخ نشرها.<breakline></breakLine><strong>المادة الثانية والعشرون:<breakline></breakLine></strong>يُعَدّ ما ترسله الوزارة إلى أصحاب الشأن على العنوان الرسمي إبلاغًا رسميًا.<breakline></breakLine><strong>المادة الثالثة والعشرون:<breakline></breakLine></strong>تصدر اللائحة بقرار من الوزير، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ نشرها.<breakline></breakLine> <breakline></breakLine> 
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

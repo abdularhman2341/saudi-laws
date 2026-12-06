@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="8264" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=19658" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=الترتيبات التنظيمية للمكتب الاستراتيجي لتطوير منطقة الجوف https://www.uqn.gov.sa/details?p=19658" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=الترتيبات التنظيمية للمكتب الاستراتيجي لتطوير منطقة الجوف https://www.uqn.gov.sa/details?p=19658" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" alt="الترتيبات التنظيمية للمكتب الاستراتيجي لتطوير منطقة الجوف" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">الترتيبات التنظيمية للمكتب الاستراتيجي لتطوير منطقة الجوف</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1443-11-25
+                        الموافق
+                        24-06-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <strong>المادة الأولى:</strong><breakline></breakLine><strong>يكون للألفاظ والعبارة الآتية -أينما وردت في هذه الترتيبات- المعاني المبينة أمام كل منها، ما لم يقتض السياق غير ذلك:</strong><breakline></breakLine><strong>الترتيبات:</strong> الترتيبات التنظيمية للمكتب الاستراتيجي لتطوير منطقة الجوف.<breakline></breakLine><strong>المكتب:</strong> المكتب الاستراتيجي لتطوير منطقة الجوف.<breakline></breakLine><strong>اللجنة:</strong> اللجنة الإشرافية للمكتب.<breakline></breakLine><strong>الرئيس:</strong> رئيس اللجنة.<breakline></breakLine><strong>الرئيس التنفيذي:</strong> الرئيس التنفيذي للمكتب.<breakline></breakLine><strong>المادة الثانية:</strong><breakline></breakLine>1- يتمتع المكتب بالشخصية الاعتبارية والاستقلال المالي والإداري.<breakline></breakLine>2- يكون مقر المكتب في مدينة سكاكا، وله إنشاء فروع بحسب الحاجة.<breakline></breakLine><strong>المادة الثالثة:</strong><breakline></breakLine>يهدف المكتب إلى التخطيط والتطوير الشامل لمنطقة الجوف في المجالات العمرانية، والسكانية، والاقتصادية، والتنموية، والاجتماعية، والثقافية، والبيئية، والنقل، والبنية الأساسية، والبنية التحتية الرقمية، وإلى توفير احتياجات المنطقة من الخدمات والمرافق العامة. ويتولى في سبيل تحقيق ذلك -دون إخلال باختصاصات الأجهزة المعنية الأخرى- المهمات والاختصاصات الآتية:<breakline></breakLine>1- رسم السياسات العامة لتطوير المنطقة وتنميتها.<breakline></breakLine>2- إعداد الخطط والدراسات والمخططات الاستراتيجية الشاملة للمنطقة وبرامجها التنفيذية.<breakline></breakLine>3- الإشراف المباشر على تخطيط البرامج والمشروعات الاستراتيجية وتصميمها وتنفيذها، وما يتصل بها من أعمال التشغيل والصيانة.<breakline></breakLine>4- مراجعة خطط التنمية والبرامج والمشروعات -ذات الصلة بعمل المكتب- التي تعدها الأجهزة الحكومية والهيئات والمؤسسات العامة في المنطقة، بما يضمن تحقيق التنمية المتوازنة في المنطقة.<breakline></breakLine>5- متابعة تخطيط مشروعات البنية الأساسية بالتنسيق مع الأجهزة المعنية.<breakline></breakLine>6- ترتيب أولويات تنفيذ البرامج والمشروعات في المنطقة بما يتفق مع خطط التنمية.<breakline></breakLine>7- متابعة تنفيذ البرامج والمشروعات في المنطقة، واتخاذ ما يلزم لضمان تنفيذها بالتنسيق مع الأجهزة المعنية، وتطبيق مؤشرات تحسين وقياس كفاية الأداء الحضري عليها في ضوء أهداف خطط التنمية المعتمدة.<breakline></breakLine>8- اقتراح نزع ملكية بعض العقارات لتطوير المنطقة، بالتنسيق مع أمانة المنطقة ومع الأجهزة ذات العلاقة، تمهيداً لاستكمال الإجراءات النظامية في شأنها.<breakline></breakLine>9- الإشراف على تأهيل الأحياء العمرانية القائمة -بما في ذلك الأحياء التاريخية- وتحسينها، ومعالجة الأحياء العشوائية وتطويرها والارتقاء بها عمرانياً واجتماعياً واقتصادياً وأمنياً وبيئياً، وإجراء ما يلزم لضمان تنفيذ ذلك.<breakline></breakLine>10- إعداد ضوابط البناء واستعمالات الأراضي التي تسهم في تنفيذ مخططات تطوير المنطقة وتنميتها.<breakline></breakLine>11- مراجعة مخططات تقسيمات الأراضي.<breakline></breakLine>12- تنسيق وتنظيم الجهود بين الأجهزة ذات الصلة بتطوير المنطقة وتنميتها، وفقاً للخطط والبرامج والمشروعات المقرة.<breakline></breakLine>13- وضع البرامج والأسس والإجراءات اللازمة والسبل المحفزة لمشاركة القطاع الخاص في تحقيق أهداف التنمية وتنفيذ المشروعات والخدمات في المنطقة والإشراف عليها.<breakline></breakLine>14- إنشاء قاعدة بيانات ونظم معلومات حضرية وإدارتها، بحيث تكون منصة موحدة ومرجعاً أساساً للمعلومات التي تستند إليها الأجهزة ذات الصلة لتطوير المنطقة وتنميتها.<breakline></breakLine>وللمكتب في سبيل تحقيق مهماته واختصاصاته الاستعانة بمن يلزم من الأجهزة الحكومية وغيرها، بما في ذلك بيوت الخبرة، والكوادر المتخصصة، داخل المملكة وخارجها.<breakline></breakLine><strong>المادة الرابعة:</strong><breakline></breakLine>يكون للمكتب لجنة إشرافية يعين رئيسها وأعضاؤها بأمر من رئيس مجلس الوزراء، وتكون هي السلطة المسؤولة عن إدارة شؤون المكتب وتصريف أموره، ولها في حدود الترتيبات اتخاذ ما تراه مناسباً من القرارات والإجراءات اللازمة لتحقيق أهدافه، وعلى وجه الخصوص ما يأتي:<breakline></breakLine>1- إقرار الخطط والدراسات والمخططات الاستراتيجية الشاملة للمنطقة وبرامجها التنفيذية.<breakline></breakLine>2- إقرار البرامج والمشروعات المتعلقة باختصاصات ومهمات المكتب.<breakline></breakLine>3- إقرار سياسات المكتب وخططه وبرامجه التنفيذية.<breakline></breakLine>4- إقرار ضوابط البناء واستعمالات الأراضي التي تسهم في تنفيذ مخططات تطوير المنطقة وتنميتها.<breakline></breakLine>5- إقرار مخططات تقسيمات الأراضي.<breakline></breakLine>6- إقرار هيكل المكتب التنظيمي.<breakline></breakLine>7- إقرار مشروع ميزانية المكتب، وحسابه الختامي، وتقرير مراجع الحسابات، والتقرير السنوي؛ تمهيداً لرفعها بحسب الإجراءات النظامية.<breakline></breakLine>8- الموافقة على قبول التبرعات والهبات والأوقاف والوصايا والمنح، وفقاً للأحكام المنظمة لذلك.<breakline></breakLine>9- الموافقة على استثمار أموال المكتب بما يحقق أهدافه، وفقاً للأنظمة والتعليمات والآليات ذات الصلة.<breakline></breakLine>10- تعيين مراجع حسابات خارجي معتمد (أو أكثر)، ومراقب مالي داخلي.<breakline></breakLine>11- إقرار خطط التنمية والبرامج والمشروعات -ذات الصلة بعمل المكتب- التي تعدها الأجهزة الحكومية والهيئات والمؤسسات العامة.<breakline></breakLine>12- النظر في التقرير السنوي الذي يقدمه الرئيس التنفيذي عن سير أعمال المكتب.<breakline></breakLine>وللجنة تفويض بعض اختصاصاتها إلى الرئيس أو إلى من تراه من أعضائها. وللجنة كذلك تشكيل لجان دائمة أو مؤقتة من بين أعضائها أو من سواهم، تعهد إليها بما تراه من مهمات، ويحدد في قرار تشكيل كل لجنة رئيسها وأعضاؤها واختصاصاتها.<breakline></breakLine><strong>المادة الخامسة:</strong><breakline></breakLine>1- تعقد اجتماعات اللجنة في مقر المكتب برئاسة الرئيس أو من ينيبه من الأعضاء، ويجوز -عند الحاجة- عقدها في مكان آخر داخل المنطقة.<breakline></breakLine>2- تعقد اللجنة اجتماعاتها بصفة دورية أربع مرات -على الأقل- في السنة، وللرئيس دعوة اللجنة للاجتماع متى ما دعت الحاجة إلى ذلك، أو متى ما طلب ذلك (ثلث) الأعضاء على الأقل. ويتعين أن تكون الدعوة مصحوبة بجدول أعمال الاجتماع.<breakline></breakLine>3- يكون الاجتماع صحيحاً إذا حضره أغلبية الأعضاء بمن فيهم الرئيس أو من ينيبه، وتصدر القرارات بأغلبية أصوات الحاضرين على الأقل، وفي حالة تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.<breakline></breakLine>4- لا يجوز لعضو اللجنة الامتناع عن التصويت ولا تفويض عضو آخر للتصويت عنه عند غيابه. وللعضو المعترض تسجيل اعتراضه وأسباب الاعتراض ضمن محضر الاجتماع.<breakline></breakLine>5- تثبت مداولات اللجنة وقراراتها في محاضر يوقعها رئيس الاجتماع والأعضاء الحاضرون.<breakline></breakLine>6- يجوز -عند الحاجة وفي الحالات المستعجلة ووفقاً لما يقدره الرئيس- أن تعقد الاجتماعات وأن يصوّت عليها عن بعد من خلال استخدام وسائل التقنية. ويمكن أن تُتخذ القرارات بطريق التمرير على الأعضاء، ويوقع عليها بما يفيد باطلاع جميع الأعضاء عليها، ولا تعد القرارات الصادرة بهذه الطريقة صحيحة ما لم تمرر على جميع الأعضاء ويصوّت عليها من جميع الأعضاء، وتحز على أغلبية أصواتهم.<breakline></breakLine>7- للجنة دعوة من ترى الاستعانة بهم من المختصين والمستشارين لحضور اجتماعاتها، دون أن يكون لهم حق التصويت.<breakline></breakLine><strong>المادة السادسة:</strong><breakline></breakLine>يكون للمكتب رئيس تنفيذي يُعين ويُعفى بقرار من اللجنة، ويحدد القرار أجره ومزاياه المالية والوظيفية الأخرى، ويعد المسؤول التنفيذي عن إدارة أعمال المكتب وشؤونه، وتتركز مسؤوليته في حدود الترتيبات والقرارات الصادرة بموجبها، وله على وجه خاص ممارسة الاختصاصات الآتية:<breakline></breakLine>1- الإشراف على منسوبي المكتب وفقاً للصلاحيات الممنوحة له وما تحدده اللوائح الإدارية والمالية.<breakline></breakLine>2- الإشراف على أعمال المكتب الفنية والإدارية والمالية من خلال اللوائح والسياسات المعتمدة وفقاً للترتيبات.<breakline></breakLine>3- متابعة تنفيذ القرارات التي تصدرها اللجنة.<breakline></breakLine>4- تمثيل المكتب أمام القضاء والأجهزة الحكومية والمؤسسات داخل المملكة، وكذلك الهيئات ذات العلاقة خارج المملكة، بعد موافقة اللجنة أو بحسب الصلاحيات الممنوحة له.<breakline></breakLine>5- إعداد مشروع ميزانية المكتب، والحساب الختامي، وتقرير مراجع الحسابات والتقرير السنوي، تمهيداً لرفعها إلى اللجنة لإقرارها.<breakline></breakLine>6- اقتراح هيكل المكتب التنظيمي ورفعه إلى اللجنة لإقراره.<breakline></breakLine>7- اقتراح الخطط والدراسات والمخططات الاستراتيجية الشاملة للمنطقة وبرامجها التنفيذية، ورفعها للجنة لإقرارها.<breakline></breakLine>8- اقتراح سياسات المكتب وخططه وبرامجه التنفيذية، ورفعها للجنة لإقرارها.<breakline></breakLine>9- إبرام الاتفاقيات والعقود بعد موافقة اللجنة، أو بحسب الصلاحيات الممنوحة له، وفقاً للإجراءات النظامية المتبعة.<breakline></breakLine>10- تعيين منسوبي المكتب، وفقاً للوائح الإدارية والمالية.<breakline></breakLine>11- تقديم الاقتراحات إلى اللجنة في شأن الموضوعات الداخلة في اختصاصاتها.<breakline></breakLine>12- إعداد تقرير سنوي عما حققه المكتب من إنجازات، وما واجهه من تحديات، وما يراه من مقترحات لتلافيها، ورفعه إلى اللجنة؛ للنظر فيه.<breakline></breakLine>13- التعاقد مع الخبراء والاستشاريين المحليين والعالميين.<breakline></breakLine>14- أي مهمة أخرى تكلفه بها اللجنة أو الرئيس.<breakline></breakLine>وللرئيس التنفيذي -بعد موافقة اللجنة- تفويض بعض اختصاصاته إلى غيره ممن يراه من منسوبي المكتب.<breakline></breakLine><strong>المادة السابعة:</strong><breakline></breakLine>1 - تتكون موارد المكتب من الآتي:<breakline></breakLine>أ- ما يخصص له من اعتمادات مالية في الميزانية العامة للدولة.<breakline></breakLine>ب- التبرعات والمنح والهبات والوصايا، وفقاً للإجراءات النظامية المتبعة.<breakline></breakLine>ج- عائدات أوقافه وفقاً للقواعد التي تضعها اللجنة.<breakline></breakLine>د- الدخل الذي يتحصل عليه من عائدات استثماراته.<breakline></breakLine>هـ- أي مورد آخر تقره اللجنة، بما لا يخالف الأنظمة والتعليمات.<breakline></breakLine>2- تودع إيرادات المكتب في حساب جاري وزارة المالية في البنك المركزي السعودي.<breakline></breakLine>3- يفتح المكتب حساباً له في البنك المركزي السعودي، وله فتح حسابات أخرى في أي من البنوك المرخص لها بالعمل في المملكة، ويصرف منها وفق ميزانية المكتب المعتمدة.<breakline></breakLine><strong>المادة الثامنة:</strong><breakline></breakLine>1 - يكون للمكتب ميزانية سنوية مستقلة، تعد وتصدر وفقاً لترتيبات إصدار الميزانية العامة للدولة.<breakline></breakLine>2 - السنة المالية للمكتب هي السنة المالية للدولة.<breakline></breakLine><strong>المادة التاسعة:</strong><breakline></breakLine>يرفع المكتب حسابه الختامي إلى مجلس الوزراء خلال (تسعين) يوماً من تاريخ انتهاء السنة المالية، ويزود الديوان العام للمحاسبة بنسخة منه.<breakline></breakLine><strong>المادة العاشرة:</strong><breakline></breakLine>لا يخل ما ورد في الترتيبات من أحكام باختصاصات الأجهزة المعنية الأخرى.<breakline></breakLine><strong>المادة الحادية عشرة:</strong><breakline></breakLine>يخضع منسوبو المكتب لأحكام نظام العمل ونظام التأمينات الاجتماعية.<breakline></breakLine><strong>المادة الثانية عشرة:</strong><breakline></breakLine>دون إخلال باختصاص الديوان العام للمحاسبة، تعين اللجنة مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة؛ لتدقيق حسابات المكتب ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي، وتحدد اللجنة أتعابه، ويرفع تقرير مراجع الحسابات إلى اللجنة، ويزود الديوان العام للمحاسبة بنسخة منه بعد إقراره.<breakline></breakLine><strong>المادة الثالثة عشرة:</strong><breakline></breakLine>يعمل بالترتيبات من تاريخ صدورها.
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

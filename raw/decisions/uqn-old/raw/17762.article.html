@@ -1,0 +1,180 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="2600" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="مذكرات تفاهم" href="https://www.uqn.gov.sa/decisions/memorandums-of-understanding">
+                        مذكرات تفاهم
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=17762" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=مذكرة تفاهم متعددة الأطراف بشأن التشاور والتعاون وتبادل المعلومات بين الجهات المنظمة لأسواق رأس المال بالدول العربية https://www.uqn.gov.sa/details?p=17762" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=مذكرة تفاهم متعددة الأطراف بشأن التشاور والتعاون وتبادل المعلومات بين الجهات المنظمة لأسواق رأس المال بالدول العربية https://www.uqn.gov.sa/details?p=17762" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" alt="مذكرة تفاهم متعددة الأطراف بشأن التشاور والتعاون وتبادل المعلومات بين الجهات المنظمة لأسواق رأس المال بالدول العربية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">مذكرة تفاهم متعددة الأطراف بشأن التشاور والتعاون وتبادل المعلومات بين الجهات المنظمة لأسواق رأس المال بالدول العربية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1442-11-01
+                        الموافق
+                        11-06-2021
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph --><breakline></breakLine><p>تمهيد</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>إيماناً من الجهات المنظمة لأسواق رأس المال في الدول العربية بأهمية إيجاد تجمع مهني وآلية تساهم في تعزيز التنمية والتكامل  الاقتصادي العربي، فقد تأسس اتحاد هيئات الأوراق المالية العربية في عام 2007 للمساهمة في تحقيق المواءمة والتوافق بين القوانين والأنظمة المطبقة في أسواق رأس المال العربية والارتقاء بالمستوى التشريعي والتنظيمي لأسواق رأس المال العربية بما يحقق العدالة والكفاءة والشفافية ونشر الوعي الاستثماري لدى المستثمرين في كافة الدول العربية وتوحيد الجهود للوصول إلى مستويات فعالة للرقابة وتطبيق المعايير الدولية وأعلى درجات الكفاءة والسلامة للمعاملات في أسواق الأوراق المالية العربية وتبادل المعلومات والمساعدات  الفنية والخبرات من أجل دعم وتطوير أسواق الأوراق المالية العربية ووضع قواعد تنظيمية فعالة لها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وتأكيداً منهم على أهمية السعي من أجل تذليل الصعوبات التي تعترض الاستثمار في أسواق الأوراق المالية العربية وتوسيع قاعدته  وتنويع أدواته وتعميق ثقافة الاستثمار في أسواق الأوراق المالية وكذلك تعميق مفهومي الإفصاح والشفافية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وفي ضوء تزايد الأنشطة الدولية عابرة الحدود بين أسواق رأس المال في الدول الأعضاء، وتنفيذاً لأهداف الخطة الاستراتيجية لاتحاد هيئات الأوراق المالية العربية 2016-2020 بخصوص إبرام مذكرة تفاهم متعددة الأطراف بين الهيئات الأعضاء بالاتحاد لتعزيز التعاون والتواصل ما بين الهيئات  الأعضاء بالاتحاد.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>فقد تم الاتفاق ما بين هيئات الأوراق المالية الأعضاء بالاتحاد والمبينة في الملحق رقم (1) على ما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الأولى</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التعاريف</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يكون للمصطلحات والعبارات الآتية المعاني المبينة مقابل كل منها ما لم يدل سياق النص على غير ذلك:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الاتحاد:</strong> اتحاد هيئات الأوراق المالية العربية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الأعضاء:</strong> الجهات أو الهيئات الرقابية العربية الأعضاء في اتحاد هيئات الأوراق المالية العربية والموقعين على هذه المذكرة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>مذكرة التفاهم:</strong> مذكرة التفاهم متعددة الأطراف ما بين الأعضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثانية</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>أهداف مذكرة التفاهم</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تهدف مذكرة التفاهم إلى تحقيق ما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- وضع إطار عام للتعاون المشترك وتسهیل تبادل المعلومات ما بين الأعضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- تعزيز التعاون والتنسيق بين الأعضاء بهدف تطبيق أفضل المعايير والممارسات الدولية وبما يضمن تحقيق أكبر قدر من الانسجام والتناغم في الأطر التشريعية والتنظيمية في أسواق المال الخاضعة لرقابة الأعضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- اتخاذ التدابير اللازمة لتعزيز الشفافية في الأسواق المالية بالدول الأعضاء في الاتحاد بما يؤدي إلى حماية أموال المستثمرين  ومدخرات الأفراد وتسهيل انتقال وتدفق الأموال بين أسواق المال العربية وتحقيق الاستقرار الاقتصادي واستقطاب الاستثمارات  الخارجية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- تعزيز بناء القدرات الذاتية في مختلف المجالات الرقابية وتشجيع التعاون وتبادل الخبرات والمعرفة ما بين الأعضاء في هذا المجال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>5- زيادة التعاون ما بين الأعضاء في مجالات التدريب ورفع كفاءة العاملين بالجهات الرقابية وأسواق رأس المال ذات الصلة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثالثة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الاطار العام للتعاون</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يشمل التعاون بموجب مذكرة التفاهم، دون الحصر، ما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- تبادل المعلومات الرقابية بهدف ضمان تسهيل تطبيق التشريعات النافذة وضمان الالتزام بالقوانين والأنظمة المحلية/ ذات العلاقة  بأسواق رأس المال العربية بما يحقق العدالة والكفاءة والشفافية بأسواق المال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- تبادل المعلومات والمساعدات في حدود ما تسمح به القوانين واللوائح المحلية بهدف كشف الممارسات غير المشروعة والتلاعب  بأسواق الأوراق المالية بما في ذلك التعامل الداخلي واتخاذ الإجراءات اللازمة بشأنها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- رفع كفاءة الأشخاص المرخصين والمعتمدين من الأعضاء لتعزيز أفضل معايير النزاهة والمهنية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- التدريب وتبادل المعرفة والخبرات وتقديم مساعدات فنية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>5- تطبيـق المبــادئ وأفضــل المعــاييـــر الصــادرة عن المؤسســات الدوليــة والمتــعـــلقــة بأســـواق رأس المال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>6- تبادل المعلومات والتنسيق فيما يتعلق بالمخاطر الإلكترونية واتخاذ كافة الإجراءات الوقائية من الهجمات والجرائم الإلكترونية مع  التعاون في تطبيق المبادئ الدولية في هذا المجال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>7- التشاور وتبادل المعلومات لضمان تطوير معايير ومبادئ البنية المالية التحتية وتنفيذ القابل منها للتطبيق بعد مراعاة خصوصيات  بعض الأسواق المالية العربية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>8- تبادل الخبرات والمعرفة بشأن تطبيق مبادئ الحوكمة وأفضل الممارسات الدولية بهذا المجال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>9- تبادل الخبرات والمعرفة حول برامج توعية وتعليم المستثمرين.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>10- أي مجالات أخرى يوافق جميع الأعضاء عليها بعد سريان مذكرة التفاهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- للأعضاء القيام بكل ما يلزم من تحقيقات مشتركة وبموجب الاتفاق فيما بينهم عن الوقائع التي يتم الكشف عنها في سياق دورهم  الرقابي والإشرافي على أسواق المال ودون الإخلال بالتشريعات المعمول بها لديهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الرابعة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التعاون في مجال تبادل المعلومات والمساعدة</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يزود الأعضاء لبعضهم البعض المساعدة الكاملة لضمان تحقيق الالتزام بالتشريعات والأنظمة المعمول بها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- تشمل المساعدات المقترحة بموجب هذه المذكرة دون الحصر ما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- تزويد العضو الطالب للمساعدة بالمعلومات والوثائق الموجودة بالملفات المتعلقة بموضوع طلب المساعدة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- الحصول على المعلومات والوثائق المتعلقة بموضوع طلب المساعدة بما في ذلك المعلومات المتعلقة بعمليات التداول والعمليات  المرتبطة بذلك وغيرها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- تكون جميع طلبات المساعدة خطية وتوجه للعضو المطلوب منه المساعدة من خلال قنوات الاتصال المحددة بمذكرة التفاهم  (الملحق رقم 2).</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- يتضمن طلب المساعدة وصفاً للواقعة محل التحقيق ونوع المساعدة المطلوبة وأسباب طلبها وتوضح المعلومات والمستندات المطلوبة والجهات التي من المحتمل تزويدها بالمعلومات والمستندات المطلوبة وذلك بالإضافة إلى الفترة الزمنية المطلوب الرد خلالها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>5- يجب على العضو طالب المساعدة إعادة المستندات والوثائق التي تم الحصول عليها في حال طلبها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>6- يجوز للعضو المطلوب منه المساعدة الاعتذار عن توفير المساعدة المطلوبة بموجب مذكرة التفاهم إذا كان توفير هذه المساعدة من شأنها الإخلال بمصلحتها الوطنية أو مخالفة التشريعات المعمول بها أو إذا ما كان هناك إجراءات قانونية أو أحكام نهائية صدرت فيما  يتعلق بنفس الوقائع وضد نفس الأشخاص محل التساؤل بدولة العضو المقدم إليه الطلب.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>7- لا يعتبر سبباً لرفض المساعدة عدم اعتبار الواقعة المطلوبة المساعدة بشأنها مخالفة للتشريعات المعمول بها لدى دولة العضو  المطلوب منه المساعدة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>8- في الحالات الطارئة، يمكن تقديم المساعدة من خلال المكالمات الهاتفية أو الفاكس على أن يتم تأكيد ذلك بالنسخ والوثائق الأصلية  المرفقة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>9- يقوم كل عضو ببذل الجهود المعقولة، دون طلب مسبق، لتقديم المعلومات التي يمكن أن تعتبر مساعدة إلى الأعضاء مع ضمان  الالتزام بالقوانين والأنظمة المعمول بها على أن تسري على تلك المعلومات أحكام السرية الواردة بمذكرة التفاهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>10- لا يجوز للعضو طالب المساعدة استخدام المعلومات أو الوثائق التي حصل عليها بموجب طلب المساعدة لغير الأغراض المحددة بالطلب وفي حال رغب في استخدامها بغير تلك الأهداف يتعين أخذ الموافقة الخطية من العضو الذي قدمها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>11- يجوز للعضو المطلوب منه المساعدة أن يطلب من العضو طالب المساعدة المساهمة في التكاليف المترتبة على تقديم المساعدة  المطلوبة، وذلك قبل تقديم تلك المساعدة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>12- في حال عدم إمكانية الاستجابة إلى طلب المساعدة، يبين العضو المطلوب منه تلك المساعدة أسباب عدم الاستجابة بالقدر الذي  لا يتعارض مع السياسات والأنظمة واللوائح المحلية وعند الاقتضاء البحث في الإمكانيات المتوفرة لتجاوزها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الخامسة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>التعاون في مجال مكافحة غسل الأموال وتمويل الإرهاب</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يقوم الأعضاء بالتعاون والتنسيق والتشاور فيما بينهم بخصوص موضوع مكافحة غسل الأموال وتمويل الإرهاب وتطبيق التوصيات الدولية في هذا المجال. وكذلك تطبيق التدابير الفاعلة من أجل تعزيز الأنظمة المحلية للجهات الموقعة ضد عمليات غسل الأموال  وتمويل الإرهاب وتمويل انتشار الأسلحة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- يجوز لأي عضو طلب معلومات محددة تتعلق بموضوع مكافحة غسل الأموال وتمويل الإرهاب (في حدود اختصاصاته) وذلك في حال توفر مثل هذه المعلومات، على أن تخضع المعلومات المقدمة لأحكام هذه المذكرة بما في ذلك المحافظة على سرية المعلومات  المقدمة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- يتخذ الأعضاء الإجراءات اللازمة لفتح قنوات التواصل ما بين الجهات أو الوحدات الإدارية التابعة لها، إن وجدت، المسؤولة عن  مكافحة غسل الأموال وتمويل الإرهاب.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>د- يتخذ الأعضاء التدابير اللازمة لعقد لقاءات دورية وبرامج تدريبية للعاملين في مجال مكافحة غسل الأموال وتمويل الإرهاب  والتعاون مع المؤسسات العربية والإقليمية والدولية في هذا المجال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السادسة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التشاور بين الأعضاء</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يقوم الأعضاء بالتشاور فيما بينهم دورياً حول الأمور المشتركة بهدف تحسين عملياتها وحل أي أمور يمكن أن تظهر وبشكل  خاص حول:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- التغييرات الجوهرية بالأسواق وظروف العمل والتشريعات ذات العلاقة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- التغيير في شأن الرغبة والقدرة على تلبية أحكام ومتطلبات مذكرة التفاهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- أي حــالة تستدعي التشـــاور بشأنها بما في ذلك تعديل مذكرة التفاهم متى اقتضت الحاجة إلى ذلك.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السابعة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>السرية</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يحافظ الأعضاء على سرية جميع المعلومات التي يحصلون عليها من الأعضاء الآخرين بما في ذلك الطلبات المقدمة وتبادل المعلومات والمشاورات التي تتم فيما بينهم ما لم يكن الإفصاح عن هذه المعلومات ضرورياً وبموافقة خطية من العضو مقدم المعلومات.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- لا يجوز لأي عضو حصل على معلومات من عضو آخر مشارك بمذكرة التفاهم الإفصاح عن المعلومات والوثائق التي حصل  عليها وأن يقتصر استخدامات هذه المعلومات والوثائق للغايات المحددة بهذه المذكرة وعلى العضو الذي حصل على هذه المعلومات  أن  يبذل أقصى جهد لحماية سرية هذه المعلومات بموجب مذكرة التفاهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- في حال علم العضو الطالب للمساعدة بأن المعلومات التي يتم تبادلها بموجب مذكرة التفاهم قد تخضع لمطلب قانوني واجب النفاذ  للإفصاح، يقوم العضو، بقدر ما يسمح به القانون، بإعلام العضو المطلوب منه المساعدة بالأمر، ومن ثم تتم مناقشة وتحديد الإجراء  المناسب من قبل العضوين.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثامنة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الانسحاب من مذكرة التفاهم</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يجوز لأي عضو موقع على مذكرة التفاهم الانسحاب من المشاركة في أي وقت من الأوقات بموجب إشعار خطي حيث يكون  الانسحاب سارياً بعد مرور (30) يوماً من تاريخ الإشعار.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- عند قرار أي عضو بالانسحاب من مذكرة التفاهم تبقى الأحكام المتعلقة بالتعاون والمساعدة بموجبها سارية لغاية إنهاء فترة  الـ (30) يوماً المشار إليها بالبند (أ) اعلاه.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- في حال انسحاب أي عضو من مذكرة التفاهم، تبقى المعلومات التي حصل عليها بموجب مذكرة التفاهم من أي من الأعضاء سرية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة التاسعة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>تطبيق أحكام مذكرة التفاهم</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يبذل الأعضاء أقصى جهودهم لتنفيذ بنود مذكرة التفاهم وذلك في حدود التشريعات المعمول بها وإبلاغ الأعضاء الآخرين الأطراف بهذه المذكرة بأي معلومات يتم اكتشافها ويكون من شأنها الإخلال بأي تشريعات معمول بها لدى هؤلاء الأعضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- لا تؤثر مذكرة التفاهم على حق أي عضو، بموجب تشريعاته المحلية أو أي مذكرة تفاهم أو اتفاقية أخرى يكون طرفاً فيها،  بالحصول على المعلومات اللازمة لإنفاذ أو ضمان الالتزام بالقوانين والأنظمة المعمول بها في أسواق المال الخاضعة لرقابتهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- لا ينشأ بموجب مذكرة التفاهم أي حق مباشر أو غير مباشر لغير أعضائها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>د- لا تؤثر هذه المذكرة على حق أي عضو بموجب قوانينه المحلية أو أية ترتيبات أخرى باتخاذ تدابير لا تنص عليها هذه المذكرة  لضمان التقيد أو تنفيذ القوانين والأنظمة أو اللوائح المحلية، وليس من شأن هذه المذكرة أن تُعدل أو تعلو على أية قوانين أو أنظمة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة العاشرة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>قنوات الاتصال</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يتم إجراء الاتصالات ما بين الأعضاء خلال قنوات الاتصال المبينة بالملحق رقم (2) ما لم يتم الاتفاق على غير ذلك. ويجوز تعديل  الملحق رقم (2) بموجب إشعار خطي يوجه لجميع الأعضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الحادية عشرة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>تسوية الخلافات</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يسوي الأعضاء أي خلافات تنشأ عن تطبيق أو تفسير أحكام مذكرة التفاهم هذه بالطرق الودية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثانية عشرة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>تعديل مذكرة التفاهم</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يجوز لأي عضو اقتراح تعديل مذكرة التفاهم، ولا يتم التعديل إلا بموجب اتفاق جميع الأعضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثالثة عشرة</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>تاريخ سريان مذكرة التفاهم</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تسري أحكام مذكرة التفاهم من تاريخ التوقيع عليها من الأعضاء واستكمال الإجراءات القانونية اللازمة بشأنها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وقعت هذه المذكرة في .............بتاريخ..............م، الموافق لـ ..............هـ من ......... نسخة أصلية باللغة العربية، لكل منها ذات الحجية القانونية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"align":"center","textColor":"vivid-red"} --><breakline></breakLine><p class="has-text-align-center has-vivid-red-color has-text-color"><strong>تتمة اللائحة مرفقة نسخة pdf</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine>
+                        <a href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/06/مذكرة-تفاهم-متعددة-الأطراف-بشأن-التشاور-والتعاون-وتبادل-المعلومات-بين-الجهات-المنظمة-لأسواق-رأس-المال-بالدول-العربية.pdf" class="downloadPdfButton" target="_blank" download>
+                            تنزيل الملف
+                        </a>
+                        <br>
+                        <iframe src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/06/مذكرة-تفاهم-متعددة-الأطراف-بشأن-التشاور-والتعاون-وتبادل-المعلومات-بين-الجهات-المنظمة-لأسواق-رأس-المال-بالدول-العربية.pdf" width="100%" height="800px"></iframe>
+                    
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

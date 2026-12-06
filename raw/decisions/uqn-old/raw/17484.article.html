@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="1766" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=17484" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=بروتوكول لاتفاقية العمل الجبري 1930م https://www.uqn.gov.sa/details?p=17484" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=بروتوكول لاتفاقية العمل الجبري 1930م https://www.uqn.gov.sa/details?p=17484" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" alt="بروتوكول لاتفاقية العمل الجبري 1930م" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">بروتوكول لاتفاقية العمل الجبري 1930م</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1442-9-11
+                        الموافق
+                        23-04-2021
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph --><breakline></breakLine><p>إن المؤتمر العام لمنظمة العمل الدولية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وقد دعاه مجلس إدارة مكتب العمل الدولي إلى الانعقاد في جنيف، حيث عقد دورته الثالثة بعد المائة في 28 أيار/مايو 2014؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يقر بأن حظر العمل الجبري أو الإلزامي يشكل جزءاً من مجموعة الحقوق الأساسية، وأن العمل الجبري أو الإلزامي ينتهك حقوق الإنسان وكرامة ملايين النساء والرجال والفتيات والفتيان ويسهم في استمرار الفقر ويقف عائقاً في طريق تحقيق العمل اللائق للجميع.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يقر بالدور الحيوي الذي تضطلع به اتفاقية العمل الجبري، 1930 (رقم 29)، المشار إليها لاحقاً بتعبير «الاتفاقية»، واتفاقية إلغاء العمل الجبري 1957 (رقم 105)، في مكافحة جميع أشكال العمل الجبري أو الإلزامي، وأن الثغرات في تنفيذهما تستدعي مع ذلك اتخاذ تدابير إضافية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يذكّر بأن تعريف العمل الجبري أو الإلزامي بموجب المادة 2 من الاتفاقية، يشمل العمل الجبري أو الإلزامي في جميع أشكاله ومظاهره وأنه يسري على جميع البشر دون تمييز.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يشدد على السمة العاجلة في القضاء على العمل الجبري والإلزامي في جميع أشكاله ومظاهره.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يذكر بالتزام الدول الأعضاء التي صدقت على الاتفاقية بأن تعاقب على العمل الجبري أو الإلزامي بوصفه جريمة جنائية، وبأن تضمن أن تكون العقوبات التي يفرضها القانون مناسبة فعلاً ومطبقة بصرامة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يشير إلى أن الفترة الانتقالية المنصوص عليها في الاتفاقية قد استنفدت، وأن أحكام الفقرتين 2 و3 من المادة 1 وأحكام المواد من 3 إلى 24 لم تعد سارية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذا يقر بأن سياق وأشكال العمل الجبري أو الإلزامي قد تغيرت وأن الاتجار بالأشخاص لغرض العمل الجبري أو الإلزامي الذي قد يستتبع الاستغلال الجنسي، هو شاغل من الشواغل الدولية المتزايدة ويقتضي اتخاذ إجراءات عاجلة للقضاء عليه فعلياً.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يشير إلى أن هناك عدداً متزايداً من العمال الواقعين في شراك العمل الجبري أو الإلزامي في الاقتصاد الخاص وأن قطاعات بعينها من الاقتصاد مستضعفة على وجه الخصوص، وأن مجموعات معينة من العمال معرضة لخطر كبير لأن تصبح ضحية العمل الجبري أو الإلزامي، لا سيما المهاجرون.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يشير إلى أن القضاء الفعلي والدائم على العمل الجبري أو الإلزامي يسهم في ضمان منافسة عادلة فيما بين أصحاب العمل كما يسهم في توفير الحماية للعمال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يذكّر بمعايير العمل الدولية الملائمة، بما فيها بصورة خاصة، اتفاقية الحرية النقابية وحماية حق التنظيم، 1948 (رقم 87) واتفاقية حق التنظيم والمفاوضة الجماعية، 1949 (رقم 98) واتفاقية المساواة في الأجور، 1951 (رقم 100) واتفاقية التمييز (في الاستخدام والمهنة)، 1958 (رقم 111) واتفاقية الحد الأدنى للسن، 1973 (رقم 138) واتفاقية أسوأ أشكال عمل الأطفال، 1999 (رقم 182) واتفاقية العمال المهاجرين (مراجعة)، 1949 (رقم 97)، واتفاقية العمال المهاجرين (أحكام تكميلية) 1975 (رقم 143) واتفاقية العمال المنزليين، 2011 (رقم 189) واتفاقية وكالات الاستخدام الخاصة، 1997 (رقم 181) واتفاقية تفتيش العمل، 1947 (رقم 81) واتفاقية تفتيش العمل (الزراعة)، 1969 (رقم 129)، فضلاً عن إعلان منظمة العمل الدولية بشأن المبادئ والحقوق الأساسية في العمل (1998) وإعلان منظمة العمل الدولية بشأن العدالة الاجتماعية من أجل عولمة عادلة (2008).</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ يشير إلى صكوك دولية أخرى ملائمة، ولا سيما الإعلان العالمي لحقوق الإنسان (1948) والعهد الدولي الخاص بالحقوق المدنية والسياسية (1966) والعهد الدولي الخاص بالحقوق الاقتصادية والاجتماعية والثقافية (1966) والاتفاقية الخاصة بالرق (1926) والاتفاقية التكميلية لإبطال الرق وتجارة الرقيق والأعراف والممارسات الشبيهة بالرق (1956) واتفاقية الأمم المتحدة لمكافحة الجريمة المنظمة عبر الوطنية (2000)، وبروتوكول منع وقمع ومعاقبة الاتجار بالأشخاص، وبخاصة النساء والأطفال (2000)، وبروتوكول مكافحة تهريب المهاجرين عن طريق البر والبحر والجو (2000)، والاتفاقية الدولية لحماية حقوق جميع العمال وأفراد أسرهم (1990)، واتفاقية مناهضة التعذيب وغيره من ضروب المعاملة أو العقوبة القاسية أو اللاإنسانية أو المهينة (1984)، واتفاقية القضاء على جميع أشكال التمييز ضد المرأة (1979)، واتفاقية حقوق الأشخاص ذوي الإعاقة (2006).</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ قرر اعتماد بعض المقترحات للتصدي للثغرات في تنفيذ الاتفاقية وأكدّ من جديد أن تدابير الوقاية والحماية والانتصاف، من قبيل التعويض وإعادة التأهيل، هي ضرورية من أجل تحقيق القضاء الفعلي والدائم على العمل الجبري أو الإلزامي، وهو موضوع البند الرابع من جدول أعمال الدورة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وإذ قرر أن تتخذ هذه المقترحات شكل بروتوكول للاتفاقية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يعتمد في هذا اليوم الحادي عشر من حزيران/ يونية من عام ألفين وأربعة عشر، البروتوكول التالي الذي سيسمى بروتوكول عام 2014 لاتفاقية العمل الجبري، 1930.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 1</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- تتخذ كل دولة عضو، عند إنفاذ التزاماتها بموجب الاتفاقية بالقضاء على العمل الجبري أو الإلزامي، تدابير فعالة لمنع وإزالة اللجوء إلى العمل الجبري أو الإلزامي ولتزويد الضحايا بالحماية وسبل الوصول إلى وسائل الانتصاف المناسبة والفعالة، من قبيل التعويض، ولمعاقبة مرتكبي العمل الجبري أو الإلزامي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- تضع كل دولة عضو على الصعيد الوطني سياسة وخطة عمل للقضاء على نحو فعلي ودائم على العمل الجبري أو الإلزامي، بالتشاور مع منظمات أصحاب العمل ومنظمات العمال، تشملان إجراءات منتظمة تتخذها السلطات المختصة، وعند الاقتضاء، بالتنسيق مع منظمات أصحاب العمل ومنظمات العمال ومع المجموعات المعنية الأخرى.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- يُعاد التأكيد على تعريف العمل الجبري أو الإلزامي الوارد في الاتفاقية، وعليه تشمل التدابير المشار إليها في هذا البروتوكول إجراءات محددة لمكافحة الإتجار بالأشخاص لأغراض العمل الجبري أو الإلزامي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 2</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"cyan-bluish-gray"} --><breakline></breakLine><p class="has-cyan-bluish-gray-color has-text-color">تشمل التدابير التي يتعين اتخاذها من أجل منع العمل الجبري أو الإلزامي، ما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>(أ) تثقيف وإعلام الناس، ولا سيما أولئك الذين يعتبرون مستضعفين بصورة خاصة، بغية الحيلولة دون وقوعهم ضحايا العمل الجبري أو الإلزامي؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>(ب) تثقيف وإعلام أصحاب العمل، بغية الحيلولة دون أن يصبحوا ضالعين في ممارسات العمل الجبري أو الإلزامي؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>(ج) بذل جهود تضمن ما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>«1» تطبيق تغطية وإنفاذ التشريعات المعنية بمنع العمل الجبري أو الإلزامي، بما في ذلك قانون العمل حسب مقتضى الحال، على جميع العمال وجميع قطاعات الاقتصاد؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>«2» تقوية خدمات تفتيش العمل وغيرها من الخدمات المسؤولة عن تنفيذ هذه التشريعات؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>(د) حماية الأشخاص، لا سيما العمال المهاجرون، من الممارسات التعسفية أو الاحتيالية المحتملة خلال عملية تعيينهم وتوظيفهم؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>(هـ) دعم العناية الواجبة التي يتعين على القطاعين العام والخاص بذلها للحيلولة دون وقوع مخاطر العمل الجبري أو الإلزامي ومواجهتها؛</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>(و) التصدي لجذور الأسباب والعوامل التي تؤدي إلى اشتداد مخاطر العمل الجبري أو الإلزامي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 3</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تتخذ كل دولة عضو تدابير فعالة من أجل التعرف على جميع ضحايا العمل الجبري أو الإلزامي وتحريرهم وحمايتهم ومساعدتهم على التعافي وإعادة تأهيلهم، فضلاً عن تزويدهم بسائر أشكال المساعدة والدعم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 4</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- تضمن كل دولة عضو حصول جميع ضحايا العمل الجبري أو الإلزامي، بصرف النظر عن وجودهم على الإقليم الوطني أو وضعهم القانوني فيه، على سبل الانتصاف المناسبة والفعالة، من قبيل التعويض.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- تتخذ كل دولة عضو، بما يتفق مع المبادئ الأساسية في نظامها القانوني، التدابير اللازمة لتضمن ألا تكون السلطات المختصة مخوّلة أن تقاضي ضحايا العمل الجبري أو الإلزامي أو أن تفرض عقوبات عليهم، بسبب ضلوعهم في أنشطة غير مشروعة أرغموا على ارتكابها كنتيجة مباشرة لخضوعهم للعمل الجبري أو الإلزامي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 5</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تتعاون الدول الأعضاء مع بعضها البعض لضمان منع جميع أشكال العمل الجبري أو الإلزامي والقضاء عليها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 6</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تحدد القوانين أو اللوائح الوطنية أو السلطة المختصة، بعد التشاور مع منظمات أصحاب العمل ومنظمات العمال المعنية، التدابير المتخذة لتطبيق أحكام هذا البروتوكول وأحكام الاتفاقية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 7</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تلغى الأحكام الانتقالية الواردة في الفقرتين 2 و3 من المادة 1، وفي المواد من 3 إلى 24 من الاتفاقية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 8</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يجوز لأي دولة عضو أن تصدق على هذا البروتوكول وقت تصديقها على الاتفاقية أو في أي وقت لاحق، وذلك بإرسال تصديقها الرسمي على البروتوكول إلى المدير العام لمكتب العمل الدولي لتسجيله.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- يبدأ نفاذ البروتوكول بعد انقضاء اثني عشر شهراً من تاريخ تسجيل المدير العام تصديقي دولتين عضوين. وبعد ذلك يبدأ نفاذ هذا البروتوكول بالنسبة لأي دولة عضو بعد انقضاء اثني عشر شهراً من تاريخ تسجيله وتغدو الدولة العضو المعنية ملتزمة بالاتفاقية بالإضافة إلى المواد من 1 إلى 7 من هذا البروتوكول.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 9</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يجوز لكل دولة عضو صدقت على هذا البروتوكول أن تنقضه متى كانت الاتفاقية مفتوحة أمام النقض بموجب المادة 30 منها، وذلك بوثيقة ترسلها إلى المدير العام لمكتب العمل الدولي لتسجيلها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- يستتبع نقض الاتفاقية بموجب المادة 30 أو المادة 32 منها، بحكم القانون، نقض هذا البروتوكول.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- لا يكون أي نقض لهذا البروتوكول عملاً بالفقرتين 1 أو 2 من هذه المادة، نافذاً إلا بعد مضي سنة من تاريخ تسجيله.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 10</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يخطر المدير العام لمكتب العمل الدولي جميع الدول الأعضاء في منظمة العمل الدولية بتسجيل جميع التصديقات والإعلانات ووثائق النقض التي ترسلها الدول الأعضاء في المنظمة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- يسترعي المدير العام انتباه الدول الأعضاء في المنظمة إلى التاريخ الذي يبدأ فيه نفاذ هذا البروتوكول، عند إخطارها بتسجيل ثاني تصديق على هذا البروتوكول.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 11</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يرسل المدير العام لمكتب العمل الدولي إلى الأمين العام للأمم المتحدة التفاصيل الكاملة لجميع التصديقات والإعلانات ووثائق النقض التي سجلها المدير العام، بغرض تسجيلها وفقاً لأحكام المادة 102 من ميثاق الأمم المتحدة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة 12</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>النصان الإنجليزي والفرنسي لهذا البروتوكول متساويان في الحجية.</p><breakline></breakLine><!-- /wp:paragraph -->
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

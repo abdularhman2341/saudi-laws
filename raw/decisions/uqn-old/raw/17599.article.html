@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="2111" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=17599" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=تنظيم إعانة البحث عن عمل https://www.uqn.gov.sa/details?p=17599" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=تنظيم إعانة البحث عن عمل https://www.uqn.gov.sa/details?p=17599" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" alt="تنظيم إعانة البحث عن عمل" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">تنظيم إعانة البحث عن عمل</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1442-10-02
+                        الموافق
+                        14-05-2021
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة الأولى:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><br>يقصد بالألفاظ والعبارات الآتية -أينما وردت في هذا التنظيم- المعاني المبينة أمامها، ما لم يقتض السياق غير ذلك:<br>1- الصندوق: صندوق تنمية الموارد البشرية.<br>2- المجلس: مجلس إدارة الصندوق.<br>3- التنظيم: تنظيم إعانة البحث عن عمل.<br>4- اللائحة: اللائحة التنفيذية للتنظيم.<br>5- الإعانة: إعانة البحث عن عمل.<br>6- مقدم الطلب: من تقدم بطلب للاستفادة من الإعانة.<br>7- المؤهل: مقدم الطلب الذي توافرت شروط الأهلية لديه ولم يبدأ بالاستفادة من الإعانة.<br>8- المستفيد: المؤهل الحاصل على الإعانة.<br>9- الأسرة: مجموعة أفراد -يقيمون في مسكن واحد- مكونة من زوج وزوجة (أو أكثر) وأولادهما أو بعض أفراد هذه المجموعة.<br>10- المعاش التقاعدي: مبلغ يُصرف شهرياً لمقدم الطلب بصفته المستحق المباشر بناءً على نظام التقاعد المدني أو نظام التقاعد العسكري أو نظام التأمينات الاجتماعية.<br>11- الدخل الشهري: مجموع المبالغ المالية التي حصل عليها مقدم الطلب وأسرته خلال الشهر الذي يسبق طلب الحصول على الإعانة، من رواتب أو عوائد تجارية أو غيرها، وفقاً لما تحدده اللائحة.<br>12- الثروة: الأصول أو الأموال لمقدم الطلب وأسرته القابلة للتقويم، وفقاً لما تحدده اللائحة.<br>13- المفوض من الصندوق: أي جهة حكومية أو خاصة يفوضها الصندوق لأداء بعض المهمات والمسؤوليات المنوطة به لتنفيذ أحكام التنظيم أو اللائحة.<br>14- التعليم: التعليم في أي من مؤسسات التعليم العام أو التعليم العالي، وفقاً لما تحدده اللائحة.<br>15- التدريب: التدريب التقني أو المهني الذي تتجاوز مدته (ثلاثة) أشهر.<br>16- التدريب على رأس العمل: المهمات أو الأعمال التي يطلب فيها الصندوق أو من يفوضه من المؤهل أو المستفيد القيام بها، والتي تهدف إلى تنمية مهاراته وزيادة فرص حصوله على عمل.<br>17- المنصة الإلكترونية: موقع أو تطبيق إلكتروني ينشئه الصندوق وفقاً للتنظيم، أو أي موقع أو تطبيق إلكتروني آخر يحدده الصندوق.<br>18- التدريب الإلكتروني: المهمات أو الأعمال التي يطلب فيها الصندوق أو من يفوضه من المؤهل أو المستفيد القيام بها من خلال المنصة الإلكترونية أو غيرها من وسائل التقنية الحديثة، والتي تهدف إلى تنمية مهاراته وزيادة فرص حصوله على عمل.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الثانية:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><br>يهدف التنظيم إلى الآتي:<br>1- تنظیم صرف الإعانة وتحديد الأشخاص الذين يحق لهم الحصول عليها.<br>2- العمل على دعم الباحثين عن عمل ومساعدتهم في الحصول عليه.<br>3- تحفيز الباحثين عن عمل لدخول سوق العمل.<br>4- تحدید حقوق الأطراف ذات العلاقة (الصندوق والباحثين عن عمل) ومسؤولياتهم والتزاماتهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الثالثة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يكون صرف مبلغ الإعانة لمدة (خمسة عشر) شهراً، بحسب الآتي:<br>1- (ألفا) ريال شهرياً لمدة (أربعة) أشهر، يبدأ احتسابها من تاريخ بداية صرف الإعانة.<br>2- (ألف وخمسمائة) ريال شهرياً لمدة (أربعة) أشهر، يبدأ احتسابها من تاريخ انتهاء الفترة المنصوص عليها في الفقرة (1) من هذه المادة.<br>3- (ألف) ريال شهرياً لمدة (أربعة) أشهر، يبدأ احتسابها من تاريخ انتهاء الفترة المنصوص عليها في الفقرة (2) من هذه المادة.<br>4- (سبعمائة وخمسون) ريالاً شهرياً لمدة (ثلاثة) أشهر، يبدأ احتسابها من تاريخ انتهاء الفترة المنصوص عليها في الفقرة (3) من هذه المادة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الرابعة:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><br>يكون تمويل الإعانة من إيرادات المقابل المالي المقرر بناءً على البند (ثانياً) من قرار مجلس الوزراء رقم (353) </p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>وتاريخ 25 /12/ 1432هـ، وتقوم وزارة المالية بتمويل أي عجز قد يواجه الصندوق في تمويل مصروفات الإعانة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الخامسة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يكون مقدم الطلب مؤهلاً للحصول على الإعانة في حال توافرت فيه الشروط الآتية:<br>1- أن يكون سعودي الجنسية.<br>2- أن يكون مقيماً إقامة دائمة في المملكة العربية السعودية. وتحدد اللائحة شروط الإقامة الدائمة.<br>3- أن يكون قادراً على العمل وجاداً في البحث عنه. وتحدد اللائحة معايير القدرة والجدية.<br>4- ألَّا يقل عمره عن (عشرين) سنة، ولا يزيد على (أربعين) سنة.<br>5- ألَّا يكون موظفاً أو عاملاً في القطاع العام أو القطاع الخاص.<br>6- ألَّا يكون يصرف له معاش تقاعدي.<br>7- ألَّا يكون يصرف له أي مخصص أو تعويض ضد التعطل عن العمل.<br>8- ألَّا يكون يصرف له معاش من الضمان الاجتماعي.<br>9- ألَّا يكون طالباً أو متدرباً في أي مرحلة من مراحل التعليم أو التدريب.<br>10- ألَّا يكون لديه نشاط تجاري، وفقاً لما تحدده اللائحة.<br>11- ألَّا يزيد الدخل الشهري أو الثروة عن الحد المانع للحصول على الإعانة، وفقاً لما تحدده اللائحة.<br>12- ألَّا يكون سبق له الاستفادة من إعانة البحث عن عمل، أو من المخصص المالي لصعوبة الحصول على عمل. واستثناءً من ذلك يجوز قبول طلب مقدم الطلب الذي سبق له الاستفادة، بشرط ألا يزيد بكل الأحوال مجموع مدد الصرف السابقة واللاحقة عن مدة صرف الإعانة المنصوص عليها في المادة (الثالثة) من التنظيم، وتحدد اللائحة آلية احتساب المدد.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة السادسة:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><br>1- يكون تقديم الطلب إلى الصندوق أو من يفوضه عبر المنصة الإلكترونية أو أي وسيلة أخرى يحددها الصندوق.<br>2- يقدم الطلب مع مراعاة إحدى المدتين الآتيتين:<br>أ- قبل مضي (أربعة وعشرين) شهراً من تاريخ انتهاء الدراسة أو التدريب في أيٍّ من مراحل التعليم أو التدريب.<br>ب- بعد مضي (أربعة وعشرين) شهراً من تاريخ انتهاء العلاقة الوظيفية أو العمالية إذا كان ممن سبق له العمل في القطاع العام أو القطاع الخاص مع مراعاة ما ورد في الفقرة (7) من المادة (الخامسة) من التنظيم.<br>ويجوز للمجلس تعديل هاتين المدتين بالاتفاق مع صندوق التنمية الوطني.<br>3- يلتزم مقدم الطلب بما يلي:<br>أ- الحضور في الموعد الذي يحدده الصندوق أو من يفوضه لتقويم طلبه، وفقاً لما تحدده اللائحة.<br>ب- تزويد الصندوق أو من يفوضه بجميع المستندات التي يطلبها وبالطريقة التي يحددها.<br>ج- التعليمات التي يصدرها الصندوق أثناء دراسة طلبه، وفقاً لما تحدده اللائحة.<br>4- يقوم الصندوق بدراسة الطلب للتحقق من توافر شروط الأهلية، على أن يُشعر مقدم الطلب بالقرار المتخذ في شأنه خلال مدة لا تتجاوز شهرين من تاريخ استكمال الطلب. وفي حال كان قرار الصندوق رفض الطلب، يجب أن يكون الرفض مسبباً.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة السابعة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يلتزم المؤهل والمستفيد بدءاً من تاريخ قبول الطلب أو تاریخ صرف الإعانة بما يأتي:<br>1- إشعار الصندوق فوراً بكل تغيير يطرأ ويترتب عليه -أو قد يترتب عليه- عدم أهليته للإعانة.<br>2- تقديم المستندات التي يطلبها الصندوق أو من يفوضه لتمكينه من التحقق من توافر شروط الأهلية لديه.<br>٣- التقيد بالتعليمات التي يصدرها الصندوق أو من يفوضه للمؤهل وللمستفيد شخصياً أو من خلال ملفه الإلكتروني في المنصة الإلكترونية أو من خلال أي وسيلة أخرى يقررها الصندوق أو من يفوضه، بما في ذلك الحضور شخصياً لتقويم طلبه أو الحضور لإجراء المقابلات الشخصية مع أصحاب العمل أو مع الجهات الأخرى التي يحددها الصندوق أو من يفوضه.<br>4- الحضور لأي دورة تعليمية أو تدريبية، ويشمل ذلك التدريب الإلكتروني أو التدريب على رأس العمل.<br>5- الحضور لدى الصندوق أو من يفوضه للحصول على التأهيل أو التدريب أو خدمات التوظيف.<br>6- زيارة الملف الإلكتروني في المنصة الإلكترونية، وفقاً لما تحدده اللائحة.<br>7- الموافقة على عروض العمل المناسبة التي تقدم له. ويكون عرض العمل مناسباً إذا توافرت فيه الشروط الآتية:<br>أ- ملاءمته مع مستوى المؤهل العلمي لمقدم الطلب وخبرته بحسب الوظائف المقدمة من أصحاب العمل.<br>ب- ألَّا يقل الأجر الشهري عن الحد الأدنى الذي يحدده الصندوق وفقاً للمعايير التي تحددها اللائحة.<br>ج- ألَّا تزيد المسافة بين مقر العمل ومقر إقامة المؤهل أو المستفيد عن المسافة التي تحددها اللائحة.<br>د- أن يتوافق مع التعليمات الصادرة من وزارة الموارد البشرية والتنمية الاجتماعية.<br>ولا يعتد بما ورد في الشروط المنصوص عليها في الفقرات الفرعية (أ) و(ب) و(ج) لغرض تحديد عرض العمل المناسب في حال لم يسبق للمؤهل أو المستفيد العمل وكان مؤهله العلمي الشهادة الثانوية فأقل، أو إذا رفض عرضي عمل تتوافر فيهما جميع الشروط المنصوص عليها في الفقرات الفرعية (أ) و(ب) و(ج)، أو قد مضى على تسجيله لدى الصندوق (ستة) أشهر أو أكثر. وللصندوق وفق تقديره الاستثناء من بعض هذه الشروط.<br>8- إظهار الجدية في البحث عن عمل والالتزام بالتدريب والتأهيل الذي يقدم له.<br>9- التجاوب مع الصندوق أو من يفوضه عند التواصل بأي من وسائل التواصل.<br>10- التجاوب بالحضور إلى الصندوق أو من يفوضه لتقييم جديته في البحث عن عمل.<br>11- أية التزامات أخرى يحددها الصندوق وفقاً لأهداف التنظيم واللائحة.<br>12 - على المؤهل إمضاء مدة لا تزيد على شهرين دون أن يخل بأي من التزاماته المنصوص عليها في هذه المادة دون عذر يقبله الصندوق، وعلى المستفيد عدم الإخلال بأي من التزاماته المنصوص عليها في هذه المادة دون عذر يقبله الصندوق.<br>وتحدد اللائحة نوع وعدد الالتزامات المنصوص عليها في هذه المادة التي يترتب على عدم القيام بها عدم صرف الإعانة للمؤهل، أو تخفيضها أو إيقاف صرفها عن المستفيد.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الثامنة:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><br>1- يوقف صرف الإعانة للمستفيد -فوراً- في أي من الحالات الآتية:<br>أ- انتهاء مدة صرف الإعانة له.<br>ب- إذا طلب إيقاف صرف الإعانة.<br>ج- إذا توفي.<br>د- إذا زال عنه أي شرط من شروط استحقاقه المحددة في المادة (الخامسة) من التنظيم.<br>2- إذا أوقف صرف الإعانة للمستفيد استناداً إلى الفقرة الفرعية (أ) من الفقرة (1) من هذه المادة، فإنه لا يحق له التقدم بطلب جديد للحصول على الإعانة.<br>٣- دون إخلال بأحكام المادة (السابعة) من التنظيم، إذا أوقف صرف الإعانة للمستفيد استناداً إلى الفقرة الفرعية (ب) أو (د) من الفقرة (1) من هذه المادة، يجوز للصندوق قبول طلبه باستكمال صرف الإعانة، وفقاً لما تحدده اللائحة، مع مراعاة ألَّا تتجاوز المدة الإجمالية لصرف الإعانة -سواء كانت مستمرة أم متقطعة– (خمسة عشر) شهراً، مع مراعاة ما ينطبق على مبلغ الإعانة وفق المادة (الثالثة) من التنظيم.<br>4- تخفض الإعانة بمبلغ (مائتي) ريال شهرياً، ويستمر التخفيض إلى انتهاء المدة المنصوص عليها في المادة (الثالثة) من التنظيم، وذلك إذا لم يلتزم المستفيد بأحد التزاماته المحددة في المادة (السابعة) من التنظيم، وفقاً لما تحدده اللائحة.<br>5- يخصم من الإعانة قيمة الدخل الشهري والثروة، وفقاً لما تحدده اللائحة.<br>6- للصندوق تعلیق صرف الإعانة للمستفيد مؤقتاً وبمدة لا تزيد على (ستة) أشهر، وتحدد اللائحة الحالات التي يمكن فيها تعليق صرف الإعانة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة التاسعة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يجب على المستفيد -الذي قدم عمداً بيانات أو معلومات غير صحيحة بغرض الحصول على الإعانة- إعادة كامل مبلغ الإعانة التي صرفت له.<br>2- للصندوق إحالة من يقدم بيانات أو معلومات غير صحيحة بغرض الحصول على الإعانة إلى الجهات المختصة لاتخاذ الإجراءات النظامية في حقه.<br>3- يجوز للصندوق أو من يفوضه اتخاذ جميع الإجراءات اللازمة لاسترداد مبالغ الإعانة التي صرفت للمستفيد وثبت عدم استحقاقه لها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة العاشرة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>دون إخلال باختصاصات صندوق التنمية الوطني، يتولى الصندوق الآتي:<br>1- إعداد القرارات التنفيذية اللازمة لتنفيذ أحكام التنظيم؛ ليعتمدها المجلس.<br>2- التنسيق مع الجهات الحكومية والخاصة لتسهيل إجراءات تقديم الطلبات وصرف الإعانة للمستفيدين وتقديم الدعم لهم.<br>3- إنشاء المنصة الإلكترونية وتشغيلها والتواصل مع مقدم الطلب والمؤهل والمستفيد من خلالها أو من خلال أية وسيلة يحددها الصندوق، وتحديد الإجراءات التي يجب اتباعها لتقديم الطلب، وفقاً لما تحدده اللائحة.<br>٤- استقبال طلبات تقديم الحصول على الإعانة، ودراستها، ثم اتخاذ قرار بقبول الطلب أو رفضه. وللصندوق في سبيل ذلك الحصول على المعلومات الخاصة بمقدم الطلب من الجهات الحكومية أو الخاصة.<br>٥- متابعة المستفيدين، والتأكد من استمرار توافر شروط الأهلية لديهم للحصول على الإعانة، وإصدار القرارات المتعلقة بإيقاف الإعانة أو تعليقها أو تخفيضها أو الخصم منها. وللصندوق في سبيل ذلك الحصول على المعلومات الخاصة بالمؤهلين والمستفيدين من الجهات الحكومية أو الخاصة.<br>6- تنفيذ جميع البرامج والدورات وورش العمل اللازمة للمؤهلين والمستفيدين لغرض تأهيلهم وتطوير مهاراتهم سواء بطريقة مباشرة أو من خلال مفوض من الصندوق، بما في ذلك التدريب والتأهيل بوسائل عدة، ويشمل ذلك التدريب الإلكتروني أو التدريب على رأس العمل، وفقاً لما تحدده اللائحة.<br>7- صرف الإعانة للمستفيدين.<br>8- تلقي ودراسة تظلمات كل من مقدم الطلب، أو المؤهل، أو المستفيد؛ والبت فيها.<br>9- الاستعانة بالجهات الحكومية والخاصة وفق تقديره لتنفيذ أحكام التنظيم واللائحة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الحادية عشرة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>لمقدم الطلب أو المؤهل أو المستفيد الذي رُفض تظلمه للحصول على الإعانة؛ التظلم من قرار الرفض أمام المحكمة الإدارية المختصة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><br>المادة الثانية عشرة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يحل التنظيم محل تنظيم إعانة البحث عن عمل الصادر بقرار مجلس الوزراء رقم (353) وتاريخ 25 /12/ 1432هـ، وتنظيم المخصص المالي لصعوبة الحصول على عمل الصادر بقرار مجلس الوزراء رقم (44) وتاريخ 29 /1/ 1435هـ، ويلغي كل ما يتعارض معه من أحكام، ويعمل بالتنظيم بعد (تسعين) يوماً من تاريخ نشره في الجريدة الرسمية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">المادة الثالثة عشرة:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يُصدر المجلس اللائحة بالاتفاق مع صندوق التنمية الوطني خلال (تسعين) يوماً من تاريخ نشر التنظيم.</p><breakline></breakLine><!-- /wp:paragraph -->
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

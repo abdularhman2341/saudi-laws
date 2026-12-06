@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="14168" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=21641" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=قواعد المصادر الاحتياطية للطاقة الكهربائية https://www.uqn.gov.sa/details?p=21641" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=قواعد المصادر الاحتياطية للطاقة الكهربائية https://www.uqn.gov.sa/details?p=21641" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/هيئة-تنظيم-المياه-والكهرباء.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/هيئة-تنظيم-المياه-والكهرباء.jpg" alt="قواعد المصادر الاحتياطية للطاقة الكهربائية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">قواعد المصادر الاحتياطية للطاقة الكهربائية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-9-09
+                        الموافق
+                        31-03-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">1- الأساس النظامي:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>بموجب الصلاحيات الممنوحة لهيئة تنظيم المياه والكهرباء (الهيئة) في المادة الرابعة من نظام الكهرباء، الصادر بالمرسوم الملكي ذي الرقم (م/44) والتاريخ 16 /5 /1442هـ، والمادتين الرابعة والخامسة من تنظيم الهيئة، الصادر بقرار مجلس الوزراء ذي الرقم (263) والتاريخ 14 /5 /1442هـ، أصدرت الهيئة هذه الوثيقة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">2- الهدف من هذه الوثيقة ونطاق التطبيق:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تهدف هذه الوثيقة إلى تحديد المتطلبات الواجب التقيّد بها من المنشآت التي يجب عليها تأمين مصادر احتياطية للطاقة الكهربائية وفقاً لنظام الكهرباء، وكذلك تحديد مسؤوليات المرخّص له بالتوزيع.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">3- التعريفات والمصطلحات:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يكون للألفاظ والعبارات المعرّفة في نظام الكهرباء أو في اللائحة التنفيذية لنظام الكهرباء المتعلقة بمهام الهيئة أو تنظيم الهيئة المعاني نفسها في هذه الوثيقة ما لم يتطلب السياق خلاف ذلك.<br>ب- يُقصد بالألفاظ والعبارات الآتية المعاني الموضحة أمام كل منها عند استخدامها في هذه الوثيقة، ما لم يتطلب السياق خلاف ذلك.<br>الوزارة: وزارة الطاقة.<br>الهيئة: هيئة تنظيم المياه والكهرباء.<br>النظام: نظام الكهرباء.<br>المصادر الاحتياطية للطاقة الكهربائية: مصادر تغذية احتياطية بالسعة المحدّدة والمدة اللازمة للأحمال الضرورية للمنشأة عند انقطاع الخدمة الكهربائية، كالمولدات الاحتياطية ومزوّد الطاقة المستمرة (UPS).<br>المنشأة: أي منشأة من المنشآت الملزمة بتأمين المصدر الاحتياطي للطاقة الكهربائية بموجب المادة الثامنة من النظام.<br>مفتاح التحويل التلقائي (ATS): هو مفتاح لتحويل التغذية الكهربائية بشكل تلقائي إلى المصدر الاحتياطي عند انقطاع الخدمة الكهربائية من الشبكة العامة.<br>مزوّد الطاقة المستمرة (UPS): عبارة عن وحدات كهربائية يتم ربطها بالأحمال، لتقوم بتخزين الطاقة الكهربائية في بطاريات واستخدامها لتغذية هذه الأحمال فور انقطاع الخدمة الكهربائية.<br>الأحمال الضرورية: الأحمال والدوائر التي ينبغي أن توصل بالمصدر الاحتياطي والتي تحددها المنشآت وفق احتياجاتها في حالات الطوارئ عند انقطاع الخدمة الكهربائية من الشبكة العامة، على أن تشمل الأحمال التي نصّ عليها كود البناء السعودي، حيث تؤخذ هذه الأحمال في الاعتبار عند اختيار وتحديد قدرة ومواصفات المصدر الاحتياطي.<br>حالات الطوارئ: كل حادث يخرج عن نطاق السيطرة المعقولة للمرخّص له بالنقل أو المرخّص له بالتوزيع، وينتج عنه انقطاع في الكهرباء -جزئي أو كلي- سواء كان ذلك لأسباب فنية أو غيرها.<br>الشبكة العامة: منظومة النقل أو منظومة التوزيع بحسب الحال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">4- اشتراطات المصادر الاحتياطية للطاقة الكهربائية:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>على كل منشأة أن تلتزم بما يلي:<br>أ- تأمين المصدر الاحتياطي على نفقتها، وتحدّد المنشأة نوع وقدرة المصدر الاحتياطي حسب الأحمال الضرورية اللازمة لها أثناء فترة انقطاع الخدمة الكهربائية من الشبكة العامة، على أن تكون قدرة التوليد للمصدر الاحتياطي كافية، في ضوء كميات الوقود أو الطاقة المحتفظ بها، لتغطية كامل الأحمال الضرورية المرتبطة به في حالات الطوارئ لفترة لا تقل عن الحد الأدنى اللازم وفق شروط كود البناء السعودي.<br>ب- فحص وصيانة وتشغيل المصدر الاحتياطي بما يضمن صلاحيته عند الحاجة إليه.<br>ج- توفير كمية الوقود اللازمة لتشغيل المصدر الاحتياطي، والحصول على تخصيص الوقود من الوزارة، وتحديد الموقع المناسب لتخزين الوقود، وذلك وفق شروط كود البناء السعودي.<br>د- توفير مفتاح تحويل تلقائي (ATS) بين المصدر الاحتياطي ومصدر التغذية من الشبكة العامة، بحيث يوفر المصدر الاحتياطي الطاقة الكهربائية البديلة بشكل تلقائي خلال مدة زمنية وجيزة لا تتجاوز الفترات الزمنية التي نصّ عليها كود البناء السعودي.<br>هــ- توفير مزوّد الطاقة المستمرة (UPS) للأحمال التي تتطلب ذلك حسب ما تحدده المنشأة، بحيث يقوم هذا المزوّد بتوفير الطاقة الكهربائية اللازمة لهذه الأحمال فور حدوث انقطاع الخدمة الكهربائية من الشبكة العامة.<br>و- اتخاذ الاحتياطات الكفيلة بعدم مزامنة تشغيل المصدر الاحتياطي للطاقة الكهربائية مع مصدر التغذية من الشبكة العامة.<br>ز- عدم استخدام المصدر الاحتياطي إلا عند حالات انقطاع الخدمة الكهربائية من الشبكة العامة، مع الالتزام بالأحكام المتعلقة باستخدام الوقود وفقاً للأنظمة ذات العلاقة.<br>ح- الالتزام بجميع الشروط التي نصّ عليها كود البناء السعودي فيما يخص المصادر الاحتياطية للطاقة الكهربائية.<br>ط- تحقيق الاشتراطات والمتطلبات البيئية في المصدر الاحتياطي الصادرة من الجهة المختصة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">5- توفير البيانات اللازمة للمرخّص له بالتوزيع وتسهيل مهامه:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- على المنشأة أن تلتزم بتسهيل مهام المرخّص له بالتوزيع لإجراء التفتيش الدوري، ومن ذلك توفير التصاريح اللازمة له لدخول المنشآت، وتوفير بيانات الاتصال لممثل المنشأة المختص مع الالتزام بتواجده أثناء الزيارة.<br>ب- على المنشأة أن تلتزم بتزويد المرخّص له بالتوزيع الذي تتعامل معه ببيانات المصدر الاحتياطي للطاقة الكهربائية مرفقاً معها جميع الوثائق ذات الصلة بالمصدر الاحتياطي، ومن ذلك على سبيل المثال لا الحصر:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- المخططات الأحادية للشبكة الداخلية للمنشأة، على أن يوضح فيها التالي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:list --><breakline></breakLine><ul><!-- wp:list-item --><breakline></breakLine><li>مستوى الجهود الكهربائية.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>نقاط الربط مع الشبكة العامة، والمصدر الاحتياطي للطاقة الكهربائية.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>الأحمال المرتبطة بالمصدر الاحتياطي للطاقة الكهربائية.</li><breakline></breakLine><!-- /wp:list-item --></ul><breakline></breakLine><!-- /wp:list --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- البيانات الفنية الخاصة بجميع الأجهزة والمولدات والمعدات والتمديدات المخصصة للمصادر الاحتياطية وتوزيعها، شاملة بيانات ومعلومات تفصيلية عما يلي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:list --><breakline></breakLine><ul><!-- wp:list-item --><breakline></breakLine><li>البيانات الفنية للمولدات الاحتياطية شاملة سعتها وطبيعتها ومواصفاتها.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>البيانات الفنية لوحدات مزوّد الطاقة المستمرة (UPS) شاملة سعتها.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>البيانات الفنية لمفتاح التحويل التلقائي (ATS) شاملة سعة القواطع، ووثيقة توضح ضبطيات أجهزة الحماية للمفتاح.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>مصادر الوقود اللازمة لتشغيل المصدر، وأماكن تخزينها وسعتها.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>سياسة الفحص والصيانة الدورية والطارئة التي تعتمدها المنشأة لاستمرارية عمل المصدر الاحتياطي بجميع مكوناته وضمان جاهزيته لتوفير الطاقة الاحتياطية عند الحاجة إليها.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>سجل الفحص والصيانة للمصادر الاحتياطية للطاقة الكهربائية.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>طريقة عزل المصدر الاحتياطي عن مصدر التغذية من الشبكة العامة.</li><breakline></breakLine><!-- /wp:list-item --><breakline></breakLine><!-- wp:list-item --><breakline></breakLine><li>أي بيانات فنية أخرى تتعلق بالمصدر الاحتياطي للطاقة الكهربائية.</li><breakline></breakLine><!-- /wp:list-item --></ul><breakline></breakLine><!-- /wp:list --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- كشف بالأحمال التي تحددها المنشأة والتي سيتم تغذيتها من قبل المصدر الاحتياطي، على أن يرفق بالكشف بيان عن كميات الاستهلاك لهذه الأحمال.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- الوثائق المتعلقة بشهادة صلاحية أو اعتماد عمل المصدر الاحتياطي من جهة التوريد أو الصيانة المعتمدة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">6- فحص وصيانة المصادر الاحتياطية للطاقة الكهربائية:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- على المنشأة اتخاذ جميع ما يلزم لاستمرارية عمل المصدر الاحتياطي عند الحاجة إليه، والتحقق من جاهزيته وكفاءته التشغيلية، ومن ذلك عمل الفحص والصيانة الدورية والاختبارات التشغيلية للمصدر الاحتياطي، شاملاً جميع مكوناته، وفقاً لجدول زمني معتمد حسب تعليمات وإرشادات المصنّع، على أن تكون متوافقة مع شروط كود البناء السعودي في ذلك.<br>ب- على المنشأة توفير فريق فني مقيم ومؤهل للفحص والتشغيل والصيانة للمصادر الاحتياطية (سواءً من كوادرها أو من غيرهم)، للتعامل مع جميع متطلبات المصدر الاحتياطي، بما في ذلك أي أعطال أو أضرار طارئة قد تصيب المصدر الاحتياطي للطاقة الكهربائية أو أيًّا من مكوناته.<br>ج- على المنشأة الحفاظ على سجلات الفحص والصيانة والاختبارات التشغيلية لمدة لا تقل عن ثلاث سنوات، والتي تتضمن تاريخ الخدمة، واسم فني الصيانة، وملخصاً للشروط المدونة، ووصفاً مفصلاً لأي شروط تتطلب تصحيحاً من المنشأة، والإجراءات التصحيحية التي اتخذتها، على أن تكون متاحة عند طلبها من المرخّص له بالتوزيع.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">7- برنامج التفتيش الدوري على المصادر الاحتياطية:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- يقوم المرخّص له بالتوزيع بإعداد برنامج للتفتيش الدوري على المصادر الاحتياطية لدى المنشآت الملزمة بتأمين المصادر الاحتياطية للطاقة الكهربائية، ورفعه للهيئة لاعتماده.<br>ب- يتولى المرخّص له بالتوزيع القيام بالتفتيش الدوري اللازم على المصادر الاحتياطية، بحسب البرنامج المعتمد من الهيئة، على أن يشمل التالي:<br>1- التأكد من وجود المصدر الاحتياطي للطاقة الكهربائية، ومدى مناسبة قدرته مع الأحمال اللازمة التي تحددها المنشآت، بما في ذلك التأكد من عمله وصلاحيته وكفاءته التشغيلية.<br>2- التأكد من توفر كمية الوقود اللازمة لتشغيل المصدر الاحتياطي، وأنه يتوافق مع الحد الأدنى اللازم.<br>3- التأكد من وجود مفتاح التحويل التلقائي (ATS) بين المصدر الاحتياطي ومصدر التغذية من الشبكة العامة، بما في ذلك التحقق من عمله بشكل صحيح.<br>4- التأكد من وجود وحدات مزوّد الطاقة المستمرة (UPS) للأحمال التي تحددها المنشأة، ومدى مناسبة حجمها والتأكد من عملها بشكل سليم.<br>5- مدى مناسبة سياسة وسجل الفحص والصيانة الدورية والطارئة التي تضعها المنشأة لاستمرارية عمل المصدر الاحتياطي بجميع مكوناته، وضمان جاهزيته عند الحاجة إليه.<br>6- التأكد من تحقق الاشتراطات والمتطلبات البيئية في المصدر الاحتياطي، الصادرة من الجهة المختصة.<br>7- التأكد من إجراء الاختبارات التشغيلية اللازمة للمصدر الاحتياطي، والتي تقوم بها المنشأة إن لزم الأمر.<br>8- التأكد من استيفاء الموافقات المطلوبة من الجهات المختصة للمصدر الاحتياطي.<br>ج- يقوم المرخّص له بالتوزيع بتزويد الهيئة بتقارير دورية عن نتائج التفتيش الدوري، وفق ما تحدده الهيئة.<br>د- للمرخّص له بالتوزيع أن يطلب من المنشأة التعديل في قدرة المصدر الاحتياطي أو أي من مكوناته أو تمديداته، وذلك ليتوافق مع المتطلبات المنصوص عليها في النظام وهذه القواعد.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">8- سجل المصادر الاحتياطية للطاقة الكهربائية:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- على المرخّص له بالتوزيع إعداد قاعدة بيانات يدوّن فيها المنشآت الملزمة بتأمين المصادر الاحتياطية للطاقة الكهربائية، وبيانات ومواقع هذه المصادر، ونتائج وتقارير التفتيش الدوري الذي يجرى عليها.<br>ب- يقوم المرخّص له بالتوزيع بتحديث قاعدة البيانات والتحقق منها بشكل مستمر، على أن تكون هذه القاعدة والتقارير الخاصة بذلك متاحة للوزارة والهيئة عند طلبها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color">9- أحكام ختامية:<br></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- تُطبّق على أي مخالفة لأحكام هذه القواعد، أحكام الفصل الثامن من نظام الكهرباء (المخالفات والعقوبات).<br>ب- يجوز للهيئة إجراء أي تعديل أو إضافة لهذه الوثيقة -كلما تطلب الأمر ذلك- أو بناءً على طلب ورد إليها، أو طبقاً لمتطلبات أي نظام مطبق أو لائحته التنفيذية أو اللوائح ذات العلاقة.</p><breakline></breakLine><!-- /wp:paragraph -->
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

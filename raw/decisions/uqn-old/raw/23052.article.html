@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="15188" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=23052" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=القواعد المنظمة لإعادة التأهيل ودفع التعويضات عن الضرر ورد المبالغ لأصحابها وفقاً لنظام السياحة ولوائحه https://www.uqn.gov.sa/details?p=23052" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=القواعد المنظمة لإعادة التأهيل ودفع التعويضات عن الضرر ورد المبالغ لأصحابها وفقاً لنظام السياحة ولوائحه https://www.uqn.gov.sa/details?p=23052" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/06/وزارة-السياحة-300x215.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/06/وزارة-السياحة-300x215.jpg" alt="القواعد المنظمة لإعادة التأهيل ودفع التعويضات عن الضرر ورد المبالغ لأصحابها وفقاً لنظام السياحة ولوائحه" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">القواعد المنظمة لإعادة التأهيل ودفع التعويضات عن الضرر ورد المبالغ لأصحابها وفقاً لنظام السياحة ولوائحه</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-11-20
+                        الموافق
+                        09-06-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <div><div><strong>أولاً:</strong></div><div><br /></div><div><strong>أحكام تمهيدية</strong></div><div><br /></div><div><strong>المادة الأولى:</strong></div><div><br /></div><div>يقصد بالكلمات والعبارات الآتية -أينما وردت في هذه القواعد- المعاني الموضحة أمام كل منها، ما لم يقضِ سياق النص غير ذلك:<br /><div id="" style="text-align: right"><br /><div align="right">  <table  border="0" cellspacing="0" cellpadding="0" align="right" width="467" style="width:350.05pt; border-collapse:collapse; margin-left:6.75pt; margin-right:6.75pt; ">  <tbody><tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; background:   white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>النظام</b></p>   </td>   <td width="327" style="width:245.2pt; border:solid windowtext 1.0pt; border-right:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >نظام السياحة.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>اللوائح</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >أي لائحة صادرة تنفيذاً لأحكام النظام.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>القواعد</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >الأحكام والإجراءات المنظمة لإعادة التأهيل وإزالة المخالفة   أو أثرها، أو دفع التعويضات عن الضرر الناتج عن المخالفة، ورد المبالغ التي تحصل   عليها المخالف إلى المتضرر، وفقاً لأحكام النظام ولوائحه.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>الوزارة</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >وزارة السياحة.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>الوزير</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >وزير السياحة.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>اللجنة</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >لجنة النظر في مخالفات نظام السياحة ولوائحه.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>المخالفة</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >كل واقعة تخالف أياً من أحكام النظام ولوائحه.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>المخالف</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >كل من ارتكب المخالفة سواءً كان فاعلاً أصلياً أو متبوعاً   مسؤولاً عن أعمال تابعه الذي ارتكب المخالفة أثناء تأديته لعمله أو بسببه.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>الضرر</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >الخسائر المالية الفعلية التي لحقت المتضرر نتيجة المخالفة.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>المتضرر</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >كل من وقع عليه ضرر نتيجة المخالفة، وتقدَّم للوزارة بشكوى   لمطالبة المخالف بإعادة التأهيل وتصحيح الأوضاع وإزالة المخالفة أو أثرها، أو   دفع التعويض عن الضرر الناتج عن المخالفة، أو إعادة المبالغ التي تحصل عليها   المخالف.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>إعادة التأهيل</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >كل إجراء أو تدبير من شأنه إزالة المخالفة أو الضرر الذي وقع   نتيجة المخالفة أو التقليل من آثاره وإعادة الوضع إلى ما كان عليه إن أمكن.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>التعويض عن الضرر</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >قيمة مالية يدفعها المخالف لجبر الضرر الناتج عن المخالفة،   ومنها تكاليف تصحيح الأوضاع وإعادة التأهيل التي يدفعها المخالف حال تعذّر إعادة   التأهيل، والمبالغ التي تحصَّل عليها المخالف بما يخالف أحكام النظام ولوائحه.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>تقرير الزيارة</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >وثيقة -ورقية أو إلكترونية- تتضمن نتائج التفتيش.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>مفتش السياحة</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >من صدر في شأنه -منفرداً أو مع غيره- قرار من الوزير؛ بتولي   مهمات التفتيش وفق النظام ولوائحه.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>الأنشطة السياحية</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >ما يخضع لاختصاص الوزارة، ويشمل الإرشاد السياحي وخدمات   السفر والسياحة وإدارة مرافق الضيافة أو تشغيلها وتقديم الاستشارات السياحية   والأنشطة التجريبية ونحوها، التي تحددها لوائح النظام، وما يحدّد -بقرار من مجلس   الوزراء- إخضاعه للترخيص من قبل الوزارة، بناءً على اقتراح من الوزير.</p>   </td>  </tr>  <tr style="height:18.55pt">   <td width="148" style="width:110.9pt; border:solid windowtext 1.0pt; border-top:   none; background:white; padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p ><b>القوة القاهرة</b></p>   </td>   <td width="327" style="width:245.2pt; border-top:none; border-left:solid windowtext 1.0pt;    border-bottom:solid windowtext 1.0pt; border-right:none; background:white;    padding:0cm 5.4pt 0cm 5.4pt; height:18.55pt">   <p >الحدث أو الظرف الاستثنائي الذي لا يمكن للمخالف توقعه أو   التنبؤ به ولا يمكن تجنبه باتخاذ كافة التدابير المعقولة اللازمة لتفادي الضرر   أو أنه استحال عليه اتخاذ مثل هذه التدابير.</p>   </td>  </tr> </tbody></table>  </div><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><div align="right"><strong><br /><br /><br /><br /><br /><br /><br /><br />المادة الثانية:</strong></div></div></div><div><br /></div><div>تنظم هذه الوثيقة الأحكام والإجراءات التي تطبقها اللجنة -وفقاً لاختصاصاتها- عند النظر في إلزام المخالف بإعادة التأهيل وإزالة المخالفة أو أثرها، أو دفع التعويضات عن الضرر، أو إعادة المبالغ التي تحصل عليها المخالف إلى المتضرر، وفقاً لأحكام النظام ولوائحه.</div><div><br /></div><div><strong>ثانياً:</strong></div><div><br /></div><div><strong>النظر في الحقوق المالية المطالب بها</strong></div><div><br /></div><div><strong>المادة الثالثة:</strong></div><div><br /></div><div>تتولى اللجنة -عند النظر في المخالفة- النظر في الحقوق المالية المطالب بها من المتضرر، وإلزام المخالف بإعادة التأهيل أو دفع التعويضات عن الضرر أو إعادة المبالغ التي تحصل عليها المخالف من المتضرر، وذلك بعد تلقي الوزارة الشكوى من المتضرر، ضد ممارس النشاط أو أحد عامليه -وفقاً للمادة التاسعة عشرة من لائحة التفتيش على الأنشطة السياحية- وإحالة تقرير الزيارة للجنة للنظر في المخالفة، والضرر والحقوق المطالب بها، وذلك بعد انقضاء المدة المحددة من الوزارة دون رد ممارس النشاط السياحي على موضوع الشكوى ومعالجتها، أو عدم قناعة الوزارة بالرد والمعالجة.</div><div><br /></div><div><strong>المادة الرابعة:</strong></div><div><br /></div><div>يجب أن يتضمن تقرير الزيارة المتعلق بضبط المخالفة نتيجة شكوى المتضرر، بشأن الخدمات التي يقدِّمها أي من ممارسي الأنشطة السياحية، المعلومات التالية:</div><div><br /></div><div>1- اسم المتضرر صاحب الشكوى، وجنسيته.</div><div><br /></div><div>2- مستند الحجز - إن وجد.</div><div><br /></div><div>3- معلومات الحساب البنكي للمتضرر.</div><div><br /></div><div>4- رقم وتاريخ قيد الشكوى لدى الوزارة.</div><div><br /></div><div>5- اسم ومعلومات المخالف.</div><div><br /></div><div>6- موضوع الشكوى والأضرار والحقوق المطالب بها وما يؤيد ذلك.</div><div><br /></div><div>7- ملخص عن الإجراءات المتخذة من الوزارة بشأن الشكوى ورد المخالف بشأنها وما تمّ بشأن معالجتها.</div><div><br /></div><div><strong>المادة الخامسة:</strong></div><div><br /></div><div>للجنة عند النظر في الحقوق التي يطالب بها المتضرر أن تمنح المخالف أو المتضرر مهلة -تقدرها اللجنة- لتقديم الإفادة بشأن الشكوى، أو الحقوق المطالب بها والضرر -على أن تكون المدة ملائمة لما طلبت اللجنة تقديمه- وفي حال عدم تقديم تلك الإفادة في المهلة المحددة، فللجنة البتّ في المخالفة والضرر والحقوق المطالب بها بناءً على تقرير الزيارة ومرفقاته.</div><div><br /></div><div><strong>المادة السادسة:</strong></div><div><br /></div><div>إذا رأت اللجنة عند النظر في الضرر أو إعادة التأهيل وتقدير التعويضات عن الضرر، الحاجة إلى الاستعانة بخبير، أو برأي فني متخصص، أو طلب المتضرر، أو المخالف ذلك، فتقوم اللجنة بالاستعانة بواحد أو أكثر من الخبراء أو المتخصصين لتقديم المشورة أو الرأي، دون أن يكون له حق التصويت على قرارات اللجنة، وفي جميع الأحوال يتحمل من صدر القرار ضده تكاليف الخبراء والمختصين، وتضمن اللجنة الإلزام بهذه التكاليف في قرار تحديد العقوبة.</div><div><br /></div><div>المادة السابعة:</div><div><br /></div><div>إذا تبين للجنة أن الضرر الناتج عن المخالفة لا يدخل تحت اختصاصها -وفقاً لأحكام النظام ولوائحه- تتولى اللجنة إحالتها إلى الجهة المختصة لاتخاذ الإجراءات اللازمة بشأنها وفق ما تراه تلك الجهة، وذلك دون الإخلال باختصاصات وصلاحيات اللجنة وفقاً للنظام ولوائحه، وما ورد في هذه القواعد.</div><div><br /></div><div><strong>ثالثاً:</strong></div><div><br /></div><div><strong>أحكام المسؤولية عن الضرر</strong></div><div><br /></div><div><strong>المادة الثامنة:</strong></div><div><br /></div><div>يشترط لثبوت مسؤولية المخالف وتعويض المتضرر عن الضرر -وفقاً للنظام ولوائحه وهذه القواعد- أن يتحقق في الضرر الشروط الآتية:</div><div><br /></div><div>1- أن يكون الضرر نتيجة إخلال المخالف أو أحد موظفيه بحكم من أحكام النظام ولوائحه.</div><div><br /></div><div>2- أن يكون الضرر محققاً بثبوت وقوعه على المتضرر.</div><div><br /></div><div>3- أن يكون الضرر مباشراً.</div><div><br /></div><div>4- أن يقع الضرر على حق أو مصلحة مشروعة وفق النظام ولوائحه.</div><div><br /></div><div>5- أن يكون الضرر مادياً متمثلاً في الخسائر المالية الفعلية التي لحقت المتضرر نتيجة مخالفة أحكام النظام ولوائحه.</div><div><br /></div><div><strong>المادة التاسعة:</strong></div><div><br /></div><div>دون الإخلال بما ورد في المادة الثامنة من هذه القواعد، لا يعدّ المخالف مسؤولاً عن الضرر الموجب للتعويض وفقاً للنظام ولوائحه وهذه القواعد، في الأحوال الآتية:</div><div><br /></div><div>1- إذا كان الضرر قد وقع بسبب الكوارث البيئية، أو الطبيعية، أو القوة القاهرة.</div><div><br /></div><div>2- إذا كان الضرر بسبب خطأ أو إهمال نتج عن غير المخالف أو بسبب المتضرر.</div><div><br /></div><div>3- إذا كان الضرر متعلقاً بمصلحة غير مشروعة وفقاً للنظام ولوائحه.</div><div><br /></div><div>4- إذا سبق أن صدر حكم أو قرار من الجهات المختصة بشأن التعويض عن ذات الضرر محل الشكوى.</div><div><br /></div><div>5- وجود تغطية تأمينية يتم من خلالها تعويض المتضرر وجبر كامل الضرر محل المطالبة.</div><div><br /></div><div><strong>المادة العاشرة:</strong></div><div><br /></div><div>لا يجوز للمخالف الاحتجاج بالقوة القاهرة إذا كان الضرر ناتجاً عن الأسباب التالية:</div><div><br /></div><div>1- وجود خلل فني بالخدمة المقدّمة أو لظروف تشغيلية لدى المخالف.</div><div><br /></div><div>2- سوء تقدير من المخالف أو من أحد موظفيه.</div><div><br /></div><div>3- إهمال أو تقصير من المخالف أو من أحد موظفيه.</div><div><br /></div><div><strong>رابعاً:</strong></div><div><br /></div><div><strong>إعادة التأهيل وتصحيح الأوضاع</strong></div><div><br /></div><div><strong>المادة الحادية عشرة:</strong></div><div><br /></div><div>تتولى اللجنة النظر في إلزام المخالف بإعادة التأهيل الناتج عن المخالفة -حال ثبوتها- بشكل كلي أو جزئي، وتصحيح الأوضاع، وإزالة المخالفة أو أثرها، وفقاً للاشتراطات أو المواصفات المقرَّة -بحسب طبيعة المخالفة- وتضمن اللجنة ذلك في قرار تحديد العقوبة.</div><div><br /></div><div><strong>المادة الثانية عشرة:</strong></div><div><br /></div><div>تضع اللجنة عند إلزام المخالف بإعادة التأهيل وتصحيح الأوضاع، وإزالة المخالفة أو أثرها، الاشتراطات والمواصفات لذلك -حسب ما تقتضيه طبيعة المخالفة والضرر- على أن تشتمل على التالي:</div><div><br /></div><div>1- التدابير أو الإجراءات التي يجب على المخالف اتخاذها لإعادة التأهيل وإزالة المخالفة أو أثرها.</div><div><br /></div><div>2- آلية اتخاذ المخالف للتدابير والإجراءات.</div><div><br /></div><div>3- مدة تنفيذ إعادة التأهيل وإزالة المخالفة أو أثرها.</div><div><br /></div><div>4- أي اشتراطات أو مواصفات إضافية ترى اللجنة الحاجة لتضمينها.</div><div><br /></div><div><strong>خامساً:</strong></div><div><br /></div><div><strong>تقدير التعويضات عن الضرر والحقوق المالية المطالب بها</strong></div><div><br /></div><div><strong>المادة الثالثة عشرة:</strong></div><div><br /></div><div>تتولى اللجنة حساب وتقدير قيمة التعويض عن الضرر، والمبالغ التي يجب على المخالف ردها، وتراعي في ذلك -بحسب طبيعة المخالفة والضرر والحقوق المطالب بها- العناصر التالية:</div><div><br /></div><div>1- تكاليف إعادة التأهيل وتصحيح الأوضاع وإزالة المخالفة، التي يلزم المخالف دفعها، حال تعذّر إعادة التأهيل وتصحيح الأوضاع وإزالة المخالفة وأثرها أو إخلال المخالف بذلك، سواءً كان ذلك بشكل جزئي أو كلي.</div><div><br /></div><div>2- القيمة الكلية أو الجزئية للمبالغ التي تحصَّل عليها المخالف من المتضرر، ويجب ردها للمتضرر، وذلك بسبب المخالفة أو عدم تقديم الخدمات التي يلزم المخالف تقديمها للمتضرر وفقاً للنظام ولوائحه.</div><div><br /></div><div>3- قيمة جبر الضرر للخسائر المالية الإضافية الفعلية، التي تكبدها المتضرر، والناتجة بشكل مباشر عن إخلال المخالف بالتزاماته، وفقاً للنظام ولوائحه.</div><div><br /></div><div><strong>المادة الرابعة عشرة:</strong></div><div><br /></div><div>مع مراعاة ما ورد في لائحة لجان النظر في مخالفات نظام السياحة ولوائحه، عندما تتضمن موضوعات جلسة اللجنة، النظر في إلزام المخالف بإعادة التأهيل، أو تقدير التعويض عن الضرر، وإعادة المبالغ لأصحابها، يضمن محضر جلستها، العناصر التالية:</div><div><br /></div><div>أ- رقم وتاريخ قيد الشكوى لدى الوزارة.</div><div><br /></div><div>ب- رقم وتاريخ تقرير الزيارة.</div><div><br /></div><div>ج- موضوع الشكوى والحقوق المطالب بها.</div><div><br /></div><div>د- الإجراءات والوقائع ذات الصلة، التي تمّت مداولتها أثناء النظر في إثبات أو نفي الضرر.</div><div><br /></div><div>هـ- ما تم الاطلاع عليه من وثائق، أو بيانات، أو معلومات، ذات صلة بالشكوى والحقوق المطالب بها.</div><div><br /></div><div>و- إفادة وأقوال مفتش السياحة، أو المخالف، أو موظفيه، أو المتضرر، أو غيرهم، بشأن الشكوى -إن وجدت-.</div><div><br /></div><div>ز- رأي الخبير أو الفني المتخصص عن موضوع الشكوى وإعادة التأهيل أو تقدير التعويض عن الضرر -إن وجد-.</div><div><br /></div><div>ح- قيمة التعويضات عن الضرر، والمبالغ التي يلزم على المخالف إعادتها للمتضرر، مع بيان العناصر والأسباب التي بنت اللجنة عليها هذه القيمة، وآلية احتسابها -إن وجدت-.</div><div><br /></div><div><strong>المادة الخامسة عشرة:</strong></div><div><br /></div><div>1- تبلغ اللجنة المخالف والمتضرر بقيمة التعويض المقدَّرة بأي وسيلة تراها مناسبة، ويجوز للمخالف أو المتضرر تقديم طلب الاعتراض إلى اللجنة على قيمة التعويضات عن الضرر المقدّرة، مرفقاً به ما يؤيد إعادة النظر في التقدير، وذلك خلال ثلاثة أيام عمل من تاريخ الإبلاغ بقيمة التعويضات عن الضرر.</div><div><br /></div><div>2- بعد مضي المدة المحددة للاعتراض على تقدير التعويض عن الضرر -وفقاً للفقرة 1 من هذه المادة- دون اعتراض المخالف والمتضرر، أو عدم قناعة اللجنة بما تضمنه الاعتراض على التقدير، تصدر اللجنة قرار تحديد العقوبة متضمناً -بحسب ما تقرره اللجنة- إلزام المخالف بإعادة التأهيل وإزالة المخالفة أو أثرها، أو دفع قيمة التعويض عن الضرر، وإعادة المبالغ التي تحصل عليها المخالف للمتضرر، وفقاً للإجراءات والآليات المنصوص عليها في لائحة لجنة النظر في مخالفات نظام السياحة ولوائحه.</div><div><br /></div><div><strong>سادساً:</strong></div><div><br /></div><div><strong>إجراءات استيفاء قيمة التعويضات عن الضرر والمبالغ المطالب بها</strong></div><div><br /></div><div><strong>المادة السادسة عشرة:</strong></div><div><br /></div><div>تتولى الوزارة استيفاء قيمة التعويضات عن الضرر والمبالغ المالية، المقررة للمتضرر، من الضمان المالي المقدّم من المخالف حسب اللوائح -إن وجد- وذلك وفقاً لأحكام وشروط استيفاء الغرامات والحقوق المالية للغير من الضمانات المالية وفقاً للنظام ولوائحه.</div><div><br /></div><div><strong>المادة السابعة عشرة:</strong></div><div><br /></div><div>يلتزم المخالف الذي لم يقدِّم ضماناً للوزارة، بدفع التعويضات عن الضرر والمبالغ المالية المقررة للمتضرر، على الحساب البنكي للمتضرر أو إحدى القنوات التي تعتمدها الوزارة، وذلك خلال (60) ستين يوماً من تاريخ الإبلاغ بقرار تحديد العقوبة وما تضمنه من مبالغ مالية مقررة للمتضرر، ويتم إشعار الوزارة بذلك.</div><div><br /></div><div><strong>المادة الثامنة عشرة:</strong></div><div><br /></div><div>للجنة تضمين قرار تحديد العقوبة -بحسب طبيعة المخالفة- إيقاع غرامة مالية على المخالف بمقدار (10%) من قيمة العقوبة المحددة، وذلك عن كل يوم يستمر فيه المخالف في ارتكاب المخالفة، التي نتج عنها الضرر والحقوق المالية للمتضرر، وذلك بعد إبلاغه بقرار اللجنة، وتحتسب هذه الغرامة من التاريخ الذي يحدده قرار اللجنة، وذلك دون الإخلال بحق المتضرر في اللجوء للمحكمة المختصة لإلزام المخالف بإعادة التأهيل ودفع التعويض عن الضرر، أو عند عدم قناعته بما تضمنه قرار اللجنة.</div><div><br /></div><div><strong>سابعاً:</strong></div><div><br /></div><div><strong>أحكام عامة</strong></div><div><br /></div><div><strong>المادة التاسعة عشرة:</strong></div><div><br /></div><div>تتولى الأمانة العامة للجنة إعداد النماذج اللازمة لهذه القواعد بالتنسيق مع اللجنة.</div><div><br /></div><div><strong>المادة العشرون:</strong></div><div><br /></div><div>تصدر هذه القواعد بقرار من الوزير -أو من يفوضه-.</div><div><br /></div><div><strong>المادة الحادية والعشرون:</strong></div><div><br /></div><div>للوزير -أو من يفوضه- حق تفسير وتعديل هذه القواعد.</div><div><br /></div><div><strong>المادة الثانية والعشرون:</strong></div><div><br /></div><div>تنشر القواعد والإجراءات في الجريدة الرسمية، ويعمل بها من تاريخ نشرها.</div></div>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="14585" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=21781" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=التعليمات التنفيذية للائحة جمع التبرعات للوجوه الخيرية https://www.uqn.gov.sa/details?p=21781" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=التعليمات التنفيذية للائحة جمع التبرعات للوجوه الخيرية https://www.uqn.gov.sa/details?p=21781" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/02/المركز-الوطني-لتنمية-القطاع-غير-الربحي.png" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/02/المركز-الوطني-لتنمية-القطاع-غير-الربحي.png" alt="التعليمات التنفيذية للائحة جمع التبرعات للوجوه الخيرية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">التعليمات التنفيذية للائحة جمع التبرعات للوجوه الخيرية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-10-08
+                        الموافق
+                        28-04-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    الفصل الأول:<breakline></breakLine>أحكام تمهيدية<breakline></breakLine>المادة الأولى:<breakline></breakLine>يقصد بالألفاظ والعبارات الآتية –أينما وردت في هذه اللائحة– المعاني الموضحة أمامها، ما لم يقتض السياق خلاف ذلك:<breakline></breakLine>المركز: المركز الوطني لتنمية القطاع غير الربحي.<breakline></breakLine>المجلس: مجلس إدارة المركز الوطني لتنمية القطاع غير الربحي.<breakline></breakLine>رئيس المجلس: رئيس مجلس إدارة المركز الوطني لتنمية القطاع غير الربحي.<breakline></breakLine>الرئيس التنفيذي: الرئيس التنفيذي للمركز الوطني لتنمية القطاع غير الربحي.<breakline></breakLine>اللائحة: لائحة جمع التبرعات للوجوه الخيرية الصادرة بقرار مجلس الوزراء رقم (547) وتاريخ 30 /3/ 1396هـ.<breakline></breakLine>النشاط: نشاط جمع التبرعات.<breakline></breakLine>نشاط جمع التبرعات: نشاط منظم لطلب المال من الجمهور نقداً أو عيناً لوجه من وجوه البر أو النفع العام، ومن خلال حثِّ الأشخاص الطبيعيين أو الاعتباريين على التبرع لجهة محدّدة، ولغرض معين، وفي وقت محدد.<breakline></breakLine>المنشأة: كل شخصية اعتبارية سعودية مجاز لها ممارسة نشاط جمع التبرعات وفقاً لنظام أو لائحة أو أمر سامٍ أو قرار مجلس وزراء.<breakline></breakLine>الفرد: كل شخصية طبيعية تحمل الجنسية السعودية.<breakline></breakLine>الترخيص: وثيقة تصدر عن المركز بالموافقة للمنشأة أو الفرد على ممارسة نشاط جمع التبرعات وفق أحكام هذه التعليمات.<breakline></breakLine>التصريح: وثيقة تصدر عن المركز بالموافقة للمنشأة على استقبال التبرعات وفق أحكام هذه التعليمات.<breakline></breakLine>المرخص له: المنشأة أو الفرد الحاصل/ة على ترخيص ممارسة النشاط من المركز.<breakline></breakLine>المتبرع: شخص ذو صفة طبيعية أو اعتبارية يقدِّم تبرعاً نقدياً أو عينياً.<breakline></breakLine>الوسيط المعلن لجمع التبرعات: شخص ذو صفة طبيعية أو اعتبارية تتعاقد أو تتفق معه المنشأة للإعلان والترويج عن جمع التبرعات.<breakline></breakLine>اللجنة: لجنة النظر في الاعتراضات على مخالفات لائحة جمع التبرعات للوجوه الخيرية وتعليماتها التنفيذية.<breakline></breakLine>التعليمات: التعليمات التنفيذية للائحة جمع التبرعات للوجوه الخيرية.<breakline></breakLine>مراقب الضبط: المُسند له نظاماً صلاحية الرقابة والتفتيش للتأكد من الالتزام بأحكام هذه التعليمات واللائحة، وضبط المخالفات في حال الإخلال بأي منها.<breakline></breakLine>المادة الثانية:<breakline></breakLine>تسري أحكام هذه التعليمات على المنشآت والأفراد السعوديين الممارسين لنشاط جمع التبرعات داخل المملكة، وتعدّ بمثابة التعليمات التنفيذية للائحة جمع التبرعات للوجوه الخيرية الصادرة بقرار مجلس الوزراء رقم (547) وتاريخ 30 /3/ 1396هـ.<breakline></breakLine>المادة الثالثة:<breakline></breakLine>1- تقتصر ممارسة النشاط على المنشآت السعودية بعد الحصول على الترخيص أو التصريح.<breakline></breakLine>2- يجوز باستثناء من المجلس للأفراد السعوديين ممارسة النشاط بعد الحصول على الترخيص.<breakline></breakLine>الفصل الثاني:<breakline></breakLine>الترخيص<breakline></breakLine>المادة الرابعة:<breakline></breakLine>أولاً: يشترط لحصول المنشأة على ترخيصٍ لممارسة نشاط جمع التبرعات ما يلي:<breakline></breakLine>1- استيفاء المسوغات التالية:<breakline></breakLine>أ‌- طلب مقدم عبر قنوات المركز المعتمدة.<breakline></breakLine>ب‌- شهادة تسجيل المنشأة.<breakline></breakLine>ج‌- رقم حساب بنكي معتمد للغرض المراد جمع التبرع له.<breakline></breakLine>2- خطة عمل مشروع جمع التبرعات، يوافق عليها المركز موضح بها الآتي:<breakline></breakLine>‌أ- الغرض من جمع التبرع بما يتفق مع أهداف المنشأة، وطريقته، ومدته الزمنية.<breakline></breakLine>‌ب- الفئة المستفيدة من التبرع.<breakline></breakLine>‌ج- قيمة مبلغ التبرع المستهدف.<breakline></breakLine>‌د- طريقة احتساب تكلفة إدارة التبرع.<breakline></breakLine>‌هـ- آلية استرداد التبرع للمتبرع.<breakline></breakLine>‌و- خطة صرف التبرع ومدته وآلية التحقق من وصول التبرع للمستفيد النهائي.<breakline></breakLine>‌ز- وسائل الإعلان عن التبرع وتكلفتها.<breakline></breakLine>‌ح- سياسة إعادة توجيه مبلغ التبرع لمشروع آخر.<breakline></breakLine>‌ط- موافقة الجهة المشرفة فنياً على البرنامج أو النشاط والمراد جمع التبرعات له إن تطلب ذلك.<breakline></breakLine>ثانياً: يجب على الأفراد للحصول على ترخيص استيفاء الشروط الواردة في البند (أولاً) باستثناء الفقرة (1/ب)، وذلك بعد موافقة المجلس.<breakline></breakLine>ثالثاً: يبتُّ المركز في طلب الترخيص خلال (30) يوماً في الحالات العادية، وخلال (15) يوماً في حالة المعونات العاجلة، وفي جميع الأحوال تحسب المدة المحدّدة أعلاه من تاريخ استيفاء شروط الترخيص الواردة في البند (أولاً)، وإذا انتهت المدة المذكورة بدون أن يبدئ المركز رأيه اعتبر ذلك موافقة، ويعدّ طلب ترخيص الأفراد الوارد في البند (ثانياً) مقيداً بموافقة المجلس.<breakline></breakLine>المادة الخامسة:<breakline></breakLine>أولاً: مع مراعاة أحكام المادة (الرابعة)، يصدر الترخيص من المركز باسم المنشأة أو الفرد ولمدة سنة واحدة كحد أقصى أو توافر المبلغ المستهدف أيهما أسبق، ويقتصر الترخيص على غرضه وبالطريقة المحدّدة في طلبه ووسيلة الإعلان عنه، ولا يجوز ممارسة النشاط بعد انتهائه أو إلغائه أو سحبه.<breakline></breakLine>ثانياً: شروط الترخيص الواردة في المادة (الرابعة) ملازمة لسريانه، وفي حال الإخلال بأي من هذه الشروط يحق للمجلس سحب الترخيص، ووقف جمع التبرعات ومصادرة حصيلتها، وإنفاقها في الغرض المتبرع له -إن أمكن- أو إنفاقها في وجوه البر التي يراها.<breakline></breakLine>المادة السادسة:<breakline></breakLine>مع مراعاة أحكام المادة (الرابعة)، يتم تجديد الترخيص بطلب من المرخص له لمدة مماثلة، على أن يتم تقديم الطلب قبل (30) ثلاثين يوماً من تاريخ انتهاء الترخيص، واستيفاء جميع شروطه التي صدر بها.<breakline></breakLine>المادة السابعة:<breakline></breakLine>أولاً: يجوز التقدم بطلب إلغاء الترخيص، وفقاً للضوابط التالية:<breakline></breakLine>1- الغرض من إلغاء الترخيص.<breakline></breakLine>2- بيان مفصّل بجميع مبالغ التبرعات يشتمل على المصروفات والمبالغ المتوفرة (إن وجدت).<breakline></breakLine>3- في حال وجود مبالغ مالية متوفرة أو لم تصرف بعد يقوم المرخّص له بتخصيص هذه المبالغ في أنشطة أو برامج لنفس الغرض المتبرع له بعد موافقة المركز أو إيداعها في الحساب البنكي للمركز، ويتولى المجلس إنفاقها في الغرض المتبرع له -إن أمكن- أو إنفاقها في وجوه البر التي يراها.<breakline></breakLine>4- في حال وجود مبالغ مالية متوفرة أو لم تصرف والمخصصة للزكاة يقوم المرخّص له بإيداعها إلى الهيئة العامة للزكاة والجمارك والضريبة، باستثناء الجمعيات الأهلية.<breakline></breakLine>ثانياً: يعتبر الترخيص ملغى في الحالات التالية:<breakline></breakLine>1- انتهاء الترخيص دون تجديده.<breakline></breakLine>2- حل المنشأة أو دمجها.<breakline></breakLine>3- في حال توافر المبلغ المستهدف.<breakline></breakLine>المادة الثامنة:<breakline></breakLine>يجب على المنشأة التي يجيز لها نظامها أو لائحتها استقبال التبرعات التقدُّم بطلب للمركز للحصول على تصريح موضح به (الجهة/ الشخص المتبرع/ة، قيمة التبرع -إن أمكن-).<breakline></breakLine>الفصل الثالث:<breakline></breakLine>ممارسة النشاط<breakline></breakLine>المادة التاسعة:<breakline></breakLine>أولاً: يكون جمع التبرعات بإحدى الطرق الآتية:<breakline></breakLine>1- الإيداع عن طريق الخدمات البنكية كالتحويل البنكي أو الشيكات أو الحسابات البنكية المعتمدة لجمع التبرعات.<breakline></breakLine>2- المتجر الإلكتروني التابع للمنشأة.<breakline></breakLine>3- الدفع الإلكتروني عن طريق الأجهزة الذكية.<breakline></breakLine>4- الرسائل النصية.<breakline></breakLine>5- نقاط البيع الإلكترونية الخاصة بالمنشأة.<breakline></breakLine>ثانياً: مع مراعاة البند (أولاً) من هذه المادة يجب أن تودع الزكاة في حساب الزكاة المخصص لذلك.<breakline></breakLine>ثالثاً: يجوز للجمعيات الأهلية المرخص لها فقط جمع واستقبال التبرعات النقدية من خلال مقراتها الرئيسة أو فروعها بعد أخذ بيانات المتبرع.<breakline></breakLine>المادة العاشرة:<breakline></breakLine>أولاً: للمرخص له جمع التبرعات العينية من خلال المقر الرئيس له أو فروعه أو خارجها بعد أخذ موافقة المركز والجهات المعنية -إن تطلب ذلك- على أن تحتسب قيمتها التقديرية وتعكس على القوائم المالية.<breakline></breakLine>ثانياً: يصدر الرئيس التنفيذي ضوابط وشروط جمع التبرعات العينية.<breakline></breakLine>المادة الحادية عشرة:<breakline></breakLine>يحظر على المرخّص له ما يلي:<breakline></breakLine>1- قبول الإيداعات أو الحوالات أو الشيكات الواردة من خارج المملكة إلا بعد موافقة المركز والجهات ذات العلاقة.<breakline></breakLine>2- جمع التبرعات النقدية، ويستثنى من ذلك الجمعيات الأهلية المرخّص لها جمع أو استقبال التبرعات النقدية من خلال مقراتها الرئيسة أو فروعها.<breakline></breakLine>3- إيصال أو تقديم أو صرف التبرعات لأي شخص أو جهة خارج المملكة إلا بعد موافقة المجلس والجهات ذات العلاقة.<breakline></breakLine>المادة الثانية عشرة:<breakline></breakLine>يجب على المرخّص له الالتزام بالآتي:<breakline></breakLine>1- توضيح خطة عمل مشروع جمع التبرعات للمتبرع واطلاعه عليها.<breakline></breakLine>2- تثبيت المُتبرع به في إيصالات ذات أرقام متسلسلة، يستلم المتبرع نسخة ورقية أو إلكترونية منها.<breakline></breakLine>3- أخذ موافقة المتبرع على سياسة إعادة توجيه مبلغ التبرع الذي تبرع به لمشروع آخر.<breakline></breakLine>4- إيقاف جمع التبرعات عند انتهاء الترخيص أو توافر المبلغ المستهدف أيهما أسبق.<breakline></breakLine>5- صرف التبرعات في الغرض المحدّد له.<breakline></breakLine>6- تزويد المركز بتقرير مالي نصف سنوي مفصل موضح به أوجه الصرف والمبالغ الفائضة، وذلك بالنسبة للمشاريع والبرامج التي تزيد مدة تنفيذها على سنة.<breakline></breakLine>7- تزويد المركز بتقرير عن جمع التبرعات خلال (30) يوماً من تاريخ انتهاء الترخيص أو كل (6) أشهر في حال كانت مدة الترخيص أكثر من (6) أشهر، يتضمن الآتي:<breakline></breakLine>‌أ- كشف حساب بنكي للحساب الذي تم تخصيصه لجمع التبرعات حسب الترخيص للتبرعات النقدية.<breakline></breakLine>‌ب- سجل جمع التبرعات ويشمل لكل عملية تبرع (مصدر التبرع، قناة التبرع، قيمة التبرع النقدي أو القسمة التقديرية للتبرع العيني، تاريخ التبرع).<breakline></breakLine>‌ج- سندات قبض للتبرعات النقدية أو سندات استلام للتبرعات العينية.<breakline></breakLine>8- تزويد المركز بتقرير عن صرف التبرعات خلال (30) يوماً من تاريخ انتهاء صرف التبرعات حسب خطة الصرف المعتمدة في الترخيص أو كل (6) أشهر في حال كانت مدة خطة الصرف أكثر من (6) أشهر، يتضمن الآتي:<breakline></breakLine>‌أ- كشف حساب بنكي للحساب الذي تم تخصيصه لجمع التبرعات حسب الترخيص للتبرعات النقدية، والذي يتم الصرف منه.<breakline></breakLine>‌ب- سجل صرف التبرعات لكل بند صرف ويشمل: (اسم بند، مبلغ بند الصرف).<breakline></breakLine>‌ج- سجل المستفيدين ويشمل: (فئات المستفيدين، عدد المستفيدين لكل فئة، التوزيع الجغرافي للمستفيدين).<breakline></breakLine>‌د- آلية صرف التبرعات.<breakline></breakLine>‌هـ- مقدار المبالغ الفائضة (إن وجدت).<breakline></breakLine>المادة الثالثة عشرة:<breakline></breakLine>أولاً: يجب أن تصرف التبرعات الخاصة بمواسم معينة في المواسم المخصّص لها على سبيل المثال لا الحصر: إفطار صائم، زكاة الفطر، كسوة العيد وغيرها.<breakline></breakLine>ثانياً: الفائض من التبرعات الموسمية يعاد توجيه مبلغ التبرع لمشروع آخر بعد أخذ موافقة المركز، باستثناء الزكاة.<breakline></breakLine>ثالثاً: يجب على المرخّص له إيداع الفائض من التبرعات الموسمية والمخصصة للزكاة إلى الهيئة العامة للزكاة والجمارك والضريبة، وتستثنى الجمعيات الأهلية من هذا البند.<breakline></breakLine>رابعاً: إذا تعذر تطبيق البند (ثانياً) يقوم المرخص له بإيداع الفائض من التبرعات الموسمية في الحساب البنكي الخاص بالمركز، ويتولى المجلس إنفاقها في الغرض المتبرع له -إن أمكن- أو إنفاقها في وجوه البر التي يراها.<breakline></breakLine>الفصل الرابع:<breakline></breakLine>الدعوة للتبرعات والإعلان عنها<breakline></breakLine>المادة الرابعة عشرة:<breakline></breakLine>مع مراعاة التعليمات المنظمة لكل وسيلة، يجب أن تكون الدعوة إلى جمع التبرعات من خلال الوسائل التالية:<breakline></breakLine>1- وسائل الإعلام المحلية.<breakline></breakLine>2- شركات الاتصالات المحلية.<breakline></breakLine>3- اللوحات الإعلانية وفواتير الخدمات.<breakline></breakLine>4- المطبوعات التي تعدّها الجهة المرخّص لها وفقاً لنظامها أو لائحتها.<breakline></breakLine>5- وسائل التواصل الاجتماعي الخاصة بالمنشأة.<breakline></breakLine>6- الموقع الإلكتروني الخاص بالمنشأة.<breakline></breakLine>7- المتجر الإلكتروني الخاص بالمنشأة المرخّص لها جمع التبرعات.<breakline></breakLine>8- أي وسيلة أخرى يتم اختيارها ويوافق عليها المركز.<breakline></breakLine>المادة الخامسة عشرة:<breakline></breakLine>مع مراعاة المادة (الرابعة عشرة) يجب أن يتضمن الإعلان البيانات التالية:<breakline></breakLine>1- اسم المنشأة المتبرع لها.<breakline></breakLine>2- رقم تسجيل المنشأة.<breakline></breakLine>3- رقم الترخيص.<breakline></breakLine>4- رقم الحساب البنكي المعتمد للمرخّص له والخاصة بالتبرع.<breakline></breakLine>5- رابط إلكتروني يوضح خطة عمل مشروع التبرع.<breakline></breakLine>6- قيمة مبلغ التبرع المستهدف.<breakline></breakLine>7- عنوان المقر الرئيسي للمنشأة، أو فروعها.<breakline></breakLine>8- وسائل التواصل الخاصة بالمنشأة (هواتف، الموقع الإلكتروني، البريد الإلكتروني).<breakline></breakLine>9- معلومات عن الغرض المطلوب جمع التبرعات له، والفئة المستفيدة منه.<breakline></breakLine>10- مدّة التبرع (مقيد بوقت، أم مفتوح لحين الانتهاء من قيمة المشروع).<breakline></breakLine>المادة السادسة عشرة:<breakline></breakLine>يجب عند تصميم وترويج إعلان جمع التبرعات الالتزام بالآداب والذوق العام، وإصدار أي تراخيص أخرى من الجهات ذات العلاقة والالتزام بمتطلباتها.<breakline></breakLine>المادة السابعة عشرة:<breakline></breakLine>يجوز للمنشأة الإعلان عن طريق وسيط لجمع التبرعات بعد موافقة المركز واستيفاء الشروط الآتية:<breakline></breakLine>1- وجود تعاقد أو اتفاق بين المنشأة والوسيط للإعلان عن جمع التبرعات.<breakline></breakLine>2- أن يكون الوسيط المعلن مرخصاً نظامياً من الجهات ذات العلاقة.<breakline></breakLine>3- توضيح تكلفة الإعلان وأخذ موافقة المركز عليها.<breakline></breakLine>الفصل الخامس:<breakline></breakLine>الأحكام الختامية<breakline></breakLine>المادة الثامنة عشرة:<breakline></breakLine>يتولى المركز متابعة أداء المرخص له، والتحقق من التزامه بأحكام لائحة جمع التبرعات للوجوه الخيرية، وأحكام هذه التعليمات، وتطبق العقوبات لأي مخالفة لأحكام اللائحة أو التعليمات التنفيذية وفقاً لجدول المخالفات والعقوبات الملحق بهذه التعليمات.<breakline></breakLine>المادة التاسعة عشرة:<breakline></breakLine>يصدر قرار من المجلس أو من يفوضه بتسمية مراقبين لضبط المخالفات بموجب هذه التعليمات واللائحة، على أن يتضمن القرار آلية الضبط وواجبات المراقبين.<breakline></breakLine>المادة العشرون:<breakline></breakLine>لا يخل تطبيق أحكام هذه التعليمات بالالتزامات الأخرى المطلوبة على المرخّص وفقاً للأنظمة الأخرى المعمول بها في المملكة العربية السعودية.<breakline></breakLine>المادة الحادية والعشرون:<breakline></breakLine>تُشكل لجنة بقرار من رئيس المجلس للنظر في الاعتراضات على مخالفات لائحة جمع التبرعات للوجوه الخيرية وتعليماتها التنفيذية، ويجب أن يكون رئيس اللجنة متخصصاً في الأنظمة، وألا يقل عدد أعضائها عن (5) خمسة أعضاء، وتختص في النظر في الطعون المقدمة من المعترضين على المخالفات والفصل فيها، ويحدّد القرار مدة عضوية ومسؤوليات اللجنة ومهامها ومكافآت الأعضاء.<breakline></breakLine>المادة الثانية والعشرون:<breakline></breakLine>يحق لكل ذي مصلحة خلال (60) ستين يوماً من تاريخ إشعار المخالف بالمخالفة الاعتراض أمام «لجنة الاعتراضات على مخالفات لائحة جمع التبرعات في الوجوه الخيرية وتعليماتها التنفيذية»، ويحق التظلم من قرار اللجنة أمام المحكمة الإدارية خلال (60) ستين يوماً من تاريخ إقراره من قبل المركز.<breakline></breakLine>المادة الثالثة والعشرون:<breakline></breakLine>يبلغ المركز المخالف بعد مضي (60) ستين يوماً من تاريخ الإشعار بالمخالفة بوجوب السداد، ويحق للمركز اتخاذ الإجراءات اللازمة أمام المحكمة المختصة للحجز على أموال المخالف في حدود قيمة المخالفة وفقاً لنظام إيرادات الدولة ولائحته التنفيذية.<breakline></breakLine>المادة الرابعة والعشرون:<breakline></breakLine>تعتبر التعليمات مكملة للائحة جمع التبرعات للوجوه الخيرية المعتمدة، وتنشر في الجريدة الرسمية ويعمل بها من تاريخ نشرها.<breakline></breakLine><p style="text-align: center">جدول المخالفات والعقوبات</p><breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="37"><breakline></breakLine><p style="text-align: center"><strong>م</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="390"><strong>وصف المخالفة</strong></td><breakline></breakLine><td style="text-align: center; " width="228"><strong>العقوبة أو الغرامة<breakline></breakLine></strong><strong>المخالفة للمرة الأولى</strong></td><breakline></breakLine><td width="235"><breakline></breakLine><p style="text-align: center">العقوبة أو الغرامة<breakline></breakLine>في حال تكرار المخالفة</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">1</td><breakline></breakLine><td width="390">ممارسة النشاط بدون ترخيص</td><breakline></breakLine><td width="228">4500+ ومصادرة حصيلة الأموال</td><breakline></breakLine><td width="235">5000+ ومصادرة حصيلة الأموال</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">2</td><breakline></breakLine><td width="390">ممارسة النشاط بترخيص ملغى</td><breakline></breakLine><td width="228">2500+ ومصادرة حصيلة الأموال</td><breakline></breakLine><td width="235">5000+ ومصادرة حصيلة الأموال</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">3</td><breakline></breakLine><td width="390">ممارسة النشاط خلال فترة سحب الترخيص</td><breakline></breakLine><td width="228">2500+ ومصادرة حصيلة الأموال</td><breakline></breakLine><td width="235">5000+ ومصادرة حصيلة الأموال</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">4</td><breakline></breakLine><td width="390">ممارسة النشاط لغير الغرض المحدّد بالترخيص</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">5</td><breakline></breakLine><td width="390">ممارسة النشاط بغير الطريقة المحدّدة بالترخيص</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">6</td><breakline></breakLine><td width="390">استقبال التبرعات بدون تصريح</td><breakline></breakLine><td width="228">4500+ ومصادرة حصيلة الأموال</td><breakline></breakLine><td width="235">5000+ ومصادرة حصيلة الأموال</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">7</td><breakline></breakLine><td width="390">الدعوة إلى جمع التبرعات بغير الوسائل المحدّدة في المادة (الرابعة عشرة)</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">8</td><breakline></breakLine><td width="390"> قبول الإيداعات أو الحوالات أو الشيكات الواردة من خارج المملكة دون الحصول على موافقة المركز</td><breakline></breakLine><td width="228">4500+ ومصادرة حصيلة الأموال</td><breakline></breakLine><td width="235">5000+ ومصادرة حصيلة الأموال</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">9</td><breakline></breakLine><td width="390">إيصال أو التحويلات المالية أو تقديم التبرعات إلى خارج المملكة دون الحصول على موافقة المركز</td><breakline></breakLine><td width="228">4500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">10</td><breakline></breakLine><td width="390">إعلان المنشأة عن طريق وسيط لجمع التبرعات دون أخذ موافقة المركز</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">11</td><breakline></breakLine><td width="390">عدم تضمين الإعلان لأحد البيانات الواجب توافرها وفق المادة الخامسة عشرة</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">12</td><breakline></breakLine><td width="390">تلقي التبرعات العينية خارج المقر الرئيس أو  الفروع دون أخذ موافقة المركز  والجهات المعنية</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">13</td><breakline></breakLine><td width="390">عدم تزويد المركز بتقرير عن صرف التبرعات خلال (30) يوماً من تاريخ انتهاء صرف التبرعات حسب خطة الصرف المعتمدة في الترخيص أو كل (6) أشهر في حال كانت مدة خطة الصرف أكثر من (6) أشهر</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">14</td><breakline></breakLine><td width="390">عدم تزويد المركز بتقرير عن جمع التبرعات خلال (30) يوماً من تاريخ انتهاء الترخيص أو كل (6) أشهر في حال كانت مدة الترخيص أكثر من (6) أشهر</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">15</td><breakline></breakLine><td width="390">عدم تزويد المركز بتقرير مالي نصف سنوي مفصل موضح به أوجه الصرف والمبالغ الفائضة وذلك بالنسبة للمشاريع والبرامج التي تزيد مدة تنفيذها على سنة.</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">16</td><breakline></breakLine><td width="390">جمع التبرعات بإحدى الطرق بغير الواردة في المادة التاسعة</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">17</td><breakline></breakLine><td width="390">عدم تثبيت المتبرع به في إيصالات ذات أرقام متسلسلة</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">18</td><breakline></breakLine><td width="390">عدم أخذ موافقة المتبرع على سياسة إعادة توجيه مبلغ التبرع الذي تبرع به لمشروع آخر</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">19</td><breakline></breakLine><td width="390">عدم توضيح خطة عمل المشروع للمتبرع واطلاعه عليها</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">20</td><breakline></breakLine><td width="390">قيام الجمعيات بجمع التبرعات النقدية خارج مقر الجمعية المرخصة أو أحد فروعها أو عدم أخذ بيانات المتبرع</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">21</td><breakline></breakLine><td width="390">عدم تخصيص حساب خاص للزكاة وإيداع الزكاة فيه</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">22</td><breakline></breakLine><td width="390">توجيه مبلغ التبرع لمشروع آخر بالنسبة للتبرعات الموسمية أو في حالة طلب إلغاء الترخيص دون أخذ موافقة المركز</td><breakline></breakLine><td width="228">2500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">23</td><breakline></breakLine><td width="390">الإخلال بأي من شروط إصدار الترخيص الواردة في المادة (الرابعة) بعد صدوره</td><breakline></breakLine><td width="228">2500+ سحب الترخيص ومصادرة حصيلة الأموال</td><breakline></breakLine><td width="235">5000+ سحب الترخيص ومصادرة حصيلة الأموال</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">24</td><breakline></breakLine><td width="390">صرف التبرعات بغير  الغرض المحدد له</td><breakline></breakLine><td width="228">4500</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="37">25</td><breakline></breakLine><td width="390">جمع التبرعات النقدية باستثناء الجمعيات الأهلية</td><breakline></breakLine><td width="228">4000</td><breakline></breakLine><td width="235">5000</td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> 
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

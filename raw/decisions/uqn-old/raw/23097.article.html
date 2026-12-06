@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="15302" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=23097" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=دليل الخطوط الحديدية - خطة تسليم وتنفيذ أعمال الترخيص https://www.uqn.gov.sa/details?p=23097" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=دليل الخطوط الحديدية - خطة تسليم وتنفيذ أعمال الترخيص https://www.uqn.gov.sa/details?p=23097" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/06/الهيئة-العامة-للنقل-جديد.png" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/06/الهيئة-العامة-للنقل-جديد.png" alt="دليل الخطوط الحديدية - خطة تسليم وتنفيذ أعمال الترخيص" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">دليل الخطوط الحديدية - خطة تسليم وتنفيذ أعمال الترخيص</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-11-27
+                        الموافق
+                        16-06-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <div><br /></div><p align="center"  style="text-align:center"><strong>TGA-R-0000-GDN-230504-03</strong></p><div style="text-align: center">  </div><p align="center"  style="text-align: center"><strong> الإصدار (الثالث)</strong></p><p  style="text-align:justify"><br /><br /><br /><br />1 تمهيد </p>  <p  style="text-align:justify"><b>تاريخ المراجعة</b></p>  <div align="right">                                                       <table  border="1" cellspacing="0" cellpadding="0" style="margin-left:36.0pt; border-collapse:collapse; border:none; "><tbody><tr style=""><td width="183" valign="top" style="width:137.5pt; border:solid windowtext 1.0pt; background:#40BFB4; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center"><b> التاريخ </b></p>   </td><td width="184" valign="top" style="width:138.35pt; border:solid windowtext 1.0pt;    border-right:none; background:#40BFB4; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center"><b>الاصدار</b></p>   </td><td width="185" valign="top" style="width:138.95pt; border:solid windowtext 1.0pt;    border-right:none; background:#40BFB4; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center"><b>تفاصيل التعديلات </b></p>   </td></tr><tr style=""><td width="183" valign="top" style="width:137.5pt; border:solid windowtext 1.0pt;    border-top:none;    padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">يونيو 2016</p>   </td><td width="184" valign="top" style="width:138.35pt; border-top:none; border-left:   solid windowtext 1.0pt; border-bottom:solid windowtext 1.0pt; border-right:   none; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">1</p>   </td><td width="185" valign="top" style="width:138.95pt; border-top:none; border-left:   solid windowtext 1.0pt; border-bottom:solid windowtext 1.0pt; border-right:   none; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">الإصدار الأول </p>   </td></tr><tr style=""><td width="183" valign="top" style="width:137.5pt; border:solid windowtext 1.0pt;    border-top:none;    padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">اكتوبر 2017</p>   </td><td width="184" valign="top" style="width:138.35pt; border-top:none; border-left:   solid windowtext 1.0pt; border-bottom:solid windowtext 1.0pt; border-right:   none; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">2</p>   </td><td width="185" valign="top" style="width:138.95pt; border-top:none; border-left:   solid windowtext 1.0pt; border-bottom:solid windowtext 1.0pt; border-right:   none; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">مراجعة وتحديث</p>   </td></tr><tr style=""><td width="183" valign="top" style="width:137.5pt; border:solid windowtext 1.0pt;    border-top:none;    padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">مايو 2023</p>   </td><td width="184" valign="top" style="width:138.35pt; border-top:none; border-left:   solid windowtext 1.0pt; border-bottom:solid windowtext 1.0pt; border-right:   none; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">3</p>   </td><td width="185" valign="top" style="width:138.95pt; border-top:none; border-left:   solid windowtext 1.0pt; border-bottom:solid windowtext 1.0pt; border-right:   none; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center">مراجعة وتحديث </p>   </td></tr></tbody></table>  </div>  <p style="text-align:justify"><a name="_Toc39478788"> </a></p>  <p  style="text-align:justify">1 الوثيقة الرئيسية </p>  <p  style="text-align:justify">يجب قراءة هذا المستند مع الدليل الارشادي 01: الوثيقة الرئيسية حيث تتناول جميع التعريفات والمعايير المستخدمة في مجموعة الوثائق والأدلة الارشادية. </p>    <p  style="text-align:justify">2.1 الاختصارات</p>  <p  style="text-align:justify">تستخدم هذه الاختصارات لأغراض هذه الوثيقة فقط.</p>  <div align="center">             <table  border="1" cellspacing="0" cellpadding="0" width="586" style="width:439.45pt; border-collapse:collapse; border:none; "><tbody><tr style=""><td width="227" style="width:169.9pt; border:solid windowtext 1.0pt; background:#40BFB4; padding:0cm 5.4pt 0cm 5.4pt"><b><br clear="all"/>   </b>   <p align="center"  style="text-align:center"><b>الاختصار</b></p>   </td><td width="359" style="width:269.55pt; border:solid windowtext 1.0pt; border-right:   none;    background:#40BFB4; padding:0cm 5.4pt 0cm 5.4pt">   <p align="center"  style="text-align:center"><b> لايوجد اختصارات </b></p>   </td></tr></tbody></table>  </div>  <p  style="text-align:justify"> </p>  <p  style="text-align:justify">2 مقدمة</p>  <p  style="text-align:justify">يتطلب البند 5.2 الفقرة (أ) من شروط ترخيص التشغيل للخطوط الحديدية أن يقوم المرخص لهم بإعداد وتزويد الهيئة العامة للنقل بخطة تنفيذ تحدد ما يتوجب على المرخص له القيام به للامتثال للغرض في شرط الترخيص 2.2. وستحدد خطة التنفيذ المدخلات والمخرجات التي من خلالها تراقب الهيئة العامة للنقل <br /><br />التزامات المرخص له. وتقدم هذه الوثيقة محتوى ارشادي حول ما تتضمنه تلك الوثيقة والإجراءات المتعلقة بإعدادها.</p>  <p  style="text-align:justify">ويتعين على جميع المرخص لهم، بما في ذلك أصحاب الامتياز، إعداد وتقديم خطة تنفيذ بمحتوياتها وهيكلها في غضون ثلاثة (3) أشهر من الاتفاق مع الهيئة العامة للنقل.</p>  <p  style="text-align:justify">وأن تتطابق خطط التنفيذ مع طول مدة الترخيص كحد أدنى كما هو موضح في الجزء 2 من ترخيص التشغيل. وفي الحالات التي يعتبر فيها المرخص له بأن الخطة تحتاج لأمد زمني، فإنه سيُطلب منه أثناء عملية التباحث والتشاور تقديم مدة بديلة. وكذلك عند تجديد الترخيص ستكون هناك حاجة لخطة تنفيذ جديدة.</p>  <p  style="text-align:justify">3 عملية التشاور</p>  <p  style="text-align:justify">تقوم الهيئة العامة للنقل بالتشاور مع المرخص له وستأخذ في الاعتبار أي تعهدات يتم تقديمها فيما يتعلق بإعداد الخطة وتقديمها للهيئة للاعتماد. وقد تشمل النواحي المأخوذة بعين الاعتبار عناصر مثل:</p>  <ul><li>مدة الخطة.</li><li>محتويات الخطة بما في ذلك نوع وشكل المعلومات التي سيتم توفيرها.</li><li>أي مخاوف بشأن السرية.</li></ul>      <p  style="text-align:justify">وسيبدأ التشاور بمجرد أن تقوم الهيئة العامة للنقل بمخاطبة المرخص له رسمياً بطلب تقديم مرئياته حول خطة التنفيذ. وعلى أن يقدم المرخص له إقراراته وتعهداته في غضون مدة لا تزيد عن شهر واحد من استلام خطاب الهيئة. </p>  <p  style="text-align:justify"> وبموافقة الهيئة العامة للنقل على محتويات الخطة، يكون لدى المرخص له ثلاثة (3) أشهر أخرى لإعداد وتقديم الخطة مكتملة.</p>  <p  style="text-align:justify">وللهيئة العامة للنقل الحق في الاعتراض على محتويات الخطة أو الاستراتيجية أو أي وثيقة أخرى متعلقة بها عند توفر الأسباب التالية:</p>  <ul><li>إذا كانت تتعارض مع الأنظمة السعودية أو المصلحة الوطنية أو أي شروط أخرى للترخيص الممنوح.</li><li>التقصير في تلبية المتطلبات المنصوص عليها في شرط الترخيص 2.2.</li><li>لن توفر المطلوب من خدمات الخطوط الحديدية أو الوصول بها إلى مستويات معقولة أو بدرجة عالية من الجودة أو الكفاءة.</li><li>أن الخطة لم تقنع الهيئة العامة للنقل بأنها تتضمن معلومات كافية أو وافية بما يكفي لمراقبة التزامات المرخص له.</li><li>أو أن الخطة تتعارض مع شروط الامتياز الحاكمة.</li></ul>          <p  style="text-align:justify"><b>1.3 نشر خطة التنفيذ </b></p>  <p  style="text-align:justify">تشجع الهيئة العامة للنقل التزام الشفافية وترحب بأن يقوم المرخص لهم بنشر خطط التنفيذ على مواقعهم الإلكترونية. ومع ذلك، فإن الهيئة ستنظر في بعض الحالات على الإقرارات والتعهدات التي قدمها المرخص لهم أثناء التشاور حيث أن النشر في بعض الحالات من شأنه أن يؤثر أو قد يؤثر بشكل خطير أو يلحق الضرر بمصالح المرخص له. ومن ذلك على سبيل المثال ما يلي:</p>  <ul><li>إذا كان نشر الخطة قد يكشف عن معلومات مالية أو تجارية حساسة قد تؤدي إلى تحميل المرخص له أسعاراً غير مواتية من مورديه ومقاوليه.</li><li>إذا كان نشر الخطة قد يتسبب في كشف معلومات سرية تجارياً لعملاء المرخص له مثل عروض ومقترحات لدخول سوق جديد إلا إذا كانت الهيئة العامة للنقل تعتقد أنه لا يوجد تهديد لمبادئ المنافسة العادلة على النحو المنصوص عليه في الأنظمة السعودية.</li><li>إذا كان نشر الخطة قد يتعارض مع شروط الامتياز أو يمكن اعتباره ضد المصلحة الوطنية.</li></ul>      <p  style="text-align:justify">ومع ذلك، إذا كانت هذه التعهدات والإقرارات مقبولة، فتنتظر الهيئة العامة للنقل أن يتم نشر المستند الأساسي مع الأخذ في الاعتبار حذف المعلومات الحساسة وذات الأهمية من المستند.</p>  <p  style="text-align:justify">4 محتوى الخطة</p>  <p  style="text-align:justify">تحدد الهيئة العامة للنقل في هذا القسم متطلباتها لمحتويات خطة التنفيذ وسيتم تشجيع المرخص لهم على اقتراح الطرق التي يتم من خلالها تنفيذ ومراقبة شروط تراخيصهم.</p>  <p  style="text-align:justify">ويتعين على المرخص له القيام بأنشطته المرخصة ليضمن تنفيذ الآتي إلى أقصى حد ممكن عملياً مع مراعاة جميع الحالات والظروف ذات الصلة:</p>  <ul><li>تشغيل وصيانة الخطوط الحديدية بشكل آمن.</li><li>تجديد واستبدال الخط الحديدي.</li><li>تحسين وتعزيز وتطوير الخط الحديدي. </li></ul>      <p  style="text-align:justify">وأنه يجب على المرخص لهم القيام بذلك وفقاً لأفضل الممارسات الدولية وبطريقة آمنة وفعالة واقتصادية وفي الوقت المناسب لتلبية المتطلبات المعقولة لمستخدمي الخدمات التي تقدمها الخطوط الحديدية وممولي خدمات الخطوط الحديدية خاصة فيما يتعلق بما يلي:</p>  <ul><li>جودة وقدرة جميع أصول الخطوط الحديدية.</li><li>أداء خدمة الخطوط الحديدية.</li></ul>    <p  style="text-align:justify">ولمزيد من المعلومات، يمكن مراجعة دليل الهيئة العامة للنقل رقم 12: إدارة الأداء والامتثال.</p>  <p  style="text-align:justify">1.4 خدمات الركاب</p>  <p  style="text-align:justify">في خطة التنفيذ، يعرض المرخص له:</p>  <ul><li>مجموعة من الأهداف لمراقبة أداء التشغيل اليومي للقطارات وأن تعالج هذه الأهداف دقة المواعيد والموثوقية (أداء القطارات وفقاً للجدول الزمني ومعايير واسباب الإلغاء أو القطارات التي تتوقف نهائياً قبل الوصول إلى الوجهة المنشودة). مما يتطلب تقديم شرح وافٍ وتوضيحات. </li><li>وصف لكيفية جمع بيانات الالتزام بالمواعيد والموثوقية وعلى سبيل المثال القيام بعملية الإبلاغ في المحطات والتي يتم التقاطها تلقائياً بواسطة نظام الإشارات... إلخ.</li><li>مقياس لكمية الوقت المتاح في اليوم لتشغيل القطارات وحجم الوقت المستخدم في أعمال صيانة البنية التحتية.</li></ul>      <p  style="text-align:justify">في حالة كان المرخص له يدير امتيازاً بأهداف أداء محددة بوضوح، فعليه عرض الأهداف التي يعمل عليها حالياً. ورغم ذلك فإن الهيئة تركز على معالجة النواحي الثلاث المحددة أعلاه وستتطلب تقارير شهرية عن الإنجاز الفعلي.</p>  <p  style="text-align:justify">2.4 خدمات الشحن</p>  <p  style="text-align:justify">يجوز للمرخص لهم اختيار استخدام مجموعة مماثلة من الأهداف المستخدمة في خدمات الركاب ما لم توجه الهيئة العامة للنقل بخلاف ذلك. كذلك يمكنهم كبديل تطبيق الأهداف المستخدمة لمراقبة العقود مع العملاء ومنها على سبيل المثال إنتاجية نقل الحاويات في اليوم والأطنان التي يتم تسليمها في الأسبوع الواحد وما إلى ذلك. وتتوقع دائما الهيئة العامة للنقل معالجة المجالات التالية وستتطلب رفع تقارير شهرية عن الإنجاز الفعلي:</p>  <ul><li>مقارنة وقياس للقطارات العاملة مقارنة بخطة القطار والجدول الزمني.</li><li>قياس الناتج الفعلي المنجز مقارنة بمتطلبات العملاء.</li></ul><p><br /></p>  <p  style="text-align:justify">3.4 جميع العمليات التجارية</p>  <p  style="text-align:justify">يجوز للهيئة العامة للنقل أن تحدد أهدافاً أكثر تحدياً أو وسائل وطرقاً مختلفة لتحديد أو حساب الأهداف أو حتى عرض مجموعة مختلفة أو معدلة من الأهداف معاً. وسيتم ذلك بالتشاور مع المرخص له وأصحاب المصلحة المتأثرين وربما الإدارات الحكومية ذات الصلة. </p>  <p  style="text-align:justify">4.4 صيانة الخط الحديدي </p>  <p  style="text-align:justify">راجع الدليل 10: إدارة أصول الخطوط الحديدية.</p>  <p  style="text-align:justify">يتم تعريف الصيانة على أنها النشاط أو مجموعة الأنشطة التي تعيد الخط الحديدي إلى حالته المطلوبة بعد التأثر الناجم عن العامل الزمني والوقت والبيئة واستخدام القطارات. وتطلب الهيئة العامة للنقل معالجة الجوانب التالية:</p>  <ul><li>بيان سياسة واضحة بشأن الحالة المستهدفة للمسار الرئيسي ونظام الإشارات ونظام الاتصالات والمحطات ونظام التحكم في حركة القطار المرتبطة بذلك وأصول عربات الخطوط الحديدية. يتم تعريف الحالة المستهدفة أو المطلوبة على اساس الناتج وليس المدخل. على سبيل المثال، "سنقوم بدك (سطح) المسار الحديدي كل .... شهر أو .... طن" هو مقياس للإدخال، أما "سنحافظ على المسار في نطاق من.......إلى وفقاً لمعاييرنا"، هو مقياس للإنتاج.</li><li>مقياس للحالة الفعلية بما لا يقل عن أصول المسار والإشارات والاتصالات والمحطات والتحكم في القطارات وقاطرات وعربات الخطوط الحديدية وكافة المتحركات على المسار مقارنة بالحالة المطلوبة المحددة أعلاه.</li><li>التسجيل المنهجي لعدد حالات الاعطال والفشل للأصول التي يعتبرها المرخص له حيوية لتقديم خدماته. والأصول الحيوية هي تلك التي ستقود اعطالها وفشلها إلى عواقب ونتائج وخيمة على السلامة أو الأداء أو خدمة العملاء أو الوقت المتاح لتشغيل القطارات على الخطوط الحديدية.</li></ul>      <p  style="text-align:justify">على سبيل المثال، قد تندرج جميع المسارات والمحولات وأنظمة الإشارات والاتصالات ومصاعد المحطات والسلالم المتحركة وأنظمة إطفاء المحطات وأبواب الأرصفة وأيضاً أبواب قطار الركاب وما إلى ذلك ضمن هذه الفئة.</p>  <p  style="text-align:justify">وتطلب الهيئة العامة للنقل تقريراً سنوياً عن حالة الأصول الرئيسية مقارنة بالحالة المستهدفة. وتتوقع الهيئة العامة للنقل من هذا التقرير أن يثبت المرخص لهم أن سياسة الصيانة ومستويات الإنجاز في إدارة الأصول تتسم بالكفاءة من حيث النطاق والتسليم والتكلفة.</p>  <p  style="text-align:justify">في حالة كان المرخص له يدير امتيازاً بأهداف أداء محددة بوضوح، فعليه عرض الأهداف التي يعمل عليها الوقت الحالي، علماً بأن الهيئة تركز على معالجة النواحي الثلاث المحددة أعلاه وستتطلب تقارير سنوية عن الإنجاز الفعلي.<br /> </p>  <p  style="text-align:justify">5.4 تجديد واستبدال الخط الحديدي</p>  <p  style="text-align:justify">من أجل العمل بما يتفق مع ما ورد في القسم 4.4، يتم تصميم اعمال تجديد واستبدال خط الحديدي من أجل ضمان إدارة جميع الأصول وصيانتها على نحو مستدام. وهذا أمر هام بشكل خاص لأصحاب الامتياز المطلوب منهم تسليم الأصول إلى الحكومة في نهاية فترة الامتياز. وستشمل خطة التنفيذ:</p>  <ul><li>افتراضات واقعية للأصول الرئيسية بما في ذلك الخط الحديدي والمحولات وأنظمة التحكم في القطار والمتحركات من قاطرات وعربات الخطوط الحديدية فيما يتعلق بعمر ودورة حياة الأصول.</li><li>التصنيف المنهجي للأصول الواجب استبدالها على أساس طبيعة السلامة الحرجة أو غير الحرجة. </li><li>التسجيل المنهجي للأصول الرئيسية التي تم تجديدها واستبدالها خلال العام الحالي.</li><li>حجم عمليات التجديد وخطة الإنفاق المفصلة وطويلة الأجل التي تعكس وجهة النظر الحالية لنفقات الأصول المتوقعة خلال فترة العقد الحالية وعلى مدى 30 ثلاثين عاماً.<br /> </li></ul>          <p  style="text-align:justify"><b>6.4 تحسين وتعزيز وتطوير الخطوط الحديدية</b></p>  <p  style="text-align:justify">ستشمل خطة التنفيذ تفاصيل الأعمال الرئيسية أو التغييرات في العملية المخطط لها خلال مدة الترخيص (وما بعده كذلك إذا ما ارتأى الممول / المالك للخطوط الحديدية أو الهيئة العامة للنقل أن ذلك أمراً مناسباً). وتشمل المجالات التي سيتم تناولها على سبيل المثال لا الحصر:</p>  <ul><li>أي خط حديدي جديد مخطط له.</li><li>أي تحسينات رئيسية مخطط لها للخطوط الحديدية الحالية مثل رفع سرعة الخط أو حمل المحور أو إدخال نظام إشارات جديد أو ترقية مرفق التحميل.</li><li>أي تحسينات رئيسية تتضمن إدخال متحركات جديدة مثل القاطرات أو اطقم قطارات أو عربات ركاب أو عربات بضائع.</li><li>أي تطوير خدمة مخطط لها مثل إدخال خدمة الشحن أو الركاب والشحن الإضافي أو تدفقات الركاب.</li><li>أي تغييرات جوهرية في الهيكل المقدم من المرخص له مثل تكامل أكبر أو تفويض لأنشطته المرخصة.</li></ul>          <p  style="text-align:justify">وأن تتضمن الخطة عند الضرورة وفي كل حالة تقييماً لتأثير الأعطال في الشبكة على العملاء الحاليين مصحوبة بتفاصيل عن أي ترتيبات تصحيحية أو علاجية تم إجراؤها.<br />  </p>  <p  style="text-align:justify">5 تدقيق ومراجعة الخطة</p>  <p  style="text-align:justify">من أجل مراقبة إدارة شرط الترخيص G.1 وتعديله إذا لزم الأمر، ستطبق الهيئة العامة للنقل الطرق التالية:</p>  <ul><li>تقديم المرخص له للتقارير الدورية على النحو المبين في القسم 4 من هذا الدليل.</li><li>تحليل المعلومات المقدمة مع تحديد الاتجاهات التي قد تتطلب إجراءات إضافية من جانب المرخص له.</li><li>التدقيق الفني المستقل - حيث يجوز للهيئة العامة للنقل من وقت لآخر إجراء تدقيق داخلي أو خارجي للسياسات والافتراضات الحاكمة وأنظمة التقارير المستخدمة والبيانات المنتجة. وقد يكون هذا العمل جزءاً من تدقيق الامتثال للهيئة العامة للنقل أو مستقلاً عن التدقيق.</li><li>استبيان أو دراسة مستقلة لعملاء المرخص لهم لتقييم ما إذا كانت متطلباتهم المعقولة قد تم الوفاء بها.</li></ul>      
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

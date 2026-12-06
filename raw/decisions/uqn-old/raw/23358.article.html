@@ -1,0 +1,160 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="16013" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=23358" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=التعديلات الواردة على بعض مواد اللائحة التنفيذية لنظام الأسلحة والذخائر https://www.uqn.gov.sa/details?p=23358" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=التعديلات الواردة على بعض مواد اللائحة التنفيذية لنظام الأسلحة والذخائر https://www.uqn.gov.sa/details?p=23358" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+
+                
+                <h1 class="article-title">التعديلات الواردة على بعض مواد اللائحة التنفيذية لنظام الأسلحة والذخائر</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1445-1-10
+                        الموافق
+                        28-07-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <div><br /></div><br />الصادر بالمرسوم الملكي رقم (م/45) وتاريخ 25 /7/ 1426هـ، والمرسوم الملكي رقم (م/71) وتاريخ 1 /6/ 1444هـ.<div><div>1- تعديل الفقرة (5/2/5) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (تتولى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية، استكمال الإجراءات اللازمة لإصدار الرخصة بعد سداد الرسوم المالية المقررة، وتجدد اعتباراً من تاريخ انتهائها وفق شروط وإجراءات منحها).</div><div>2- تعديل الفقرة (9 /2 /5) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (تتولى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية، استكمال الإجراءات اللازمة لإصدار الرخصة بعد سداد الرسوم المقررة، وتُجدد اعتباراً من تاريخ انتهائها وفق شروط وإجراءات منحها).</div><div><div style="text-align: right">3- إضافة فقرة جديدة برقم (9 /2 /7) في اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون بالنص الآتي: (يجوز إنشاء فروع ضمن حدود المدن والمحافظات الواقع بها الفرع الرئيسي للرخصة الخاصة بممارسة نشاط استيراد وبيع الأسلحة الهوائية بعد استحصال الرسوم المالية المقررة وفقاً لما يلي:<br /><br /><br /> </div><div  style="text-align: right">  <table  border="0" cellspacing="0" cellpadding="0" style="animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 856.667px;  border-collapse: collapse;  inline-size: 220.781px;  perspective-origin: 110.391px 428.333px;  transform-origin: 110.391px 428.333px;  width: 710.74px;  height: 977.713px; ">  <tbody><tr style="height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 188.099px;  border-collapse: collapse;  inline-size: 219.948px;  perspective-origin: 109.974px 94.0495px;  transform-origin: 109.974px 94.0495px; ">   <td width="59" style="width: 44.5pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 134.349px;  border-block: 0.833333px solid #000000;  border-style: solid;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 35.2214px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 23.3464px 94.0495px;  transform-origin: 23.3529px 94.0495px; ">   <p ><b>الفئات</b></p>   </td>   <td width="325" style="width: 243.45pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 134.349px;  border-block: 0.833333px solid #000000;  border-style: solid none solid solid;  border-width: 0.833333px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 56.3411px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 33.9062px 94.0495px;  transform-origin: 33.9128px 94.0495px; ">   <p ><b>موقع الفرع الرئيسي   للرخصة</b></p>   </td>   <td width="264" style="width: 198pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 134.349px;  border-block: 0.833333px solid #000000;  border-style: solid none solid solid;  border-width: 0.833333px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.0078px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.7396px 94.0495px;  transform-origin: 29.7461px 94.0495px; ">   <p ><b>عدد الفروع المسموح   بإنشائها داخل المدينة أو المحافظة</b></p>   </td>   <td width="243" style="width: 181.9pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 134.349px;  border-block: 0.833333px solid #000000;  border-style: solid none solid solid;  border-width: 0.833333px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 34.4401px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 22.9557px 94.0495px;  transform-origin: 22.9622px 94.0495px; ">   <p ><b>المقابل المالي لكل فرع</b></p>   </td>  </tr>  <tr style="height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 220.625px;  border-collapse: collapse;  inline-size: 219.948px;  perspective-origin: 109.974px 110.312px;  transform-origin: 109.974px 110.312px; ">   <td width="59" style="width: 44.5pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 166.875px;  border-block-end: 0.833333px solid #000000;  border-style: none solid solid;  border-width: 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 35.2214px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 23.3464px 110.312px;  transform-origin: 23.3529px 110.312px; ">   <p >فئة أ</p>   </td>   <td width="325" style="width: 243.45pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 166.875px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 56.3411px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 33.9062px 110.312px;  transform-origin: 33.9128px 110.312px; ">   <p >الرياض، مكة المكرمة،   جدة، المدينة المنورة، الأحساء، الدمام</p>   </td>   <td width="264" style="width: 198pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 166.875px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.0078px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.7396px 110.312px;  transform-origin: 29.7461px 110.312px; ">   <p >فرع رئيسي، فرعان</p>   </td>   <td width="243" style="width: 181.9pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 166.875px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 34.4401px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 22.9557px 110.312px;  transform-origin: 22.9622px 110.312px; ">   <p >100 ألف ريال</p>   </td>  </tr>  <tr style="height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 264.87px;  border-collapse: collapse;  inline-size: 219.948px;  perspective-origin: 109.974px 132.435px;  transform-origin: 109.974px 132.435px; ">   <td width="59" style="width: 44.5pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 211.12px;  border-block-end: 0.833333px solid #000000;  border-style: none solid solid;  border-width: 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 35.2214px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 23.3464px 132.435px;  transform-origin: 23.3529px 132.435px; ">   <p >فئة ب</p>   </td>   <td width="325" style="width: 243.45pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 211.12px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 56.3411px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 33.9062px 132.435px;  transform-origin: 33.9128px 132.435px; ">   <p >الطائف، بريدة، تبوك، خميس   مشيط، أبها، حائل، نجران، عرعر، جازان، سكاكا، الباحة، الخبر</p>   </td>   <td width="264" style="width: 198pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 211.12px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.0078px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.7396px 132.435px;  transform-origin: 29.7461px 132.435px; ">   <p >فرع رئيسي، فرع</p>   </td>   <td width="243" style="width: 181.9pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 211.12px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 34.4401px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 22.9557px 132.435px;  transform-origin: 22.9622px 132.435px; ">   <p >100 ألف ريال</p>   </td>  </tr>  <tr style="height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 182.24px;  border-collapse: collapse;  inline-size: 219.948px;  perspective-origin: 109.974px 91.1198px;  transform-origin: 109.974px 91.1198px; ">   <td width="59" style="width: 44.5pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 128.49px;  border-block-end: 0.833333px solid #000000;  border-style: none solid solid;  border-width: 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 35.2214px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 23.3464px 91.1198px;  transform-origin: 23.3529px 91.1198px; ">   <p >فئة ج</p>   </td>   <td width="325" style="width: 243.45pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 128.49px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 56.3411px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 33.9062px 91.1198px;  transform-origin: 33.9128px 91.1198px; ">   <p >باقي مدن ومحافظات   المملكة</p>   </td>   <td width="264" style="width: 198pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 128.49px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.0078px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.7396px 91.1198px;  transform-origin: 29.7461px 91.1198px; ">   <p >فرع رئيسي فقط ولا يسمح   بإنشاء فروع</p>   </td>   <td width="243" style="width: 181.9pt;  height: 31.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 128.49px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 34.4401px;  padding-block: 26.4667px;  padding: 26.4667px 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 22.9557px 91.1198px;  transform-origin: 22.9622px 91.1198px; ">   <p >100 ألف ريال</p>   </td>  </tr> </tbody></table>  </div>  <div style="text-align: right"><br /><br /><br /><br /> </div></div><div><br /><br /><br /><br />يتولى الأمن العام إصدار رخص الفروع بعد استكمال المتطلبات التالية:</div><div>أ- يجب على المرخص له تقديم طلب لشرطة المنطقة كتابياً قبل البدء بإنشاء كل فرع، متضمناً موقع الفرع المطلوب إنشاؤه، وموقع الفرع الرئيسي للرخصة، ومواقع الفروع الأخرى إن وجدت، وأي متطلبات يرى الأمن العام ضرورة توفيرها، واستحصال الرسوم المالية المقررة.</div><div>ب- تتولى الجهة المشرفة بشرطة المنطقة الرفع للإدارة العامة للأسلحة والمتفجرات بالأمن العام بعد التأكد من توافر المتطلبات الواردة في الفقرة 3 من المادة (9 /2) باستثناء الضمان البنكي لدراسة الطلب والموافقة على إنشاء الفروع.</div><div>ج- تعتبر شهادة الأمن العام لمخازن الأسلحة المستند النظامي لممارسة النشاط في الفروع، ويوضح فيها معلومات الفرع وموقعه وتكون مرتبطة بالرخصة الصادرة للفرع الرئيسي وفي حدود مدة سريانها.</div><div>د- تنتهي رخصة الفرع بانتهاء رخصة الفرع الرئيسي).</div><div>4- دمج المادة (9 /3) والمادة (9 /4) مع المادة (9 /5) من اللائحة التنفيذية لنظام الأسلحة والذخائر، مع تعديل ترتيب المواد من اللائحة ليصبح رقمها (9 /3) وتكون بالنص التالي: (إجراءات طلب استيراد الأسلحة النارية الفردية وأسلحة الصيد والبنادق الهوائية وقطع غيارها ولوازمها وذخائرها:</div><div>1- يتقدم المرخص له إلى شرطة المنطقة بطلب استيراد الكمية المسموح له باستيرادها سنوياً وفقاً لما يلي:</div><div>أ- ألا تتجاوز الكمية المسموح باستيرادها سنوياً من البنادق الهوائية وقطع غيارها ولوازمها وذخائرها بحد أعلى (5000) بندقية أو مسدس هوائي و(50) مليون طلقة وفق النموذج المعد لذلك.</div><div>ب- ألا تتجاوز الكمية المسموح باستيرادها سنوياً من الأسلحة النارية الفردية وأسلحة الصيد وقطع غيارها ولوازمها وذخائرها ما يتم تحديده من الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية بمشاركة الأمن العام.</div><div>2- يُرفع الطلب إلى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية بعد دراسته من الأمن العام والتأكد من استكمال المتطلبات.</div><div>3- استثناءً من الفقرة (9 /3 /1) من هذه اللائحة، تتقدم الجهات المنظمة للفعاليات المسموح لها ببيع الأسلحة وذخائرها فيها من هذه اللائحة، إلى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية بطلب الاستيراد لصالح المرخص لهم ببيع الأسلحة وذخائرها في الفعاليات.</div><div>4- يجب على المرخص له إبلاغ شرطة المنطقة كتابياً قبل استيراد كل شحنة بوقت كافٍ وفق ما يحدده الأمن العام، متضمناً ما تحويه الشحنة ومنفذ دخولها ووقت وصولها والمكان المراد تخزينها فيه وطاقته الاستيعابية، ومراعاة عدم تجاوز الكميات المخزنة في مجموعها الكمية المحددة في المادة (9 /3 /1) من هذه اللائحة).</div><div>5- إضافة فقرة جديدة للمادة (9) من اللائحة التنفيذية لنظام الأسلحة والذخائر تكون بالنص التالي: (إجراءات منح رخص ممارسة نشاط استيراد أو شراء الأسلحة النارية الفردية وذخائرها ولوازمها وقطع غيارها وبيعها في الفعاليات المقامة:</div><div>1- يقدم طلب الرخصة إلى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية وفق النموذج المعد لذلك مع الالتزام بما يلي:</div><div>أ- أن يتم استيراد أو شراء الأسلحة وذخائرها وقطع غيارها ولوازمها وبيعها في الفعاليات المؤقتة المسموح ببيع الأسلحة والذخائر فيها.</div><div>ب- تقديم طلب الاستيراد أو الشراء لصالح المرخص لهم بالبيع في الفعالية من خلال الجهة المنظمة للفعالية وفق المادة (9 /3/3) من هذه اللائحة.</div><div>ج- أن يتم تخزين الأسلحة والذخائر حال استيرادها في أماكن معتمدة من قبل الأمن العام والتصرف في المتبقي بعد انتهاء الفعالية وفق ما تحدده الجهة المختصة.</div><div>2- تتولى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية استكمال الإجراءات اللازمة لاستصدار موافقة الوزير على الطلب.</div><div>3- يتم إصدار الرخصة بعد سداد الرسوم المقررة دون ضمان المشاركة في الفعاليات المقامة، وتجدد وفق إجراءات منحها في حال موافقة الوزير).</div><div>6- تعديل مسمى المادة (9 /8) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (أنواع الأسلحة وقطع غيارها ولوازمها المسموح باستيرادها أو شرائها).</div><div>7- تعديل المادة (9 /9 /4) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (أن تقوم إدارة الأسلحة والمتفجرات بشرطة المنطقة بالتفتيش الدوري والمفاجئ وضبط المخالفات، وتأمين الحراسة أو نقل موجودات المحل إلى مكان آمن على حساب المرخص له في حال اقتضاء المصلحة العامة عدم بقائها لديه بموجب محضر من لجنة تشكل لهذا الغرض).</div><div>8- تعديل مسمى المادة (9 /11) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (شروط الحصول على رخصة حمل واقتناء الأسلحة النارية الفردية وأسلحة الصيد ورخصة مدرب رماية ورخصة مأمور حفظ وتخزين أسلحة ورخصة فني صيانة أسلحة ورخصة حمل سلاح وظيفي وتجديدها).</div><div>9- إضافة فقرة للمادة (9 /11) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: </div><div>- سداد الرسوم المالية المقررة.</div><div>- الحصول على الدورة التدريبية اللازمة مع مراعاة ما يلي:</div><div>1- اقتصار هذا الشرط على المتقدمين بطلب الحصول على رخصة حمل أو اقتناء الأسلحة الذين لم يحصلوا عليها مسبقاً.</div><div>2- أن يُستثنى من هذا الشرط الحاصلون على دورة تدريبية وفقاً للمادة (10 /2 /5) من هذه اللائحة.</div><div>3- عدم تطبيق هذا الشرط لحين إطلاق نشاط التدريب واكتمال جاهزيته، وعدم إصدار رخصة مدرب رماية ورخصة مأمور حفظ وتخزين أسلحة ورخصة فني صيانة أسلحة ورخصة حمل سلاح وظيفي لغير الحاصلين على الدورة التدريبية).</div><div>10- إضافة فقرة جديدة للمادة التاسعة باللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (تحدد الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية، بمشاركة الجهات ذات العلاقة، شروط وإجراءات الحصول على رخصة ممارسة نشاط التدريب على الرخص الواردة في الفقرة (9 /11) من هذه اللائحة، وتحدد الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية، بمشاركة الأمن العام، آلية إصدار رخصة مدرب رماية ورخصة مأمور حفظ وتخزين أسلحة ورخصة فني صيانة أسلحة ورخصة حمل سلاح وظيفي وتجديدها).</div><div>11- إضافة فقرة للمادة (9 /12) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (سداد الرسوم المالية المقررة).</div><div>12- إضافة فقرة للمادة (10 /2) من اللائحة التنفيذية لنظام الأسلحة والذخائر وتكون بالنص التالي: (سداد الرسوم المالية المقررة).</div><div>13- تعديل الفقرة (10 /2 /3) من اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون بالنص التالي: (يتم تسليم الأسلحة والذخيرة للجهة المستفيدة تحت إشراف الأمن العام أو قوات أمن المنشآت بعد أخذ بصمتها من الأدلة الجنائية، وإصدار رخص الحيازة الخاصة بها وتجديدها بعد سداد الرسوم المالية المقررة).</div><div>14- تعديل الفقرة (10 /2 /4) من اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون بالنص التالي: (التزام الشركة أو المؤسسة المرخص لها بحيازة الأسلحة والذخائر بإعداد آلية لتداول الأسلحة والذخائر بين منسوبيها وفق متطلبات الجهة الأمنية المشرفة).</div><div>15- تعديل الفقرة (10 /2 /5) من اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون بالنص التالي: (يقوم الأمن العام وقوات أمن المنشآت بتنظيم برامج تدريبية على الرماية للعاملين في الشركات والمؤسسات، وإصدار الشهادات للمتدربين المجتازين).</div><div>16- إضافة فقرة جديدة باللائحة التنفيذية لنظام الأسلحة والذخائر للمادة الحادية عشرة من نظام الأسلحة والذخائر، وتكون بالنص التالي: (يصدر الترخيص بعد استحصال الرسوم المالية المقررة، وبعد موافقة الوزير).</div><div>17- تعديل الفقرة (ثانياً/10) من المادة (12) من اللائحة التنفيذية لنظام الأسلحة والذخائر تكون بالنص التالي: (يصدر الترخيص من الوزير بعد سداد الرسوم المقررة، ويجوز الإعفاء من تطبيق بعض الضوابط والشروط والإجراءات الواردة في هذه المادة عدا الرسوم بموجب تفويض من الوزير).</div><div>18- استبدال البند الوارد في الفقرة (خامساً/ أحكام عامة) من المادة (12) ونصه (سداد الرسوم المالية اللازمة لممارسة النشاط)، بالنص التالي: (يتم استحصال رسم تسجيل أمني عند كل زيارة).</div><div>19- إضافة فقرة جديدة للمادة (12) من اللائحة التنفيذية لنظام الأسلحة والذخائر تكون بالنص التالي: «تصنف فئات الأندية وفقاً لما يلي:</div><div>1- نادي رماية فئة (أ): الرياض، مكة المكرمة، جدة، المدينة المنورة، الخبر، الدمام، الظهران.</div><div>2- نادي رماية فئة (ب): بريدة، حائل، الباحة، أبها، سكاكا، نجران، تبوك، جازان، الطائف، الهفوف، عرعر، حفر الباطن.</div><div>3- نادي رماية فئة (ج): باقي المدن والمحافظات».</div><div>20- إضافة فقرة جديدة للمادة (23 /3) من اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون بالنص التالي: (يتولى الأمن العام إصدار رخصة تنقل (مؤقت) بالسلاح وتحديد المدة اللازمة للتنقل بعد سداد الرسوم المالية المقررة).</div><div>21- تعديل المادة (25) من اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون </div><div>بالنص التالي: (25-1 يتم استحصال رسوم إصدار وتجديد الرخص والتصريح الواردة في الجدول الملحق بالنظام قبل إصدارها وفق الشروط والإجراءات المنظمة لذلك.</div><div>25-2 يتم إصدار بدل التالف أو الفاقد للرخص والتصريح الواردة بالجدول الملحق بالنظام بعد سداد الرسوم المالية المقررة).</div><div>22- تعديل المادة (28 /2/5) من اللائحة التنفيذية لنظام الأسلحة والذخائر لتكون بالنص التالي: (تتولى الإدارة العامة للأسلحة والمتفجرات بوزارة الداخلية، استكمال الإجراءات اللازمة لإصدار الرخصة بعد سداد الرسوم المالية المقررة، وتجدد اعتباراً من تاريخ انتهائها وفق شروط وإجراءات منحها).    </div></div>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

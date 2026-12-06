@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="7907" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="مذكرات تفاهم" href="https://www.uqn.gov.sa/decisions/memorandums-of-understanding">
+                        مذكرات تفاهم
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=19539" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=مذكرة تفاهم بين هيئة الزكاة والضريبة والجمارك في المملكة والجمارك السنغافورية https://www.uqn.gov.sa/details?p=19539" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=مذكرة تفاهم بين هيئة الزكاة والضريبة والجمارك في المملكة والجمارك السنغافورية https://www.uqn.gov.sa/details?p=19539" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" alt="مذكرة تفاهم بين هيئة الزكاة والضريبة والجمارك في المملكة والجمارك السنغافورية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">مذكرة تفاهم بين هيئة الزكاة والضريبة والجمارك في المملكة والجمارك السنغافورية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1443-11-04
+                        الموافق
+                        03-06-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    إن هيئة الزكاة والضريبة والجمارك بالمملكة العربية السعودية وجمارك سنغافورة بجمهورية سنغافورة (المشار إليهما لاحقاً بـ «الطرفين»).<breakline></breakLine>انطلاقاً من الاتفاقية العامة للتعاون الموقعة بين البلدين في 13 /1 /1426هـ، الموافق 22 /2 /2005م.<breakline></breakLine>وإدراكاً منهما بأن المخالفات ضد قانون الجمارك تضر بمصالح بلديهما الاقتصادية والتجارية والمالية والاجتماعية والثقافية.<breakline></breakLine>وإدراكاً منهما للحاجة إلى التعاون الدولي في المسائل المتعلقة بتطبيق قوانينهما الجمركية وتنفيذها.<breakline></breakLine>واقتناعاً منهما بأن الجهود الرامية إلى منع المخالفات الجمركية وضمان دقة استيفاء الرسوم والضرائب على الواردات والصادرات يمكن تعزيزها من خلال التعاون فيما بينهما.<breakline></breakLine>ومراعاة للتوصية الصادرة من مجلس التعاون الجمركي في شأن المساعدة الإدارية المتبادلة بتاريخ<breakline></breakLine>5 ديسمبر 1953م.<breakline></breakLine>ومراعاة للاتفاقيات الدولية المتضمنة المنع والقيود، وتدابير خاصة للمراقبة فيما يتعلق ببضائع محددة. قد اتفقتا على ما يأتي:<breakline></breakLine><strong>تعريفات</strong><breakline></breakLine><strong>المادة الأولى:</strong><breakline></breakLine>لأغراض مذكرة التفاهم هذه:<breakline></breakLine>1- يُقصد بعبارة «قوانين الجمارك» القوانين واللوائح التي تطبقها إدارتا الجمارك في شأن استيراد البضائع وتصديرها وعبورها حيث تتعلق بالرسوم الجمركية، والضرائب أو بالحظر أو التقييد؛ وإجراءات مماثلة للرقابة، مما يكلف بها الطرفان على وجه التحديد.<breakline></breakLine>2- يُقصد بعبارة «مخالفة جمركية» أي خرق لقانون الجمارك أو شروع في خرقه.<breakline></breakLine>3- يُقصد بعبارة «الشخص» أي شخص طبيعي أو اعتباري.<breakline></breakLine>4- يُقصد بعبارة «المعلومات» أي بيان أو وثيقة أو تقرير، أو صور مصدقة منها، أو غيرها من المعلومات الجمركية، بأي شكل كانت، بما فيها النسخ الإلكترونية.<breakline></breakLine><strong>نطاق مذكرة التفاهم</strong><breakline></breakLine><strong>المادة الثانية:</strong><breakline></breakLine>1- يلتزم الطرفان بتقديم المساعدة الإدارية لبعضهما وفقاً للأحكام المنصوص عليها في مذكرة التفاهم، بما يحقق سلامة تنفيذ قانون الجمارك لديهما ولمنع المخالفات الجمركية وتقصيها وقمعها ومكافحتها.<breakline></breakLine>2- أي مساعدة يقدمها أي من الطرفين بمقتضى هذه المذكرة تكون وفقاً ومع مراعاة القيود في قوانينه ولوائحه المحلية وفي حدود صلاحياته واختصاصه والإمكانات المتوافرة لديه.<breakline></breakLine>3- لا تنشأ من هذه المذكرة أي التزامات على الطرفين بتنفيذ طلب معين حيث تقع المساعدة المطلوبة ضمن الصلاحية القانونية واختصاص أي مؤسسة خارج الطرفين المطلوب منهما.<breakline></breakLine>4- لا تشمل هذه المذكرة إلا مساعدة إدارية متبادلة بين الطرفين ودون الإخلال بأي اتفاقيات أو ترتيبات مساعدة قانونية بينهما، إذا وجُدت.<breakline></breakLine>5- يُقصد من هذه المذكرة حصراً المساعدة الإدارية المتبادلة بين الطرفين؛ ولن ينشأ من أحكام هذه الاتفاقية حق لشخص معين بالحصول على أي إثبات أو إيقافه أو استبعاده، أو العرقلة في تنفيذ طلب معين.<breakline></breakLine><strong>أشكال التعاون والمساعدة المتبادلة</strong><breakline></breakLine><strong>المادة الثالثة:</strong><breakline></breakLine>يقوم الطرفان قدر المستطاع -عند الطلب أو بمبادرة ذاتية- بما يأتي:<breakline></breakLine>1- تقديم المساعدة بشكل المعلومات التي تساعد في ضمان التطبيق السليم لقانون الجمارك، وفي منع المخالفات الجمركية وتقصيها ومكافحتها، وفي أمن سلسلة التوريد في التجارة الدولية.<breakline></breakLine>2- تبادل الخبرات المتعلقة بأنشطتهما والمعلومات في شأن الاتجاهات الجديدة ووسائل ارتكاب المخالفات الجمركية وطرقها.<breakline></breakLine>3- إبلاغ كل منهما الآخر بالتغييرات الجوهرية التي تطرأ على قوانينهما الجمركية، وكذلك الأساليب الفنية للرقابة وطرق التطبيق، والتباحث في شأن المسائل الأخرى ذات الاهتمام المشترك.<breakline></breakLine>4- تبادل المعلومات والخبرات في الإجراءات الجمركية والتعاون في بناء القدرات والتدريب في المسائل الجمركية، والتطبيق الناجح لأجهزة وتقنيات جديدة للإنفاذ الجمركي.<breakline></breakLine><strong>المادة الرابعة:</strong><breakline></breakLine>يجوز للطرفين -عند الطلب أو بمبادرة ذاتية- تزويد كل منهما الآخر بالمعلومات التالية:<breakline></breakLine>1- ما إذا كانت البضائع التي وردت إلى الإقليم الجمركي للطرف الآخر قد صُدّرت بصورة مشروعة من الإقليم الجمركي التابع له.<breakline></breakLine>2- ما إذا كانت البضائع المصدرة من الإقليم الجمركي للطرف الآخر قد دخلت بصورة مشروعة إلى الإقليم الجمركي التابع له.<breakline></breakLine>3- ما إذا كانت البضائع العابرة التي تمر من المنطقة الجمركية للطرف التابع له، متجهة إلى المنطقة الجمركية للطرف الآخر.<breakline></breakLine><strong>المعلومات حول الأنشطة الأخرى</strong><breakline></breakLine><strong>المادة الخامسة:</strong><breakline></breakLine>يقوم الطرفان -إما عند الطلب أو بمبادرة ذاتية منهما- قدر المستطاع وعند اللزوم، بتقديم المساعدة بشكل المعلومات التي تساعد في ضمان التطبيق السليم لقانون الجمارك، وفي منع المخالفات الجمركية وتقصيها ومكافحتها، وفي أمن سلسلة التوريد في التجارة الدولية. ويجوز أن تتعلق تلك المعلومات بما يلي:<breakline></breakLine>(أ) السلع المعروفة بكونها عرضة لمخالفات جمركية، وكذلك وسائل النقل والتخزين المستخدمة فيما يتعلق بتلك السلع؛ و<breakline></breakLine>(ب) الأشخاص المعروف عنهم ارتكابهم مخالفة جمركية أو المشبوهين بارتكاب وشيك لمخالفة جمركية؛ و<breakline></breakLine>(ج) أي بيانات أخرى يمكن أن تساعد إدارتي الجمارك في تقدير الخطورة لأغراض الرقابة والتسهيل.<breakline></breakLine><strong>المادة السادسة:</strong><breakline></breakLine>1- تمشياً بالقوانين المحلية والمصالح، ومع مراعاة الموارد المتاحة يقوم الطرفان -عند الطلب أو بمبادرة ذاتية- بتزويد كل منهما الآخر بالمعلومات ذات الصلة بالأنشطة التي تمثل أو يمكن أن تمثل مخالفة لقانون الجمارك المعمول به في إقليم الطرف الطالب.<breakline></breakLine>2- يقوم الطرفان بالمبادرة -قدر المستطاع- بتقديم المعلومات في الحالات التي قد تنطوي على إلحاق ضرر بالاقتصاد أو الصحة العامة أو الأمن العام أو بأي مصالح حيوية للطرف الآخر.<breakline></breakLine><strong>معلومات حول الاتجار غير المشروع في بضائع حساسة</strong><breakline></breakLine><strong>المادة السابعة:</strong><breakline></breakLine>تقوم إدارتا الجمارك -عند الطلب أو بمبادرة ذاتية- بتزويد كل منهما الأخرى بجميع المعلومات ذات الصلة بأي إجراء اتخذ أو سيتخذ مما يمثل أو قد يمثل مخالفة لنظام الجمارك في إقليم أي منهما، فيما يتعلق بالاتجار غير المشروع فيما يأتي:<breakline></breakLine>1- الأسلحة أو القذائف أو المتفجرات أو المواد النووية.<breakline></breakLine>2- الأعمال الفنية ذات القيمة التاريخية أو الثقافية أو الأثرية المهمة.<breakline></breakLine>3- العقاقير المخدرة أو المواد النفسية أو المواد الأولية التي تدخل في تركيبهما، أو المواد السامة، وكذلك المواد الخطرة على البيئة والصحة العامة.<breakline></breakLine>4- السلع المقرصنة والمقلدة.<breakline></breakLine><strong>شكل طلبات المساعدة ومحتواها</strong><breakline></breakLine><strong>المادة الثامنة:</strong><breakline></breakLine>1- يجب تقديم طلب المساعدة -بموجب هذه المذكرة- خطياً باللغة الإنجليزية، ويجب أن ترافق الطلب المعلومات اللازمة لتنفيذه.<breakline></breakLine>2- يجب أن يتضمن طلب المساعدة التفاصيل الآتية:<breakline></breakLine>أ- اسم الجهة الطالبة.<breakline></breakLine>ب- نوع المساعدة المطلوبة وسببها.<breakline></breakLine>د- بياناً موجزاً بالوقائع والمخالفة (المخالفات) ذات الصلة.<breakline></breakLine>هـ- أسماء وعناوين، أو معلومات أخرى متعلقة ومتوفرة، بشأن الشخص (الأشخاص) و/أو المؤسسات ذات العلاقة بالموضوع أو الإجراء، في حال معرفة ذلك.<breakline></breakLine>3- يجب أن تكون جميع الوثائق الداعمة المصحوبة للطلب المساعدة بموجب هذه الاتفاقية باللغة الإنجليزية أو مترجمة إلى اللغة الإنجليزية.<breakline></breakLine>4- يجوز للطرف المطلوب منه الاستيضاح بشأن الطلب.<breakline></breakLine>5- ترسل المعلومات بموجب هذه المذكرة إلى موظفين يعينهم كل من الطرفين لهذا الغرض، على أن يتبادل الطرفان كشوفات أسماء هؤلاء الموظفين وفقاً للفقرة (1) من المادة (14) من هذه المذكرة.<breakline></breakLine><strong>تنفيذ الطلبات</strong><breakline></breakLine><strong>المادة التاسعة:</strong><breakline></breakLine>1- يتخذ الطرفان جميع التدابير الرسمية بما فيها أي إجراء قانوني لازم لتنفيذ طلبات المساعدة بموجب هذه المذكرة.<breakline></breakLine>2- إذا لم تكن الإدارة المطلوب منها هي الجهة المختصة للحصول على المعلومات المطلوبة، فيجوز لها بالإضافة إلى الإشارة إلى الجهة المختصة، إحالة الطلب إليها، التي لن تكون مُلزمة بالإجابة على ذلك الطلب.<breakline></breakLine><strong>المادة العاشرة:</strong><breakline></breakLine>1- بناءً على الطلب، يجوز للموظفين الذين عينتهم الإدارة الطالبة وبتفويض من الإدارة المطلوب منها، ومع مراعاة اشتراطات الأخيرة، لغرض إجراء التحقيق في مخالفة جمركية، القيام بالاطلاع في مكاتب الإدارة المطلوب منها، على الوثائق وأي معلومات أخرى فيما يتعلق بتلك المخالفة، والتزود بنسخة منه.<breakline></breakLine>2- يتوجب على الموظفين المشار إليهم في الفقرة (1) من هذه المادة -عند وجودهم في الإقليم الجمركي التابعة للطرف الآخر- تقديم ما يثبت صفتهم الرسمية.<breakline></breakLine>3- يتمتع الموظفون -أثناء وجودهم في الإقليم الجمركي للطرف الآخر بموجب شروط هذه المذكرة- بالحماية نفسها المتوافرة لموظفي الجمارك التابعين لذلك الطرف وفقاً لقوانينه، على أن يتحملوا مسؤولية أي مخالفة يرتكبونها.<breakline></breakLine><strong>سرية المعلومات</strong><breakline></breakLine><strong>المادة الحادية عشرة:</strong><breakline></breakLine>1- تستعمل المعلومات والمراسلات والوثائق التي يتسلمها الطرفان بموجب هذه المذكرة حصراً لأغراض هذه المذكرة، ولا يجوز إبلاغها أو استعمالها لأي غرض آخر إلا بموافقة خطية من الطرف المزود بها.<breakline></breakLine>2- يجب أن يمنح الطرف المتلقي للمعلومات والوثائق والمواد التي يحصل عليها بموجب هذه المذكرة، نفس درجة الحماية التي يمنحها الطرف المزوّد لها لمثل تلك المعلومات والوثائق والمواد.<breakline></breakLine>3- لا تُستعمل المعلومات والوثائق والمواد التي يتم الحصول عليها بموجب هذه المذكرة، في إجراءات جنائية، إلا إذا وافق الطرف المزوّد لها صراحةً على ذلك الاستعمال أو الإفصاح خطياً.<breakline></breakLine><strong>استثناءات</strong><breakline></breakLine><strong>المادة الثانية عشرة:</strong><breakline></breakLine>1- يجوز للطرف المطلوب منه الامتناع عن تقديم المساعدة كلياً أو جزئياً، في الحالات الآتية:<breakline></breakLine>أ- إذا كان من شأن تنفيذ الطلب انتهاك السيادة الوطنية أو الأمن أو النظام العام أو أي مصلحة وطنية أساسية.<breakline></breakLine>ب- إذا كان من شأن تنفيذ الطلب الإخلال بأي مصلحة تجارية أو مهنية.<breakline></breakLine>ج- إذا تعلق الطلب بمسائل غير جمركية.<breakline></breakLine>د- إذا كان الطرف الطالب غير قادر على الوفاء به إذا قدّم إليه طلب مماثل من قبل الطرف المطلوب منه.<breakline></breakLine>هـ- إذا وُجد سبب للاعتقاد بأنها تتعارض مع التحقيق أو المحاكمة أو الإجراءات الجارية، فيتشاور الطرف المطلوب منه في مثل تلك الحالة مع الطرف الطالب بغية تحديد ما إذا يمكن تقديم المساعدة خاضعة لأية أحكام واشتراطات قد يُلزم بها الطرف المطلوب منه.<breakline></breakLine>2- إذا لم يمكن للطرف المطلوب منه المساعدة الوفاء بالطلب، فيقوم بإبلاغ الطرف الآخر خطياً دون تأخير، مع إحاطته بأسباب ذلك.<breakline></breakLine><strong>النفقات</strong><breakline></breakLine><strong>المادة الثالثة عشرة:</strong><breakline></breakLine>يتحمل كل طرف نفقاته المترتبة على تنفيذ مذكرة التفاهم. وإذا كان تنفيذ الطلبات المساعدة يستلزم مصاريف كبيرة غير معتادة، فإنه يتعين على الطرفين التشاور لتحديد الشروط التي ستنفذ الطلبات بموجبها وكيفية تحمل النفقات.<breakline></breakLine><strong>تنفيذ مذكرة التفاهم</strong><breakline></breakLine><strong>المادة الرابعة عشرة:</strong><breakline></breakLine>1- يكون التعاون المنصوص عليه في هذه المذكرة من الطرفين مباشرة، على أن يتفقا على الترتيبات التفصيلية والتدابير العملية لتسهيل تنفيذ هذه المذكرة.<breakline></breakLine>2- يعمل الطرفان على معالجة أي مشكلة ناتجة من تفسير هذه المذكرة أو تطبيقها.<breakline></breakLine><strong>التطبيق الإقليمي</strong><breakline></breakLine><strong>المادة الخامسة عشرة:</strong><breakline></breakLine>تطبق هذه المذكرة على الأقاليم الجمركية التابعة لكلا الطرفين حسب التعريف الوارد في الأحكام القانونية والإدارية المحلية لديهما.<breakline></breakLine><strong>الأحكام الختامية</strong><breakline></breakLine><strong>المادة السادسة عشرة:</strong><breakline></breakLine>1- تدخل هذه المذكرة حيز التنفيذ من تاريخ آخر إشعار خطي -عبر القنوات الدبلوماسية- يفيد باستكمال الإجراءات النظامية اللازمة -إذا وجُدت- لدخول الاتفاقية حيز التنفيذ.<breakline></breakLine>2- يجوز إدخال التعديل على هذه المذكرة بموجب موافقة خطية متبادلة بين الطرفين على أن يدخل حيز التنفيذ بحسب الإجراءات المشار إليها في الفقرة (1) من هذه المادة.<breakline></breakLine>3- تظل هذه المذكرة سارية لأجل غير محدد، وتنتهي بعد ثلاثة أشهر من تاريخ الإشعار الخطي لأي من الطرفين المتضمن رغبته في إنهائها، ولا يؤثر إنهاؤها على أي طلب أو نشاط تعاون بدأ قبل تاريخ الإنهاء.<breakline></breakLine>4- لا يوجد في هذه المذكرة ما يُحدِث أو يُقصد منه إحداث أي حقوق واجبة النفاذ قانوناً أو التزامات مُلزمة للطرفين.<breakline></breakLine>حررت في مدينة الرياض بتاريخ 3 /5 /1443هـ، الموافق 7 /12 /2021م، من نسختين أصليتين باللغتين العربية والإنجليزية والنصان متساويان في الحجية.<breakline></breakLine><p style="text-align: center">عن هيئة الزكاة والضريبة والجمارك</p><breakline></breakLine><p style="text-align: center">في المملكة العربية السعودية</p><breakline></breakLine><p style="text-align: center">سهيل بن محمد أبانمي</p><breakline></breakLine><p style="text-align: center">محافظ هيئة الزكاة والضريبة والجمارك</p><breakline></breakLine><p style="text-align: center">عن جمارك سنغافورة</p><breakline></breakLine><p style="text-align: center">في جمهورية سنغافورة</p><breakline></breakLine><p style="text-align: center">وونغ تشاو مينغ</p><breakline></breakLine><p style="text-align: center">سفير جمهورية سنغافورة</p><breakline></breakLine><p style="text-align: center">في المملكة العربية السعودية</p>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

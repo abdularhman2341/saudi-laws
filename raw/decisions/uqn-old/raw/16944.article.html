@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="152" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=16944" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=قائمة بعدد (73) مواصفة قياسية للأجهزة والمنتجات الطبية https://www.uqn.gov.sa/details?p=16944" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=قائمة بعدد (73) مواصفة قياسية للأجهزة والمنتجات الطبية https://www.uqn.gov.sa/details?p=16944" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/03/الهيئة-العامة-للغذاء-والدواء.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/03/الهيئة-العامة-للغذاء-والدواء.jpg" alt="قائمة بعدد (73) مواصفة قياسية للأجهزة والمنتجات الطبية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">قائمة بعدد (73) مواصفة قياسية للأجهزة والمنتجات الطبية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1442-8-13
+                        الموافق
+                        26-03-2021
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph --><breakline></breakLine><p>المعتمدة بقرار معالي الرئيس التنفيذي رقم (14/ 7-18-1440) وتاريخ 10/ 7/ 1442 هـ</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:table --><breakline></breakLine><figure class="wp-block-table"><table><tbody><tr><td><strong>م</strong></td><td><strong>رقم المشروع</strong></td><td><strong>عنوان المشروع باللغة الإنجليزية</strong></td><td><strong>عنوان المشروع باللغة العربية</strong></td></tr><tr><td>1</td><td>SFDA.MD/ IEC 60522:2021</td><td>Determination of the permanent filtration of X-ray tube assemblies</td><td><strong>تحديد التصفية الدائمة لتجميعات أنابيب الأشعة السينية</strong></td></tr><tr><td>2</td><td>SFDA.MD/ IEC 60601-2-3: 2021</td><td>Medical electrical equipment –Part 2-3: Particular requirements for the basic safety and essential performance of short-wave therapy equipment</td><td><strong>الأجهزة الكهربائية الطبية - الجزء 2-3 : المتطلبات الخاصة بسلامة أجهزة العلاج بواسطة الموجات القصيرة</strong></td></tr><tr><td>3</td><td>SFDA.MD/ IEC 60601-2-5: 2021</td><td>Medical electrical equipment - Part 2-5: Particular requirements for the safety of ultrasonic physiotherapy equipment</td><td><strong>الأجهزة الكهربائية الطبية - الجزء 2-</strong><strong>5</strong><strong> : المتطلبات الخاصة بسلامة أجهزة العلاج الطبيعي بالموجات فوق الصوتية</strong></td></tr><tr><td>4</td><td>SFDA.MD/ IEC 60601-2-29: 2021</td><td>Medical electrical equipment - Part 2-29: Particular requirements for the basic safety and essential performance of radiotherapy simulators</td><td><strong>الأجهزة الكهربائية الطبية - الجزء 2-</strong><strong>29</strong><strong> : المتطلبات الخاصة للسلامة الأساسية والأداء الأساسي لأجهزة محاكاة العلاج الإشعاعي</strong></td></tr><tr><td>5</td><td>SFDA.MD/ IEC 60601-2-39: 2021</td><td>Medical electrical equipment - Part 2-39: Particular requirements for basic safety and essential performance of peritoneal dialysis equipment</td><td><strong>الأجهزة الطبية الكهربائية – الجزء 2-39 : المتطلبات الخاصة لسلامة أجهزة الغسيل الكلوي البريتوني</strong></td></tr><tr><td>6</td><td>SFDA.MD/ ISO ISO 11979-2: 2021</td><td>Ophthalmic implants -- Intraocular lenses -- Part 2: Optical properties and test methods</td><td><strong>الأجهزة المزروعة داخل العين – العدسات المزروعة داخل العين – الجزء2: الخصائص البصرية وطرق الاختبار</strong></td></tr><tr><td>7</td><td>SFDA.MD/ ISO 11979-3: 2021</td><td>Ophthalmic implants -- Intraocular lenses -- Part 3: Mechanical properties and test methods</td><td><strong>الأجهزة المزروعة داخل العين - العدسات المزروعة داخل العين – الجزء</strong><strong>3</strong><strong>: الخصائص الميكانيكية وطرق الاختبار</strong></td></tr><tr><td>8</td><td>SFDA.MD/ ISO 11979-5: 2021</td><td>Ophthalmic implants -- Intraocular lenses -- Part 5: Biocompatibility</td><td><strong>الأجهزة المزروعة داخل العين – العدسات المزروعة داخل العين – الجزء5:</strong> <strong>التوافق الحيوي</strong></td></tr><tr><td>9</td><td>SFDA.MD/ ISO 11979-7: 2021</td><td>Ophthalmic implants -- Intraocular lenses -- Part 7: Clinical investigations</td><td><strong>الأجهزة المزروعة داخل العين – العدسات المزروعة داخل العين – الجزء7:</strong> <strong> الدراسات السريرية</strong></td></tr><tr><td>10</td><td>SFDA.MD/  ISO 11979-8: 2021</td><td>Ophthalmic implants -- Intraocular lenses -- Part 8: Fundamental requirements</td><td><strong>الأجهزة المزروعة داخل العين – العدسات المزروعة داخل العين – الجزء8: المتطلبات الأساسية</strong></td></tr><tr><td>11</td><td>SFDA.MD/ ISO 14889: 2021</td><td>Ophthalmic optics -- Spectacle lenses -- Fundamental requirements for uncut finished lenses</td><td><strong>بصريات العين – عدسات النظارات – المتطلبات الأساسية لعدسات النظارات الجاهزة قبل القص</strong></td></tr><tr><td>12</td><td>SFDA.MD/  ISO 14889/ Amd.1: 2021</td><td>Ophthalmic optics — Spectacle lenses — Fundamental requirements for uncut finished lenses - AMENDMENT 1</td><td><strong>بصريات العين – عدسات النظارات – المتطلبات الأساسية لعدسات النظارات الجاهزة قبل القص – تعديل 1</strong></td></tr><tr><td>13</td><td>SFDA.MD/  ISO 10993-14: 2021</td><td>evaluation of medical devices - Part 14: Identification and quantification of degradation products from ceramics.</td><td><strong>التقييم الحيوي للأجهزة الطبية - الجزء 14: تحديد وقياس المركبات المتحللة من الأجهزة الطبية المصنعة من السيراميك</strong></td></tr><tr><td>14</td><td>SFDA.MD/ ISO 10993-15: 2021</td><td>Biological evaluation of medical devices - Part 15: Identification and quantification of degradation products from metals and alloys.</td><td><strong>التقييم الحيوي للأجهزة الطبية -الجزء 15: تحديد وقياس المركبات المتحللة من الأجهزة الطبية المصنعة من المعادن والسبائك</strong></td></tr><tr><td>15</td><td>SFDA.MD/ ISO 10993-19: 2021</td><td>Biological evaluation of medical devices - Part 19: Physico-chemical, morphological and topographical characterization of materials.</td><td><strong>التقييم الحيوي للأجهزة الطبية -الجزء 19: التوصيف الفيزيوكيميائي والمورفولوجية والطبوغرافية للمواد</strong></td></tr><tr><td>16</td><td>SFDA.MD/ ISO 10993-20: 2021</td><td>Biological evaluation of medical devices - Part 20: Principles and methods for immunotoxicology testing of medical devices.</td><td><strong>التقييم الحيوي للأجهزة الطبية -الجزء 20: مبادئ وطرق اختبار السموم المناعية للأجهزة الطبية</strong></td></tr><tr><td>17</td><td>SFDA.MD/ ISO 22442-1: 2021</td><td>Medical devices utilizing animal tissues and their derivatives - Part 1: Application of risk management.</td><td><strong>الأجهزة الطبية باستخدام الأنسجة الحيوانية ومشتقاتها</strong><strong> – </strong><strong>الجزء 1: تطبيق إدارة المخاطر</strong></td></tr><tr><td>18</td><td>SFDA.MD/ ISO 22442-2: 2021</td><td>Medical devices utilizing animal tissues and their derivatives - Part 2: Controls on sourcing, collection and handling.</td><td><strong>الأجهزة الطبية باستخدام الأنسجة الحيوانية ومشتقاتها</strong><strong> – </strong><strong>الجزء 2: ضوابط المصدر والتحضير و التعامل</strong></td></tr><tr><td>19</td><td>SFDA.MD/ ISO 22442-3: 2021</td><td>Medical devices utilizing animal tissues and their derivatives - Part 3: Validation of the elimination and/ or inactivation of viruses and transmissible spongiform encephalopathy (TSE) agents..</td><td><strong>الأجهزة الطبية باستخدام الأنسجة الحيوانية ومشتقاتها</strong><strong> – </strong><strong>الجزء 3: التحقق من القضاء و/ أو تعطيل الفيروسات والعوامل المسببة للاعتلال الدماغي الاسفنجي</strong></td></tr><tr><td>20</td><td>SFDA.MD/ ISO 80601-2-13: 2021</td><td>Medical electrical equipment — Part 2-13: Particular requirements for basic safety and essential performance of an anaesthetic workstation</td><td><strong>المعدات الكهربائية الطبية </strong><strong>- </strong><strong> الجزء 2-13: المتطلبات المحددة للسلامة وكفاءة الأداء لمنصة التخدير</strong></td></tr><tr><td>21</td><td>SFDA.MD/ ISO 10651-4: 2021</td><td>Lung ventilators — Part 4: Particular requirements for operator-powered resuscitators</td><td><strong>أجهزة التنفس الرئوي </strong><strong>- </strong><strong> الجزء 4: متطلبات محددة لأجهزة الإنعاش المشغلة بواسطة المستخدم</strong></td></tr><tr><td>22</td><td>SFDA.MD/ ISO 80601-2-80: 2021</td><td>Medical electrical equipment — Part 2-80: Particular requirements for basic safety and essential performance of ventilatory support equipment for ventilatory insufficiency</td><td><strong>المعدات الكهربائية الطبية </strong><strong>-</strong><strong>الجزء 2-80: المتطلبات المحددة للسلامة وكفاءة الأداء لأجهزة دعم التنفس للمصابين بقصور التنفس</strong></td></tr><tr><td>23</td><td>SFDA.MD/ ISO 18778: 2021</td><td>Respiratory equipment -Infant monitors -Particular Requirements</td><td><strong>أجهزة التنفس </strong><strong>-</strong><strong>أجهزة مراقبة الرضع-</strong> <strong> متطلبات محددة</strong></td></tr><tr><td>24</td><td>SFDA.MD/ ISO 26782: 2021</td><td>Anaesthetic and respiratory equipment — Spirometers intended for the measurement of time forced expired volumes</td><td><strong>أجهزة التخدير والتنفس </strong><strong>- </strong><strong> مقاييس التنفس المخصصة لقياس حجم الزفير القسري المرتبط بالوقت</strong></td></tr><tr><td>25</td><td>SFDA.MD/ ISO 17523: 2021</td><td>Health informatics — Requirements for electronic prescriptions</td><td><strong>المعلوماتية الصحية – متطلبات الوصفات الطبية الإلكترونية</strong></td></tr><tr><td>26</td><td>SFDA.MD/ ISO TR 17522: 2021</td><td>Health informatics — Provisions for health applications on mobile/ smart devices</td><td><strong>المعلوماتية الصحية – أحكام متعلقة بالتطبيقات الصحية على الأجهزة المحمولة/ الذكية</strong></td></tr><tr><td>27</td><td>SFDA.MD/ ISO 18308: 2021</td><td>Health informatics — Requirements for an electronic health record architecture</td><td><strong>المعلوماتية الصحية – متطلبات بنية السجل الصحي الإلكتروني</strong></td></tr><tr><td>28</td><td>SFDA.MD/ ISO TR 20514: 2021</td><td>Health informatics — Electronic health record — Definition’ scope and context</td><td><strong>المعلوماتية الصحية –</strong> <strong>السجل الصحي الإلكتروني –</strong> <strong> التعريف والنطاق والسياق</strong></td></tr><tr><td>29</td><td>SFDA.MD/ ISO TS 13131: 2021</td><td>Health informatics — Telehealth services — Quality planning guidelines</td><td><strong>المعلوماتية الصحية – خدمات الطب الاتصالي – إرشادات لتخطيط نظام الجودة</strong></td></tr><tr><td>30</td><td>SFDA.MD/ ISO 20498-1: 2021</td><td>Traditional Chinese medicine — Computerized tongue image analysis system — Part 1: General requirements</td><td><strong>الطب الصيني التقليدي – نظام التحليل المحوسب لصورة اللسان - الجزء 1: المتطلبات العامة</strong></td></tr><tr><td>31</td><td>SFDA.MD/ ISO 21366: 2021</td><td>Traditional Chinese medicine — General requirements for smokeless moxibustion devices</td><td><strong>الطب الصيني التقليدي - المتطلبات العامة لأجهزة الك</strong><strong>d</strong><strong> الخالية من الدخان</strong></td></tr><tr><td>32</td><td>SFDA.MD/ ISO 22236: 2021</td><td>Traditional Chinese medicine —Thread-embedding acupuncture needle for single use</td><td><strong>الطب الصيني التقليدي – إبرة الوخز الخيطية ذات الاستخدام لمرة واحدة</strong></td></tr><tr><td>33</td><td>SFDA.MD/ ISO 11138-2: 2021</td><td>Sterilization of health care products — Biological indicators — Part 2: Biological indicators for ethylene oxide sterilization processes</td><td><strong>تعقيم منتجات الرعاية الصحية -المؤشرات الحيوية- الجزء 2: المؤشرات الحيوية لعمليات التعقيم بأكسيد الإيثيلين</strong></td></tr><tr><td>34</td><td>SFDA.MD/ ISO 11138-3: 2021</td><td>Sterilization of health care products — Biological indicators — Part 3: Biological indicators for moist heat sterilization processes</td><td><strong>تعقيم منتجات الرعاية الصحية -المؤشرات الحيوية- الجزء 3: المؤشرات الحيوية لعمليات التعقيم بالحرارة الرطبة</strong></td></tr><tr><td>35</td><td>SFDA.MD/ ISO 11138-4: 2021</td><td>Sterilization of health care products — Biological indicators — Part 4: Biological indicators for dry heat sterilization processes</td><td><strong>تعقيم منتجات الرعاية الصحية -المؤشرات الحيوية- الجزء 4: المؤشرات الحيوية لعمليات التعقيم بالحرارة الجافة</strong></td></tr><tr><td>36</td><td>SFDA.MD/ ISO 11138-7: 2021</td><td>Sterilization of health care products — Biological indicators — Part 7: Guidance for the selection, use and interpretation of results</td><td><strong>تعقيم منتجات الرعاية الصحية -المؤشرات الحيوية- الجزء 7: إرشادات لاختيار واستخدام وتفسير النتائج</strong></td></tr><tr><td>37</td><td>SFDA.MD/ ISO 20857: 2021</td><td>Sterilization of health care products — Dry heat —Requirements for the development, validation and routine control of a sterilization process for medical devices</td><td><strong>تعقيم منتجات الرعاية الصحية -الحرارة الجافة- متطلبات التطوير والتحقق والتحكم في عملية تعقيم الأجهزة الطبية</strong></td></tr><tr><td>38</td><td>SFDA.MD/ ISO 25424: 2021</td><td>Sterilization of health care products — Low temperature steam and formaldehyde —Requirements for development, validation and routine control of a sterilization process for medical devices</td><td><strong>تعقيم منتجات الرعاية الصحية -البخار منخفض الحرارة والفرومالدهيد- متطلبات التطوير والتحقق والتحكم في عملية تعقيم الأجهزة الطبية</strong></td></tr><tr><td>39</td><td>SFDA.MD/ ISO 11737-1: 2021</td><td>Sterilization of health care products —Microbiological methods — Part 1: Determination of a population of microorganisms on products</td><td><strong>تعقيم منتجات الرعاية الصحية -الطرق الميكروبيولوجية- الجزء 1: تحديد مجموعة الكائنات الحية الدقيقة على المنتجات</strong></td></tr><tr><td>40</td><td>SFDA.MD/ ISO 14971: 2021</td><td>Medical devices — Application of risk management to medical devices</td><td><strong>الأجهزة الطبية – تطبيق إدارة المخاطر على الأجهزة الطبية</strong></td></tr><tr><td>41</td><td>SFDA.MD/ ISO 18250-6: 2021</td><td>Medical devices — Connectors for reservoir delivery systems for healthcare applications — Part 6: Neural applications</td><td><strong>الأجهزة الطبية -وصلات خزان أنظمة التوصيل لتطبيقات الرعاية الصحية– الجزء 6: تطبيقات الأعصاب</strong></td></tr><tr><td>42</td><td>SFDA.MD/ ISO 80369-7: 2021</td><td>Small-bore connectors for liquids and gases in healthcare applications — Part 7: Connectors for intravascular or hypodermic applications</td><td><strong>الوصلات صغيرة الثقوب للسوائل والغازات في تطبيقات الرعاية الصحية- الجزء 7: وصلات لتطبيقات داخل الأوعية الدموية أو تحت الجلد</strong></td></tr><tr><td>43</td><td>SFDA.MD/ ISO 80369-20: 2021</td><td>Small-bore connectors for liquids and gases in healthcare applications — Part 20: Common test methods</td><td><strong>الوصلات صغيرة الثقوب للسوائل والغازات في تطبيقات الرعاية الصحية - الجزء </strong><strong>20</strong><strong>: طرق الاختبار الشائعة</strong></td></tr><tr><td>44</td><td>SFDA.MD/ ISO 4074: 2021</td><td>Natural latex rubber condoms - Requirements and test methods</td><td><strong>الواقيات الذكرية من المطاط الطبيعي - المتطلبات وطرق الاختبار</strong></td></tr><tr><td>45</td><td>SFDA.MD/ ISO 7439: 2021</td><td>Copper-bearing contraceptive intrauterine devices — Requirements and tests</td><td><strong>الوسائل الرحمية لمنع الحمل المحتوية على النحاس - المتطلبات والاختبارات</strong></td></tr><tr><td>46</td><td>SFDA.MD/ ISO 11249: 2021</td><td>Copper-bearing intrauterine contraceptive devices — Guidance on the design, execution, analysis and interpretation of clinical studies</td><td><strong>وسائل منع الحمل المحتوية على النحاس داخل الرحم – دليل ارشادي حول تصميم وتنفيذ وتحليل وتفسير الدراسات السريرية</strong></td></tr><tr><td>47</td><td>SFDA.MD/ ISO 16038: 2021</td><td>Male condoms — Guidance on the use of ISO 4074 and ISO 23409 in the quality management of condoms</td><td><strong>الواقي الذكري – دليل إرشادي حول استخدام  </strong><strong>ISO</strong><strong> 4074</strong> <strong>و</strong><strong>ISO</strong><strong> 23409</strong><strong> في إدارة جودة الواقي الذكري</strong>  </td></tr><tr><td>48</td><td>SFDA.MD/ ISO 19671: 2021</td><td>Additional lubricants for male natural rubber latex condoms — Effect on condom strength</td><td><strong>المزلقات الإضافية للواقيات الذكرية المصنوعة من المطاط الطبيعي – التأثير على متانة الواقي</strong></td></tr><tr><td>49</td><td>SFDA.MD/ ISO 19351: 2021</td><td>Fallopian rings — Requirements and test methods</td><td><strong>الحلقات الفالوبية – المتطلبات وطرق الاختبار</strong></td></tr><tr><td>50</td><td>SFDA.MD/ ISO 29941: 2021</td><td>Condoms — Determination of nitrosamines migrating from natural rubber latex condoms</td><td><strong>الواقيات - تقدير النتروزامين المنتقلة من الواقيات المصنوعة من لاتكس المطاط الطبيعي</strong></td></tr><tr><td>51</td><td>SFDA.MD/ ISO 23409: 2021</td><td>Male condoms — Requirements and test methods for condoms made from synthetic materials</td><td><strong>الواقي الذكري – متطلبات وطرق اختبار الواقيات المصنوعة من مواد صناعية</strong></td></tr><tr><td>52</td><td>SFDA.MD/ ISO 13405-3: 2021  </td><td>Prosthetics and orthotics — Classification and description of prosthetic components — Part 3: Description of upper limb prosthetic components</td><td><strong>الأطراف الصناعية والتركيبات التقويمية -تصنيف ووصف مكونات الأطراف الصناعية- الجزء 3: وصف مكونات الأطراف الصناعية العلوية</strong></td></tr><tr><td>53</td><td>SFDA.MD/  ISO 7886-2: 2021</td><td>Sterile hypodermic syringes for single use — Part 2: Syringes for use with power-driven syringe pumps</td><td><strong>الحقن المعقمة المستخدمة تحت الجلد المستخدمة لمرة واحدة - الجزء 2: الحقن المستخدمة مع مضخات الحقن الكهربائية</strong></td></tr><tr><td>54</td><td>SFDA.MD/  ISO 7886-3: 2021</td><td>Sterile hypodermic syringes for single use — Part 3: Auto-disabled syringes for fixed-dose immunization</td><td><strong>الحقن المعقمة المستخدمة تحت الجلد المستخدمة لمرة واحدة - الجزء 3 - الحقن ذاتية التعطيل للتطعيم بجرعة ثابتة</strong></td></tr><tr><td>55</td><td>SFDA.MD/  ISO 20069: 2021</td><td>Guidance for assessment and evaluation of changes to drug delivery systems</td><td><strong>إرشادات لتقييم التغيرات في أنظمة توصيل الدواء</strong></td></tr><tr><td>56</td><td>SFDA.MD/  ISO 20695: 2021</td><td>Enteral feeding systems — Design and testing</td><td><strong>أنظمة التغذية المعوية - التصميم والاختبار</strong></td></tr><tr><td>57</td><td>SFDA.MD/  ISO 23907-1: 2021</td><td>Sharps injury protection — Requirements and test methods — Part 1: Single-use sharps containers</td><td><strong>الحماية من إصابات الأدوات الحادة - المتطلبات وطرق الاختبار - الجزء 1: حاويات الأدوات الحادة ذات الاستخدام الواحد</strong></td></tr><tr><td>58</td><td>SFDA.MD/  ISO 23907-2: 2021</td><td>Sharps injury protection — Requirements and test methods — Part 2: Reusable sharps containers</td><td><strong>الحماية من إصابات الأدوات الحادة - المتطلبات وطرق الاختبار - الجزء 2: حاويات الأدوات الحادة القابلة لإعادة الاستخدام</strong></td></tr><tr><td>59</td><td>SFDA.MD/  ISO 3107: 2021</td><td>Dentistry - Zinc oxide/ eugenol cements and zinc oxide/ non-euـgenol cements</td><td><strong>طب الأسنان أسمنت أكسيد الزنك مع الايجانول وأسمنت أكسيد الزنك الخالي من الايجانول</strong></td></tr><tr><td>60</td><td>SFDA.MD/  ISO 4049: 2021</td><td>Dentistry - Polymer-based restorative materials</td><td><strong>طب الأسنان - المواد التعويضية القائمة على البوليمر</strong></td></tr><tr><td>61</td><td>SFDA.MD/  ISO 9693: 2021</td><td>Dentistry — Compatibility testing for metal-ceramic and ceramic-ceramic systems</td><td><strong>طب الأسنان - فحص مواءمة أنظمة للخزف المعدني و الخزف المستخدم مع الخزف</strong></td></tr><tr><td>62</td><td>SFDA.MD/  ISO 22254: 2021</td><td>Dentistry - Manual toothbrushes - Resistance of tufted portion to deflection</td><td><strong>طب الأسنان - فرشاة الأسنان اليدوية - للقسم المنعقد المقاوم للانحراف</strong></td></tr><tr><td>63</td><td>SFDA.MD/  ISO 27020: 2021</td><td>Dentistry - Brackets and tubes for use in orthodontics</td><td><strong>طب الأسنان - مثبتات والانابيب في تقويم الاسنان</strong></td></tr><tr><td>64</td><td>SFDA.MD/  ISO 7197: 2021</td><td>Neurosurgical implants - Sterile, single-use hydrocephalus shunts and components</td><td><strong>الأجهزة العصبية المزروعة جراحياً - وصلة تصريف الاستسقاء الدماغي ومكوناتها - المعقمة، ذات الاستخدام لمرة واحدة</strong></td></tr><tr><td>65</td><td>SFDA.MD/  ISO TR 14283: 2021</td><td>Implants for surgery - Essential principles of safety and performance</td><td><strong>الأجهزة المزروعة جراحياً - المبادئ الأساسية للسلامة والأداء</strong></td></tr><tr><td>66</td><td>SFDA.MD/  ISO 14602: 2021</td><td>Non-active surgical implants - Implants for osteosynthesis - Particular requirements</td><td><strong>الأجهزة غير النشطة المزروعة جراحيا –أجهزة تثبيت العظام - الاشتراطات الخاصة</strong></td></tr><tr><td>67</td><td>SFDA.MD/  ISO 14630: 2021</td><td>Non-active surgical implants - General requirements</td><td><strong>الأجهزة غير النشطة المزروعة جراحياً – المتطلبات العامة</strong></td></tr><tr><td>68</td><td>SFDA.MD/  ISO 25539-1: 2021</td><td>Cardiovascular implants - Endovascular devices - Part 1: Endovascular prostheses</td><td><strong>أجهزة القلب والأوعية الدموية المزروعة – أجهزة الأوعية الدموية – الجزء 1: الأوعية الدموية التعويضية</strong></td></tr><tr><td>69</td><td>SFDA.MD/  ISO  17511:2021</td><td>In vitro diagnostic medical devices - Requirements for establishing metrological traceability of values assigned to calibrators, trueness control materials and human samples</td><td><strong>الأجهزة الطبية المخبرية التشخيصية – متطلبات سلسلة القياس (التتبع) للقيم الخاصة بأجهزة المعايره ومصداقية مراقبة المواد  وعينات الانسان</strong></td></tr><tr><td>70</td><td>SFDA.MD/  ISO  21151:2021</td><td>In vitro diagnostic medical devices - Requirements for international harmonisation protocols establishing metrological traceability of values assigned to calibrators and human samples</td><td><strong>الأجهزة الطبية المخبرية التشخيصية</strong> <strong>– متطلبات توحيد البروتوكولات  لسلسلة القياس (التتبع) لأجهزة المعايرة وعينات الانسان</strong></td></tr><tr><td>71</td><td>SFDA.MD/  ISO 15190:2021</td><td>Medical laboratories - Requirements for safety</td><td><strong>المختبرات الطبية - متطلبات السلامة</strong>  </td></tr><tr><td>72</td><td>SFDA.MD/  ISO 20186-3:2021</td><td>Molecular in vitro diagnostic examinations - Specifications for pre-examination processes for venous whole blood — Part 3: Isolated circulating cell free DNA from plasma</td><td><strong>الفحص التشخيصي الجزيئي في المختبر – معايير إجراءات ما قبل فحص الدم الوريدي - الجزء 3:  الحمض النووي الريبوزي الحر في الخلية النشطة والمعزولة من البلازما</strong></td></tr><tr><td>73</td><td>SFDA.MD/  ISO 20916:2021</td><td>In vitro diagnostic medical devices - Clinical performance studies using specimens from human subjects — Good study practice</td><td><strong>الأجهزة الطبية المخبرية التشخيصية – دراسات الأداء السريري باستخدام عينات من البشر – ممارسة الدراسة الجيدة</strong></td></tr></tbody></table></figure><breakline></breakLine><!-- /wp:table -->
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

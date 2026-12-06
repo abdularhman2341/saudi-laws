@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="12611" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=21115" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=لائحة إدارة مرافق الضيافة السياحية https://www.uqn.gov.sa/details?p=21115" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=لائحة إدارة مرافق الضيافة السياحية https://www.uqn.gov.sa/details?p=21115" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-السياحة.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-السياحة.jpg" alt="لائحة إدارة مرافق الضيافة السياحية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">لائحة إدارة مرافق الضيافة السياحية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-6-01
+                        الموافق
+                        25-12-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center"><strong>الفصل الأول: أحكام تمهيدية</strong></p><breakline></breakLine><strong>المادة الأولى:<breakline></breakLine></strong>يقصد بالكلمات والعبارات الآتية -أينما وردت في هذه اللائحة- المعاني الموضحة أمام كل منها، ما لم يقضِ سياق النص خلاف ذلك:<breakline></breakLine><strong>النظام:</strong> نظام السياحة.<breakline></breakLine><strong>اللائحة:</strong> لائحة إدارة مرافق الضيافة السياحية.<breakline></breakLine><strong>الوزارة:</strong> وزارة السياحة.<breakline></breakLine><strong>الوزير:</strong> وزير السياحة.<breakline></breakLine><strong>إدارة مرافق الضيافة السياحية:</strong> تقديم الخدمات الداعمة لمشغل مرفق الضيافة السياحي ومرفق الضيافة السياحي الخاص، بناءً على خبرة فنية متخصصة في إدارة المرافق والخدمات والمهارات التي تتوافق مع نوع المرفق وفئته أو درجة تصنيفه.<breakline></breakLine><strong>الترخيص:</strong> وثيقة تصدرها الوزارة تمكّن صاحبها من ممارسة نشاط إدارة مرافق الضيافة السياحية.<breakline></breakLine><strong>المرخص له:</strong> كل شخصية ذات صفة اعتبارية حاصلة على ترخيص من الوزارة وفقاً للنظام واللائحة.<breakline></breakLine><strong>مكتب إدارة مرافق الضيافة السياحية: </strong>المكان الذي يزاول من خلاله المرخص له نشاط إدارة مرافق الضيافة السياحية.<breakline></breakLine><strong>المكتب الرئيسي: </strong>مكتب إدارة مرافق الضيافة السياحية الذي يتم من خلاله إدارة المكتب الفرعي التابع للمرخص له وتنظيمه.<breakline></breakLine><strong>المكتب الفرعي:</strong> مكتب إدارة مرافق الضيافة السياحية الذي يتبع إدارياً وتنظيمياً للمكتب الرئيسي.<breakline></breakLine><strong>مرفق الضيافة السياحي: </strong>كل مكان يوفّر خدمة المبيت للسائح مقابل أجر، يعمل بشكل دائم أو مؤقت.<breakline></breakLine><strong>مرفق الضيافة السياحي الخاص: </strong>وحدة عقارية مؤثثة ومستقلة ومملوكة لفرد ومصرحة من الوزارة، وتوّفر خدمة المبيت بشكل يومي للسائح مقابل أجر.<breakline></breakLine><strong>أدلة الإجراءات: </strong>وثيقة تتضمن التعليمات، أو الإرشادات، أو المعايير، أو غيرها لتحديد الإجراءات التفصيلية المكملة للائحة وفق أحكام النظام ولوائحه.<breakline></breakLine><strong>العنوان الرسمي:</strong> العنوان المسجل في الترخيص، أو العنوان الوطني، أو وسائل التواصل الخاصة بممارس النشاط -بمختلف أنواعها- التي تحصلت عليه الوزارة.<breakline></breakLine><strong>المادة الثانية:<breakline></breakLine></strong>تنظّم اللائحة ممارسة نشاط إدارة مرافق الضيافة السياحية، وتحدد إجراءات الحصول على الترخيص اللازم لممارسته وضوابطه وشروطه، وتحدد الالتزامات المستمرة على المرخص له والأحكام العامة.<breakline></breakLine><p style="text-align: center"><strong>الفصل الثاني: الترخيص</strong></p><breakline></breakLine><strong>المادة الثالثة:<breakline></breakLine></strong>لا تجوز ممارسة نشاط إدارة مرافق الضيافة السياحية دون الحصول على الترخيص، أو بعد انتهائه، أو إلغائه، أو خلال فترة تعليقه.<breakline></breakLine><strong>المادة الرابعة:<breakline></breakLine></strong>تكون فئة ترخيص نشاط إدارة مرافق الضيافة السياحية وفق الآتي:<breakline></breakLine>1- فئة (أ): لإدارة جميع أنواع مرفق الضيافة السياحي، ومرفق الضيافة السياحي الخاص.<breakline></breakLine>2- فئة (ب): لإدارة مرفق ضيافة سياحي فئة (4) نجوم وما دونها، وجميع الدرجات، والأنواع الأخرى غير المصنفة، ومرفق الضيافة السياحي الخاص.<breakline></breakLine>3- فئة (ج): لإدارة مرفق ضيافة سياحي فئة (3) نجوم وما دونها، ودرجة أولى وما دونها، والأنواع الأخرى غير المصنفة، ومرفق الضيافة السياحي الخاص.<breakline></breakLine>4- فئة (د): لإدارة مرفق ضيافة سياحي درجة أولى وما دونها، والأنواع الأخرى غير المصنفة، ومرفق الضيافة السياحي الخاص.<breakline></breakLine><strong>المادة الخامسة:<breakline></breakLine></strong>يشترط للحصول على ترخيص نشاط إدارة مرافق الضيافة السياحية توفر خبرة، بحسب الآتي:<breakline></breakLine>1- فئة (أ): خبرة أربع سنوات في تشغيل مرفق ضيافة سياحي فئة (5) نجوم أو في إدارته.<breakline></breakLine>2- فئة (ب): خبرة أربع سنوات في تشغيل مرفق ضيافة سياحي فئة (4) نجوم أو في إدارته.<breakline></breakLine>3- فئة (ج): خبرة ثلاث سنوات في تشغيل مرفق ضيافة سياحي فئة (3) نجوم أو في إدارته.<breakline></breakLine>4- فئة (د): خبرة سنتين في تشغيل الأنواع المصنفة بالدرجات والأنواع الأخرى غير المصنفة أو في إدارتها.<breakline></breakLine><strong>المادة السادسة:<breakline></breakLine></strong>مع مراعاة ما تضمنته المادة (الخامسة)، يشترط عند التقدم بطلب الترخيص من الوزارة توفير الآتي:<breakline></breakLine>1- سجل تجاري ساري المفعول يتضمن نشاط إدارة مرافق الضيافة السياحية.<breakline></breakLine>2- ترخيص ساري المفعول من وزارة الشؤون البلدية والقروية والإسكان أو الجهة المختصة -بحسب الأحوال-.<breakline></breakLine>3- ما يثبت توّفر الخبرة حسب الفئة المطلوبة، وتصديقها من الجهة المختصة في حال كانت في خارج المملكة.<breakline></breakLine>4- المستندات والوثائق المتعلّقة بآليات إدارة مرافق الضيافة السياحية وفقاً لما تحدده الوزارة.<breakline></breakLine>5- البيانات الرسمية لمقدم الطلب ومن يمثله في تعاملاته مع الوزارة فيما يخص النشاط -إن وجد-، وبيانات المكتب.<breakline></breakLine>6- ما يثبت حق استخدام العلامة التجارية -إن وجدت-.<breakline></breakLine>وعلى مقدم الطلب تعبئة النموذج الخاص بطلب الترخيص المعد من الوزارة.<breakline></breakLine><strong>المادة السابعة:<breakline></breakLine></strong>على الوزارة بعد توفر الاشتراطات الواردة في المادة (السادسة) من اللائحة في مقدم طلب الترخيص، وسداده المقابل المالي وفق جدول المقابل المالي المرفق بهذه اللائحة؛ إصدار الترخيص.<breakline></breakLine><strong>المادة الثامنة:<breakline></breakLine></strong>1- يجب أن يحتوي الترخيص على بيانات المرخص له، وفئته، وتاريخ إصداره وانتهائه، وأي معلومات أخرى تحددها الوزارة.<breakline></breakLine>2- لا تزيد مدة سريان الترخيص على (3) سنوات، قابلة للتجديد.<breakline></breakLine><strong>المادة التاسعة:<breakline></breakLine></strong>يجب الحصول على ترخيص مستقل لكل مكتب فرعي، ويكون بفئة المكتب الرئيسي نفسها.<breakline></breakLine><strong>المادة العاشرة:<breakline></breakLine></strong>1- على المرخص له -في حال رغبته بتجديد الترخيص- التقدم للوزارة خلال (60) يومًا قبل انتهائه، مع توفير الاشتراطات للتجديد حسب الآتي:<breakline></breakLine>أ- التعهد بتوفر الاشتراطات المحددة في المادة (السادسة) من اللائحة بحسب فئة الترخيص.<breakline></breakLine>ب- سداد المقابل المالي وفق جدول المقابل المالي المرفق بهذه اللائحة.<breakline></breakLine>2- بعد استيفاء ما تضمنته الفقرة (1) من هذه المادة تصدر الوزارة الترخيص المجدد، ويسري التجديد من تاريخ انتهاء الترخيص السابق ولمدة لا تتجاوز (3) سنوات.<breakline></breakLine><strong>المادة الحادية عشرة:<breakline></breakLine></strong>على المرخص له الحصول على موافقة الوزارة، وسداد المقابل المالي وفق جدول المقابل المالي المرفق بهذه اللائحة -إن وجد- قبل القيام بأي من الآتي:<breakline></breakLine>1- غلاق مكتب إدارة مرافق الضيافة السياحية بشكل مؤقت، على أن يبلّغ المكتبُ كلَّ من تأثر بهذا الإغلاق، وإنهاء جميع الالتزامات القائمة خلال فترة الإغلاق.<breakline></breakLine>2- إغلاق مكتب إدارة مرافق الضيافة السياحية بشكل دائم وطلب إلغاء الترخيص، على أن يبلّغ المكتبُ كلَّ من تأثر بهذا الإغلاق، وإنهاء جميع الالتزامات القائمة قبل الإغلاق.<breakline></breakLine>3- تغيير موقع مكتب إدارة مرافق الضيافة السياحية.<breakline></breakLine>4- إلغاء (السجل التجاري، أو الاسم التجاري، أو العلامة التجارية) أو تعديلها، ويشمل ذلك تغييرها في اللوحة الخارجية لمكتب إدارة مرافق الضيافة السياحية.<breakline></breakLine><strong>المادة الثانية عشرة:<breakline></breakLine></strong>على المرخص له عند إلغاء ترخيص المكتب الرئيسي مع وجود ترخيص لمكتب فرعي تابع له، الآتي:<breakline></breakLine>1- تحديد مكتب رئيسي بديل -خلال مهلة لا تتجاوز (15) يومًا من تاريخ الإلغاء- تتوافر فيه جميع الاشتراطات المحددة في اللائحة، إذا كان الإلغاء بناءً على أحكام النظام واللائحة.<breakline></breakLine>2- تحديد مكتب رئيسي بديل تتوافر فيه جميع الاشتراطات المحددة في اللائحة، إذا كان الإلغاء بناءً على طلبه، قبل إلغاء الترخيص.<breakline></breakLine><p style="text-align: center"><strong>الفصل الثالث: الإعفاءات</strong></p><breakline></breakLine><strong>المادة الثالثة عشرة:<breakline></breakLine></strong>يجوز بقرار من الوزير -أو من يفوّضه- الإعفاء من الاشتراطات المحددة في المادة (الخامسة) والفقرتين (4،3) من المادة (السادسة) من اللائحة وذلك وفقاً للاعتبارات الآتية:<breakline></breakLine>1- حاجة القطاع السياحي في المملكة.<breakline></breakLine>2- حجم المشروع والإضافة المتوقعة منه على مستوى جودة الخدمات المقدمة، أو توفير الفرص الوظيفية للسعوديين.<breakline></breakLine>3- أي اعتبارات أخرى تعتمد بقرار من الوزير.<breakline></breakLine><p style="text-align: center"><strong>الفصل الرابع: الالتزامات المستمرة</strong></p><breakline></breakLine><strong>المادة الرابعة عشرة:<breakline></breakLine></strong>يلتزم المرخص له بالآتي:<breakline></breakLine>1- اشتراطات الترخيص طوال فترة سريانه.<breakline></breakLine>2- تقديم الخدمات حسب الترخيص الصادر له.<breakline></breakLine>3- عدم تمكين غيره من استخدام الترخيص.<breakline></breakLine>4- ما يصدر عن الوزارة من قرارات، وتعليمات، وتعاميم.<breakline></breakLine>5- تمكين المفتش من أداء مهماته المنصوص عليها في النظام ولوائحه، والتعاون معه وتقديم التسهيلات له.<breakline></breakLine>6- عدم استخدام اسم الوزارة أو شعارها في أي إعلان أو نشاط تسويقي، إلا بعد الحصول على موافقتها.<breakline></breakLine>7- التجاوب مع الوزارة من خلال ممثل مكتب إدارة مرافق الضيافة السياحية على مدار الساعة.<breakline></breakLine><strong>المادة الخامسة عشرة:<breakline></breakLine></strong>يلتزم المرخص له -لضمان جودة الخدمة المقدمة- بالآتي:<breakline></breakLine>1- توضيح البيانات الأساسية المحددة في الترخيص، وذلك على النحو التالي:<breakline></breakLine>أ- إبراز الترخيص في مكان ظاهر في مقر مكتب إدارة مرافق الضيافة السياحية.<breakline></breakLine>ب- إدراج الاسم التجاري، ورقم وفئة الترخيص، على جميع الصفحات والمواقع الإلكترونية التابعة له.<breakline></breakLine>ج- إيضاح الاسم التجاري، ورقم وفئة الترخيص، على جميع المستندات والأوراق الرسمية والمطبوعات، بالإضافة إلى العلامة التجارية -إن وجدت-.<breakline></breakLine>2- عدم استخدام الترخيص المنتهي.<breakline></breakLine>3- استخدام البيانات والمعلومات المطابقة لما هو مبين في الترخيص في جميع التعاملات.<breakline></breakLine>4- تقديم الخدمة والدعم الإداري والفني بما يحقق جودة الخدمات المقدمة من مرفق الضيافة السياحي أو مرفق الضيافة السياحي الخاص وفق الترخيص والتصنيف أو التصريح الممنوح له للمرفق محل الإدارة.<breakline></breakLine>5- تطبيق القواعد والاشتراطات الصحية العامة في مكتب إدارة مرافق الضيافة السياحية وجميع خدماته وعلى العاملين فيه.<breakline></breakLine>6- التأكد من التزام العاملين في مكتب إدارة مرافق الضيافة السياحية بالحفاظ على النظافة الشخصية وحسن المظهر.<breakline></breakLine>7- المحافظة على النظافة العامة في جميع التجهيزات في مكتب إدارة مرافق الضيافة السياحية.<breakline></breakLine>8- استخدام اللغتين العربية أو الإنجليزية، والتقويمين الهجري والميلادي، في جميع التعاملات والمطبوعات الرسمية، والرد على الهاتف والبريد الإلكتروني بما يتناسب مع رغبة العميل.<breakline></breakLine>9- عدم التعامل مع غير المرخص أو المصرّح لهم من الوزارة أو الجهات المختصة عند تقديم الخدمة.<breakline></breakLine>10- وجود إدارة موحدة وهيكل إداري واضح لجميع الأقسام.<breakline></breakLine>11- إبلاغ من ستكون عقوده سارية بحسب العقود المبرمة معه خلال فترة الإغلاق المؤقت بالإجراءات التي ستتم معه دون الإخلال بحقوقه التي تضمنتها.<breakline></breakLine>12- عدم الامتناع عن تقديم الخدمات دون أسباب مقبولة نظاماً.<breakline></breakLine><strong>المادة السادسة عشرة:<breakline></breakLine></strong>يلتزم المرخص له -لضمان سلامة المعلومات والبيانات المقدمة- بالآتي:<breakline></breakLine>1- تزويد الوزارة عند الطلب بأي معلومات أو بيانات من خلال أي وسيلة تراها مناسبة وخلال المدة التي تحددها.<breakline></breakLine>2- تحديث بياناته وبيانات مكتب إدارة مرافق الضيافة السياحية في النظام الإلكتروني التابع للوزارة فور تغيرها.<breakline></breakLine>3- الاحتفاظ –لمدة لا تقلّ عن سنة- بنسخة من العقود والمراسلات والوثائق وغيرها، المتعلّقة بإدارة مرافق الضيافة السياحية.<breakline></breakLine><strong>المادة السابعة عشرة:<breakline></breakLine></strong>يلتزم المرخص له بحسب الأحوال -لضمان كفاية العاملين لديه- بالآتي:<breakline></breakLine>1- أن يكون المدير (ما لم يكن مسجلاً مديراً في السجل التجاري المرخص له)، يتمتع بالصلاحيات اللازمة لإدارة النشاط، وممن تتوفر فيه الشروط والمؤهلات التالية:<breakline></breakLine>أ- مؤهل علمي لا يقل عن بكالوريوس في أحد التخصصات الآتية: (الفندقة، الضيافة، السياحة أو الإدارة)، مع خبرة عملية (3) سنوات على الأقل في تخصصه، أو مؤهل علمي لا يقل عن بكالوريوس في أي تخصص آخر، مع خبرة عملية (5) سنوات في مجال الفندقة والسياحة.<breakline></breakLine>ب- مؤهل علمي لا يقل عن الدبلوم في أحد التخصصات التالية: (الفندقة، الضيافة، السياحة أو الإدارة)، مع خبرة عملية (5) سنوات على الأقل في تخصصه، أو مؤهل علمي لا يقل عن الدبلوم في أي تخصص آخر، مع خبرة عملية (7) سنوات في مجال الفندقة والسياحة.<breakline></breakLine>ج- إجادة اللغتين العربية والإنجليزية تحدثاً وكتابة.<breakline></breakLine>2- يجب أن يكون العاملون من رؤساء الأقسام، والوحدات، والإدارات، والمتعاملون بشكل مباشر مع العملاء، من المؤهلين الحاصلين على شهادات لبرامج تدريبية متخصصة في مجال عملهم.<breakline></breakLine>3- تسجيل بيانات جميع العاملين (البيانات الشخصية، المؤهلات، الخبرات وغيرها) لدى الوزارة، وتحديثها -خلال مدة لا تتجاوز (3) ثلاثة أشهر- في حال الحذف أو الإضافة بحسب ما يطرأ من تغييرات.<breakline></breakLine>4- مراعاة التعليمات التي تصدر من الوزارة، بناءً على التنسيق المشترك بين الوزارة والجهات المختصة، بشأن ضوابط العمل وتنفيذ خطط التدريب الإدارية والتخصصية للعاملين.<breakline></breakLine><p style="text-align: center"><strong>الفصل الخامس: أحكام عامة</strong></p><breakline></breakLine><strong>المادة الثامنة عشرة:<breakline></breakLine></strong>1- يخضع ممارس نشاط إدارة مرافق الضيافة السياحية لأعمال التفتيش وفقاً للنظام ولوائحه وأدلة الإجراءات التي تضعها الوزارة لهذا الغرض.<breakline></breakLine>2- تطبق العقوبات عن أي مخالفة لأحكام النظام واللائحة بموجب جدول المخالفات والعقوبات المشار إليه في الفقرة (5) من المادة (السادسة عشرة) من النظام.<breakline></breakLine><strong>المادة التاسعة عشرة:<breakline></breakLine></strong>دون إخلال بالأنظمة ذات الصلة، للوزارة الاستعانة بشركات أو جهات فنية متخصصة للقيام ببعض المهمات الموكلة لها بموجب النظام واللائحة، على أن يكون لديها الكوادر الفنية الكافية المدربة، والخبرة في مجال المهمات المسندة إليها وفق ما تحدده الوزارة، وذلك وفقاً لأحكام النظام ولوائحه.<breakline></breakLine><strong>المادة العشرون:<breakline></breakLine></strong>تصدر أدلة الإجراءات اللازمة لتنفيذ أحكام اللائحة بقرار من الوزير أو من يفوّضه -بناء على اقتراح الوزارة- وتحدّث بالطريقة نفسها، وتنشر في الموقع الإلكتروني الرسمي للوزارة ويُعمل بها من تاريخ نشرها.<breakline></breakLine><strong>المادة الحادية والعشرون:<breakline></breakLine></strong>للوزارة التنسيق مع الجهة المختصة لتزويد الوزارة بالتقارير والمعلومات والبيانات التي تعدها الجهة نتيجة اطّلاعها أو دراستها للقوائم المالية للكيانات المرخصة بممارسة نشاط إدارة مرافق الضيافة السياحية وفقاً لما تضمنته الفقرة (3) من المادة التاسعة من النظام.<breakline></breakLine><strong>المادة الثانية والعشرون:<breakline></breakLine></strong>يُعَدّ ما يرسل من الوزارة -بناء على اللائحة- لممارسي نشاط إدارة مرافق الضيافة السياحية على العنوان الرسمي إبلاغاً رسمياً.<breakline></breakLine><strong>المادة الثالثة والعشرون:<breakline></breakLine></strong>تصدر اللائحة بقرار من الوزير، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ نشرها.<breakline></breakLine><p style="text-align: center"><strong>جدول المقابل المالي لنشاط إدارة مرافق الضيافة السياحية</strong></p><breakline></breakLine><table width="623"><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center"><strong>مدة الترخيص</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td rowspan="3" width="276"><breakline></breakLine><p style="text-align: center">إصدار الترخيص</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="87">سنة واحدة</td><breakline></breakLine><td style="text-align: center; " width="87">سنتان</td><breakline></breakLine><td width="174"><breakline></breakLine><p style="text-align: center">ثلاث سنوات</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center">المقابل المالي (بالريال السعودي)</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="87"><breakline></breakLine><p style="text-align: center">2,250</p><breakline></breakLine></td><breakline></breakLine><td width="87"><breakline></breakLine><p style="text-align: center">3,200</p><breakline></breakLine></td><breakline></breakLine><td width="174"><breakline></breakLine><p style="text-align: center">4,150</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table width="623"><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center"><strong>مدة الترخيص</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td rowspan="3" width="276"><breakline></breakLine><p style="text-align: center">تجديد الترخيص</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="87">سنة واحدة</td><breakline></breakLine><td style="text-align: center; " width="87">سنتان</td><breakline></breakLine><td width="174"><breakline></breakLine><p style="text-align: center">ثلاث سنوات</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center">المقابل المالي (بالريال السعودي)</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="87"><breakline></breakLine><p style="text-align: center">950</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="87">1,900</td><breakline></breakLine><td width="174"><breakline></breakLine><p style="text-align: center">2,850</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table width="623"><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center"><strong>مدة الترخيص</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td rowspan="3" width="276"><breakline></breakLine><p style="text-align: center">إصدار الترخيص لمكتب فرعي</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="87">سنة واحدة</td><breakline></breakLine><td style="text-align: center; " width="87">سنتان</td><breakline></breakLine><td width="174"><breakline></breakLine><p style="text-align: center">ثلاث سنوات</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center">المقابل المالي (بالريال السعودي)</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="87"><breakline></breakLine><p style="text-align: center">1,000</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="87">2,000</td><breakline></breakLine><td width="174"><breakline></breakLine><p style="text-align: center">3,000</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="348"><strong>المقابل المالي (بالريال السعودي)</strong></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td style="text-align: center; " width="276">تغيير موقع المكتب</td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">400</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="348"><strong>المقابل المالي (بالريال السعودي)</strong></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td style="text-align: center; " width="276">تغيير السجل التجاري أو العلامة التجارية</td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">دون مقابل مالي</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="348"><strong>المقابل المالي (بالريال السعودي)</strong></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td style="text-align: center; " width="276">إغلاق مؤقت للمكتب</td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">دون مقابل مالي</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="348"><strong>المقابل المالي (بالريال السعودي)</strong></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td style="text-align: center; " width="276">إلغاء الترخيص</td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">دون مقابل مالي</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine> 
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

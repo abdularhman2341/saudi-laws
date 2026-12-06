@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="15890" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=23312" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=قواعد تنظيم ممارسة مهنتي الاستشارات الصناعية والاستشارات التعدينية https://www.uqn.gov.sa/details?p=23312" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=قواعد تنظيم ممارسة مهنتي الاستشارات الصناعية والاستشارات التعدينية https://www.uqn.gov.sa/details?p=23312" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/07/وزارة الصناعة والثروة المعدنية.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/07/وزارة الصناعة والثروة المعدنية.jpg" alt="قواعد تنظيم ممارسة مهنتي الاستشارات الصناعية والاستشارات التعدينية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">قواعد تنظيم ممارسة مهنتي الاستشارات الصناعية والاستشارات التعدينية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1445-1-03
+                        الموافق
+                        21-07-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <div>المادة الأولى:</div><div>يقصد بالكلمات والعبارات الآتية -أينما وردت في هذه القواعد- المعاني المبينة أمام كل منها</div><div>–ما لم يقتضِ السياق غير ذلك-.</div><div>الوزارة: وزارة الصناعة والثروة المعدنية.</div><div>الوزير: وزير الصناعة والثروة المعدنية.</div><div>القواعد: قواعد تنظيم ممارسة مهنتي الاستشارات الصناعية والاستشارات التعدينية.</div><div>المهنة: مهنة تقديم الاستشارات الصناعية أو الاستشارات التعدينية -بحسب الأحوال-.</div><div>السجل: السجل الذي تعده الوزارة لقيد المرخص لهم بمزاولة مهنتي الاستشارات الصناعية والاستشارات التعدينية.</div><div>الترخيص: وثيقة تصدرها الوزارة وفق اشتراطات محددة، يكون الحاصل عليها مؤهلاً لمزاولة مهنة الاستشارات الصناعية أو مهنة الاستشارات التعدينية، بحسب فئات محددة، ومدة زمنية محددة قابلة للتجديد. </div><div>المرخص له: الشخص الطبيعي الصادر له ترخيص من الوزارة لمزاولة مهنتي الاستشارات الصناعية والاستشارات التعدينية.</div><div>المادة الثانية:</div><div>تعد الوزارة سجلاً لقيد المرخص لهم بمزاولة مهنتي الاستشارات الصناعية والاستشارات التعدينية، يُقيّد فيه أسماء المرخص لهم بمزاولة المهنة.</div><div>المادة الثالثة:</div><div>تُحظر مزاولة مهنتي الاستشارات الصناعية أو الاستشارات التعدينية إلا بعد الحصول على ترخيص بذلك من الوزارة.</div><div>المادة الرابعة:</div><div>1- تنظر الإدارة المختصة في طلب الترخيص، وتصدر قرارها بشأنه خلال (ستين) يوماً من تاريخ التقديم.</div><div>2- يجب أن تتوافر في طالب الترخيص الشروط الآتية:</div><div>أ- أن يكون سعودي الجنسية.</div><div>ب- أن يكون حاصلاً على الأقل على درجة البكالوريوس من جامعة أو كلية في المملكة، أو أي شهادة أخرى معادلة من خارج المملكة من إحدى الجامعات المعترف بها.</div><div>ج- أن يكون المؤهل العلمي مرتبطاً بالمهنة التي يرغب في استخراج الترخيص في مزاولتها.</div><div>د- أن يكون لديه خبرة عملية موثقة لا تقل عن ثلاث سنوات بعد الحصول على المؤهل العلمي من إحدى الجهات الحكومية أو الهيئات أو غيرها من شركات أو مؤسسات القطاعين الصناعي أو التعديني. </div><div>هـ- تحتسب شهادة الماجستير أو الدكتوراه في حال كانت في امتداد التخصص المرتبط بالمهنة بحسب الجدول الموضح في الملحق لهذه القواعد.</div><div>و- أن تكون الخبرة العملية معتمدة من الجهات المختصة التي تحددها الوزارة على موقعها الرسمي.</div><div>ز- توافر الحد الأدنى من النقاط بحسب الجدول الموضح في الملحق لهذه القواعد.</div><div>3- للوزارة إضافة شروط أخرى وفقاً لما تراه محققاً لجودة أعمال مزاولة المهنة.</div><div>المادة الخامسة:</div><div>يسري الترخيص لمدة (ثلاث) سنوات تبدأ من تاريخ ترخيصه، ويجوز تجديده لمدة أو مدد مماثلة بناءً على طلب يقدمه المرخص له قبل انتهاء مدة الترخيص بـ (ستين) يوماً على الأقل.</div><div>المادة السادسة: </div><div>على المرخص له مزاولة مهنة الاستشارات الصناعية أو التعدينية بما لا يتعارض ذلك مع أحكام الأنظمة واللوائح والقواعد ذات الصلة، وقواعد آداب وسلوك المهنة.</div><div>المادة السابعة:</div><div>على المرخص له الذي يتوقف عن مزاولة المهنة مدة تزيد على ستة أشهر إبلاغ الوزارة بذلك، وتعلق الوزارة الترخيص إلى حين تقديمه لطلب استئناف مزاولة المهنة.</div><div>المادة الثامنة:</div><div>يُصنَّف المرخص لهم إلى ثلاث فئات وهي (استشاري فئة (أ)، واستشاري فئة (ب)، واستشاري فئة (ج)، ويحدد التصنيف بناءً على النقاط المكتسبة لكل منهم وفقاً للملحق لهذه القواعد، وللمرخص له طلب تعديل تصنيفه بحسب ما يستجد له من مؤهلات علمية أو الخبرة العملية. </div><div>المادة التاسعة:</div><div>يلتزم المرخص له بتزويد الوزارة بالبيانات الآتية:</div><div>أ- عنوان مكتبه والفروع التابعة له -إن وجدت- وما قد يطرأ عليها من تحديث.</div><div>ب- بيانات العاملين المهنيين لديه.</div><div>ج- أي بيانات أخرى تطلبها الوزارة. </div><div>وعليه إشعار الوزارة بأي تغيير يطرأ على تلك البيانات خلال مدة لا تتجاوز (عشرة) أيام من تاريخ حصول التغيير.</div><div>المادة العاشرة:</div><div>يصدر الترخيص باسم الشخص المرخص له، ويرتبط الترخيص بمزاولة مهنة الاستشارات الصناعية أو الاستشارات التعدينية بحسب الأحوال. </div><div>المادة الحادية عشرة:</div><div>لا يجوز للمرخص له بمزاولة مهنة الاستشارات الصناعية أو الاستشارات التعدينية، التنازل عن الرخصة للغير. </div><div>المادة الثانية عشرة:</div><div>تُشكل بقرار من الوزير لجنة من (ثلاثة) أعضاء -يكون من بينهم مستشار نظامي واحد على الأقل- للنظر في مخالفات هذه القواعد وإصدار العقوبات، ويحدد في قرار تشكيل اللجنة آلية عملها، وضوابط إصدار قراراتها.</div><div>المادة الثالثة عشرة:</div><div>1- يلتزم المرخص له بالتقيّد بأحكام هذه القواعد بشكل خاص، وبآداب وأخلاقيات المهنة بشكل عام، وفي حال مخالفته لهذه القواعد أو الآداب -ودون الإخلال بأية عقوبة أشد منصوص عليها في الأنظمة واللوائح الأخرى- فيعاقب بإحدى العقوبات الآتية: </div><div>أ- الإنذار.</div><div>ب- تعليق الترخيص لفترة مؤقتة تقدرها اللجنة.</div><div>ج- شطب الترخيص.</div><div>2- للجنة المشكلة بناءً على المادة الثانية عشرة من هذه القواعد، الجمع بين أكثر من عقوبة من العقوبات الواردة في الفقرة (1) من هذه المادة، بحسب جسامة المخالفة.</div><div>المادة الرابعة عشرة:</div><div>تنشر القواعد في الجريدة الرسمية، ويُعمل بها من تاريخ نشرها.</div><div><br /></div><div style="text-align: center">الملحق:</div><div style="text-align: right"><div style="text-align: center">جدول النقاط والفئات المنصوص عليها في المادة الرابعة من القواعد<br /><br /><br /></div><div  style="text-align: right">  <table  border="0" cellspacing="0" cellpadding="0" style="animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 240.078px;  border-collapse: collapse;  inline-size: 313.659px;  perspective-origin: 156.823px 120.039px;  transform-origin: 156.829px 120.039px;  width: 718.651px;  height: 240.078px; ">  <tbody><tr style="height: 22.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 44.0104px;  border-collapse: collapse;  inline-size: 312.826px;  perspective-origin: 156.406px 22.0052px;  transform-origin: 156.413px 22.0052px; ">   <td width="29" rowspan="2" style="width: 21.8pt;  height: 22.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 95.7292px;  border-block: 0.833333px solid #000000;  border-style: solid;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 6.54948px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 9.01042px 53.6068px;  transform-origin: 9.01693px 53.6068px;  text-align: center; ">   <p >م<br /></p>   </td>   <td width="68" rowspan="2" style="width: 50.8pt;  height: 22.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 95.7292px;  border-block: 0.833333px solid #000000;  border-style: solid none solid solid;  border-width: 0.833333px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 53.6198px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 32.5521px 53.6068px;  transform-origin: 32.5521px 53.6068px;  text-align: center; ">المؤهل العلمي</td>   <td width="52" rowspan="2" style="width: 39.2pt;  height: 22.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 95.7292px;  border-block: 0.833333px solid #000000;  border-style: solid none solid solid;  border-width: 0.833333px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 39.1406px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 25.3125px 53.6068px;  transform-origin: 25.3125px 53.6068px;  text-align: center; ">   <p >المؤهل بالنقاط<br /></p>   </td>   <td width="283" colspan="3" style="width: 212.55pt;  height: 22.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 32.526px;  border-block: 0.833333px solid #000000;  border-color: #000000 #000000 #000000 #a6a6a6;  border-style: solid none solid solid;  border-width: 0.833333px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #a6a6a6;  inline-size: 167.578px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 89.5312px 22.0052px;  transform-origin: 89.5312px 22.0052px;  text-align: center; ">فئة المرخص له</td>  </tr>  <tr style="height: 35.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 63.2031px;  border-collapse: collapse;  inline-size: 312.826px;  perspective-origin: 156.406px 31.6016px;  transform-origin: 156.413px 31.6016px; ">   <td width="84" style="width: 63pt;  height: 35.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 51.7187px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.2031px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.8437px 31.6016px;  transform-origin: 29.8437px 31.6016px;  text-align: center; ">استشاري فئة (أ)   <p ></p>   </td>   <td width="96" style="width: 72pt;  height: 35.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 51.7187px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.2031px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.8437px 31.6016px;  transform-origin: 29.8437px 31.6016px;  text-align: center; ">   <p >استشاري فئة (ب)<br /></p>   </td>   <td width="103" style="width: 77.55pt;  height: 35.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  background: none 0% 0% / auto repeat scroll padding-box border-box #008b98;  block-size: 51.7187px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.2031px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.8437px 31.6016px;  transform-origin: 29.8437px 31.6016px;  text-align: center; ">استشاري فئة (ج)   <p ></p>   </td>  </tr>  <tr style="height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 44.0104px;  border-collapse: collapse;  inline-size: 312.826px;  perspective-origin: 156.406px 22.0052px;  transform-origin: 156.413px 22.0052px; ">   <td width="29" style="width: 21.8pt;  height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none solid solid;  border-width: 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 6.54948px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 9.01042px 22.0052px;  transform-origin: 9.01693px 22.0052px;  text-align: center; ">   <p >1</p>   </td>   <td width="68" style="width: 50.8pt;  height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 53.6198px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 32.5521px 22.0052px;  transform-origin: 32.5521px 22.0052px;  text-align: center; ">   <p >بكالوريوس</p>   </td>   <td width="52" style="width: 39.2pt;  height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 39.1406px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 25.3125px 22.0052px;  transform-origin: 25.3125px 22.0052px;  text-align: center; ">   <p >5</p>   </td>   <td width="84" rowspan="3" style="width: 63pt;  height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 120.547px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.2031px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.8437px 66.0156px;  transform-origin: 29.8437px 66.0156px;  text-align: center; ">   <p >الحد الأدنى 10 نقاط</p>   </td>   <td width="96" rowspan="3" style="width: 72pt;  height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 120.547px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.2031px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.8437px 66.0156px;  transform-origin: 29.8437px 66.0156px;  text-align: center; ">   <p >الحد الأدنى 15 نقطة</p>   </td>   <td width="103" rowspan="3" style="width: 77.55pt;  height: 27.1pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 120.547px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 48.2031px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 29.8437px 66.0156px;  transform-origin: 29.8437px 66.0156px;  text-align: center; ">   <p >الحد الأدنى 20 نقطة</p>   </td>  </tr>  <tr style="height: 20.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 44.0104px;  border-collapse: collapse;  inline-size: 312.826px;  perspective-origin: 156.406px 22.0052px;  transform-origin: 156.413px 22.0052px; ">   <td width="29" style="width: 21.8pt;  height: 20.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none solid solid;  border-width: 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 6.54948px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 9.01042px 22.0052px;  transform-origin: 9.01693px 22.0052px;  text-align: center; ">   <p >2</p>   </td>   <td width="68" style="width: 50.8pt;  height: 20.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 53.6198px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 32.5521px 22.0052px;  transform-origin: 32.5521px 22.0052px;  text-align: center; ">   <p >ماجستير</p>   </td>   <td width="52" style="width: 39.2pt;  height: 20.15pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 39.1406px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 25.3125px 22.0052px;  transform-origin: 25.3125px 22.0052px;  text-align: center; ">   <p >10</p>   </td>  </tr>  <tr style="height: 23.55pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 44.0104px;  border-collapse: collapse;  inline-size: 312.826px;  perspective-origin: 156.406px 22.0052px;  transform-origin: 156.413px 22.0052px; ">   <td width="29" style="width: 21.8pt;  height: 23.55pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none solid solid;  border-width: 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline: 0.833333px solid #000000;  inline-size: 6.54948px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 9.01042px 22.0052px;  transform-origin: 9.01693px 22.0052px;  text-align: center; ">   <p >3</p>   </td>   <td width="68" style="width: 50.8pt;  height: 23.55pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 53.6198px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 32.5521px 22.0052px;  transform-origin: 32.5521px 22.0052px;  text-align: center; ">   <p >دكتوراه</p>   </td>   <td width="52" style="width: 39.2pt;  height: 23.55pt;  animation: 0s ease 0s 1 normal none running none;  app-region: none;  block-size: 32.526px;  border-block-end: 0.833333px solid #000000;  border-style: none none solid solid;  border-width: 0px 0px 0.833333px 0.833333px;  border-collapse: collapse;  border-inline-end: 0.833333px solid #000000;  inline-size: 39.1406px;  padding-block: 5.33333px;  padding: 5.33333px;  padding-inline: 5.33333px;  perspective-origin: 25.3125px 22.0052px;  transform-origin: 25.3125px 22.0052px;  text-align: center; ">   <p >15</p>   </td>  </tr> </tbody></table>  </div>  <div style="text-align: right"><br /><br /><div><ul><li>السنة الواحدة من الخبرة العملية تعادل نقطة واحدة، لغرض الحصول على الترخيص.</li></ul></div><div><ul><li>يشترط خبرة عملية في المجال الصناعي، المجال التعديني، للحصول على الترخيص وفق الفئات التالية:</li></ul></div><div>- فئة (أ): يجب توفر خبرة في المجال الصناعي/ المجال التعديني لا تقل عن (خمس) سنوات بعد البكالوريوس، و(ثلاث) سنوات لدرجة الماجستير، و(سنتين) لدرجة الدكتوراه.</div><div>- فئة (ب): يجب توفر خبرة في المجال الصناعي/ المجال التعديني لا تقل عن (ثلاث) سنوات بعد البكالوريوس، و(سنتين) للماجستير، و(سنتين) للدكتوراه.</div><div>- فئة (ج): يجب توفر خبرة في المجال الصناعي/ المجال التعديني لا تقل عن (ثلاث) سنوات بعد البكالوريوس، و(سنتين) للماجستير، و(سنة) للدكتوراه.<br /><br /> </div><br /> </div></div><div><br /></div><br />
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="10163" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=20291" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=نظام استخدام كاميرات المراقبة الأمنية https://www.uqn.gov.sa/details?p=20291" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=نظام استخدام كاميرات المراقبة الأمنية https://www.uqn.gov.sa/details?p=20291" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" alt="نظام استخدام كاميرات المراقبة الأمنية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">نظام استخدام كاميرات المراقبة الأمنية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-3-11
+                        الموافق
+                        07-10-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <strong>المادة الأولى:<breakline></breakLine></strong>يقصد بالكلمات والعبارات الآتية –أينما وردت في هذا النظام– المعاني الموضحة أمام كل منها، ما لم يقتض السياق غير ذلك.<breakline></breakLine><strong>النظام:</strong> نظام استخدام كاميرات المراقبة الأمنية.<breakline></breakLine><strong>اللائحة:</strong> اللائحة التنفيذية للنظام.<breakline></breakLine><strong>الوزارة:</strong> وزارة الداخلية.<breakline></breakLine><strong>الوزير:</strong> وزير الداخلية.<breakline></breakLine><strong>اللجنة:</strong> لجنة النظر في مخالفات النظام.<breakline></breakLine><strong>كاميرات المراقبة الأمنية:</strong> أجهزة ثابتة أو متحركة، معدة لالتقاط الصور المتحركة وفقاً لأحكام النظام، ولا تشمل الكاميرات التي يضعها الأفراد داخل الوحدات والمجمعات السكنية الخاصة.<breakline></breakLine><strong>أنظمة كاميرات المراقبة الأمنية:</strong> أنظمة متصلة بأجهزة أنظمة كاميرات المراقبة الأمنية لغرض المراقبة والتخزين وتحليل بث الكاميرات.<breakline></breakLine><strong>أجهزة أنظمة كاميرات المراقبة الأمنية:</strong> الكاميرات والخوادم ووسائط التخزين المرتبطة بأنظمة كاميرات المراقبة الأمنية.<breakline></breakLine><strong>وسائط التخزين:</strong> أوعية تستخدم لحفظ المعلومات أو نقلها ومن ثم استرجاعها عند الحاجة إليها، ومنها: القرص الصلب، والذاكرة المتنقلة، والأقراص الممغنطة، والتوصيلات، والخوادم.<breakline></breakLine><strong>التسجيلات: </strong>الصور المتحركة التي تلتقطها كاميرات المراقبة الأمنية وتحفظ في وسائط التخزين.<breakline></breakLine><strong>غرف العمليات:</strong> غرف المراقبة والتحكم في الوزارة ورئاسة أمن الدولة، المرتبطة بأنظمة مركز المعلومات الوطني.<breakline></breakLine><strong>وثيقة الشروط:</strong> وثيقة الشروط والمتطلبات الأمنية لتركيب نظام المراقبة والمواصفات الفنية العامة لأجهزة أنظمة كاميرات المراقبة الأمنية.<breakline></breakLine><strong>المادة الثانية:<breakline></breakLine></strong>تطبق أحكام النظام على الآتي:<breakline></breakLine>1- الوزارات والهيئات والمؤسسات العامة.<breakline></breakLine>2- المنشآت النفطية والبتروكيميائية.<breakline></breakLine>3- منشآت توليد الطاقة وتحلية المياه.<breakline></breakLine>4- مرافق الإيواء السياحي.<breakline></breakLine>5- المجمعات التجارية ومراكز التسوق.<breakline></breakLine>6- المؤسسات المالية والبنوك ومراكز الصرافة وتحويل الأموال.<breakline></breakLine>7- المباني السكنية بما في ذلك المجمعات والعمائر السكنية، وفق وثيقة الشروط وما تحدده اللائحة وما نصت عليه الأحكام الواردة في النظام.<breakline></breakLine>8- المسجد الحرام والمسجد النبوي، والمشاعر المقدسة.<breakline></breakLine>9- المساجد والجوامع.<breakline></breakLine>10- الأندية والمنشآت والملاعب الرياضية، والمنشآت العامة والخاصة الثقافية ومراكز الشباب.<breakline></breakLine>11- المنشآت الترفيهية العامة والخاصة.<breakline></breakLine>12- المنشآت الصحية العامة والخاصة، وتشمل: المدن الطبية والمستشفيات والعيادات.<breakline></breakLine>13- المستودعات التجارية.<breakline></breakLine>14- الطرق الرئيسية وتقاطعاتها داخل المدن.<breakline></breakLine>15- الطرق السريعة التي تربط المدن والمحافظات.<breakline></breakLine>16- محطات التزود بالوقود، وأماكن بيع الغاز.<breakline></breakLine>17- المنشآت التعليمية العامة والخاصة.<breakline></breakLine>18- المنشآت التي تقدم خدمات غذائية.<breakline></breakLine>19- وسائل النقل العام.<breakline></breakLine>20- أماكن إقامة الفعاليات والمهرجانات.<breakline></breakLine>21- أماكن الأنشطة الاقتصادية والتجارية.22- المتاحف العامة والخاصة والمواقع التاريخية والتراثية المعدة لاستقبال الزوار.<breakline></breakLine>23- أي موقع أو نشاط أو مرفق، ترى الوزارة إضافته.<breakline></breakLine>وتحدد اللائحة أماكن وضع كاميرات المراقبة الأمنية وضوابط المحافظة على أجهزة أنظمتها بما يراعي خصوصية الأفراد وما تنص عليه أحكام النظام.<breakline></breakLine><strong>المادة الثالثة:<breakline></breakLine></strong>لا يجوز للجهة الحكومية المختصة أن تُرخص للخاضعين لأحكام النظام بممارسة نشاط ما أو تُجدد ترخيص ممارسة ذلك النشاط؛ إلا بعد استيفاء متطلبات تركيب أجهزة أنظمة كاميرات المراقبة الأمنية المحددة في وثيقة الشروط.<breakline></breakLine><strong>المادة الرابعة:<breakline></breakLine></strong>1- يجب على الخاضعين لأحكام النظام تركيب أجهزة أنظمة كاميرات المراقبة الأمنية وصيانتها، وتشغيلها على مدار الساعة.<breakline></breakLine>2- يجب على الخاضعين لأحكام النظام الاحتفاظ بالتسجيلات بحسب المدة المنصوص عليها في وثيقة الشروط، وأن يبقى التسجيل محفوظاً ولا يجرى عليه أي تعديل في حال كان هناك بلاغ عن حادث معين إلى حين انتهاء إجراءات التحقيق، ويجب تسليمه إلى الوزارة أو رئاسة أمن الدولة –بحسب الأحوال– عند طلبه.<breakline></breakLine>3- تصنف الوزارة الخاضعين لأحكام النظام وفقاً للآتي:<breakline></breakLine>أ- جهات أو مرافق أو ممتلكات عالية الحساسية. ويجب عليها ربط أنظمة كاميرات المراقبة الأمنية -الخاصة بها- بشكل مباشر بغرف العمليات عبر الشبكات الآمنة وفق وثيقة الشروط؛ بحسب الحاجة الأمنية.<breakline></breakLine>ب- جهات أو مرافق أو ممتلكات متوسطة الحساسية. ويجب عليها ربط أنظمة كاميرات المراقبة الأمنية -الخاصة بها- بشكل مباشر بغرف العمليات عبر شبكات الاتصال المفتوحة وفق وثيقة الشروط؛ بحسب الحاجة الأمنية.<breakline></breakLine>ج- جهات أو مرافق أو ممتلكات منخفضة الحساسية، ولا يتطلب ربطها بغرف العمليات.<breakline></breakLine>4- تستثنى الجهات الحكومية الأمنية والعسكرية ووزارة الخارجية والمباني السكنية بما في ذلك المجمعات والعمائر السكنية من الربط بغرف العمليات المشار إليه في الفقرة (۳) من هذه المادة.<breakline></breakLine><strong>المادة الخامسة:<breakline></breakLine></strong>لا تجوز ممارسة نشاط تصنيع أو استيراد كاميرات المراقبة الأمنية -المنصوص عليها في النظام- أو بيعها أو تركيبها أو تشغيلها أو صيانتها، إلا بعد أخذ الموافقات اللازمة من الوزارة، وفق الإجراءات التي تحددها اللائحة.<breakline></breakLine><strong>المادة السادسة:<breakline></breakLine></strong>1- يحظر تركيب كاميرات المراقبة الأمنية داخل الأماكن الآتية للفئات المشمولة بأحكام النظام:<breakline></breakLine>أ- غرف: (الكشف الطبي والتنويم، والعلاج الطبيعي، وتبديل الملابس)، ودورات المياه، والصالونات والأندية النسائية، والوحدة السكنية في مرفق الإيواء السياحي.<breakline></breakLine>ب- غرف إجراء العمليات الطبية والأماكن الخاصة. وتحدد اللائحة الفئات المشمولة بهذه الفقرة.<breakline></breakLine>ج- ما تحدده اللائحة من أماكن أخرى وفق أحكام النظام.<breakline></breakLine>2- يجب أن يوضع في الأماكن المشمولة بأحكام النظام لوحة أو لوحات ظاهرة، تبين أنها مجهزة بكاميرات المراقبة الأمنية. وتحدد اللائحة مواصفاتها وعددها وأماكن وضعها.<breakline></breakLine>3- يحظر نقل التسجيلات أو نشرها إلا بموافقة الوزارة أو رئاسة أمن الدولة -بحسب الأحوال- أو بناءً على أمر قضائي، أو بطلب من جهة التحقيق المختصة.<breakline></breakLine><strong>المادة السابعة:<breakline></breakLine></strong>للوزارة أو رئاسة أمن الدولة -بحسب الأحوال- مشاهدة بث وتسجيلات كاميرات المراقبة الأمنية، والاحتفاظ بنسخة منها ومعالجة وتحليل بياناتها في حال كان هناك ضرورة ولأسباب تتعلق بالأمن، بما لا يتعارض مع الأنظمة ذات العلاقة، وتقديمها للمحكمة المختصة، وجهة التحقيق المختصة، إذا طلب منها ذلك.<breakline></breakLine><strong>المادة الثامنة:<breakline></breakLine></strong>تتولى الهيئة السعودية للبيانات والذكاء الاصطناعي -باستخدام تقنيات البيانات والذكاء الاصطناعي- تطوير أنظمة معالجة وتحليل بث وتسجيلات كاميرات المراقبة الأمنية، وتمكين الوزارة ورئاسة أمن الدولة -بحسب الأحوال- من استخدامها والاستفادة منها وفقاً للأنظمة ذات الصلة؛ وذلك بما لا يتعارض مع الأنظمة ذات العلاقة.<breakline></breakLine><strong>المادة التاسعة:<breakline></breakLine></strong>1- تضبط مخالفات أحكام النظام وتثبت في محاضر وفق الإجراءات التي تحددها اللائحة.<breakline></breakLine>2- يتولى موظفون -يصدر بتسميتهم قرار من الوزير- ضبط مخالفات أحكام النظام. وتحدد اللائحة إجراءات عملهم وفقاً لأحكام النظام.<breakline></breakLine><strong>المادة العاشرة:<breakline></breakLine></strong>يجوز للوزارة إسناد مهمات ضبط بعض مخالفات أحكام النظام -عدا المخالفات ذات الطابع الأمني- إلى القطاع الخاص؛ وذلك وفقاً للإجراءات النظامية ذات الصلة.<breakline></breakLine><strong>المادة الحادية عشرة:<breakline></breakLine></strong>تكوَّن بقرار من الوزير، لجنة (أو أكثر) في كل منطقة، من ثلاثة أعضاء، يحمل أحدهم مؤهلاً شرعياً أو نظامياً؛ للنظر في المخالفات المنصوص عليها في النظام وتقرير العقوبة المناسبة، وفق ما ورد في المادة (الثانية عشرة) من النظام.<breakline></breakLine><strong>المادة الثانية عشرة:<breakline></breakLine></strong>1- دون إخلال بأي عقوبة أشد ينص عليها نظام آخر، يعاقب كل شخص ذي صفة طبيعية أو اعتبارية خاصة -خاضع لأحكام النظام- يخالف أي حكم من أحكام النظام وفقاً للآتي:<breakline></breakLine>أ- غرامة مقدارها (خمسمائة) ريال عن كل كاميرا من كاميرات المراقبة الأمنية، وعن كل جهاز من أجهزة أنظمة مراقبة الكاميرات الأمنية، مخالف للمواصفات الفنية المبينة في وثيقة الشروط.<breakline></breakLine>ب- غرامة مقدارها (ألف) ريال عن كل كاميرا من كاميرات المراقبة الأمنية، وعن كل جهاز من أجهزة أنظمة مراقبة الكاميرات الأمنية، لم يُركب وفق ما حدد في وثيقة الشروط.<breakline></breakLine>ج- غرامة مقدارها (ألف) ريال عن كل مخالفة لأحكام الفقرة (2) من المادة (السادسة) من النظام.<breakline></breakLine>د- غرامة مقدارها (خمسة آلاف) ريال عن مخالفة عدم الاحتفاظ بالتسجيلات وفق ما ورد بالفقرة (2) من المادة (الرابعة) من النظام.<breakline></breakLine>هـ- غرامة مقدارها (عشرة آلاف) ريال عن كل مخالفة لحكم الفقرة (1) من المادة (السادسة) من النظام.<breakline></breakLine>و- غرامة مقدارها (عشرون ألف) ريال على كل من يقوم بنقل التسجيلات أو نشرها بالمخالفة لأحكام النظام، أو إتلاف أو تخريب أجهزة أنظمة كاميرات المراقبة الأمنية أو التسجيلات.<breakline></breakLine>2- يصدر بقرار من الوزير جدول تحدَّد فيه المخالفات التي يُلزم فيها المخالف -خلال مدة محددة- بإزالة محل المخالفة، على أن يراعى أنه في حال انتهاء المدة المحددة دون أن يقوم بما ألزم به فتحتسب عليه مخالفة جديدة.<breakline></breakLine><strong>المادة الثالثة عشرة:<breakline></breakLine></strong>يجوز لمن صدر في حقه قرار بالعقوبة التظلم منه أمام المحكمة الإدارية خلال (ستين) يوماً من تاريخ إبلاغه بالقرار.<breakline></breakLine><strong>المادة الرابعة عشرة:<breakline></breakLine></strong>على الخاضعين لأحكام النظام الالتزام بما يأتي:<breakline></breakLine>1- الشروط والمتطلبات الأمنية والمواصفات الفنية الواردة في وثيقة الشروط. وتلتزم الجهات الخاضعة لإشراف الهيئة العليا للأمن الصناعي -بالإضافة إلى الأحكام الواردة في النظام ووثيقة الشروط- بالمواصفات الأمنية الصادرة عن الهيئة.<breakline></breakLine>2- إدارة واستخدام الأنظمة المرتبطة بأجهزة أنظمة كاميرات المراقبة، وذلك بتطبيق ما يصدر عن الهيئة الوطنية للأمن السيبراني وما تنص عليه وثيقة الشروط.<breakline></breakLine><strong>المادة الخامسة عشرة:<breakline></breakLine></strong>للوزير -أو من يفوضه- أن يمنح -وفقاً لضوابط وشروط يضعها الوزير- من يساعد في الكشف عن أي مخالفة لأحكام النظام مكافأة مالية تشجيعية لا تزيد على (10%) من مبلغ الغرامة المحصلة من المخالفة؛ بشرط ألا يكون من موظفي الوزارة أو من المستعان بهم لضبط المخالفات أو أداء مهمات الرقابة أو التفتيش.<breakline></breakLine><strong>المادة السادسة عشرة:<breakline></breakLine></strong>تتولى الوزارة -بالاشتراك مع وزارة الاتصالات وتقنية المعلومات، ورئاسة أمن الدولة، والهيئة الوطنية للأمن السيبراني، والهيئة السعودية للبيانات والذكاء الاصطناعي، والهيئة السعودية للمواصفات والمقاييس والجودة، والجهات الأخرى ذات العلاقة- إعداد وثيقة الشروط، واقتراح ما قد تتطلبه -بحسب الاقتضاء- من تعديلات.<breakline></breakLine>وتصدر الوثيقة بقرار من الوزير خلال (مائة وثمانين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذ النظام.<breakline></breakLine><strong>المادة السابعة عشرة:<breakline></breakLine></strong>يصدر الوزير اللائحة خلال (مائة وثمانين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ العمل به.<breakline></breakLine><strong>المادة الثامنة عشرة:<breakline></breakLine></strong>يعمل بالنظام بعد (مائة وثمانين) يوماً من تاريخ نشره في الجريدة الرسمية.<breakline></breakLine> 
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

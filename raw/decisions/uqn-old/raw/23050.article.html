@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="15182" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=23050" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=اللائحة التنفيذية لنظام استخدام كاميرات المراقبة الأمنية https://www.uqn.gov.sa/details?p=23050" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=اللائحة التنفيذية لنظام استخدام كاميرات المراقبة الأمنية https://www.uqn.gov.sa/details?p=23050" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/06/شعار وزارة الداخلية.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2023/06/شعار وزارة الداخلية.jpg" alt="اللائحة التنفيذية لنظام استخدام كاميرات المراقبة الأمنية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">اللائحة التنفيذية لنظام استخدام كاميرات المراقبة الأمنية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-11-20
+                        الموافق
+                        09-06-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <div><br /></div></a><div><a id="Anchor-88"></a><strong><a id="Anchor-88"><div>المادة الأولى:</div></a></strong></div><div><br /></div><div>1- تكون للعبارات الواردة في هذه اللائحة، المعاني المبيّنة أمام كل منها في المادة الأولى من النظام.<br /><a id="Anchor-88"><div><br />2- يقصد بالعبارات التالية -أينما وردت في اللائحة- المعاني المبيّنة أمام كل منها:</div></a></div><div><br /></div><div>أ- <strong>المديرية:</strong> مديرية الأمن العام.</div><div><br /></div><div>ب- <strong>المنصة الإلكترونية:</strong> هي المنصة المخصصة من قبل المديرية لتلقي البلاغات وطلبات نقل التسجيلات.</div><div><br /></div><div>ج- <strong>الصالونات النسائية:</strong> هي الأماكن المخصصة لتصفيف الشعر وأنواع التجميل الأخرى.</div><div><br /></div><div>د- <strong>الأندية النسائية:</strong> هي الأندية النسائية المخصصة لممارسة النشاط الرياضي.</div><div><br /></div><div><strong>المادة الثانية:</strong></div><div><br /></div><div>1- يلزم الخاضعون لأحكام النظام بتركيب كاميرات المراقبة الأمنية لتغطي الأماكن الآتية:</div><div><br /></div><div>أ- مداخل المنشأة في مدى رؤية التعرّف على الهوية.</div><div><br /></div><div>ب- المخازن والمستودعات.</div><div><br /></div><div>ج- البهو الرئيسي والممرات في كافة طوابق المنشأة.</div><div><br /></div><div>د- مكاتب الاستقبال في مدى رؤية التعرّف على الهوية.</div><div><br /></div><div>هـ- أجهزة الصراف الآلي.</div><div><br /></div><div>و- أبواب مخارج الطوارئ ونقاط التجمع لحالات الطوارئ وأماكن أجهزة الحريق.</div><div><br /></div><div>ز- مداخل ومخارج مواقف السيارات في مدى رؤية قراءة لوحات المركبات والتعرّف على الهوية.</div><div><br /></div><div>ح- مداخل غرف الاتصالات والشبكات الداخلية وغرف الكهرباء في مدى رؤية التعرّف على الهوية.</div><div><br /></div><div>ط- منطقة نزول وصعود زوار المنشأة من السيارات في مدى رؤية قراءة لوحات المركبات والتعرّف على الهوية.</div><div><br /></div><div>ي- مناطق تفريغ البضائع وتحميلها ومناطق الخدمات.</div><div><br /></div><div>ك- مجمع/ غرفة أسطوانات الغاز والمنطقة المحيطة بها.</div><div><br /></div><div>ل- مجمع/ غرفة الكهرباء والمنطقة المحيطة بها.</div><div><br /></div><div>م- مجمع/ غرفة خزان المياه والمنطقة المحيطة بها.</div><div><br /></div><div>ن- مجمع غرفة التكييف المركزي والمنطقة المحيطة بها.</div><div><br /></div><div>س- محطات الوقود بحيث تغطي مضخات وخزانات الوقود والمناطق المحيطة بها.</div><div><br /></div><div>ع- السلالم والسلالم الكهربائية.</div><div><br /></div><div>ف- المواقع الموضحة في وثيقة الشروط.</div><div><br /></div><div>2- تستثنى المحلات التجارية والاقتصادية –التي تكون داخل (مراكز التسوق المغلقة، والمباني المخصصة للمكاتب)– من شرط تركيب كاميرات المراقبة الأمنية الخارجية للمحلات أو المكاتب.</div><div><br /></div><div>3- يصدر مدير الأمن العام قراراً بإضافة أي موقع أو نشاط أو مرفق يرى الحاجة لإلزامه بتركيب أجهزة أنظمة كاميرات المراقبة الأمنية.</div><div><br /></div><div><strong>المادة الثالثة:</strong></div><div><br /></div><div>يلتزم الخاضعون لأحكام النظام بالإضافة إلى المواصفات الفنية الموضحة في وثيقة الشروط بالضوابط الآتية:</div><div><br /></div><div>أ- تركيب أجهزة أنظمة كاميرات المراقبة الأمنية في أماكن مؤمنة، ونظيفة، وخاضعة للمراقبة المستمرة من قبل المنشأة.</div><div><br /></div><div>ب- يجب أن تكون جميع وسائط التخزين مخصصة لأجهزة أنظمة كاميرات المراقبة الأمنية فقط، مع الالتزام بمتطلبات الهيئة الوطنية للأمن السيبراني عند الربط والتكامل مع الشبكات الأخرى، بعد أخذ موافقة الوزارة.</div><div><br /></div><div>ج- أن تكون إمكانية الوصول إلى أجهزة أنظمة كاميرات المراقبة الأمنية في المنشأة مقصورة على المصرّح لهم بذلك.</div><div><br /></div><div>د- وجود سجل لبيانات دخول وخروج المصرّح لهم بالوصول إلى أجهزة أنظمة كاميرات المراقبة الأمنية.</div><div><br /></div><div>هـ- التبليغ الفوري للمديرية –من خلال المنصة الإلكترونية– عن أي عارض يحول دون عمل أجهزة أنظمة كاميرات المراقبة الأمنية، وإزالة ذلك العارض في أسرع وقت ممكن.</div><div><br /></div><div><strong>المادة الرابعة:</strong></div><div><br /></div><div>1- تصدر المديرية شهادة استيفاء متطلبات تركيب أجهزة أنظمة كاميرات المراقبة الأمنية.</div><div><br /></div><div>2- يجب على الجهات الحكومية المختصة بالترخيص للخاضعين لأحكام النظام بممارسة نشاط ما، عدم الترخيص أو تجديد الترخيص إلا بوجود الشهادة المبيّنة في الفقرة (1) من هذه المادة.</div><div><br /></div><div><strong>المادة الخامسة:</strong></div><div><br /></div><div>1- يلتزم الخاضعون لأحكام النظام بربط أجهزة أنظمة كاميرات المراقبة الأمنية –حسب تصنيف حساسية المواقع (ملحق 1)– بغرف العمليات.</div><div><br /></div><div>2- يقوم مدير الأمن العام بتحديث تصنيف حساسية المواقع، كلما دعت الحاجة إلى ذلك، وينشر التصنيف في الموقع الإلكتروني للوزارة.</div><div><br /></div><div><strong>المادة السادسة:</strong></div><div><br /></div><div>1- يتم إبلاغ المسؤول عن المكان أو النشاط أو المرفق الخاضع لأحكام النظام بوجود بلاغ عن أي حادث أمني من قبل الجهة المختصة بمباشرته، ويؤخذ عليه إقرار خطي بالاحتفاظ بالتسجيلات لحين انتهاء إجراءات التحقيق أو المدة المنصوص عليها في وثيقة الشروط أيهما أطول.</div><div><br /></div><div>2- يجب على المسؤولين عن الأماكن أو الأنشطة أو المرافق الخاضعة لأحكام النظام، عدم تسليم التسجيلات إلا بموجب طلب رسمي من قبل جهات الضبط بوزارة الداخلية، ورئاسة أمن الدولة.</div><div><br /></div><div><strong>المادة السابعة:</strong></div><div><br /></div><div>تكون إجراءات طلب الترخيص لممارسة أي من الأنشطة التي نصت عليها المادة الخامسة من النظام كالآتي:</div><div><br /></div><div>1- استيفاء الشروط المنصوص عليها في وثيقة الشروط.</div><div><br /></div><div>2- التقدم بطلب الترخيص للمديرية.</div><div><br /></div><div>3- تعبئة النموذج المخصص لطلب الحصول على الترخيص.</div><div><br /></div><div>4- إرفاق صورة الهوية إذا كان المتقدم شخصاً طبيعياً، أو صورة الهوية لمالك المؤسسة وسجلها التجاري، وصورة من السجل التجاري وعقد التأسيس إذا كان المتقدم شركة.</div><div><br /></div><div>5- إقرار يفيد بالاطلاع على شروط وضوابط ممارسة النشاط والتعهد بالالتزام بها.</div><div><br /></div><div><strong>المادة الثامنة:</strong></div><div><br /></div><div>1- يتم تركيب كاميرات المراقبة الأمنية في الصالونات النسائية، والأندية النسائية في الأماكن المبيّنة في الفقرات (أ، ب، د، و، ز، ح، ط، ك، ل، م، ن) من المادة الثانية من اللائحة.</div><div><br /></div><div>2- يستثنى من حكم الفقرة (ب) من المادة السادسة من النظام، التصوير لأغراض علمية في غرف العمليات الطبية أو خلافه، بعد أخذ موافقة الوزارة.</div><div><br /></div><div>3- يحظر تفعيل خاصية تسجيل الصوت في كاميرات المراقبة الأمنية إلا بموافقة المديرية.</div><div><br /></div><div>4- يحظر استخدام الكاميرات الحرارية إلا بموافقة المديرية.</div><div><br /></div><div>5- يجب إضافة وتفعيل غطاء الخصوصية (Privacy Mask) لحجب الرؤية والتسجيل عن المواقع التي تتمتع بالخصوصية في الأحوال الآتية:</div><div><br /></div><div>أ- استخدام كاميرات فيها خاصية التحريك والتقريب.</div><div><br /></div><div>ب- عند تركيب كاميرات خارجية على الأسطح يزيد مدى رصدها عن حدود الموقع، أو حدود المبنى، أو حدود العمارة السكنية.</div><div><br /></div><div>ج- استخدام كاميرات ذات مواصفات عالية أو بها خاصية التقريب لمسافة تتجاوز (150) متراً.</div><div><br /></div><div>6- يجب على الخاضعين لأحكام النظام، وضع لوحات تحذيرية –وفق الشكلين الموضحين في وثيقة الشروط– على كافة مداخل ومخارج المنشأة أو النشاط أو المرفق، وفي مكان ظاهر.</div><div><br /></div><div><strong>المادة التاسعة:</strong></div><div><br /></div><div>يتم تقديم طلب نقل التسجيلات –موضحاً فيه المبررات التي تستدعي نقلها– على المنصة الإلكترونية.</div><div><br /></div><div><strong>المادة العاشرة:</strong></div><div><br /></div><div>لا يجوز -لغير الجهات المصرّح لها– الاحتفاظ بالتسجيلات خلافاً للمدة المنصوص عليها في وثيقة الشروط أو معالجة تلك التسجيلات، أو تحليل بياناتها، وتستثنى معالجة وتحليل البيانات دون <a id="Anchor-88"><div>أن يتم (التعرف/ الإفصاح) عن هويات الأشخاص، بعد موافقة المديرية.</div></a></div><div><br /></div><div><strong>المادة الحادية عشرة:</strong></div><div><br /></div><div>تمكن الهيئة السعودية للبيانات والذكاء الاصطناعي وزارة الداخلية ورئاسة أمن الدولة من الاستفادة من أنظمة معالجة وتحليل بث تسجيلات كاميرات المراقبة الأمنية من خلال الربط التقني، عبر أدوات تطوير خاصة على أنظمتهما وفق متطلبات الأعمال للأجهزة الأمنية والميدانية.</div><div><br /></div><div><strong>المادة الثانية عشرة:</strong></div><div><br /></div><div>على موظفي الضبط، أو منسوبي المتعاقد معه –وفق أحكام المادة العاشرة من النظام- حال الشخوص والتفتيش على الأماكن والأنشطة والمرافق المحددة في النظام وهذه اللائحة إذا ضبطت مخالفة، اتخاذ الإجراءات الآتية:</div><div><br /></div><div>أ- تعبئة محضر ضبط مخالفة الذي يجب أن يتضمن على الأقل (بيانات المخالف، وتاريخ ومكان ضبط المخالفة، ونوع المخالفة، وبيانات وتوقيع موظف الضبط، أو الموكلة له مهمة الضبط).</div><div><br /></div><div>ب- أخذ توقيع المسؤول عن المكان، أو النشاط، أو المرفق، على محضر الضبط المشار إليه في الفقرة (أ) من هذه المادة، وفي حال امتناعه أو عدم حضوره فيثبت ذلك في المحضر.</div><div><br /></div><div>ج- يجوز أن يحرر محضر الضبط إلكترونياً.</div><div><br /></div><div>د- يتم رفع المحضر المشار إليه في الفقرة (أ) من هذه المادة إلى اللجنة المشار إليها في المادة الحادية عشرة من النظام خلال مدة لا تتجاوز (عشرة أيام عمل).</div><div><br /></div><div><strong>المادة الثالثة عشرة:</strong></div><div><br /></div><div>لا يجوز ضبط المخالفة المنصوص عليها في الفقرة (1/و) من المادة الثانية عشرة من النظام، إلا من خلال الموظفين المنصوص عليهم في الفقرة (2) من المادة التاسعة من النظام.</div><div><br /></div><div><strong>المادة الرابعة عشرة:</strong></div><div><br /></div><div>على المتعاقد معه وفق أحكام المادة العاشرة من النظام، تأهيل منسوبيه للقيام بمهام الضبط وفق خطة تعتمدها المديرية لهذا الغرض.</div><div><br /></div><div><strong>المادة الخامسة عشرة:</strong></div><div><br /></div><div>تكوَّن اللجنة أو اللجان المشار إليها في المادة الحادية عشرة من النظام بقرار من الوزير في شُرَط المناطق وفق الاحتياج الذي يحدده مدير الأمن العام.</div><div><br /></div><div><strong>المادة السادسة عشرة:</strong></div><div><br /></div><div>يلزم المخالف بإزالة المخالفة الصادرة بحقه، أو تلافيها وفقاً للمدد المحددة في الجدول الآتي:</div><br /><table id="table-1" style="border-collapse: collapse;  border-style: solid;  border-color: #000000;  margin-top: 4px;  margin-bottom: -4px;  width: 782.667px;  height: 166.604px; "><tbody><tr style="border-style: inherit;  border-width: inherit; "><td cell-style-override-1"="" style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px;  background-color: #ebebeb; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">المخالفة</p></td><td cell-style-override-1"="" style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px;  background-color: #ebebeb; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">المدة التي يجب خلالها تلافي المخالفة أو إزالتها</p></td></tr><tr style="border-style: inherit;  border-width: inherit; "><td style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">المخالفة المنصوص عليها في الفقرة (أ، ب، ج) من المادة الثانية عشرة من النظام.</p></td><td style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">ثلاثون يوماً من تاريخ محضر ضبط المخالفة.</p></td></tr><tr style="border-style: inherit;  border-width: inherit; "><td style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">المخالفة المنصوص عليها في الفقرة (د) من المادة الثانية عشرة من النظام.</p></td><td style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">ثلاثون يوماً من تاريخ محضر ضبط المخالفة، وذلك بالاحتفاظ بالتسجيلات لتلك المدة.</p></td></tr><tr style="border-style: inherit;  border-width: inherit; "><td style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">المخالفة المنصوص عليها في الفقرة (هـ، و) من المادة الثانية عشرة من النظام.</p></td><td style="border-style: inherit;  border-width: inherit;  border-color: inherit;  width: 10px;  height: 5px; "><p para-style-override-1"="" xml:lang="en-GB" style="text-align: center">أربع وعشرون ساعة من وقت محضر ضبط المخالفة.</p></td></tr></tbody></table><p para-style-override-5"="" style="text-align: justify"><strong><br /><br />المادة السابعة عشرة:</strong></p><div><br /></div><div>يتم منح المكافأة المالية التشجيعية المنصوص عليها في المادة الخامسة عشرة من النظام وفق الشروط الآتية:</div><div><br /></div><div>1- أن يؤدي البلاغ إلى المساهمة في الكشف على المخالفة.</div><div><br /></div><div>2- ألا يكون المُبلِّغ شريكاً في ارتكاب المخالفة المُبلَّغ عنها.</div><div><br /></div><div>3- ألا تكون المخالفة مبلَّغاً عنها سابقاً.</div><div><br /></div><div>4- ألا يكون المبلِّغ قريباً من الدرجة الأولى لمن ضبط المخالفة المبلَّغ عنها.</div><div><br /></div><div>5- أن يتم استحصال مبلغ المخالفة من المخالف.</div><div><br /></div><div><strong>المادة الثامنة عشرة:</strong></div><div><br /></div><div>يستثنى المبلِّغ من الأحكام الواردة في المادة السابعة عشرة من هذه اللائحة –عند تقرير استحقاق المكافأة التشجيعية– بقرار من الوزير.</div><div><br /></div><div><strong>المادة التاسعة عشرة:</strong></div><div><br /></div><div>1- تُشكَّل لجنة أو أكثر بقرار من الوزير من خمسة أعضاء لا تقل مرتبة كل منهم عن المرتبة العاشرة،  أو ما يعادلها، ويكون رئيسها مؤهلاً نظامياً؛ لدراسة الحالات المرشحة للحصول على المكافأة التشجيعية، ومدى استحقاق كل حالة، ومقدارها، وفق الأنظمة والتعليمات.</div><div><br /></div><div>2- تصدر اللجنة توصياتها بالأغلبية، وتعرض على الوزير للنظر في اعتمادها.</div><div><br /></div><div>3- يعاد تشكيل اللجنة كل (ثلاث) سنوات.</div><div><br /></div><div><strong>المادة العشرون:</strong></div><div><br /></div><div>تُنشر هذه اللائحة في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.</div>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

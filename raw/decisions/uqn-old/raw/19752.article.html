@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="8546" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=19752" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=نظام الوساطة العقارية https://www.uqn.gov.sa/details?p=19752" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=نظام الوساطة العقارية https://www.uqn.gov.sa/details?p=19752" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار.jpg" alt="نظام الوساطة العقارية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">نظام الوساطة العقارية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1443-12-23
+                        الموافق
+                        22-07-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <strong>المادة الأولى:</strong><breakline></breakLine>لغرض تطبيق أحكام النظام، يكون للألفاظ والعبارات الآتية المعاني المبينة أمام كل منها، ما لم يقتضِ السياق غير ذلك:<breakline></breakLine><strong>النظام:</strong> نظام الوساطة العقارية.<breakline></breakLine><strong>اللائحة:</strong> اللائحة التنفيذية للنظام.<breakline></breakLine><strong>الهيئة:</strong> الهيئة العامة للعقار.<breakline></breakLine><strong>المجلس:</strong> مجلس إدارة الهيئة.<breakline></breakLine><strong>الوساطة العقارية:</strong> ممارسة نشاط التوسط في إتمام صفقة عقارية بين أطرافها، وذلك مقابل الحصول على عمولة. ويشمل ذلك الوساطة الإلكترونية من خلال وسائل التقنية، كالمواقع الإلكترونية ومنصات التواصل الاجتماعي ونحوها.<breakline></breakLine><strong>الخدمات العقارية:</strong> الأنشطة المتعلقة بالعقار والتسويق له وإدارته وبيعه وبيع منفعته وتأجيره، ومن ذلك: التسويق العقاري، وإدارة الأملاك، وإدارة المرافق، والمزادات العقارية، والإعلانات العقارية، والاستشارات والتحليلات العقارية.<breakline></breakLine><strong>الخدمات العقارية المكملة:</strong> أنشطة يرخص لها وفق أنظمة خاصة.<breakline></breakLine><strong>الصفقة العقارية:</strong> بيع أو شراء أو تأجير العقار أو منفعته.<breakline></breakLine><strong>عقد الوساطة:</strong> اتفاق بين الوسيط العقاري والطرف المستفيد من الوساطة العقارية، لإتمام صفقة عقارية أو تقديم خدمة عقارية.<breakline></breakLine><strong>الوسيط العقاري:</strong> شخص طبيعي أو اعتباري، مرخص له بممارسة الوساطة العقارية أو تقديم الخدمات العقارية وفقاً لأحكام النظام.<breakline></breakLine><strong>العمولة:</strong> مبلغ يستحقه الوسيط العقاري مقابل الوساطة العقارية.<breakline></breakLine><strong>التسويق العقاري:</strong> ترويج منتج عقاري باستخدام الوسائل الدعائية والإعلانية.<breakline></breakLine><strong>إدارة الأملاك:</strong> تولي الشؤون المالية والإدارية للعقار نيابة عن مالكه أو مالك منفعته.<breakline></breakLine><strong>إدارة المرافق:</strong> تولي الشؤون الفنية للعقار نيابة عن مالكه أو مالك منفعته، مثل إدارة الشبكات الداخلية كالمياه والغاز والكهرباء وتكييف الهواء والهاتف وشبكات الكمبيوتر والتلفاز والصرف الصحي وتصريف مياه الأمطار والتخلص من النفايات والمخلفات وتسليم البريد أو الطرود أو البضائع ونحوها.<breakline></breakLine><strong>المزادات العقارية:</strong> نشاط المزايدة العلنية على عقار من أجل بيعه أو بيع منفعته أو تأجيره، للوصول بثمنه إلى أعلى قدر. ويشمل ذلك المزادات الإلكترونية.<breakline></breakLine><strong>الضمان:</strong> مبلغ يدفعه المستأجر على سبيل الأمانة، لتعويض مالك العقار أو المنفعة عن أي ضرر داخل في ضمانة المستأجر وواقع بسببه.<breakline></breakLine><strong>المادة الثانية:</strong><breakline></breakLine>يهدف النظام إلى تنظيم الوساطة العقارية والخدمات العقارية.<breakline></breakLine><strong>المادة الثالثة:</strong><breakline></breakLine>تسري أحكام النظام على كل من يمارس الوساطة العقارية أو الخدمات العقارية، أو يتعامل بهما، أو يستفيد منهما.<breakline></breakLine><strong>المادة الرابعة:</strong><breakline></breakLine>1- لا تجوز ممارسة الوساطة العقارية ولا تقديم الخدمات العقارية إلا بعد الحصول على ترخيص من الهيئة. وتحدد اللائحة أحكامه، وشروطه، وإجراءاته، ومدته، وتجديده.<breakline></breakLine>2- للوسيط العقاري تقديم خدمات عقارية مكملة، وفقاً للفقرة (6) من المادة (السادسة) من النظام، وذلك بعد الحصول على ترخيص من الجهة المختصة، ووفقاً لما تحدده اللائحة من ضوابط.<breakline></breakLine><strong>المادة الخامسة:</strong><breakline></breakLine>تتولى الهيئة ما يلي:<breakline></breakLine>1- إعداد نماذج العقود الإلزامية والاسترشادية الواردة في النظام.<breakline></breakLine>2- إعداد برامج وآليات للتحفيز على ممارسة الوساطة العقارية والخدمات العقارية المشمولة بأحكام النظام.<breakline></breakLine>3- تحديد الاشتراطات والمواصفات لوسائل التسويق العقاري.<breakline></breakLine>4- إعداد المعايير والضوابط اللازمة لممارسة الوساطة العقارية.<breakline></breakLine>5- إعداد إجراءات ضبط المخالفات، وتلقي البلاغات والشكاوى.<breakline></breakLine><strong>المادة السادسة:</strong><breakline></breakLine>يتولى المجلس المهمات الآتية:<breakline></breakLine>1- اعتماد اللوائح التنظيمية للنشاطات والخدمات المشمولة باختصاصات الهيئة، وفقاً لأحكام النظام.<breakline></breakLine>2- اعتماد المعايير والضوابط اللازمة لممارسة الوساطة العقارية.<breakline></breakLine>3- تحديد المقابل المالي للتراخيص التي تصدرها الهيئة بناءً على النظام وتجديدها.<breakline></breakLine>4- اعتماد إجراءات ضبط المخالفات، وتلقي البلاغات والشكاوى.<breakline></breakLine>5- تحديد الخدمات العقارية التي يمكن للوسيط العقاري تقديمها، وضوابط ذلك وشروطه.<breakline></breakLine>6- تحديد الخدمات العقارية المكملة التي يمكن للوسيط العقاري تقديمها، وذلك بالاتفاق مع الجهات المرخصة لها.<breakline></breakLine><strong>المادة السابعة:</strong><breakline></breakLine>1- يجب أن يكون عقد الوساطة مكتوباً، وأن يودع الوسيط نسخة من العقد لدى الهيئة، ولا يُحتج به إلا بذلك، وتحدد اللائحة إجراءات الإيداع.<breakline></breakLine>2- يجب أن يكون عقد الوساطة محدد المدة، وإذا لم يُتفق عليها في العقد فتكون (تسعين) يوماً من تاريخ إبرامه.<breakline></breakLine><strong>المادة الثامنة:</strong><breakline></breakLine>للوسيط العقاري التعاقد مع وسيط عقاري آخر أو أكثر، للتوسط في العقار محل عقد الوساطة وفقاً لأحكامه، ما لم ينص في العقد على غير ذلك.<breakline></breakLine><strong>المادة التاسعة:</strong><breakline></breakLine>على الوسيط العقاري عند إبرام عقد الوساطة مع مالك العقار أو مالك المنفعة، الحصول على صورة من إثبات ملكية العقار أو ملكية المنفعة، والمعلومات، والوثائق التي تحددها اللائحة.<breakline></breakLine><strong>المادة العاشرة:</strong><breakline></breakLine>يلتزم الوسيط العقاري بما يأتي:<breakline></breakLine>1- ممارسة نشاط الوساطة العقارية بنفسه إذا كان شخصاً طبيعياً، أو بوساطة المدير المسؤول أو أحد تابعيه المرخص له إذا كان شخصاً معنوياً.<breakline></breakLine>2- عدم القيام بأي فعل أو الامتناع عن أي فعل، يكون من شأنه الإضرار بمصالح المتعاملين معه، أو يتعارض مع أحكام النظام.<breakline></breakLine>3- إبلاغ الهيئة عن أي تعديل أو تغيير متعلق بممارسة نشاط الوساطة العقارية.<breakline></breakLine>4- عدم إفشاء سرٍّ من أسرار الصفقات محل الوساطة.<breakline></breakLine>5- أن يبذل العناية اللازمة للتحقق من صحة المعلومات التي يحصل عليها بناءً على المادة (التاسعة) من النظام.<breakline></breakLine>6- الإفصاح -عند عرضه للعقار- عن المعلومات التي حصل عليها بناءً على المادة (التاسعة) من النظام، وعدم تقديم أي معلومة مضللة بشأن العقار.<breakline></breakLine>7- بيان اسمه ورقم الترخيص، في أي إعلان، أو منشور متعلق بالعقار.<breakline></breakLine>8- ممارسة نشاطه بشفافية ومصداقية، وتقديم الخدمات بجودة وكفاية.<breakline></breakLine><strong>المادة الحادية عشرة:</strong><breakline></breakLine>على الوسيط العقاري تسجيل جميع عقود الوساطة التي يبرمها، وجميع الصفقات العقارية التي يتمها، في المنصة الإلكترونية الخاصة بها، وفقاً لما تحدده اللائحة.<breakline></breakLine><strong>المادة الثانية عشرة:</strong><breakline></breakLine>1- يتسلم الوسيط العقاري الضمان -إن وجد- ويسلمه للهيئة أو من تخوله، ويحفظ لديها إلى حين إعادة تسليم العقار دون أضرار، ويعاد الضمان -أو ما تبقى منه بعد اقتطاع قيمة الأضرار- إلى المستأجر، وتحدد اللائحة ما يتعلق بذلك.<breakline></breakLine>2- كل خلاف ينشأ بين المؤجر والمستأجر في شأن الضمان وتقدير الأضرار التي يشملها؛ يحل ابتداءً عن طريق خبراء متخصصين -تحددهم الهيئة- بموافقة الطرفين على ذلك، ويتحمل الطرفان أتعابهم مناصفة، فإن لم يتفق الطرفان على قبول حل الخبراء فإن لهما الحق في اللجوء إلى المحكمة المختصة.<breakline></breakLine><strong>المادة الثالثة عشرة:</strong><breakline></breakLine>1- يحدد مبلغ عربون الصفقة العقارية التي تتم عن طريق الوسيط العقاري، بالاتفاق بين أطرافها؛ بما لا يتجاوز (5%) من قيمتها، وفي حال تجاوز هذه النسبة عُد المبلغ مقدم ثمن للصفقة.<breakline></breakLine>2- لا يُعد المبلغ الذي دفعه المشتري أو المستأجر عربوناً إلا إذا نص على ذلك كتابة، وإلا فهو مقدم ثمن لا يستحقه البائع أو المؤجر إذا فُسخ العقد.<breakline></breakLine>3- على البائع أو المؤجر حال تسلم العربون إتمام الصفقة، وإذا تعثر إتمامها بسبب من المشتري أو المستأجر دون وجود عيب في العقار، فلا يعاد العربون، وإن كان سبب التعثر لا يعود إلى أي منهما، فيلزم إعادة العربون إلى من دفعه.<breakline></breakLine>4- لا يجوز للوسيط العقاري الاحتفاظ بالعربون ضماناً لحقه.<breakline></breakLine><strong>المادة الرابعة عشرة:</strong><breakline></breakLine>1- تتحدد عمولة الوساطة العقارية بنسبة (2,5%) من قيمة الصفقة إن كانت بيعاً، ومن قيمة إيجار السنة الأولى فقط إن كانت إيجاراً، ما لم يتفق أطراف عقد الوساطة -كتابة- على غير ذلك.<breakline></breakLine>2- يتحمل دفع العمولة الطرف المتعاقد مع الوسيط العقاري في عقد الوساطة.<breakline></breakLine>3- في حال أبرم الوسيط العقاري عقد وساطة مع أكثر من طرف من أطراف الصفقة العقارية الواحدة؛ فلا يجوز أن يتجاوز مجموع ما يتقاضاه من عمولة النسبة المحددة للعمولة في الفقرة (1) من هذه المادة، وتحدد اللائحة طريقة تحمل الأطراف العمولة في هذه الحالة، ما لم ينص في العقد على غير ذلك.<breakline></breakLine><strong>المادة الخامسة عشرة:</strong><breakline></breakLine>يستحق الوسيط العقاري العمولة في الحالات الآتية:<breakline></breakLine>1- إتمام الصفقة العقارية التي توسط بها، وفقاً لعقد الوساطة، أثناء مدة سريانه، أو خلال مدة لا تتجاوز (شهرين) من انتهاء العقد، على أن يثبت وساطته في هذه الحالة.<breakline></breakLine>2- عدم إتمام الصفقة العقارية، واستحقاق البائع أو المؤجر للعربون، وتحدد اللائحة النسبة والضوابط المتعلقة بذلك.<breakline></breakLine><strong>المادة السادسة عشرة:</strong><breakline></breakLine>1- لا يجوز للوسيط العقاري تسلم أي مبلغ من أي من الأطراف المتعاقد معهم لمصلحة أي منهم إلا بالقدر الذي يتطلبه القيام بعمله، وفقاً لما تحدده اللائحة.<breakline></breakLine>2- لا يجوز للوسيط العقاري التصرف في أي مبلغ تسلمه وفقاً للفقرة (1) من هذه المادة إلا في الأغراض المخصصة له.<breakline></breakLine>3- تضع الهيئة ضوابط لتعامل الوسيط العقاري مع المبالغ التي يستلمها من أي من الأطراف المتعاقد معهم.<breakline></breakLine><strong>المادة السابعة عشرة:</strong><breakline></breakLine>1- تباشر الهيئة مهمات الرقابة والتفتيش والضبط لتنفيذ أحكام النظام، ويجوز لها أن تستعين بمن تراه من الجهات العامة أو الخاصة لتأدية هذه المهمات، وتحدد اللائحة الإجراءات اللازمة لذلك.<breakline></breakLine>2- يتولى المكلّف بالرقابة والتفتيش والضبط ضبط ما يقع من مخالفات لأحكام النظام، وفقاً لإجراءات الضبط التي تحددها اللائحة.<breakline></breakLine>3- يلتزم كل من يمارس نشاط الوساطة العقارية أو الخدمات العقارية بتمكين المكلّف بالرقابة والتفتيش والضبط من أداء أعماله وتسهيل مهماته، ويشمل ذلك دخول مقر عمله، وتزويده بما يطلب من مستندات أو معلومات متصلة بأحكام النظام.<breakline></breakLine><strong>المادة الثامنة عشرة:</strong><breakline></breakLine>يُعد من مخالفات أحكام النظام ارتكاب أي من الأفعال الآتية:<breakline></breakLine>1- ممارسة نشاط الوساطة العقارية والخدمات العقارية دون ترخيص.<breakline></breakLine>2- تقديم معلومات غير صحيحة للحصول على ترخيص لممارسة نشاط الوساطة العقارية والخدمات العقارية.<breakline></breakLine>3- تقديم معلومات مضللة أو إخفاء معلومات جوهرية في شأن العقار محل الوساطة أو الخدمات العقارية.<breakline></breakLine><strong>المادة التاسعة عشرة:</strong><breakline></breakLine>1- يعاقب كل من يخالف أي حكم من أحكام النظام، بعقوبة أو أكثر من العقوبات الآتية:<breakline></breakLine>أ- الإنذار.<breakline></breakLine>ب- تعليق الترخيص لمدة لا تتجاوز (سنة).<breakline></breakLine>ج - إلغاء الترخيص.<breakline></breakLine>د - غرامة لا تتجاوز (200.000) مائتي ألف ريال.<breakline></breakLine>2- تجوز مضاعفة الغرامة المحكوم بها في حال تكرار المخالفة خلال (ثلاث) سنوات من ارتكابها.<breakline></breakLine>3- تحدد اللائحة تصنيف المخالفات والعقوبات المقررة لها بناءً على الفقرة (1) من هذه المادة.<breakline></breakLine>4- يحق لمن أُلغي ترخيصه التقدم بطلب ترخيص جديد وفق الإجراءات النظامية بعد مضي (ثلاث) سنوات من تاريخ الإلغاء.<breakline></breakLine><strong>المادة العشرون:</strong><breakline></breakLine>1- تكوَّن بقرار من رئيس المجلس لجنة (أو أكثر) من ثلاثة أعضاء -على الأقل- يكون أحدهم من المختصين في الشريعة أو الأنظمة، تتولى النظر في مخالفات أحكام النظام، وإيقاع العقوبات المنصوص عليها في المادة (التاسعة عشرة) من النظام، وتصدر قراراتها بالأغلبية، ويعتمدها الرئيس التنفيذي للهيئة. وتحدد اللائحة إجراءات عمل اللجنة.<breakline></breakLine>2- يجوز لمن صدر بحقه قرار العقوبة التظلم منه لدى الجهة القضائية المختصة خلال (ثلاثين) يوماً من إبلاغه بقرار العقوبة.<breakline></breakLine><strong>المادة الحادية والعشرون:</strong><breakline></breakLine>إذا شكّل ارتكاب أي مخالفة لأحكام النظام مخالفة أخرى يعاقب عليها نظام آخر؛ فتطبق العقوبة الأشد.<breakline></breakLine><strong>المادة الثانية والعشرون:</strong><breakline></breakLine>يلغي النظام لائحة تنظيم المكاتب العقارية، الصادرة بقرار مجلس الوزراء رقم (334) وتاريخ 7 /3/ 1398هـ.<breakline></breakLine><strong>المادة الثالثة والعشرون:</strong><breakline></breakLine>يصدر المجلس اللائحة خلال (مائة وثمانين) يوماً من تاريخ صدور النظام، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ نفاذ النظام.<breakline></breakLine><strong>المادة الرابعة والعشرون:</strong><breakline></breakLine>يعمل بالنظام بعد (مائة وثمانين) يوماً من تاريخ نشره في الجريدة الرسمية.
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

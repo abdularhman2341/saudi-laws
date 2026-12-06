@@ -1,0 +1,180 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="2987" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=17891" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=اللائحة التنفيذية لمنع ومعالجة تلوث التربة https://www.uqn.gov.sa/details?p=17891" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=اللائحة التنفيذية لمنع ومعالجة تلوث التربة https://www.uqn.gov.sa/details?p=17891" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-البيئة-والمياه-والزراعة-1.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-البيئة-والمياه-والزراعة-1.jpg" alt="اللائحة التنفيذية لمنع ومعالجة تلوث التربة" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">اللائحة التنفيذية لمنع ومعالجة تلوث التربة</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1442-11-22
+                        الموافق
+                        02-07-2021
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph {"align":"center"} --><breakline></breakLine><p class="has-text-align-center">لنظام البيئة الصادر بالمرسوم الملكي رقم (م/165) وتاريخ 19 /11 /1441هـ</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (1)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>–التعريفات</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يقصد بالألفاظ والعبارات الآتية - أينما وردت في هذه اللائحة - المعاني المبينة أمام كل منها، ما لم يقتض السياق غير ذلك:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>النظام:</strong> نظام البيئة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>اللوائح:</strong> اللوائح التنفيذية للنظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>اللائحة:</strong> اللائحة التنفيذية لمنع ومعالجة تلوث التربة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الوزارة:</strong> وزارة البيئة والمياه والزراعة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الوزير:</strong> وزير البيئة والمياه والزراعة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>المركز:</strong> المركز الوطني للرقابة على الالتزام البيئي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الجهة المختصة:</strong> الوزارة أو أي من المراكز الوطنية لقطاع البيئة، كل بحسب اختصاصه.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>المفتشون:</strong> موظفون يصدر بتحديدهم قرار من الوزير أو رئيس مجلس إدارة المركز للتفتيش والرقابة البيئية وضبط مخالفات أحكام النظام واللوائح والتحقيق فيها وإثباتها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الشخص:</strong> أي شخص ذو صفة طبيعية أو اعتبارية عامة أو خاصة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التربة الخشنة (الرمل والحصى):</strong> تربة ذات متوسط حجم حبيبات يبلغ 75 ميكرون أو أكبر.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التربة الناعمة (الطمي والطين):</strong> تربة ذات متوسط حجم حبيبات أقل من 75 ميكرون.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>تلوث التربة (التربة الملوثة):</strong> تدني مستوى جودة التربة نتيجة وجود مادة أو أكثر من المواد أو العوامل بكميات أو تركيزات غير اعتيادية؛ والذي قد يؤدي بطريق مباشر أو غير مباشر إلى الإضرار بصحة الإنسان و/أوالكائنات الفطرية الحيوانية و/أو الغطاء النباتي و/أو الموارد المائية السطحية والجوفية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>تلوث البيئة:</strong> وجود مادة أو أكثر من المواد أو العوامل بكميات أو صفات معينة لمدة زمنية؛ تؤدي بطريق مباشر أو غير مباشر إلى الإضرار بالبيئة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التدهور البيئي:</strong> إضرار شديد بالأوساط البيئية بسبب استنزاف الموارد الطبيعية، أو تدمير الموائل البيئية، أو انقراض الحياة الفطرية، أو تلوث الأوساط البيئية، وتدني مستوى جودة الهواء والمياه والتربة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>التعويضات:</strong> ما يدفعه المتسبب بالإضرار، أو التلوث، أو التدهور البيئي؛ لجبر الضرر المترتب جراء ذلك الإضرار، أو التلوث، أو التدهور البيئي، أو إزالته، وتشمل تكاليف إعادة التأهيل البيئي التي يدفعها حال تعذر قيامه بإعادة التأهيل البيئي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>المناطق الحساسة بيئياً:</strong> مناطق ذات أهمية بيئية تؤدي في حال تدهورها إلى انعكاسات بيئية سلبية وتشمل: المناطق المحمية، والمنتزهات، والغابات، والأراضي الرطبة، والمناطق ذات الأهمية للطيور، والمانجروف، والمواقع ذات المناظر الطبيعية، ومناطق مساقط وتجمعات المياه وجريانها، وشواطئ البحر، والممرات المائية، وطبقات المياه الجوفية، أو أي منطقة/ مناطق يتم تحديدها أو إعلانها من قبل الدولة أو الوزارة أو المراكز الوطنية للبيئة بأنها مناطق حساسة بيئياً.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>المستقبلات الحساسة:</strong> المستقبلات المحتمل تأثرها بشكل ملحوظ من النشاط أو المشروع بحكم موقعها الجغرافي القريب منه أو طبيعتها الحساسة وتشمل: المكونات البيئية، والكائنات الحية، والمواقع الأثرية والثقافية والدينية، والفئات المجتمعية؛ (على سبيل المثال الكائنات المهددة بالانقراض، والمستشفيات، ودور العجزة، والمدارس، والمجمعات السكنية وغيرها).</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>إعادة التأهيل البيئي:</strong> كل إجراء يتم على موقع متدهور بيئياً، أو ألحق به ضرر بيئي، لإعادته إلى حالته الطبيعية من التوازن البيئي، وفقاً للمعايير التي تحددها الجهة المختصة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>معالجة المواقع الملوثة:</strong> كل إجراء يتم على موقع ملوث لإعادته إلى حالته الطبيعية من التوازن البيئي، وفقاً للمعايير التي تحددها الجهة المختصة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الملوِث:</strong> الشخص أو النشاط المسبب للتلوث البيئي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (2)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>–نطاق التطبيق</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>تسري أحكام هذه اللائحة على جميع الأشخاص في المملكة وأنشطتهم ضمن إقليم المملكة لحماية التربة من التلوث بما يشمل الإجراءات الوقائية لمنع التلوث ومعالجة التربة بعد التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (3)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>–نطاق عمل المركز بشأن منع ومعالجة تلوث التربة</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يتولى المركز المهام والمسؤوليات المتعلقة بمنع ومعالجة التربة الملوثة ومنها:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- إعداد القواعد والاشتراطات والضوابط للتعامل مع المواقع ذات التربة الملوثة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- إعداد وتنفيذ خطط وطنية تهدف إلى منع تلوث التربة والحد من آثاره.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- الرصد والتقييم الدوري لتلوث التربة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- التنسيق مع الجهات ذات العلاقة لإعداد قاعدة بيانات متكاملة عن تصنيف وجودة التربة بالمملكة، وتحديثها بشكل دوري.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>5- اعداد المعايير المتعلقة باستخدامات التربة والموقع بعد معالجة التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>6- تحديد المواقع ذات التربة الملوثة التي لم يتم تحديد المسؤول عن تلوثها والتنسيق مع الجهات ذات العلاقة لوضع وتنفيذ خطط إعادة تأهيل هذه المواقع.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>7- إصدار قائمة بالمبيدات والأسمدة ومحسنات التربة التي تؤدي إلى تلوث التربة والتي يحظر استخدامها، بالتنسيق مع وكالة الوزارة للزراعة والهيئة العامة للغذاء والدواء والمركز الوطني لتنمية الغطاء النباتي ومكافحة التصحر وأي جهة معنية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>8- رصد مؤشرات تلوث التربة، ونشرها وفق ما تحدده الوزارة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>9- إعداد التقارير الوطنية بشأن مستويات تلوث التربة والاجراءات المتخذة للحد من تلوثها واجراءات إعادة تأهيل المواقع الملوثة، ونشرها وفق ما تحدده الوزارة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>10- إعداد وتنفيذ برامج للدراسات والبحوث المتعلقة بحماية التربة من التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>11- تنظيم نشاطات الإرشاد البيئي فيما يتعلق بحماية التربة من التلوث، بما فيها عقد الدورات والندوات وجلسات العمل المتخصصة والحملات الإعلامية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>12- التفتيش والمراقبة وضبط مخالفات هذه اللائحة؛ والتنسيق مع الجهات الأمنية بوزارة الداخلية عند الحاجة فيما يتعلق بأعمال ضبط المخالفين.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (4)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>–مقاييس حماية التربة من التلوث</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يوضح الملحق رقم (1) لهذه اللائحة مقاييس حماية التربة من التلوث بحسب تصنيف حجم حبيبات التربة (التربة الخشنة والتربة الناعمة) وبحسب أنواع استخدام الأراضي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- تُمثل هذه المقاييس مستويات الملوثات في التربة التي إذا تم تجاوزها تُعتبر المواقع ذات تربة ملوثة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- على جميع الأشخاص الالتزام بهذه المقاييس وعدم التسبب في تلويث التربة بأي شكل ومعالجة التلوث واعادة تأهيل المواقع الملوثة وفقاً لهذه المقاييس وما يحدده المركز.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (5)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:list --><breakline></breakLine><ul><li><strong>تحديد المواقع ذات التربة الملوثة</strong></li></ul><breakline></breakLine><!-- /wp:list --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يقوم المركز بإعداد وتنفيذ برنامج وطني لرصد ومراقبة تلوث التربة في جميع أنحاء المملكة (بالتنسيق مع الجهات ذات العلاقة)، على أن يشمل البرنامج ما يلي كحد أدنى:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- كيفية تحديد المواقع المشتبه بتلوثها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- مؤشرات التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- مواقع وفترات أخذ العينات والجداول الزمنية لأخذ العينات.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>د- متطلبات التحقق من النتائج وتفسيرها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>هـ- مسؤوليات طاقم العمل والمؤهلات الضرورية لهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>و- متطلبات توثيق وإدارة السجلات.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ز- إجراءات ضمان الجودة/مراقبة الجودة لعمليات الرصد.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ح- متطلبات الإبلاغ عن مواقع التربة الملوثة ومصادر التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- عند رصد موقع/مواقع تربة ملوثة، يقوم المركز بإجراء تحقيق ودراسات فنية لتحديد</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>مصدر/مصادر التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- إذا تبين من التحقيق أن التلوث ناتج عن اشتراك العديد من المصادر التي تعمل في حدود متطلبات واشتراطات التصاريح والتراخيص البيئية الخاصة بها، للمركز اتخاذ الإجراءات المناسبة بالتنسيق مع الجهة/الجهات المشرفة ومنها:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- إيقاف مصدر/مصادر التلوث والمعالجة من قبل الأشخاص ذوي العلاقة وفقاً للائحة التنفيذية لإعادة التأهيل البيئي للمواقع المتدهورة ومعالجة المواقع الملوثة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- الإشراف والمتابعة لعمليات الحد من انتشار التلوث بالموقع/ المواقع، والتنسيق مع الجهات ذات العلاقة في حال تجاوز الوضع لقدرات وامكانات مصدر/مصادر التلوث.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- تنفيذ برنامج مراقبة مناسب للالتزام البيئي من قبل المصدر/المصادر.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>د- وضع خطة عمل ومتابعة تطبيقها من أجل الحد من تلوث التربة ومعالجة التربة الملوثة وإعادة التأهيل البيئي وفقاً للائحة التنفيذية لإعادة التأهيل البيئي للمواقع المتدهورة ومعالجة المواقع الملوثة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (6)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:list --><breakline></breakLine><ul><li><strong>دور الأشخاص بشأن منع وحماية التربة من التلوث</strong></li></ul><breakline></breakLine><!-- /wp:list --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>على جميع الأشخاص الالتزام بأحكام هذه اللائحة، وفقاً للآتي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- اتخاذ التدابير المناسبة لمنع تلوث التربة أو احتمالية حدوث ذلك، واتخاذ التدابير اللازمة للحد من انتشاره ومعالجة مصدره.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- إعادة تأهيل المواقع ذات التربة الملوثة وفقاً للائحة التنفيذية لإعادة التأهيل البيئي للمواقع المتدهورة ومعالجة المواقع الملوثة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- إعداد سجلات محدثة تبين الإجراءات والتدابير التي تم اتخاذها بشأن تلوث التربة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- تقديم المعلومات والبيانات المتعلقة بمستويات تلوث التربة عندما يطلبها المركز في أي وقت.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>5- إخطار المركز بأية تغييرات في مستويات ملوثات التربة، وما تم اتخاذه من تدابير علاجية ووقائية في هذا الشأن.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (7)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>–المحظورات</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- يحظر ممارسة أي نشاط أو أنشطة أو أفعال قد تؤدي بصورة مباشرة أو غير مباشرة إلى الإضرار بالتربة أو تلويثها أو التأثير سلباً على الانتفاع بها أو إتلاف خصائصها الطبيعية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- يحظر عدم اتخاذ التدابير المناسبة لمنع تلوث التربة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- يحظر عدم اتخاذ التدابير اللازمة للحد من انتشار التلوث ومعالجة مصدر التلوث في حال حدوثه.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>4- يحظر عدم الالتزام بالمقاييس المحددة في هذه اللائحة عند معالجة التربة الملوثة وإعادة التأهيل البيئي للمواقع الملوثة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>5- يحظر عدم تقديم سجلات محدثة تبين الإجراءات والتدابير التي تم اتخاذها بشأن تلوث التربة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>6- يحظر تقديم أية معلومات أو بيانات أو سجلات غير صحيحة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>7- يحظر عدم ابلاغ المركز فور رصد تلوث للتربة ضمن أنشطتهم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"textColor":"vivid-cyan-blue"} --><breakline></breakLine><p class="has-vivid-cyan-blue-color has-text-color"><strong>المادة (8)</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>–ضبط المخالفات وإيقاع العقوبات</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>يتم ضبط مخالفات أحكام هذه اللائحة وإيقاع العقوبات الموضحة في الجدول (1) وفقاً للائحة التنفيذية لضبط المخالفات وإيقاع العقوبات لنظام البيئة مع مراعاة الآتي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>1- تقدر قيمة غرامة المخالفات الجسيمة وفقاً لدرجة الضرر والأهمية الطبيعية للموقع المتضرر ومساحته ونوع المستقبلات المتضررة والآثار الاقتصادية والاجتماعية المترتبة على ذلك الضرر.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>2- يكون تقدير غرامة المخالفات الجسيمة المذكورة في البند (1) من هذه المادة من خلال لجنة تشكل من المختصين والمؤهلين بقرار من الرئيس التنفيذي للمركز.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>3- تكون المخالفة جسيمة إذا تحقق فيها أياً مما يأتي:</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>أ- الأفعال الواردة في المادة الخامسة والثلاثين من النظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ب- الأفعال التي تؤدي إلى تدهور بيئي.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>ج- الأفعال التي تؤدي إلى الإضرار بالمستقبلات الحساسة أو المناطق الحساسة بيئياً.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph {"align":"center","textColor":"vivid-red"} --><breakline></breakLine><p class="has-text-align-center has-vivid-red-color has-text-color"><strong>”تتمة اللائحة مرفقة نسخة PDF“</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine>
+                        <a href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/07/اللائحة-التنفيذية-لمنع-ومعالجة-تلوث-التربة.pdf" class="downloadPdfButton" target="_blank" download>
+                            تنزيل الملف
+                        </a>
+                        <br>
+                        <iframe src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/07/اللائحة-التنفيذية-لمنع-ومعالجة-تلوث-التربة.pdf" width="100%" height="800px"></iframe>
+                    
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

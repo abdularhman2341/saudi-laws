@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="12620" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=21118" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=لائحة الاستشارات السياحية https://www.uqn.gov.sa/details?p=21118" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=لائحة الاستشارات السياحية https://www.uqn.gov.sa/details?p=21118" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-السياحة.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-السياحة.jpg" alt="لائحة الاستشارات السياحية" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">لائحة الاستشارات السياحية</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-6-01
+                        الموافق
+                        25-12-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center"><strong>الفصل الأول: أحكام تمهيدية</strong></p><breakline></breakLine><strong>المادة الأولى:<breakline></breakLine></strong>يقصد بالكلمات والعبارات الآتية -أينما وردت في هذه اللائحة- المعاني الموضحة أمام كل منها، ما لم يقضِ سياق النص خلاف ذلك:<breakline></breakLine><strong>النظام:</strong> نظام السياحة.<breakline></breakLine><strong>اللائحة:</strong> لائحة الاستشارات السياحية.<breakline></breakLine><strong>الوزارة:</strong> وزارة السياحة.<breakline></breakLine><strong>الوزير:</strong> وزير السياحة.<breakline></breakLine><strong>الاستشارات السياحية: </strong>تقديم الآراء والمشورة والدراسات والتوصيات ونحوها، التي تكون مبنية على الخبرات العلمية والعملية، في الأنشطة السياحية.<breakline></breakLine><strong>الترخيص</strong>: وثيقة تصدرها الوزارة تمكّن صاحبها من ممارسة نشاط الاستشارات السياحية.<breakline></breakLine><strong>المرخص له:</strong> كل شخص ذي صفة طبيعية أو اعتبارية حاصل على ترخيص من الوزارة وفقاً للنظام.<breakline></breakLine><strong>مكتب الاستشارات السياحية: </strong>المكان الذي يزاول من خلاله المرخص له نشاط الاستشارات السياحية، سواءً كان مكتباً أو موقعاً إلكترونياً.<breakline></breakLine><strong>المكتب الرئيسي:</strong> مكتب الاستشارات السياحية الذي يتم من خلاله إدارة وتنظيم المكتب الفرعي التابع للمرخص له.<breakline></breakLine><strong>المكتب الفرعي:</strong> مكتب الاستشارات السياحية الذي يتبع المكتب الرئيسي إدارياً وتنظيمياً.<breakline></breakLine><strong>أدلة الإجراءات: </strong>وثيقة تتضمن التعليمات، أو الإرشادات، أو المعايير، أو غيرها لتحديد الإجراءات التفصيلية المكملة للائحة وفق أحكام النظام ولوائحه.<breakline></breakLine><strong>العنوان الرسمي: </strong>العنوان المسجل في الترخيص، أو العنوان الوطني، أو وسائل التواصل الخاصة بممارس النشاط -بمختلف أنواعها- التي تحصلت عليه الوزارة.<breakline></breakLine><strong>المادة الثانية:<breakline></breakLine></strong>تنظم اللائحة نشاط الاستشارات السياحية، وتحدد ضوابط الحصول على الترخيص اللازم لممارسته وشروطه ومتطلباته وإجراءاته، والالتزامات المستمرة الواجب اتباعها، والأحكام العامة.<breakline></breakLine><p style="text-align: center"><strong>الفصل الثاني: الترخيص</strong></p><breakline></breakLine><strong>المادة الثالثة:<breakline></breakLine></strong>لا تجوز ممارسة نشاط الاستشارات السياحية دون الحصول على الترخيص، أو بعد انتهائه، أو إلغائه، أو خلال فترة تعليقه.<breakline></breakLine><strong>المادة الرابعة:<breakline></breakLine></strong>ينقسم الترخيص لنشاط الاستشارات السياحية إلى نوعين هما:<breakline></breakLine>1- ترخيص أفراد.<breakline></breakLine>2- ترخيص مكاتب.<breakline></breakLine>ويصدر بقرار من الوزير -أو من يفوضه- فئات للترخيص -بنوعيه-، ويحدد القرار المؤهلات العلمية والخبرات العملية المطلوبة لكل فئة ومجاله وآليات تطبيقه، وينشر القرار في الموقع الإلكتروني الرسمي للوزارة ويعمل به من تاريخ نشره.<breakline></breakLine><strong>المادة الخامسة:<breakline></breakLine></strong>يشترط فيمن يتقدم بطلب ترخيص أفراد من الوزارة الآتي:<breakline></breakLine>1- أن يكون سعودي الجنسية.<breakline></breakLine>2- أن يكون مسموحاً له بممارسة نشاط الاستشارات السياحية وفقاً للأنظمة واللوائح ذات العلاقة.<breakline></breakLine>3- أن يكون حاصلاً على المؤهل العلمي والخبرة العملية المحددة للفئة المطلوبة.<breakline></breakLine>وعلى مقدم الطلب تعبئة النموذج الخاص بطلب الترخيص المعد من الوزارة.<breakline></breakLine><strong>المادة السادسة:<breakline></breakLine></strong>يشترط عند التقدم بطلب ترخيص مكاتب من الوزارة توفير الآتي:<breakline></breakLine>1- سجل تجاري ساري المفعول يتضمن نشاط الاستشارات السياحية.<breakline></breakLine>2- ترخيص ساري المفعول من وزارة الشؤون البلدية والقروية والإسكان أو الجهة المختصة -بحسب الأحوال-، أو توثيق الموقع الإلكتروني لمن يقدم الخدمة إلكترونياً فقط.<breakline></breakLine>3- ما يثبت الخبرة العملية للفئة المطلوبة.<breakline></breakLine>4- البيانات الرسمية لمقدم الطلب ومن يمثله في تعاملاته مع الوزارة فيما يخص النشاط -إن وجد-، وبيانات المكتب.<breakline></breakLine>5- ما يثبت حق استخدام العلامة التجارية -إن وجدت-.<breakline></breakLine>وعلى مقدم الطلب تعبئة النموذج الخاص بطلب الترخيص المعد من الوزارة.<breakline></breakLine><strong>المادة السابعة:<breakline></breakLine></strong>على الوزارة -بعد توفير الاشتراطات الواردة في المادتين (الخامسة) أو (السادسة) من اللائحة- في مقدم طلب الترخيص، وسداده المقابل المالي وفق جدول المقابل المالي المرفق بهذه اللائحة، إصدار الترخيص.<breakline></breakLine><strong>المادة الثامنة:<breakline></breakLine></strong>1- يجب أن يحتوي الترخيص على بيانات المرخص له، ونوع الترخيص وفئته، وتاريخ إصداره وانتهائه، وأي معلومة أخرى تحددها الوزارة.<breakline></breakLine>2- لا تزيد مدة سريان الترخيص على (3) سنوات، قابلة للتجديد.<breakline></breakLine><strong>المادة التاسعة:<breakline></breakLine></strong>يجب الحصول على ترخيص مستقل لكل مكتب فرعي، ويكون بذات فئة المكتب الرئيسي.<breakline></breakLine><strong>المادة العاشرة:<breakline></breakLine></strong>1- على المرخص له -في حال رغبته بتجديد الترخيص- التقدم للوزارة خلال (60) يومًا قبل انتهائه، مع توفير الاشتراطات للتجديد حسب الآتي:<breakline></breakLine>أ- التعهد بتوفر الاشتراطات المحددة في المادتين (الخامسة) أو (السادسة) من اللائحة بحسب نوع الترخيص.<breakline></breakLine>ب- سداد المقابل المالي وفق جدول المقابل المالي المرفق بهذه اللائحة.<breakline></breakLine>2- بعد استيفاء ما تضمنته الفقرة (1) من هذه المادة، تصدر الوزارة الترخيص المجدد، ويسري التجديد من تاريخ انتهاء الترخيص السابق لمدة لا تتجاوز (3) سنوات.<breakline></breakLine><strong>المادة الحادية عشرة:<breakline></breakLine></strong>على المرخص له الحصول على موافقة الوزارة، وسداد المقابل المالي وفق جدول المقابل المالي المرفق بهذه اللائحة -إن وجد- قبل القيام بأي من الآتي:<breakline></breakLine>1- إغلاق مكتب الاستشارات السياحية بشكل مؤقت، أو دائم لإيقاف ممارسة النشاط وإلغاء الترخيص، على أن يبلِّغ المكتبُ كلَّ من تأثر بهذا الإغلاق، وإنهاء جميع الالتزامات القائمة خلال فترة الإغلاق.<breakline></breakLine>2- التوقف المؤقت أو الدائم عن ممارسة النشاط وإلغاء الترخيص للأفراد، على أن يبلِّغ كلَّ من تأثر بهذا الإغلاق، وإنهاء جميع الالتزامات القائمة خلال فترة الإغلاق.<breakline></breakLine>3- تغيير موقع مكتب الاستشارات السياحية.<breakline></breakLine>4- إلغاء السجل التجاري، أو الاسم التجاري، أو العلامة التجارية، أو تعديله، ويشمل ذلك تغييرها في الموقع الإلكتروني أو اللوحة الخارجية لمكتب الاستشارات السياحية.<breakline></breakLine><strong>المادة الثانية عشرة:<breakline></breakLine></strong>على المرخص له -عند إلغاء ترخيص المكتب الرئيسي مع وجود ترخيص لمكتب فرعي تابع له- الآتي:<breakline></breakLine>1- تحديد مكتب رئيسي بديل -خلال مهلة لا تتجاوز (15) يومًا من تاريخ الإلغاء- تتوافر فيه جميع الاشتراطات المحددة في اللائحة، إذا كان الإلغاء بناءً على أحكام النظام واللائحة.<breakline></breakLine>2- تحديد مكتب رئيسي بديل تتوافر فيه جميع الاشتراطات المحددة في اللائحة، إذا كان الإلغاء بناءً على طلبه، قبل إلغاء الترخيص.<breakline></breakLine><p style="text-align: center"><strong>الفصل الثالث: الإعفاءات</strong></p><breakline></breakLine><strong>المادة الثالثة عشرة:<breakline></breakLine></strong>للوزير -أو من يفوضه- الإعفاء من الاشتراط في الفقرة (3) من المادة (الخامسة) والفقرة (3) من المادة (السادسة) من اللائحة بحسب الأحوال، وذلك وفقاً للاعتبارات الآتية:<breakline></breakLine>1- حاجة القطاع السياحي.<breakline></breakLine>2- توفر مؤهلات أو قدرات أو مهارات أو خبرات مميزة لدى مقدم طلب الترخيص.<breakline></breakLine>3- أي اعتبارات أخرى يعتمدها الوزير بقرار منه. <breakline></breakLine><p style="text-align: center"><strong>الفصل الرابع: الالتزامات المستمرة</strong></p><breakline></breakLine> <strong>المادة الرابعة عشرة:<breakline></breakLine></strong>يلتزم المرخص له بالآتي:<breakline></breakLine>1- اشتراطات الترخيص طوال فترة سريانه.<breakline></breakLine>2- تقديم الخدمات بحسب الترخيص.<breakline></breakLine>3- عدم تمكين غيره من استخدام الترخيص.<breakline></breakLine>4- ما يصدر عن الوزارة من قرارات وتعليمات وتعاميم.<breakline></breakLine>5- تمكين المفتش من أداء مهماته المنصوص عليها في النظام ولوائحه، والتعاون معه وتقديم التسهيلات له.<breakline></breakLine>6- عدم استخدام اسم الوزارة أو شعارها في أي إعلان أو نشاط تسويقي، إلا بعد الحصول على موافقتها.<breakline></breakLine>7- التجاوب مع الوزارة من خلال المرخص له أو ممثل مكتب الاستشارات السياحية، على مدار الساعة.<breakline></breakLine><strong>المادة الخامسة عشرة:<breakline></breakLine></strong>يلتزم المرخص له -لضمان جودة الخدمة المقدمة- بالآتي:<breakline></breakLine>1- توضيح البيانات الأساسية المحددة في الترخيص، وذلك على النحو الآتي:<breakline></breakLine>أ- إبراز الترخيص في مكان ظاهر في مقر مكتب الاستشارات السياحية.<breakline></breakLine>ب- إدراج اسم المرخص له أو الاسم التجاري، ورقم وفئة الترخيص، على جميع الصفحات والمواقع الإلكترونية التابعة له.<breakline></breakLine>ج- إيضاح اسم المرخص له أو الاسم التجاري، ورقم وفئة الترخيص، على جميع المستندات والأوراق الرسمية والمطبوعات، بالإضافة إلى العلامة التجارية (إن وجدت).<breakline></breakLine>2- عدم استخدام الترخيص المنتهي.<breakline></breakLine>3- استخدام البيانات والمعلومات كما هي واردة في الترخيص في جميع التعاملات.4- تطبيق القواعد والشروط الصحية العامة في مكتب الاستشارات السياحية وجميع خدماته وعلى العاملين فيه.<breakline></breakLine>5- التأكد من التزام العاملين في مكتب الاستشارات السياحية بالمحافظة على النظافة الشخصية وحسن المظهر.<breakline></breakLine>6- المحافظة على النظافة العامة في جميع التجهيزات في مكتب الاستشارات السياحية.<breakline></breakLine>7- استخدام اللغتين العربية أو الإنجليزية، والتقويمين الهجري والميلادي، في جميع التعاملات والمطبوعات الرسمية، والرد على الهاتف والبريد الإلكتروني بما يتناسب مع رغبة العميل.<breakline></breakLine>8- وجود إدارة موحدة وهيكل إداري واضح لجميع الأقسام في ترخيص المكاتب.<breakline></breakLine>9- إبلاغ من ستكون عقوده سارية بحسب العقود المبرمة معه خلال فترة الإغلاق المؤقت بالإجراءات التي ستتم معه دون الإخلال بحقوقه التي تضمنتها.<breakline></breakLine>10- عدم الامتناع عن تقديم الخدمات دون أسباب مقبولة نظاماً.<breakline></breakLine><strong>المادة السادسة عشرة:<breakline></breakLine></strong>يلتزم المرخص له -لضمان سلامة المعلومات والبيانات المقدمة- بالآتي:<breakline></breakLine>1- تزويد الوزارة عند الطلب بأي معلومات أو بيانات من خلال أي وسيلة تراها مناسبة وخلال المدة التي تحددها.<breakline></breakLine>2- تحديث البيانات في النظام الإلكتروني التابع للوزارة فور تغيرها.<breakline></breakLine>3- الاحتفاظ -لمدة لا تقل عن سنة- بنسخة من العقود والمراسلات والوثائق وغيرها المتعلقة بتقديم الاستشارات السياحية.<breakline></breakLine><strong>المادة السابعة عشرة:<breakline></breakLine></strong>يلتزم المرخص له بحسب الأحوال -لضمان كفاية العاملين لديه- بالآتي:<breakline></breakLine>1- أن يكون المدير (ما لم يكن مسجلاً مديراً في السجل التجاري المرخص له)، يتمتع بالصلاحيات اللازمة لإدارة النشاط، وممن تتوفر فيه الشروط والمؤهلات التالية:<breakline></breakLine>أ- مؤهل علمي لا يقل عن بكالوريوس في أحد التخصصات الآتية: (الفندقة، الضيافة، السياحة أو الإدارة)، مع خبرة عملية (3) سنوات على الأقل في تخصصه، أو مؤهل علمي لا يقل عن بكالوريوس في أي تخصص آخر مع خبرة عملية (5) سنوات في مجال الفندقة والسياحة.<breakline></breakLine>ب- إجادة اللغتين العربية والإنجليزية تحدثاً وكتابة.<breakline></breakLine>2- أن يكون العاملون من رؤساء الأقسام، والوحدات، والإدارات، والمتعاملين بشكل مباشر مع العملاء؛ من المؤهلين الحاصلين على شهادات لبرامج تدريبية متخصصة في مجالات أعمالهم.<breakline></breakLine>3- تسجيل بيانات جميع العاملين (البيانات الشخصية، المؤهلات، الخبرات وغيرها) لدى الوزارة، وتحديثها -خلال مدة لا تتجاوز (3) ثلاثة أشهر- في حال الحذف أو الإضافة بحسب ما يطرأ من تغييرات.<breakline></breakLine>4- مراعاة التعليمات التي تصدر من الوزارة، بناءً على التنسيق المشترك بين الوزارة والجهات المختصة، في شأن ضوابط العمل وتنفيذ خطط التدريب الإدارية والتخصصية للعاملين.<breakline></breakLine><p style="text-align: center"><strong>الفصل الخامس: أحكام عامة</strong></p><breakline></breakLine> <strong>المادة الثامنة عشرة:<breakline></breakLine></strong>1- يخضع ممارس نشاط الاستشارات السياحية لأعمال التفتيش وفقاً للنظام ولوائحه وأدلة الإجراءات التي تضعها الوزارة لهذا الغرض.<breakline></breakLine>2- تُطبَّق الجزاءات عن أي مخالفة لأحكام النظام واللائحة وفقاً لجدول المخالفات والعقوبات المشار إليه في الفقرة (5) من المادة (السادسة عشرة) من النظام.<breakline></breakLine><strong>المادة التاسعة عشرة:<breakline></breakLine></strong>دون إخلال بالأنظمة ذات الصلة، للوزارة الاستعانة بشركات أو جهات فنية متخصصة للقيام ببعض المهمات الموكلة لها بموجب النظام واللائحة؛ على أن يكون لديها الكوادر الفنية الكافية المدربة، والخبرة في مجال المهمات المسندة إليها وفق ما تحدده الوزارة، وذلك وفقاً لأحكام النظام ولوائحه.<breakline></breakLine><strong>المادة العشرون:<breakline></breakLine></strong>تصدر أدلة الإجراءات اللازمة لتنفيذ أحكام اللائحة بقرار من الوزير أو من يفوضه -بناء على اقتراح الوزارة- وتحدّث بالطريقة نفسها، وتنشر في الموقع الإلكتروني الرسمي للوزارة ويُعمل بها من تاريخ نشرها.<breakline></breakLine><strong>المادة الحادية والعشرون:<breakline></breakLine></strong>للوزارة التنسيق مع الجهة المختصة لتزويد الوزارة بالتقارير والمعلومات والبيانات التي تعدّها الجهة نتيجة اطّلاعها أو دراستها للقوائم المالية للكيانات المرخصة بممارسة نشاط الاستشارات السياحية وفقاً لما تضمنته الفقرة (3) من المادة (التاسعة) من النظام.<breakline></breakLine><strong>المادة الثانية والعشرون:<breakline></breakLine></strong>يُعَدّ ما يرسل من الوزارة لممارسي نشاط الاستشارات السياحية على العنوان الرسمي إبلاغاً رسمياً.<breakline></breakLine><strong>المادة الثالثة والعشرون:<breakline></breakLine></strong>تصدر اللائحة بقرار من الوزير، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ نشرها.<breakline></breakLine><p style="text-align: center"><strong>جدول المقابل المالي لنشاط الاستشارات السياحية</strong></p><breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " rowspan="3" width="156"> <breakline></breakLine><strong>نوع الترخيص</strong><breakline></breakLine> </td><breakline></breakLine><td colspan="3" width="192"><breakline></breakLine><p style="text-align: center"><strong>مدة الترخيص</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td rowspan="4" width="276"><breakline></breakLine><p style="text-align: center">إصدار الترخيص</p><breakline></breakLine></td><breakline></breakLine><td width="64"><breakline></breakLine><p style="text-align: center">سنة واحدة</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="64">سنتان</td><breakline></breakLine><td width="64"><breakline></breakLine><p style="text-align: center">ثلاث سنوات</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td colspan="3" width="192"><breakline></breakLine><p style="text-align: center">المقابل المالي (بالريال السعودي)</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="156"><breakline></breakLine><p style="text-align: center">أفراد</p><breakline></breakLine></td><breakline></breakLine><td colspan="3" width="192"><breakline></breakLine><p style="text-align: center">750</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="156"><breakline></breakLine><p style="text-align: center">مكاتب</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="64">4,000</td><breakline></breakLine><td style="text-align: center; " width="64">6,500</td><breakline></breakLine><td width="64"><breakline></breakLine><p style="text-align: center">9,000</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " rowspan="3" width="156"> <breakline></breakLine><strong>نوع الترخيص</strong><breakline></breakLine> </td><breakline></breakLine><td colspan="3" width="192"><breakline></breakLine><p style="text-align: center"><strong>مدة الترخيص</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td rowspan="4" width="276"><breakline></breakLine><p style="text-align: center">تجديد الترخيص</p><breakline></breakLine></td><breakline></breakLine><td width="64"><breakline></breakLine><p style="text-align: center">سنة واحدة</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="64">سنتان</td><breakline></breakLine><td width="64"><breakline></breakLine><p style="text-align: center">ثلاث سنوات</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td colspan="3" width="192"><breakline></breakLine><p style="text-align: center">المقابل المالي (بالريال السعودي)</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="156"><breakline></breakLine><p style="text-align: center">أفراد</p><breakline></breakLine></td><breakline></breakLine><td colspan="3" width="192"><breakline></breakLine><p style="text-align: center">دون رسوم</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="156"><breakline></breakLine><p style="text-align: center">مكاتب</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="64">2,500</td><breakline></breakLine><td style="text-align: center; " width="64">5,000</td><breakline></breakLine><td width="64"><breakline></breakLine><p style="text-align: center">7,500</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table width="623"><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center"><strong>مدة الترخيص</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td rowspan="3" width="276"><breakline></breakLine><p style="text-align: center">إصدار الترخيص لمكتب فرعي</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="120">سنة واحدة</td><breakline></breakLine><td style="text-align: center; " width="120">سنتان</td><breakline></breakLine><td width="107"><breakline></breakLine><p style="text-align: center">ثلاث سنوات</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td colspan="3" width="348"><breakline></breakLine><p style="text-align: center">المقابل المالي (بالريال السعودي)</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="120"><breakline></breakLine><p style="text-align: center">1,000</p><breakline></breakLine></td><breakline></breakLine><td style="text-align: center; " width="120">2,000</td><breakline></breakLine><td width="107"><breakline></breakLine><p style="text-align: center">3,000</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center"><strong>المقابل المالي (بالريال السعودي)</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center">تغيير موقع المكتب</p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">400</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center"><strong>المقابل المالي (بالريال السعودي)</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center">تغيير السجل التجاري أو العلامة التجارية (مكاتب)</p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">دون مقابل مالي</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center"><strong>المقابل المالي (بالريال السعودي)</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center">إغلاق مؤقت</p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">دون مقابل مالي</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> <breakline></breakLine><table><breakline></breakLine><tbody><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center"><strong>الخدمة</strong></p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center"><strong>المقابل المالي (بالريال السعودي)</strong></p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine><tr><breakline></breakLine><td width="276"><breakline></breakLine><p style="text-align: center">إلغاء الترخيص</p><breakline></breakLine></td><breakline></breakLine><td width="348"><breakline></breakLine><p style="text-align: center">دون مقابل مالي</p><breakline></breakLine></td><breakline></breakLine></tr><breakline></breakLine></tbody><breakline></breakLine></table><breakline></breakLine> 
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

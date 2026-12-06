@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="4046" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=18244" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=نظام التنفيذ أمام ديوان المظالم https://www.uqn.gov.sa/details?p=18244" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=نظام التنفيذ أمام ديوان المظالم https://www.uqn.gov.sa/details?p=18244" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/شعار-1.jpg" alt="نظام التنفيذ أمام ديوان المظالم" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">نظام التنفيذ أمام ديوان المظالم</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1443-2-03
+                        الموافق
+                        10-09-2021
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <!-- wp:paragraph --><breakline></breakLine><p><strong>الباب الأول<br>أحكام عامة</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الأولى:<br>يقصد بالألفاظ والعبارات الآتية –أينما وردت في هذا النظام– المعاني المبينة أمام كل منها، ما لم يقتض السياق خلاف ذلك:<br>1- النظام: نظام التنفيذ أمام ديوان المظالم.<br>2- اللائحة: اللائحة التنفيذية للنظام.<br>3- المجلس: مجلس القضاء الإداري.<br>4- المحكمة: محكمة التنفيذ الإدارية.<br>5- السند: سند التنفيذ المشمول بأحكام النظام.<br>6- منازعة التنفيذ: دعوى تتعلق بشروط صحة التنفيذ وسلامة إجراءاته.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثانية:<br>على المحكوم عليه المبادرة بتنفيذ الأحكام النهائية والأحكام المشمولة بالنفاذ المعجل الصادرة من محاكم ديوان المظالم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثالثة:<br>1- تنشأ بقرار من المجلس محكمة أو أكثر –بحسب الحاجة– تؤلف من رئيس وعدد كاف من القضاة، وتختص بتنفيذ السند والفصل في منازعة تنفيذه، وتباشر اختصاصاتها من خلال دوائر تكون كل منها من قاض واحد.<br>2- تنشأ دائرة للتنفيذ أو أكثر –بحسب الحاجة– في المحاكم الإدارية في المناطق والمحافظات التي لم تنشأ فيها محكمة، يكون لها الاختصاصات المقررة للمحكمة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الرابعة:<br>لا يجوز التنفيذ الجبري إلا بسند تنفيذي لحق محدد المقدار حال الأداء.<br>والسندات التنفيذية المشمولة بأحكام النظام هي:<br>1- الأحكام النهائية أو العاجلة الصادرة من محاكم ديوان المظالم.<br>2- الأحكام النهائية أو العاجلة التي تكون جهة الإدارة طرفاً فيها.<br>3- العقود التي تكون جهة الإدارة طرفاً فيها، والمحررات التي تصدرها إذا كانت موثقة.<br>4- أحكام المحكمين التي تكون جهة الإدارة طرفاً فيها.<br>5- الأوراق التجارية التي تكون جهة الإدارة طرفاً فيها.<br>وتحدد اللائحة الأحكام المتعلقة بذلك.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الخامسة:<br>تكون قرارات المحكمة وأوامرها نهائية وغير قابلة للاعتراض، وتخضع جميع أحكامها للاعتراض أمام محكمة الاستئناف الإدارية المختصة، وفقاً للقواعد والإجراءات المقررة للاعتراض على أحكام المحاكم الإدارية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الباب الثاني<br>إجراءات التنفيذ<br>الفصل الأول<br>رفع طلب التنفيذ وقيده</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السادسة:<br>يرفع طلب التنفيذ بصحيفة يودعها طالب التنفيذ لدى المحكمة المختصة، على أن تتضمن الصحيفة: بيانات رافع الطلب أو من يمثله، وبيانات السند، وأية بيانات أو مرفقات أخرى تحددها اللائحة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السابعة:<br>1- تقيد الإدارة المختصة في المحكمة صحيفة طلب التنفيذ إذا كانت مستوفية المطلوب وفقاً للمادة (السادسة) من النظام، وتحيلها –فور قيدها– إلى دائرة التنفيذ.<br>وإذا قررت الإدارة عدم قيد الصحيفة، لعدم الاستيفاء، فعلى طالب القيد استيفاء ما نقص خلال (عشرين) يوماً من تاريخ إبلاغه بذلك، وإن لم يستوف ما طلب منه خلال هذه المدة عُدَّ الطلب كأن لم يكن.<br>2- لطالب القيد التظلم أمام رئيس المحكمة من عدم القيد خلال (خمسة عشر) يوماً من تاريخ اعتبار الطلب كأن لم يكن، ويفصل رئيس المحكمة في التظلم خلال (خمسة عشر) يوماً من تاريخ التظلم، ويعد قراره في هذا الشأن نهائياً وغير قابل للاعتراض.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثامنة:<br>1- يجب على صاحب الشأن –قبل رفع طلب التنفيذ– أن يطالب من عليه الحق –الوارد في السند– بالأداء، وذلك خلال مدة لا تتجاوز (عشر) سنوات من تاريخ اكتساب الحكم الصفة النهائية، أو من تاريخ نشوء الحق الوارد في السندات التنفيذية الأخرى.<br>2- لا يقبل طلب التنفيذ قبل مضي ثلاثين يوماً من تاريخ المطالبة بالأداء، فإذا مضت هذه المهلة دون أن يتم التنفيذ، أو صرح خلالها المطالب بالأداء بما يفيد الرفض، فلصاحب الشأن أن يتقدم بطلبه إلى المحكمة المختصة خلال ما تبقى من المدة المذكورة في الفقرة (1) من هذه المادة أو في اليوم التالي لانقضاء مهلة (الثلاثين) يوماً، أيهما أطول.<br>3- تكون المهلة المنصوص عليها في الفقرة (2) من هذه المادة (خمسة) أيام إذا كان المطلوب تنفيذه حكماً عاجلاً، ما لم يحدد الحكم العاجل مهلة أقل.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة التاسعة:<br>لا يترتب على عدم قبول طلب التنفيذ -لفوات المدد المنصوص عليها في المادة (الثامنة) من النظام- انقضاء الالتزام، أو عدم تطبيق أحكام الباب (الرابع) من النظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الفصل الثاني<br>التنفيذ ضد الجهات الإدارية</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة العاشرة:<br>تصدر دائرة التنفيذ -فور إحالة الطلب إليها- إنذاراً للجهة الإدارية للتنفيذ خلال مهلة لا تتجاوز (خمسة) أيام في الأحكام العاجلة، و(ثلاثين) يوماً فيما عداها، وذلك من تاريخ التبليغ بالإنذار، ما لم تر الدائرة تحديد مهلة أقل.<br>ويتضمن الإنذار بيانات السند المطلوب تنفيذه وترافقه صورة منه، وللدائرة أن تبلغ بذلك الجهة الرقابية المختصة للنظر في مباشرة الإجراءات التأديبية عند الاقتضاء.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الحادية عشرة:<br>لدائرة التنفيذ أن تأمر الجهات الإدارية بالتدابير اللازمة للتنفيذ، بما في ذلك إطلاعها على الميزانيات والوظائف والإجراءات وأي مستند ترى ضرورة الاطلاع عليه، وعلى الجهات الإدارية تنفيذ هذه الأوامر خلال المهل المحددة فيها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثانية عشرة:<br>تصدر دائرة التنفيذ أمراً بالتنفيذ إلى الجهة الإدارية إذا انتهت المهلة المنصوص عليها في المادة (العاشرة) دون أن يتم التنفيذ، أو إذا صرحت خلالها الجهة بما يفيد رفضه. وإذا كان تنفيذ السند يتطلب اتخاذ إجراءات معينة بما في ذلك إصدار قرارات إدارية فيتضمن أمر التنفيذ تحديدها. وتبلغ الجهة المختصة بصورة من الأمر للنظر في مباشرة الإجراءات الجزائية ضد المتسبب في عدم التنفيذ.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثالثة عشرة:<br>إذا تبين لدائرة التنفيذ أن الجهة الإدارية -الملزمة بأداء مبلغ مالي أو ما يؤول إليه- قد استوفت ما تختص به من الإجراءات اللازمة للتنفيذ، دون أن يتم ذلك بسبب يعود إلى وزارة المالية؛ فللدائرة أن توجه إلى الوزارة إنذار التنفيذ وتطبق ضدها الإجراءات المنصوص عليها في النظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الرابعة عشرة:<br>للجهة الإدارية -قبل صدور الأمر المنصوص عليه في المادة (الثانية عشرة) من النظام- أن تطلب من دائرة التنفيذ إرشادها إلى كيفية التنفيذ، وتصدر دائرة التنفيذ -عند الاقتضاء- أمراً يتضمن بیان الإجراءات التي يتطلبها التنفيذ.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الخامسة عشرة:<br>لا يترتب على طلب الإرشاد والبت فيه وقف الإجراءات والمهل المنصوص عليها في النظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الفصل الثالث<br>التنفيذ لصالح الجهات الإدارية</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السادسة عشرة:<br>في سبيل تنفيذ السند الصادر لمصلحة الجهة الإدارية، تصدر دائرة التنفيذ فور إحالة طلب التنفيذ إليها أمراً إلى المطلوب التنفيذ ضده لتنفيذ السند خلال مهلة لا تتجاوز (ثلاثين) يوماً من تاريخ تبليغه بأمر التنفيذ، على أن يتضمن الأمر بيانات السند وترافقه صورة منه.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السابعة عشرة:<br>إذا انتهت المهلة المنصوص عليها في المادة (السادسة عشرة) دون أن يتم التنفيذ، أمرت دائرة التنفيذ -فوراً- بالإفصاح عن أموال المنفذ ضده وحجزها، بما في ذلك مستحقاته لدى الجهات الإدارية، وذلك بمقدار ما يفي بالمبلغ المستحق عليه في السند.<br>وللدائرة إضافةً إلى ما سبق أن تأمر -بحسب الأحوال- بمنع المنفذ ضده من السفر، أو منع الجهات الإدارية والمنشآت المالية من التعامل معه، أو بهما معاً.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثامنة عشرة:<br>فيما لم يرد فيه نص خاص في النظام ولائحته، تطبق -في تنفيذ السندات المشمولة بأحكام هذا الفصل- الإجراءات الواردة في نظام التنفيذ، ويكون لدوائر التنفيذ اختصاصات قاضي التنفيذ الواردة في نظام التنفيذ.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة التاسعة عشرة:<br>باستثناء الإجراءات المنصوص عليها في المادتين (السابعة عشرة) و(العشرين) من النظام، لدائرة التنفيذ أن تكلف الجهة الإدارية طالبة التنفيذ -أو غيرها- بمباشرة ما تراه الدائرة من الإجراءات.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الفصل الرابع<br>إجراءات التنفيذ ضد الجهات الإدارية ولصالحها</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة العشرون:<br>فيما عدا التنفيذ لاقتضاء المبالغ المالية، لدائرة التنفيذ -بعد انقضاء المهلة المنصوص عليها في المادة (العاشرة) أو المادة (السادسة عشرة) بحسب الأحوال- أن تفرض غرامة لا تزيد على عشرة آلاف ريال على المنفذ ضده عن كل يوم يمضي دون إتمام التنفيذ.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الحادية والعشرون:<br>عند إتمام التنفيذ أو تعذره أو مضي (ستة) أشهر من سريان الغرامة دون إتمام التنفيذ؛ تتولى دائرة التنفيذ تصفية الغرامة بتحديد مبلغها، وتصدر في جلسة تحددها حكماً بإلزام المنفذ ضده بأن يؤدي لطالب التنفيذ -بناءً على طلبه- المبلغ الذي حددته، أو بإلغاء الغرامة أو جزء منها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثانية والعشرون:<br>1- لدائرة التنفيذ -بناءً على أسباب ملجئة يبديها المنفذ ضده- أن تأمر بوقف المهل المنصوص عليها في المادتين (العاشرة) و(السادسة عشرة) لمدة أو مدد لا تزيد في مجموعها على (ستة) أشهر، ويجوز أن يكون الوقف أو تمديده باتفاق أطراف التنفيذ أمام الدائرة، على ألا يزيد مجموع وقف المهل أو تمديدها -في جميع الأحوال- على (اثني عشر) شهراً.<br>2- يقف سريان المهلة من تاريخ صدور أمر الوقف، وتستكمل من تاریخ انقضاء المدة المحددة فيه أو عدول دائرة التنفيذ عنه في أي وقت.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثالثة والعشرون:<br>يجب أن يشتمل طلب وقف المهل -إضافة إلى البيانات اللازمة وفقاً للمادة (السادسة) من النظام- على أسبابه، وبيان الإجراءات، والمدد اللازمة للتنفيذ.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الرابعة والعشرون:<br>لطالب التنفيذ أن يقرر أمام دائرة التنفيذ ترك طلبه في أي مرحلة كان عليها، ويترتب على الترك زوال طلب التنفيذ وما تم من إجراءات بناءً عليه، ولا يمنع ذلك من رفع طلب جديد وفقاً لأحكام النظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الباب الثالث<br>منازعات التنفيذ والدعاوى الناشئة عنه</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الخامسة والعشرون:<br>ترفع منازعة التنفيذ -من كل ذي مصلحة من أطراف التنفيذ أو غيرهم- بصحيفة تودع لدى المحكمة المختصة وفق الإجراءات المعتادة لرفع الدعوى، على أن تتضمن الصحيفة بيانات السند المتنازع في تنفيذه، وملخصاً عنه، وأسباب المنازعة، وطلبات مقدمها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السادسة والعشرون:<br>1- تنظر منازعة التنفيذ على وجه السرعة، وإذا تضمنت طلباً وقتياً بوقف التنفيذ أو الاستمرار فيه فيخضع للأحكام المنظمة للدعاوى المستعجلة.<br>2- يترتب على الحكم بوقف التنفيذ توقف جميع الإجراءات والمهل المتعلقة به.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السابعة والعشرون:<br>1- لا يجوز أن تتضمن منازعة التنفيذ اعتراضاً على الحكم المتنازع في تنفيذه.<br>2- يترتب على صدور أمر بوقف التنفيذ من المحكمة المختصة بنظر الاعتراض على الحكم توقف جميع الإجراءات والمهل المتعلقة به، ولا تقبل الطلبات والمنازعات التي ترفع بعد أمر الوقف حتى يتم الفصل في الاعتراض.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثامنة والعشرون:<br>1- لأي من أطراف التنفيذ أو المنازعة أن يطلب من دائرة التنفيذ وقف التنفيذ عند وجود غموض أو لبس في الحكم محل الطلب أو المنازعة يحول دون تنفيذه، وللدائرة أن تأمر بالوقف وذلك إلى حين الفصل في طلب تفسير الحكم من المحكمة المختصة.<br>2- لأي من أطراف التنفيذ –عند صدور أمر وقف التنفيذ وفقاً لحكم الفقرة (1) من هذه المادة- التقدم إلى المحكمة المختصة بطلب التفسير خلال (خمسة عشر) يوماً من تاريخ التبليغ بأمر الوقف، على أن تشعر المحكمة المختصة دائرة التنفيذ بذلك.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة التاسعة والعشرون:<br>إذا تبين لدائرة التنفيذ أن تنفيذ السند أصبح متعذراً لأي سبب فإنها تحكم بإثبات ذلك، ولا يعد من حالات تعذر التنفيذ عدم توفر الاعتمادات أو الوظائف في ميزانية الجهة الإدارية المنفذ ضدها.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الباب الرابع<br>الجرائم والعقوبات</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثلاثون:<br>1- دون إخلال بأي عقوبة أخرى منصوص عليها في نظام آخر، يعاقب الموظف العام:<br>أ- إذا استغل نفوذه أو سلطته الوظيفية في منع تنفيذ السند المطلوب تنفيذه -جزئياً أو كلیاً- بقصد تعطيل تنفيذه؛ بالسجن مدة لا تزيد على (سبع) سنوات وبغرامة لا تزيد على سبعمائة ألف ريال أو بإحدى هاتين العقوبتين.<br>ب- إذا امتنع عمداً عن تنفيذ السند المطلوب تنفيذه -جزئياً أو كلياً- بقصد تعطيل تنفيذه، وذلك بعد مضي (ثمانية) أيام من تبليغه بالإنذار المنصوص عليه في المادة (العاشرة) من النظام، أو وصول إجراءات التنفيذ التالية للإنذار إليه، وكان التنفيذ من اختصاصه؛ بالسجن مدة لا تزيد على (خمس) سنوات وبغرامة لا تزيد على خمسمائة ألف ريال أو بإحدى هاتين العقوبتين.<br>2- تطبق عقوبات الجرائم الواردة في نظام التنفيذ عند وقوعها بمناسبة تنفيذ سند مشمول بأحكام النظام.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الحادية والثلاثون:<br>يعاقب كل من اشترك في ارتكاب جريمة من الجرائم المنصوص عليها في المادة (الثلاثين) من النظام بالعقوبة المقررة لتلك الجريمة.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثانية والثلاثون:<br>للمحكمة تضمين الحكم الصادر بالعقوبة النص على نشر ملخصه على نفقة المحكوم عليه في صحيفة محلية تصدر في مقر إقامته، فإن لم تكن في مقره صحيفة ففي أقرب منطقة له، أو نشره في أي وسيلة أخرى مناسبة، على أن يكون نشر الحكم بعد اكتسابه الصفة النهائية.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الثالثة والثلاثون:<br>تعد الجرائم المنصوص عليها في المادة (الثلاثين) من النظام من جرائم الفساد، ومن الجرائم الكبيرة الموجبة للتوقيف.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p><strong>الباب الخامس<br>أحكام ختامية</strong></p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الرابعة والثلاثون:<br>يجوز الاستعانة بمقدمي خدمات التنفيذ المرخص لهم وفقاً لأحكام نظام التنفيذ. ويصدر المجلس الضوابط اللازمة لذلك.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة الخامسة والثلاثون:<br>يجوز أن تتم الإجراءات المنصوص عليها في النظام إلكترونياً. ويصدر المجلس الضوابط اللازمة لذلك.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السادسة والثلاثون:<br>فيما لم يرد فيه نص خاص، تطبق على الطلبات والمنازعات الواردة في النظام -بما لا يتعارض مع طبيعتها- أحكام نظام المرافعات أمام ديوان المظالم.</p><breakline></breakLine><!-- /wp:paragraph --><breakline></breakLine><!-- wp:paragraph --><breakline></breakLine><p>المادة السابعة والثلاثون:<br>يصدر المجلس اللائحة خلال (ثلاثين) يوماً من تاريخ العمل بالنظام، على أن تنشر في الجريدة الرسمية، ويعمل بها بعد نشرها.</p><breakline></breakLine><!-- /wp:paragraph -->
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

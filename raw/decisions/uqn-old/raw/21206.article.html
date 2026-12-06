@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="12884" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وزارية" href="https://www.uqn.gov.sa/decisions/ministerial-decisions">
+                        قرارات وزارية
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=21206" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=الموافقة على تعديل بعض مواد اللائحة التنفيذية لنظام المرافعات أمام ديوان المظالم https://www.uqn.gov.sa/details?p=21206" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=الموافقة على تعديل بعض مواد اللائحة التنفيذية لنظام المرافعات أمام ديوان المظالم https://www.uqn.gov.sa/details?p=21206" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/ديوان-المظالم.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/ديوان-المظالم.jpg" alt="الموافقة على تعديل بعض مواد اللائحة التنفيذية لنظام المرافعات أمام ديوان المظالم" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">الموافقة على تعديل بعض مواد اللائحة التنفيذية لنظام المرافعات أمام ديوان المظالم</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-6-13
+                        الموافق
+                        06-01-2023
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center">قرار مجلس القضاء الإداري رقم (6/ 1444/سادسا) وتاريخ 26 /05/ 1444هـ</p><breakline></breakLine>قرار مجلس القضاء الإداري رقم (6/ 1444/سادساً) وتاريخ 26 /5/ 1444هـ المتضمن:<breakline></breakLine>1- الموافقة على تعديل اللائحة التنفيذية لنظام المرافعات أمام ديوان المظالم، بالصيغة المرافقة، وإلغاء ما يتعارض معها من أحكام.<breakline></breakLine>2- يُنشر التعديل في الجريدة الرسمية، ويُعمل به من تاريخ نشره.<breakline></breakLine><p style="text-align: center"><breakline></breakLine>(نص التعديل)</p><breakline></breakLine>- تعديل المادة (1/ 3): يجوز أن تتم الإجراءات المنصوص عليها في النظام واللائحة إلكترونياً، ويكتفى عن التوقيع بوسائل التحقق والاعتماد. على أن يتم ذلك من خلال الأنظمة الإلكترونية المعتمدة.<breakline></breakLine>- تعديل المادة (3/ 1): تٌبلَّغ الجهات الإدارية بوساطة الوزراء المختصين أو رؤساء الأجهزة الحكومية المستقلة أو من ينوب عنهم.<breakline></breakLine>- تعديل المادة (3/ 2): يجوز أن يٌبلَّغ الموظف في الدعوى التأديبية بوساطة جهة عمله.<breakline></breakLine>- إضافة المادة (3/3): يعد التبليغ إلى الهاتف المحمول الموثق أو البريد الإلكتروني الموثق صحيحاً ومرتباً لآثاره ما لم يخطر صاحب الشأن ديوان المظالم بتغييره وفق النموذج المعتمد أو من خلال الأنظمة الإلكترونية المعتمدة في الديوان لذلك. ويكتفى بالنسبة للجهة الإدارية باعتماد التغيير وفقاً لطريقة اعتماد العنوان.<breakline></breakLine>- إضافة المادة (3/ 4): يكون توثيق الهاتف المحمول والبريد الإلكتروني للجهة الإدارية باعتماده من الوزير المختص أو رئيس الجهاز الحكومي المستقل أو من ينوب عنه.<breakline></breakLine>- إضافة المادة (3/ 5): فيما عدا الجهات الإدارية يكون كل من الهاتف المحمول والبريد الإلكتروني موثقاً إذا كان:<breakline></breakLine>أ- مثبتاً من صاحبه في صحيفة الدعوى أو الطلب لتلقي التبليغات بوساطته.<breakline></breakLine>ب- مسجلاً بحساب المراد تبليغه لدى مركز المعلومات الوطني، أو الأنظمة الإلكترونية المعتمدة.<breakline></breakLine>ج- مثبتاً في عقد بين طرفي الدعوى إذا تضمن تلقي التبليغات عليه، بالنسبة للمنازعات الناشئة عن ذلك العقد.<breakline></breakLine>- إضافة المادة (3/ 6): يُعد التبليغ بالوسائل الإلكترونية متسلماً ما لم يرد إشعار بعدم إمكانية التسليم، أو يثبت المُبلَّغ من الجهة المختصة عدم تسلمه.<breakline></breakLine>- إضافة المادة (4/ 1): يجب أن يستوفي التبليغ بالوسائل الإلكترونية -بالإضافة إلى بيانات التبليغ الإلكتروني المنصوص عليها في نظام المرافعات الشرعية- البيانات الآتية:<breakline></breakLine>أ- اسم المدعي أو صاحب الطلب.<breakline></breakLine>ب- موضوع التبليغ.<breakline></breakLine>ج- اسم المحكمة ومقرها والدائرة.<breakline></breakLine>د- وقت وتاريخ الجلسة.<breakline></breakLine>- إضافة المادة (4/ 2): يشتمل التبليغ بالوسائل الإلكترونية -بحسب الأحوال- على نسخة<breakline></breakLine>أو رابط إلكتروني لصحيفة الدعوى أو الطلب.<breakline></breakLine>- تعديل المادة (5/ 3): يجب أن تتضّمن صحيفة الدعوى البيانات الآتية:<breakline></breakLine>أ- جنسية المدعي وبيانات هويته أو ما يقوم مقامها بالنسبة للشخص ذي الصفة الاعتبارية الخاصة، وجنسية من يمثله، وبيانات هويته وتمثيله.<breakline></breakLine>ب- رقم الهاتف المحمول والبريد الإلكتروني، للمدعي ومن يمثله.<breakline></breakLine>- تعديل المادة (5/ 4): يجب أن يرافق صحيفة الدعوى الآتي:<breakline></breakLine>أ- صورة مما يقوم مقام الهوية بالنسبة للشخص ذي الصفة الاعتبارية الخاصة.<breakline></breakLine>ب- صورة من مستند إثبات صفة من يمثل المدعي.<breakline></breakLine>ج- ترجمة مُعتمدة للمستندات المحررة بغير اللغة العربية.<breakline></breakLine>- تعديل المادة (5/ 6): في تطبيق الفقرة (2) من هذه المادة يكتفى بالآتي:<breakline></breakLine>أ - تاريخ التظلم، والجهة المتظلم إليها، ونتيجته في الدعاوى المنصوص عليها في المادة (13/ أ) من نظام ديوان المظالم.<breakline></breakLine>ب- في دعاوى الإلغاء: رقم القرار المطلوب إلغاؤه وتاريخه -إن وجد- والجهة التي أصدرته وتاريخ العلم به، وكذلك تاريخ التظلم ونتيجته في الدعاوى التي يجب التظلم قبل رفعها.<breakline></breakLine>- إضافة المادة (6/ 4): يجوز - بقرار من رئيس مجلس القضاء الإداري- أن يتولى مركز موحد أياً من مهمات إدارة الدعاوى بالمحاكم.<breakline></breakLine>- تعديل المادة (9/ 1): يحال الطلب العاجل فور قيده إلى الدائرة.<breakline></breakLine>- تعديل المادة (10/ 2): لا يجوز لقضاة الدائرة وموظفيها مقابلة أطراف الدعوى أو الاستماع لهم أو التواصل معهم إلا في سبيل نظر الدعوى.<breakline></breakLine>- تعديل المادة (11/ 1): يجب على الدائرة أن تتحقق قبل الجلسة الأولى من المسائل الأولية المتعلقة بالاختصاص وشروط قبول الدعوى.<breakline></breakLine>- تعديل المادة (11/ 2): تعقد الجلسات وفق جدول يضعه رئيس المحكمة.<breakline></breakLine>- تعديل المادة (11/ 3): تحدد كل دائرة جلستين على الأكثر في الأسبوع لنظر الدعاوى المحالة إليها على ألا يقل عدد الدعاوى المنظورة فيهما عن خمسين دعوى أو ربع الدعاوى المنظورة لدى الدائرة أيهما أقل.<breakline></breakLine>- تعديل المادة (11/ 4): فيما عدا عقد الجلسات، يجوز في حال التقاضي الإلكتروني أن يجري -في أي وقت- تحضير الدعوى وتبادل المذكرات والترافع الكتابي وتوجيه ما تراه الدائرة من طلبات واستفسارات لأطراف الدعوى أو غيرهم من ذوي الشأن وتقديم إجاباتهم من خلال الأنظمة الإلكترونية المعتمدة.<breakline></breakLine>- تعديل المادة (18/ 2): إذا امتنع أحد الحاضرين عن توقيع محضر الجلسة فيثبت ذلك في المحضر.<breakline></breakLine>- تعديل المادة (28/ 4): ذوو الشأن: أطراف الدعوى والمدخلون فيها، ومن أوجب النظام إبلاغهم بالدعوى من الجهات الإدارية.<breakline></breakLine>- إضافة المادة (33/ 2): تكون المهلة المحددة للاعتراض على الأحكام الصادرة في الطلبات العاجلة عشرة أيام.<breakline></breakLine>- تعديل المادة (35/ 2): تودع صحائف الاعتراض والطلبات بجميع أنواعها لدى إدارة الدعاوى في المحكمة المختصة بحضور المعترض أو مُقدم الطلب أو من يمثلهما.<breakline></breakLine>- تعديل المادة (35/ 5): يجب أن يبين في نسخة الحكم الصادر في الاعتراض - بالإضافة إلى البيانات الأساسية المذكورة في المادة (27)- الآتي:<breakline></breakLine>أ- الطلبات التي صدر فيها الحكم المعترض عليه مع بيان منطوقه وخلاصة أسبابه، وملخص للاعتراض يشتمل على حاصل أسبابه وطلبات المعترض.<breakline></breakLine>ب- الرد على ما تضمنه طلب الاعتراض من دفوع أو أوجه دفاع جوهرية، إذا لم يكن الحكم المعترض عليه قد تضمن الرد عليها.<breakline></breakLine>- حذف المادة (37/ 1): وإعادة تسلسل المادة (37/ 2) تبعاً لذلك.<breakline></breakLine>- تعديل المادة (39/ 1): يجب على المحكمة إذا ألغت الحكم بعدم الاختصاص بنظر الدعوى، أو بعدم جواز نظرها، أو بعدم سماعها، أو بعدم قبولها، أو بقبول دفع فرعي ترتب عليه منع السير فيها، أو بأي قضاء لا يستنفد الولاية بنظر موضوع الدعوى، أن تعيد القضية إلى المحكمة التي أصدرت الحكم إلا إذا رأت أن الدعوى تهيأت للفصل فيها، أو قدرت أن ظروفها تستلزم الفصل فيها على وجه السرعة، أو كان موضوعها مما استقر بشأنه أحكام المحكمة الإدارية العليا فتفصل فيها دون إعادة.<breakline></breakLine>- تعديل المادة (39/ 2): يجب على المحكمة الإدارية التي أُعيدت إليها القضية وفقاً لهذه المادة ولائحتها أن تتبع حكم محكمة الاستئناف الإدارية فيما انتهى إليه.<breakline></breakLine>- تعديل المادة (39/ 3): في غير الأحوال المذكورة في هذه المادة ولائحتها لا تعاد القضية إلى المحكمة الإدارية.
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

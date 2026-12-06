@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="11804" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="هيئات" href="https://www.uqn.gov.sa/decisions/authorities">
+                        هيئات
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=20844" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=مشروع قواعد الإبلاغ عن الأوقاف المجهولة والمندثرة https://www.uqn.gov.sa/details?p=20844" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=مشروع قواعد الإبلاغ عن الأوقاف المجهولة والمندثرة https://www.uqn.gov.sa/details?p=20844" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/الهيئة-العامة-للأوقاف.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/الهيئة-العامة-للأوقاف.jpg" alt="مشروع قواعد الإبلاغ عن الأوقاف المجهولة والمندثرة" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">مشروع قواعد الإبلاغ عن الأوقاف المجهولة والمندثرة</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-4-17
+                        الموافق
+                        11-11-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center"><strong>تم اعتماد هذه القواعد بقرار مجلس إدارة الهيئة العامة للأوقاف رقم 45 /1 /22 /44 وتاريخ 25 /2/ 1444هـ.</strong></p><breakline></breakLine><p style="text-align: center"><strong>التعريفات والأحكام العامة</strong></p><breakline></breakLine><p style="text-align: right">المادة (1)<breakline></breakLine>التعريفات<breakline></breakLine>لغرض تطبيق أحكام هذه القواعد، يقصد بالألفاظ والعبارات الواردة أدناه المعاني المبينة أمامها، ما لم يقتضِ السياق خلاف ذلك:<breakline></breakLine>الهيئة: الهيئة العامة للأوقاف.<breakline></breakLine>النظام: نظام الهيئة.<breakline></breakLine>مجلس الإدارة: مجلس إدارة الهيئة.<breakline></breakLine>المحافظ: محافظ الهيئة.<breakline></breakLine>اللجنة: لجنة الأوقاف المجهولة.<breakline></breakLine>القواعد: قواعد الإبلاغ عن الأوقاف المجهولة.<breakline></breakLine>الوقف المجهول: الوقف الذي تعطلت مصارفه ولا يعرف له ناظر يتولاه.<breakline></breakLine>إثبات الوقف: الإجراءات التي ينتج عنها ثبوت ملكية الأصل ووقفيته قضاءً ونظاماً.<breakline></breakLine>الناظر: الشخص ذو الصفة الطبيعية أو الاعتبارية الذي يتولى نظارة الوقف بطريقة شرعية.<breakline></breakLine>النظارة: إجراء التصرفات التي تحقق الغبطة والمصلحة لعين الوقف وإيراده، وذلك بحفظه وإيجاره وتنميته وإصلاحه والمخاصمة فيه وصرف غلته، وفقاً لشرط الواقف.<breakline></breakLine>الإبلاغ: هو ما تتلقاه الهيئة من إبلاغ عن وقف مجهول وفق الآلية التي تحددها هذه القواعد.<breakline></breakLine>المُبلِّغ: شخص أو أكثر -طبيعي أو اعتباري- يُقدم إبلاغاً عن وقف مجهول وفق الاشتراطات الواردة في هذه القواعد.<breakline></breakLine>المكافأة: مبلغ مالي يدفع للمبلِّغ وفق أحكام هذه القواعد.<breakline></breakLine>المعالجة: اتخاذ كافة الأساليب الإجرائية التي تنص عليها هذه القواعد في التعامل مع الإبلاغ والتوصيات المتخذة في هذا الشأن.<breakline></breakLine>المادة (2)<breakline></breakLine>الهدف من القواعد <breakline></breakLine>تهدف هذه القواعد إلى ما يأتي:<breakline></breakLine>1- وضع إطار تنظيمي لعملية الإبلاغ عن الأوقاف المجهولة ومعالجته.<breakline></breakLine>2- إحياء الأوقاف وتحقيق غايات واقفيها بالمحافظة عليها وتطويرها وتنميتها وتسجيلها وتوثيقها وإنفاق ريعها في مصارفها الشرعية.<breakline></breakLine>3- تشجيع العموم على الإبلاغ عن الأوقاف المجهولة.<breakline></breakLine>المادة (3)<breakline></breakLine>نطاق السريان<breakline></breakLine>تسري أحكام هذه القواعد على:<breakline></breakLine>1- الإبلاغات عن الأوقاف العامة والخاصة (الأهلية) والمشتركة داخل المملكة العربية السعودية.<breakline></breakLine>2- الإبلاغات القائمة التي لم يصدر بشأنها قرارات من الهيئة قبل نفاذ هذه القواعد.</p><breakline></breakLine><p style="text-align: center"><strong>أحكام الإبلاغ</strong></p><breakline></breakLine><p style="text-align: right">المادة (4)<breakline></breakLine>شروط قبول الإبلاغ<breakline></breakLine>يشترط لقبول الإبلاغ ما يأتي:<breakline></breakLine>1- أن يكون الإبلاغ عن وقف ليس له ناظر حقيقة أو حكماً.<breakline></breakLine>2- أن يكون الوقف المُبلَّغ عنه داخلاً في نطاق التطبيق المُشار إليه في المادة الثالثة من هذه القواعد.<breakline></breakLine>3- ألا يكون الوقف معلوماً لدى الهيئة.<breakline></breakLine>4- أن يكون الإبلاغ عن الوقف كاشفاً عن تعطل مصارفه لاندثاره أو لاختفاء وقفيته.<breakline></breakLine>5- أن يكون الإبلاغ مدعوماً بما يؤيد صحته من وسائل الإثبات المعتبرة.<breakline></breakLine>6- ألا توجد دعوى قائمة بشأن النظارة أو إثبات أو الاستحقاق في الوقف لدى القضاء، أو صدر فيها حكم نهائي مكتسب القطعية لم يمض عليه خمس سنوات.<breakline></breakLine>7- أن يقدم الإبلاغ عبر الموقع الإلكتروني للهيئة.<breakline></breakLine>المادة (5)<breakline></breakLine>تعدد المُبلِّغين<breakline></breakLine>1- إذا تعدد المبلغون عن نفس الوقف المجهول؛ كان الأسبق منهم في تقديم الإبلاغ هو الأحق بالمكافأة، ما لم تر الهيئة خلاف ذلك لسبب معتبر.<breakline></breakLine>2- على أصحاب الإبلاغات المقدمة لدى الجهات المشرفة على الأوقاف سابقاً، والتي لم تباشرها الهيئة؛ تقديم إبلاغاتهم عبر الموقع الإلكتروني للهيئة، خلال تسعين يوماً من تاريخ نفاذ هذه القواعد وبعد مضي المدة تنتهي الأسبقية.<breakline></breakLine>المادة (6)<breakline></breakLine>دليل الإجراءات<breakline></breakLine>تصدر الهيئة دليل إجراءات لهذه القواعد.<breakline></breakLine>المادة (7)<breakline></breakLine>معالجة الإبلاغ<breakline></breakLine>1- تباشر الهيئة معالجة الإبلاغ، ولها أن تفوض المُبلِّغ أو غيره للقيام بإجراءات معالجة الإبلاغ وإثبات الوقف ورفع التعديات الواقعة عليه -إن وجدت- وإقامة ناظر عليه، وتسليمه للناظر خالياً من الشواغل وفق الإجراءات المتبعة.<breakline></breakLine>2- تكون إجراءات معالجة الإبلاغ وإقفاله وفقاً لأحكام هذه القواعد ودليل إجراءاتها.<breakline></breakLine>المادة (8)<breakline></breakLine>مكافأة المبلغ<breakline></breakLine>1- تحدد الهيئة مكافأة المُبلَّغ بعد قبول الإبلاغ وتقييمه -وفق أحكام هذه القواعد- بمبلغ مالي لا يزيد على (5%) من قيمة عين الوقف، وبما لا يتجاوز مبلغ مليون ريال.<breakline></breakLine>2- تحدد قيمة المكافأة وفقاً لمعايير تبين في دليل الإجراءات لهذه القواعد.<breakline></breakLine>3- تستحق مكافأة الإبلاغ بعد استكمال إثبات الوقف، وإقامة الناظر عليه، واستلامه له خالياً من الشواغل وفق الإجراءات المتبعة.<breakline></breakLine>4- على الهيئة تحديد بنود لصرف المكافآت والتكاليف المالية اللازمة لمعالجة الإبلاغات أو استحداث بنود جديدة تحقق مصلحة الأوقاف المجهولة، وتقرر آلية صرفها.<breakline></breakLine>5- لا يجوز لمنسوبي الهيئة، أو أقاربهم حتى الدرجة الرابعة، الحصول على المكافآت المنصوص عليها في هذه القواعد، ويقع باطلاً كل تصرف بخلاف ذلك.</p><breakline></breakLine><p style="text-align: center"><strong>لجنة الأوقاف المجهولة والقرارات</strong></p><breakline></breakLine><p style="text-align: right">المادة (9)<breakline></breakLine>تشكيل اللجنة واختصاصاتها<breakline></breakLine>تشكل في الهيئة -بقرار من المجلس- لجنة تسمى: (لجنة الأوقاف المجهولة)، وتختص بالمهام الآتية:<breakline></breakLine>1- التوصية بمبلغ المكافأة، وبند الصرف، وآلية الصرف.<breakline></breakLine>2- التوصية بشأن الاعتراضات الواردة من المبلغين على قرارات الهيئة بشأن الإبلاغ.<breakline></breakLine>3- التوصية فيما يعرض عليها في شأن الإبلاغات.<breakline></breakLine>المادة (10)<breakline></breakLine>قرارات الهيئة<breakline></breakLine>1- تصدر الهيئة قراراً برفض الإبلاغ أو قبوله، واعتماد مكافأة الإبلاغ، وطريقة صرفها، وأتعاب إثبات الوقف.<breakline></breakLine>2- للمُبلِّغ الاعتراض لدى الهيئة على القرارات الواردة في البند (1) من هذه المادة خلال ثلاثين يوماً من تاريخ تبليغه بالقرار، وإلا سقط حقه في الاعتراض.</p>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

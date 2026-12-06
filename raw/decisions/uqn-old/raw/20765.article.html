@@ -1,0 +1,174 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="11570" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="لوائح وأنظمة" href="https://www.uqn.gov.sa/decisions/rules-and-regulations">
+                        لوائح وأنظمة
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=20765" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=ضوابط إجراءات الإثبات إلكترونياً https://www.uqn.gov.sa/details?p=20765" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=ضوابط إجراءات الإثبات إلكترونياً https://www.uqn.gov.sa/details?p=20765" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+<div class="article-image">
+    <a title="" class="fancybox" href="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-العدل.jpg" data-fancybox="gallery" data-caption="">
+        <div class="relative layout-ratio">
+            <img  width="800" height="600"  fetchpriority="high" src="https://www.uqn.gov.sa/cdn/?url=wp-content/uploads/2021/04/وزارة-العدل.jpg" alt="ضوابط إجراءات الإثبات إلكترونياً" onerror="this.src='/theme_ummalqura/images/no-image.png'; this.alt='';">
+            <div class="toDisplayWithDefaultSections vid-icon"><img src="/theme_ummalqura/images/play.svg" alt="play icon"></div>
+        </div>
+    
+
+
+    
+    
+
+    </a>
+</div>
+
+                
+                <h1 class="article-title">ضوابط إجراءات الإثبات إلكترونياً</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1444-4-03
+                        الموافق
+                        28-10-2022
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <p style="text-align: center"><strong> (أحكام عامة)</strong></p><breakline></breakLine><strong>المادة الأولى:</strong><breakline></breakLine>يقصد بالألفاظ الآتية -أينما وردت في هذه الضوابط- المعاني المبينة أمامها ما لم يقتضِ السياق خلاف ذلك:<breakline></breakLine><strong>النظام:</strong> نظام الإثبات.<breakline></breakLine><strong>الأدلة:</strong> الأدلة الإجرائية لنظام الإثبات.<breakline></breakLine><strong>الضوابط:</strong> ضوابط إجراءات الإثبات إلكترونياً.<breakline></breakLine><strong>المادة الثانية:</strong><breakline></breakLine>تسري أحكام المادة (العاشرة) من النظام على أي إجراء من إجراءات الإثبات اتخذ إلكترونياً، بما في ذلك ما يتخذ أثناء تهيئة الدعوى، أو لدى الإدارة المختصة، أو في مرحلة ما قبل القيد متى قررها النظام.<breakline></breakLine><strong>المادة الثالثة:</strong><breakline></breakLine>لا يخل اتخاذ إجراء الإثبات إلكترونياً باستيفاء أي متطلبات ذات صلة بإجراءات الإثبات المنصوص عليها في النظام، والأنظمة ذات العلاقة، بما في ذلك المواعيد والبيانات.<breakline></breakLine><strong>المادة الرابعة:</strong><breakline></breakLine>يجب عند اتخاذ أي إجراء من إجراءات الإثبات إلكترونياً أن يكون بوساطة الأنظمة الإلكترونية المعتمدة.<breakline></breakLine><strong>المادة الخامسة:</strong><breakline></breakLine>لا يجوز لأي شخص مباشرة أي إجراء من إجراءات الإثبات إلكترونياً إلا بوساطة حسابه الشخصي المسجل في الأنظمة الإلكترونية المعتمدة.<breakline></breakLine><strong>المادة السادسة:</strong><breakline></breakLine>في حال إجراء الإثبات إلكترونياً؛ يكون التحقق والمصادقة على الإجراء بوساطة خدمة النفاذ الوطني الموحد، أو إحدى وسائل التحقق الإلكترونية المعتمدة.<breakline></breakLine><strong>المادة السابعة:</strong><breakline></breakLine>فيما لم يرد فيه نص خاص، ومع مراعاة ما قرره النظام والأدلة بشأن تقديم دليل الإثبات؛ يكون تقديم الدليل إلكترونياً من خلال الإجراء الإلكتروني المعتمد، ولا يعتد بأي دليل يقدم من خلال أي إجراء لم يخصص له.<breakline></breakLine><strong>المادة الثامنة:</strong><breakline></breakLine>يحفظ الدليل المقدم إلكترونياً بحالته التي قدم بها، وكافة الوثائق المتعلقة به، ويتاح للخصوم الاطلاع عليه.<breakline></breakLine><strong>المادة التاسعة:</strong><breakline></breakLine>تحفظ وقائع الجلسة التي اتخذ فيها إجراء الإثبات إلكترونياً، بما في ذلك الاستجواب وسماع الشهادة وأداء اليمين، ويثبت مضمونها في المحضر، وللمحكمة الرجوع إليها في أي مرحلة من مراحل الدعوى.<breakline></breakLine><strong>المادة العاشرة:</strong><breakline></breakLine>تتحقق المحكمة عند اتخاذ إجراءات الإثبات إلكترونياً من هوية الشخص، ومن عدم وجود ما يؤثر على الإجراء، وإذا ظهر خلاف ذلك فلها اتخاذ ما تراه.<breakline></breakLine><strong>المادة الحادية عشرة:</strong><breakline></breakLine>في حال إجراء الاستجواب أو سماع الشهادة أو أداء اليمين إلكترونياً، يراعى الآتي:<breakline></breakLine>1- أن يتم في الجلسة شفاهاً ومباشراً.<breakline></breakLine>2- أن يكون نظر المستجوب ومؤدي الشهادة أو اليمين باتجاه عدسة الكاميرا، وألا يتحدث مع أحد خارج الجلسة حتى انتهائها.<breakline></breakLine>3- تطبيق ما نصت عليه المادة (الثانية عشرة) من النظام، إذا كان المستجوب أو مؤدي الشهادة أو اليمين أخرس أو من في حكمه.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(باب الكتابة)</strong></p><breakline></breakLine><strong>المادة الثانية عشرة:</strong><breakline></breakLine>1- مع مراعاة ما ورد في المادة (السابعة) من الضوابط، يجب عند تقديم نسخة من المحرر الرسمي أو العادي إلكترونياً أن تكون كاملة وواضحة، ومرتبة بحسب ترتيب الأصل.<breakline></breakLine>2- لا يعتد بأي محرر قدم إلكترونياً متى تبين عدم وضوحه أو نقصه أو عدم إمكانية الاطلاع عليه لمخالفة الإجراء الإلكتروني المعتمد.<breakline></breakLine><strong>المادة الثالثة عشرة:</strong><breakline></breakLine>في الأحوال التي تقتضي مطابقة المحرر على أصله وفق أحكام النظام والأدلة، للمحكمة إجراء المطابقة إلكترونياً.<breakline></breakLine>(باب الدليل الرقمي)<breakline></breakLine><strong>المادة الرابعة عشرة:</strong><breakline></breakLine>تشمل الوسائل الرقمية الأخرى -التي يجوز تقديم الدليل الرقمي بها والمنصوص عليها في المادة (الستين) من النظام حال تقديمه إلكترونياً- أي وسيلة رقمية، تتيح تقديم الدليل، والتحقق منه عند الاقتضاء.<breakline></breakLine><strong>المادة الخامسة عشرة:</strong><breakline></breakLine>إذا قدم الدليل الرقمي إلكترونياً واقتضت أحكام النظام والأدلة التحقق من صحته، فيكون إجراء التحقق إلكترونياً.<breakline></breakLine>(باب الشهادة)<breakline></breakLine><strong>المادة السادسة عشرة: </strong><breakline></breakLine>يراعى عند سماع الشهادة إلكترونياً استيفاء الإجراءات المنصوص عليها في النظام والأدلة، بما في ذلك الآتي:<breakline></breakLine>1- أن تُسمع شهادة كل شاهد على انفراد إلا لمقتضى معتبر.<breakline></breakLine>2- أن يتاح للخصوم سماع الشهادة مباشرة، وتوجيه الأسئلة للشهود إلكترونياً.<breakline></breakLine><strong>المادة السابعة عشرة:</strong><breakline></breakLine>مع مراعاة المادة (الرابعة والسبعين) من النظام، والمادة (الثمانين) من الأدلة؛ تسري على تقديم الشهادة المكتوبة إلكترونياً الإجراءات الواردة في المادة (الثانية عشرة) من الضوابط.<breakline></breakLine><strong>المادة الثامنة عشرة:</strong><breakline></breakLine>إذا سمعت الشهادة إلكترونياً، فلا يقبل طلب الشاهد تقدير مصروفات انتقاله وتعطيله.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(باب المعاينة)</strong></p><breakline></breakLine><strong>المادة التاسعة عشرة:</strong><breakline></breakLine>للمحكمة إجراء المعاينة إلكترونياً.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(باب الخبرة)</strong></p><breakline></breakLine><strong>المادة العشرون: </strong><breakline></breakLine>يجوز أن تتم إجراءات الخبرة إلكترونياً، بما في ذلك الآتي:<breakline></breakLine>1- إجراءات تعيين الخبير، واختياره.<breakline></breakLine>2- إبلاغ الخبير بقرار الندب.<breakline></breakLine>3- طلب رد الخبير.<breakline></breakLine>4- إيداع تقرير الخبرة.<breakline></breakLine>5- مناقشة الخبير في تقريره.<breakline></breakLine><strong>المادة الحادية والعشرون:</strong><breakline></breakLine>للخبير مباشرة أي من إجراءات الخبرة إلكترونياً، بما في ذلك الاستماع لأقوال الخصوم وغيرهم، والاطلاع على المستندات والأوراق، على أن يكون بوساطة الأنظمة الإلكترونية المعتمدة.<breakline></breakLine><strong>المادة الثانية والعشرون:</strong><breakline></breakLine>يجوز أن تتم جميع إجراءات الخبرة في المسائل الفنية اليسيرة إلكترونياً.<breakline></breakLine><p style="text-align: center"><breakline></breakLine><strong>(أحكام ختامية)</strong></p><breakline></breakLine><strong>المادة الثالثة والعشرون:</strong><breakline></breakLine>فيما لم يرد به نص خاص، تطبق الإجراءات الإلكترونية المقررة في إجراء المرافعة على إجراءات الإثبات إلكترونياً، بما لا يخالف طبيعة الإثبات.<breakline></breakLine><strong>المادة الرابعة والعشرون:</strong><breakline></breakLine>تعد الإدارة المختصة إجراءات العمل، والنماذج اللازمة لإنفاذ هذه الضوابط، بما في ذلك إجراءات المطابقة والتحقق، الواردين في المادتين (الثالثة عشرة) و(الخامسة عشرة) من هذه الضوابط.
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>

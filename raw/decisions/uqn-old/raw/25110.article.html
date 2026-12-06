@@ -1,0 +1,160 @@
+<article class="">
+
+        <input type="hidden" id="cms_article_id" value="18914" />
+        <input type="hidden" id="article_visit_count" value="0" />
+
+        <div class="widget-title">
+
+                        <div class="flex">
+                <a class="breadcrumbs-title breadcrumbs-section" title="قرارات وأنظمة" href="https://www.uqn.gov.sa/decisions">
+                    قرارات وأنظمة
+                </a>
+                                <div class="flex">
+                    <div class="breadcrumbs-title">
+                        /
+                    </div>
+                    <a class="breadcrumbs-title breadcrumbs-section" title="هيئات" href="https://www.uqn.gov.sa/decisions/authorities">
+                        هيئات
+                    </a>
+                </div>
+                            </div>
+                        <div class="left" @click="goBack()" v-cloak>
+                <img :src="arrowIcon" alt="arrow" width="18" height="16">
+            </div>
+        </div>
+
+        <div class="top-wrapper">
+
+            <div class="share-icon" @click="toggleDropdown" @mouseover="showDropdown" @mouseleave="hideDropdown" v-cloak>
+                <img :src="shareIcon" alt="share">
+                <div class="social-dropdown">
+                    <div class="social">
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_facebook" title="Facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https://www.uqn.gov.sa/details?p=25110" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                                </svg> Facebook
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_x" title="X"
+                                href="https://twitter.com/intent/tweet?text=إعلان التسجيل العيني للعقار في المنطقة العقارية الخامسة عشرة بالرياض https://www.uqn.gov.sa/details?p=25110" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                                </svg>
+                                X
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_whatsapp" title="WhatsApp"
+                                href="https://api.whatsapp.com/send?text=إعلان التسجيل العيني للعقار في المنطقة العقارية الخامسة عشرة بالرياض https://www.uqn.gov.sa/details?p=25110" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                                </svg>
+                                WhatsApp
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_copy" title="نسخ الرابط"
+                                :href="" @click="copyArticleLink" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M6.188 8.719c.439-.439.926-.801 1.444-1.087 2.887-1.591 6.589-.745 8.445 2.069l-2.246 2.245c-.644-1.469-2.243-2.305-3.834-1.949-.599.134-1.168.433-1.633.898l-4.304 4.306c-1.307 1.307-1.307 3.433 0 4.74 1.307 1.307 3.433 1.307 4.74 0l1.327-1.327c1.207.479 2.501.67 3.779.575l-2.929 2.929c-2.511 2.511-6.582 2.511-9.093 0s-2.511-6.582 0-9.093l4.304-4.306zm6.836-6.836l-2.929 2.929c1.277-.096 2.572.096 3.779.574l1.326-1.326c1.307-1.307 3.433-1.307 4.74 0 1.307 1.307 1.307 3.433 0 4.74l-4.305 4.305c-1.311 1.311-3.44 1.3-4.74 0-.303-.303-.564-.68-.727-1.051l-2.246 2.245c.236.358.481.667.796.982.812.812 1.846 1.417 3.036 1.704 1.542.371 3.194.166 4.613-.617.518-.286 1.005-.648 1.444-1.087l4.304-4.305c2.512-2.511 2.512-6.582.001-9.093-2.511-2.51-6.581-2.51-9.092 0z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                نسخ الرابط
+                            </a>
+                        </div>
+                        <div class="image-icon-social">
+                            <a class="share-item addthis_button_print" title="طباعة"
+                                :href="" @click="print" target="_blank" rel="nofollow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                                    <path d="M24 5h-4v-5h-16v5h-4v13h4v6h9.519c2.947 0 6.029-3.577 6.434-6h4.047v-13zm-18-3h12v3h-12v-3zm8.691 16.648s1.469 3.352-2 3.352h-6.691v-8h12v2.648c0 3.594-3.309 2-3.309 2zm6.809-10.648c-.276 0-.5-.224-.5-.5s.224-.5.5-.5.5.224.5.5-.224.5-.5.5zm-5.5 9h-8v-1h8v1zm-3 1h-5v1h5v-1z"
+                                        transform="scale(0.65, 0.65)" />
+                                </svg>
+
+                                طباعة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="image-wrapper">
+
+                                <!--article_images -->
+
+                
+                <h1 class="article-title">إعلان التسجيل العيني للعقار في المنطقة العقارية الخامسة عشرة بالرياض</h1>
+                
+            </div>
+
+                        <div class="meta-wrapper">
+                <div class="date-item">
+                    <span>
+                        1445-12-05
+                        الموافق
+                        11-06-2024
+                    </span>
+                </div>
+                <div class="font-buttons">
+                    <button class="shrink-font" @click="shrinkText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="shrinkFontIcon" alt="Shrink Font Icon">
+                    </button>
+                    <button class="enlarge-font" @click="enlargeText" v-if="article && shouldShowFontButtons" v-cloak>
+                        <img :src="enlargeFontIcon" alt="Enlarge Font Icon">
+                    </button>
+                </div>
+
+            </div>
+                    </div>
+
+
+                <div class="body-wrapper">
+                        <div class="article-desc" :style="{'font-size': fontSize + 'px', 'line-height': lineHeight + 'px'}">
+                
+                <article id="article-content" v-pre>
+                    <div><br /><br /><div style="text-align: center"><strong>قرار الرئيس التنفيذي للهيئة العامة للعقار  رقم (4500005633) وتاريخ 29 /11/ 1445هـ</strong></div><div><br /></div><div>إن الرئيس التنفيذي للهيئة العامة للعقار</div><div>بناءً على الصلاحيات المخولة له نظاماً</div><div>وإشارة إلى ما ورد في الفقرة الأولى من المادة الثالثة من نظام التسجيل العيني للعقار ونصها "تختص الجهة المختصة بالتسجيل العيني، ولها الاستعانة بالجهات الحكومية أو الإسناد إلى الجهات الخاصة لأداء ما تراه من اختصاصاتها المتعلقة بذلك؛ وفقاً للشروط والضوابط التي تضعها"، و المادة السابعة التي نصت على "1- تُحدد المنطقة العقارية بقرار يصدر عن الجهة المختصة، على أن يتضمن القرار تحديداً دقيقاً وبمعالم واضحة للمنطقة والمدة المحددة لاستقبال طلبات التسجيل العيني الأول، ويُعلن عنها بأي وسيلة مناسبة يحددها القرار.</div><div> 2- تختص الجهة المختصة بالتسجيل العيني الأول لكل عقار  واقع في المنطقة العقارية وتسجيل أي تصرفات لاحقة ترد عليه.  3- توثّق التصرفات العقارية التي تقع على العقار الواقع في المنطقة العقارية، والتي تجري خلال فترة إجراءات التسجيل العيني الأول، وفقاً للإجراءات التي تحددها اللائحة".</div><div>وإشارة إلى المادة الثانية من اللائحة التنفيذية لنظام التسجيل العيني للعقار  والتي نصت على "1- تُشكَّل في الهيئة لجنة عليا للتسجيل العيني للعقار، برئاسة الرئيس التنفيذي للهيئة أو من ينيبه، وستة أعضاء من ذوي الخبرة والاختصاص يعينون بقرار من المسؤول الأول، وتتولى اللجنة المهام التالية:</div><div>‌أ- اقتراح السياسات والخطط الاستراتيجية المتعلقة بالتسجيل العيني للعقار والرفع بها.</div><div>‌ب- اقتراح تحديد المناطق العقارية، والخطط اللازمة للتنفيذ.</div><div>ج- إجراء البحوث والدراسات التي من شأنها تطوير أنظمة التسجيل العيني للعقار، والأنظمة التقنية والفنية ذات الصلة، بما يضمن استخدام أحدث وسائل التقنية والمعلومات لتنفيذ أحكام هذا النظام. </div><div>‌د- اقتراح معالجة الإشكالات التنفيذية، وإبداء الرأي في المسائل التي تُحال إليها فيما يتعلق بتطبيق نظام التسجيل العيني للعقار. </div><div>2- للجنة في سبيل تنفيذ المهمّات الموكلة إليها الاستعانة بمن تراه من الخبراء والمختصين والجهات العامة أو الخاصة ذات الاختصاص".</div><div>وإشارة إلى المادة الحادية عشر ة من اللائحة التنفيذية لذات النظام والتي نصت على "تقترح اللجنة العليا للتسجيل العيني للعقار الجهة المعنية بتوثيق التصرفات العقارية في المنطقة العقارية المعلنة، والتي تجري خلال فترة إجراءات التسجيل العيني الأول، ويُضمّن ذلك في قرار الإعلان الخاص بالمنطقة العقارية. ... إلخ".</div><div>وإشارة إلى قرار مجلس إدارة الهيئة العامة للعقار رقم (1/ 20/م/22) وتاريخ 30 /2/ 1444ه الموافق لـ 26 /9/ 2022م، القاضي بتشكيل اللجنة العليا للتسجيل العيني للعقار (مرفق نسخة من القرار)، فقد تم عقد الاجتماع السادس للجنة العليا للتسجيل العيني للعقار بتاريخ 15 /8/ 1445ه، الموافق لـ 26 /2/ 2024م، وذلك لاستعراض عدد من الأعمال وأخذ توصيات اللجنة بشأنها.</div><div>وبعد الاطلاع على محضر اللجنة العليا للتسجيل العيني للعقار في الاجتماع (السادس) المنعقد بتاريخ 15 /8/ 1445ه المتضمن موافقة جميع أعضاء اللجنة على اقتراح المنطقة العقارية الخامسة عشر ة بمدينة الرياض.</div><div><br /></div><div style="text-align: center">يقرر ما يلي:<br /> </div><div> أولاً: إعلان التسجيل العيني للعقار في المنطقة العقارية الخامسة عشرة، في مدينة الرياض حسب البيانات الموضحة في الجدول أدناه:</div><br /><br /><div align="center">  <table  border="0" cellspacing="0" cellpadding="0" width="622" style="width:466.15pt; border-collapse:collapse; ">  <tbody><tr style="height:15.8pt">   <td width="622" colspan="2" style="width:466.15pt; border:solid #BFBFBF 1.0pt;    background:#2F91BE; padding:.75pt 5.35pt 0cm 5.35pt; height:15.8pt">   <p align="center"  style="text-align:center"><b>معلومات   المنطقة العقارية (الخامسة عشرة)</b></p>   </td>  </tr>  <tr style="height:13.45pt">   <td width="316" style="width:237.0pt; border:solid #BFBFBF 1.0pt; border-top:   none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >المنطقة: الرياض </p>   </td>   <td width="306" style="width:229.15pt; border-top:none; border-left:solid #BFBFBF 1.0pt;    border-bottom:solid #BFBFBF 1.0pt; border-right:none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >المدينة: الرياض</p>   </td>  </tr>  <tr style="height:13.45pt">   <td width="316" style="width:237.0pt; border:solid #BFBFBF 1.0pt; border-top:   none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >عدد قطع الأراضي حسب   المخططات: 51,293</p>   </td>   <td width="306" style="width:229.15pt; border-top:none; border-left:solid #BFBFBF 1.0pt;    border-bottom:solid #BFBFBF 1.0pt; border-right:none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >تصنيف المنطقة العقارية: منطقة حضرية</p>   </td>  </tr>  <tr style="height:13.45pt">   <td width="316" style="width:237.0pt; border:solid #BFBFBF 1.0pt; border-top:   none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >مساحة المنطقة العقارية: 63 كيلو متراً مربعاً </p>   </td>   <td width="306" style="width:229.15pt; border-top:none; border-left:solid #BFBFBF 1.0pt;    border-bottom:solid #BFBFBF 1.0pt; border-right:none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >أرقام المخططات: بالمرفقات</p>   </td>  </tr>  <tr style="height:13.45pt">   <td width="316" style="width:237.0pt; border:solid #BFBFBF 1.0pt; border-top:   none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >التاريخ المقترح لبداية استقبال الطلبات: 23 /6/ 2024م</p>   </td>   <td width="306" style="width:229.15pt; border-top:none; border-left:solid #BFBFBF 1.0pt;    border-bottom:solid #BFBFBF 1.0pt; border-right:none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:13.45pt">   <p >التاريخ المقترح لنهاية مدة استقبال الطلبات: 26 /9/ 2024م</p>   </td>  </tr>  <tr style="height:43.6pt">   <td width="316" style="width:237.0pt; border:solid #BFBFBF 1.0pt; border-top:   none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:43.6pt">   <p >طريقة استقبال الطلبات   </p><p  style="text-align: center">عن طريق منصة السجل العقاري<br /> <br />عن طريق مراكز الخدمة</p>   </td>   <td width="306" style="width:229.15pt; border-top:none; border-left:solid #BFBFBF 1.0pt;    border-bottom:solid #BFBFBF 1.0pt; border-right:none; background:white; padding:.75pt 5.35pt 0cm 5.35pt;    height:43.6pt">   <p ><br />الجهة المعنية بتوثيق التصرفات العقارية<br />    في المنطقة المعلنة<br /></p><p  style="text-align: center">السجل العقاري <br /> وزارة العدل </p>   </td>  </tr>  <tr style="height:17.4pt">   <td width="622" colspan="2" style="width:466.15pt; border:solid #BFBFBF 1.0pt;    border-top:none; background:#2F91BE;    padding:.75pt 5.35pt 0cm 5.35pt; height:17.4pt">   <p align="center"  style="text-align:center"><b>‌موقع وحدود المنطقة العقارية</b></p>   </td>  </tr>  <tr style="height:38.6pt">   <td width="622" colspan="2" style="width:466.15pt; border:solid #BFBFBF 1.0pt;    border-top:none; background:white;    padding:.75pt 5.35pt 0cm 5.35pt; height:38.6pt">   <p align="center"  style="text-align:center">يحدها شمالاً: طريق خريص</p>   <p align="center"  style="text-align:center">يحدها شرقاً: طريق الأمير متعب   بن عبدالله بن عبدالعزيز</p>   <p align="center"  style="text-align:center">يحدها جنوباً: طريق الأمير سعد   بن عبدالرحمن الأول</p>   <p align="center"  style="text-align:center">يحدها غرباً: طريق علي بن أبي   طالب</p>   </td>  </tr>  <tr style="height:14.9pt">   <td width="622" colspan="2" style="width:466.15pt; border:solid #BFBFBF 1.0pt;    border-top:none; background:#2F91BE;    padding:.75pt 5.35pt 0cm 5.35pt; height:14.9pt">   <p align="center"  style="text-align:center"><b>خارطة المنطقة العقارية</b></p>   </td>  </tr>  <tr style="height:14.9pt">   <td width="622" colspan="2" style="width:466.15pt; border:solid #BFBFBF 1.0pt;    border-top:none; padding:.75pt 5.35pt 0cm 5.35pt;    height:14.9pt">   <p align="center"  style="text-align:center"><img src="blob:https://nw.uqn.gov.sa/330a117a-cd63-40d3-a35d-092bb9ad3bfa#tb882508e-878f-44bd-9f1f-0058408852ectmp_base64img"/> </p>   </td>  </tr> </tbody></table>  </div><br /><br /><br /><p  style="text-align:justify"></p>  <div style="text-align: right"><div align="right">  <table  border="0" cellspacing="0" cellpadding="0" width="622" style="width:466.15pt; border-collapse:collapse; ">  <tbody><tr style="   height:14.9pt">   <td width="622" style="width:466.15pt; border:solid #BFBFBF 1.0pt; background:   #2F91BE; padding:.75pt 5.35pt 0cm 5.35pt; height:14.9pt">   <p align="center"  style="text-align:center"><b>بيان المخططات</b></p>   </td>  </tr> </tbody></table></div></div><table border="0" cellspacing="0" cellpadding="0" width="618" style="width:463.5pt; margin-left:8.5pt; border-collapse:collapse; ">  <tbody><tr style="height:.9pt">   <td width="474" style="width:355.5pt; border:solid white 1.0pt; border-bottom:   solid #F2F2F2 1.0pt; background:#D9D9D9; padding:3.6pt 7.2pt 3.6pt 7.2pt; height:.9pt">   <p  style="text-align: right"><b>أرقام المخططات*</b></p><div style="text-align: right">   </div></td>   <td width="54" style="width: 40.5pt;  border-top: 1pt solid white;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid white;  background: #d9d9d9;  padding: 3.6pt 7.2pt;  height: 0.9pt;  text-align: right; ">   <p ><b>الحي </b></p>   </td>   <td width="90" style="width: 67.5pt;  border-top: 1pt solid white;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid white;  background: #d9d9d9;  padding: 3.6pt 7.2pt;  height: 0.9pt;  text-align: right; ">   <p ><b>المنطقة العقارية</b></p>   </td>  </tr>  <tr style="height:2.25pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 2.25pt;  text-align: right; ">   <p >1270/أ     2696/أ     2207        2332        1992        2207/1    2585              2739   1967        بدون</p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 4.55pt 0cm;  height: 2.25pt;  text-align: right; ">   <p ><b>السلام</b></p>   </td>   <td width="90" rowspan="8" style="width: 67.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 0.75pt 0cm;  height: 2.25pt;  text-align: right; ">   <p ><b>الخامسة   عشرة</b></p>   </td>  </tr>  <tr style="height:37.4pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 37.4pt;  text-align: right; ">   <p ><b>1270/د    2853        2675        1270/هـ    2721        1270/ج   3755</b></p>   <p ><b>1270/ب   2674        2524        2501        2261        2846        2813</b></p>   <p ><b>2773        2372</b></p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 4.55pt 0cm;  height: 37.4pt;  text-align: right; ">   <p ><b>النسيم الغربي</b></p>   </td>  </tr>  <tr style="height:67.1pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 67.1pt;  text-align: right; ">   <p ><b>343           1941        1235        1096        879           192/ 649</b></p>   <p ><b>1881        1103        826           2365        368           683</b></p>   <p ><b>1959        2751        2069        بدون         805           2512</b></p>   <p ><b>1974        1644        739           1560        922           1061</b></p>   <p ><b>1966</b></p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 4.55pt 0cm;  height: 67.1pt;  text-align: right; ">   <p ><b>جرير</b></p>   </td>  </tr>  <tr style="height:9.5pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 9.5pt;  text-align: right; ">   <p ><b>2690        1679/أ     2957        2185/أ     1619        2696        2185        </b></p>   <p ><b>2020        2954        2892        1895        2614        2701        3171</b></p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 0.75pt 0cm;  height: 9.5pt;  text-align: right; ">   <p ><b>الروابي</b></p>   </td>  </tr>  <tr style="height:19.4pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 19.4pt;  text-align: right; ">   <p >بدون         3667/ 13 2794        2689        3667/ 12 2393/أ     1270/و            3379   3247        2689/أ</p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 0.75pt 0cm;  height: 19.4pt;  text-align: right; ">   <p ><b>النسيم الشرقي</b></p>   </td>  </tr>  <tr style="height:100.4pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 100.4pt;  text-align: right; ">   <p ><b>2709        2502        1490        2067        511           856           2668</b></p>   <p ><b>2729        2329        2589        2071        1946        623           1586</b></p>   <p ><b>3437        2005        315/أ        1943        1945        بدون         611</b></p>   <p ><b>1563        1234        1468        بدون         489           1267        1151</b></p>   <p ><b>3203/ 1    3193        1944        1921        1982/أ     2672        1634</b></p>   <p ><b>2328        2711        193           315           1058        1254        2206</b></p>   <p ><b>2167        1249        651</b></p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 0.75pt 0cm;  height: 100.4pt;  text-align: right; ">   <p ><b>الربوة</b></p>   </td>  </tr>  <tr style="height:4.1pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 4.1pt;  text-align: right; ">   <p ><b>2609        2503        1922        1967/ب   1671        1967/أ     1643</b></p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 0.75pt 0cm;  height: 4.1pt;  text-align: right; ">   <p ><b>المنار</b></p>   </td>  </tr>  <tr style="height:56.95pt">   <td width="474" style="width: 355.5pt;  border-right: 1pt solid #f2f2f2;  border-bottom: 1pt solid #f2f2f2;  border-left: 1pt solid #f2f2f2;  border-image: initial;  border-top: none;  background: white;  padding: 0.5pt 0.5pt 0cm;  height: 56.95pt;  text-align: right; ">   <p ><b>2061        2280/أ     674/أ        2280        3777        بدون         2014        </b></p>   <p ><b>1519/أ     720           674/هـ      674/د</b></p>   </td>   <td width="54" style="width: 40.5pt;  border-top: none;  border-left: none;  border-bottom: 1pt solid #f2f2f2;  border-right: 1pt solid #f2f2f2;  background: white;  padding: 0.75pt 0.75pt 0cm;  height: 56.95pt;  text-align: right; ">   <p ><b>الريان</b></p>   </td>  </tr> </tbody></table><div style="text-align: right">  </div><p  style="text-align:justify"> </p><div>ثانياً: تحديد توثيق التصرفات العقارية بعد إعلان المناطق العقارية من خلال وزارة العدل والهيئة العامة للعقار (السجل العقاري) خلال فترة التسجيل، ويتم إيقاف توثيق التصرفات العقارية بعد انتهاء مدة الإعلان للمنطقة العقارية من قبل وزارة العدل المحددة أعلاه وينقل الاختصاص للهيئة بعدها.</div><div>ثالثاً: تبليغ وزارة العدل بتوثيق التصرفات العقارية خلال فترة الإعلان.</div><div>رابعاً: الكتابة لوزارة العدل بالتعميم على كتابات العدل بنقل توثيق التصرفات العقارية بعد انتهاء مدة إعلان المناطق العقارية إلى الهيئة العامة للعقار.</div><div>خامساً: على ذوي الشأن من مُلاك وأصحاب الحقوق المتعلقة بهذه المناطق العقارية تقديم طلبات التسجيل العيني الأول للعقار من خلال المنصة الإلكترونية للسجل العقاري أو مراكز الخدمة، وإرفاق كل ما يثبت أملاكهم وحقوقهم من مستندات خلال المدة المحددة لاستقبال الطلبات من خلال الرابط التالي: Eservices.rer.sa.</div><div>سادساً: يُنشر هذا القرار عبر المنصة الإلكترونية للسجل العقاري وحسابات الهيئة العامة للعقار في مواقع التواصل وفي جريدة أم القرى وإحدى الصحف اليومية التي تصدر  في منطقة العقار وعلى اللوحات في مداخل المنطقة العقارية.</div><div>سابعاً: يُبلَّغ هذا القرار لكافة الجهات ذات العلاقة بالتسجيل العيني الأول للعقار.</div><div><br /></div><div>والله الموفق.<br /> </div><div style="text-align: center"><strong>الرئيس التنفيذي للهيئة العامة للعقار بالإنابة</strong></div><div style="text-align: center"><strong>إبراهيم بن محمد الغيهب</strong></div><div><br /></div><br /><br /><br /><br /><br /><br /></div>
+                </article>
+            </div>
+
+            <div class="related-articles" v-if="related_articles">
+                <div class="related-article" v-for="(art, index) in related_articles" v-cloak>
+
+                    <div class="related-article-date">
+                        <div class="related-article-circle"></div>
+                        <div class="article-date">
+                            <span>
+                                {{ art.hijri_date }}
+                                الموافق
+                                {{ art.gregorian_date }}
+                                الساعة
+                                {{ new Date(art.publish_time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', hour12: false }) }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="article-meta shadow-box" :style="{ 'margin-bottom': (index === related_articles.length - 1) ? '3px' : '' }">
+                        <div class="related-article-image">
+                            <a :href="seoUrl(art)" :title="art.article_title">
+                                <div v-html="art.image_html_view"></div>
+                            </a>
+                        </div>
+                        <div class="article-title line-clamp-3">
+                            <a :href="seoUrl(art)" :title="art.article_title" class="line-clamp-3">
+                                {{ limitBodyText(article.article_body_clean, 50) }}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="small-related-article-circle"></div>
+            </div>
+
+                    </div>
+                
+        <div class="marginT20 center forPrintOnly">جميع الحقوق محفوظة لجريدة أم القرى © 2026</div>
+
+
+    </article>
