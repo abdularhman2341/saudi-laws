@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reg-ncar-finance-companies-control-law-er/43/1",
+    "num": "43",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "‎١‏ يعين مسؤول الالتزام بقرار من مجلس الإدارة بناءً على توصية للحنة المراجعة وبعد الحصول على خطاب من المؤسسة",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-finance-companies-control-law-er/97/1",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "تشكل لجنة» أو أكثر» بقرار من المحافظ تُعنى بتقديم المقترحات والتوصيات اللازمة لتطوير قطاع التمويل.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-finance-companies-control-law-er/99/1",
+    "num": "99",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من المحافظ",
+    "sentence": "تصدر بقرار من المحافظ القواعد والتعليمات اللازمة لتطبيق المتطلبات الرقابية والإشرافية على قطاع التمويل.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

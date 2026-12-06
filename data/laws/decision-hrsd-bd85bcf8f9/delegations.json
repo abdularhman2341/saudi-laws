@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-bd85bcf8f9/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "منسوبي الدلولة المشمولين بقرار مجلس الوزراء رقم (1453) وتاريخ 10/13 /1395ه المعدل بقراره رقم (264) وتاريخ 404/11/16اه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-bd85bcf8f9/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "يطبق على المعينين على بند الأجور لائحة الجزاءات والمكافآت النموذجية الصادرة بقرار وزير الموارد البشرية والتنمية الاجتماعية رقم (19) وتاريخ",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

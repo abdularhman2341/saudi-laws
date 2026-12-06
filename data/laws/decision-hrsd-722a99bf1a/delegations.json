@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-722a99bf1a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من معالي الوزير",
+    "sentence": "هي لجنة توجيهية مشكلة بقرار من معالي الوزير تقوم باستقبال جميع",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-722a99bf1a/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "‎١‏ تصدر الوزارة بطاقة التميز لكبير السن والتي تمنحهم استحقاق مزايا النظام في الخصومات",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-722a99bf1a/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القرارات والتعليمات والتفسيرات اللازمة لتنفيذ هذه اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

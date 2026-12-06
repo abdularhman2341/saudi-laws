@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-hrsd-2fd21195ef/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير العمل والتنمية الاجتماعية؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-2fd21195ef/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "الأشخاص ذوي الاعاقة (وتسمى شهادة مواءمة) من الجهة أو الجهات التي تعتمدها الوزارة والمنشورة على موقع",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-2fd21195ef/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير العمل والتنمية الاجتماعية؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-2fd21195ef/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "الأشخاص ذوى الإعافة (وتسمى شهادة موا عمة) من الجهة أو الجهات التي تعتمدها الوزارة والمنشورة على موقع ض",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

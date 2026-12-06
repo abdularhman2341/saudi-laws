@@ -7,9 +7,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 439 ) وتاريخ 20 / 11 / 1435 هـ ، تعديل الفقرة (2) من المادة (الثانية) لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/2/2",
@@ -19,9 +22,12 @@
     "sentence": "\"أن تقدم ضمانًا بنكيًا بمبلغ لا يقل عن مليوني ريال لمصلحة وزارة الحج من أحد المصارف أو البنوك المحلية المعتمدة، ساري المفعول طيلة مدة الترخيص، ويسحب من الضمان مباشرة أي مبلغ مترتب على المرخص له في حال عدم الوفاء بأي التزام عليه مع مطالبته بتغطية ما سحب من مبلغ من الضمان فورًا، على أن يكون الضمان غير قابل للإلغاء إلا في حال إنهاء الترخيص وموافقة الوزارة، وذلك وفقًا لما تحدده اللائحة التنفيذية\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/2/3",
@@ -31,9 +37,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 439 ) وتاريخ 20 / 11 / 1435 هـ ، إضافة فقرة جديدة برقم (4) إلى المادة (الثانية) تكون النص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/2/4",
@@ -43,9 +52,12 @@
     "sentence": "\"تمنح تراخيص تقديم خدمات المعتمرين وتجدد وفقًا لمعايير تشترك وزارة الداخلية ووزارة الخارجية ووزارة الحج في وضعها وتكون على أساس الملاءة المالية, والكفاية الإدارية، والخبرة السابقة في مجال العمل, ونسب التخلف والعقوبات السابقة, وذلك وفقًا لما تحدده اللائحة التنفيذية\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/4/1",
@@ -55,9 +67,12 @@
     "sentence": "4 - ترتبط المؤسسات والشركات المُرخص لها بخدمة المُعتمرين في المملكة مع الجهات المُرخص لها في الخارج بعقد مُصدق من وزارة الحج ، وتُحدِّد اللائحة التنفيذية التفصيلات اللازِمة لهذا العقد، ويتم التصديق عليه من وزارة الخارجية وِفقًا للقواعد المُتبعة لديها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/5/1",
@@ -67,9 +82,12 @@
     "sentence": "ب - الاحتِفاظ بمعلومات تشمل أسماء وجنسيات وتذاكر وأرقام جوازات القادمين، ووسائط النقل التي قدموا عليها، وتاريخ القدوم، واسم الناقِل ووكيله، وكذلك المسؤول عن كل حملة من حملات القادمين عن طريق البر إليها، وغير ذلك من المعلومات التي تُحدِّدُها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/5/2",
@@ -79,9 +97,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم (439) وتاريخ 20 / 11 /1435 هـ ، إضافة فقرة فرعية رمزها (ج) إلى الفقرة (1) من المادة (الخامسة) تكون بالنص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/5/3",
@@ -91,9 +112,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم (439) وتاريخ 20 / 11 /1435 هـ ، إضافة فقرة جديدة رقمها (4) إلى المادة (الخامسة) تكون بالنص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/5/4",
@@ -103,9 +127,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم (439) وتاريخ 20 / 11 /1435 هـ ، إضافة فقرة فرعية رمزها (ج) إلى الفقرة (1) من المادة (الخامسة) تكون بالنص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/5/5",
@@ -115,9 +142,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم (439) وتاريخ 20 / 11 /1435 هـ ، إضافة فقرة جديدة رقمها (4) إلى المادة (الخامسة) تكون بالنص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/6/1",
@@ -127,9 +157,12 @@
     "sentence": "توضِح اللائحة التنفيذية الترتيبات المُناسِبة التي تُيسر على القادمين عن طريق (الترانزيت) القيام بأداء العُمرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/7/1",
@@ -139,9 +172,12 @@
     "sentence": "تم إضافة فقرة جديدة إلى المادة (السابعة) من التنظيم بموجب قرار مجلس الوزراء رقم (494) وتاريخ 16/ 11/ 1436هـ، بالنص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-494-1436",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/8/1",
@@ -151,9 +187,12 @@
     "sentence": "تُشكل لجنة دائمة في وزارة الحج من وزارة الداخلية ووزارة التِجارة ووزارة الحج يكون أحد أعضائها مؤهلًا شرعيًّا، تختص باستقبال الشكاوى المُقدمة من المُعتمرين أو من الجِهات الرسمية، والتحقيق فيها والتوصية بتوقيع العقوبة المنصوص عليها في المادة السابعة من هذا التنظيم، واستحصال قيمة الخدمات التي لم يؤدها المُرخص له وردِها إلى المُعتمرين وِفقًا لما تُحدِّدُه اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/9/1",
@@ -163,9 +202,12 @@
     "sentence": "يتم تطبيق العقوبات المنصوص عليها في المادة السابعة من هذا التنظيم بقرار من وزير الحج.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/12/1",
@@ -175,9 +217,12 @@
     "sentence": "وفيما عدا ذلك يكون الاستثناء وفقًا لما تُحدِّدُه اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/13/1",
@@ -187,9 +232,12 @@
     "sentence": "يُصدِر وزير الحج بالاتِفاق مع وزير الداخلية اللائحة التنفيذية لهذا التنظيم بما في ذلك القواعد المُنظِمة لتنقل المعتمرين داخل المملكة وذلك خِلال مُدة لا تتجاوز ستة أشهُر.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/13/2",
@@ -199,9 +247,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم (439) وتاريخ 20 / 11 /1435هـ تعديل المادة (الثالثة عشرة) لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-439-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/13/3",
@@ -211,8 +262,11 @@
     "sentence": "\"يصدر وزير الحج بالاتفاق مع وزير الداخلية ووزير الخارجية - وبالتنسيق مع الهيئة العامة للسياحة والآثار - التعديلات اللازمة على اللائحة التنفيذية لهذا التنظيم بما فيها القواعد المنظمة لتنقل المعتمرين داخل المملكة, وذلك خلال مدة لا تتجاوز ستة أشهر\".",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

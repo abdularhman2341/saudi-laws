@@ -19,9 +19,12 @@
     "sentence": "تم تعديل صدر الفقرة (2) من هذه المادة بموجب قرار مجلس الوزراء رقم (226) وتاريخ 18/ 4/ 1438هـ ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-226-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "consumer-protection-association-organization/14/1",
@@ -31,9 +34,12 @@
     "sentence": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (226) وتاريخ 18/ 4/ 1438هـ ، وذلك :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-226-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "consumer-protection-association-organization/16/1",
@@ -79,9 +85,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (226) وتاريخ 18/ 4/ 1438هـ ، وذلك :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-226-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "consumer-protection-association-organization/22/1",
@@ -91,8 +100,11 @@
     "sentence": "يحل هذا التنظيم محل تنظيم جمعية حماية المستهلك، الصادر بقرار مجلس الوزراء رقم (3) وتاريخ 12/ 1 /1429هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-3-1429",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

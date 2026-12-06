@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-383108026d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من معالي الوزير",
+    "sentence": "• لجنة المخالفات: لجنة مختصة يتم تشكيلها بقرار من معالي الوزير للنظر في مخالفات أحكام هذه الضوابط.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-383108026d/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "يشـكل الوزير",
+    "sentence": "يشـكل الوزير أو من يفوضـه لجنة مختصـة للنظر في مخالفات أحكام هذه الضـوابط والقرارات الصـادرة تنفيذا لها وتتولى اللجنة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-383108026d/26/2",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "قرار الوزارة",
+    "sentence": "يجوز الاعتراض على قرار الوزارة الصــادر بالعقوبة المشــار اليه في",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

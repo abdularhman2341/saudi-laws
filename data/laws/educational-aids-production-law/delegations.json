@@ -7,9 +7,12 @@
     "sentence": "وتحدد اللائحة التنفيذية لهذا النظام المعايير المناسبة لتقدير عدد ساعات الفحص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-educational-aids-production-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "educational-aids-production-law/14/1",
@@ -19,8 +22,11 @@
     "sentence": "يصدر وزير التربية والتعليم - بعد الاتفاق مع الجهات المعنية- اللائحة التنفيذية لهذا النظام، خلال مائة وثمانين يومًا من تاريخ نشره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-educational-aids-production-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

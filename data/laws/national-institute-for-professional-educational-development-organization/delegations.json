@@ -67,8 +67,11 @@
     "sentence": "يحل هذا التنظيم محل تنظيم المعهد الوطني للتطوير المهني التعليمي، الموافق عليه بقرار مجلس الوزراء رقم (197) وتاريخ 8 / 3 / 1441هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-197-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

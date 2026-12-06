@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-d64b9c9c90/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "7- تقاضي مقابل مالي للخدمات والأعمال التي يقدمها في سبيل ممارسة نشاطه، بحسب ما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d64b9c9c90/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يشكل برئاسة الوزير",
+    "sentence": "1- يكون للصندوق مجلس إدارة يشكل برئاسة الوزير، وعضوية كل من:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d64b9c9c90/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للصندوق رئيس تنفيذي يعين ويعفى بقرار من المجلس، ويحدد في القرار أجره ومزاياه المالية الأخرى بما لا يتعارض مع الأنظمة والقرارات ذات الصلة، ويُعد المسؤول عن إدارة شؤون الصندوق، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d64b9c9c90/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للصندوق رئيس تنفيذي يعين ويعفى بقرار من المجلس، ويحدد في القرار أجره ومزاياه المالية الأخرى بما لا يتعارض مع الأنظمة والقرارات ذات الصلة، ويُعد المسؤول عن إدارة شؤون الصندوق، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d64b9c9c90/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "16- متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d64b9c9c90/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الصندوق، ومعاملاته، وبياناته، وميزانيته السنوية، وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

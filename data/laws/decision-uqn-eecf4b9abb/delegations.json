@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-eecf4b9abb/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل، الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 1434/9/14هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-eecf4b9abb/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على اللائحة التنفيذية لنشاط الوساطة في نقل الركاب بالسيارات عبر التطبيقات الإلكترونية والمعتمدة بقرار مجلس إدارة الهيئة العامة للنقل رقم (6/18 ت ر/2025/ 4) وتاريخ 1447/3/1هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

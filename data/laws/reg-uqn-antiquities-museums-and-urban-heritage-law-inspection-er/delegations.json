@@ -1,0 +1,86 @@
+[
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار من رئيس المجلس",
+    "sentence": "1- يتولى موظفو الهيئة المختصة -الذين يصدر بتسميتهم قرار من رئيس المجلس- مراقبة المواقع، والمباني الأثرية، والتراثية، والمتاحف والأنشطة التي تتم ممارستها؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1- تكوّن بقرار من الوزير لجنة من ثلاثة أعضاء، يكون أحدهم –على الأقل– مستشاراً شرعياً، أو نظامياً للنظر في المخالفات، وتطبيق الغرامات المنصوص عليها في المواد (الخامسة والسبعين، والسادسة والسبعين، والسابعة والسبعين) من النظام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "قرار اللجنة من الوزير",
+    "sentence": "5- يعتمد قرار اللجنة من الوزير أو من يفوضه، ويجوز لمن صدر ضده القرار الاعتراض عليه أمام المحكمة الإدارية خلال ستين يوماً من تاريخ العلم به.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "تكون للجنة أمانة سر تتكون من أمين للسر، وعدد من العاملين يصدر بتسميتهم قرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "تعتمد الهيئة",
+    "sentence": "1- تعتمد الهيئة المختصة –بقرار من رئيسها– نموذجاً لمحضر الضبط، على أن يتضمن التعليمات اللازمة لكيفية استعماله وحفظه والمخالفات التي تندرج ضمن اختصاصاتها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "بقرار يصدر من الوزير",
+    "sentence": "1- تكون مكافآت أعضاء اللجنة بقرار يصدر من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تصدر من رئيس الهيئة",
+    "sentence": "ب- تقدر اللجنة المكافآت وفق ضوابط تصدر من رئيس الهيئة المختصة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

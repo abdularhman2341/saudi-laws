@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-hrsd-510fc9679e/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "1- أن يحقق شروط الترشيح للتعيين لاستقطاب المعلمين الأعلى كفاءة التي تضعها الوزارة وذلك بالاتفاق مع وزارة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "بمهنة التعليم وفقاً لما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تضـع الوزارة",
+    "sentence": "المتضـمنة أن تضـع الوزارة بالاتفاق مع وزارة الموارد البشـرية والتنمية الاجتماعية شـروطاً وضـوابط",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يعتمد الوزير",
+    "sentence": "النماذج المعتمدة، على أن يعتمد الوزير المختص التقرير قبل انتهاء مدة التجربة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القواعد والمعايير المنظمة لذلك بما في ذلك التعليم عن بعد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "المنصـــوص عليهـا في الفقرة )1/أ ( من المـادة (10) من خلال لجنـة يتم تشـــكيلهـا بقرار من الوزير على ان تتم مراعـاة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "يحددها مجلس الوزراء",
+    "sentence": "فقد المشمول باللائحة بعد مضي مدة يحددها مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-510fc9679e/39/1",
+    "num": "39",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تشـــكل في الجهة الحكومية بقرار من الوزير المختص لجنة لا يقل عدد أعضـــائها عن ثلاثة يكون من بينهم مدير الموارد",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

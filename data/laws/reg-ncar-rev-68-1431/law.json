@@ -1,0 +1,38 @@
+{
+  "slug": "reg-ncar-rev-68-1431",
+  "title": "نظام إيرادات الدولة لعام 1431هـ",
+  "kind": "decision",
+  "issuer": "ncar",
+  "status": "ساري",
+  "issued_hijri": "1431/11/18",
+  "published_hijri": null,
+  "instruments": [
+    "رقم م/68"
+  ],
+  "parent": "state-revenues-law",
+  "law_articles": [],
+  "source": {
+    "name": "ncar",
+    "url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjRWbTM3bW9PeFdzQU40TVBKOE8vYXc9PSIsInZhbHVlIjoiMERMdFk4MXBlOVFMODlZYWI2TUNHUT09IiwibWFjIjoiMjJkZTIyM2Q0MTJlZjViODRlOWQ4N2NiZDNkZTZhYTJkNWNjMjNmNzYyN2ZiYmU1OTE1ZGNjYjRiZTliNzgxOCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "sha256": "86622c259722004e2c540a6a055964856888094dfb18f8ee5ea0a18bc63b294c",
+    "fetched_at": "2026-12-05T19:02:17+00:00",
+    "page": "https://ncar.gov.sa/document-details/eyJpdiI6IkFxN1h5RlZ6L3E4RytCb3p0SDJMdHc9PSIsInZhbHVlIjoiTWNlRjFBRkF3M2wzTTFuT3pEVEJqdz09IiwibWFjIjoiMzQwOTM4M2NhZTgzYjM5MzRmZWMyMDE4ODJmYmNiMjgwOTA1NGFmOGE0MWRhNjk2ZjFjMDE3MjFkYTMxYmFjYiIsInRhZyI6IiJ9"
+  },
+  "note": "وثيقة من موقع الجهة المصدرة أو أم القرى أو المركز الوطني للوثائق والمحفوظات. NCAR: سارية; مرسوم ملكي; issuer الديوان الملكي. Summary: حل هذا النظام محل نظام جباية أموال الدولة لعام 1359هـ وتضمن : تعريفات , أحكام عامة , تحصيل الإيرادات , الحجز والتنفيذ , إعفاء الدين وتقسيطه , أحكام ختامية .",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page",
+    "scanned PDF, OCR pending: no text yet"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

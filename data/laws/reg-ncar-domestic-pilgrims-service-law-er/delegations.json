@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reg-ncar-domestic-pilgrims-service-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "- النظام :- نظام خدمة حجاج الداخل الصادر بقرار مجلس الوزراء الموقر رقم",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-domestic-pilgrims-service-law-er/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تشكل لجنة في الوزارة",
+    "sentence": "تشكل لجنة في الوزارة بقرار وزاري تكون من الإدارة المختصة وبعض الإدارات",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-domestic-pilgrims-service-law-er/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "للمتاح من المواقع ووفقاً لمعايير التخصيص التي تحددها الوزارة .",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-domestic-pilgrims-service-law-er/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "‏نسبة الإستفادة عن ما تحدده الوزارة .",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

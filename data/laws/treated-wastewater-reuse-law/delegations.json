@@ -7,9 +7,12 @@
     "sentence": "جـ - جهات أخرى يحددها مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/3/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة التنفيذية حجم هذه المجمعات والشروط والمواصفات الفنية التي يجب أن تتوافر في محطة المعالجة والشبكات التابعة لها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/10/1",
@@ -31,9 +37,12 @@
     "sentence": "فيما عدا ما تحتاجه وزارة الشؤون البلدية والقروية لأغراض التشجير داخل المدن، يجب الحصول على ترخيص من وزارة الزراعة والمياه لاستخدام مياه الصرف الصحي المعالجة الخارجة من محطات المعالجة الخاصة أو العامة، وفقا لما تحدده اللوائح التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/11/1",
@@ -43,9 +52,12 @@
     "sentence": "يشترط في مياه الصرف الصحي المعالجة ثلاثيا - التي يراد استعمالها لأغراض الري غير المقيد - أن تكون موافقة للمعايير القياسية التي توضحها اللوائح التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/15/1",
@@ -55,9 +67,12 @@
     "sentence": "ولا يجوز زراعة الخضروات أو ما يلامس ثمره سطح التربة، إلا بعد الحصول على تصريح من وزارة الزراعة والمياه مبني على تحليل للمياه من وزارة الصحة أو وزارة الشؤون البلدية والقروية أو أي جهة أخرى معتمدة من قبل وزارة الصحة ، يثبت خلوها من التلوث وتوضح اللوائح التنفيذية كيفية ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/16/1",
@@ -67,9 +82,12 @@
     "sentence": "توضح اللوائح التنفيذية لهذا النظام ما يجب توافره في أنظمة الري التي تستخدم مياه الصرف الصحي المعالجة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/24/1",
@@ -79,9 +97,12 @@
     "sentence": "يمكن الاستفادة من الحمأة في الزراعة، وينبغي أن تكون نوعيتها جافة ومثبتة، ولا تقل عن معايير النوعية التي تحددها اللوائح التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/31/1",
@@ -91,9 +112,12 @@
     "sentence": "1- تكون لجنة في وزارة الزراعة والمياه ، ولجنة في وزارة الشؤون البلدية والقروية ، كل لجنة مكونة من ثلاثة أعضاء يكون أحدهم من ذوي الخبرة الشرعية أو النظامية، للنظر في توقيع العقوبة المنصوص عليها في هذا النظام ولوائحه التنفيذية على من يخالف أحكامه، ويعتمد قرار العقوبة من الوزير المختص.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "treated-wastewater-reuse-law/32/1",
@@ -103,8 +127,11 @@
     "sentence": "يصدر وزير الشؤون البلدية والقروية ووزير الزراعة والمياه - كل فيما يخصه - اللوائح التنفيذية لهذا النظام، بعد إجراء التنسيق اللازم بينهما.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-treated-wastewater-reuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

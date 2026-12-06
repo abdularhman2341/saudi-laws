@@ -7,9 +7,12 @@
     "sentence": "الحوالات المالية عبر القنوات الإلكترونية، ونحوها مما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-fundraising-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-57d067fe4d, decision-uqn-30f57a659f, reg-ncar-dec-547-1396"
   },
   {
     "id": "fundraising-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة آلية التنسيق بين الجهة المرخِّصة والجهات ذات العلاقة في هذا الشأن.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-fundraising-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-57d067fe4d, decision-uqn-30f57a659f, reg-ncar-dec-547-1396"
   },
   {
     "id": "fundraising-law/8/1",
@@ -31,9 +37,12 @@
     "sentence": "أي وسيلة أخرى تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-fundraising-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-57d067fe4d, decision-uqn-30f57a659f, reg-ncar-dec-547-1396"
   },
   {
     "id": "fundraising-law/18/1",
@@ -58,9 +67,12 @@
     "sentence": "لا تسري أحكام النظام على الجهات التي تخضع للقواعد التي تنظم وتحكم الرقابة على تلقي الجهات الحكومية هبات وتبرعات، الصادرة بقرار مجلس الوزراء رقم (365) وتاريخ 14 / 8 / 1436هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-365-1436",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "fundraising-law/21/1",
@@ -70,9 +82,12 @@
     "sentence": "تصدر اللائحة بقرار من مجلس الوزراء، وذلك بعد إعدادها من المركز الوطني لتنمية القطاع غير الربحي بالتنسيق مع وزارة الداخلية، ووزارة الشؤون الإسلامية والدعوة والإرشاد، ورئاسة أمن الدولة، والهيئة العامة للأوقاف، والبنك المركزي السعودي، خلال مدة لا تتجاوز (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-fundraising-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-57d067fe4d, decision-uqn-30f57a659f, reg-ncar-dec-547-1396"
   },
   {
     "id": "fundraising-law/21/2",
@@ -82,9 +97,12 @@
     "sentence": "تصدر اللائحة بقرار من مجلس الوزراء، وذلك بعد إعدادها من المركز الوطني لتنمية القطاع غير الربحي بالتنسيق مع وزارة الداخلية، ووزارة الشؤون الإسلامية والدعوة والإرشاد، ورئاسة أمن الدولة، والهيئة العامة للأوقاف، والبنك المركزي السعودي، خلال مدة لا تتجاوز (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-fundraising-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-57d067fe4d, decision-uqn-30f57a659f, reg-ncar-dec-547-1396"
   },
   {
     "id": "fundraising-law/22/1",
@@ -94,8 +112,11 @@
     "sentence": "يلغي النظام لائحة جمع التبرعات للوجوه الخيرية -الصادرة بقرار مجلس الوزراء رقم (547) وتاريخ 30 / 3 / 1396هـ- وجميع ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-547-1396",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

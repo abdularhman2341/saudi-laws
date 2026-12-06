@@ -127,9 +127,12 @@
     "sentence": "- عُدل العنوان الفرعي وذلك بموجب قرار مجلس الوزراء رقم (412) وتاريخ 1443/7/28هـ، ليكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-412-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-central-bank-law/14/1",
@@ -139,9 +142,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (412) وتاريخ 1443/7/28هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-412-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-central-bank-law/14/2",

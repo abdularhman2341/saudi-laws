@@ -7,9 +7,12 @@
     "sentence": "الإجراءات التصحيحية: خطط العمل التي تضعها الوزارة والجهة؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/3/1",
@@ -19,9 +22,12 @@
     "sentence": "أ- تتلقى دعماً أو هبة أو إعانة مباشرة من خزينة الدولة، وفقاً للضوابط والأحكام التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/4/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللائحة الإجراءات اللازمة لإعداد التقارير وإجراءات إشعار الجهة بها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "وتبين اللائحة معايير تحديد أسلوب الرقابة المالية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/13/1",
@@ -55,9 +67,12 @@
     "sentence": "تحدد اللائحة الأحكام المتصلة بتنفيذ رقابة التقارير المشار إليها في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/15/1",
@@ -67,9 +82,12 @@
     "sentence": "تطوير إطار كافٍ وفاعل لأنظمة الرقابة الداخلية لديها، بما يتفق مع ما تحدده اللائحة، والتأكد من كفاية تطبيقه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/15/2",
@@ -79,9 +97,12 @@
     "sentence": "الرد على ملاحظات الوزارة، ورفع النتائج اللازمة وفقاً للإجراءات التصحيحية والأحكام والضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/16/1",
@@ -91,9 +112,12 @@
     "sentence": "لحماية المال العام، وضمان تكامل الأدوار واتساقها في سبيل تنفيذ اختصاصات كل منها، وتوضح اللائحة علاقة الوزارة بالجهات الرقابية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/17/1",
@@ -103,9 +127,12 @@
     "sentence": "دون إخلال بالأنظمة واللوائح، تحدد اللائحة الشروط اللازم توافرها لمن يُعين في الرقابة المالية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/18/1",
@@ -115,9 +142,12 @@
     "sentence": "وتحدد اللائحة المعايير والضوابط الخاصة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/19/1",
@@ -127,9 +157,12 @@
     "sentence": "وتحدد اللائحة الواجبات والسلوكيات التي يتعين على المراقب المالي الالتزام بها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/21/1",
@@ -139,9 +172,12 @@
     "sentence": "وتحدد اللائحة ضوابط منح هذه المكافأة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/22/1",
@@ -151,9 +187,12 @@
     "sentence": "عدم تطبيق الإجراءات التصحيحية لمعالجة الملاحظات الرقابية ذات الأولوية وفقاً للضوابط والأحكام التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/27/1",
@@ -163,8 +202,11 @@
     "sentence": "يُصدر الوزير اللائحة خلال (مائة وعشرين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-financial-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
   }
 ]

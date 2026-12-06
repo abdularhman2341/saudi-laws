@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-hrsd-46e3cfb2e8/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار معالي الوزير",
+    "sentence": "بالمنطقة، صدر قرار معالي الوزير الموارد البشرية والتنمية الاجتماعية المهندس",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-46e3cfb2e8/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "منها عدد من المهن المذكورة في نص قرار وزير العمل والتنمية",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-46e3cfb2e8/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "نص قرار وزير الموارد البشرية والتنمية الاجتماعية الصادر",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-46e3cfb2e8/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "والإجراءات التي تضعها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

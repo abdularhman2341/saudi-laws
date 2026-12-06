@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-e23d1c0727/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "تتولى اللجنة دراسة طلبات التسوية المحالة إليها، وتصدر توصيتها -وفق معايير يعتمدها المجلس- خلال (ثلاثين) يوم عمل من تاريخ إحالة الطلب إليها من قبل الإدارة المختصة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e23d1c0727/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "2- رفض مقدم الطلب توصية اللجنة أو عدوله عن طلب التسوية قبل صدور قرار المجلس باعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e23d1c0727/13/2",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "3- صدور قرار المجلس بعدم اعتماد التسوية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e23d1c0727/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يعتمد المجلس",
+    "sentence": "يعتمد المجلس المعايير اللازمة لتقدير مبلغ التسوية مع مراعاة أحكام المادة (السابعة والأربعون) وأحكام المادة (السادسة والخمسون) من النظام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e23d1c0727/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "يحدد المجلس",
+    "sentence": "يحدد المجلس المقابل المالي لخدمة التسوية -إن وجد-، وعلى مقدم الطلب سداده خلال (ثلاثين) يومًا من تاريخ إبلاغه به، وإلا عُدّ الطلب كأن لم يكن.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

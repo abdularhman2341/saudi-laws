@@ -7,9 +7,12 @@
     "sentence": "بحسب ما تحدده اللائحة، يضاف إلى الماء أو يحمل على مادة من أصل نباتي أو حيواني مصرح بها، ويستخدم في تصنيع الأعلاف لتحسين كفايتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "وفقاً للشروط والمتطلبات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/5/1",
@@ -31,9 +37,12 @@
     "sentence": "يجب الحصول على موافقة الهيئة عند فسح الأعلاف المستوردة أو السماح بتصدير الأعلاف، وذلك وفقاً للشروط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "يجب على كل مختبر - يتعامل مع الأعلاف - الحصول على ترخيص من الهيئة وفق الشروط والمتطلبات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/7/1",
@@ -55,9 +67,12 @@
     "sentence": "يجب الحصول على ترخيص من الهيئة قبل الإعلان عن الأعلاف، وذلك وفق الشروط والمتطلبات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/8/1",
@@ -67,9 +82,12 @@
     "sentence": "2 - إخضاع الأعلاف المعاملة بالتشعيع للأحكام التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/9/1",
@@ -79,9 +97,12 @@
     "sentence": "يكون مصدره الأعلاف، وذلك وفقاً للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/10/1",
@@ -91,9 +112,12 @@
     "sentence": "2 - عدم استخدام المخلفات النباتية إلا وفقاً للشروط والضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/11/1",
@@ -103,9 +127,12 @@
     "sentence": "يجب على المزارع السمكية - التي تنتج أعلاف التغذية السمكية - عدم تداول ما تنتجه من الأعلاف التي تحتوي على مخلفات المزرعة خارج نطاقها إلا على صورة مسحوق السمك، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/12/1",
@@ -115,9 +142,12 @@
     "sentence": "1 - تسجيل منتجاتها من الأعلاف لدى الهيئة، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/12/2",
@@ -127,9 +157,12 @@
     "sentence": "4 - عدم تجاوز الحدود القصوى المسموح بها من الإضافات العلفية التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/13/1",
@@ -139,9 +172,12 @@
     "sentence": "تحظر إضافة أي دواء أو إضافة علفية لتنشيط عملية الهضم أو التمثيل الغذائي والنمو للأعلاف، إلّا في المنشآت المرخص لها حسب ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/14/1",
@@ -151,9 +187,12 @@
     "sentence": "وجب عليه - فوراً - اتخاذ الإجراءات اللازمة لاستدعاء تلك الأعلاف وفقاً لما تحدده اللائحة، وإبلاغ الهيئة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/16/1",
@@ -163,9 +202,12 @@
     "sentence": "1 - وضع بطاقة المنتج، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/16/2",
@@ -175,9 +217,12 @@
     "sentence": "4 - عدم تداول الإضافات العلفية وإضافتها بصورة متعمدة إلى الأعلاف إلا بعد تسجيلها من قبل الهيئة، وتحدد اللائحة إجراءات التسجيل والترخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/16/3",
@@ -187,9 +232,12 @@
     "sentence": "5 - عدم تداول مخاليط الأعلاف (بريمكس) إلا بعد استيفائها للاشتراطات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/17/1",
@@ -199,9 +247,12 @@
     "sentence": "للهيئة أن تقوِّم الأعلاف في جميع مراحل تداولها إذا تطلب الأمر ذلك، ولها - في ضوء نتيجة التقويم - اتخاذ الإجراءات المناسبة وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/21/1",
@@ -211,9 +262,12 @@
     "sentence": "أن تصدر أمراً بإغلاقها مؤقتاً وفق الإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/23/1",
@@ -223,9 +277,12 @@
     "sentence": "وفقاً للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/24/1",
@@ -235,9 +292,12 @@
     "sentence": "وفقاً لما تحدده اللائحة من إجراءات وتحت إشراف الهيئة، ويعد محضر بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/28/1",
@@ -247,9 +307,12 @@
     "sentence": "أن يتخذ الإجراءات اللازمة لحجز هذا المنتج، وجميع التدابير والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/31/1",
@@ -259,9 +322,12 @@
     "sentence": "إذا أظهرت نتائج تحليل العينة وجود مخالفة لأحكام النظام أو اللائحة، تصدر الهيئة تقريراً بذلك، وتتخذ الإجراءات اللازمة - في ضوء نتائج التقرير - وفقاً لما تحدده اللائحة، وللمنشأة الاعتراض على التقرير، وفق الإجراءات النظامية.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/31/2",
@@ -271,9 +337,12 @@
     "sentence": "إذا أظهرت نتائج تحليل العينة وجود مخالفة لأحكام النظام أو اللائحة، تصدر الهيئة تقريراً بذلك، وتتخذ الإجراءات اللازمة - في ضوء نتائج التقرير - وفقاً لما تحدده اللائحة، وللمنشأة الاعتراض على التقرير، وفق الإجراءات النظامية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/32/1",
@@ -283,9 +352,12 @@
     "sentence": "4 - تتولى الهيئة إيقاع العقوبات المنصوص عليها في الفقرة (1) من هذه المادة، وفقاً لتصنيفٍ للمخالفات وتحديدٍ للعقوبات يعتمده المجلس، ولا تكون العقوبات نافذة إلا بعد اعتمادها من الرئيس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/32/2",
@@ -295,9 +367,12 @@
     "sentence": "وتحدد اللائحة الضوابط والإجراءات المتعلقة بذلك، ولا يخل ذلك بقيام الهيئة باتخاذ ما تراه من تدابير احترازية إذا رأت ضرورة لها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/32/3",
@@ -307,9 +382,12 @@
     "sentence": "8 - يكوِّن المجلس لجنة (أو أكثر) لا يقل عدد أعضائها عن ثلاثة، يكون من بينهم مستشار نظامي، تختص بالنظر في تظلمات ذوي الشأن من قرارات العقوبات التي تصدرها الهيئة، على أن تبت في التظلم خلال مدة لا تتجاوز ستين يوماً، وفي حالة انتهاء هذه المدة دون البت في التظلم أو عدم قبول المتظلم لقرار اللجنة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/33/1",
@@ -319,9 +397,12 @@
     "sentence": "يجوز - بقرار من المجلس وبعد التنسيق مع وزارة المالية - وضع قواعد لمنح مفتشي الهيئة مكافآت مالية نظير ما يقومون به من أعمال تؤدي إلى تفادي وقوع ضررٍ جسيمٍ على صحة الإنسان، أو الحيوان، أو الصحة العامة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/33/2",
@@ -331,9 +412,12 @@
     "sentence": "يجوز - بقرار من المجلس وبعد التنسيق مع وزارة المالية - وضع قواعد لمنح مفتشي الهيئة مكافآت مالية نظير ما يقومون به من أعمال تؤدي إلى تفادي وقوع ضررٍ جسيمٍ على صحة الإنسان، أو الحيوان، أو الصحة العامة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/34/1",
@@ -343,9 +427,12 @@
     "sentence": "يجوز - وفق آلية يضعها المجلس وفي حدود الاعتمادات والموارد المالية المتاحة للهيئة - منح مكافأة تشجيعية بنسبة لا تزيد على (25%) من مقدار الغرامة المقررة، لمن يساعد - من غير مفتشي الهيئة أو الجهات التي تستعين بها - في الكشف عن مخالفة لأحكام النظام واللائحة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/34/2",
@@ -355,9 +442,12 @@
     "sentence": "يجوز - وفق آلية يضعها المجلس وفي حدود الاعتمادات والموارد المالية المتاحة للهيئة - منح مكافأة تشجيعية بنسبة لا تزيد على (25%) من مقدار الغرامة المقررة، لمن يساعد - من غير مفتشي الهيئة أو الجهات التي تستعين بها - في الكشف عن مخالفة لأحكام النظام واللائحة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/36/1",
@@ -367,9 +457,12 @@
     "sentence": "تصدر الهيئة اللوائح الفنية والمواصفات القياسية لتداول الأعلاف ومكوناتها واستخدامها، ولمنشآتها والعاملين فيها؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/38/1",
@@ -379,8 +472,11 @@
     "sentence": "تعد الهيئة اللائحة التنفيذية لهذا النظام، خلال تسعين يوماً من تاريخ نشره في الجريدة الرسمية، وتصدر بقرار من المجلس.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-animal-feed-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "اللوائح التنفيذية: القرارات الوزارية المتعلقة بالحجر الزراعي والتي يصدرها الوزير من وقت لآخر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-gcc-agricultural-quarantine-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-agricultural-quarantine-law-er, decision-uqn-e1e3181afa"
   },
   {
     "id": "gcc-agricultural-quarantine-law/18/1",
@@ -19,9 +22,12 @@
     "sentence": "1) تخضع النباتات والمنتجات النباتية والمواد الخاضعة للوائح والكائنات النافعة المستوردة للتفتيش من قبل مفتش في نقطة الدخول، أو في الوجهة النهائية للحاوية أو أي جهة تحددها السلطة المختصة شريطة أن تكون الحاوية محكمة الإغلاق ومعنونة بالشكل الذي توضحه اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-gcc-agricultural-quarantine-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-agricultural-quarantine-law-er, decision-uqn-e1e3181afa"
   },
   {
     "id": "gcc-agricultural-quarantine-law/18/2",
@@ -31,9 +37,12 @@
     "sentence": "2) فيما عدا الحالات التي لها تشريعات أخرى، يتم التفتيش المنصوص عليه في الفقرة (1) أعلاه أثناء ساعات العمل الرسمي فيما عدا الحالات التي تكون فيها الشحنة عابرة أو من المواد سريعة التلف، حيث يمكن بناء على طلب من المستورد أن يقوم المفتش بتفتيش الشحنة في أي وقت بعد تحصيل رسوم إضافية تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-gcc-agricultural-quarantine-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-agricultural-quarantine-law-er, decision-uqn-e1e3181afa"
   },
   {
     "id": "gcc-agricultural-quarantine-law/19/1",
@@ -43,8 +52,11 @@
     "sentence": "1) تحدد اللوائح التنفيذية تكاليف معالجة الشحنات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-gcc-agricultural-quarantine-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-agricultural-quarantine-law-er, decision-uqn-e1e3181afa"
   }
 ]

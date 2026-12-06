@@ -55,9 +55,12 @@
     "sentence": "يلغي التنظيم كلًّا من تنظيم الهيئة العامة للزكاة والدخل الصادر بقرار مجلس الوزراء رقم (465) وتاريخ 20 / 7 / 1438هـ، وتنظيم الهيئة العامة للجمارك الصادر بقرار مجلس الوزراء رقم (352) وتاريخ 3 / 7 / 1439هـ، وكل ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-465-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "zakat-tax-and-customs-authority-organization/15/2",
@@ -67,8 +70,11 @@
     "sentence": "يلغي التنظيم كلًّا من تنظيم الهيئة العامة للزكاة والدخل الصادر بقرار مجلس الوزراء رقم (465) وتاريخ 20 / 7 / 1438هـ، وتنظيم الهيئة العامة للجمارك الصادر بقرار مجلس الوزراء رقم (352) وتاريخ 3 / 7 / 1439هـ، وكل ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-465-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

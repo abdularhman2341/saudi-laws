@@ -7,9 +7,12 @@
     "sentence": "وتكون تسمية رئيس المجلس والأعضاء المنصوص عليهم في الفقرات (ب) و(هـ) و(و) بأمر ملكي لمدة أربع سنوات قابلة للتجديد، وتحدد مكافآت أعضاء المجلس ومزاياهم بأمر ملكي\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/7/1",
@@ -19,9 +22,12 @@
     "sentence": "ينعقد المجلس الأعلى للقضاء - برئاسة رئيسه - مرة كل شهرين على الأقل وكلما دعت الحاجة إلى ذلك، ويكون انعقاده نظاميًا بحضور أغلبية الأعضاء، وتصدر قراراته بأغلبية المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/8/1",
@@ -31,9 +37,12 @@
     "sentence": "4- يصدر المجلس لائحة داخلية تنظم أعماله ومهماته.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "5- تكون تسمية رئيس كل دائرة من دوائر المحكمة العليا وأعضائها بقرار من المجلس الأعلى للقضاء بناءً على اقتراح رئيس المحكمة العليا .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/13/1",
@@ -55,9 +67,12 @@
     "sentence": "4 - تصدر قرارات الهيئة العامة بالأغلبية للأعضاء الحاضرين، فإن تساوت الآراء يرجح الجانب الذي صوت معه رئيس الجلسة، وتعد قراراتها نهائية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/19/1",
@@ -67,9 +82,12 @@
     "sentence": "تؤلف المحاكم العامة في المناطق من دوائر متخصصة، يكون من بينها دوائر للتنفيذ وللإثباتات الإنهائية وما في حكمها - الخارجة عن اختصاصات المحاكم الأخرى وكتابات العدل - وللفصل في الدعاوى الناشئة عن حوادث السير وعن المخالفات المنصوص عليها في نظام المرور ولائحته التنفيذية، وتكوًن كل دائرة فيها من قاض فرد أو ثلاثة قضاة، وفق ما يحدده المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/20/1",
@@ -79,9 +97,12 @@
     "sentence": "وتشكل كل دائرة من ثلاثة قضاة، باستثناء القضايا التي يحددها المجلس الأعلى للقضاء فينظرها قاضٍ فرد.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/21/1",
@@ -91,9 +112,12 @@
     "sentence": "تؤلف محكمة الأحوال الشخصية من دائرة أو أكثر، وتكوًن كل دائرة من قاضٍ فرد أو أكثر، وفق ما يحدده المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/22/1",
@@ -103,9 +127,12 @@
     "sentence": "تؤلف المحكمة التجارية والمحكمة العمالية من دوائر متخصصة، وتكون كل دائرة من قاضٍ فرد أو أكثر، وفق ما يحدده المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/23/1",
@@ -115,9 +142,12 @@
     "sentence": "تؤلف المحكمة العامة في المحافظة أو المركز من دائرة أو أكثر، وتكون كل دائرة من قاضٍ فرد أو أكثر، وفق ما يحدده المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/23/2",
@@ -127,9 +157,12 @@
     "sentence": "ويحدد المجلس الأعلى للقضاء القضايا التي تختص بنظرها المحكمة العامة المكونة من قاضٍ فرد.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/26/1",
@@ -139,9 +172,12 @@
     "sentence": "ومع ذلك يجوز - عند الاقتضاء - أن تعقد المحاكم جلساتها في غير مقارها ولو خارج دوائر اختصاصاتها بقرار من المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/26/2",
@@ -151,9 +187,12 @@
     "sentence": "2- عند الاقتضاء يكلف المجلس الأعلى للقضاء بقرار يصدره دائرة أو أكثر لنظر القضايا المتعلقة بالحجاج والمعتمرين، وتصدر لائحة بقرار من المجلس تنظم أعمال هذه الدائرة وتحدد اختصاصها المكاني والنوعي.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/44/1",
@@ -163,9 +202,12 @@
     "sentence": "تكون مدة التجربة للملازم القضائي سنتين، من تاريخ مباشرته العمل بعد صدور قرار من المجلس الأعلى للقضاء بتعيينه على هذه الوظيفة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/44/2",
@@ -175,9 +217,12 @@
     "sentence": "فإن رئي خلال هذه المدة عدم صلاحيته للقضاء، يصدر المجلس الأعلى للقضاء قرارًا بالاستغناء عنه في السلك القضائي.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/47/1",
@@ -187,9 +232,12 @@
     "sentence": "يجري التعيين والترقية في درجات السلك القضائي بأمر ملكي بناءً على قرار من المجلس الأعلى للقضاء يوضح فيه توافر الشروط النظامية في كل حالة على حدة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/49/1",
@@ -199,9 +247,12 @@
     "sentence": "لا يجوز نقل أعضاء السلك القضائي أو ندبهم داخل السلك القضائي إلا بقرار من المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/49/2",
@@ -211,9 +262,12 @@
     "sentence": "كما لا يجوز نقل أعضاء السلك القضائي أو ندبهم أو إعارتهم خارج السلك القضائي إلا بأمر ملكي بناء على قرار من المجلس الأعلى للقضاء تحدد فيه المكافأة المستحقة للقاضي المندوب أو المعار، وتكون مدة الندب أو الإعارة سنة واحدة قابلة للتجديد لسنة أخرى.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/55/1",
@@ -223,9 +277,12 @@
     "sentence": "ويحصل التحقيق والتفتيش في إدارة التفتيش القضائي أو بالانتقال إلى المحكمة بناءً على ما يقرره رئيس المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/57/1",
@@ -235,9 +292,12 @@
     "sentence": "ويفصل المجلس في الاعتراض بعد الاطلاع على الأوراق، ويبلًغ المعترض بقرار المجلس كتابة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/57/2",
@@ -247,9 +307,12 @@
     "sentence": "ويكون قرار المجلس في هذا الشأن نهائيًّا.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/59/1",
@@ -259,9 +322,12 @@
     "sentence": "يكون تأديب القضاة من اختصاص دائرة تشكل في المجلس الأعلى للقضاء من ثلاثة من القضاة أعضاء المجلس المتفرغين، وتصدر قراراتها بالأغلبية، ولا تكون نهائية إلا بعد موافقة المجلس عليها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/67/1",
@@ -271,9 +337,12 @@
     "sentence": "يصدر أمر ملكي بتنفيذ عقوبة إنهاء الخدمة، كما يصدر بعقوبة اللوم قرار من رئيس المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/68/1",
@@ -283,9 +352,12 @@
     "sentence": "ويحدد المجلس مدة التوقيف في القرار الذي يصدر بالتوقيف أو باستمراره.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/73/1",
@@ -295,9 +367,12 @@
     "sentence": "يكون إنشاء كتابات العدل، وتحديد دوائر اختصاصها وتكوينها بقرار يصدره وزير العدل .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/74/1",
@@ -307,9 +382,12 @@
     "sentence": "تختص كتابات العدل بتوثيق العقود وضبط الإقرارات فيما عدا الأوقاف والوصايا ، ويجوز أن يعهد ببعض هذه الاختصاصات إلى الغير، وذلك وفق لائحة تصدر بقرار من وزير العدل بناء على موافقة المجلس الأعلى للقضاء .",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/81/1",
@@ -319,9 +397,12 @@
     "sentence": "يعد من أعوان القضاء كتاب الضبط، وكتاب السجل، والباحثون، والمحضرون، والمترجمون، والخبراء، وأمناء السر، ونحوهم، وتصدر لائحة بقرار من وزير العدل بعد الاتفاق مع رئيس المجلس الأعلى للقضاء تبين القواعد والإجراءات المنظمة لأعمالهم.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "judiciary-law/82/1",
@@ -331,8 +412,11 @@
     "sentence": "مع عدم الإخلال بما نص عليه نظام الخدمة المدنية من شروط التعيين، يشترط فيمن يعين من أعوان القضاء وموظفي المحاكم أن ينجح في امتحان تحدد إجراءاته وشروطه بقرار من وزير العدل بعد الاتفاق مع رئيس المجلس الأعلى للقضاء .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

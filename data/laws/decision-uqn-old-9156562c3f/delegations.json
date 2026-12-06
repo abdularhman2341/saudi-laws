@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-9156562c3f/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم صندوق التنمية الوطني، الصادر بقرار مجلس الوزراء رقم (132) وتاريخ 1439/3/3هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9156562c3f/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "أولاً: تعديل تنظيم صندوق التنمية الوطني، الصادر بقرار مجلس الوزراء رقم (132)  وتاريخ 1439/3/3هـ، وذلك على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9156562c3f/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "1- تعديل المادة (الثامنة)، وذلك بإحلال عبارة «يكون للصندوق محافظ يعين بأمر ملكي» محل عبارة «يكون للصندوق محافظ يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد قرار تعيينه أجره ومزاياه المالية الأخرى» الواردة في صدر المادة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

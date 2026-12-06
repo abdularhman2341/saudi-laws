@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-009ab8d67f",
+  "title": "إعلان التسجيل العيني للعقار في المنطقة العقارية الثالثة والسبعين بمنطقة مكة المكرمة",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1447/02/21",
+  "published_hijri": null,
+  "instruments": [
+    "2025-08-15"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=27336",
+    "sha256": "2ce2068aec5b51d9c1ae60271cd3359c675e12d92603a8398cba712b7bb4cefe",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

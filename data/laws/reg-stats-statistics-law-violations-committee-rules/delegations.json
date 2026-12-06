@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reg-stats-statistics-law-violations-committee-rules/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يحددها رئيس الهيئة",
+    "sentence": "• الوحدة التنظيمية المختصة: الوحدة اإلدارية التي يحددها رئيس الهيئة لرفع المخالفات إلى اللجنة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-stats-statistics-law-violations-committee-rules/4~2/1",
+    "num": "4~2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تكّوّ ن لجنة (أو أكثر) بقرار من المجلس وبترشيح من رئيس الهيئة، على أن يتضمن القرار تحديد رئيس 1",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-stats-statistics-law-violations-committee-rules/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "يتم العمل بهذه القواعد من تاريخ صدور قرار المجلس بالموافقة عليها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

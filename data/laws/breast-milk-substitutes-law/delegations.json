@@ -7,9 +7,12 @@
     "sentence": "تكون بقرار من الوزير لجنة أو أكثر من الجهات الآتية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
   },
   {
     "id": "breast-milk-substitutes-law/19/2",
@@ -19,9 +22,12 @@
     "sentence": "ويجب أن يكون أحد الأعضاء على الأقل مستشارًا نظاميًّا، وتنظر هذه اللجنة في مخالفة أحكام هذا النظام وإصدار القرارات اللازمة بذلك، ويعتمد الوزير قرارات اللجنة، وتحدد اللائحة التنفيذية لهذا النظام مدة العضوية في هذه اللجنة، وكيفية العمل بها، وتحدد مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
   },
   {
     "id": "breast-milk-substitutes-law/19/3",
@@ -31,9 +37,12 @@
     "sentence": "ويجب أن يكون أحد الأعضاء على الأقل مستشارًا نظاميًّا، وتنظر هذه اللجنة في مخالفة أحكام هذا النظام وإصدار القرارات اللازمة بذلك، ويعتمد الوزير قرارات اللجنة، وتحدد اللائحة التنفيذية لهذا النظام مدة العضوية في هذه اللجنة، وكيفية العمل بها، وتحدد مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
   },
   {
     "id": "breast-milk-substitutes-law/19/4",
@@ -43,9 +52,12 @@
     "sentence": "ويجب أن يكون أحد الأعضاء على الأقل مستشارًا نظاميًّا، وتنظر هذه اللجنة في مخالفة أحكام هذا النظام وإصدار القرارات اللازمة بذلك، ويعتمد الوزير قرارات اللجنة، وتحدد اللائحة التنفيذية لهذا النظام مدة العضوية في هذه اللجنة، وكيفية العمل بها، وتحدد مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
   },
   {
     "id": "breast-milk-substitutes-law/26/1",
@@ -55,8 +67,11 @@
     "sentence": "يصدر الوزير بالتنسيق مع وزير التجارة والصناعة اللائحة والقرارات التنفيذية اللازمة لهذا النظام، خلال تسعين يومًا من تاريخ نشره في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
   }
 ]

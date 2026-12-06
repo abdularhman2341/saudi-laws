@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-d928f38b9a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "الجهة المختصة: الوزارة أو أي من المراكز الوطنية لقطاع البيئة، أو المؤسسة العامة للمحافظة على الشعب المرجانية والسلاحف في البحر الأحمر، كل بحسب اختصاصه، ووفقًا لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d928f38b9a/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "7- نشر تقارير مؤشرات الحالة البيئية للكائنات الفطرية وموائلها -بالتنسيق مع الجهة المختصة متى كان ذلك مرتبطًا باختصاصاتها- عبر المواقع الإلكترونية الحكومية أو أي وسائل أخرى مناسبة، وفقًا لما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d928f38b9a/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها اللوائح التنفيذية",
+    "sentence": "12- الموافقة على دراسات تقييم الأثر البيئي التي تكون ضمن نطاق أعمال المؤسسة -المحالة إلى المؤسسة من المركز الوطني لتنمية الحياة الفطرية- المعنية بالمشاريع والأنشطة ذات الأثر على الشعب المرجانية والسلاحف وأماكن تعشيشها، وفق الآلية التي تحددها اللوائح التنفيذية لنظام البيئة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

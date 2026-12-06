@@ -7,9 +7,12 @@
     "sentence": "تنظيم إعانة البحث عن عمل :تنظيم إعانة البحث عن عمل، الصادر بقرار مجلس الوزراء رقم (353) وتاريخ 25 / 12/ 1432هـ، وتعديلاته.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-353-1432",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "employment-difficulty-allowance-organization/4/1",
@@ -19,9 +22,12 @@
     "sentence": "12 - أن يمضي المدة التي تحددها اللائحة - كحدٍّ أدنى - دون أن يخل بأيٍّ من التزامات المتقدم المستمرة المنصوص عليها في هذا التنظيم واللائحة دون عذرٍ يقبله الصندوق وذلك خلال الفترة التي يمضيها الصندوق في دراسة طلبه، وتحدد اللائحة عدد حالات الإخلال التي يترتب عليها رفض طلب المتقدم وكيفية وضوابط التقدم بطلب آخر.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/4/2",
@@ -31,9 +37,12 @@
     "sentence": "12 - أن يمضي المدة التي تحددها اللائحة - كحدٍّ أدنى - دون أن يخل بأيٍّ من التزامات المتقدم المستمرة المنصوص عليها في هذا التنظيم واللائحة دون عذرٍ يقبله الصندوق وذلك خلال الفترة التي يمضيها الصندوق في دراسة طلبه، وتحدد اللائحة عدد حالات الإخلال التي يترتب عليها رفض طلب المتقدم وكيفية وضوابط التقدم بطلب آخر.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة متى يكون عرض العمل مناسباً وعدد العروض المناسبة التي يمكن للمستفيد رفضها وآلية احتسابها قبل أن يوقف صرف المخصص المالي بموجب أحكام هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/2",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللائحة عدد الحالات التي يترتب عليها إيقاف صرف المخصص المالي للمستفيد بموجب أحكام هذه الفقرة وآلية احتسابها، ويجوز أن يشمل ذلك العدد الحالات المماثلة التي رصدت على المستفيد خلال المدة التي أمضاها الصندوق في دراسة طلبه أو التي رصدت عليه بصفته مستفيداً من إعانة البحث عن عمل أو التعويض الممنوح بموجب نظام التأمين ضد التعطل عن عمل أو غيره من التنظيمات أو البرامج التي توفر الدعم المادي للباحثين عن عمل التي يتولى الصندوق إدارتها أوتنفيذها أو تقديمها أو الإشراف عليها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/3",
@@ -67,9 +82,12 @@
     "sentence": "3 - إذا أوقف صرف المخصص المالي للمستفيد، استناداً إلى الفقرة : (أ)، أو (ج)، أو (هـ) أو (و) من البند (1) من هذه المادة، يجوز للصندوق قبول طلبه استكمال صرف المخصص المالي، بحسب الشروط التي تحددها اللائحة، مع مراعاة ألا تتجاوز المدة الإجمالية لصرف المخصص المالي - سواء أكانت مستمرة أم متقطعة - اثني عشر شهراً هجرياً، وكذلك مراعاة مقدار المخصص المالي المحدد في المادة (الثالثة).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/4",
@@ -79,9 +97,12 @@
     "sentence": "4 - يخفض المخصص المالي إلى نهاية مدة الصرف، بالقدر الذي تحدده اللائحة على ألا يقل التخفيض عن (100) مائة ريال ولا يزيد على (300) ثلاثمائة ريال شهرياً، ويستمر التخفيض إلى نهاية مدة الصرف، وذلك في كل مرة تتحقق فيها أي حالة من الحالات الآتية:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/5",
@@ -91,9 +112,12 @@
     "sentence": "أ - إذا لم يحضر المستفيد دورة تعليمية أو تدريبية، بما في ذلك التدريب عن بعد والتدريب على رأس العمل، أو لم يكملها، وفقاً للشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/6",
@@ -103,9 +127,12 @@
     "sentence": "ج - إذا لم يزر المستفيد ملفه الإلكتروني في قاعدة بيانات طالبي العمل، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/7",
@@ -115,9 +142,12 @@
     "sentence": "للحصول على التأهيل أو التدريب أو خدمات التوظيف، وفقاً لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/8",
@@ -127,9 +157,12 @@
     "sentence": "هـ - إذا لم يظهر المستفيد جدية في البحث عن عمل أو في التدريب أو التأهيل، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/9",
@@ -139,9 +172,12 @@
     "sentence": "5 - يجوز للصندوق إيقاف التخفيض الوارد على مبلغ المخصص المالي بموجب البند (4) من هذه المادة بشكل كامل أو جزئي وذلك بحسب الشروط والأوضاع التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/8/10",
@@ -151,9 +187,12 @@
     "sentence": "6 - يجوز للصندوق إلغاء احتساب الحالات التي رصدت لأغراض تطبيق الفقرتين (هـ) و (و) من البند (1) من هذه المادة، وذلك بحسب الشروط والأوضاع التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/9/1",
@@ -163,9 +202,12 @@
     "sentence": "ج - تنفيذ جميع البرامج والدورات وورش العمل اللازمة لتأهيل المتقدمين والمستفيدين وتطوير مهاراتهم سواء بطريقة مباشرة أو من خلال مفوض من الصندوق، بما في ذلك التدريب والتأهيل بشتى الوسائل ويشمل ذلك التدريب من خلال دورات تدريبية أو التدريب على رأس العمل أو التدريب عن بعد، وتحدد اللائحة الحد الأقصى لعدد الساعات الأسبوعية التي يجوز للصندوق أو مفوض من الصندوق، تكليف المتقدم أو المستفيد القيام بها، على ألا تتجاوز الحد المقرر نظاماً.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/11/1",
@@ -175,9 +217,12 @@
     "sentence": "4 - زيارة الملف الإلكتروني في قاعدة بيانات طالبي العمل وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/11/2",
@@ -187,9 +232,12 @@
     "sentence": "5 - الموافقة على عروض العمل المناسبة التي تقدم له وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/11/3",
@@ -199,9 +247,12 @@
     "sentence": "6 - إظهار الجدّ في البحث عن عمل والالتزام بالتدريب والتأهيل الذي وفر له وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/12/1",
@@ -211,9 +262,12 @@
     "sentence": "4 - زيارة الملف الإلكتروني في قاعدة بيانات طالبي العمل، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/12/2",
@@ -223,9 +277,12 @@
     "sentence": "5 - الموافقة على عروض العمل المناسبة التي قُدمت له، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/12/3",
@@ -235,9 +292,12 @@
     "sentence": "6 - إظهار الجدّ في البحث عن عمل والالتزام بالتدريب والتأهيل الذي يوفر له وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "employment-difficulty-allowance-organization/16/1",
@@ -247,8 +307,11 @@
     "sentence": "يُصدر الوزير اللائحة خلال تسعين يوماً من تاريخ نشر التنظيم.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-employment-difficulty-allowance-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

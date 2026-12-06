@@ -7,9 +7,12 @@
     "sentence": "تم تعديل الفقرة (6) من المادة الأولى بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ بحيث :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/6/1",
@@ -235,9 +238,12 @@
     "sentence": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ بحيث",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/36/1",
@@ -319,9 +325,12 @@
     "sentence": "- إحلال عبارة (اللجنة الوطنية لأمن الطيران المدني) محل عبارة (اللجنة الأمنية الإشرافية للطيران المدني) وذلك بموجب قرار مجلس الوزراء رقم (228) وتاريخ 1442/4/9هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-228-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/47/1",
@@ -787,9 +796,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ، لتكون على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/108/1",
@@ -799,9 +811,12 @@
     "sentence": "- إحلال كلمة \"المركز\" محل كلمة \"المكتب\" الواردة في الفقرة (3) و(4) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/109/1",
@@ -811,9 +826,12 @@
     "sentence": "- إحلال كلمة \"المركز\" محل كلمة \"المكتب\" الواردة في هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/111/1",
@@ -883,9 +901,12 @@
     "sentence": "- إحلال كلمة \"للمركز\" محل كلمة \"للمكتب\" الواردة في الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/114/1",
@@ -907,9 +928,12 @@
     "sentence": "- إحلال كلمة \"المركز\" محل كلمة \"المكتب\" الواردة في هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/115/1",
@@ -931,9 +955,12 @@
     "sentence": "- إحلال كلمة \"المركز\" محل كلمة \"المكتب\" وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/116/1",
@@ -943,9 +970,12 @@
     "sentence": "- إحلال كلمة \"للمركز\" محل كلمة \"للمكتب\" الواردة في هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/118/1",
@@ -955,9 +985,12 @@
     "sentence": "- إحلال كلمة \"المركز\" محل كلمة \"المكتب\" وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/119/1",
@@ -967,9 +1000,12 @@
     "sentence": "- إحلال كلمة \"المركز\" محل كلمة \"المكتب\" وذلك بموجب قرار مجلس الوزراء رقم (158) وتاريخ 1445/2/20هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-158-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "civil-aviation-law/121/1",

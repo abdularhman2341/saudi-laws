@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-e9227c086e/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من المجلس",
+    "sentence": "1- تشكل بقرار من المجلس -إذا لم تكن في الجهة لجنة مراجعة- لجنة مستقلة من غير أعضاء المجلس التنفيذيين تسمى (لجنة المراجعة)؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e9227c086e/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "3- يضع المجلس لائحة عمل للجنة المراجعة تتضمن ما يتصل بالتقارير المالية، والمراجعة الداخلية، ومراجع الحسابات، وآليات ضمان الالتزام للأوقاف.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e9227c086e/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تقرره اللائحة",
+    "sentence": "جاز رهن ريع الوقف دون أصله، ووفقًا لما تقرره اللائحة المالية في شأن عملية التموُّل.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

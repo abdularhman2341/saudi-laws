@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-84f7170d5f/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعين ويعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى وفقاً للأحكام المنظمة لذلك، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود أحكام التنظيم وما يقرره المجلس، ويتولى -على وجه الخصوص-الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-84f7170d5f/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي، يعين ويعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى وفقاً للأحكام المنظمة لذلك، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود أحكام التنظيم وما يقرره المجلس، ويتولى -على وجه الخصوص-الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-84f7170d5f/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "3- الإشراف على سير عمل المركز، والعاملين فيه، وفقاً للصلاحيات المنوطة به وما تحدده اللوائح المعتمدة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-84f7170d5f/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "11- التعاقد مع المكاتب الاستشارية وبيوت الخبرة والخبراء، في حدود نشاط المركز، وفقاً لما تحدده اللوائح المعتمدة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-84f7170d5f/8/5",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "12- متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-84f7170d5f/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويُحدِّد المجلس",
+    "sentence": "لتدقيق حسابات المركز ومعاملاته، وبياناته وميزانيته السنوية، وحسابه الختامي، ويُحدِّد المجلس أتعابه، ويُرفع تقرير مراجع الحسابات إلى المجلس، ويُزوَّد الديوان العام للمحاسبة بنسخة منه بعد اعتماده من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-84f7170d5f/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحل التنظيم محل الترتيبات التنظيمية لنادي الصقور الموافق عليها بقرار مجلس الوزراء رقم (214) وتاريخ 1440/4/25هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

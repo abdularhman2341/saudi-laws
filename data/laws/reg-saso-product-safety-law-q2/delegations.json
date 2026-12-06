@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-saso-product-safety-law-q2/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "يجب أن يرسل المستورِد سجله الداخلي إلى الصانع لإيداعه في السجل الداخلي لديه وفقًا لما تحدده اللوائح ذات الصلة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q2/40/1",
+    "num": "40",
+    "found_in": "text",
+    "phrase": "تُحدِّدها اللائحة",
+    "sentence": "وعندما لا يكون ذلك ممكنًا بسبب طبيعة المنتَج، فتُوضع على عبوة المنتَج -إن وجدت- أو في الوثائق المرفقة، وفقًا للشروط التي تُحدِّدها اللائحة الفنية المعنية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q2/44/1",
+    "num": "44",
+    "found_in": "text",
+    "phrase": "تحدد اللوائح",
+    "sentence": "تحدد اللوائح ذات الصلة أو اللوائح الفنية إجراءات تقويم المطابقة السارية لتقويم المطابقة لدى المشغِّل الاقتصادي المسؤول، وكذلك لدى جهات تقويم المطابقة المشاركة في التقويم، ويجب ضمان التوافق بين إجراءات تقويم المطابقة عند خضوع المنتَج لعدة لوائح فنية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q2/49/1",
+    "num": "49",
+    "found_in": "text",
+    "phrase": "تعتمِد الهيئة",
+    "sentence": "تعتمِد الهيئة لائحة خاصة بالجهات المقبولة تُحدِّد فيها شروط وقواعد وإجراءات اختيارها، ولائحة لنماذج المطابقة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q2/67/1",
+    "num": "67",
+    "found_in": "text",
+    "phrase": "تُشكِّل الهيئة",
+    "sentence": "تُشكِّل الهيئة لجنة أو أكثر لإتلاف المنتجات المخالِفة التي صُودِرت وفقًا لما يأتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q2/67/2",
+    "num": "67",
+    "found_in": "text",
+    "phrase": "تُشكَّل من الهيئة",
+    "sentence": "دون الاخلال بالأنظمة المرعية في مثل هذه الإجراءات، أن يكون الإشراف على عملية الإتلاف من طرف لجنة فنية متخصصة تُشكَّل من الهيئة لهذا الغرض.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

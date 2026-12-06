@@ -1,0 +1,38 @@
+{
+  "slug": "reg-ncar-law-38-1422",
+  "title": "نظام المحاماة لعام 1422هـ",
+  "kind": "decision",
+  "issuer": "ncar",
+  "status": "ساري",
+  "issued_hijri": "1422/07/28",
+  "published_hijri": null,
+  "instruments": [
+    "رقم م/38"
+  ],
+  "parent": "lawyers-law",
+  "law_articles": [],
+  "source": {
+    "name": "ncar",
+    "url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6InM1Sk14WUtSS3hvMGVqSFNxM1dadWc9PSIsInZhbHVlIjoiT2xpTVQ3TkpUL3RkakZyK0F5SlZ1dz09IiwibWFjIjoiZjAyOTM2M2NhZGM3MTA2ODRiMWE4NjA4ZTA2OTNjYzczY2U5OWVlYWNhNGIwYjQwMjY4MGFmOTkyNzE2YTk1MyIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "sha256": "d80421d56fee5d254f98ee9f68549e76b2256d215d4555190686be27db1492a4",
+    "fetched_at": "2026-12-05T19:06:35+00:00",
+    "page": "https://ncar.gov.sa/document-details/eyJpdiI6IkdDWk9LUFF1dTVHNFFNRGVxdlBBWmc9PSIsInZhbHVlIjoiYjdTWWlsSEZha2k2OGJSTVd1UEFCQT09IiwibWFjIjoiMmMyODkyZjA0MDEyNzhiMGYwZWZlYWJjMTM0YTE1MTRhYWNmM2IyYjJiNDliZGQ0ODFjZmU2NjY3MWM1ZjMwNSIsInRhZyI6IiJ9"
+  },
+  "note": "وثيقة من موقع الجهة المصدرة أو أم القرى أو المركز الوطني للوثائق والمحفوظات. NCAR: سارية; مرسوم ملكي; issuer الديوان الملكي. Summary: تضمن النظام : تعريف مهنة المحاماة وشروط مزاولتها ، واجبات المحامين وحقوقهم ، تأديب المحامي ، أحكام عامة وانتقالية .",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page",
+    "scanned PDF, OCR pending: no text yet"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

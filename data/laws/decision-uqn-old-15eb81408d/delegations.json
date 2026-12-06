@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-15eb81408d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "المادة الأولى: حذف تعريف الوزارة، وإضافة تعريف المجلس (مجلس إدارة الهيئة) والتعديل على تعريف الترخيص ليصبح (وثيقة تصدر من الهيئة، تتيح لمن صدرت له مزاولة المهنة، وفقاً للشروط والضوابط المحددة بالقواعد).",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-15eb81408d/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يحدده المجلس",
+    "sentence": "4- تنظر الهيئة في الطلب المستوفي لجميع البيانات والمرفقات، ويلتزم مقدم الطلب بسداد المقابل المالي للترخيص، والذي يحدده المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

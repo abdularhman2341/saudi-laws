@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-f4b1a966c3/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم المركز السعودي لاعتماد المنشآت الصحية، الصادر بقرار مجلس الوزراء رقم (346) وتاريخ 1436/7/22هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-f4b1a966c3/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم المركز السعودي لاعتماد المنشآت الصحية، الصادر بقرار مجلس الوزراء رقم (346) وتاريخ 1436/7/22هـ، على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-f4b1a966c3/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "1- إضافة فقرة إلى المادة (الثالثة) منه، تنص على الآتي: \"للمركز تقديم خدمات اعتماد المنشآت الصحية للمنشآت الصحية الواقعة خارج المملكة، وفق ضوابط يعتمدها المجلس\".",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

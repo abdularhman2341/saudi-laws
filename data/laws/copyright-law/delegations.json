@@ -7,9 +7,12 @@
     "sentence": "ثانياً : يتمتع مؤلفو المصنفات الأدبية والفنية ومؤدوها ومعدوها ومنتجو التسجيلات السمعية وهيئات الإذاعة بحقوقهم المالية وفق ما توضحه اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/15/1",
@@ -19,9 +22,12 @@
     "sentence": "وتبين اللائحة التنفيذية تفصيل الظروف إلى ينبغي توافرها لهذه الاستثناءات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/16/1",
@@ -31,9 +37,12 @@
     "sentence": "1 - يجوز للوزير منح ترخيص نشر للمصنف بعد مضي مدة تحددها اللائحة التنفيذية لكل حالة، إذا رأى أن المصلحة العامة تقتضي نشر هذا المصنف، وذلك في الحالات الآتية :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/16/2",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة التنفيذية الإجراءات والشروط التي يجب توفرها في طلب الترخيص الإلزامي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/22/1",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللائحة التنفيذية إجراءات الحجز التحفظي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/24/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد اللائحة التنفيذية الإجراءات والقواعد التي يلتزم بها هؤلاء الموظفون.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/25/1",
@@ -79,9 +97,12 @@
     "sentence": "1 - تكون بقرار من الوزير لجنة للنظر في المخالفات لا يقل عدد أعضائها عن ثلاثة، على أن يكون أحدهم مستشارًا قانونيًّا، والآخر مستشارًا شرعيًّا.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/26/1",
@@ -91,8 +112,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام خلال ستة أشهر، وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-copyright-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
   }
 ]

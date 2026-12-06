@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reg-mewa-gcc-agricultural-quarantine-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "يصدرها الوزير من وقت آلخر.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-gcc-agricultural-quarantine-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد اللوائح التنفيذية",
+    "sentence": "تحدد اللوائح التنفيذية تكاليف معالجة الشحنات.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-gcc-agricultural-quarantine-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من الوزير",
+    "sentence": "تشكل بقرار من الوزير لجنة أو لجان للحجر الزراعي يكون من مهامها ما",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-gcc-agricultural-quarantine-law-er/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمد وزير",
+    "sentence": "يعتمد وزير الزراعة قرار اللجنة ، ويجوز التظلم منه أمام ديوان المظالم",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

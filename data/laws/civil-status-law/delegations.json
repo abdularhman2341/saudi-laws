@@ -7,9 +7,12 @@
     "sentence": "يعاون إدارات الأحوال المدنية في أداء مسئولياتها مكاتب للأحوال المدنية تنشأ بقرار من وزير الداخلية حسب مقتضى الحاجة، ويعين القرار إدارة الأحوال المدنية التي يتبعها كل مكتب للأحوال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/6/1",
@@ -19,9 +22,12 @@
     "sentence": "ينشأ بمقتضى هذا النظام سجل مدني مركزي تثبت فيه الحالة المدنية لكل مواطن سعودي سواء كان مقيما داخل المملكة أو خارجها، ويتم تنظيم هذا السجل وتصنيفه والقيد فيه وفق تنظيم يعتمده وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/8/1",
@@ -31,9 +37,12 @@
     "sentence": "يجب أن تشمل سجلات الواقعات للسعوديين والأجانب سجلا لتسجيل المواليد وسجلا لتسجيل الوفيات وسجلا لتسجيل الزواج والطلاق، ويمكن إضافة غيرها من سجلات الواقعات للسعوديين والأجانب بقرار من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "تعتبر السجلات المدنية بما تحوي من بيانات والصور المستخرجة منها والوثائق الرسمية المستندة عليها حجة في إثبات المعلومات المدونة بها، ما لم يثبت عكسها أو بطلانها بحكم قضائي أو بقرار رسمي يصدر بهذا الشأن من جهة مختصة وفقا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/12/1",
@@ -55,9 +67,12 @@
     "sentence": "تحدد اللائحة التنفيذية لهذا النظام العلاقة بين السجل المدني المركزي وسجلات الواقعات، كما تحدد نماذج هذه السجلات ونماذج البطاقات الشخصية ودفاتر العائلة والشهادات والوثائق والإبلاغات والمحررات الأخرى التي يتطلبها تنفيذ هذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/16/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد اللائحة التنفيذية الضوابط اللازمة لما ورد في هذه المادة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/23/1",
@@ -79,9 +97,12 @@
     "sentence": "لكل شخص أن يستخرج صورة رسمية طبق الأصل من القيود المتعلقة به أو بأصوله أو فروعه أو بزوجه، ويجوز للسلطات العامة المختصة ولكل ذي مصلحة ثابتة طلب صورة رسمية من أي قيد أو وثيقة، وتحدد اللائحة التنفيذية المقصود بالسلطة العامة المختصة وبالمصلحة الثابتة كما تحدد إجراءات طلب استخراج الصور والرسوم المستحقة لقاء ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/25/1",
@@ -91,9 +112,12 @@
     "sentence": "يهيأ في إدارات الأحوال المدنية في المناطق خزائن خاصة تحفظ فيها سجلات الواقعات الخاصة بمكاتب المنطقة ومعاملات الأحوال المدنية التي جرى قيد الواقعات بموجبها، على أن يتم إيداع تلك السجلات للحفظ خلال شهر من قفل القيد فيها، وتحدد اللائحة التنفيذية طرق وأساليب الحفظ في خزائن المحفوظات وكيفية عمل فهارس واضحة للمحفوظات بحيث يمكن الرجوع إليها بيسر عند الحاجة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/25/2",
@@ -103,9 +127,12 @@
     "sentence": "وتحدد اللائحة التنفيذية طرق وأساليب الحفظ في خزائن المحفوظات وكيفية عمل فهارس واضحة للمحفوظات، بحيث يمكن الرجوع إليها بيسر عند الحاجة",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/33/1",
@@ -115,9 +142,12 @@
     "sentence": "أ- المنشآت الصحية المرتبطة إلكترونياً بالأحوال المدنية، وفق ما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/41/1",
@@ -127,9 +157,12 @@
     "sentence": "يجب على كاتب سجل المواليد المنوط به القيد بعد تسجيل واقعة الميلاد تحرير شهادة ميلاد من نسختين بميلاد الطفل على النموذج المعد لذلك وعليه تذييلها برقم وتاريخ القيد في السجل، وتسليم إحداهما إلى المبلغ وفقا لما تحدده اللائحة التنفيذية لهذا النظام وبعث الثانية إلى الإدارة التي يتبعها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/49/1",
@@ -139,9 +172,12 @@
     "sentence": "إذا كان أحد الزوجين سعوديا والآخر غير سعودي فيكون التسجيل وفقا لقواعد تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/50/1",
@@ -151,9 +187,12 @@
     "sentence": "لأي من الزوجين طلب الحصول على سجلّ الأسرة من إدارة الأحوال المدنية، وتقع المسؤولية على الزوج إذا لم يتقدم بطلب استخراجه خلال ستين يوماً من تاريخ عقد الزواج، وذلك وفقاً لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/53/1",
@@ -163,9 +202,12 @@
     "sentence": "أ- المنشآت الصحية المرتبطة إلكترونياً بالأحوال المدنية وفق ما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/67/1",
@@ -175,9 +217,12 @@
     "sentence": "وتحدد اللائحة التنفيذية الضوابط اللازمة لما ورد في هذه المادة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/68/1",
@@ -187,9 +232,12 @@
     "sentence": "استثناء من حكم المادة (67) يجوز للسعوديين المقيمين في الخارج طلب الحصول على البطاقة الشخصية وطلب تجديدها والتبليغ بفقدها أو تلفها إلى الممثلية العربية السعودية في الجهة التي يقيم فيها صاحب الطلب، وتحدد اللائحة التنفيذية القواعد والإجراءات التي تتبع في هذه الأحوال.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/74/1",
@@ -199,9 +247,12 @@
     "sentence": "2 – تحدد اللائحة التنفيذية مدة صلاحية البطاقة الشخصية من تاريخ صدورها، أو استبدالها، أو تجديدها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/76/1",
@@ -211,9 +262,12 @@
     "sentence": "في حالة فقد أو تلف البطاقة الشخصية أو دفتر العائلة، فعلى صاحب المصلحة تبليغ إحدى دوائر الأحوال المدنية خلال خمسة عشر يوما من تاريخ الفقد أو التلف واستحصال بدل عن المفقود أو التالف وفقا للإجراءات التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/76/2",
@@ -223,9 +277,12 @@
     "sentence": "وفي جميع الحالات يكون التعويض عن التالف والمفقود وفقا للإجراءات التي تحددها اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/77/1",
@@ -235,9 +292,12 @@
     "sentence": "عند زوال صفة الجنسية السعودية عن حاملها لأي سبب من الأسباب يجب تقديم البطاقة الشخصية ودفتر العائلة إلى إحدى دوائر الأحوال المدنية لسحب البطاقة والتأشير على دفتر العائلة أو سحبه، وتحدد اللائحة التنفيذية حالات السحب أو التأشير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/82/1",
@@ -247,9 +307,12 @@
     "sentence": "تشكل بقرار من وزير الداخلية وبقدر الحاجة لجان فرعية في المناطق وتتكون كل لجنة من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/82/2",
@@ -259,9 +322,12 @@
     "sentence": "\" أ - تشكل بقرار من وزير الداخلية وبقدر الحاجة لجان محلية في كل إدارة أو مكتب للأحوال المدنية، وتتكون كل لجنة من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/82/3",
@@ -271,9 +337,12 @@
     "sentence": "ب - تشكل بقرار من وزير الداخلية وبقدر الحاجة لجان فرعية في المناطق، وتتكون كل لجنة من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/83/1",
@@ -283,9 +352,12 @@
     "sentence": "ب - طلبات تصحيح أو تعديل قيود الأحوال المدنية وتظلمات رفض القيد على أنه فيما يتعلق بتعديل تاريخ الميلاد فيستمر العمل بالقرارات والتعليمات المطبقة حاليا حتى يتم وضع القواعد الخاصة بذلك بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/83/2",
@@ -295,9 +367,12 @@
     "sentence": "على أنه فيما يتعلق بتعديل تاريخ الميلاد فيستمر العمل بالقرارات والتعليمات المطبقة حاليا حتى يتم وضع القواعد الخاصة بذلك بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/88/1",
@@ -307,9 +382,12 @@
     "sentence": "تحدد اللائحة التنفيذية الإجراءات التي يستلزمها حسن أداء اللجان والهيئة لأعمالها بما في ذلك إجراء التقدم بالطلبات والتظلمات والطعون والفصل فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/90/1",
@@ -319,9 +397,12 @@
     "sentence": "يتم الاعتماد على حفائظ النفوس إلى أن يتم سحبها وصرف عوض عنها، وذلك خلال أربع سنوات من تاريخ نفاذ هذا النظام، وبانتهاء هذه المدة تعتبر حفائظ النفوس ملغاة ما لم يتم تمديد مهلة استبدالها بقرار من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/92/1",
@@ -331,9 +412,12 @@
     "sentence": "بعد نفاذ هذا النظام تصدر شهادات المواليد والوفيات وفقا لأحكامه، وتستمر المكاتب الصحية في إصدار هذه الشهادات إلى أن يتم نقل هذا الاختصاص بوظائفه المعتمدة والعاملين فيه بشكل تدريجي إلى مكاتب الأحوال المدنية خلال خمس سنوات، ويجوز تعديل هذه المدة بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/93/1",
@@ -343,9 +427,12 @@
     "sentence": "استثناء من أحكام المواد المتعلقة بتحديد مدة التبليغ عن الواقعات الواردة في هذا النظام يجوز لوزير الداخلية تعيين الحالات التي يرى تمديد فترة التبليغ عنها وفقا لضوابط تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/94/1",
@@ -355,9 +442,12 @@
     "sentence": "يصدر وزير الداخلية اللوائح والقرارات التنفيذية لهذا النظام وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-civil-status-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "civil-status-law/95/1",
@@ -367,8 +457,11 @@
     "sentence": "واستثناء من ذلك يستمر العمل بالمرسوم الملكي رقم م/52 وتاريخ 3 / 9 / 1405 هـ المصادق على قرار مجلس الوزراء رقم 160 وتاريخ 25 / 7 / 1405 هـ القاضي بتعديل الفقرة (د) من نظام خدمة الأفراد وذلك لحين صدور قرار مجلس الوزراء بوضع قواعد عامة تعالج موضوع تعديل تاريخ الميلاد والمشار إلى ذلك في الفقرة (ب) من المادة (83) أعلاه.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-52-1405",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-8172cf35c3/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تقررها الوزارة",
+    "sentence": "تنظم أحكام التعاقد بين طرفي العلاقة بموجب عقد عمل يتم ابرامه وفقا لنماذج العقود الإلزامية التي تقررها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-8172cf35c3/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تقرره الوزارة",
+    "sentence": "يجب على صاحب العمل دفع الأجر في حساب العامل عن طريق قنوات الدفع المعتمدة في المملكة وفقاً لما تقرره الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-8172cf35c3/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "إذا انقطع العامل عن العمل، على أن يراعي صاحب العمل الضوابط والإجراءات ذات الصلة التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

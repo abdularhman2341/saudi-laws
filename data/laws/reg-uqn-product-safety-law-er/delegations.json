@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-uqn-product-safety-law-er/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "يجب أن يرسل المستورِد سجله الداخلي إلى الصانع لإيداعه في السجل الداخلي لديه وفقاً لما تحدده اللوائح ذات الصلة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-product-safety-law-er/45/1",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "تُحددها اللائحة",
+    "sentence": "وعندما لا يكون ذلك ممكناً بسبب طبيعة المنتَج، فتُوضع على عبوة المنتَج -إن وجدت- أو في الوثائق المرفقة، وفقاً للشروط التي تُحددها اللائحة الفنية المعنية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-product-safety-law-er/49/1",
+    "num": "49",
+    "found_in": "text",
+    "phrase": "تحدد اللوائح",
+    "sentence": "تحدد اللوائح ذات الصلة أو اللوائح الفنية إجراءات تقويم المطابقة السارية لتقويم المطابقة لدى المشغِّل الاقتصادي المسؤول، وكذلك لدى جهات تقويم المطابقة المشاركة في التقويم، ويجب ضمان التوافق بين إجراءات تقويم المطابقة عند خضوع المنتَج لعدة لوائح فنية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-product-safety-law-er/55/1",
+    "num": "55",
+    "found_in": "text",
+    "phrase": "تعتمد الهيئة",
+    "sentence": "تعتمد الهيئة لائحة خاصة بالجهات المقبولة، تحدد فيها شروط وقواعد وإجراءات اختيارها، ولائحة لنماذج المطابقة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-product-safety-law-er/75/1",
+    "num": "75",
+    "found_in": "text",
+    "phrase": "تُشكل الهيئة",
+    "sentence": "تُشكل الهيئة لجنة أو أكثر لإتلاف المنتجات المخالفة التي صودرت وفقاً لما يأتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-product-safety-law-er/75/2",
+    "num": "75",
+    "found_in": "text",
+    "phrase": "تُشكل من الهيئة",
+    "sentence": "2- دون الاخلال بالأنظمة المرعية في مثل هذه الإجراءات، أن يكون الإشراف على عملية الإتلاف من طرف لجنة فنية متخصصة تُشكل من الهيئة لهذا الغرض.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "decision-uqn-8414aeede3/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "اللائحة: اللائحة التنظيمية للمنطقة الاقتصادية الخاصة بـ(جازان، رأس الخير، مدينة الملك عبدالله، الحوسبة السحابية والمعلوماتية)، الصادرة بموجب قرار مجلس الوزراء رقم (468) وتاريخ 10/7/1447هـ، وأي تعديلات تطرأ عليها.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "المنطقة/ المناطق: المنطقة الاقتصادية الخاصة بـ(جازان، رأس الخير، مدينة الملك عبدالله الاقتصادية، الحوسبة السحابية والمعلوماتية) المنشأة بموجب قرار مجلس الوزراء رقم (233) وتاريخ 29/3/1444هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "الإعفاءات والحوافز: الإعفاءات والحوافز الممنوحة للمنطقة بموجب قرار مجلس الوزراء رقم (233) وتاريخ 29/3/1444هـ، وأي تعديلات تطرأ عليه أو ما يحل محله.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تضع الهيئة",
+    "sentence": "2- تضع الهيئة قائمة بأبرز الأسماء التي يحظر حجزها أو قيدها أسماءً تجارية وفق الفقرة (1) من هذه المادة، وتحدّث دوريًّا.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تضع الهيئة",
+    "sentence": "​ 4- تضع الهيئة قائمة بأبرز الأسماء التي لا تعد مميزة للاسم التجاري وفق أحكام هذه المادة، وتحدّث دوريًّا.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "1- يجوز للمنشأة التصرف في الاسم التجاري المقيّد تصرفًا مستقلًا عن المنشأة وفق الآليات التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "1- يتولى ضبط ما يقع من مخالفات لأحكام القواعد مفتشون يصدر بتسميتهم قرار من المجلس، وتكون لهم صفة الضبط.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تكوّن بقرار من المجلس لجنة تختص بالنظر في المخالفات المنصوص عليها في المادة (السابعة عشرة) من القواعد، وإيقاع الجزاء المنصوص عليه في المادة (السادسة عشرة) من القواعد، ويكون للمجلس تحديد المخالفات التي يجوز إيقاع الجزاءات الإدارية مباشرة بشأنها دون عرضها على اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "يحدد المجلس",
+    "sentence": "يحدد المجلس المقابلات المالية للخدمات المتعلقة بالأسماء التجارية، وفقًا للإجراءات النظامية ذات العلاقة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-8414aeede3/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تتم مراجعة القواعد دوريًّا، وتُعتمد التعديلات بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

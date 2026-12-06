@@ -22,9 +22,12 @@
     "sentence": "- عُدلت الفقرة (2) من هذه المادة بموجب قرار مجلس الوزراء رقم (181) وتاريخ 1 / 3 / 1441هـ، لتكون بالنص الآتي: \"يشترط في أعضاء اللجنة توافر الخبرة الكافية في مجال تقدير العقارات وما يتعلق بإجراءات تطوير الأراضي، وتكون مدة العضوية في اللجنة (ثلاث) سنوات قابلة للتجديد\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-181-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/2/2",
@@ -64,9 +67,12 @@
     "sentence": "- عُدلت الفقرة (2) من هذه المادة بموجب قرار مجلس الوزراء رقم (181) وتاريخ 1 / 3 / 1441هـ، لتكون بالنص الآتي: \"يشترط في أعضاء اللجنة توافر الخبرة الكافية في مجال تقدير العقارات وما يتعلق بإجراءات تطوير الأراضي، وتكون مدة العضوية في اللجنة (ثلاث) سنوات قابلة للتجديد\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-181-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/3/3",
@@ -106,9 +112,12 @@
     "sentence": "2- يصدر الوزير قرارات تحديد نطاق تطبيق الرسوم ومساحة الأراضي الخاضعة للتطبيق، على ألا تقل المساحة لهذه الأرض أو مجموع الأراضي الخاضعة للتطبيق وفقاً لما تحدده اللوائح عن خمسة آلاف متر مربع.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-650bafe75e",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-451f638d12, decision-uqn-c2be37fb4d, decision-uqn-old-878df2a1f2"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/3/6",
@@ -238,9 +247,12 @@
     "sentence": "تكون بقرار من الوزير لجنة أو أكثر من ثلاثة أعضاء - على الأقل - على أن يكون من بينهم مستشار نظامي ومختص في الجانب الفني؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-650bafe75e",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-451f638d12, decision-uqn-c2be37fb4d, decision-uqn-old-878df2a1f2"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/7/2",
@@ -250,9 +262,12 @@
     "sentence": "وتصدر قواعد عمل اللجنة وإجراءاتها بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-650bafe75e",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-451f638d12, decision-uqn-c2be37fb4d, decision-uqn-old-878df2a1f2"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/7/3",
@@ -262,9 +277,12 @@
     "sentence": "\"المادة السابعة: تكون بقرار من الوزير لجنة أو أكثر من ثلاثة أعضاء -على الأقل- على أن يكون من بينهم مستشار نظامي ومختص في الجانب الفني؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-650bafe75e",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-451f638d12, decision-uqn-c2be37fb4d, decision-uqn-old-878df2a1f2"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/7/4",
@@ -274,9 +292,12 @@
     "sentence": "وتصدر قواعد عمل اللجنة وإجراءاتها بقرار من الوزير\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-650bafe75e",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-451f638d12, decision-uqn-c2be37fb4d, decision-uqn-old-878df2a1f2"
   },
   {
     "id": "white-land-and-vacant-property-fees-law/9/1",

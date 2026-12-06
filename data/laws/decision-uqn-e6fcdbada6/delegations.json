@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-e6fcdbada6/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يُحدد المجلس",
+    "sentence": "3- يُحدد المجلس نطاق الاختصاص المكاني للجان الابتدائية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e6fcdbada6/45/1",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس أو من يفوضه القرارات اللازمة لتنفيذ القواعد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e6fcdbada6/46/1",
+    "num": "46",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تحل القواعد محل قواعد وإجراءات عمل لجان الفصل في المنازعات والمخالفات التأمينية الصادرة بقرار مجلس الوزراء رقم (190) وتاريخ 1435/5/9هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

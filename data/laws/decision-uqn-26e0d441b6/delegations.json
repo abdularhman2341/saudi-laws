@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-26e0d441b6/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "2- إعداد دراسات وبحوث وإحصائيات متعلقة بنشاطه، ونشرها، بالتعاون مع المراكز البحثية المتخصصة الداخلية والخارجية، وذلك وفقًا للضوابط والإجراءات التي يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-26e0d441b6/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-26e0d441b6/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ويُعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود ما ينص عليه النظام، وما يقرره المجلس، ويتولى المهمات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-26e0d441b6/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "5- متابعة تنفيذ لوائح المركز والقرارات التي يصدرها المجلس، والإشراف على إعداد التقارير الدورية عن أعمال المركز وخططه وبرامجه ومنجزاته ونشاطاته، وعرضها على المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-26e0d441b6/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "3- إيرادات الأنشطة ذات العائد المالي، التي يحددها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

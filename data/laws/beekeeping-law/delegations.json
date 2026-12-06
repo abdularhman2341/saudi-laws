@@ -7,9 +7,12 @@
     "sentence": "1 ـ تتولى الوزارة منح تراخيص إنشاء المناحل التقليدية أو الحديثة للأفراد والمشروعات بعد استكمال الشروط وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/5/2",
@@ -19,9 +22,12 @@
     "sentence": "2 ـ تحدد الوزارة احتياجات مشروعات النحل من العمال ، وتفتش على جميع مشروعات المناحل للتأكد من التزامها بالنظام ولائحته .",
     "delegate": "ministry",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/6/1",
@@ -31,9 +37,12 @@
     "sentence": "يلتزم النحال بالإبلاغ عن أي مرض أو آفة تشكّل تهديدا لطوائف النحل، ويتخذ الإجراءات اللازمة للمكافحة وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/8/1",
@@ -43,9 +52,12 @@
     "sentence": "على النحال - عند إبلاغ الوزارة له بمواعيد الرش - أن يتخذ جميع الاحتياطات اللازمة لحماية النحل من التسمم بالمبيدات، وعليه كذلك الاتصال بأقرب فرع للوزارة لمعرفة برنامج الرش بالمبيدات الذي تحدده الوزارة والجهات ذات العلاقة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/9/1",
@@ -55,9 +67,12 @@
     "sentence": "يمنع استخدام المبيدات الكيميائية أو المضادات الحيوية - سواء المصرح بها أو غير المصرح بها - في مكافحة أمراض أو آفات النحل أثناء مواسم تزهير النباتات، وكذلك يمنع استخدام مبيدات أمراض النحل وآفاته، والمضادات الحيوية غير المخصصة للاستخدام داخل خلايا النحل ، وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/10/1",
@@ -67,9 +82,12 @@
     "sentence": "تعمل الوزارة على حماية المراعي النحلية ، وتنظيم المناحل وعمليات التغذية فيها ، والتنسيق مع الجهات ذات العلاقة فيما يتعلق بدخول المناحل للمحميات الطبيعية وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/11/1",
@@ -79,9 +97,12 @@
     "sentence": "تعمل الوزارة على المحافظة على سلالة النحل المحلي، وتطويرها، والتعاون مع الجهات ذات العلاقة وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/12/1",
@@ -91,9 +112,12 @@
     "sentence": "مع عدم الإخلال بما يقضي به نظام الهيئة العامة للغذاء والدواء ، تتولى الوزارة ما يأتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/14/1",
@@ -103,9 +127,12 @@
     "sentence": "للنظر في مخالفات أحكام هذا النظام وتقرير العقوبات المناسبة، ويعتمد الوزير قرارات اللجنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "beekeeping-law/15/1",
@@ -115,8 +142,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام بعد التنسيق مع الجهات ذات العلاقة ، وذلك خلال تسعين يوما من تاريخ نشره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-beekeeping-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

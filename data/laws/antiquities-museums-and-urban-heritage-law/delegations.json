@@ -7,9 +7,12 @@
     "sentence": "1 - تضع الهيئة سجلاً يسمى (سجل الآثار) تسجل فيه جميع الآثار، ويشمل ما يأتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/8/2",
@@ -19,9 +22,12 @@
     "sentence": "3 - يجوز إلغاء التسجيل الكلي أو الجزئي للأثر، ويصدر قرار الإلغاء من الرئيس، وتبين اللوائح ضوابط التسجيل الكلي أو الجزئي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "1- تحدد الهيئة مواقع الآثار والتراث العمراني، وتنسق مع وزارة الشؤون البلدية والقروية، والجهات المعنية الأخرى - كل فيما يخصه - في شأن ذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/11/1",
@@ -43,9 +52,12 @@
     "sentence": "لا تجوز إقامة منشآت خطرة بالقرب من الآثار الثابتة إلا بموافقة الهيئة، وتبين اللوائح الضوابط الخاصة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/12/1",
@@ -55,9 +67,12 @@
     "sentence": "-إحلال عبارة (وزارة الصناعة والثروة المعدنية) محل عبارة (وزارة الطاقة والصناعة والثروة المعدنية) الواردة في الفقرة (2) من هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/14/1",
@@ -67,9 +82,12 @@
     "sentence": "تضع الهيئة - بالتنسيق مع الجهات المعنية - قواعد استثمار مواقع الآثار والتراث العمراني.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/18/1",
@@ -79,9 +97,12 @@
     "sentence": "2 - لا يجوز استثمار الأثر وموقع التراث العمراني أو تشغيله إلا بترخيص من الهيئة، وتحدد اللوائح شروط منح هذا الترخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/18/2",
@@ -91,9 +112,12 @@
     "sentence": "ليكون تعويضاً عن مصروفات المحافظة عليه، وتحدد اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/20/1",
@@ -103,9 +127,12 @@
     "sentence": "3 - تحدد اللوائح القواعد والتعليمات المتعلقة بأموال الصندوق، وإدارتها، وإيداعها، وأوجه إنفاقها، واستثمارها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/24/1",
@@ -115,9 +142,12 @@
     "sentence": "4 - تضع الهيئة - بالتنسيق مع وزارة الداخلية، ووزارة الشؤون البلدية والقروية - الآلية الفنية والإجرائية للتعامل مع المباني التراثية الآيلة للسقوط.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/25/1",
@@ -127,9 +157,12 @@
     "sentence": "3 - تحدد اللوائح ضوابط تصنيف هذه المواقع.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/29/1",
@@ -139,9 +172,12 @@
     "sentence": "-إحلال عبارة (وزارة الصناعة والثروة المعدنية) محل عبارة (وزارة الطاقة والصناعة والثروة المعدنية) الواردة في هذه المادة، وإضافة وزارة الصناعة والثروة المعدنية إلى الجهات المنصوص عليها في هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/30/1",
@@ -151,9 +187,12 @@
     "sentence": "يجوز للهيئة تبادل الآثار المنقولة المكررة، أو التي لها نماذج مع المتاحف والمؤسسات العلمية الداخلية والخارجية، وكذلك إعارة الآثار المنقولة لعرضها في المتاحف والمعارض العالمية، وتحدد اللوائح الإجراءات المنظمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/33/1",
@@ -163,9 +202,12 @@
     "sentence": "لا تجوز مزاولة نشاط ترميم الآثار المنقولة لأغراض تجارية إلا بعد الحصول على ترخيص من الهيئة، وتبين اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/34/1",
@@ -175,9 +217,12 @@
     "sentence": "4 - تحدد اللوائح ضوابط تصنيف قطع التراث الشعبي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/36/1",
@@ -187,9 +232,12 @@
     "sentence": "وجب على المقتني إبلاغ الهيئة فوراً، وفقاً للإجراءات التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/37/1",
@@ -199,9 +247,12 @@
     "sentence": "للهيئة أن تمتلك - بالشراء أو التبادل - أي أثر منقول، وذلك طبقاً للشروط التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/38/1",
@@ -211,9 +262,12 @@
     "sentence": "يجوز الاتجار بالآثار المنقولة التي يثبت حائزها شرعية ملكيتها، وقطع التراث الشعبي، وذلك بعد الحصول على ترخيص من الهيئة، وفقاً للشروط والأحكام التي تبينها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/41/1",
@@ -223,9 +277,12 @@
     "sentence": "لا يجوز نسخ الآثار، أو صنع نماذج لها لأغراض تجارية إلا بعد الحصول على ترخيص من الهيئة، وتبين اللوائح شروط وأحكام ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/44/1",
@@ -235,9 +292,12 @@
     "sentence": "بعض الآثار المنقولة لمدة يتفق عليها، وذلك لدراستها وإجراء التحاليل اللازمة عليها أو ترميمها، ومن ثم إعادتها إلى الهيئة، وتبين اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/45/1",
@@ -247,9 +307,12 @@
     "sentence": "1 - تضع الهيئة سجلاً يسمى (سجل التراث العمراني)؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/45/2",
@@ -259,9 +322,12 @@
     "sentence": "3 - تحدد اللوائح معايير تصنيف مباني التراث العمراني ومناطقه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/45/3",
@@ -271,9 +337,12 @@
     "sentence": "5 - يجوز إلغاء التسجيل الكلي أو الجزئي للمواقع التراثية، ويصدر قرار الإلغاء من الرئيس، وتبين اللوائح ضوابط التسجيل الكلي أو الجزئي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/52/1",
@@ -283,9 +352,12 @@
     "sentence": "تبين اللوائح آلية المساهمة في تكاليف صيانة مبنى أو موقع التراث العمراني المصنف وإصلاحه وترميمه، إذا عجز مالكه عن القيام بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/53/1",
@@ -295,9 +367,12 @@
     "sentence": "2 - يجوز بيع أو تأجير مباني ومواقع التراث العمراني المصنفة التي يملكها القطاع الخاص، أو نقل ملكيتها، بعد الحصول على موافقة الهيئة، ويلتزم المالك الجديد أو المستأجر بشروط البيع أو نقل الملكية أو التأجير التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/54/1",
@@ -307,9 +382,12 @@
     "sentence": "-إحلال عبارة (وزارة الصناعة والثروة المعدنية) محل عبارة (وزارة الطاقة والصناعة والثروة المعدنية) الواردة في هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/55/1",
@@ -319,9 +397,12 @@
     "sentence": "لا يجوز العمل في مجال ترميم المباني التراثية وصيانتها إلا بعد الحصول على موافقة وتصنيف من الهيئة، وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/56/1",
@@ -331,9 +412,12 @@
     "sentence": "يجوز للشخص إنشاء متحف حضاري، أو تراثي، أو علمي، أو غير ذلك (كمشروع ثقافي، أو استثماري، أو كليهما) وذلك بعد الحصول على تصنيف وترخيص من الهيئة ومن الجهات ذات العلاقة وفقاً للأنظمة، وتبين اللوائح شروط وضوابط التصنيف والترخيص الصادرين من الهيئة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/57/1",
@@ -343,9 +427,12 @@
     "sentence": "تصنف المتاحف إلى ثلاث فئات: (أ) و(ب) و(ج) تبعاً لمستوى عروضها وتنوع نشاطاتها، وما عدا ذلك يعد (مجموعات خاصة)، وتحدد اللوائح معايير تصنيف المتاحف.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/58/1",
@@ -355,9 +442,12 @@
     "sentence": "تعتمد الهيئة شعاراً باسم (متحف سعودي) يمنح للمتاحف العامة والخاصة، وينتقل الشعار مع المتحف إذا انتقلت ملكيته، وتبين اللوائح الأحكام المتعلقة بمنح الشعار، وتعليقه، وإلغائه.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/58/2",
@@ -367,9 +457,12 @@
     "sentence": "تعتمد الهيئة شعاراً باسم (متحف سعودي) يمنح للمتاحف العامة والخاصة، وينتقل الشعار مع المتحف إذا انتقلت ملكيته، وتبين اللوائح الأحكام المتعلقة بمنح الشعار، وتعليقه، وإلغائه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/60/1",
@@ -379,9 +472,12 @@
     "sentence": "1 - يجوز للهيئة تقديم الدعم المادي للمتاحف الخاصة التي تحمل شعار (متحف سعودي)، ودعمها لدى مصادر التمويل الحكومية والخاصة للحصول على إعانات، أو قروض توظف لتطوير المتاحف، وفق ضوابط تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/61/1",
@@ -391,9 +487,12 @@
     "sentence": "يجوز تحديد مقابل مالي للدخول إلى المتاحف وإلى أي مواقع أخرى تقام فيها عروض مؤقتة، وتحدد اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/63/1",
@@ -403,9 +502,12 @@
     "sentence": "يجوز للمتاحف التي تحمل شعار (متحف سعودي) فقط المشاركة في معارض خارج المملكة، ونشاطات مشتركة مع متاحف خارجية، وذلك بعد موافقة الهيئة، وتبين اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/65/1",
@@ -415,9 +517,12 @@
     "sentence": "يكون للمتحف الوطني، ومتاحف المناطق التي تحددها الهيئة، مجالس أمناء يكوّنها المجلس بناءً على اقتراح من الرئيس، ويقترح مجلس الأمناء برامج تشغيل المتحف، ويتابع جميع شؤونه، وأنشطته العلمية المختلفة، ومجالات التعاون مع المتاحف الداخلية والخارجية، وذلك وفقاً للائحة المنظمة لذلك.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/66/1",
@@ -427,9 +532,12 @@
     "sentence": "وتقترح الهيئة ـ بعد التنسيق مع الجهات ذات العلاقة ـ مثل هذه الحوافز، وترفعها إلى مجلس الوزراء لاعتمادها، وتحدد اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/68/1",
@@ -439,9 +547,12 @@
     "sentence": "لا يوقف نشاط المتحف نهائياً أو لمدة طويلة إلا بعد موافقة الهيئة، وللهيئة تحديد مصير معروضات المتحف، وتحدد اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/69/1",
@@ -451,9 +562,12 @@
     "sentence": "لا يجوز لأي متحف إجراء أي عملية ترميم لقطعة يملكها ومسجلة في سجل الآثار إلا بعد موافقة الهيئة، وتحدد اللوائح ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/70/1",
@@ -463,9 +577,12 @@
     "sentence": "لا تجوز مزاولة نشاط تشغيل المتاحف إلا بترخيص من الهيئة، وتحدد اللوائح شروط منح هذا الترخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/81/1",
@@ -475,9 +592,12 @@
     "sentence": "فللجنة المنصوص عليها في المادة (التسعين) من هذا النظام إصدار قرار يتضمن إيقاف النشاط، أو تعليق الترخيص، أو إلغاءه بصورة نهائية، وذلك وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/89/1",
@@ -487,9 +607,12 @@
     "sentence": "تمنح الهيئة مكافأة مالية بحسب ما تبينه اللوائح لكل من:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/90/1",
@@ -499,9 +622,12 @@
     "sentence": "3 - تحدد اللوائح آلية عمل اللجنة، ومكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/90/2",
@@ -511,9 +637,12 @@
     "sentence": "\"1- تكوّن بقرار من الوزير لجنة من ثلاثة أعضاء، يكون أحدهم -على الأقل- مستشاراَ شرعياَ أو نظامياَ، للنظر في المخالفات وتطبيق الغرامات المنصوص عليها في المواد (الخامسة والسبعين، والسادسة والسبعين، والسابعة والسبعين) من هذا النظام\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   },
   {
     "id": "antiquities-museums-and-urban-heritage-law/93/1",
@@ -523,8 +652,11 @@
     "sentence": "يصدر المجلس اللوائح خلال (مائة وعشرين) يوماً من تاريخ نشر هذا النظام في الجريدة الرسمية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-antiquities-museums-and-urban-heritage-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-antiquities-museums-and-urban-heritage-law-q1, reg-uqn-antiquities-museums-and-urban-heritage-law-fund-er, reg-uqn-antiquities-museums-and-urban-heritage-law-inspection-er"
   }
 ]

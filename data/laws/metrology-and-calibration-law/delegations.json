@@ -7,9 +7,12 @@
     "sentence": "المعايير الوطنية: معايير تصدر بقرار من الهيئة بصفتها أساسًا لتثبيت قيمة جميع المعايير الأخرى للكمية المعينة في بلد ما، وتكون مسندة للمعايير الدولية أو مكافئة لها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/7/1",
@@ -19,9 +22,12 @@
     "sentence": "يجوز للمجلس -بناء على توصية من لجنة فنية يشكلها لهذا الغرض- الموافقة على طلب الجهات العامة أو الخاصة تطبيق وحدات قياس غير الوحدات المنصوص عليها في الفقرة (1) من هذه المادة، وذلك وفقاً لشروط وضوابط تحددها اللائحة والوثائق الفنية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/10/1",
@@ -31,9 +37,12 @@
     "sentence": "إغلاق مكان وقوع المخالفة -في الحالات الضرورية التي تستلزم ذلك بناءً على ما تحدده اللائحة- إلى حين استكمال إجراءات الضبط، على ألا تتجاوز مدة الإغلاق في كل الأحوال (خمسة) أيام عمل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/12/1",
@@ -43,9 +52,12 @@
     "sentence": "تمنح بقرار من المجلس بناء على اقتراح من المحافظ مكافآت مالية للمفتشين المنصوص عليهم في المادة (العاشرة) من النظام.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/14/1",
@@ -55,9 +67,12 @@
     "sentence": "يُصدر المجلس جدولاً يتضمن الآتي:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/15/1",
@@ -67,9 +82,12 @@
     "sentence": "تشكل لجنة أو أكثر -بقرار من المجلس- من (خمسة) أعضاء، يكون من بينهم (ثلاثة) مستشارين نظاميين على الأقل يكون أحدهم رئيسًا لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/15/2",
@@ -79,9 +97,12 @@
     "sentence": "أ‌- فرض إجراءات تصحيحية على الجهات المرخصة والمشغل الاقتصادي والمستخدم وفقًا لما تحدده اللائحة والوثائق الفنية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/15/3",
@@ -91,9 +112,12 @@
     "sentence": "تصدر اللجنة قراراتها وفقاً للقواعد والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/15/4",
@@ -103,9 +127,12 @@
     "sentence": "تحدد مكافآت أعضاء اللجنة بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   },
   {
     "id": "metrology-and-calibration-law/16/1",
@@ -115,8 +142,11 @@
     "sentence": "يصدر المجلس اللائحة والوثائق الفنية خلال (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-metrology-and-calibration-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-metrology-and-calibration-law-er, reg-saso-metrology-and-calibration-law-q1"
   }
 ]

@@ -55,9 +55,12 @@
     "sentence": "- تعديل الفقرة (أ/1) من هذه المادة المعدلة بالمرسوم الملكي رقم (م/18) وتاريخ 1441/12/2هـ، وذلك بإحلال عبارة (وزير الاستثمار) محل عبارة (مجلس إدارة الهيئة العامة للاستثمار) ، وذلك بموجب قرار مجلس الوزراء رقم (594) وتاريخ 1442/10/13هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-18-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "press-and-publications-law/10/1",

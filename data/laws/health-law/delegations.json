@@ -7,9 +7,12 @@
     "sentence": "تقوم المُديرية العامة للشؤون الصحية بتنفيذ الخطط والبرامِج التي تضعُها الوزارة في المنطقة، وتُناط بِها على وجه الخصوص المسؤوليات الآتية :",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/8/2",
@@ -19,9 +22,12 @@
     "sentence": "3 - الترخيص للمرافِق الصحية الخاصة والعاملين بِها طِبقًا للمُتطلبات والاشتِراطات التي تضعُها الوزارة، ومُراقبة الجودة النوعية في هذه المرافِق.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "2 - تحدد اللائحة التنفيذية تفاصيل اختصاصات هذه المراكز، والقواعد المُنظمة لعملها، وعلاقتها بالمستشفيات، وإجراءات الإحالة، وإصدار التقارير الطبية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدَّد بقرار من مجلس الوزراء بناء على اقتِراح من الوزير الأُسُّس والمعايير التي يتم بموجبِها اختيار طُرق تمويل الخدمات التي تُقدِّمُها المرافِق الصحية المُختلِفة وتنظيم حق الانتِفاع بِها.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/11/1",
@@ -55,9 +67,12 @@
     "sentence": "يجوز بقرار من مجلِس الوزراء بناءً على اقتِراح الوزير تحويل ملكية بعض مُستشفيات الوزارة إلى القِطاع الخاص.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/12/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد الهيئة السعودية للتخصصات الصحية المعايير المطلوبة للتعليم والتدريب.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/14/1",
@@ -79,9 +97,12 @@
     "sentence": "تقدم الرعاية الصحية للحُجاج خِلال فترة الحج وفقًا للائحة يضعُها الوزير.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/1",
@@ -91,9 +112,12 @@
     "sentence": "ب‌- يتم تعيين أعضاء المجلس بقرار من مجلس الوزراء لمدة ثلاث سنوات قابلة للتجديد مرتين فقط، ولا تقل مرتبة أعضاء المجلس الممثلين للجهات الحكومية عن الثانية عشر.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/2",
@@ -103,9 +127,12 @@
     "sentence": "د- لا يعد اجتماع المجلس نظامياً إلا بحضور ثلثي الأعضاء على الأقل، وتصدر قرارات المجلس بأغلبية الحاضرين، وعند التساوي يرجح الجانب الذي صوت معه الرئيس، وتعد قراراته ملزمة للقطاعات الصحية بعد اعتمادها من رئيس مجلس الوزراء.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/3",
@@ -115,9 +142,12 @@
     "sentence": "هـ- يضع المجلس لائحة داخلية لسير أعماله.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/4",
@@ -127,9 +157,12 @@
     "sentence": "و- يحدد بقرار مجلس الوزراء بناء على اقتراح الوزير مقدار مكافأة الرئيس وأعضاء المجلس ومصدر هذه المكافأة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/5",
@@ -139,9 +172,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 418 ) وتاريخ 29 / 10 / 1435 هـ، تعديل الفقرات (أ) و(ب) و(د) من المادة (السادسة عشرة) من النظام الصحي، لتصبح بالنصوص الآتية:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-418-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "health-law/16/6",
@@ -151,9 +187,12 @@
     "sentence": "\"د - لا يعد اجتماع المجلس نظاميًّا إلا بحضور ثلثي الأعضاء على الأقل، وتصدر قرارات المجلس بأغلبية أصوات الحاضرين وعند التساوي يرجح الجانب الذي صوت معه الرئيس، وتعد قراراته ملزمة للقطاعات الصحية بعد أن يعتمدها رئيس مجلس الوزراء، وتبلغ بها تلك القطاعات لإنفاذها والعمل بموجبها\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/7",
@@ -163,9 +202,12 @@
     "sentence": "\"د - لا يعد اجتماع المجلس نظاميًّا إلا بحضور ثلثي الأعضاء على الأقل، وتصدر قرارات المجلس بأغلبية أصوات الحاضرين وعند التساوي يرجح الجانب الذي صوت معه الرئيس، وتعد قراراته ملزمة للقطاعات الصحية بعد أن يعتمدها رئيس مجلس الوزراء، وتبلغ بها تلك القطاعات لإنفاذها والعمل بموجبها\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/8",
@@ -175,9 +217,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 418 ) وتاريخ 29 / 10 / 1435 هـ ، إضافة فقرات جديدة (ز) و(ح) و(ط) إلى المادة (السادسة عشرة) بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-418-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "health-law/16/9",
@@ -187,9 +232,12 @@
     "sentence": "\"ز- تكون للمجلس شخصية اعتبارية، وميزانية مستقلة، يصرف منها وفقًا لقرارات المجلس ورئيسه وأمينه العام في حدود النظام, وتبين اللوائح المنصوص عليها في الفقرة (ل) من المادة (السابعة عشرة) من هذا النظام الصلاحيات الإدارية والمالية المتعلقة بتنظيم عمل المجلس وأمانته\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/10",
@@ -199,9 +247,12 @@
     "sentence": "\"ح - تكون للمجلس أمانة عامة مقرها في مدينة الرياض، يرأسها أمين عام بالمرتبة (الخامسة عشرة) أو ما يعادلها، يرتبط تنظيميًّا برئيس المجلس، وتزود بعدد كاف من الموظفين والمختصين في مجالات اختصاص المجلس، وتحدد اللوائح المنصوص عليها في الفقرة (ل) من المادة (السابعة عشرة) من هذا النظام اختصاصات الأمانة وهيكلها التنظيمي\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "health-law/16/11",
@@ -211,9 +262,12 @@
     "sentence": "- تعديل الفقرة (أ) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (185) وتاريخ 1443/3/27هـ لتصبح بالنص الآتي: \"يكون مجلس باسم \"المجلس الصحي السعودي\" برئاسة الوزير وعضوية كل من:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-185-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "health-law/16/12",
@@ -223,9 +277,12 @@
     "sentence": "- عُدلت الفقرة (أ) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (151) وتاريخ 1444/2/24هـ، وذلك بإضافة (مدير الإدارة العامة للخدمات الطبية) في رئاسة أمن الدولة إلى عضوية المجلس الصحي السعودي.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-151-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "health-law/17/1",
@@ -235,9 +292,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 418 ) وتاريخ 29 / 10 / 1435 هـ، إضافة الفقرات الآتية (و) و(ز) و(ح) و(ط) و(ي) و(ك) و(ل) إلى المادة (السابعة عشرة)، لتصبح بالنصوص الآتية :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-418-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "health-law/18/1",
@@ -247,8 +307,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام خلال عام من تاريخ نشره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

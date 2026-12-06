@@ -19,8 +19,11 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (176) وتاريخ 25 / 8 / 1419 هـ .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-176-1419",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

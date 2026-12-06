@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-9b724a47aa/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم هيئة الفروسية، الصادر بقرار مجلس الوزراء رقم (576) وتاريخ 5/9/1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-9b724a47aa/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "إحلال عبارة «ممثل من نادي سباقات الخيل» محل عبارة «رئيس مجلس إدارة نادي سباقات الخيل» الواردة في الفقرة (1) من المادة (الرابعة) من تنظيم هيئة الفروسية، الصادر بقرار مجلس الوزراء رقم (576) وتاريخ 5/9/1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

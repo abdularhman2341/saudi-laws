@@ -55,9 +55,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (65) وتاريخ 1445/1/21هـ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-65-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "sports-track-foundation-organization/7/1",

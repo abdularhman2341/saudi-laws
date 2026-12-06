@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-mc-b8153cc612/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تضع الوزارة",
+    "sentence": "تضع الوزارة قائمة بأبرز الكلمات التي لا تعد مميزة للاسم التجاري، وتحدث دوريًّا.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-b8153cc612/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من الوزير",
+    "sentence": "ممارسة الصلاحيات المخولة له في النظام واللائحة وفقًا لمصفوفة الصلاحيات التي تصدر بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-b8153cc612/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "تُعرض أعمال خبراء اللغة العربية في السجل التجاري وفق آلية تحدد فيها الضوابط والإجراءات عبر إحدى منصات اللغة العربية التي تعتمدها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

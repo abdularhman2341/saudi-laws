@@ -7,9 +7,12 @@
     "sentence": "يُصدر مجلس الوزراء القواعد المنظمة المشار إليها في الفقرات (1) و(2) و(3) من هذه المادة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "تحدد اللائحة التنفيذية أساليب التخصيص الممكن اتباعها والمتعلقة بالشراكة بين القطاعين العام والخاص، أو بنقل ملكية الأصول، والشروط والضوابط اللازمة لكل أسلوب من هذه الأساليب.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/6/1",
@@ -31,9 +37,12 @@
     "sentence": "وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/7/1",
@@ -43,9 +52,12 @@
     "sentence": "تضع الوزارة بالتنسيق مع المركز آلية للعمل بما تضمنته الفقرة (1) من هذه المادة، وعلى الجهات ذات العلاقة الالتزام بهذه الآلية.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/8/1",
@@ -55,9 +67,12 @@
     "sentence": "تأمين المخصصات المالية اللازمة -وفقًا لما تقرره الوزارة- لتغطية الالتزامات المالية المترتبة على أي جهة حكومية، وفقًا للعقد وأي عقود تابعة له، في مواعيد استحقاقها، ووضع الترتيبات التي تراها مناسبة في هذا الشأن، واتخاذ ما يلزم من إجراءات لتنفيذ هذه الترتيبات.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/10/1",
@@ -67,9 +82,12 @@
     "sentence": "يجوز بقرار من مجلس الوزراء -أو من يُفوّضه- وبناءً على توصية من الوزارة، الموافقة على تقديم الدعم المالي والائتماني لمشروع التخصيص، إذا لم يكن منصوصًا عليه في العقد أو أي من العقود التابعة له، وذلك وفقًا لما تقضي به الأنظمة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/11/1",
@@ -79,9 +97,12 @@
     "sentence": "دون الإخلال بأحكام العقد المتعلقة بتوزيع المخاطر بين أطراف العقد، عند تعذر إصدار رخصة، أو ترخيص، أو تصريح لازم لأي مشروع تخصيص، أو تأخر إصداره من قبل الجهة الحكومية المعنية نظامًا بإصداره، يُصدر المجلس توجيهه لها بما يراه مناسبًا، بناءً على تقرير تُعده الجهة التنفيذية بالتنسيق مع الجهة الحكومية المعنية؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/14/1",
@@ -91,9 +112,12 @@
     "sentence": "دون الإخلال بما يقضي به نظام الشركات وبما ورد في هذا النظام، تُحدّد اللائحة التنفيذية الأحكام المتعلقة بشركة مشروع التخصيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/21/1",
@@ -103,9 +127,12 @@
     "sentence": "تحدد اللائحة التنفيذية آثار التعديل، والتعليق المشار إليهما في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من هذه المادة بما في ذلك احتساب التعويض الذي قد يستحقه الطرف الخاص، ما لم يتضمن العقد أحكامًا خاصة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/40/1",
@@ -115,9 +142,12 @@
     "sentence": "تحدد اللائحة التنفيذية الأحكام اللازمة لتنفيذ النظام بما في ذلك ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   },
   {
     "id": "privatization-law/41/1",
@@ -127,8 +157,11 @@
     "sentence": "تُحدّد اللائحة التنفيذية الأحكام المتعلقة بالعرض التلقائي، بما في ذلك ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-privatization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1"
   }
 ]

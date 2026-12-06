@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-9e937f6ebc/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تُحددها هذه اللائحة",
+    "sentence": "اللياقة المهنية: هي قدرة الفرد، من الناحية البدنية والعقلية والنفسية، على أداء المهام الوظيفية أو المهنية المكلَّف بها دون أن يترتب على ذلك ضرر على صحته أو خطر على سلامة الآخرين أو البيئة المحيطة، ويُحدد ذلك بناءً على تقييم طبي معتمد تُجريه جهة تُحددها هذه اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9e937f6ebc/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تُشكل في أمانة المجلس",
+    "sentence": "3- تُحال الاعتراضات إلى لجنة مستقلة تُشكل في أمانة المجلس، وتتولى مراجعة الملف الطبي، والفحوصات، والتقارير الفنية ذات الصلة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9e937f6ebc/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس القواعد المنظمة والأحكام والأدلة ذات الصلة بهذه اللائحة.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

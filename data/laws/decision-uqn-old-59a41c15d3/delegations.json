@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-59a41c15d3/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتُعتمد من المجلس",
+    "sentence": "4- إعداد مدونة التفتيش القضائي، وتُعتمد من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-59a41c15d3/42/1",
+    "num": "42",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "تُلغي هذه اللائحة لائحة التفتيش القضائي بديوان المظالم الصادرة بقرار المجلس رقم",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

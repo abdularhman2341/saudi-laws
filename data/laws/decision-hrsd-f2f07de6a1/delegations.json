@@ -1,0 +1,122 @@
+[
+  {
+    "id": "decision-hrsd-f2f07de6a1/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تشكل خطورة على حياة كبير السن أو سلامته وفق ضوابط تحددها اللائحة",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "قدراته المالية أو البدنية أو النفسية أو العقلية، وتحدد اللائحة الأحكام والضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "ا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وذلك وفق ما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/11/2",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "ا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الأحكام الخاصة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكوّن بقرار من الوزير لجنة أو أكثر، لا يقل عدد أعضائها عن (ثلاثة) يكون أحدهم مستشارًا نظاميًّا، تتولى النظر في مخالفة أحكام",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/21/2",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يتولى من يصدر بتسميته قرار من الوزير ضبط المخالفات المنصوص عليها في الفقرة )",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f2f07de6a1/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة خلال (تسعين) يوما",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

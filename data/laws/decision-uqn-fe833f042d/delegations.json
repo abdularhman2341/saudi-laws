@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-fe833f042d/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "15- أي معلومات أخرى يحددها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fe833f042d/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تعتمدها الهيئة",
+    "sentence": "2- أن يتقدم الحرفي بتعهد -وفق الآلية التي تعتمدها الهيئة- بعدم تكرار المخالفة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fe833f042d/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يحدد المجلس",
+    "sentence": "ب- يحدد المجلس المجالات الحرفية واليدوية الفرعية التي تندرج تحت كل مجال من مجالات الحرف المبينة في الفقرة (أ) من هذه المادة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fe833f042d/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تعتمدها الهيئة",
+    "sentence": "2- يتقدم الحرفي بتعهد -وفق الآلية التي تعتمدها الهيئة- بعدم تكرار المخالفة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fe833f042d/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "تحدد الهيئة بالتنسيق مع الجهات ذات العلاقة المنتجات الحرفية المحظور استيرادها أو صناعة نماذج لها بموجب قرار تصدره الهيئة وتنشره في المنصة، ولها تعديل هذا القرار كلما دعت الحاجة لذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fe833f042d/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بموجب قرار تصدره الهيئة",
+    "sentence": "تحدد الهيئة بالتنسيق مع الجهات ذات العلاقة المنتجات الحرفية المحظور استيرادها أو صناعة نماذج لها بموجب قرار تصدره الهيئة وتنشره في المنصة، ولها تعديل هذا القرار كلما دعت الحاجة لذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fe833f042d/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "أ- تصدر الوزارة أو الهيئة -كل حسب اختصاصه- القرارات للازمة لتنفيذ أحكام اللائحة.",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-mc-ddc0eb36ce/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "۲- يجوز رهن جزء من مال منقول ولو استحالت قسمته أو فرزه، ويقع الرهن في هذه الحال على الجزء المرهون مشاعًا، وتحدد اللائحة -بالتنسيق مع وزارة العدل- الضوابط والأحكام المنظمة لانتقال حيازة المال المرهون مشاعاً والتنفيذ عليه.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-ddc0eb36ce/43/1",
+    "num": "43",
+    "found_in": "text",
+    "phrase": "تبينها اللائحة",
+    "sentence": "تحدد قيمة المال المرهون ومتوسط التقويم في الحالات المنصوص عليها في النظام وفق القواعد والإجراءات التي تبينها اللائحة، ما لم يكن لدى الجهة المختصة بتنظيم أنواع معينة من الأموال إجراءات خاصة لتحديدها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-ddc0eb36ce/45/1",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "۱- يصدر الوزير اللائحة خلال (ستين) يومًا من تاريخ نشر النظام في الجريدة الرسمية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

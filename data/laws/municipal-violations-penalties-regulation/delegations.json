@@ -7,9 +7,12 @@
     "sentence": "يصدر بقرار من الوزير جدول تُحدد فيه المخالفات والجزاءات المقابلة لها المنصوص عليها في المادة (الثانية) من اللائحة، التي تطبق على كل منها، وفق آلية حوكمة واضحة يراعى فيه التدرج في تحديد مقدار الجزاء على المخالفة وتناسبه مع نوعها وتكرارها ومدى تأثيرها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/4/1",
@@ -19,9 +22,12 @@
     "sentence": "يتولى الموظفون أو العمال في الأمانة أو البلدية أو الجهات ذات العلاقة أو من غيرهم -ممن يصدر بتسميتهم قرار من الوزير أو من يفوضه- ضبط المخالفات.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/5/1",
@@ -31,9 +37,12 @@
     "sentence": "فيما عدا القرارات المتعلقة بجزاء الغرامة المنصوص عليه في الفقرة (1) من المادة (الثانية) من اللائحة عندما تتجاوز (خمسة وعشرين) ألف ريال، أو عندما تتجاوز (خمسين) ألف ريال إذا كانت المخالفة مخالفة بلدية جسيمة، يكون للوزير صلاحية إصدار قرارات الجزاءات المنصوص عليها في اللائحة، ويجوز له تفويض غيره بذلك من المسؤولين في الأمانة أو البلدية أو الجهات ذات العلاقة، على ألا يكون القرار الذي سيصدر بتحديد الجزاء المنصوص عليه في الفقرة (3) من المادة (الثانية) من اللائحة نافذاً إلا بعد أن يصدره الوزير أو يعتمده عند تفويض غيره في إصداره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/5/2",
@@ -43,9 +52,12 @@
     "sentence": "تكوَّن بقرار من الوزير لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة) من بينهم مستشار نظامي، ويسمى أحدهم رئيساً، ويكون لها صلاحية إصدار القرارات المتعلقة بجزاء الغرامة المنصوص عليه في الفقرة (1) من المادة (الثانية) من اللائحة عندما تتجاوز (خمسة وعشرين) ألف ريال، أو عندما تتجاوز (خمسين) ألف ريال إذا كانت المخالفة مخالفة بلدية جسيمة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/5/3",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد قواعد وإجراءات عمل اللجنة ومكافآت أعضائها بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/15/1",
@@ -67,9 +82,12 @@
     "sentence": "يصدر الوزير القرارات التنفيذية اللازمة للائحة في حدود ما تقضي به من أحكام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/16/1",
@@ -79,9 +97,12 @@
     "sentence": "بشرط ألا يكون من الموظفين أو العاملين في الأمانة أو البلدية أو من المستعان بهم في شأن ضبط المخالفات أو أداء مهمات الرقابة أو التفتيش، ويضع الوزير بالاتفاق مع وزير المالية شروطًا وضوابط لهذا الغرض.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/16/2",
@@ -91,9 +112,12 @@
     "sentence": "للوزير -أو من يفوضه- منح من يتولى ضبط المخالفات أو أداء مهمات الرقابة أو التفتيش من المتميزين مكافآت لغرض تحسين الأداء، ويضع الوزير بالاتفاق مع وزير المالية شروطاً وضوابط لهذا الغرض.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "municipal-violations-penalties-regulation/17/1",
@@ -103,9 +127,12 @@
     "sentence": "تحل اللائحة محل لائحة الغرامات والجزاءات عن المخالفات البلدية الصادرة بقرار مجلس الوزراء رقم (218) وتاريخ 6 / 8 / 1422ه، وتلغي ما يتعارض معها من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "municipal-violations-penalties-regulation/18/1",
@@ -115,8 +142,11 @@
     "sentence": "ويجوز بقرار من الوزير زيادة هذه المدة لبعض أحكام اللائحة بما لا يتجاوز (مائة وثمانين) يوماً من تاريخ النشر.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-218-1422",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

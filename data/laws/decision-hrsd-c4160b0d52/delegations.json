@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-hrsd-c4160b0d52/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "وتضع الوزارة",
+    "sentence": "إلحاقهم بمراكز التأهيل والتدريب الحكومية وتضع الوزارة الآلية والضوابط اللازمة بما فيها تحديد المراكز غير",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c4160b0d52/77/1",
+    "num": "77",
+    "found_in": "text",
+    "phrase": "قرار من وكيل\r\nالوزارة",
+    "sentence": "يتم تنفيذ العقوبات المقررة يخ الفقرات (أ) و (ب) و (ج) من قبل إدارة التأهيل الأهلى بناء على قرار من وكيل\r\nالوزارة للرعاية الاجتماعية والأسرة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c4160b0d52/7~2~2~2~2~2/1",
+    "num": "7~2~2~2~2~2",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكون لجنة أو أكثر حسب الحاجة بقرار من الوزير على النحو الآتي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c4160b0d52/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "ديوان المظالم خلال ستين يوماً من تاريخ الإبلاغ بقرار الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c4160b0d52/5~2/1",
+    "num": "5~2",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "-يجوز التظلم من القرار أمام ديوان المظالم خلال ستين يوماً من تاريخ الإبلاغ بقرار الوزير حول الاعتراض المقدم.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -223,8 +223,11 @@
     "sentence": "يحل النظام -فيما يتعلق بالمستشفى- محل تنظيم المدن الطبية والمستشفيات التخصصية التابعة لوزارة الصحة، الصادر بقرار مجلس الوزراء رقم (216) وتاريخ 23 / 5 / 1435ه، ويلغي ما يتعارض معه من أحكام ذات صلة بالمستشفى.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-216-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

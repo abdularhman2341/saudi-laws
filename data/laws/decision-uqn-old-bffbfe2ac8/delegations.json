@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-bffbfe2ac8/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "الهيئة: هيئة فنون الطهي المنشأة بموجب قرار مجلس الوزراء رقم (398) وتاريخ 10 /6/ 1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bffbfe2ac8/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "التراخيص: وثيقة تصدر عن الهيئة بالموافقة لشخص ذي صفة طبيعية أو اعتبارية بممارسة الأنشطة الثقافية وفقاً لأحكام اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bffbfe2ac8/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "1- تقديم طلب الترخيص من خلال المنصة، وفي حال تعذر استخدام المنصة يتم التقديم وفقاً للإجراءات التي تضعها الوزارة والنماذج المعتمدة من قبلها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bffbfe2ac8/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة التراخيص متضمنة بحد أدنى البيانات الآتية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bffbfe2ac8/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "تُشكل بقرار من الوزير",
+    "sentence": "1- تُشكل بقرار من الوزير لجنة مستقلة للنظر في التظلمات، مكونة من رئيس وعضوين كحد أدنى، على أن يكون أحدهم مستشاراً قانونياً.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bffbfe2ac8/19/2",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "3- في حال قبول الاعتراض تصدر اللجنة قراراً مسبباً لتصحيح قرار الهيئة محل الاعتراض، وتوجيهها باستكمال الإجراء اللازم خلال ثلاثين يوماً.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

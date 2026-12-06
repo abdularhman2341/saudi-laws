@@ -43,8 +43,11 @@
     "sentence": "- عُّدلت هذه المادة لتكون بالنص الآتي: \"دون إخلال بنظام المنافسات والمشتريات الحكومية، يصدر مجلس الإدارة اللوائح الإدارية والمالية اللازمة دون التقيد بالقواعد المالية والإدارية المعمول بها\"، وذلك بموجب صدور المرسوم الملكي رقم (م/23) وتاريخ 1442/2/21هـ.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-23-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

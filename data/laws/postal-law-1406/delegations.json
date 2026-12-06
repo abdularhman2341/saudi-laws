@@ -7,9 +7,12 @@
     "sentence": "تعد تعريفة أجور الخدمات البريدية من قبل وزارة البرق والبريد والهاتف بالاشتراك مع وزارة المالية والاقتصاد الوطني ، وتصدر بقرار من مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/5/1",
@@ -19,9 +22,12 @@
     "sentence": "يجوز لمرفق البريد القيام بخدمة نقل الطرود الداخلية والخارجية وخدمة البريد الممتاز، وكذلك أية خدمات أخرى لها صلة بخدمة مرفق البريد ، ويحدد المقابل المالي لهذه الخدمات بقرار من مجلس الوزراء بناء على تعريفة موافق عليها من وزير البرق والبريد والهاتف ووزير المالية والاقتصاد الوطني .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/8/1",
@@ -31,9 +37,12 @@
     "sentence": "يمنع بصفة مطلقة استيراد آلات التخليص على المواد البريدية وفسحها من الجمارك وبيعها واستعمالها إلا بعد الحصول على التراخيص المنظمة لذلك من إدارة البريد ، وتوضح اللوائح التنفيذية الشروط والإجراءات اللازمة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/9/1",
@@ -43,9 +52,12 @@
     "sentence": "تعتبر مواد بعائث بريد الرسائل والطرود قبل تسليمها للمرسل إليه ملكا للمرسل يحق له استردادها أو إدخال تعديل على عنوانها، وفقا للإجراءات التي تحددها اللوائح التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/12/1",
@@ -55,9 +67,12 @@
     "sentence": "على مرفق البريد الامتناع بصفة مطلقة عن نقل أية مادة بريدية يشتبه في احتوائها على ممنوعات، وعليه إبلاغ الجهات المختصة عند ملاحظة ذلك فورا، وتحدد المواد الممنوع تداولها والإجراءات التي تتبع في حالة الاشتباه بقرار من مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/14/1",
@@ -67,9 +82,12 @@
     "sentence": "ب - يحق لمرسل أية مادة بريدية مسجلة أو رسمية أو طرد، الاستعلام عنها خلال سنة من تاريخ اليوم التالي لإيداعها في البريد، ويحدد مجلس الوزراء القواعد والرسوم اللازمة لذلك.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/14/2",
@@ -79,9 +97,12 @@
     "sentence": "ج - تقوم إدارة مرفق البريد بإتلاف المستندات الخاصة بالخدمة البريدية، وكذلك إتلاف أو بيع أو مصادرة المواد البريدية التي انتهت مدة حفظها المقررة وفقا للأحوال والإجراءات التي يحددها مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/15/1",
@@ -91,9 +112,12 @@
     "sentence": "تقوم إدارة مرفق البريد بالتنسيق مع الجهات الحكومية ذات العلاقة بإلزام أصحاب المباني القائمة أو التي ستنشأ مستقبلا بتركيب صناديق للبريد في المدخل الرئيسي لكل مبنى، وبعدد الوحدات السكنية فيه، ويحدد وزير البرق والبريد والهاتف نطاق تطبيق هذا النص بالاتفاق مع وزير الشؤون البلدية والقروية .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/20/1",
@@ -103,9 +127,12 @@
     "sentence": "يلغي هذا النظام ما يتعارض معه من أحكام، ويجوز بقرار من مجلس الوزراء تعديل أو إلغاء الأحكام التي لم يتم إلغاؤها بموجب هذا النظام أو غيره في نظام البريد الخاص بالمراسلات العادية والمسجلة ، الصادر بالأوامر السنية رقم (52 / 2 / 3 ) وتاريخ 17 / 1 / 1356 هـ، ونظام الحوالات الصادر بالإرادة السنية رقم (84 / 1 / 6 ) وتاريخ 12 / 1 / 1356 هـ، ونظام الخطابات والعلب المؤمن عليها والمحول عليها الصادر بالإرادة السنية رقم (52 / 2 / 6 ) وتاريخ 5 / 2 / 1356 هـ، ونظام الطرود العادية والمؤمن عليها والمحول عليها الصادر بالإرادة السنية رقم (52 / 2 / 2 ) وتاريخ 17 / 1 / 1356 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "postal-law-1406/22/1",
@@ -115,8 +142,11 @@
     "sentence": "يصدر وزير البرق والبريد والهاتف اللوائح اللازمة لتنفيذ أحكام هذا النظام، وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-postal-law-1406-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

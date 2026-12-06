@@ -1,0 +1,38 @@
+{
+  "slug": "reg-ncar-dec-176-1419",
+  "title": "إحلال عبارة وزارة التخطيط محل عبارة وزارة المالية والاقتصاد الوطني حيثما وردت في نظام الإحصاءات العامة ونظام تعداد السكان",
+  "kind": "decision",
+  "issuer": "ncar",
+  "status": "ساري",
+  "issued_hijri": "1419/08/25",
+  "published_hijri": null,
+  "instruments": [
+    "رقم 176"
+  ],
+  "parent": "general-population-census-law",
+  "law_articles": [],
+  "source": {
+    "name": "ncar",
+    "url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjgxZFJZZ3c2aXlGdDZjUVFlSkpyRHc9PSIsInZhbHVlIjoiK3RENjdxVGlLSk85T0JQVHhRMlkxZz09IiwibWFjIjoiNDkxNGU3MmFhNGE5YWYwYjM3MWMxMjU2ZjI2ZTc0MmRlZmE1YTE5ZDVjNWYxNzY1YWUwZDFmMmVhYWU1NGU3YyIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "sha256": "9724a49c4006431a65afc115d0a3d00f3c8584b553ef648fbeb8698bf72e33b3",
+    "fetched_at": "2026-12-05T19:09:05+00:00",
+    "page": "https://ncar.gov.sa/document-details/eyJpdiI6Imx1dk1oalBtMjFLVlB4Qkwvb1MxK2c9PSIsInZhbHVlIjoiVk5TTHprWE5ad0lnNWVqQStOMWFydz09IiwibWFjIjoiOGI1MmE2NDY0YTVhODUzNmU0M2E2MmY1MDdjNTMxNGE3ZWNiMDc4MzliODU3MDlhMjU4Y2MzYWFjZDA1NDMwOCIsInRhZyI6IiJ9"
+  },
+  "note": "وثيقة من موقع الجهة المصدرة أو أم القرى أو المركز الوطني للوثائق والمحفوظات. NCAR: غير سارية; قرار مجلس الوزراء; issuer مجلس الوزراء. Summary: تضمن القرار : احلال عبارة وزارة التخطيط محل عبارة وزارة المالية والاقتصاد الوطني حيثما وردت في نظام الإحصاءات العامة ونظام تعداد السكان .",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page",
+    "scanned PDF, OCR pending: no text yet"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

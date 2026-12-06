@@ -7,9 +7,12 @@
     "sentence": "وفق ضوابط يحددها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/4/2",
@@ -19,9 +22,12 @@
     "sentence": "وفق قواعد يصدرها الوزير بالتنسيق مع وزير الموارد البشرية والتنمية الاجتماعية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/4/3",
@@ -31,9 +37,12 @@
     "sentence": "تحدد اللائحة اختصاصات أعوان القضاء ومهماتهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/5/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة إجراءات إنفاذ أحكام هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/7/1",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللائحة إجراءات إنفاذ أحكام هذه المادة بما في ذلك الأحكام المتعلقة بوقت اتخاذ الإجراء.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/8/1",
@@ -67,9 +82,12 @@
     "sentence": "تحدد اللائحة الآتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/13/1",
@@ -79,9 +97,12 @@
     "sentence": "ويجوز -بناءً على طلب ذي مصلحة- تقرير سرية بعض أوراق الدعوى التجارية أو مستنداتها لغير المحكمة، وذلك دون إخلال بعلنية المرافعة والأنظمة ذات العلاقة، وتحدد اللائحة الإجراءات والضوابط المنظمة ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/14/1",
@@ -91,9 +112,12 @@
     "sentence": "تحدد اللائحة المدد اللازمة لإجراءات نظر الدعوى، بما يراعي طبيعة الدعاوى التجارية، على أن يشمل ذلك عدد الجلسات ونوعها وإجراءات ضبطها ومواعيدها والمدد بينها وحالات التأجيل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/14/2",
@@ -103,9 +127,12 @@
     "sentence": "يكون تقديم الدعاوى والطلبات والمذكرات والمستندات والتقارير وفق إجراءات ونماذج العمل التي تعدها الوزارة، ويصدر باعتماد إجراءات العمل ونماذجه قرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/19/1",
@@ -115,9 +142,12 @@
     "sentence": "يجب في الدعاوى التي تحددها اللائحة أن يخطر المدعي المدعى عليه كتابة بأداء الحق المدعى به قبل (خمسة عشر) يوماً على الأقل من إقامة الدعوى.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/19/2",
@@ -127,9 +157,12 @@
     "sentence": "وتحدد اللائحة أحكام إنفاذ هذه الفقرة بما في ذلك كيفية توثيق ما تم اتخاذه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/20/1",
@@ -139,9 +172,12 @@
     "sentence": "ترفع الدعوى بصحيفة تودع لدى المحكمة، وتحدد اللائحة الدعاوى التي يجب رفعها من محامٍ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/20/2",
@@ -151,9 +187,12 @@
     "sentence": "أ- بيانات الأطراف وممثليهم وصفاتهم وعناوينهم، والبيانات والوثائق التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/22/1",
@@ -163,9 +202,12 @@
     "sentence": "تحيل الإدارة المختصة الدعاوى والطلبات إلى الدوائر وفق القواعد التي تحددها اللائحة، وتحدد الإدارة تاريخ الجلسة المحددة لنظرها، وتبلغ المدعى عليه بها فور إحالة الدعوى.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/23/1",
@@ -175,9 +217,12 @@
     "sentence": "وتحدد اللائحة أحكام إنفاذ هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/25/1",
@@ -187,9 +232,12 @@
     "sentence": "يكون توزيع الدعاوى بين أعضاء الدائرة وفق آلية يحددها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/25/2",
@@ -199,9 +247,12 @@
     "sentence": "تحدد اللائحة الدعاوى التي يجب أن يكون الترافع فيها من محامٍ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/27/1",
@@ -211,9 +262,12 @@
     "sentence": "تنظم اللائحة عدد الجلسات وأنواعها وإجراءات ضبطها ومواعيدها وحالات التأجيل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/29/1",
@@ -223,9 +277,12 @@
     "sentence": "يُحرِّر الكاتب محضر الجلسة تحت إشراف رئيسها، وتحدد اللائحة البيانات التي يجب أن يشتمل عليها المحضر.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/30/1",
@@ -235,9 +292,12 @@
     "sentence": "تحدد اللائحة الحالات التي يعد فيها التبليغ تبليغاً لغير شخص المطلوب إبلاغه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/32/1",
@@ -247,9 +307,12 @@
     "sentence": "وتحدد اللائحة أحكام حضور الجلسة ومدتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/33/1",
@@ -259,9 +322,12 @@
     "sentence": "يجوز -بقرار من المجلس- أن تؤلف في المحكمة دائرة ابتدائية مكونة من قاضٍ واحد تختص بالنظر في الطلبات المستعجلة، والطلبات الأخرى التي يحددها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/33/2",
@@ -271,9 +337,12 @@
     "sentence": "يجوز -بقرار من المجلس- أن تؤلف في المحكمة دائرة ابتدائية مكونة من قاضٍ واحد تختص بالنظر في الطلبات المستعجلة، والطلبات الأخرى التي يحددها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/50/1",
@@ -283,9 +352,12 @@
     "sentence": "للخصم استجواب الشاهد مباشرة، وتحدد اللائحة إجراءات وضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/51/1",
@@ -295,9 +367,12 @@
     "sentence": "تحدد اللائحة أحكام استخدام الوسائل الحديثة في سماع الشهادة، وآليات توثيق الشهادة قبل إقامة الدعوى.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/52/1",
@@ -307,9 +382,12 @@
     "sentence": "تحدد اللائحة أحكام توجيه اليمين وأدائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/54/1",
@@ -319,9 +397,12 @@
     "sentence": "لأي من الأطراف الحق في استجواب الطرف الآخر مباشرة، وتحدد اللائحة إجراءات وضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/55/1",
@@ -331,9 +412,12 @@
     "sentence": "و- أي دليل إلكتروني آخر تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/56/1",
@@ -343,9 +427,12 @@
     "sentence": "يصدر الوزير -بالتنسيق مع المجلس- القواعد الخاصة بالخبرة أمام المحكمة، على أن تتضمن تلك القواعد ما يأتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/60/1",
@@ -355,9 +442,12 @@
     "sentence": "وللمحكمة النطق بالحكم دون إيداع مسودته وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/62/1",
@@ -367,9 +457,12 @@
     "sentence": "3- تحدد اللائحة القرارات والأوامر التي يكتفى فيها بإثبات نتيجة المداولة في ضبط القضية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/63/1",
@@ -379,9 +472,12 @@
     "sentence": "يوقع الموظف المختص في المحكمة صورة نسخة الحكم غير التنفيذية، وتختم بختمها، وتسلم لمن يطلبها من ذوي الشأن، وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/69/1",
@@ -391,9 +487,12 @@
     "sentence": "أي بيانات أخرى تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/73/1",
@@ -403,9 +502,12 @@
     "sentence": "تحدد اللائحة الاعتراضات التي يجب رفعها من محامٍ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/78/1",
@@ -415,9 +517,12 @@
     "sentence": "فيما لم يرد فيه نص خاص، تعدّ جميع الأحكام والقرارات الصادرة من الدوائر الابتدائية في المحكمة قابلة للاستئناف فيما عدا الدعاوى اليسيرة التي لا تزيد على خمسين ألف ريال، وفق ما يحدده المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/78/2",
@@ -427,9 +532,12 @@
     "sentence": "يحدد المجلس الأحكام التي يكتفى بنظر الاستئناف فيها دون مرافعة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/80/1",
@@ -439,9 +547,12 @@
     "sentence": "الاعتراضات الأخرى التي يحددها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/81/1",
@@ -451,9 +562,12 @@
     "sentence": "يُرفع الاستئناف بصحيفة يودعها المستأنِف أو مَن يمثله لدى الإدارة المختصة، على أن تتضمن الصحيفة: بيانات الحكم المستأنَف، وأسباب الاستئناف، وطلبات المستأنِف، والبيانات الأخرى التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/94/1",
@@ -463,9 +577,12 @@
     "sentence": "يصدر المجلس قواعد تخصيص القضاة للمحاكم التجارية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/94/2",
@@ -475,9 +592,12 @@
     "sentence": "تتولى الإدارة المختصة في الوزارة نشر جميع الأحكام التجارية متى اكتسبت الصفة النهائية، ويجوز أن يعهد بنشرها إلى القطاع الخاص وفق قرار يصدره الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   },
   {
     "id": "commercial-courts-law/95/1",
@@ -487,8 +607,11 @@
     "sentence": "يصدر الوزير - بالتنسيق مع المجلس - اللائحة، والقرارات اللازمة لإنفاذ النظام، وتنشر في الجريدة الرسمية ويعمل بها بعد نشرها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-courts-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-qadha-commercial-courts-law-er, reg-moj-commercial-courts-law-er-draft"
   }
 ]

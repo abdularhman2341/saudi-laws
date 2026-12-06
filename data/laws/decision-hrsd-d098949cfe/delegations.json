@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-d098949cfe/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره الوزير",
+    "sentence": "اليومية والراحة الأسبوعية، وقواعد السلامة والصحة المهنية، وإصابات العمل وشروطها، وما يقرره الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d098949cfe/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره الوزير",
+    "sentence": "يقرره الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

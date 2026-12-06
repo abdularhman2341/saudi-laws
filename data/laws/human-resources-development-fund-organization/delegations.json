@@ -7,9 +7,12 @@
     "sentence": "- عُدلت مدة تحمل الصندوق لمن دعمهم الصندوق مسبقاً في مدينتي ( مكة المكرمة، و المدينة المنورة ) لتكون ثلاث سنوات بدلاً من سنتين، وذلك بموجب قرار مجلس الوزراء رقم (297) وتاريخ 1444/4/21هـ، وتكون وفقاً للآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-297-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "human-resources-development-fund-organization/3/1",
@@ -55,9 +58,12 @@
     "sentence": "عدل البند (أولأ) من هذه المادة بموجب قرار مجلس الوزراء رقم (246) وتاريخ 4 / 9 / 1425 هـ ، ليكون بالنص التالى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-246-1425-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-246-1425"
   },
   {
     "id": "human-resources-development-fund-organization/6/3",
@@ -79,9 +85,12 @@
     "sentence": "- عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ، وذلك بإضافة عبارة \" وصندوق التنمية الوطني\" إلى عجز الفقرة (2) من البند (أولاً).",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-790-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-790-1441-3, reg-ncar-dec-790-1441-4, reg-ncar-dec-790-1441"
   },
   {
     "id": "human-resources-development-fund-organization/6/5",
@@ -91,9 +100,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (123) وتاريخ 1442/2/19هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-123-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "human-resources-development-fund-organization/7/1",

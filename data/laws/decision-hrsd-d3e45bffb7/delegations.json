@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "27 مواقع وبيانات المنشأة وفروعها وفق الآلية التي تحددها الوزارة جسيمة 500 1000 1500",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحددها الوزير",
+    "sentence": "يحددها الوزير 3 3 ل",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "التنام الم له بالحد الأدز العقود التى تحددها الوزارة : 1000 2000 انذا",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "عدم تقديم تقارير الأداء وفقا للمعايير التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "عدم التزام المرخص له بالحد الأدنى من العقود التي تحددها الوزارة جسيمة تتعدد بتعدد الحالات انذار",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "عدم تقديم تقارير الأداء وفقا للمعايير التي تحددها الوزارة غير جسيمة تتعدد بتعدد الحالات انذار",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d3e45bffb7/1/7",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "بمشاركة الوزارة بالبيانات المطلوبة وفق الآلية التي تحددها الوزارة؛",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

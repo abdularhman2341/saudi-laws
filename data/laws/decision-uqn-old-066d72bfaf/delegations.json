@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-066d72bfaf/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدره الوزارة",
+    "sentence": "«تؤدي شركات تقديم الخدمة والشركتان المشار إليهما في الفقرتين الفرعيتين (ب) و(ج) من الفقرة (6) من المادة (الأولى) من النظام، خدماتها للحجاج بناءً على ما يحدده التصنيف النوعي والكمي للخدمات وآليات تسعيرها الذي تصدره الوزارة، وذلك وفقاً لنطاق اختصاص تلك الشركات الذي تحدده اللائحة».",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-066d72bfaf/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "«تؤدي شركات تقديم الخدمة والشركتان المشار إليهما في الفقرتين الفرعيتين (ب) و(ج) من الفقرة (6) من المادة (الأولى) من النظام، خدماتها للحجاج بناءً على ما يحدده التصنيف النوعي والكمي للخدمات وآليات تسعيرها الذي تصدره الوزارة، وذلك وفقاً لنطاق اختصاص تلك الشركات الذي تحدده اللائحة».",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-066d72bfaf/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتبيّن اللائحة",
+    "sentence": "وتبيّن اللائحة أحكام التخارج بالنسبة إلى الورثة غير السعوديين».",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-066d72bfaf/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "«تصدر الوزارة تصنيفاً نوعيّاً وكميّاً للخدمات وآليات تسعيرها -التي تقدمها شركات تقديم الخدمة والشركتان المشار إليهما في الفقرتين الفرعيتين (ب) و(ج) من الفقرة (6) من المادة (الأولى) من النظام للحجاج- يراعى فيه احتياج الحاج، وتحديد شروط ومتطلبات تقديم الخدمة بما فيها الضمانات المالية اللازمة لذلك، وتلتزم الشركات بتقديم الخدمة وفقاً لذلك التصنيف».",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-066d72bfaf/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يتولى موظفون من الوزارة أو غيرهم -يصدر بتسميتهم قرار من الوزير- الرقابة على شركات ضيافة الحجاج وشركات تقديم الخدمة والتفتيش عليها وضبط ما يقع منها من مخالفات؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

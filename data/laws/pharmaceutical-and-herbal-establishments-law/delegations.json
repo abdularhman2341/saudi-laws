@@ -7,9 +7,12 @@
     "sentence": "أن تتوافر في المركز الشروط والمواصفات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "أن تتوافر في المستودع الشروط والمواصفات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/5/1",
@@ -31,9 +37,12 @@
     "sentence": "أن تتوافر في المصنع الشروط والمواصفات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "أن تتوافر فيه الشروط والمواصفات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/11/1",
@@ -55,9 +67,12 @@
     "sentence": "يحسب سعر المستحضر الصيدلاني أو العشبي بناءً على سعر المصنع أو سعر التصدير إلى المملكة بعملة بلد المنشأ أو العملة التي تقررها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/20/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد اللائحة شروط التسجيل وكيفية تكوين هذه اللجان وطريقة عملها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/20/2",
@@ -79,9 +97,12 @@
     "sentence": "وتحدد مكافأة أعضاء هذه اللجان بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/31/1",
@@ -91,9 +112,12 @@
     "sentence": "يخضع الإعلان عن المستحضرات الصيدلانية والعشبية للضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/32/1",
@@ -103,9 +127,12 @@
     "sentence": "تُصفّى المنشأة الصيدلية وفقاً للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/33/1",
@@ -115,9 +142,12 @@
     "sentence": "للتأكد من تطبيق أحكام النظام ولائحته، وذلك من خلال المفتشين الصادر بتسميتهم قرار من الرئيس، ويكون لهم - في حدود ما تقرره اللائحة - ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/33/2",
@@ -127,9 +157,12 @@
     "sentence": "ويكون الإتلاف بعد صدور قرار به من الهيئة، وذلك وفقاً للأصول الفنية المتعارف عليها، وتتولى تنفيذه لجنة - أو أكثر - تكوّن لهذا الغرض بقرار من الرئيس.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/34/1",
@@ -139,9 +172,12 @@
     "sentence": "نقل أو خزن مستحضراً صيدلانيًّا أو عشبيًّا بالمخالفة لشروط النقل والتخزين التي تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/36/1",
@@ -151,9 +187,12 @@
     "sentence": "000) ثلاثمائة ألف ريال في حق مصانع المستحضرات الصيدلانية والعشبية المخالفة، وذلك وفقاً لجدول يصدره المجلس يتضمن تصنيفاً للمخالفات، والعقوبات المحددة لكل منها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/37/1",
@@ -163,9 +202,12 @@
     "sentence": "تكوّن بقرار من المجلس لجنة (أو أكثر) لا يقل عدد أعضائها عن ثلاثة، يكون أحدهم - على الأقل - مستشاراً نظاميًّا.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/37/2",
@@ -175,9 +217,12 @@
     "sentence": "تحدد قواعد وإجراءات عمل اللجنة ومكافآت أعضائها بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   },
   {
     "id": "pharmaceutical-and-herbal-establishments-law/40/1",
@@ -187,8 +232,11 @@
     "sentence": "يصدر المجلس اللائحة خلال (مائة وعشرين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها بعد نفاذه.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-pharma-herbal-establishments-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-pharma-herbal-establishments-er-approval, reg-uqn-pharmaceutical-and-herbal-establishments-law-q1"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "يحدد وزير الداخلية –بالتنسيق مع رئيس مجلس إدارة الهيئة العامة للسياحة والتراث الوطني والجهات الأخرى ذات العلاقة- جهات الضبط الإداري المعنية بتطبيق أحكام اللائحة، والآليات المناسبة لإيقاع العقوبات، وله تخويل صلاحية مباشرة أعمال الضبط الواردة في اللائحة أو بعض منها إلى شركات الحراسات الأمنية الخاصة المرخصة، وفقاً لضوابط يصدرها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-95-1441",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-decorum-regulation/8/1",
@@ -19,9 +22,12 @@
     "sentence": "عُدلت الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (95) وتاريخ 2 / 2 / 1441هـ لتكون بالنص الآتي: \"توقع غرامة مالية على كل من يخالف أياً من الاحكام الواردة في اللائحة بما لا يتجاوز (خمسة آلاف) ريال، وفقاً لجدول تصنيف المخالفات المنصوص عليه في المادة (التاسعة) من اللائحة، ويضاعف مقدار الغرامة في حال تكرار المخالفة نفسها خلال (سنة) من تاريخ ارتكابها للمرة الأولى\".",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-95-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "public-decorum-regulation/9/1",
@@ -31,8 +37,11 @@
     "sentence": "تتولى وزارة الداخلية –بالاشتراك مع الهيئة العامة للسياحة والتراث الوطني والجهات الأخرى ذات العلاقة- تصنيف المخالفات، وتحديد الغرامات المالية المقابلة لكل منها، وفق جدول تعده لهذا الغرض ويصدر بقرار من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-95-1441",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

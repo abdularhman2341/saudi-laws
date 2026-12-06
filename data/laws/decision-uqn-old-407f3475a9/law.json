@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-407f3475a9",
+  "title": "إعلان التسجيل العيني في مناطق عقارية بالمنطقة الشرقية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1447/04/04",
+  "published_hijri": null,
+  "instruments": [
+    "2025-09-26"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=27500",
+    "sha256": "bb625abca7fa9a216b002e269041b01104b4651b8b609506029fe480f673fdb5",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-5a1e522280/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "أ- العضو العادي: هو الذي يلتزم بسداد رسوم العضوية العادية، وفق ما تحدده اللائحة الأساسية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-5a1e522280/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة الأساسية حقوق فئات العضوية في الجمعية على ألا تقل عن الحقوق التالية:",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-5a1e522280/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار مجلس الإدارة",
+    "sentence": "ج- تزويد المركز بنسخة من قرار مجلس الإدارة الخاص بمنح العضوية الفخرية في المجلس أو سحبها مشتملاً على أسماء الأعضاء الفخريين، وصفاتهم، ومبررات ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-5a1e522280/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "2- تحرر لجنة الانتخابات محضراً لتدوين أسماء المرشحين، وعدد الأصوات، ومن فازوا بعضوية مجلس الإدارة، ويوقعه رئيس اللجنة وأعضاؤها، وتحدد اللائحة الأساسية كيفية اختيار رئيس مجلس الإدارة ونائبه، واختصاصات كل منهما، على أن يتم تعيينهما في أول اجتماع للمجلس.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-5a1e522280/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "قرار من قِبل المجلس",
+    "sentence": "تُشكّل لجنة دائمة في المركز تسمى (لجنة الطعون والتظلمات الانتخابية)، مكونة من ثلاثة أعضاء برئاسة مستشار شرعي أو قانوني، ويصدر قرار من قِبل المجلس بتسمية أعضاء هذه اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

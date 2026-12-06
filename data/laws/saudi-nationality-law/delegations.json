@@ -7,9 +7,12 @@
     "sentence": "( يجوز منح الجنسية العربية السعودية بقرار من وزير الداخلية لمن ولد داخل المملكة العربية السعودية من أب أجنبي وأم سعودية إذا توفرت الشروط التالية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-nationality-law/8/2",
@@ -19,9 +22,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/88) وتاريخ 1444/6/11هـ، وذلك بإحلال عبارة \"بأمر من رئيس مجلس الوزراء بناءً على اقتراح وزير الداخلية\" محل عبارة \"بقرار من وزير الداخلية\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-88-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-nationality-law/16/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللائحة التنفيذية الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-nationality-law/21/1",
@@ -43,9 +52,12 @@
     "sentence": "\" يجوز – بقرار من مجلس الوزراء – سحب الجنسية العربية السعودية من المتجنس بها خلال السنوات العشر التالية لتجنسه، وذلك بناء على اقتراح من وزير الداخلية في أي من الحالتين الآتيتين:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-nationality-law/24/1",
@@ -55,9 +67,12 @@
     "sentence": "ويجوز بقرار من وزير الداخلية أن يرخص لأي موظف آخر في تسلم هذه الإقرارات والإعلانات والطلبات والأوراق.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-nationality-law/26/1",
@@ -67,9 +82,12 @@
     "sentence": "مع عدم الإخلال بأية عقوبة أخرى أشد يعاقب بالحبس مدة لا تتجاوز سنتين أو بغرامة لا تتجاوز ألف ريال عربي سعودي كل من أبدى أمام السلطة المختصة بقصد إثبات الجنسية العربية السعودية له أو لغيره أو بقصد نفيها عنه وعن غيره أقوالا كاذبة أو قدم إليها أوراقا غير صحيحة مع علمه بذلك وتصدر الموافقة بقرار مسبب من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-nationality-law/27/1",
@@ -79,9 +97,12 @@
     "sentence": "يصدر وزير الداخلية القرارات اللازمة لتنفيذ هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-nationality-law/27/2",
@@ -91,8 +112,11 @@
     "sentence": "\" يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال مائة وعشرين يوما من تاريخ نشر هذا التعديل، كما يصدر القرارات اللازمة لهذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-nationality-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "اللوائح: اللائحة التنفيذية للنظام، وغيرها من اللوائح التي تصدر بموجب أحكامه.\n\nالهيئة: الهيئة السعودية للمواصفات والمقاييس والجودة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "المفتش: من يعين بقرار من المجلس لضبط أي مخالفات لأحكام النظام واللوائح.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللوائح مسؤوليات وواجبات كل من الصانع والممثل المعتمد والمستورد وفقًا لما جاء في حكم هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/11/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللوائح شروط وكيفية وضع هذه البيانات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/16/1",
@@ -55,9 +67,12 @@
     "sentence": "ويجوز للهيئة أن تطلب منه -في حال لم يكن لديه نظام تتبع خاص به- الالتزام بنظام التتبع الخاص بالهيئة نظير مقابل مالي يصدر بقرار من المجلس وفقاً لما تحدده اللوائح.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/16/2",
@@ -67,9 +82,12 @@
     "sentence": "ويجوز للهيئة أن تطلب منه -في حال لم يكن لديه نظام تتبع خاص به- الالتزام بنظام التتبع الخاص بالهيئة نظير مقابل مالي يصدر بقرار من المجلس وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/18/1",
@@ -79,9 +97,12 @@
     "sentence": "تحدد اللوائح مسؤوليات وواجبات كل من الصانع والممثل المعتمد والمستورد وفقاً لما جاء في حكم هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/24/1",
@@ -91,9 +112,12 @@
     "sentence": "تقوم الجهات المختصة بالمراقبة على الأسواق وفقاً للقواعد والإجراءات والمهمات التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/26/1",
@@ -103,9 +127,12 @@
     "sentence": "إغلاق مكان وقوع المخالفة -في الحالات الضرورية التي تستلزم ذلك بناءً على ما تحدده اللوائح- إلى حين استكمال إجراءات الضبط.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/27/1",
@@ -115,9 +142,12 @@
     "sentence": "تمنح بقرار من المجلس بناء على اقتراح من المحافظ مكافآت مالية للمفتشين المنصوص عليهم في المادة (السادسة والعشرين) من النظام، وفقًا لما تحدده اللوائح.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/27/2",
@@ -127,9 +157,12 @@
     "sentence": "تمنح بقرار من المجلس بناء على اقتراح من المحافظ مكافآت مالية للمفتشين المنصوص عليهم في المادة (السادسة والعشرين) من النظام، وفقًا لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/30/1",
@@ -139,9 +172,12 @@
     "sentence": "وتحدد اللائحة كيفية تشكيل هذه اللجنة وآلية عملها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/31/1",
@@ -151,9 +187,12 @@
     "sentence": "وتحدد اللوائح الخلل الموجب لقيام المسؤولية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/32/1",
@@ -163,9 +202,12 @@
     "sentence": "وتحدد اللوائح مسؤوليات وواجبات كل منهما وفقًا لأحكام النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/33/1",
@@ -175,9 +217,12 @@
     "sentence": "تشكل لجنة أو أكثر -بقرار من المجلس- من (خمسة) أعضاء، على أن يكون من بينهم (ثلاثة) مستشارين نظاميين -على الأقل- يكون أحدهم رئيسًا لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/33/2",
@@ -187,9 +232,12 @@
     "sentence": "أ- فرض إجراءات تصحيحية على المشغل الاقتصادي، وذلك وفقًا لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/33/3",
@@ -199,9 +247,12 @@
     "sentence": "تصدر اللجنة قراراتها وفقاً للقواعد والإجراءات التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/33/4",
@@ -211,9 +262,12 @@
     "sentence": "تحدد مكافآت أعضاء اللجنة بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/34/1",
@@ -223,9 +277,12 @@
     "sentence": "وفي حال إيقاع عقوبة الإنذار على مخالفة غير جسيمة فيمنح المشغل الاقتصادي مهلة تصحيحية -وفقًا لما تحدده اللوائح- لمعالجتها قبل إيقاع الغرامة أو إغلاق المنشأة بحسب ما نصت عليه الفقرتان الفرعيتان (ب) و(ج) من الفقرة (1) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/34/2",
@@ -235,9 +292,12 @@
     "sentence": "يصدر المجلس -ضمن اللوائح- جدولًا يتضمن الآتي:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   },
   {
     "id": "product-safety-law/36/1",
@@ -247,8 +307,11 @@
     "sentence": "يصدر المجلس اللوائح خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-saso-product-safety-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-product-safety-law-q2, reg-uqn-product-safety-law-er"
   }
 ]

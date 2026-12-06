@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reg-moj-commercial-courts-law-er-draft/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار يصدر من الوزير",
+    "sentence": "من النظام بقرار يصدر من الوزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moj-commercial-courts-law-er-draft/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يجوز بقرار من الوزير االستعانة بالقطاع الخاص في مرح",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moj-commercial-courts-law-er-draft/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد الوزارة",
+    "sentence": "تحدد الوزارة املقابل املالي لخدمة االطالع",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

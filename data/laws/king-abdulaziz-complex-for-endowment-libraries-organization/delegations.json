@@ -31,9 +31,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم ( 391 ) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-391-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "king-abdulaziz-complex-for-endowment-libraries-organization/5/3",
@@ -55,9 +58,12 @@
     "sentence": "- إضافة فقرة فرعية إلى الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (666) وتاريخ 1447/9/7هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-666-1447",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "king-abdulaziz-complex-for-endowment-libraries-organization/7/1",
@@ -103,9 +109,12 @@
     "sentence": "-عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (391) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي: \"يكون للمجمع أمين عام يعين ويعفى بقرار من المجلس بناء على اقتراح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويتولى إدارة المجمع في حدود ما يقضي به هذا التنظيم، وما يُقرره المجلس، ويمثله أمام القضاء والهيئات والمؤسسات الأُخرى.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-391-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "king-abdulaziz-complex-for-endowment-libraries-organization/8/4",
@@ -115,9 +124,12 @@
     "sentence": "-عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (391) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي: \"يكون للمجمع أمين عام يعين ويعفى بقرار من المجلس بناء على اقتراح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويتولى إدارة المجمع في حدود ما يقضي به هذا التنظيم، وما يُقرره المجلس، ويمثله أمام القضاء والهيئات والمؤسسات الأُخرى.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-391-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "king-abdulaziz-complex-for-endowment-libraries-organization/8/5",
@@ -127,9 +139,12 @@
     "sentence": "-عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (391) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي: \"يكون للمجمع أمين عام يعين ويعفى بقرار من المجلس بناء على اقتراح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويتولى إدارة المجمع في حدود ما يقضي به هذا التنظيم، وما يُقرره المجلس، ويمثله أمام القضاء والهيئات والمؤسسات الأُخرى.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-391-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "king-abdulaziz-complex-for-endowment-libraries-organization/8/6",

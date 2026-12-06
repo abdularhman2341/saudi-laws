@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-d54fc1f8e5/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتحدد الوزارة",
+    "sentence": "2- لمالك المركبة أو المفوض بقيادتها التقدم إلى وزارة الداخلية بطلب تمديد المدة المشار إليها في الفقرة (1) من هذه المادة، قبل انتهائها، وللوزارة تمديدها وفقاً لما تقدره، وتحدد الوزارة البيانات والإجراءات المتعلقة بالطلب.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d54fc1f8e5/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "يجب على مالك المركبة، أو المفوض بقيادتها، تسجيل بياناتها لدى المنفذ الجمركي وفقاً للمتطلبات والإجراءات التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d54fc1f8e5/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر محافظ الهيئة",
+    "sentence": "يصدر محافظ الهيئة بالتنسيق مع وزارة الداخلية القرارات اللازمة لتنفيذ الضوابط.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-mc-998a886883/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من وزير",
+    "sentence": "أن تكون مدموغة بسمة المملكة، وفقًا لتعليمات تصدر بقرار من وزير التجارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-998a886883/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يكون للموظفين الصادر بتعيينهم قرار من وزير التجارة بالاتفاق مع وزير الصناعة والثروة المعدنية وفقًا للمادة (الثالثة عشرة) من النظام صفة مأموري الضبط، ويكون لهم الصلاحيات الآتية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-998a886883/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يكون من بين أعضاء اللجنة أو اللجان المكوّنة بموجب المادة (العشرين) من النظام مختص ذو خبرة فنية، وتصدر قواعد عمل اللجنة وتحدد مكافآت رئيسها وأعضائها وأمانتها، بقرار من وزير التجارة بالاتفاق مع وزير الصناعة والثروة المعدنية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

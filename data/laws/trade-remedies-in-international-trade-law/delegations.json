@@ -7,9 +7,12 @@
     "sentence": "القيمة العادية: السعر المدفوع، أو السعر الواجب دفعه، للمُنتَج المشابه في سوق بلد التصدير في مجرى التجارة العادي حين يُوجّه للاستهلاك في بلد التصدير، أو كما تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "سعر التصدير: السعر المدفوع، أو السعر الواجب دفعه، للمُنتَج الخاضع للتحقيق عند تصديره إلى المملكة، أو كما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/1/3",
@@ -31,9 +37,12 @@
     "sentence": "الجهات الحكومية ذات العلاقة: جميع الجهات الحكومية بالمملكة التي تحدد الهيئة بأنها ذات علاقة بالتحقيقات والمراجعات.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/5/1",
@@ -43,9 +52,12 @@
     "sentence": "يجوز اتخاذ قرار فرض تدابير وقائية نهائية في شكل رسوم نهائية وقيود كمية، وذلك بناءً على إجراء تحقيق التدابير الوقائية –وفق أحكام النظام واللائحة- يثبت عنه بشكل نهائي وجود زيادة في الواردات تسببت أو تهدد بحدوث ضرر جسيم بالصناعة المحلية، وتحدد اللائحة شروط تحديد القيود الكمية وكيفية توزيع الحصص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/12/1",
@@ -55,9 +67,12 @@
     "sentence": "تقدم طلبات الشكاوى والمراجعات وتجرى التحقيقات والمراجعات وفقًا لأحكام النظام، وتحدد اللائحة ما يلزم من الأحكام لتنفيذ مقتضى هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/14/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد اللائحة الحالات التي تعد استيعاباً للتدبير المفروض.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/1",
@@ -79,9 +97,12 @@
     "sentence": "تقوم الهيئة بإجراء مراجعة مكافحة التحايل من تلقاء نفسها أو بناء على طلب طرف معني -أو من ينوب عنه- أو طلب مقدم من إحدى الجهات الحكومية ذات العلاقة عند توافر أدلة كافية عن وقوع إحدى ممارسات التحايل المنصوص عليها في المادة (الرابعة عشرة) من النظام، ووجود أدلة عن وقوع إحدى حالات التحايل الواردة في الفقرة (2) من المادة (الثالثة عشرة) من النظام، وتحدد اللائحة إجراءات مراجعة مكافحة التحايل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/2",
@@ -91,9 +112,12 @@
     "sentence": "عند تقرير وجود ممارسة التحايل على التدابير وفقًا للفقرة (5) من المادة (الرابعة عشرة) من النظام، يعاد تقييم مستوى التدابير على الواردات الخاضعة لمراجعة مكافحة التحايل من خلال استخدام القيمة العادية أو مقدار الدعم الذي تم تحديده في نتائج التحقيق الذي فرضت التدابير بناءً عليه، إلا في حالة قيام أيٍّ من المنتجين والمصدرين والمستوردين بطلب استثنائه بناءً على الفقرة (5) من هذه المادة بتقديم أدلة للهيئة خلال الفترة التي تحددها الهيئة تثبت أنه يجب استخدام بيانات القيمة العادية أو مقدار الدعم المعدل في مراجعة مكافحة التحايل.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/3",
@@ -103,9 +127,12 @@
     "sentence": "أخذ الضمانات اللازمة على المستورد بقيمة تعادل التدابير المتهرب منها والغرامة إلى حين صدور قرار المحافظ بشأن التدابير والغرامة، وتحدد اللائحة ما يلزم من ضوابط وإجراءات لتسليم هيئة الزكاة والضريبة والجمارك المستندات الدالة على حالة الضبط إلى الهيئة.",
     "delegate": "governor",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/4",
@@ -115,9 +142,12 @@
     "sentence": "أخذ الضمانات اللازمة على المستورد بقيمة تعادل التدابير المتهرب منها والغرامة إلى حين صدور قرار المحافظ بشأن التدابير والغرامة، وتحدد اللائحة ما يلزم من ضوابط وإجراءات لتسليم هيئة الزكاة والضريبة والجمارك المستندات الدالة على حالة الضبط إلى الهيئة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/5",
@@ -127,9 +157,12 @@
     "sentence": "يصدر المحافظ قراره في شأن حالات ضبط ممارسة التحايل خلال (ستين) يوماً من تاريخ استلام حالة الضبط من هيئة الزكاة والضريبة والجمارك.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/6",
@@ -139,9 +172,12 @@
     "sentence": "فيعد ذلك بمثابة صدور قرار من المحافظ بعدم ثبوت حالة التحايل، وترد هيئة الزكاة والضريبة والجمارك الضمانات الخاصة بالتدابير والغرامة إلى المستورد.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/7",
@@ -151,9 +187,12 @@
     "sentence": "تشعر الهيئة -فور صدور قرار المحافظ بشأن حالة ممارسة التحايل- هيئة الزكاة والضريبة والجمارك والمستورد بالقرار، وتقوم هيئة الزكاة والضريبة والجمارك بتطبيق القرار فوراً، وذلك على النحو الآتي:",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/8",
@@ -163,9 +202,12 @@
     "sentence": "أ- في حال كان قرار المحافظ عدم ثبوت ممارسة التحايل للتهرب من التدابير؛",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/9",
@@ -175,9 +217,12 @@
     "sentence": "ب- في حال كان قرار المحافظ ثبوت ممارسة التحايل للتهرب من التدابير؛",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/10",
@@ -187,9 +232,12 @@
     "sentence": "فتقوم هيئة الزكاة والضريبة والجمارك بتحصيل قيمة التدابير المتهرب منها والغرامة المثبتة في قرار المحافظ من خلال الضمانات التي أخذتها على المستورد أو بأي وسيلة أخرى مناسبة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/15/11",
@@ -199,9 +247,12 @@
     "sentence": "في حال عدم قيام المستورد المضبوط بممارسة التحايل بتسليم هيئة الزكاة والضريبة والجمارك الضمانات اللازمة مقابل قيمة التدبير المتهرب منه والغرامة، خلال (عشرة) أيام من قيام هيئة الزكاة والضريبة والجمارك بإشعاره بذلك، تقوم هيئة الزكاة والضريبة والجمارك بمعاملة الشحنة المضبوطة لديها محل حالة ممارسة التحايل بناءً على الباب (الرابع عشر) من نظام الجمارك الموحد، ومن ثم تقوم -بناءً على قرار المحافظ الذي صدر بثبوت ممارسة التحايل- بتحصيل قيمة التدبير المتهرب منه والغرامة من قيمة الشحنة المضبوطة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/16/1",
@@ -211,9 +262,12 @@
     "sentence": "بالإضافة إلى إصدار الإعلان العام، تلتزم الهيئة في تحقيقات التدابير الوقائية بإشعار لجنة الوقاية بالمنظمة -فوراً- بالقرارات والإجراءات المتخذة في شأن تحقيقات التدابير الوقائية والمراجعات المتخذة بشأنها وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/17/1",
@@ -223,9 +277,12 @@
     "sentence": "عند فرض التدابير على شكل قيود كمية، تقوم هيئة الزكاة والضريبة والجمارك -بناءً على قرار من الهيئة- بتسجيل واردات المنتج الخاضع للتدابير من كافة المصادر ومتابعة ومراقبة مستوى الحصص الكمية من جميع المصادر وتقديم تقارير شهرية بذلك للهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/19/1",
@@ -235,9 +292,12 @@
     "sentence": "يعلن أشخاص المصلحة العامة عن أنفسهم خلال الفترة التي تحددها اللائحة في إعلان بدء التحقيقات والمراجعة النهائية ومراجعة تمديد التدابير الوقائية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/23/1",
@@ -247,9 +307,12 @@
     "sentence": "تحدد اللائحة شروط تطبيق صفة السرية على المعلومات، وتحدد الحالات التي يلتزم فيها الأطراف المعنية وأشخاص المصلحة العامة بتقديم ملخصات غير سرية للمعلومات السرية بالتحقيقات والمراجعات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/26/1",
@@ -259,9 +322,12 @@
     "sentence": "للمستورد الذي صدر في شأنه قرار المحافظ بفرض غرامة وتحصيل التدابير المتهرب منها وفقاً للفقرة (6) من المادة (الخامسة عشرة) من النظام، تقديم تظلم إلى المحافظ ضد القرار خلال (ثلاثين) يوماً من تاريخ إشعاره بالقرار.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/26/2",
@@ -271,9 +337,12 @@
     "sentence": "للمستورد الذي صدر في شأنه قرار المحافظ بفرض غرامة وتحصيل التدابير المتهرب منها؛",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/26/3",
@@ -283,9 +352,12 @@
     "sentence": "أن يتقدم -خلال فترة لا تتجاوز (ثلاثين) يوماً من تاريخ إشعاره بقرار المحافظ في شأن التظلم أو من تاريخ انقضاء (الستين) يومًا دون اتخاذ قرار من المحافظ في شأن التظلم- بإقامة دعوى إلغاء لقرار المحافظ أمام المحكمة الإدارية المختصة وفقًا للأنظمة المتبعة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/26/4",
@@ -295,9 +367,12 @@
     "sentence": "أن يتقدم -خلال فترة لا تتجاوز (ثلاثين) يوماً من تاريخ إشعاره بقرار المحافظ في شأن التظلم أو من تاريخ انقضاء (الستين) يومًا دون اتخاذ قرار من المحافظ في شأن التظلم- بإقامة دعوى إلغاء لقرار المحافظ أمام المحكمة الإدارية المختصة وفقًا للأنظمة المتبعة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   },
   {
     "id": "trade-remedies-in-international-trade-law/36/1",
@@ -307,8 +382,11 @@
     "sentence": "يصدر المجلس اللائحة خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-trade-remedies-in-international-trade-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-trade-remedies-in-international-trade-law-er"
   }
 ]

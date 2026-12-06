@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-259447f246/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة السعودية للمحامين، الصادر بقرار مجلس الوزراء رقم (317)  وتاريخ 1436/7/8هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-259447f246/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم الهيئة السعودية للمحامين، الصادر بقرار مجلس الوزراء رقم (317) وتاريخ 1436/7/8هـ، على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-259447f246/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يعينون بقرار من وزير العدل أعضاءً».",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

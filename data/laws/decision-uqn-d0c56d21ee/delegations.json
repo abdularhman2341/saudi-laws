@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-d0c56d21ee/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "المنطقة: المنطقة الاقتصادية الخاصة بمدينة الملك عبدالله الاقتصادية، والمنطقة الاقتصادية الخاصة برأس الخير، والمنطقة الاقتصادية الخاصة بجازان، والمنطقة الاقتصادية الخاصة للحوسبة السحابية والمعلوماتية المنشأة بموجب قرار مجلس الوزراء رقم (233) وتاريخ 29/3/1444هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d0c56d21ee/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "المنشأة المرخصة: أي منشأة يرخص لها بممارسة الأنشطة في المنطقة بموجب اللوائح التنظيمية للمناطق الاقتصادية الخاصة، الصادرة بموجب قرار مجلس الوزراء رقم (468) وتاريخ 10/7/1447هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d0c56d21ee/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة إرشادات مفصلة أو مواد توضيحية فيما يتعلق بتطبيق أحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

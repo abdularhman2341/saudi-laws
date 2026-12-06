@@ -7,9 +7,12 @@
     "sentence": "- تعديل عبارة \"الأمين العام: أمين عام الهيئة\" إلى \"الرئيس التنفيذي: الرئيس التنفيذي للهيئة\"، وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/1/2",
@@ -19,9 +22,12 @@
     "sentence": "- إحلال عبارة \"الرئيس التنفيذي\" محل عبارة \"الأمين العام\"، أينما وردت في التنظيم، وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/3/1",
@@ -31,9 +37,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/4/1",
@@ -55,9 +64,12 @@
     "sentence": "-عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (105) وتاريخ 14 /2 / 1440هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-105-1440",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/4/3",
@@ -67,9 +79,12 @@
     "sentence": "تعديل المادة (الرابعة) من تنظيم هيئة تنمية الصادرات السعودية، الصادر بقرار مجلس الوزراء رقم (259) وتاريخ 7 /8 /1428هـ؛",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-259-1428-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-259-1428"
   },
   {
     "id": "saudi-export-development-authority-organization/4/4",
@@ -91,9 +106,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (594) وتاريخ 1442/10/13هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-594-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-594-1442-3, reg-ncar-dec-594-1442-4, reg-ncar-dec-594-1442-5"
   },
   {
     "id": "saudi-export-development-authority-organization/4/6",
@@ -103,9 +121,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ، على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/6/1",
@@ -115,9 +136,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ، على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/7/1",
@@ -151,9 +175,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ، وذلك على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/7/4",
@@ -199,9 +226,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ، على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-export-development-authority-organization/14/1",
@@ -223,8 +253,11 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-539-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "القبول: تقويم تجريه الهيئة في شأن كفاية جهة الفحص في مجال تقديم أعمال الفحص الفني الدوري بناءً على الأحكام ذات الطابع الإداري والفني المحددة في لائحة قبول جهات تقويم المطابقة الصادرة بقرار مجلس إدارة الهيئة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/2/1",
@@ -19,9 +22,12 @@
     "sentence": "تتولى الهيئة الترخيص لجهة الفحص بممارسة نشاط الفحص الفني الدوري، وفق النطاقات الجغرافية التي تحددها الهيئة داخل المملكة وبحسب التصنيف الذي تراه، وذلك بعد توافر ما يأتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/2/2",
@@ -31,9 +37,12 @@
     "sentence": "هـ- استيفاء المتطلبات والضوابط الواجب توافرها في موقع جهة الفحص وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/3/1",
@@ -43,9 +52,12 @@
     "sentence": "تتولى الهيئة منح التراخيص اللازمة لجهات الفحص الراغبة في تقديم خدمات الفحص الفني الدوري المتحرك، وتحدد اللائحة الأحكام اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/4/1",
@@ -55,9 +67,12 @@
     "sentence": "تصدر الهيئة ترخيص كل جهة فحص على حدة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/6/1",
@@ -67,9 +82,12 @@
     "sentence": "يُجرى الفحص الفني الدوري للمركبة والقاطرة والمقطورة ونصف المقطورة وفقاً لما تصدره الهيئة من تعليمات ولوائح فنية ومواصفات قياسية ذات علاقة بها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/14/1",
@@ -79,9 +97,12 @@
     "sentence": "يصدر الرئيس اللائحة، وذلك خلال (مائة وثمانين) يوماً من تاريخ نشر التنظيم بالجريدة الرسمية، ويعمل بها من تاريخ العمل به.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/15/1",
@@ -91,8 +112,11 @@
     "sentence": "يحل التنظيم محل تنظيم الفحص الفني الدوري للمركبات، الصادر بقرار مجلس الوزراء رقم (169) وتاريخ 19 / 5 / 1431هـ، ويلغي كل ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-169-1431",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

@@ -43,9 +43,12 @@
     "sentence": "تم تعديل الفقرتين (ج/1) ، و(2) من هذه المادة بموجب قرار مجلس الوزراء رقم (129) وتاريخ 3 / 4 /1435هـ ، لتكونا بالصيغتين الآتيتين:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-129-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-commission-for-audiovisual-media-organization/6/5",
@@ -55,9 +58,12 @@
     "sentence": "تعديل الفقرة (1) من المادة السادسة عدلت هذه الفقرة بموجب قرار مجلس الوزراء رقم 265 وتاريخ 1439/5/27 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-265-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-commission-for-audiovisual-media-organization/6/6",
@@ -67,9 +73,12 @@
     "sentence": "تعديل الفقرة (2) من المادة السادسة عدلت هذه الفقرة بموجب قرار مجلس الوزراء رقم 265 وتاريخ 1439/5/27 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-265-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-commission-for-audiovisual-media-organization/10/1",

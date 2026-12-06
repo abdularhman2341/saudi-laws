@@ -7,9 +7,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (97) وتاريخ 1446/1/24هـ، وذلك بإضافة فقرتين بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-97-1446",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-documents-and-archives-law/5/1",
@@ -31,9 +34,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (329) وتاريخ 11 / 8 / 1435 هـ ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-329-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-documents-and-archives-law/5/3",
@@ -55,9 +61,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (329) وتاريخ 11 / 8 / 1435 هـ ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-329-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-documents-and-archives-law/7/1",
@@ -79,9 +88,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (329) وتاريخ 11 / 8 / 1435 هـ ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-329-1435",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-documents-and-archives-law/7/3",

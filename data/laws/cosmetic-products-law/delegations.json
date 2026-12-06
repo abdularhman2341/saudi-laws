@@ -7,9 +7,12 @@
     "sentence": "تصدر الهيئة اللوائح الفنية والمواصفات القياسية لمنتجات التجميل ومصانعها واشتراطات العاملين فيها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "تحدد الهيئة المواد المحظورة والمواد المقيد استخدامها في منتجات التجميل، وتنشرها على موقعها الإلكتروني.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/6/1",
@@ -31,9 +37,12 @@
     "sentence": "لا يجوز استيراد أو تداول المنتج التجميلي في المملكة إلا بعد إدراجه لدى الهيئة والحصول منها على شهادة إدراج وفق الضوابط والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/7/1",
@@ -43,9 +52,12 @@
     "sentence": "يتقدم لطلب الإدراج المصنع أو الشركة المنتجة للمنتج التجميلي أو من يفوض منهما وفقًا للإجراءات والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/8/1",
@@ -55,9 +67,12 @@
     "sentence": "تبتّ الهيئة في طلب الإدراج خلال خمسة عشر يومًا من استكمال متطلباته، وتصدر شهادة بالإدراج، وفي حالة الرفض أو عدم البت تبين الهيئة أسباب ذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/11/1",
@@ -67,9 +82,12 @@
     "sentence": "يجب أن يحتوي كل منتج تجميلي على بيانات أو ملصق تعريفي وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/13/1",
@@ -79,9 +97,12 @@
     "sentence": "يجب الحصول على ترخيص فني للمصنع من الهيئة وفقًا للمتطلبات والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/14/1",
@@ -91,9 +112,12 @@
     "sentence": "1 - يقدم طلب للهيئة وفقًا للمتطلبات والشروط التي تحددها اللائحة، وتبت الهيئة في الطلب خلال مدة لا تتجاوز ثلاثين يومًا من استكمال متطلبات الحصول على الترخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/14/2",
@@ -103,9 +127,12 @@
     "sentence": "وفي حالة الموافقة على الطلب تصدر الهيئة وثيقة تفيد بالموافقة المبدئية، وفي حالة رفض الطلب توضح أسباب ذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/14/3",
@@ -115,9 +142,12 @@
     "sentence": "2 - تصدر الهيئة الترخيص للمصنع بعد حصول صاحب الطلب على الموافقات اللازمة من الجهات المختصة، والتأكد من تطبيق المصنع لأسس التصنيع الجيد (GMP) للمنتج التجميلي الذي تعتمده الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/14/4",
@@ -127,9 +157,12 @@
     "sentence": "2 - تصدر الهيئة الترخيص للمصنع بعد حصول صاحب الطلب على الموافقات اللازمة من الجهات المختصة، والتأكد من تطبيق المصنع لأسس التصنيع الجيد (GMP) للمنتج التجميلي الذي تعتمده الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/15/1",
@@ -139,9 +172,12 @@
     "sentence": "يجب أن يكون للمصنع مدير فني سعودي متفرغ تفرغًا كاملًا وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/18/1",
@@ -151,9 +187,12 @@
     "sentence": "يلتزم المصنع بتطبيق أسس التصنيع الجيد (GMP)، وللهيئة التأكد من ذلك كلما دعت الحاجة، وفقًا للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/19/1",
@@ -163,9 +202,12 @@
     "sentence": "يجب الحصول على ترخيص للمستودع من الهيئة، وفقًا للمتطلبات والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/21/1",
@@ -175,9 +217,12 @@
     "sentence": "لا يجوز الإعلان عن المنتجات التجميلية أو الترويج لها قبل إدراجها، وتخضع الدعاية والإعلان للضوابط والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/24/1",
@@ -187,9 +232,12 @@
     "sentence": "4 - تعليق تداوله لمدة تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/25/1",
@@ -199,9 +247,12 @@
     "sentence": "إذا شكّت الهيئة في أن المنتج التجميلي قد يكون مخالفًا لأحكام هذا النظام أو لائحته، فيجوز لها تعليق تداوله لمدة تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/26/1",
@@ -211,9 +262,12 @@
     "sentence": "إذا قررت الهيئة سحب المنتج التجميلي أو استدعاءه فيلتزم المُدرِج بالقيام بذلك، وإذا لم يقم بسحبه أو استدعائه خلال المدة التي تحددها الهيئة، فعليها سحبه وإتلافه - بحسب الأحوال - على حسابه وفقًا للإجراءات التي تحددها اللائحة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/26/2",
@@ -223,9 +277,12 @@
     "sentence": "إذا قررت الهيئة سحب المنتج التجميلي أو استدعاءه فيلتزم المُدرِج بالقيام بذلك، وإذا لم يقم بسحبه أو استدعائه خلال المدة التي تحددها الهيئة، فعليها سحبه وإتلافه - بحسب الأحوال - على حسابه وفقًا للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/28/1",
@@ -235,9 +292,12 @@
     "sentence": "يجوز لمفتشي الهيئة أخذ عينات من المنتجات التجميلية لفحصها وتحليلها وفق الضوابط والشروط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/33/1",
@@ -247,9 +307,12 @@
     "sentence": "تتم عملية الإتلاف من قبل لجنة أو أكثر تشكل لهذا الغرض، وتحدد اللائحة كيفية تشكيل اللجنة وآلية عملها، على أن يتحمل المخالف تكاليف عملية الإتلاف.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/35/1",
@@ -259,9 +322,12 @@
     "sentence": "1 - يصدر المجلس جدولًا يتضمن تصنيفًا للمخالفات والعقوبات المقررة لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/35/2",
@@ -271,9 +337,12 @@
     "sentence": "2 - تتولى الهيئة النظر في المخالفات الإدارية وتوقيع العقوبات المنصوص عليها في المادة (الرابعة والثلاثين) من هذا النظام - عدا عقوبة السجن - وفقًا للضوابط والإجراءات التي يضعها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/36/1",
@@ -283,9 +352,12 @@
     "sentence": "1- يشكل المجلس لجنة أو أكثر لا يقل عدد أعضائها عن ثلاثة على أن يكون من بينهم مستشار نظامي على الأقل؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/36/2",
@@ -295,9 +367,12 @@
     "sentence": "للنظر في التظلم من قرارات العقوبات التي تصدر من الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/36/3",
@@ -307,9 +382,12 @@
     "sentence": "2 - يجوز التظلم من قرار العقوبة الذي يصدر من الهيئة أمام اللجنة خلال ثلاثين يومًا من تاريخ تبليغ قرار العقوبة، على أن تبت اللجنة في التظلم خلال مدة لا تتجاوز ستين يومًا.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/36/4",
@@ -319,9 +397,12 @@
     "sentence": "4 - يحدد المجلس إجراءات أعمال اللجان ومكافآت أعضائها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   },
   {
     "id": "cosmetic-products-law/37/1",
@@ -331,8 +412,11 @@
     "sentence": "يصدر المجلس اللائحة التنفيذية لهذا النظام، ويعمل بها من تاريخ العمل به.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cosmetic-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-cosmetic-products-law-er"
   }
 ]

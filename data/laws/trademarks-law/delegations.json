@@ -7,9 +7,12 @@
     "sentence": "وذلك إلى الإدارة المختصة بوزارة التجارة وفقا للشروط والإجراءات التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/6/1",
@@ -19,9 +22,12 @@
     "sentence": "يجوز طلب تسجيل العلامة عن فئة واحدة أو أكثر من فئات المنتجات أو الخدمات، وتتعدد الطلبات بتعدد الفئات المطلوب تسجيل العلامة عنها، وذلك وفق الشروط والإجراءات التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/13/1",
@@ -31,9 +37,12 @@
     "sentence": "لصاحب الشأن التظلم لوزير التجارة من القرار الصادر برفض طلبه خلال ستين يوما من تاريخ إبلاغه به، وإذا صدر قرار الوزير برفض التظلم كان لصاحب الشأن حق الطعن فيه أمام ديوان المظالم خلال ثلاثين يوما من تاريخ إبلاغه به.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/14/1",
@@ -43,9 +52,12 @@
     "sentence": "في حالة قبول تسجيل العلامة تقوم الإدارة المختصة بالشهر عنها بالكيفية والإجراءات التي تحددها اللائحة التنفيذية، ويلزم طالب التسجيل بتكاليف الشهر.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/16/1",
@@ -55,9 +67,12 @@
     "sentence": "تقوم الإدارة المختصة بتسجيل العلامة في السجل المنصوص عليه في المادة (الثالثة) من هذا النظام بعد أن يصبح القرار الصادر بقبول تسجيل العلامة نهائياً، أو يصدر حكم في هذا الشأن من ديوان المظالم، ويتم التسجيل وفقا للإجراءات والشروط التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/17/1",
@@ -67,9 +82,12 @@
     "sentence": "يعطى مالك العلامة التجارية بمجرد تمام تسجيلها شهادة تشمل البيانات التي تحددها اللائحة التنفيذية، وعلى الأخص :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/20/1",
@@ -79,9 +97,12 @@
     "sentence": "يكون لتسجيل العلامة التجارية أثره من تاريخ تقديم طلب التسجيل، ويثبت هذا التاريخ طبقا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/34/1",
@@ -91,9 +112,12 @@
     "sentence": "يجب أن يكون عقد الترخيص مكتوبا وأن يصدق على توقيع المتعاقدين أو بصماتهم أو أختامهم بصفة رسمية، وذلك طبقا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/38/1",
@@ -103,9 +127,12 @@
     "sentence": "يجوز لوزير التجارة الترخيص بتسجيل علامة تجارية جماعية للأشخاص الطبيعيين أو المعنويين الذين يتولون مراقبة منتجات أو خدمات معينة أو فحصها فيما يختص بمصدرها أو عناصر تركيبها أو طريقة صنعها أو أدائها أو صفاتها أو أي خاصية أخرى، وذلك وفقا للإجراءات والشروط التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/49/1",
@@ -115,9 +142,12 @@
     "sentence": "ويجوز بعد توقيع الحجز المنازعة في كفاية التأمين الذي قدمه الحاجز وفقا للإجراءات والشروط المنصوص عليها في اللائحة التنفيذية، ويجوز أن يشمل الأمر الصادر من ديوان المظالم ندب خبير أو أكثر لمعاونة الجهة التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/55/1",
@@ -127,9 +157,12 @@
     "sentence": "تتضمن اللائحة التنفيذية الإجراءات الخاصة بالحماية المؤقتة لأي علامة تجارية تستعمل للمنتجات والخدمات المعروضة في المعارض الوطنية والدولية التي تقام في المملكة أو في إحدى الدول التي تعامل المملكة بالمثل، ويتم تحديد هذه المعارض بقرار من وزير التجارة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "trademarks-law/57/1",
@@ -139,8 +172,11 @@
     "sentence": "تصدر بقرار من وزير التجارة اللائحة التنفيذية لهذا النظام خلال ستين يوما من تاريخ صدوره وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

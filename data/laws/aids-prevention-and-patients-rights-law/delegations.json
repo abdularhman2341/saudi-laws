@@ -7,9 +7,12 @@
     "sentence": "وفي جميع الأحوال يجب إبلاغ الجهات المعنية في الوزارة بطريقة سرية بجميع الحالات المصابة، وتحدد اللائحة الجهات التي تتلقى التبليغ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/7/1",
@@ -19,9 +22,12 @@
     "sentence": "تتخذ الجهات الصحية والتعليمية والإعلامية الإجراءات الكفيلة بنشر الوعي الصحي عن الإيدز في المجتمع وبيان حقوق المصابين، وتضع اللائحة إجراءات ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/13/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللائحة الإجراءات والضوابط التي تتبع عند الفحص والآثار المترتبة عليه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/14/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة اشتراطات العزل وإجراءاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/15/1",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللائحة الإجراءات اللازم اتخاذها في هذه الحالة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/16/1",
@@ -67,9 +82,12 @@
     "sentence": "على جميع العاملين في الجهات الصحية وغيرها المحافظة على سرية المعلومات الخاصة بالمصاب, ولا يجوز إفشاء هذه المعلومات إلا في الأحوال المبينة في النظام، وتحدد اللائحة إجراءات المحافظة على سرية المعلومات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/17/1",
@@ -79,9 +97,12 @@
     "sentence": "وتحدد اللائحة إجراءات التبليغ والاستدعاء.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/19/1",
@@ -91,9 +112,12 @@
     "sentence": "وتحدد اللائحة الأعمال المحظورة على المصابين والإجراءات الواجب اتباعها في هذا الشأن.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/22/1",
@@ -103,9 +127,12 @@
     "sentence": "يعتمد المجلس الصحي السعودي الأشخاص الذين ترشحهم الجهات الصحية العامة لمهمة ضبط مخالفات أحكام النظام.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/25/1",
@@ -115,9 +142,12 @@
     "sentence": "1- تكوّن بقرار من الوزير لجنة (أو أكثر) لا يقل عدد أعضائها عن ثلاثة يكون من بينهم مستشار نظامي، وطبيب متخصص في الأمراض المعدية والوبائيات.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/25/2",
@@ -127,9 +157,12 @@
     "sentence": "3- تصدر اللجنة قراراتها بالأغلبية، ويعتمدها الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/25/3",
@@ -139,9 +172,12 @@
     "sentence": "وتحدد اللائحة كيفية عمل هذه اللجنة ومكافأة أعضائها وفقاً للأنظمة والقرارات والتعليمات المتبعة في هذا الشأن.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   },
   {
     "id": "aids-prevention-and-patients-rights-law/27/1",
@@ -151,8 +187,11 @@
     "sentence": "يصدر الوزير اللائحة - بعد التنسيق مع المجلس الصحي السعودي - خلال (تسعين) يوماً من تاريخ نشر النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-aids-prevention-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-aids-prevention-and-patients-rights-law-q1"
   }
 ]

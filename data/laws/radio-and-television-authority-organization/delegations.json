@@ -43,9 +43,12 @@
     "sentence": "- عُدلت الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء (741) وتاريخ 1442/12/24هـ، لتكون بالنص الآتي: \"إقرار الهيكل والدليل التنظيمي للهيئة\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-741-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "radio-and-television-authority-organization/15/1",
@@ -67,8 +70,11 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء (741) وتاريخ 1442/12/24هـ، لتكون بالنص الآتي: \"يخضع منسوبو الهيئة لأحكام نظام العمل ونظام التأمينات الاجتماعية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-741-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

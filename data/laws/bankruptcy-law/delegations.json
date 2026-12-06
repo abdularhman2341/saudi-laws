@@ -82,9 +82,12 @@
     "sentence": "1- تشكل بقرار من مجلس الوزراء لجنة تسمى (لجنة الإفلاس) من خمسة أعضاء أو أكثر من ذوي الخبرة والتأهيل يقترح الوزير أسماءهم، وذلك لمدة (ثلاث) سنوات قابلة للتجديد، وتتمتع اللجنة بالشخصية الاعتبارية والاستقلال المالي والإداري، وتعمل تحت إشراف الوزير.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-cae1c5ceea",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "bankruptcy-law/9/2",
@@ -124,9 +127,12 @@
     "sentence": "1- تصدر قواعد وإجراءات عمل لجنة الإفلاس بقرار من الوزير، على أن تتضمن ما يأتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-cae1c5ceea",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "bankruptcy-law/12/1",
@@ -136,9 +142,12 @@
     "sentence": "2- للجنة الإفلاس أن تستوفي مقابلاً مالياً نظير ما تصدره من تراخيص وما تقدمه من خدمات وأعمال وما تقيمه من أنشطة، ويحدد الوزير ذلك المقابل وإجراءات دفعه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-cae1c5ceea",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "bankruptcy-law/12/2",
@@ -148,9 +157,12 @@
     "sentence": "3- تودع اللجنة أموالها النقدية باسمها لدى بنك محلي أو أكثر، وتصرف منه على أعمالها وأمانتها وموظفيها وفق لوائح إدارية ومالية تضعها اللجنة ويعتمدها الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-cae1c5ceea",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "bankruptcy-law/14/1",

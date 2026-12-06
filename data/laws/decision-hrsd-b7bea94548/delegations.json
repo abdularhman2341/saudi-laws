@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-hrsd-b7bea94548/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس\nالوزراء",
+    "sentence": "ولتفعيـل قرار مجلس\nالوزراء المذكور آنفاً قامت اللجنة المركزية بوضـع السـياسـات والقواعد والضـوابط العامة للتدريب والابتعاث والإيفاد التي سـيتم اسـتعراضـها",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b7bea94548/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجـب قرار مجلس الوزراء",
+    "sentence": "• اللجنـة المركزيـة: اللجنـة المركزيـة لتـدريـب وابتعـاث موظفي الخـدمـة المـدنيـة والمشـــكلـة بموجـب قرار مجلس الوزراء رقم (33) بتـاريخ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b7bea94548/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "البند ثانيًا بقرار مجلس الوزراء رقم (33) بتاريخ 09/01/1443هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b7bea94548/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار الابتعاث من الوزير",
+    "sentence": "تلتزم الجهة الحكومية بالحصول على موافقة وزارة التعليم قبل إصدار قرار الابتعاث من الوزير المختص.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b7bea94548/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "موافقة الجهة التعليمية وموافقة الجهة الحكومية وإصدار قرار من الوزير المختص.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b7bea94548/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "موافقة الجهة التعليمية وموافقة الجهة الحكومية وإصدار قرار من الوزير المختص.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

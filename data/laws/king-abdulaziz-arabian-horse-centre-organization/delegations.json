@@ -7,9 +7,12 @@
     "sentence": "- تعديل تعريف \"رياضة الفروسية\" وذلك بموجب قرار مجلس الوزراء رقم (337) وتاريخ 1442/6/20هـ، وذلك بحذف عبارة \"مسابقات السرعة\" منه، ليصبح التعريف بالنص الآتي: \"رياضة الفروسية: مسابقات العروض والجمال وغيرها، الخاصة بالخيل العربية الأصيلة\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-337-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-337-1442"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/2/1",
@@ -19,9 +22,12 @@
     "sentence": "2- يكون مقر المركز الرئيس في الرياض، وله بقرار من المجلس إنشاء فروع له داخل المملكة أو خارجها بحسب الحاجة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-337-1442-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/4/1",
@@ -31,9 +37,12 @@
     "sentence": "و- ثلاثة من القطاع الخاص من المختصين أو المهتمين بالمجالات ذات العلاقة بنشاط المركز، يعينون بقرار من مجلس الوزراء بناء على اقتراح من رئيس المجلس، وتكون مدة عضويتهم ثلاث سنوات قابلة للتجديد مرة واحدة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-337-1442-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/6/1",
@@ -43,9 +52,12 @@
     "sentence": "2- يجتمع المجلس بصفة دورية بناءً على دعوة من رئيسه أو من أغلبية الأعضاء وفقاً للائحة داخلية يُصدرها المجلس، على ألاَّ تقل اجتماعاته عن اجتماعين خلال العام.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-337-1442-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/7/1",
@@ -55,9 +67,12 @@
     "sentence": "يكون للمركز مدير عام، يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود هذا التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-337-1442-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/7/2",
@@ -67,8 +82,11 @@
     "sentence": "يكون للمركز مدير عام، يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود هذا التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-337-1442-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

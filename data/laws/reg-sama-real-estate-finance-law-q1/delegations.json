@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reg-sama-real-estate-finance-law-q1/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "الصادر بقرار وزير املالية",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-sama-real-estate-finance-law-q1/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار معالي وزير",
+    "sentence": "تم تعديل هذه الالئحة بموجب قرار معالي وزير املالية( رقم1144",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

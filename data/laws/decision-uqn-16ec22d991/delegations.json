@@ -1,0 +1,122 @@
+[
+  {
+    "id": "decision-uqn-16ec22d991/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "الإبلاغ: هو ما تتلقاه الهيئة من بلاغ عن وقف مجهول أو معطل، وفق الآلية التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تنظم الهيئة",
+    "sentence": "3- تنظم الهيئة الفعاليات الثقافية والتوعوية في شأن أهمية الإبلاغ عن الأوقاف المجهولة والمعطلة ومساهمة ذلك في معالجتها وإحيائها وضمان استدامتها، وفق الإجراءات النظامية لذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "‌د- أن يكون تقديمه عبر الموقع الإلكتروني للهيئة، أو أي وسيلة تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "5- أن يكون تقديمه عبر الموقع الإلكتروني للهيئة، أو أي وسيلة تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "2- على الهيئة إخطار المبلِّغ بحالة قبول الإبلاغ أو رفضه خلال (خمسة) أيام من تاريخ صدور قرار الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "يشكّل المجلس",
+    "sentence": "1- يشكّل المجلس لجنة تسمى (لجنة الأوقاف المجهولة)، وتكون مرتبطة تنظيميًّا بمحافظ الهيئة، ويحدد قرار تشكيلها من يتولى رئاستها من أعضائها، ويكون حل اللجنة أو إعادة تشكيلها بالإجراء ذاته المتّبع في تشكيلها، وفق اللوائح المعتمدة لدى الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/25/2",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "يعتمد المجلس",
+    "sentence": "2- يعتمد المجلس وثيقة حوكمة اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تصدر القرارات عن الهيئة",
+    "sentence": "1- تصدر القرارات عن الهيئة فيما يخص قبول الإبلاغ أو رفضه، ويتم رفض الإبلاغ بعد دراسته من قبل الهيئة، في حالات منها:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/28/1",
+    "num": "28",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "1- تحدد الهيئة بنودًا من مصارف أوجه البر العامة لمعالجة وإحياء الأوقاف المجهولة والمعطلة، ولصرف المكافآت المقررة للإبلاغ عن الأوقاف المجهولة؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-16ec22d991/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة دليلًا إجرائيًّا لتنفيذ أحكام اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

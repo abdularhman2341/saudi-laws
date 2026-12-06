@@ -7,9 +7,12 @@
     "sentence": "لا يعد غير المقيم الممارس لنشاط ذي صلة مباشرة بالبضائع أو البضائع الأخرى الموجودة داخل المنطقة مالكًا لمنشأة دائمة في المملكة، وذلك فيما يتصل بتطبيق نظام ضريبة الدخل الصادر بالمرسوم الملكي رقم (م/1) وتاريخ 1425/1/15هـ، مع مراعاة الضوابط والشروط التي تصدرها الهيئة العامة للزكاة والدخل وفقًا للمادة (العاشرة) من التنظيم.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-1-1425",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "integrated-logistics-special-zone-organization/10/1",

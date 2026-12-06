@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-e074ff9ccf/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يصدر قرار من مجلس الوزراء",
+    "sentence": "5- يصدر قرار من مجلس الوزراء -بناءً على ترشيح من الرئيس- بتحديد الجهات وتعيين الأعضاء المشار إليهم في الفقرة الفرعية (ج) من الفقرة (1) من هذه المادة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e074ff9ccf/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "ويصدر المجلس",
+    "sentence": "لتولي مهمات موضوع محدد، ويصدر المجلس قرارًا بتشكيل تلك اللجان وأعضائها وتحديد صلاحياتها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e074ff9ccf/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر عن المجلس",
+    "sentence": "6- يوقع الرئيس على ما يصدر عن المجلس من قرارات.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e074ff9ccf/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تعتمد من المجلس",
+    "sentence": "لإنجاز بعض الأعمال أو الخدمات وتقديم المشورة وإجراء البحوث والدراسات، ويضع المدير لائحة تعتمد من المجلس تحدد طريقة الاستعانة بهم وحقوقهم وواجباتهم، ويشمل ذلك من يستعان بهم عن طريق الإعارة من الجهات الحكومية والمؤسسات العامة والخاصة.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e074ff9ccf/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "تصدر من المجلس",
+    "sentence": "تخضع إدارة أصول المركز وتمويله للأنظمة السارية في المملكة العربية السعودية، وتكون إجراءات الصرف وتسلّم الإيرادات وفق لائحة مالية تصدر من المجلس تتضمن تنظيم الإجراءات المحاسبية الواجب اتباعها لتسجيل مصروفات المركز وإيراداته.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e074ff9ccf/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس بقرار منه أتعاب مراجع الحسابات السنوية، ويجوز له إعادة تعيينه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

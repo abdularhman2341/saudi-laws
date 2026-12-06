@@ -7,8 +7,11 @@
     "sentence": "يصدر وزيرالتجارة اللائحة التنفيذية والقرارات اللازمة لتنفيذ أحكام هذا النظام خلال مائة وثمانين يوما من تاريخ صدوره.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-data-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-07a6245dd3"
   }
 ]

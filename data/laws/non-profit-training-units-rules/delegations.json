@@ -43,8 +43,11 @@
     "sentence": "يسري على وحدة التدريب في كل ما لم يرد به نص في هذه القواعد ما يسري على الجمعيات والمؤسسات الخيرية من أحكام وفقاً للائحة الجمعيات والمؤسسات الخيرية الصادرة بقرار مجلس الوزراء رقم (107) وتاريخ 25 /6 /1410هـ ، والقواعد التنفيذية لهذه اللائحة .",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-107-1410",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

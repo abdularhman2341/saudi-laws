@@ -7,9 +7,12 @@
     "sentence": "الجهة المختصة بالشراء الموحد: الجهة المعنية بالشراء الاستراتيجي الموحد وتحدد بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/3/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة الشروط والضوابط اللازمة لتطبيق حكم هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "وتوضح اللائحة المشار إليها في الفقرة (3) من المادة (السادسة والتسعين) من النظام آلية ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/11/1",
@@ -43,9 +52,12 @@
     "sentence": "تخضع لأحكام النظام الأعمال والمشتريات التي تنفَذ خارج المملكة، ويجوز استثناؤها من بعض تلك الأحكام وفق ما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/13/1",
@@ -70,9 +82,12 @@
     "sentence": "مراجعة ما ترفعه إليها الجهات الحكومية من دراسات جدوى وتكاليف تقديرية للمشتريات والأعمال التي تتولى طرحها، وما يتعلق بها من وثائق للمنافسة ووثائق للتأهيل المسبق -إن وجد- وإبداء الرأي في شأنها خلال مدة تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/15/1",
@@ -82,9 +97,12 @@
     "sentence": "لمراجعتها خلال المدة التي تحددها اللائحة، فإن لم ترد الجهة المختصة بالشراء الموحد خلال هذه المدة عدت موافقة، وعلى الجهة الحكومية الالتزام بما تطلبه الجهة المختصة بالشراء الموحد من تعديلات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/15/2",
@@ -94,9 +112,12 @@
     "sentence": "وذلك في الأعمال والمشتريات التي لا تزيد تكلفتها التقديرية على المبلغ الذي تحدده اللائحة أو التي تنطوي على حالة طارئة أو عاجلة، ويكتفى بإشعار الجهة المختصة بالشراء الموحد بما تم في شأنها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/16/1",
@@ -106,9 +127,12 @@
     "sentence": "تطرح إجراءات المنافسات والمشتريات الحكومية من خلال البوابة -ما لم يتعذر ذلك لأسباب فنية أو لأسباب تتعلق بالأمن الوطني- وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/17/1",
@@ -118,9 +142,12 @@
     "sentence": "يجب أن تتيح البوابة للراغبين والمهتمين من ذوي الشأن الاطلاع على المعلومات والبيانات المتعلقة بالمنافسات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/17/2",
@@ -130,9 +157,12 @@
     "sentence": "يخصص في البوابة سجل لكل جهة حكومية يدون فيه جميع المعلومات والبيانات والإجراءات المتعلقة بما أبرمته من عقود وبما طرحته من مشاريع وأعمال وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/17/3",
@@ -142,9 +172,12 @@
     "sentence": "تتقاضى الوزارة مقابلاً مالياً عن الخدمات التي تقدمها البوابة، ويحدد مجلس الوزراء مقدار هذا المقابل، ويجوز تعديله بقرار من المجلس بناءً على اقتراح من الوزارة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/17/4",
@@ -154,9 +187,12 @@
     "sentence": "تتقاضى الوزارة مقابلاً مالياً عن الخدمات التي تقدمها البوابة، ويحدد مجلس الوزراء مقدار هذا المقابل، ويجوز تعديله بقرار من المجلس بناءً على اقتراح من الوزارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/18/1",
@@ -166,9 +202,12 @@
     "sentence": "يجب أن تتوافر في الأشخاص الذين تتعامل معهم الجهات الحكومية الشروط اللازمة لتنفيذ الأعمال وتأمين المشتريات وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/19/1",
@@ -178,9 +217,12 @@
     "sentence": "على الجهة الحكومية إجراء تأهيل مسبق أو لاحق في الأعمال والمشتريات وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/21/1",
@@ -190,9 +232,12 @@
     "sentence": "يجب أن تتضمن وثائق المنافسات المعلومات والبيانات الخاصة بالأعمال والمشتريات المطروحة وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/21/2",
@@ -202,9 +247,12 @@
     "sentence": "تحدد اللائحة معايير تحديد تكاليف وثائق المنافسة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/24/1",
@@ -214,9 +262,12 @@
     "sentence": "تحدد الجهة الحكومية في وثائق المنافسة معايير تقييم ومقارنة وقبول العروض وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/27/1",
@@ -241,9 +292,12 @@
     "sentence": "يتم الإعلان عن المنافسة العامة في البوابة، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/29/2",
@@ -253,9 +307,12 @@
     "sentence": "تحدد اللائحة وسيلة الإعلان عن المنافسة العامة إذا تعذر الإعلان عنها في البوابة لأسباب فنية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/30/1",
@@ -265,9 +322,12 @@
     "sentence": "وتحدد اللائحة ما يلزم من ضوابط وإجراءات لتنفيذ هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/31/1",
@@ -277,9 +337,12 @@
     "sentence": "بسبب الطبيعة المعقدة والتخصصية لبعض الأعمال والمشتريات وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/32/1",
@@ -289,9 +352,12 @@
     "sentence": "إذا كانت الأعمال والمشتريات متوافرة حصرياً لدى متعهد أو مقاول أو مورد واحد، ولم يكن لها بديل مقبول، على أن يكون التعاقد وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/32/2",
@@ -301,9 +367,12 @@
     "sentence": "تحدد اللائحة ما يلزم من ضوابط وإجراءات لتنفيذ ما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/33/1",
@@ -313,9 +382,12 @@
     "sentence": "للجهة الحكومية إبرام اتفاقية إطارية مع من رست عليه المنافسة تتضمن الأحكام التي سيجري في إطارها تنفيذ العقد، وذلك في الحالات التي يتعذر فيها تحديد كميات الأصناف أو حجم الأعمال أو الخدمات المتعاقد عليها أو موعد تنفيذها، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/34/1",
@@ -325,9 +397,12 @@
     "sentence": "للجهة الحكومية استخدام أسلوب المزايدة العكسية الإلكترونية وفقاً لما توضحه اللائحة، مع مراعاة الآتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/35/1",
@@ -337,9 +412,12 @@
     "sentence": "للهيئة من تلقاء نفسها أو بناءً على طلب من إحدى الجهات الحكومية -بعد موافقة الوزارة- التعاقد على توطين صناعة ونقل معرفة وفقاً للضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/36/1",
@@ -349,9 +427,12 @@
     "sentence": "للجهة الحكومية أن تتعاقد على أفضل فكرة وتصميم، أو غيرها من حقوق الملكية الفكرية، عن طريق أسلوب المسابقة، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/37/1",
@@ -361,9 +442,12 @@
     "sentence": "تقدم العروض مشفرة من خلال البوابة، وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/37/2",
@@ -373,9 +457,12 @@
     "sentence": "تعلن الجهة الحكومية عن أسماء الأشخاص الذين تقدموا بعروضهم من خلال البوابة، وإذا تعذر استخدام البوابة لأسباب فنية فتعلن عن ذلك بالوسيلة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/41/1",
@@ -385,9 +472,12 @@
     "sentence": "تحدد اللائحة الأحكام المتعلقة بالضمان الابتدائي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/43/1",
@@ -412,9 +502,12 @@
     "sentence": "تفتح العروض بحضور جميع أعضاء اللجنة في موعد انتهاء مدة تلقي العروض، ويعَد محضر بذلك، وفي الحالات التي تتطلب تقديم عرض فني مستقل عن العرض المالي، تفتح العروض الفنية دون المالية، وتحدد اللائحة إجراءات فتح العروض.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/45/1",
@@ -439,9 +532,12 @@
     "sentence": "على الجهة الحكومية إعلان نتائج المنافسة، وإشعار بقية المتنافسين بذلك، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/50/1",
@@ -451,9 +547,12 @@
     "sentence": "تحدد اللائحة الأحكام اللازمة عند تساوي العروض.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/52/1",
@@ -463,9 +562,12 @@
     "sentence": "في حال إلغاء المنافسة ترد لأصحاب العروض قيمة وثائق المنافسة والضمانات الابتدائية، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/56/1",
@@ -475,9 +577,12 @@
     "sentence": "بحيث يجوز للجهة الحكومية إنهاء العقد أو تقليص الدفعات إذا لم يكن الأداء مرضيًا، وتوضح اللائحة ما يلزم لتنفيذ حكم هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/57/1",
@@ -487,9 +592,12 @@
     "sentence": "تحدد اللائحة أنواع العقود التي يجوز للجهات الحكومية استخدامها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/60/1",
@@ -499,9 +607,12 @@
     "sentence": "تلتزم الجهات الحكومية بعرض عقودها -التي تحددها اللائحة- على الوزارة لمراجعتها قبل توقيعها، وعلى الوزارة مراجعة تلك العقود خلال (خمسة عشر) يوم عمل من تاريخ ورودها إليها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/60/2",
@@ -511,9 +622,12 @@
     "sentence": "تحدد اللائحة ضوابط تطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/63/1",
@@ -523,9 +637,12 @@
     "sentence": "أي شكل آخر تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/63/2",
@@ -535,9 +652,12 @@
     "sentence": "وتوضح اللائحة شروط الضمانات وأحكامها ونماذجها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/66/1",
@@ -562,9 +682,12 @@
     "sentence": "تصرف مستحقات المتعاقد مع الجهة الحكومية وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/68/1",
@@ -604,9 +727,12 @@
     "sentence": "للجهة الحكومية -في حدود احتياجاتها الفعلية- إصدار أوامر تغيير بالزيادة في العقد بما لا يتجاوز (10%) من قيمته، ولها إصدار أوامر تغيير بالتخفيض بما لا يتجاوز (20%) من قيمته، وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/70/1",
@@ -631,9 +757,12 @@
     "sentence": "لا يجوز للمتعاقد معه التعاقد من الباطن مع مقاول أو متعهد أو مورّد آخر دون الحصول على موافقة مكتوبة من الجهة الحكومية، وتحدد اللائحة شروط التعاقد من الباطن وضوابطه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/71/2",
@@ -643,9 +772,12 @@
     "sentence": "للجهة الحكومية تقديم الدفعات مباشرة إلى المقاول أو المتعهد أو المورّد من الباطن، وتحدد اللائحة شروط وضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/74/1",
@@ -655,9 +787,12 @@
     "sentence": "وتحدد اللائحة ضوابط وإجراءات تمديد العقود والإعفاء من الغرامة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/75/1",
@@ -667,9 +802,12 @@
     "sentence": "إذا أخل بالتزاماته التعاقدية بعد إنذاره، وتوضح اللائحة ما يلزم لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/76/1",
@@ -679,9 +817,12 @@
     "sentence": "تحدد اللائحة الشروط والإجراءات اللازمة لتطبيق أحكام هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/77/1",
@@ -691,9 +832,12 @@
     "sentence": "للجهة الحكومية إنهاء العقد إذا اقتضت المصلحة العامة ذلك، أو إذا تم الاتفاق على الإنهاء مع المتعاقد معه وذلك بعد موافقة الوزارة، وفقاً للشروط والإجراءات التي توضحها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/79/1",
@@ -703,9 +847,12 @@
     "sentence": "وتحدد اللائحة الضوابط والإجراءات اللازمة لتنفيذ ذلك، والأثر المترتب على ضعف أداء المتعاقد.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   },
   {
     "id": "government-tenders-procurement-law/84/1",
@@ -850,8 +997,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (مائة وعشرين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-8ae68e950a",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-6cec80edde, decision-uqn-f976dfb191, decision-uqn-b0bab8fc40"
   }
 ]

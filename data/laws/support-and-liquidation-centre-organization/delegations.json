@@ -7,9 +7,12 @@
     "sentence": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (685) وتاريخ 1443/11/29هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب ( هـ ) بالنص الآتي: \"هـ- ممثل لديوان المظالم\" ، وإعادة ترتيب الفقرات الفرعية للفقرة (1) تبعاً لذلك.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-685-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "support-and-liquidation-centre-organization/4/2",
@@ -19,9 +22,12 @@
     "sentence": "- تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (364) وتاريخ 1447/5/20هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب (و) بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-364-1447",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "support-and-liquidation-centre-organization/6/1",

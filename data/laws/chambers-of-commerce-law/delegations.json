@@ -7,9 +7,12 @@
     "sentence": "تُنشأ الغرفة -بقرار من الوزير- ويكون في كل منطقة إدارية غرفة واحدة، ويُحدد القرار مقر الغرفة ونطاق اختصاصها المكاني.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/10/1",
@@ -19,9 +22,12 @@
     "sentence": "تحدد اللائحة إجراءات وشروط عقد الجمعية العمومية للغرفة وممارسة اختصاصاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/10/2",
@@ -31,9 +37,12 @@
     "sentence": "يجوز عقد الاجتماعات والتصويت على القرارات بالوسائل الإلكترونية وفق الضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/11/1",
@@ -43,9 +52,12 @@
     "sentence": "يُشكّل مجلس إدارة الغرفة كل (أربع) سنوات من عدد من الأعضاء يُحدد بقرار من الوزير، على ألا يزيد عددهم على (ثمانية عشر) عضواً.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/11/2",
@@ -55,9 +67,12 @@
     "sentence": "يجوز للوزير في حال انتهاء دورة مجلس الإدارة دون إجراء الانتخابات أو استكمالها وتعيين مجلس إدارة جديد، إصدار قرار بالتمديد لأعضاء مجلس الإدارة المنتهية دورته لفترة (مائة وثمانين) يوماً قابلة للتمديد لفترة مماثلة مرة واحدة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/12/1",
@@ -67,9 +82,12 @@
     "sentence": "تُحدد اللائحة إجراءات الترشح والانتخاب بما في ذلك ضوابط الانتخاب الفردي وانتخاب المجموعات، وإجراءات الاقتراع والاعتراض والطعن، وتشكيل لجان الإشراف على الانتخابات والنظر في الاعتراضات والطعون، ويصدر الوزير قرارًا باعتماد نتيجة الانتخابات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/12/2",
@@ -79,9 +97,12 @@
     "sentence": "تُحدد اللائحة إجراءات الترشح والانتخاب بما في ذلك ضوابط الانتخاب الفردي وانتخاب المجموعات، وإجراءات الاقتراع والاعتراض والطعن، وتشكيل لجان الإشراف على الانتخابات والنظر في الاعتراضات والطعون، ويصدر الوزير قرارًا باعتماد نتيجة الانتخابات.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/13/1",
@@ -91,9 +112,12 @@
     "sentence": "إذا كان عدد الفائزين بالتزكية أقل من العدد المحدد شغله عن طريق الانتخاب، يصدر الوزير قرارًا باستكمال العدد من بين المشتركين في الغرفة الذين تتوافر فيهم الشروط المحددة في المادة (السادسة عشرة) من النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/14/1",
@@ -103,9 +127,12 @@
     "sentence": "يعقد مجلس إدارة الغرفة أول اجتماع له خلال المدة التي تحددها اللائحة لاختيار رئيس المجلس ونائبيه الأول والثاني من بين أعضاء المجلس، ويكون الانتخاب بالاقتراع السري لكل منهم على حدة، ويقع الاختيار على الحاصل على الأغلبية المطلقة بالنسبة إلى عدد أصوات أعضاء المجلس الحاضرين.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/16/1",
@@ -115,9 +142,12 @@
     "sentence": "أن تكون لديه خبرة لا تقل عن (عشر) سنوات، ولا تقل عن (خمس) سنوات إذا كان حاصلاً على شهادة البكالوريوس أو ما يعادلها، وتُحدد اللائحة ضوابط الخبرة المطلوبة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/16/2",
@@ -127,9 +157,12 @@
     "sentence": "ألا يكون من بين المترشحين أحد أقاربه، وتحدد اللائحة درجة القرابة، وآلية تحديد الأولوية للمترشحين الأقارب.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/17/1",
@@ -139,9 +172,12 @@
     "sentence": "وفيما عدا الحالة المنصوص عليها في الفقرة (1) من هذه المادة، يصدر الوزير قراراً مسبباً بفقد العضوية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/18/1",
@@ -151,9 +187,12 @@
     "sentence": "إذا خلا محل عضو منتخب في مجلس إدارة الغرفة لأي من الأسباب المنصوص عليها في المادة (السابعة عشرة) من النظام، يعين بقرار من الوزير المترشح الحائز على أكثر الأصوات من غير الفائزين، فإن لم يوجد فيعين الوزير من بين المشتركين في الغرفة من تتوافر فيه الشروط المحددة في المادة (السادسة عشرة) من النظام ليحل محل ذلك العضو حتى تاريخ انتهاء دورة مجلس إدارة الغرفة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/20/1",
@@ -163,9 +202,12 @@
     "sentence": "وتحدد اللائحة اختصاصات رئيس الغرفة وصلاحياته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/22/1",
@@ -175,9 +217,12 @@
     "sentence": "يُضَمِّنُ مندوب الوزارة ذلك في تقريره، وتتخذ الوزارة ما تراه مناسباً.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/23/1",
@@ -187,9 +232,12 @@
     "sentence": "وتحدد اللائحة ضوابط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/26/1",
@@ -199,9 +247,12 @@
     "sentence": "يجوز بقرار مسبب من الوزير حل مجلس إدارة الغرفة في الحالتين الآتيتين:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/27/1",
@@ -211,9 +262,12 @@
     "sentence": "وتحدد اللائحة معايير الخبرة والكفاية والتأهيل العلمي المطلوب توافرها في الأمين العام للغرفة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/29/1",
@@ -223,9 +277,12 @@
     "sentence": "يتعين على كل منشأة مقيدة في السجل التجاري الاشتراك في الغرفة التي يقع في نطاق اختصاصها المقر الرئيس للمنشأة أو أحد فروعها، وإذا كان للمنشأة أكثر من فرع في نطاق اختصاص الغرفة فلا يتعدد الاشتراك فيها بتعدد فروع المنشأة، وذلك وفقًا لما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/30/1",
@@ -235,9 +292,12 @@
     "sentence": "تحدد اللائحة فئات المشتركين في الغرفة، والمقابل المالي لاشتراك كل فئة، ويبدأ استحقاق المقابل المالي للمشترك في الغرفة بعد مضي (ثلاث) سنوات من تاريخ قيده في السجل التجاري.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/31/1",
@@ -247,9 +307,12 @@
     "sentence": "تحدد اللائحة الخدمات والشهادات والمحررات التي يحق للغرفة إصدارها أو التصديق عليها، والمقابل المالي لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/38/1",
@@ -259,9 +322,12 @@
     "sentence": "تُنشر ميزانية الغرفة والقوائم المالية وحسابها الختامي وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/39/1",
@@ -271,9 +337,12 @@
     "sentence": "يُعِد اتحاد الغرف معايير لتقويم أداء الغرف تعتمدها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/39/2",
@@ -283,9 +352,12 @@
     "sentence": "وفقًا لمعايير التقويم المعتمدة، وتنظم اللائحة آلية تقويم أداء الغرفة، وتدقيقه من جهات استشارية محايدة، وتنشر نتائج التقويم وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/39/3",
@@ -295,9 +367,12 @@
     "sentence": "وفقًا لمعايير التقويم المعتمدة، وتنظم اللائحة آلية تقويم أداء الغرفة، وتدقيقه من جهات استشارية محايدة، وتنشر نتائج التقويم وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/39/4",
@@ -307,9 +382,12 @@
     "sentence": "في حال انخفاض درجة نتائج تقويم الغرفة المشار إليه في الفقرة (2) من هذه المادة عن الحد الذي تضعه اللائحة، فللوزير منح مجلس إدارة الغرفة مهلة لا تتجاوز سنة لمعالجة الوضع وتحسين تقويم الغرفة، وفي حال استمرار انخفاض درجة التقويم عن الحد الأدنى الذي تحدده اللائحة بعد انتهاء المهلة، فللوزير إعادة تشكيل مجلس إدارة الغرفة ومنحه مهلة لا تتجاوز سنة لمعالجة الوضع وتحسين أداء الغرفة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/39/5",
@@ -319,9 +397,12 @@
     "sentence": "في حال انخفاض درجة نتائج تقويم الغرفة المشار إليه في الفقرة (2) من هذه المادة عن الحد الذي تضعه اللائحة، فللوزير منح مجلس إدارة الغرفة مهلة لا تتجاوز سنة لمعالجة الوضع وتحسين تقويم الغرفة، وفي حال استمرار انخفاض درجة التقويم عن الحد الأدنى الذي تحدده اللائحة بعد انتهاء المهلة، فللوزير إعادة تشكيل مجلس إدارة الغرفة ومنحه مهلة لا تتجاوز سنة لمعالجة الوضع وتحسين أداء الغرفة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/44/1",
@@ -331,9 +412,12 @@
     "sentence": "تتكون الجمعية العمومية لاتحاد الغرف من الغرف، ويتم تمثيل الغرفة في الجمعية العمومية من بين أعضاء مجلس إدارة الغرفة عدا رئيسها، ويكون تمثيل كل غرفة في الجمعية العمومية بحسب عدد المشتركين فيها وفقًا لما تبينه اللائحة، وبحد أدنى عضو واحد من كل غرفة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/46/1",
@@ -343,9 +427,12 @@
     "sentence": "تحدد اللائحة إجراءات وشروط عقد الجمعية العمومية لاتحاد الغرف وممارسة اختصاصاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/46/2",
@@ -355,9 +442,12 @@
     "sentence": "يجوز عقد الاجتماعات والتصويت على القرارات بالوسائل الإلكترونية وفق الضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/48/1",
@@ -367,9 +457,12 @@
     "sentence": "يعقد مجلس إدارة اتحاد الغرف أول اجتماع له خلال المدة التي تحددها اللائحة لاختيار رئيس المجلس ونائبيه الأول والثاني من بين أعضائه، ويتم الانتخاب بالاقتراع السري لكل على حدة، ويقع الاختيار على الحاصل على الأغلبية المطلقة بالنسبة إلى عدد أصوات أعضاء المجلس الحاضرين.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/48/2",
@@ -379,9 +472,12 @@
     "sentence": "يصدر بتعيين رئيس اتحاد الغرف ونائبيه قرار من الوزير، وتكون مدة (دورة) رئيس الاتحاد ونائبيه (ثلاث) سنوات.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/49/1",
@@ -391,9 +487,12 @@
     "sentence": "وتحدد اللائحة آلية ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/49/2",
@@ -403,9 +502,12 @@
     "sentence": "العمل على حل الخلافات التي تنشأ بين أعضاء مجلس إدارة الغرفة الواحدة، والرفع بما ينتهي إليه إلى الوزير، وتحدد اللائحة آلية ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/50/1",
@@ -415,9 +517,12 @@
     "sentence": "يختص رئيس اتحاد الغرف بصفة خاصة بمتابعة الأمور ذات الطابع الاستراتيجي للاتحاد، والدعوة إلى اجتماعات الجمعية العمومية لاتحاد الغرف ومجلس الإدارة، ورئاسة هذه الاجتماعات، وإدارتها، وتحدد اللائحة صلاحيات رئيس الاتحاد واختصاصاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/51/1",
@@ -427,9 +532,12 @@
     "sentence": "يجوز عقد الاجتماعات والتصويت على القرارات بالوسائل الإلكترونية وفق الضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/52/1",
@@ -439,9 +547,12 @@
     "sentence": "وتحدد اللائحة معايير الخبرة والكفاية والتأهيل العلمي المطلوب توافرها في الأمين العام لاتحاد الغرف.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/53/1",
@@ -451,9 +562,12 @@
     "sentence": "تعيين العاملين في أمانة الاتحاد العامة، عدا نوابه فيكون تعيينهم بقرار من مجلس الإدارة بناءً على ترشيح من الأمين العام لاتحاد الغرف.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/54/1",
@@ -463,9 +577,12 @@
     "sentence": "نسبة مئوية من الاشتراكات التي تحصلها الغرف من المشتركين فيها، وتحدد اللائحة هذه النسبة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/54/2",
@@ -475,9 +592,12 @@
     "sentence": "وتحدد اللائحة هذه النسبة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/54/3",
@@ -487,9 +607,12 @@
     "sentence": "المقابل المالي الذي يحصل عليه الاتحاد من الأنشطة والفعاليات التي ينفذها، أو نسبة منه فيما يتعلق بما يُنفذ بالاشتراك مع الغرفة، وذلك بحسب ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/56/1",
@@ -499,9 +622,12 @@
     "sentence": "تُنشر ميزانية اتحاد الغرف وقوائمه المالية وحسابه الختامي، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/59/1",
@@ -511,9 +637,12 @@
     "sentence": "تصدر بقرار من الوزير لائحة منظمة لعمل اللجان الوطنية واللجان القطاعية؛",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   },
   {
     "id": "chambers-of-commerce-law/64/1",
@@ -523,8 +652,11 @@
     "sentence": "يُصدِر الوزير اللائحة -بالتنسيق مع وزارة الاستثمار ووزارة الصناعة والثروة المعدنية ومجلس إدارة الاتحاد- خلال (مائة وخمسين) يومًا من تاريخ نشر النظام في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-chambers-of-commerce-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-47fc989603, decision-uqn-old-37603e1e27"
   }
 ]

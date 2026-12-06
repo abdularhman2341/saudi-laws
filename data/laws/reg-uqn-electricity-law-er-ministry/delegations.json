@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "إذا رأت الوزارة أن أي مرخص له يمتلك معلومات تعدها الوزارة لازمة لتطبيق النظام فيما يختص بمهام الوزارة وهذه اللائحة التنفيذية، فإن على المرخص له تقديم هذه المعلومات في مدة زمنية معقولة تحددها الوزارة، وإذا لم يستطع المرخص له تقديم هذه المعلومات كما طلبتها الوزارة، وذلك في المدة الزمنية المحددة، أو بالشكل أو الطريقة المحددة، فيجب عليه أن يقدم للوزارة مبررات ذلك وتحديد المعلومات البديلة المتوفرة التي يمكن أن تلبي متطلبات الوزارة، وللوزارة اتخاذ أحد الإجراءين التاليين:",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "• رفض مبررات عدم تقديم المعلومات خلال الفترة المحددة أو أي فترة إضافية تحددها، والإلزام بتقديم المعلومات المطلوبة خلال الفترة المحددة أو أي فترة إضافية أخرى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "3 - القرارات ذات العلاقة بقطاع الكهرباء التي يصدرها الوزير أو من يفوضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "7 - التقارير الدورية لقطاع الكهرباء التي تصدرها الوزارة، أو الجهات ذات العلاقة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يجوز بقرار من الوزير، استبعاد معلومات من قواعد البيانات، المشار لها في المادة (الثالثة) من هذه اللائحة، إذا رأت الوزارة، وفق تقديرها، بأن إدراج هذه المعلومات قد يكون ضاراً بالمصلحة العامة أو منافياً لأهداف النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "2 - بعد انتهاء الفريق من عمله وفقاً للفقرة (1) من هذه المادة، يرفع الفريق بالتوصيات لاعتمادها بقرار من الوزير أو من يفوضه، في ضوء السياسات والاستراتيجيات المعتمدة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تضع الوزارة",
+    "sentence": "تضع الوزارة الخطط والضوابط اللازمة لمواجهة الحالات الاستثنائية، وتشمل دون حصر ما يلي:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/14/2",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "وتعتمده الهيئة",
+    "sentence": "5 - التأكد من جاهزية المولدات الاحتياطية وفق شروط كود البناء السعودي، وذلك بالتأكد من قيام المرخص له بنشاط توزيع الطاقة الكهربائية، بالتفتيش الدوري وفق برنامج يضعه المرخص له وتعتمده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يعين ممثل المملكة –فيما يتعلق بمسؤوليات الوزارة– لدى أي منظمة أو هيئة محلية أو إقليمية أو دولية مختصة بقطاع الكهرباء، بقرار من الوزير أو من يفوضه، ويحدد القرار مدة التعيين، وواجبات الممثل ومسؤولياته، وصلاحياته، وتجب مراعاة الخبرة، والمعرفة بطبيعة عمل الجهة التي سيعين الممثل لديها، والمستوى الإداري المطلوب أو المناسب للتمثيل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-electricity-law-er-ministry/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تتولى الوزارة تمثيل المملكة في مشاريع الربط الكهربائي، والتبادل التجاري للكهرباء مع الدول الأخرى، ويعين ممثل المملكة بقرار من الوزير أو من يفوضه، ويحدد القرار مدة التعيين لكل ممثل، وواجبات الممثل ومسؤولياته وصلاحياته، وتجب مراعاة الخبرة، والمعرفة بطبيعة العمل، والمستوى الإداري المطلوب أو المناسب للتمثيل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

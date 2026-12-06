@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-b9924d4976/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تحدد الوزارة",
+    "sentence": "تحدد الوزارة ما يستوجب الرفع إليها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b9924d4976/34/1",
+    "num": "34",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير خلال (تسعين) يوما -بالتنسيق مع هيئة حقوق الإنسان- لائحة للتعامل مع سلوكيات الحدث داخل الدار تحدد",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b9924d4976/35/1",
+    "num": "35",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القواعد التنفيذية لهذه اللائحة في مدة لا تتجاوز (تسعين) يوما من تاریخ صدور اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

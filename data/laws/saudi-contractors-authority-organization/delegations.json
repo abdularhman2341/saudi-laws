@@ -7,9 +7,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (57) وتاريخ 20 / 1 / 1442هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-57-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-57-1442-3, reg-ncar-dec-57-1442-4, reg-ncar-dec-57-1442-5"
   },
   {
     "id": "saudi-contractors-authority-organization/1/2",
@@ -19,9 +22,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (57) وتاريخ 20 / 1 / 1442هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-57-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-57-1442-3, reg-ncar-dec-57-1442-4, reg-ncar-dec-57-1442-5"
   },
   {
     "id": "saudi-contractors-authority-organization/3/1",
@@ -31,9 +37,12 @@
     "sentence": "- إضافة فقرة تحمل الرقم (21)، وذلك بموجب قرار مجلس الوزراء رقم (300) وتاريخ 1442/5/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-300-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-contractors-authority-organization/4/1",
@@ -91,9 +100,12 @@
     "sentence": "- تعديل الفقرة ( 5 ) من هذه المادة ، وذلك بموجب قرار مجلس الوزراء رقم (300) وتاريخ 1442/5/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-300-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-contractors-authority-organization/9/1",
@@ -115,9 +127,12 @@
     "sentence": "- تعديل نص هذه المادة المتعلقة في مجلس إدارة الهيئة ، وذلك بموجب قرار مجلس الوزراء رقم (300) وتاريخ 1442/5/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-300-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-contractors-authority-organization/12/1",

@@ -55,9 +55,12 @@
     "sentence": "- تعديل صدر المادة وذلك بموجب قرار مجلس الوزراء رقم (659) وتاريخ 1444/9/20هـ، وذلك بإحلال عبارة \"يكون للهيئة محافظ بالمرتبة الممتازة\" محل عبارة \"يكون للهيئة محافظ بمرتبة وزير\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-659-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "high-commission-for-industrial-security-organization/8/1",

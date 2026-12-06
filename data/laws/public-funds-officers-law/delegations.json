@@ -7,9 +7,12 @@
     "sentence": "2 - تحدد اللائحة أسماء الوظائف الخاضعة لنظام الخدمة المدنية المشمولة بأحكام هذا النظام، وذلك بالتنسيق بين الوزارة ووزارة الخدمة المدنية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-funds-officers-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-public-funds-officers-law-er"
   },
   {
     "id": "public-funds-officers-law/2/2",
@@ -19,9 +22,12 @@
     "sentence": "\" 4 - تحدد اللائحة أسماء الوظائف الخاضعة لنظام خدمة الضباط ونظام خدمة الأفراد المشمولة بأحكام هذا النظام، وذلك بالتنسيق بين الوزارة والأمانة العامة لمجلس الخدمة العسكرية\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-funds-officers-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-public-funds-officers-law-er"
   },
   {
     "id": "public-funds-officers-law/10/1",
@@ -31,9 +37,12 @@
     "sentence": "يمنع الموظف المشمولة وظيفته بأحكام هذا النظام من تولي أي وظيفة مشمولة بأحكامه، وتحدد اللائحة الأحكام الخاصة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-funds-officers-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-public-funds-officers-law-er"
   },
   {
     "id": "public-funds-officers-law/12/1",
@@ -43,9 +52,12 @@
     "sentence": "يجوز - بقرار من الوزير المختص أو رئيس الجهة المستقلة - صرف عهدة (نقدية، أو عينية) للموظف المعين على وظيفة غير مشمولة بأحكام هذا النظام، وتحدد اللائحة قيمة العهدة، وضوابط صرفها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-funds-officers-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-public-funds-officers-law-er"
   },
   {
     "id": "public-funds-officers-law/12/2",
@@ -55,9 +67,12 @@
     "sentence": "يجوز - بقرار من الوزير المختص أو رئيس الجهة المستقلة - صرف عهدة (نقدية، أو عينية) للموظف المعين على وظيفة غير مشمولة بأحكام هذا النظام، وتحدد اللائحة قيمة العهدة، وضوابط صرفها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-funds-officers-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-public-funds-officers-law-er"
   },
   {
     "id": "public-funds-officers-law/13/1",
@@ -67,8 +82,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام، ويصدر رئيس ديوان المراقبة العامة لائحة الجرد والمحاسبة، وذلك خلال مدة لا تتجاوز (مائة وثمانين) يومًا من تاريخ نشره في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-funds-officers-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-public-funds-officers-law-er"
   }
 ]

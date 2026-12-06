@@ -67,8 +67,11 @@
     "sentence": "يحل التنظيم محل الترتيبات التنظيمية للهيئة السعودية للفضاء، الصادرة بقرار مجلس الوزراء رقم (209) وتاريخ 25 / 4 / 1440هــ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-209-1440",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

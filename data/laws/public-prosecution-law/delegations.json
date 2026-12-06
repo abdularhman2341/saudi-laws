@@ -7,9 +7,12 @@
     "sentence": "تشكل الهيئة من رئيس ونائب أو أكثر، ومن عدد كاف من رؤساء الدوائر ووكلائهم ومن المحققين ومساعديهم.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/2/2",
@@ -19,9 +22,12 @@
     "sentence": "تشكل الهيئة من رئيس، ونائب رئيس – أو أكثر – ومن عدد كافٍ من الأعضاء\".",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/1",
@@ -31,9 +37,12 @@
     "sentence": "أولاً - تختص الهيئة وفقا للأنظمة وما تحدده اللائحة التنظيمية ، بما يلي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/2",
@@ -43,9 +52,12 @@
     "sentence": "ب - التصرف في التحقيق برفع الدعوى أو حفظها طبقا لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/3",
@@ -55,9 +67,12 @@
     "sentence": "ثانياً - تحدد اللائحة التنظيمية التي تصدر طبقا لهذا النظام، كيفية ممارسة الهيئة لاختصاصاتها كإجراء التحقيق، والادعاء وعلاقة المحققين بدوائر الأمن والإمارات، وترتيب العمل بين المحققين وهذه الجهات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/4",
@@ -67,9 +82,12 @@
     "sentence": "ثالثاً - تحدد اللائحة التنظيمية الأحكام الانتقالية اللازمة لممارسة الهيئة لاختصاصاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/5",
@@ -79,9 +97,12 @@
     "sentence": "رابعاً - استثناء من حكم المادتين التاسعة عشرة والعشرين من نظام مجلس الوزراء ، يجوز بقرار من مجلس الوزراء إسناد التحقيق والادعاء إلى الهيئة في الجرائم التي تنص الأنظمة على إسناد التحقيق والادعاء فيها إلى جهات حكومية أخرى.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/6",
@@ -91,9 +112,12 @@
     "sentence": "1 - تختص الهيئة - وفقاً للأنظمة وما تحدده اللائحة التنظيمية - بما يأتي :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/7",
@@ -103,9 +127,12 @@
     "sentence": "2 - تحدد اللائحة التنظيمية كيفية ممارسة الهيئة لاختصاصاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/8",
@@ -115,9 +142,12 @@
     "sentence": "3 - تحدد اللائحة التنظيمية الأحكام الانتقالية اللازمة لممارس الهيئة لاختصاصاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/3/9",
@@ -127,9 +157,12 @@
     "sentence": "4 - يجوز بقرار من مجلس الوزراء إسناد التحقيق والادعاء العام إلى الهيئة في الجرائم التي تنص على إسنادها إلى جهات حكومية أخرى\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/4/1",
@@ -139,9 +172,12 @@
     "sentence": "2 - ينعقد مجلس الهيئة برئاسة رئيسه أو نائبه، ولا يكون انعقاده صحيحاً إلا بحضور ستة أعضاء بمن فيهم رئيس الجلسة، وفي حالة غياب أحدهم بسبب نظر المجلس مسألة تتعلق به، أو له فيها مصلحة مباشرة، أو لغير ذلك من الأسباب، يحل محله من يرشحه المشرف بناءً على اقتراح رئيس الهيئة ممن تتوافر فيهم شروط عضوية مجلس الهيئة، وتصدر قرارات المجلس بالأغلبية المطلقة لأعضائه، وفي حالة التساوي يرجح الجانب الذي صوت معه رئيس الجلسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/4/2",
@@ -151,9 +187,12 @@
     "sentence": "أ - تشكيل دائرة أو أكثر لمراجعة قرارات الاتهام في القضايا التي يُطلب فيها الحكم بعقوبة القتل، أو القطع، أو الرجم، أو القصاص في النفس أو فيما دونها، وأي قرار يحيله رئيس الهيئة إليها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/7/1",
@@ -163,9 +202,12 @@
     "sentence": "ويجوز للجنة إدارة الهيئة، أن تقرر منع عضو الهيئة من مباشرة أي عمل ترى أن القيام به يتعارض مع واجبات الوظيفة وحسن أدائها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/10/1",
@@ -175,9 +217,12 @@
     "sentence": "ويتم شغل وظائف أعضاء الهيئة الأخرى، ونقلهم إلى جهات أخرى بأمر ملكي بناء على قرار من لجنة إدارة الهيئة وتوصية وزير الداخلية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/10/2",
@@ -187,9 +232,12 @@
     "sentence": "ويكون شغل وظائف أعضاء الهيئة الأخرى ونقلهم إلى جهات أخرى بأمر ملكي، بناءً على قرار من مجلس الهيئة، وتوصية المشرف.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/13/1",
@@ -199,9 +247,12 @@
     "sentence": "في غير حالات الوفاة وبلوغ السن النظامية وعدم ثبوت صلاحية العضو خلال فترة التجربة، تنتهي خدمة عضو الهيئة بأمر ملكي بناء على قرار من لجنة إدارة الهيئة وطلب وزير الداخلية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/15/1",
@@ -211,9 +262,12 @@
     "sentence": "يكون تأديب أعضاء الهيئة من اختصاص دائرة (مجلس التأديب) تشكل في مجلس الهيئة من ثلاثة أعضاء يصدر بتسميتهم قرار من رئيس الهيئة، وتصدر قراراتها بالأغلبية، ولا تكون نهائية إلا بعد موافقة مجلس الهيئة عليها\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/15/2",
@@ -223,9 +277,12 @@
     "sentence": "يكون تأديب أعضاء الهيئة من اختصاص دائرة (مجلس التأديب) تشكل في مجلس الهيئة من ثلاثة أعضاء يصدر بتسميتهم قرار من رئيس الهيئة، وتصدر قراراتها بالأغلبية، ولا تكون نهائية إلا بعد موافقة مجلس الهيئة عليها\".",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "public-prosecution-law/26/1",
@@ -235,8 +292,11 @@
     "sentence": "تبلغ قرارات مجلس التأديب إلى وزير الداخلية ، ويصدر أمر ملكي بتنفيذ عقوبة الإحالة على التقاعد، وقرار من وزير الداخلية بناء على توصية رئيس الهيئة بتنفيذ عقوبة اللوم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-public-prosecution-law-staff-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

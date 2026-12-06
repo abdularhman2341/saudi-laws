@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-mc-78f2042f9c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تُحدِّدها اللائحة التنفيذية",
+    "sentence": "أ- ‌الجهة المُختصة: وزارة التجارة، أو وزارة الصحة، أو وزارة البيئة والمياه والزراعة، أو وزارة الصناعة والثروة المعدنية، أو وزارة الشؤون البلدية والقروية والإسكان، أو الهيئة العامة للغذاء والدواء، أو غيرها من الجهات الحكومية التي تُحدِّدها اللائحة التنفيذية، وذلك بحسب ما يقتضيه النص أو السياق.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-78f2042f9c/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "​يجوز بقرار من الوزير المُختص الاستِعانة بالمُختبرات الوطنية الخاصة المؤهلة، والمُرخصة لغرض فحص السلع المحلية والمُستوردة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-78f2042f9c/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "تحدد اللائحة التنفيذية فئات المختبرات والشروط اللازِم توافُرها لكُل فئة، بناءً على توصية من المركز.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-78f2042f9c/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تُحدد اللائحة التنفيذية",
+    "sentence": "​تُحدد اللائحة التنفيذية إجراءات الحصول على الترخيص، والمدة اللازمة لدراسة الطلب.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-78f2042f9c/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "وتُحدد اللائحة التنفيذية",
+    "sentence": "​يتولى مُراقبة المُختبرات والتفتيش عليها وضبط المُخالفات لأحكام هذا النِظام واللوائح والقرارات الصادِرة لتنفيذِه موظفون مُختصون، وتُحدد اللائحة التنفيذية الآتي:",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-78f2042f9c/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تُحدِّد اللائحة التنفيذية",
+    "sentence": "​تُحدِّد اللائحة التنفيذية إجراءات التحقيق والادعاء، والجهة التي تتولى ذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-78f2042f9c/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يُصدِر وزير",
+    "sentence": "يُصدِر وزير التِجارة - بالاتفاق مع كُل مِن وزارات: (الداخلية، والصِحة، والبيئة والمياه والزراعة، والصِناعة والثروة المعدنية، والشؤون البلدية والقروية والإسكان)، والهيئة العامة للغذاء والدواء - اللائحة التنفيذية لهذا النِظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

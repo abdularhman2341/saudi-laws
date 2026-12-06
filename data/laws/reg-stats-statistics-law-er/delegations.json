@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reg-stats-statistics-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "• الترخيص اإلحصائي: وثيقة تصدرها الهيئة ُتُ تيح للمنشأة ممارسة العمل اإلحصائي أو تقديم الخدمات",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-stats-statistics-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر رئيس الهيئة",
+    "sentence": "يصدر رئيس الهيئة الضوابط واإلجراءات الالزمة إلصدار الشهادة اإلحصائية المهنية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-stats-statistics-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار يصدر من المجلس",
+    "sentence": "يحدد المقابل المالي إلصدار الترخيص اإلحصائي، أو تجديده، أو تعديله، بقرار يصدر من المجلس باالتفاق",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-stats-statistics-law-er/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "تقديمها وفقًاً لآللية والطريقة والصيغة ومتطلبات الجودة التي تحددها الهيئة بما ُيُ مكنها من انتاج 1",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-stats-statistics-law-er/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "تحدد الهيئة نطاق االستعانة بالجهات العامة، وأوجه التعاون معها، وإجراءات وآليات العمل المشترك، بما 1",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

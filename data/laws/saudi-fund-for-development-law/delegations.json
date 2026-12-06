@@ -19,9 +19,12 @@
     "sentence": "- عٌدلت هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ، وذلك بإضافة عبارة \"وله إنشاء فروع له داخل المملكة أو خارجها بحسب الحاجة\" بعد عبارة \"ويكون مقره مدينة الرياض\" الواردة في منتصف المادة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "saudi-fund-for-development-law/2/1",
@@ -45,7 +48,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "names قرار مجلس الوزراء 150 27/8/1401: not held"
   },
   {
     "id": "saudi-fund-for-development-law/2/3",
@@ -67,9 +70,12 @@
     "sentence": "- عٌدلت هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "saudi-fund-for-development-law/3/1",
@@ -115,9 +121,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (474) وتاريخ 1437/11/5هـ المتضمن إعادة تشكيل مجلس الإدارة، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-474-1437",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-fund-for-development-law/3/5",
@@ -139,9 +148,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (164) وتاريخ 1438/3/6هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-164-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-fund-for-development-law/3/7",
@@ -151,9 +163,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1441/3/1هـ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "saudi-fund-for-development-law/3/8",
@@ -163,9 +178,12 @@
     "sentence": "- أُضيفت فقرة فرعية تحمل الترتيب (ب) إلى الفقرة (1) وذلك بموجب قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-790-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-790-1441-3, reg-ncar-dec-790-1441-4, reg-ncar-dec-790-1441"
   },
   {
     "id": "saudi-fund-for-development-law/3/9",
@@ -175,9 +193,12 @@
     "sentence": "- إحلال عبارة \"(1/ج)\" محل عبارة \"(1/ب)\" الواردة في الفقرة (2)، وذلك بموجب قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-790-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-790-1441-3, reg-ncar-dec-790-1441-4, reg-ncar-dec-790-1441"
   },
   {
     "id": "saudi-fund-for-development-law/3/10",
@@ -187,9 +208,12 @@
     "sentence": "* عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (282) وتاريخ 1443/5/24هـ،",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-282-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-fund-for-development-law/4/1",
@@ -199,9 +223,12 @@
     "sentence": "- عٌدلت هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "saudi-fund-for-development-law/5/1",
@@ -211,8 +238,11 @@
     "sentence": "- عٌدلت هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   }
 ]

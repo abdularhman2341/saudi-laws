@@ -19,9 +19,12 @@
     "sentence": "تم إضافة رئيس الاستخبارات العامة ومدير عام حرس الحدود إلى عضوية اللجنة الوطنية لمكافحة المخدرات بموجب قرار مجلس الوزراء رقم (651) وتاريخ 1/ 11/ 1438هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-651-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-narcotics-control-committee-organization/5/3",
@@ -31,9 +34,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (211) وتاريخ 1443/4/11هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-211-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-narcotics-control-committee-organization/5/4",
@@ -43,9 +49,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (525) وتاريخ 1444/8/1هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-525-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-narcotics-control-committee-organization/5/5",
@@ -67,9 +76,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (211) وتاريخ 1443/4/11هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-211-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-narcotics-control-committee-organization/11/1",
@@ -79,9 +91,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (211) وتاريخ 1443/4/11هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-211-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-narcotics-control-committee-organization/11/2",
@@ -91,8 +106,11 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (471) وتاريخ 1446/7/7هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-471-1446",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من الهيئة",
+    "sentence": "معايير تصدر بقرار من الهيئة بصفتها أساسًا لتثبيت قيمة جميع المعايير الأخرى للكمية المعينة في بلد ما، وتكون مسندة للمعايير الدولية أو مكافئة لها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "يجوز للمجلس -بناء على توصية من لجنة فنية يشكلها لهذا الغرض- الموافقة على طلب الجهات العامة أو الخاصة تطبيق وحدات قياس غير الوحدات المنصوص عليها في الفقرة (1) من هذه المادة، وذلك وفقاً لشروط وضوابط تحددها اللائحة والوثائق الفنية",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "إغلاق مكان وقوع المخالفة -في الحالات الضرورية التي تستلزم ذلك بناءً على ما تحدده اللائحة- إلى حين استكمال إجراءات الضبط، على ألا تتجاوز مدة الإغلاق في كل الأحوال (خمسة) أيام عمل.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تمنح بقرار من المجلس بناء على اقتراح من المحافظ مكافآت مالية للمفتشين المنصوص عليهم في المادة (العاشرة) من النظام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يُصدر المجلس",
+    "sentence": "يُصدر المجلس جدولاً يتضمن الآتي",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تشكل لجنة أو أكثر -بقرار من المجلس- من (خمسة) أعضاء، يكون من بينهم (ثلاثة) مستشارين نظاميين على الأقل يكون أحدهم رئيسًا لها",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/15/2",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "أ‌- فرض إجراءات تصحيحية على الجهات المرخصة والمشغل الاقتصادي والمستخدم وفقًا لما تحدده اللائحة والوثائق الفنية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/15/3",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تصدر اللجنة قراراتها وفقاً للقواعد والإجراءات التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/15/4",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تحدد مكافآت أعضاء اللجنة بقرار من المجلس",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-metrology-and-calibration-law-er/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس اللائحة والوثائق الفنية خلال (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-d2fad02b3f/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يشكل الوزير",
+    "sentence": "١‏ يشكل الوزير أو من ينيبه لجنة مختصة - أو أكثر بحسب الحاجة - مكونة من أربعة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d2fad02b3f/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "قرار الوزارة",
+    "sentence": "١‏ يجوز الاعتراض على قرار الوزارة الصادر بالعقوبة المشار إليه في المادة(الثانية",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d2fad02b3f/24/2",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "قرار الوزير",
+    "sentence": "يجوز التظلم من قرار الوزير أو من ينيبه الصادر بالعقوبة المشار إليها في المادة (الثانية",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

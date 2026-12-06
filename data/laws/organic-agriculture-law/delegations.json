@@ -7,9 +7,12 @@
     "sentence": "معايير نشاط الزراعة العضوية: معايير الزراعة العضوية التي تعتمدها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/8/1",
@@ -19,9 +22,12 @@
     "sentence": "تختص الوزارة بمنح التراخيص لجهات التوثيق في المملكة، وتحدد اللائحة شروط منح التراخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "ويلتزم كذلك بإبلاغ الوزارة وجهة التوثيق بكل ما يستجد على نشاطه، وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "تخضع المدخلات والمنتجات العضوية لمعايير نشاط الزراعة العضوية وللضوابط والاشتراطات الفنية اللازمة لها، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/13/1",
@@ -55,9 +67,12 @@
     "sentence": "يجوز للوزير إصدار قرار حظر إنتاج الحيوانات الحية العضوية أو تصديرها أو استيرادها أو تداولها، أو أي مدخل نباتي أو حيواني عضوي، بصفة دائمة أو مؤقتة، إذا اقتضت المصلحة العامة ذلك، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/14/1",
@@ -67,9 +82,12 @@
     "sentence": "يكون للموظفين الذين يصدر بتحديدهم قرار من الوزير صفة مأموري الضبط وإثبات ما يقع من مخالفات لأحكام هذا النظام ولائحته، وذلك في نطاق اختصاص كل منهم.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/16/1",
@@ -79,9 +97,12 @@
     "sentence": "تكوَّن - بقرار من الوزير – لجنة (أو أكثر) من ثلاثة أعضاء على الأقل يكون من بينهم مستشار نظامي؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/16/2",
@@ -91,9 +112,12 @@
     "sentence": "للنظر في مخالفات أحكام هذا النظام ولائحته وتقرير العقوبات المناسبة، ويعتمد الوزير قرارات اللجنة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/17/1",
@@ -103,8 +127,11 @@
     "sentence": "يصدر الوزير لائحة هذا النظام بعد (مائة وعشرين) يوماً من تاريخ نشره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mewa-organic-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
   }
 ]

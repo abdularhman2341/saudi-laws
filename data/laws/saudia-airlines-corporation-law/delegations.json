@@ -7,9 +7,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433هـ ، لتصبح بالنص التالى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudia-airlines-corporation-law/4/1",
@@ -55,9 +58,12 @@
     "sentence": "تم تعديل تشكيل مجلس إدارة المؤسسة العامة للخطوط الجوية العربية السعودية بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ ، على النحو التالي :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudia-airlines-corporation-law/5/1",
@@ -91,9 +97,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ ، كما يلى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudia-airlines-corporation-law/7/3",
@@ -115,9 +124,12 @@
     "sentence": "تم تنفيذ تعديل آخر لهذه المادة بموجب قرار مجلس الوزراء رقم ( 266 ) وتاريخ 21 / 6 / 1435 هـ ، كما يلى:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-266-1435-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-266-1435"
   },
   {
     "id": "saudia-airlines-corporation-law/7/5",

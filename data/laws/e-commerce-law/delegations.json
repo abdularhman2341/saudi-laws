@@ -187,9 +187,12 @@
     "sentence": "ويصدر الوزير بقرار منه قواعد عمل اللجنة ويحدد مكافآت أعضائها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-a8d5204b20",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "e-commerce-law/23/1",

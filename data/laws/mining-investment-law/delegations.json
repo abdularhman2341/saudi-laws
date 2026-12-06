@@ -7,9 +7,12 @@
     "sentence": "الرخصة: وثيقة تصدرها الوزارة تتضمن الموافقة على قيام شخص بممارسة نشاط تعديني في منطقة محددة وفقا لأحكام النظام واللوائح.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/3/1",
@@ -19,9 +22,12 @@
     "sentence": "تحديد الأجور السطحية والمقابل المالي للرخص والخدمات التي تقدمها الوزارة، وفقاً لأحكام النظام وما تقرره اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/3/2",
@@ -31,9 +37,12 @@
     "sentence": "تأهيل شركات أو مكاتب متخصصة للقيام بمهمات المراقبة وضبط المخالفات، وفقًا لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "ب- الأراضي التي تشغلها المنشآت العسكرية أو المناطق المحجوزة لعمليات المواد الهيدروكربونية، أو مناطق اكتشاف المواد الهيدروكربونية، ما لم يصدر قرار من الوزير المختص برفع الحظر عنها بناءً على طلب من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/6/2",
@@ -55,9 +67,12 @@
     "sentence": "ج- الأراضي والمناطق البحرية التي تحدد بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/11/1",
@@ -67,9 +82,12 @@
     "sentence": "تقوم الوزارة بوضع الشروط الخاصة بأنواع الرخص، وتحديد إجراءات إصدارها وتجديدها وتمديدها وتحويلها وتعديلها أو التخلي عنها أو عن جزء من موقع الرخصة وفقاً لأحكام النظام وما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/12/1",
@@ -79,9 +97,12 @@
     "sentence": "ويكون تجديدها أو تمديدها بالشروط والأحكام التي يتم الاتفاق عليها مع المرخص له، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/14/1",
@@ -91,9 +112,12 @@
     "sentence": "مع مراعاة ما ورد في المادة (الثالثة عشرة)، يجوز لأي شخص الحصول على أكثر من رخصة، وفقًا للضوابط التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/15/1",
@@ -103,9 +127,12 @@
     "sentence": "يجوز التقدم بطلب للحصول على رخصة لطبقة محددة من الأرض، ويجوز للوزارة وضع قيود على طبقة محددة، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/16/1",
@@ -115,9 +142,12 @@
     "sentence": "مع مراعاة ما تقضي به الأنظمة ذات العلاقة، يجب أن يتوافر في طالب الرخصة الكفاية الفنية والقدرة المالية وفقا لنوع الرخصة المطلوبة، مما يمكنه من القيام بالتزاماته بشكل فعال، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/18/1",
@@ -127,9 +157,12 @@
     "sentence": "دفع رسوم طلب الرخصة واستيفاء المتطلبات الأخرى لمنح هذه الرخصة وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/19/1",
@@ -139,9 +172,12 @@
     "sentence": "للوزارة تحديد أراضٍ أو مناطق بحرية لطرحها للمنافسة، ولا يجوز منح رخص عليها إلا عن طريق المنافسة، وفقاً لأحكام النظام وما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/20/1",
@@ -151,9 +187,12 @@
     "sentence": "لا يعد طلب التحويل نافذاً إلا بعد صدور قرار من الوزارة بذلك.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/22/1",
@@ -163,9 +202,12 @@
     "sentence": "ولا يعتد بالرهن إلا بعد إبلاغ الراهن (المرخص له) الوزارة بتسجيله في سجل الرخص وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/25/1",
@@ -175,9 +217,12 @@
     "sentence": "وإذا أنهيت الرخصة فلا يحق لمن كانت ممنوحة له ولا لذوي العلاقة التقدم -خلال ثلاث سنوات- بطلب الحصول على رخصة أخرى على ذات الموقع أو جزء منه، وتحدد اللوائح الإجراءات المتصلة بإنهاء الرخصة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/26/1",
@@ -187,9 +232,12 @@
     "sentence": "دون إخلال بأي اتفاق سابق مع مالك الأرض، يجب على المرخص له خلال (180) يوماً من تاريخ إنهاء أو انتهاء الرخصة لأي سبب كان، أن يزيل أي مبنى أو مصنع أو آلية أو معدة أو أداة أو مخلفات أو مواد أخرى أو الخام المستخرج أو أي نوع آخر من الممتلكات أياً كان نوعها، سواء أكانت ثابتة أو منقولة، وذلك باستثناء ما ترى الوزارة إبقاءه لمقتضى المصلحة العامة، وتحدد اللوائح الشروط والضوابط لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/31/1",
@@ -199,9 +247,12 @@
     "sentence": "يجوز للمرخص له أن يتخلى عن رخصته أو عن جزء من الموقع الصادر في شأنه الرخصة، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/35/1",
@@ -211,9 +262,12 @@
     "sentence": "على كل طالب رخصة تعدين أو رخصة منجم صغير أو رخصة الأغراض العامة أن يضمن في طلبه دراسة الأثر البيئي والاجتماعي وخطة إعادة تأهيل الموقع والإغلاق وفق ما تحدده اللوائح، ويلتزم بموجبها باتخاذ جميع الوسائل والاحتياطات اللازمة للحفاظ على مصادر المياه والبيئة والحياة الفطرية وحمايتها من أي مخلفات خطرة أو أي ضرر بيئي آخر وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/35/2",
@@ -223,9 +277,12 @@
     "sentence": "على كل طالب رخصة تعدين أو رخصة منجم صغير أو رخصة الأغراض العامة أن يضمن في طلبه دراسة الأثر البيئي والاجتماعي وخطة إعادة تأهيل الموقع والإغلاق وفق ما تحدده اللوائح، ويلتزم بموجبها باتخاذ جميع الوسائل والاحتياطات اللازمة للحفاظ على مصادر المياه والبيئة والحياة الفطرية وحمايتها من أي مخلفات خطرة أو أي ضرر بيئي آخر وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/35/3",
@@ -235,9 +292,12 @@
     "sentence": "وأن يقدم خطة لإدارة الأثر الاجتماعي للأنشطة التي تتضمن المساهمة في تنمية المجتمعات المحلية وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/37/1",
@@ -247,9 +307,12 @@
     "sentence": "تحدد اللوائح مقدار الضمان بحسب طبيعة كل نشاط تعديني، ولا يتم إعادته أو ما تبقى منه إلا بموافقة الجهة المختصة بالبيئة بعد تحققها من التزام المرخص له بخطة إعادة التأهيل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/38/1",
@@ -259,9 +322,12 @@
     "sentence": "تصدر الوزارة رخصة استطلاع مدتها لا تتجاوز سنتين، على أي منطقة يحددها طالب الرخصة، ويجوز تمديدها أو تجديدها لفترة إضافية واحدة مدتها لا تزيد على سنتين، وتحدد اللوائح شروط الرخصة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/38/2",
@@ -271,9 +337,12 @@
     "sentence": "تصدر الوزارة رخصة استطلاع مدتها لا تتجاوز سنتين، على أي منطقة يحددها طالب الرخصة، ويجوز تمديدها أو تجديدها لفترة إضافية واحدة مدتها لا تزيد على سنتين، وتحدد اللوائح شروط الرخصة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/40/1",
@@ -283,9 +352,12 @@
     "sentence": "تصدر الوزارة رخصة كشف، وتحدد مساحة الرخصة ومدتها وتجديدها وفقاً لما يلي:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/40/2",
@@ -295,9 +367,12 @@
     "sentence": "لا تزيد مساحة الموقع على مائة كيلو متر مربع بالنسبة إلى المعادن من الفئتين (أ) و(ب)، ولمدة لا تزيد على خمس سنوات، ويجوز تجديدها لمدد لا تتجاوز خمس سنوات لكل مدة، على ألا تزيد مدة الرخصة ومدد تجديدها على خمس عشرة سنة، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/40/3",
@@ -307,9 +382,12 @@
     "sentence": "لا تزيد مساحة الموقع على خمس كيلو متر مربع بالنسبة إلى المعادن من الفئة (جـ)، ولمدة لا تزيد على سنة واحدة غير قابلة للتجديد، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/42/1",
@@ -319,9 +397,12 @@
     "sentence": "تصدر الوزارة رخصة تعدين، لمدة لا تتجاوز ثلاثين سنة، قابلة للتجديد أو التمديد لمدة أو مدد لا تتجاوز في مجموعها ثلاثين سنة أخرى، على ألا يزيد مجموع سنوات مدة الرخصة ومدد تجديدها أو تمديدها على ستين سنة، وألا تزيد مساحة موقع الرخصة على خمسين كيلو متر مربع، وأن تكون أجزاؤه على شكل تجمعات متجاورة بشكل مقبول للوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/42/2",
@@ -331,9 +412,12 @@
     "sentence": "وفي حال رغبة المرخص له في استغلال المعادن من الفئة (جـ) داخل موقع الرخصة فعليه التقدم بطلب بذلك إلى الوزارة ودفع المقابل المالي لذلك، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/43/1",
@@ -343,9 +427,12 @@
     "sentence": "تصدر الوزارة رخصة منجم صغير لمدة لا تتجاوز عشرين سنة، قابلة للتجديد أو التمديد لمدة أو مدد لا تتجاوز عشرين سنة أخرى، على ألا يزيد مجموع سنوات مدة الرخصة ومدد تجديدها أو تمديدها على أربعين سنة، وأن تكون أجزاؤه على شكل تجمعات متجاورة بشكل مقبول للوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/43/2",
@@ -355,9 +442,12 @@
     "sentence": "وتقتصر الرخصة على بعض معادن الفئتين (أ) و(ب)، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/44/1",
@@ -367,9 +457,12 @@
     "sentence": "تصدر الوزارة رخصة محجر مواد بناء لمدة لا تتجاوز عشر سنوات، قابلة للتمديد لمدة أو مدد لا يتجاوز كل منها خمس سنوات، على ألا تزيد مساحة موقع الرخصة على كيلو متر مربع، وأن تكون أجزاؤه متماسكة بشكل مقبول للوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/44/2",
@@ -379,9 +472,12 @@
     "sentence": "وتقتصر الرخصة على المعادن من الفئة (جـ)، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/45/1",
@@ -391,9 +487,12 @@
     "sentence": "دون إخلال بأحكام المادة (الثانية والثلاثين) من النظام، تخول رخصة الاستغلال حاملها الاستثمار في عمليات التعدين واستخراج الخامات والمعادن، بما فيها أي نشاط مباشر أو غير مباشر لازم لتحقيق أهداف الاستثمار التعديني، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/45/2",
@@ -403,9 +502,12 @@
     "sentence": "ب- نقل وبيع المعادن والخامات في حالتها الأصلية أو بعد تنقيتها، وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/45/3",
@@ -415,9 +517,12 @@
     "sentence": "د- تصدير عينات غير تجارية وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/47/1",
@@ -427,9 +532,12 @@
     "sentence": "إذا لم يرغب المرخص له في تجديد أو تمديد الرخصة، وكان في حاجة إلى المرافق الموجودة في موقع الرخصة لاستخدامها كونها جزءًا مكملاً لعمليات التعدين في موقع رخصة أخرى، فيجوز للوزارة السماح له بذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/1",
@@ -439,9 +547,12 @@
     "sentence": "ثانياً: يدفع مقابلاً مالياً لكل طن من الخام المنتج أو نسبة من صافي الإيرادات الناتجة من النشاط المحدد في الرخصة، وفقاً لما تحدده اللوائح وبعد الاتفاق مع وزارة المالية، ويعفى في السنوات الخمس الأولى من تاريخ صدور الرخصة من دفع قيمة هذا المقابل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/2",
@@ -451,9 +562,12 @@
     "sentence": "يدفع -إضافة لضريبة الدخل- مقابلاً ماليًا لكل طن من الخام المنتج أو نسبة من صافي الإيرادات الناتجة من النشاط المحدد في الرخصة، وفقاً لما تحدده اللوائح وبعد الاتفاق مع وزارة المالية، ويعفى في السنوات الخمس الأولى من تاريخ صدور الرخصة من دفع قيمة هذا المقابل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/3",
@@ -463,9 +577,12 @@
     "sentence": "بالإضافة إلى مستحقات الزكاة وضريبة الدخل والمستحقات الأخرى للجهات المعنية، يدفع حامل رخص الاستغلال لفئات المعادن (ب) و(جـ) مقابلاً مالياً للاستغلال تحدده اللوائح بعد الاتفاق مع وزارة المالية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/4",
@@ -475,9 +592,12 @@
     "sentence": "للوزير -بعد الاتفاق مع وزير المالية- تخفيض قيمة المقابل المالي لأي معدن أو خليط منه إذا تمت معالجته داخل الدولة وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/5",
@@ -487,9 +607,12 @@
     "sentence": "3- تحدد اللوائح قيمة الأجور السطحية للأراضي المملوكة للدولة، والمقابل المالي للرخص الأخرى والخدمات بعد الاتفاق مع وزارة المالية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/54/1",
@@ -499,9 +622,12 @@
     "sentence": "ويصدر الوزير -بالاتفاق مع وزير المالية- لائحة تتضمن آلية تخصيص هذه المبالغ أو بعضها لقطاع التعدين والخدمات والجهات المرتبطة بها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/55/1",
@@ -511,9 +637,12 @@
     "sentence": "يكون رأس مال الشركات المشار إليها في الفقرة (1) من هذه المادة من موارد صندوق التعدين المشار إليه في المادة (الرابعة والخمسين) وفقاً لقرار يصدر من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/57/1",
@@ -523,9 +652,12 @@
     "sentence": "مع مراعاة ما ورد في الفقرة (1) من هذه المادة، تكوّن لجنة أو أكثر بقرار من الوزير من خمسة من المختصين يكون من بينهم عضو مؤهل تأهيلاً شرعياً أو نظامياً وآخر مالياً وآخر فنياً، تتولى النظر في المخالفات وتقرير العقوبات المنصوص عليها في الفقرة (2) من المادة (السادسة والخمسين) عدا ما يأتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/57/2",
@@ -535,9 +667,12 @@
     "sentence": "أ‌- عقوبة إنهاء الرخصة فتكون بقرار من الوزير بناءً على توصية مسببة من اللجنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/57/3",
@@ -547,9 +682,12 @@
     "sentence": "ويجوز تظلم صاحب الشأن من القرارات الصادرة في حقه أمام المحكمة الإدارية خلال (60) يوماً من تاريخ إبلاغه بالقرار، ويصدر الوزير القواعد المنظمة لعمل تلك اللجان ومكافآت أعضائها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/60/1",
@@ -559,9 +697,12 @@
     "sentence": "على الوزارة -وفقاً لما تحدده اللوائح وبالوسيلة التي تراها مناسبة- أن تنشر النص الكامل لكل مما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/62/1",
@@ -571,8 +712,11 @@
     "sentence": "يصدر الوزير اللوائح، وتنشر في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-mining-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   }
 ]

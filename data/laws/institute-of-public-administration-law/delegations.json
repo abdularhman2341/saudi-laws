@@ -43,9 +43,12 @@
     "sentence": "المادة السادسة عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (543) وتاريخ 1439/10/19هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-543-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "institute-of-public-administration-law/9/1",

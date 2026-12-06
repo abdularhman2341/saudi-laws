@@ -7,9 +7,12 @@
     "sentence": "5 - الجهات ذات العلاقة : الجهات التي لها علاقة بحماية الطفل، وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-child-protection-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-e5b409cd70"
   },
   {
     "id": "child-protection-law/7/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-child-protection-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-e5b409cd70"
   },
   {
     "id": "child-protection-law/22/1",
@@ -31,9 +37,12 @@
     "sentence": "3 - تحدد اللائحة إجراءات التبليغ عن حالات الإيذاء والإهمال وكيفية التعامل معها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-child-protection-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-e5b409cd70"
   },
   {
     "id": "child-protection-law/24/1",
@@ -43,8 +52,11 @@
     "sentence": "يصدر وزير الشؤون الاجتماعية اللائحة خلال (تسعين) يومًا من تاريخ نشر هذا النظام في الجريدة الرسمية، بعد التنسيق مع وزارة الداخلية ووزارة التربية والتعليم ووزارة الصحة وهيئة حقوق الانسان والجهات الأخرى ذات العلاقة كلٌّ فيما يخصه، ويعمل بها من تاريخ العمل بهذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-child-protection-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-e5b409cd70"
   }
 ]

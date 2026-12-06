@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-mewa-organic-agriculture-law-er/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يكون للموظفني الذين يyصدر بتحديدهم قرار من الوزير 5صفة م�أموري الzضبط و�إثبات ما يقع من خمالفات لأحكام هذا",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-organic-agriculture-law-er/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "جلنة (�أو �أكرث) من ثالثة �أعzضاء على الأقل يكون من بينهم مwستxشار نظامي، للنظر يف خمالفات-بقرار من الوزير – تكوّن",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-organic-agriculture-law-er/16/2",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "ويعتمد الوزير",
+    "sentence": "�أحكام هذا النظام والئحته وتقرير العقوبات املنا3سبة، ويعتمد الوزير قرارات اللجنة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-organic-agriculture-law-er/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "الxشروط التي تعتمدها الوزارة واملتعلقة بنxشاط الزراعة العzضوية:معايري نxشاط الزراعة العzضوية",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-organic-agriculture-law-er/17/2",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "بقرار من معايل الوزير",
+    "sentence": "تûشكل جلنة بقرار من معايل الوزير من ثالثة �أعضاء �أحدهم قانوين و�آخرين من املختüصني بالزراعة العضوية للنظر يف",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mewa-organic-agriculture-law-er/17/3",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "ويعتمد الوزير",
+    "sentence": "خمالفات هذا النظام والئحته التنفيذية وتقدير العقوبة املناSسبة، ويعتمد الوزير قرار اللجنة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

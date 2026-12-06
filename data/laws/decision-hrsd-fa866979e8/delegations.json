@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-hrsd-fa866979e8/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "صادر بقرار معالي وزير الموارد البشرية والتنمية الاجتماعية رقم 73483 وتاريخ 30/4/1444هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-fa866979e8/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار معالي وزير",
+    "sentence": "التشغيل والصيانة، وبناء على ذلك فقد صدر قرار معالي وزير الموارد البشرية والتنمية الاجتماعية رقم (83956) وتاريخ 27 / 4/ 1441 هـــ باعتماد",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-fa866979e8/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار معالي وزير",
+    "sentence": "في نماذج العقود الخاصـــة بنظام المنافســـات والمشـــتريات الحكومية وقد صـــدر قرار معالي وزير الموارد البشـــرية والتنمية الاجتماعية رقم",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-fa866979e8/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجـب قرار مجلس الوزراء",
+    "sentence": "تصـــنيف معتمـد بموجـب قرار مجلس الوزراء رقم (660)، وتـاريخ 24 / 10 / 1441 هـــــــ، ويعـد نظـامـاً؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-fa866979e8/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "إدارة تنفيذ المبادرات المرتبطة بقرار مجلس الوزراء رقم (337) وتاريخ 25 / 1 / 1439 هـ مع اللجنة التوجيهية لتوطين عقود التشغيل",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

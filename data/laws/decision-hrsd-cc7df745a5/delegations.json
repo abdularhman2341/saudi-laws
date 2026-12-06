@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-cc7df745a5/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير العمل والتتمية الاجتماعية؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-cc7df745a5/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير العمل والتنمية الاجتماعية؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-f57399ba12/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار يصدره المجلس",
+    "sentence": "قرار الاعتماد: قرار يصدره المجلس لاعتماد الفرد/ المنشأة، بعد استيفاء متطلبات الاعتماد في المسار المتقدم عليه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f57399ba12/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار يصدره المجلس",
+    "sentence": "قرار رفض طلب الترخيص/ الاعتماد: قرار يصدره المجلس عند رفض قبول المتقدم، سواء كان فرداً أو منشأة، ممن لم يستوف متطلبات الترخيص أو الاعتماد في المسار المُتَقدم عليه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f57399ba12/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار يصدره المجلس",
+    "sentence": "قرار تعليق الترخيص/ الاعتماد: قرار يصدره المجلس للمُرخص/ المُعتمد، سواء كان فرداً أو منشأة، في حالات محددة يترتب عليها تعليق الترخيص/ الاعتماد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f57399ba12/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار يصدره المجلس",
+    "sentence": "قرار إلغاء الترخيص/ الاعتماد: قرار يصدره المجلس للمُرخص/ المُعتمد، سواء كان فرداً أو منشأة، في حالات محددة يترتب عليها إلغاء الترخيص/ الاعتماد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f57399ba12/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار يصدره المجلس",
+    "sentence": "قرار شطب الترخيص/ الاعتماد: قرار يصدره المجلس للمُرخص/ المُعتمد، سواء كان فرداً أو منشأة، في حالات محددة يترتب عليها شطب الترخيص/ الاعتماد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

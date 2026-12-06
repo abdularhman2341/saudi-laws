@@ -55,7 +55,8 @@ def to_law(d: dict, issuer_dir: str) -> dict:
         "source": {"name": d.get("issuer") or issuer_dir, "url": d.get("source_url"), "sha256": d.get("sha256"),
                    "fetched_at": d.get("fetched_at")},
         "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
-        "warnings": ([] if any(a["text"].strip() for a in articles) else ["decision text not extracted"])
+        "warnings": ([] if any(a["text"].strip() for a in articles) else ["decision text not extracted"]
+                     + ([] if articles else ["article 1: no text on the source page"]))
                     + [f"article {a['num']}: no text on the source page" for a in articles if not a["text"].strip()],
         "articles": articles or [{"num": "1", "seq": 1, "label": "نص القرار", "text": "", "changed": False,
                                   "status": "in_force", "amendments": []}],

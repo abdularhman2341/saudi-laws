@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-mc-cae1c5ceea/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها الوزير",
+    "sentence": "قواعد إدارة الاجتماعات: قواعد يصدرها الوزير لإدارة الاجتماعات المتعلقة بإجراءات الإفلاس.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-cae1c5ceea/97/1",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "۱ -\tيصدر الوزير -بالتنسيق مع وزير العدل- القواعد المنظمة لإجراءات الإفلاس العابرة للحدود.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-cae1c5ceea/97/2",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "۲ -\tيصدر الوزير قواعد إدارة الاجتماعات.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-cae1c5ceea/97/3",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "۳ -\tيصدر وزير العدل بالاتفاق مع المجلس الأعلى للقضاء القواعد المنظمة لإجراءات قضايا الإفلاس، على أن تتضمن إجراءات النظر في الطلبات وإصدار الأحكام والقرارات والاعتراض عليها ونفاذها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-cae1c5ceea/97/4",
+    "num": "97",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "٤ -\tيصدر وزير العدل -بالتنسيق مع لجنة الإفلاس- قواعد أتعاب الأمناء والخبراء.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

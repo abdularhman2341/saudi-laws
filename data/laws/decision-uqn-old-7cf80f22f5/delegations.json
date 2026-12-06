@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-7cf80f22f5/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الإدارة",
+    "sentence": "المعتمدة بقرار مجلس الإدارة (10/م/2025/9/7) وتاريخ 02 /04 /1447هـ",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7cf80f22f5/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "استناداً إلى الفقرة رقم (7) من المادة (العاشرة) من تنظيم مركز التأمين الصحي الوطني الصادر بقرار مجلس الوزراء رقم (469) بتاريخ (19 /8 /1443هـ)، والتي نصّت على:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

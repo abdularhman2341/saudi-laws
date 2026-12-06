@@ -7,9 +7,12 @@
     "sentence": "الجهة المختصة: الوزارة، أو أي من المراكز الوطنية لقطاع البيئة، كل بحسب اختصاصه، ووفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "\" الجهة المختصة: الوزارة، أو أي من المراكز الوطنية لقطاع البيئة، أو المؤسسة العامة للمحافظة على الشعب المرجانية والسلاحف في البحر الأحمر، كل بحسب اختصاصه، ووفقاً لما تحدده اللوائح\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/3/1",
@@ -31,9 +37,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/7/1",
@@ -55,9 +67,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/8/1",
@@ -67,9 +82,12 @@
     "sentence": "التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/8/2",
@@ -79,9 +97,12 @@
     "sentence": "وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/8/3",
@@ -91,9 +112,12 @@
     "sentence": "وضع برامج وأجهزة للرصد والقياس والرقابة على جودة الأوساط البيئية، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/8/4",
@@ -103,9 +127,12 @@
     "sentence": "لمراجعتها ومطابقتها، وتحديد تجاوزات المقاييس والمعايير والاشتراطات، وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/8/5",
@@ -115,9 +142,12 @@
     "sentence": "تزويد الجهة المختصة بدراسة التدقيق البيئي، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/8/6",
@@ -127,9 +157,12 @@
     "sentence": "إعادة تأهيل الأوساط البيئية المتدهورة جراء ممارسته لأنشطته، وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/9/1",
@@ -139,9 +172,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/10/1",
@@ -151,9 +187,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/10/2",
@@ -163,9 +202,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/10/3",
@@ -175,9 +217,12 @@
     "sentence": "وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/11/1",
@@ -187,9 +232,12 @@
     "sentence": "في الآبار الجوفية أو أي وسط بيئي، دون الحصول على تصريح، وذلك وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/13/1",
@@ -199,9 +247,12 @@
     "sentence": "تنشأ -بقرار من الوزير- المنتزهات الوطنية والبرية والجيولوجية على أرض غير مملوكة ملكية خاصة وليس لأحد عليها حق اختصاص أو حجز أو امتياز.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/13/2",
@@ -211,9 +262,12 @@
     "sentence": "وذلك وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/13/3",
@@ -223,9 +277,12 @@
     "sentence": "للجهة المختصة -وفق ضوابط تحددها اللوائح- استثمار المنتزهات الوطنية والبرية والجيولوجية، وتنظيم الاستثمار فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/14/1",
@@ -235,9 +292,12 @@
     "sentence": "الحصول على تصريح، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/15/1",
@@ -247,9 +307,12 @@
     "sentence": "الحصول على ترخيص وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/16/1",
@@ -259,9 +322,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تبينه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/16/2",
@@ -271,9 +337,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/17/1",
@@ -283,9 +352,12 @@
     "sentence": "وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/20/1",
@@ -295,9 +367,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/21/1",
@@ -307,9 +382,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/21/2",
@@ -319,9 +397,12 @@
     "sentence": "دون الحصول على تصريح أو ترخيص، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/22/1",
@@ -331,9 +412,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/24/1",
@@ -343,9 +427,12 @@
     "sentence": "تحدد اللوائح الضوابط اللازمة لما ورد في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/26/1",
@@ -355,9 +442,12 @@
     "sentence": "واستثناء من ذلك، يجوز في حالات محددة قتل تلك الكائنات، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/27/1",
@@ -367,9 +457,12 @@
     "sentence": "وتحدد اللوائح الضوابط اللازمة لذلك، بما فيها وسائل الصيد المسموح باستخدامها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/28/1",
@@ -379,9 +472,12 @@
     "sentence": "دون الحصول على ترخيص، وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/29/1",
@@ -391,9 +487,12 @@
     "sentence": "تنشأ المناطق المحمية -بقرار من مجلس الوزراء بناءً على اقتراح الجهة المختصة- على أرض غير مملوكة ملكية خاصة وليس لأحد عليها حق اختصاص أو امتياز أو حجز، وفي حالة وجود أي من ذلك، تُعدل خارطة المنطقة المحمية، أو يختار بديل عنها، ما لم يتنازل صاحب الحق عن حقه؛",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/29/2",
@@ -403,9 +502,12 @@
     "sentence": "وذلك وفقاً لما تُبيّنه اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/29/3",
@@ -415,9 +517,12 @@
     "sentence": "للجهة المختصة -وفق ضوابط تحددها اللوائح- استثمار المناطق المحمية، وتنظيم الاستثمار فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/30/1",
@@ -547,9 +652,12 @@
     "sentence": "يُصدر الوزير -بالتنسيق مع الجهة المختصة- بقرار منه جداول تصنيف للمخالفات وتحديد للعقوبات ضمن حدها المنصوص عليه في هذه المادة؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/39/1",
@@ -559,9 +667,12 @@
     "sentence": "لجان تكوَّن كل منها بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، وتُكوَّن كل منها من عدد لا يقل عن ثلاثة أعضاء.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/39/2",
@@ -571,9 +682,12 @@
     "sentence": "ويحدد قرار تشكيل كل لجنة من يتولى رئاستها على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، ويعتمد الوزير أو رئيس مجلس إدارة المركز المختص -بحسب الأحوال- قراراتها الصادرة بالغرامة التي تتجاوز (5.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/39/3",
@@ -583,9 +697,12 @@
     "sentence": "تُحدد اللوائح قواعد عمل اللجان وإجراءاتها، ومكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/43/1",
@@ -595,9 +712,12 @@
     "sentence": "يجب على المخالف إزالة الآثار المترتبة على المخالفة وإعادة التأهيل ودفع التعويضات، وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/44/1",
@@ -607,9 +727,12 @@
     "sentence": "وتحدد اللوائح الإجراءات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/47/1",
@@ -619,9 +742,12 @@
     "sentence": "تُحدد اللوائح ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-environment-law-fees-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-environment-law-marine-er, decision-uqn-a59fcefe7a, decision-uqn-d3fb69e23a"
   },
   {
     "id": "environment-law/48/1",

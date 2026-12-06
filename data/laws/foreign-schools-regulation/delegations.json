@@ -7,9 +7,12 @@
     "sentence": "تنظم هذه اللائحة وضع المدارس الأجنبية الخاصة بالجاليات المقيمة في المملكة، لتوفير التعليم المناسب لأولادها، ضمن ضوابط محددة، وبما يحقق مواصلة تعليمهم عند عودتهم إلى بلدانهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-220-1424",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "foreign-schools-regulation/5/1",
@@ -19,9 +22,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (220) وتاريخ 10/ 8/ 1424هـ ، بحيث تصبح المادة بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-220-1424",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "foreign-schools-regulation/17/1",
@@ -31,9 +37,12 @@
     "sentence": "تكون بالوزارة لجنة بقرار من الوزير برئاسة وكيل الوزارة وعضوية كل من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-220-1424",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "foreign-schools-regulation/18/1",
@@ -43,8 +52,11 @@
     "sentence": "توقع العقوبة بقرار من الوزير بناءً على ما توصي به اللجنة المنصوص عليها في المادة السابعة عشرة من هذه اللائحة، ويجوز التظلم من القرارات الصادرة بعقوبة الغرامة أو إلغاء الترخيص أمام ديوان المظالم.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-220-1424",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

@@ -19,9 +19,12 @@
     "sentence": "- تعديل الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (514) وتاريخ 1447/7/24هـ، وذلك بإحلال عبارة \"نائب وزير التعليم\" محل عبارة \"نائب وزير التعليم للجامعات والبحث والابتكار\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-514-1447",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "universities-law/19/1",

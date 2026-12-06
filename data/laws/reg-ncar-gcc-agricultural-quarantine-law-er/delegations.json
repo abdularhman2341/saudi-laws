@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reg-ncar-gcc-agricultural-quarantine-law-er/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من الوزير",
+    "sentence": "تشكل بقرار من الوزير لجنة أو لجان للحجر الزراعي يكون من مهامها ما يلي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-gcc-agricultural-quarantine-law-er/75/1",
+    "num": "75",
+    "found_in": "text",
+    "phrase": "يحددها المفتش.\r\nاللائحة التنفيذية",
+    "sentence": "بالمواد والطرق التي يحددها المفتش.\r\nاللائحة التنفيذية لنظام ر قانون ) الحجر الزراعي 0 :",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-gcc-agricultural-quarantine-law-er/9~2~2/1",
+    "num": "9~2~2",
+    "found_in": "text",
+    "phrase": "يعتمد وزير",
+    "sentence": "رابعاً: يعتمد وزير الزراعة قرار اللجنة ؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

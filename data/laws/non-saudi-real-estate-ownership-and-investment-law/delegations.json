@@ -7,9 +7,12 @@
     "sentence": "ثالثاً : تعتمد العقوبات المشار إليها سابقا بقرار من وزير الداخلية .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-rega-non-saudi-real-estate-ownership-and-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "non-saudi-real-estate-ownership-and-investment-law/8/1",
@@ -19,9 +22,12 @@
     "sentence": "\" المادة التاسعة : تصدر اللائحة التنفيذية لهذا النظام بقرار من مجلس الوزراء.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-rega-non-saudi-real-estate-ownership-and-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "non-saudi-real-estate-ownership-and-investment-law/8/2",
@@ -31,8 +37,11 @@
     "sentence": "\" المادة التاسعة : تصدر اللائحة التنفيذية لهذا النظام بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-rega-non-saudi-real-estate-ownership-and-investment-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

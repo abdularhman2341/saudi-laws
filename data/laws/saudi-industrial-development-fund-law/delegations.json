@@ -19,9 +19,12 @@
     "sentence": "- إحلال عبارة \" تنظيماً بصندوق التنمية الوطني\" محل عبارة \"إدارياً بوزير الطاقة والصناعة والثروة المعدنية\" الواردة في عجز هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (132) وتاريخ 1439/3/3هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-132-1439-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-132-1439-3, reg-ncar-dec-132-1439-4, reg-ncar-dec-132-1439-5"
   },
   {
     "id": "saudi-industrial-development-fund-law/5/1",
@@ -91,8 +94,11 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (132) وتاريخ 1439/3/3هـ، لتكون بالنص الآتي: \"يرفع مجلس إدارة الصندوق إلى صندوق التنمية الوطني تقريراً عن أعمال الصندوق وحساباته مصدقاً عليه من المراجعين القانونيين؛",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-132-1439-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-132-1439-3, reg-ncar-dec-132-1439-4, reg-ncar-dec-132-1439-5"
   }
 ]

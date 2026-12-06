@@ -7,9 +7,12 @@
     "sentence": "بمقتضى عقد أو اتفاقية تنظم العلاقة بين الهيئة والمرخص له.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/3/1",
@@ -19,9 +22,12 @@
     "sentence": "يجب قبل ممارسة أي نشاط من أنشطة الإعلام المرئي والمسموع الحصول على ترخيص بذلك، وفقاً لما ورد في النظام، وما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/4/1",
@@ -31,9 +37,12 @@
     "sentence": "يخضع العاملون في مجال الإعلام المرئي والمسموع لأحكام النظام ولائحته، ولضوابط أداء المهنة للعاملين في هذا المجال، التي تضعها الهيئة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/5/1",
@@ -43,9 +52,12 @@
     "sentence": "بالزي الساتر والمظهر المحتشم، وتحدد اللائحة مواصفاته ودرجات ستره بما يتوافق مع الشريعة الإسلامية، والأعراف السائدة بخصوص زي المرأة في المملكة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/6/1",
@@ -55,9 +67,12 @@
     "sentence": "8- التقيد بما تعتمده الهيئة في حالات الطوارئ والكوارث.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/6/2",
@@ -67,9 +82,12 @@
     "sentence": "وفقاً للأنظمة، وما تعتمده الهيئة في هذا الشأن.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/6/3",
@@ -79,9 +97,12 @@
     "sentence": "وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/6/4",
@@ -91,9 +112,12 @@
     "sentence": "11- التقيد بالقرارات التي تصدرها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/7/1",
@@ -103,9 +127,12 @@
     "sentence": "بموافقة مجلس الوزراء بناء على توصية من الهيئة، وتحدد اللائحة الشروط والضوابط الخاصة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/8/1",
@@ -115,9 +142,12 @@
     "sentence": "وتحدد اللائحة أنواع التراخيص، والمعايير، والشروط، والإجراءات الخاصة بكل نوع منها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/9/1",
@@ -127,9 +157,12 @@
     "sentence": "إلا بموافقة الجهة التي أصدرته، وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/10/1",
@@ -139,9 +172,12 @@
     "sentence": "يضع المجلس قواعد تحديد المقابل المالي لإصدار التراخيص، وما تقدمه الهيئة من خدمات بموجب النظام واللائحة، وآلية تحصيله.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/12/1",
@@ -151,9 +187,12 @@
     "sentence": "وفقاً لضوابط تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/12/2",
@@ -163,9 +202,12 @@
     "sentence": "2- تعمل الهيئة على تسوية الخلافات بين المرخص لهم، أو بينهم وبين المستفيدين، وتحدد اللائحة إجراءات تسوية هذه الخلافات؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/13/1",
@@ -175,9 +217,12 @@
     "sentence": "من أجل الحصول على موافقتها قبل بثه أو عند إعادة بثه، وتحدد اللائحة الإجراءات والشروط المتعلقة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/14/1",
@@ -187,9 +232,12 @@
     "sentence": "1- مع مراعاة ما قضى به نظام المنافسة، يحظر على المرخص لهم القيام بما يؤثر سلباً على سوق البث، وإعادة البث، أو الإنتاج الإعلامي المرئي أو المسموع، أو أي أمر يتصل بذلك، وتحدد اللائحة الضوابط التي تنظم ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/14/2",
@@ -199,9 +247,12 @@
     "sentence": "2- يحظر تشفير المحتوى الإعلامي المتعلق بالمناسبات ذات الطابع الوطني التي تحددها الهيئة، وذلك وفقاً للقواعد والإجراءات التي ترد في اللائحة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/15/1",
@@ -211,9 +262,12 @@
     "sentence": "على الهيئة اتخاذ الإجراءات القانونية اللازمة في شأن المحتوى الإعلامي المخالف الذي يبث عبر قنوات أجنبية -غير مرخصة من الهيئة- ويتم استقباله داخل المملكة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/17/1",
@@ -223,9 +277,12 @@
     "sentence": "3- تضاعف الغرامة المحكوم بها أو المقررة في حال تكرار المخالفة، أو استمرارها، أو عدم تصحيحها خلال المهلة التي تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/18/1",
@@ -235,9 +292,12 @@
     "sentence": "1- إيقاع الغرامة المنصوص عليها في الفقرة (1/أ) من المادة (السابعة عشرة) من النظام -على مخالفات أحكام النظام واللائحة- بما لا يزيد على مليون ريال، وتحدد اللائحة المخالفات الموجبة لهذه الغرامة، والإجراءات والضوابط المتعلقة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/20/1",
@@ -247,9 +307,12 @@
     "sentence": "2- ما تصدره الهيئة في شأن ايقاف البث، أو تعليق الترخيص احترازيًّا، وفقاً للفقرة (2) من المادة (الثامنة عشرة) من النظام.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/21/1",
@@ -259,9 +322,12 @@
     "sentence": "فتتخذ الهيئة ما يلزم لضمان عدم الإضرار بمصالح العاملين وحفظ حقوقهم وفقاً للقواعد والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "audiovisual-media-law/23/1",
@@ -271,8 +337,11 @@
     "sentence": "يصدر الوزير اللائحة -بناء على اقتراح من المجلس- خلال (تسعين) يوماً من تاريخ العمل بالنظام، وتنشر في الجريدة الرسمية، ويصدر كذلك القرارات اللازمة لتنفيذ أحكامه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-audiovisual-media-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

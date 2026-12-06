@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-mc-0073a29090/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرر المحافظ",
+    "sentence": "بعد دراسة الطلب لدى الهيئة، ووفقًا للمعطيات وما تفتضيه المصلحة العامة يقرر المحافظ (أو من ينيبه) ما يراه مناسبًا.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-0073a29090/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر رئيس المجلس",
+    "sentence": "يصدر رئيس المجلس قرارًا بفقدان العضو عضويته، ويكون قراره نهائيًّا وفق بنود هذه المادة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-0073a29090/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس المجلس",
+    "sentence": "يشكل بقرار من رئيس المجلس لجنة للنظر في الاعتراضات والطعون في نتائج الانتخابات، تتكون من ثلاثة من أعضاء مجلس الإدارة ومستشار نظامي من مجلس الغرف.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-0073a29090/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "يصدر المحافظ",
+    "sentence": "يصدر المحافظ (أو من ينيبه) قرارًا بتسمية رئيس مجلس الأعمال ونائبيه.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-0073a29090/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس المجلس",
+    "sentence": "تشكل بقرار من رئيس المجلس- بعد التنسيق مع الهيئة- لجنة استشارية برئاسته وعضوية الأمانة وعدد من رؤساء مجالس الأعمال السعودية والهيئة والجهات الحكومية ذات العلاقة، وتجتمع هذه اللجنة بدعوة من رئيسها أو من المحافظ (أو من ينيبه)، مرة واحدة على الأقل كل سنة، على أن يدعى إلى الاجتماع قبل شهر من تاريخه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

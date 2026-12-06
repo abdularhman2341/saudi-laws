@@ -19,9 +19,12 @@
     "sentence": "- إحلال عبارة \"الرئيس التنفيذي\" محل عبارة \"مدير عام البنك\" أينما وردت في النظام، بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "social-development-bank-law/2/1",
@@ -79,9 +82,12 @@
     "sentence": "- إضافة الفقرات (و ، ز ، ح) إلى هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "social-development-bank-law/6/1",
@@ -199,9 +205,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ، وذلك بإضافة فقرة فرعية للفقرة (أ) بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-790-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-790-1441-3, reg-ncar-dec-790-1441-4, reg-ncar-dec-790-1441"
   },
   {
     "id": "social-development-bank-law/9/1",
@@ -235,9 +244,12 @@
     "sentence": "- حذف عبارة \"واللوائح المالية، والإدارية\" الواردة في عجز الفقرة (أ) من هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   },
   {
     "id": "social-development-bank-law/10/1",
@@ -319,8 +331,11 @@
     "sentence": "- إضافة فقرة تحمل الرقم (3) الى هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ،لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-182-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-182-1441"
   }
 ]

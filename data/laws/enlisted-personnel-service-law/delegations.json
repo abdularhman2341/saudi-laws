@@ -7,9 +7,12 @@
     "sentence": "هـ- الفرد الفني: هو كل فرد يقوم بأعمال خاصة تستلزم اختصاصا أو مهاره فنية وفقاً لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "و- أن تتوفر في الفرد الفني المؤهلات التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/8/1",
@@ -31,9 +37,12 @@
     "sentence": "تجوز ترقية الفرد ما عدا رئيس الرقباء من الرتبة الأدنى إلى الرتبة الأعلى التي تليها مباشرة بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "يجوز بصورة استثنائية وفقاً لما تحدده اللائحة التنفيذية منح الفرد الأقدمية لا تزيد عن سنة أو ترقيته للرتبة التي تلي رتبته دون التقيد بشروط الترقية ما عدا الشاغر إذا قام بأعمال مجيده غير عادية في الميدان أو في الخدمة العسكرية ويتم ذلك بقرار من الوزير أما رئيس الرقباء فتتم ترقيته بأمر من القائد الأعلى للقوات المسلحة بناء على توصية الوزير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/10/2",
@@ -55,9 +67,12 @@
     "sentence": "يجوز بصورة استثنائية وفقاً لما تحدده اللائحة التنفيذية منح الفرد الأقدمية لا تزيد عن سنة أو ترقيته للرتبة التي تلي رتبته دون التقيد بشروط الترقية ما عدا الشاغر إذا قام بأعمال مجيده غير عادية في الميدان أو في الخدمة العسكرية ويتم ذلك بقرار من الوزير أما رئيس الرقباء فتتم ترقيته بأمر من القائد الأعلى للقوات المسلحة بناء على توصية الوزير.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/16/1",
@@ -67,9 +82,12 @@
     "sentence": "يستحق الفرد الفني علاوة فنية بموجب جدول العلاوات الفنية المرفق بهذا النظام ولا يجوز الجمع بين فنيتين وتحدد اللائحة التنفيذية شروط منح هذه العلاوة وتصنيفها وفق التخصصات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/16/2",
@@ -79,9 +97,12 @@
     "sentence": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/56) وتاريخ 1397/9/20هـ، لتصبح بالنص الآتي: \"يستحق الافراد علاوات فنية بموجب جدول العلاوات الفنية المرفق بهذا النظام، ويجوز الجمع بين علاوتين فنيتين فقط إذا قام بعملهما معا وتحدد اللائحة التنفيذية شروط منح هذه العلاوات وتصنيفها وفق التخصصات\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-56-1397",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "enlisted-personnel-service-law/18/1",
@@ -91,9 +112,12 @@
     "sentence": "تصرف للفرد الذي يعمل في المناطق النائية علاوة وفقاً لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/21/1",
@@ -103,9 +127,12 @@
     "sentence": "أ- يجوز في الحالات الاستثنائية صرف بدل الاعاشة نقداً للفراد الذين تمنعهم واجباتهم الرسمية من تناول الاعاشة طهياً أو الذين يتعذر تقديمها لهم طهياً ويصدر بتحديد هذه الحالات قرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/21/2",
@@ -115,9 +142,12 @@
     "sentence": "د- تحدد اللائحة التنفيذية مقدار بدل الاعاشة النقدي للأفراد.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/22/1",
@@ -127,9 +157,12 @@
     "sentence": "بدل السكن: يصرف للفرد شهرياً بدل سكن نقدي وفقاً لما تحدده اللائحة التنفيذية وعند تأمين سكن عائلة الفرد يدفع الفرد مقابل ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/22/2",
@@ -139,9 +172,12 @@
     "sentence": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/56) وتاريخ 1397/9/20هـ، و ضم بدل السكن والمحدد في اللائحة التنفيذية لهذا النظام الى الراتب الأساسي ففرد ويعدل سلم الرواتب والعلاوات للأفراد تبعاً لذلك و يستبدل نص هذه المادة إلى النص الآتي: \"يصرف للفرد بدل انتقال شهري وفقا لما تحدده اللائحة التنفيذية\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-56-1397",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "enlisted-personnel-service-law/23/1",
@@ -151,9 +187,12 @@
     "sentence": "أ- تصرف يومية ميدان وفقاً لما تحدده اللائحة التنفيذية للأفراد المرابطين في الخطوط الأمامية داخل المملكة وخارجها كما تصرف للأفراد المشتركين في المناورات والتمرينات الجماعية المشتركة والاعمال الميدانية والمشاريع التدريبية ويراعى في صرف هذه اليومية ما يلي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/23/2",
@@ -163,9 +202,12 @@
     "sentence": "أن يستند في صرف يوميات الميدان بالنسبة للمناورات والتمرينات الجماعية والمشاريع على قرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/24/1",
@@ -175,9 +217,12 @@
     "sentence": "يصرف للأفراد العاملين في الخارج بالملحقيات العسكرية أو ما في حكمها بدل تشغيل وبدل تهيئة سفر وبدل تنقلات وفق الأحكام التي تقررها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/25/1",
@@ -187,9 +232,12 @@
     "sentence": "يصرف للفرد بقرار من الوزير مكافأة وفقاً لما تحدده اللائحة التنفيذية في الحالات التالية:",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/25/2",
@@ -199,9 +247,12 @@
     "sentence": "يصرف للفرد بقرار من الوزير مكافأة وفقاً لما تحدده اللائحة التنفيذية في الحالات التالية:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/28/1",
@@ -211,9 +262,12 @@
     "sentence": "يصرف للفرد بدل ترحيل وفقاً للأحكام التي تحددها اللائحة التنفيذية وذلك في حالة تعيينه لأول مره في الخدمة أو نقله من بلد لآخر داخل المملكة أو نقله من داخل المملكة إلى خارجها أو العكس أو من جهة إلى أخرى خارج المملكة أو في حالة ابتعاثه أو الحاقه لمدة تزيد عن ستة أشهر.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/28/2",
@@ -223,9 +277,12 @@
     "sentence": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/ 34) وتاريخ 1428/4/7هـ، لتكون بالنص الآتي: \"يصرف للفرد بدل ترحيل وفقاً للأحكام التي تحددها اللائحة التنفيذية، وذلك عند تعيينه لأول مرة في الخدمة، أو نقله من بلد إلى آخر داخل المملكة، أو نقله من داخل المملكة إلى خارجها أو العكس، أو نقله من جهة إلى أخرى خارج المملكة، أو عند ابتعاثه أو إلحاقه لمدة تزيد على ستة أشهر، أو عند انتدابه لمدة أو مدد متواصلة تزيد على ثلاثة أشهر\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-34-1428",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "enlisted-personnel-service-law/28/3",
@@ -235,9 +292,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/28) وتاريخ 1445/2/11هـ، لتكون بالنص الآتي: \"يصرف للفرد بدل ترحيل وفقاً للأحكام التي تحددها اللائحة التنفيذية، وذلك عند تعيينه لأول مرة في الخدمة، أو نقله من بلد إلى آخر داخل المملكة، أو نقله من داخل المملكة إلى خارجها أو العكس، أو نقله من جهة إلى جهة أخرى خارج المملكة، أو عند ابتعاثه، أو إلحاقه لمدة تزيد على ستة أشهر، أو عند انتدابه لمدة أو لمدد ثلاثة أشهر فأكثر\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "enlisted-personnel-service-law/34/1",
@@ -247,9 +307,12 @@
     "sentence": "أ- يصرف بدل علاج شهري للأفراد الذين يعملون بالخارج وفق الأحكام التي تقررها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/35/1",
@@ -259,9 +322,12 @@
     "sentence": "إذا قررت اللجنة الطبية تعذر علاج الفرد داخل المملكة فيعالج خارجها على نفقة الجهة التابع لها وفقاً لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/35/2",
@@ -271,9 +337,12 @@
     "sentence": "واستثناء من ذلك يجوز بقرار من الوزير في الحالات المرضية المستعجلة أن يعالج خارجها دون اشتراط تقرير اللجنة الطبية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/39/1",
@@ -283,9 +352,12 @@
     "sentence": "يصرف للفرد المنتدب في مهمة رسمية بدل نقدي عن كل ليله يقضيها خارج مقر عمله وفق الأحكام التي تحددها اللائحة التنفيذية وتحدد هذه اللائحة الزيادة التي تطرأ على ذلك البدل إذا كان الانتداب لخارج المملكة كما تحدد مقدار بدل الانتقال للمنتدب في الداخل والخارج.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/39/2",
@@ -295,9 +367,12 @@
     "sentence": "يصرف للفرد المنتدب في مهمة رسمية بدل نقدي عن كل ليله يقضيها خارج مقر عمله وفق الأحكام التي تحددها اللائحة التنفيذية وتحدد هذه اللائحة الزيادة التي تطرأ على ذلك البدل إذا كان الانتداب لخارج المملكة كما تحدد مقدار بدل الانتقال للمنتدب في الداخل والخارج.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/42/1",
@@ -307,9 +382,12 @@
     "sentence": "يصرف مقابل بدل الانتداب للفرد الذي تستوجب طبيعة عمله سفرا متواصلا تعويض شهري بقرار من الوزير على الا يزيد عن ثلث راتبه في الشهر الواحد وتحدد لهذه الوظائف بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/42/2",
@@ -319,9 +397,12 @@
     "sentence": "يصرف مقابل بدل الانتداب للفرد الذي تستوجب طبيعة عمله سفرا متواصلا تعويض شهري بقرار من الوزير على الا يزيد عن ثلث راتبه في الشهر الواحد وتحدد لهذه الوظائف بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/44/1",
@@ -331,9 +412,12 @@
     "sentence": "خدمة التخصص: يجب على كل فرد يجري تدريبه وابتعاثه على نفقة الجهة التابع لها سواء في الداخل والخارج ان يخدم مدة التخصص التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/53/1",
@@ -343,9 +427,12 @@
     "sentence": "ج- تحدد اللائحة التنفيذية احكام منح الاجازات المرضية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/53~2/1",
@@ -355,9 +442,12 @@
     "sentence": "- إضافة مادة بالررقم (53) (مكرر2)، بالنص الآتي: \"إجازة المرافقة الدراسية: يجوز بقرار من الوزير منح الفرد الذي يرغب في مرافقة زوجته المبتعثة للدراسة في الخارج أو أحد ممن يعولهم شرعاً إجازة مرافقة دراسية، وذلك بقدر مدة المرافقة، على أن تكون دون راتب وألا تحتسب المدة لأغراض التقاعد والترقية\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/66/1",
@@ -367,9 +457,12 @@
     "sentence": "يجوز بقرار من الوزير في حالة الحرب والطوارئ عدم التقيد بفقرة أو أكثر كما جاء في المواد (58،57،56) من هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enlisted-personnel-service-law/69/1",
@@ -379,8 +472,11 @@
     "sentence": "يصدر مجلس الوزراء اللائحة التنفيذية المنصوص عليها في هذا النظام.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-enlisted-personnel-service-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

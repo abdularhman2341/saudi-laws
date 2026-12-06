@@ -67,8 +67,11 @@
     "sentence": "تحل القواعد محل قواعد عمل اللجان الإشرافية للقطاعات المستهدفة بالتخصيص ومهماتها (المعدلة) الصادرة بقرار مجلس الوزراء رقم (55) وتاريخ 20 / 1 / 1442هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-55-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

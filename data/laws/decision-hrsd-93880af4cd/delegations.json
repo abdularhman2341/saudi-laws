@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-93880af4cd/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "خدمة تتيح للمستفيد التحقق من حالة التراخيص التي تصدرها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-93880af4cd/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "شروط الخدمة: للائحة زواج السعودي بغير السعودي الصادرة بقرار وزير الداخلية",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-93880af4cd/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "السعودي بغير السعودي الصادرة بقرار وزير الداخلية برقم 5874",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -31,9 +31,12 @@
     "sentence": "- تعديل البند (أولاً) وذلك بموجب قرار مجلس الوزراء رقم (123) وتاريخ 1443/2/21هـ، وذلك بإضافة ممثل من الهيئة العامة لعقارات الدولة إلى عضوية مجلس إدارة الهيئة العامة للمساحة والمعلومات الجيومكانية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-123-1443-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-123-1443-3, reg-ncar-dec-123-1443"
   },
   {
     "id": "general-authority-for-survey-and-geospatial-information-organization/5/3",
@@ -91,9 +94,12 @@
     "sentence": "- عُدل صدر هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (445) وتاريخ 1442/8/10هـ، ليصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من المجلس، بعد موافقة رئيس مجلس الوزراء، ويُحدد القرار أجره ومزاياه المالية، هو المسؤول التنفيذي عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، ويمارس بوجه خاص الصلاحيات والاختصاصات الآتية:.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-445-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-survey-and-geospatial-information-organization/8/4",
@@ -103,9 +109,12 @@
     "sentence": "- عُدل صدر هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (445) وتاريخ 1442/8/10هـ، ليصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من المجلس، بعد موافقة رئيس مجلس الوزراء، ويُحدد القرار أجره ومزاياه المالية، هو المسؤول التنفيذي عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، ويمارس بوجه خاص الصلاحيات والاختصاصات الآتية:.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-445-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-survey-and-geospatial-information-organization/9/1",
@@ -115,9 +124,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (445) وتاريخ 1442/8/10هـ، لتصبح بالنص الآتي: \"يخضع منسوبو الهيئة لأحكام نظام العمل ونظام التأمينات الاجتماعية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-445-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-survey-and-geospatial-information-organization/16/1",
@@ -127,8 +139,11 @@
     "sentence": "يحل التنظيم محل تنظيم الهيئة العامة للمساحة، الصادر بقرار مجلس الوزراء رقم (8) وتاريخ 14 / 1 / 1427ه، ويلغي كل ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-8-1427",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

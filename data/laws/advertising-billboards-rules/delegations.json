@@ -7,9 +7,12 @@
     "sentence": "- عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ ، على النحو التالي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-590-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-590-1441-3, reg-ncar-dec-590-1441"
   },
   {
     "id": "advertising-billboards-rules/2/1",
@@ -19,9 +22,12 @@
     "sentence": "-عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ، لتكون بالنص الآتي: \" وزارة الشؤون البلدية والقروية ممثلة في الأمانات والبلديات للإعلانات الموضحة في الفقرات (11،4،3،2،1)\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-590-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-590-1441-3, reg-ncar-dec-590-1441"
   },
   {
     "id": "advertising-billboards-rules/2/2",
@@ -31,9 +37,12 @@
     "sentence": "- إحلال عبارة \"الهيئة العامة للطرق\" محل عبارة \"وزارة النقل والخدمات اللوجستية\" الوارد في الفقرة (2)، وذلك بموجب قرار مجلس الوزراء رقم (586) وتاريخ 1444/8/22هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-586-1444-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-586-1444-11, reg-ncar-dec-586-1444-12, reg-ncar-dec-586-1444-2"
   },
   {
     "id": "advertising-billboards-rules/3/1",
@@ -43,9 +52,12 @@
     "sentence": "-عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (486) وتاريخ1437/11/5هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-486-1437",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "advertising-billboards-rules/3/2",
@@ -55,9 +67,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (31) وتاريخ 1444/1/11هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-31-1444-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-31-1444-3, reg-ncar-dec-31-1444"
   },
   {
     "id": "advertising-billboards-rules/3/3",
@@ -67,9 +82,12 @@
     "sentence": "يضع الوزير المختص -أو من في حكمه- معايير تحديد مقدار كل رسم بحسب نوع اللوحة، وموقعها، والتقنية المستخدمة، ومدة الترخيص، وغيرها من المعايير، وله تحديد أساس احتساب الرسم على أساس (يومي، أسبوعي، شهري، سنوي) بناءً على ما يقدره في هذا الشأن، على ألا يتجاوز الحد الأقصى المقرر سنوياً، وذلك بالاتفاق مع مركز تنمية الإيرادات غير النفطية\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-586-1444-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-dec-586-1444-6"
   },
   {
     "id": "advertising-billboards-rules/4/1",
@@ -79,9 +97,12 @@
     "sentence": "- إحلال عبارة \"الهيئة العامة للطرق\" محل عبارة \"وزارة النقل والخدمات اللوجستية\" الوارد في الفقرة (2)، وذلك بموجب قرار مجلس الوزراء رقم (586) وتاريخ 1444/8/22هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-586-1444-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-586-1444-11, reg-ncar-dec-586-1444-12, reg-ncar-dec-586-1444-2"
   },
   {
     "id": "advertising-billboards-rules/5/1",
@@ -91,9 +112,12 @@
     "sentence": "-عُدلت الفقرة (5) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ، وذلك بتعديل عبارة \"باستثناء ما ورد في الفقرات (4،3،2) من المادة الأولى\" لتكون \"باستثناء ما ورد في الفقرات (11،3،2) من المادة الأولى\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-590-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-590-1441-3, reg-ncar-dec-590-1441"
   },
   {
     "id": "advertising-billboards-rules/6/1",
@@ -103,9 +127,12 @@
     "sentence": "-عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ، وفقاً للآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-590-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-590-1441-3, reg-ncar-dec-590-1441"
   },
   {
     "id": "advertising-billboards-rules/6/2",
@@ -115,9 +142,12 @@
     "sentence": "- إحلال عبارة \"الهيئة العامة للطرق\" محل عبارة \"وزارة النقل والخدمات اللوجستية\" الواردة في الفقرة (2) وذلك بموجب قرار مجلس الوزراء رقم (586) وتاريخ 1444/8/22هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-586-1444-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-586-1444-11, reg-ncar-dec-586-1444-12, reg-ncar-dec-586-1444-2"
   },
   {
     "id": "advertising-billboards-rules/12/1",
@@ -127,9 +157,12 @@
     "sentence": "-عُدل عجز هذه المادة بموجب قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ، وذلك بتعديل عبارة \"ثلاث سنوات\" لتكون \"عشر سنوات\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-590-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-590-1441-3, reg-ncar-dec-590-1441"
   },
   {
     "id": "advertising-billboards-rules/15/1",
@@ -139,9 +172,12 @@
     "sentence": "عدلت هذه المادة بموجب قرار مجلس الوزراء رقم (242) وتاريخ 27/ 10/ 1421هـ ،لتصبح بالنص الآتى:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-242-1421",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "advertising-billboards-rules/19/1",
@@ -151,8 +187,11 @@
     "sentence": "يجوز تعديل هذه القواعد بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-586-1444-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-dec-586-1444-6"
   }
 ]

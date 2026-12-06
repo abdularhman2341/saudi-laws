@@ -7,8 +7,11 @@
     "sentence": "- عُدلت الفقرة (4) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (303) وتاريخ 1442/5/28هـ، لتكون بالنص الآتي: \"التثبّت من أن المؤسسة أو الشركة تطبق نظماً حديثة وكافية للرقابة المالية والداخلية بما في ذلك الرقابة على المستودعات\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-303-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

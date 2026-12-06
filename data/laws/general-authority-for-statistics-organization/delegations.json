@@ -31,9 +31,12 @@
     "sentence": "- عُدلت هذه المادة من التنظيم بموجب قرار مجلس الوزراء رقم (212) وتاريخ 15 / 3 / 1441هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-212-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-statistics-organization/7/4",
@@ -43,9 +46,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (745) وتاريخ 23 / 11 / 1441هـ",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-745-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-statistics-organization/8/1",
@@ -55,9 +61,12 @@
     "sentence": "- إضافة فقرة تحمل الرقم (12) إلى هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (198) وتاريخ 1442/3/24هـ، وتكون بالنص الآتي: \"إقرار اللوائح الإدارية واللوائح المالية التي تسير عليها الهيئة، على أن يكون إقرار اللوائح المالية والأحكام ذات الأثر المالي في اللوائح الإدارية بالاتفاق مع وزارة المالية ووزارة الموارد البشرية والتنمية الاجتماعية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-198-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-statistics-organization/10/1",
@@ -103,8 +112,11 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (198) وتاريخ 1442/3/24هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-198-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

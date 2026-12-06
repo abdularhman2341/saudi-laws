@@ -7,9 +7,12 @@
     "sentence": "إصدار لائحة تنظم مباشرة الهيئة للرقابة والضبط الإداري على الجهات العامة، ومباشرة التحقيق الإداري في المخالفات الإدارية والمالية؛",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-oversight-and-anti-corruption-authority-law-powers-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "oversight-and-anti-corruption-authority-law/14/1",
@@ -34,8 +37,11 @@
     "sentence": "يؤدي أعضاء الوحدة، ومنسوبو الهيئة الذين تحددهم اللوائح الإدارية -المشار إليها في الفقرة (1) من المادة (التاسعة) من النظام- قبل مباشرة مهماتهم، وأمام الرئيس؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-oversight-and-anti-corruption-authority-law-powers-rules",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

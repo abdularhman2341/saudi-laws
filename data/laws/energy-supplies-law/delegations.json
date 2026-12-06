@@ -7,9 +7,12 @@
     "sentence": "تخصص الوزارة الطاقة للمستهلك بناءً على الطاقة المتاحة والمعايير المعتمدة من اللجنة المنصوص عليها في الفقرة (1) من المادة (الثالثة) من النظام، وتصدر الوزارة وفقاً لذلك وثيقة تخصيص الطاقة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "تحدد اللوائح المقابل المالي للتراخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/5/2",
@@ -31,9 +37,12 @@
     "sentence": "على المرخص له الحصول على وثيقة تأمين تغطي مسؤوليته المدنية عن الأضرار الناتجة عن إدارته، وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/5/3",
@@ -43,9 +52,12 @@
     "sentence": "تؤول ملكية جميع الأصول المادية بعد انتهاء الترخيص -ما لم ينص الترخيص على غير ذلك أو تقرر الوزارة الاستغناء عنها، وذلك بعد الاتفاق مع وزارة المالية- إلى الدولة، ويُسلِّم المرخص له تلك الأصول إلى الوزارة بحالةٍ جيدة باستثناء الآثار المترتبة على الاستعمال العادي.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/9/1",
@@ -55,9 +67,12 @@
     "sentence": "تكوّن بقرار من الوزير لجنة -أو أكثر- من المختصين، لا يقل عدد أعضائها عن (ثلاثة) أعضاء، ويحدد فيه رئيس اللجنة ونائبه، وينُص في القرار على عضو احتياطي أو أكثر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/9/2",
@@ -67,9 +82,12 @@
     "sentence": "ويصدر الوزير قراراً يحدد قواعد عمل اللجنة وإجراءاتها، ويحدد مكافآت أعضائها وسكرتاريتها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/10/1",
@@ -79,9 +97,12 @@
     "sentence": "يتولى مفتشون -يصدر بتسميتهم قرار من الوزير- ضبط مخالفات أحكام النظام واللوائح ولائحة التخصيص والتراخيص، ومخالفات شروط وأحكام وثيقة تخصيص الطاقة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/10/2",
@@ -91,9 +112,12 @@
     "sentence": "يُصدر الوزير الضوابط الخاصة بضبط مخالفات أحكام النظام واللوائح ولائحة التخصيص والتراخيص ومخالفات أحكام وثيقة تخصيص الطاقة والتحقق منها وإثباتها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/10/3",
@@ -103,9 +127,12 @@
     "sentence": "للوزير إسناد بعض مهمات التفتيش وضبط المخالفات إلى القطاع الخاص، وذلك وفقاً للضوابط والمعايير التي تحددها اللوائح ولائحة التخصيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-energy-supplies-law-allocation-regulation",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-71a272efc6"
   },
   {
     "id": "energy-supplies-law/11/1",

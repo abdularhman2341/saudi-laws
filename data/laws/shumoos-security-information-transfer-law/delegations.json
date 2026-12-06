@@ -7,9 +7,12 @@
     "sentence": "بقرار من وزير الداخلية أو من يفوضه، ويجوز لمن صدر في حقه قرار بإحدى العقوبات الاعتراض عليه أمام المحكمة الإدارية خلال ستين يوما من تاريخ العلم بالقرار الصادر من الوزارة برفض التظلم, أو مضي ستين يوما دون البت فيه, وفقا لأحكام نظام المرافعات أمام ديوان المظالم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-shumoos-security-information-transfer-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "shumoos-security-information-transfer-law/13/1",
@@ -19,8 +22,11 @@
     "sentence": "يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال تسعين يوماً من تاريخ صدوره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-shumoos-security-information-transfer-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "الفترة الانتخابية: المدة التي تبدأ من تاريخ بدء تنفيذ العملية الانتخابية الذي يحدده الوزير وتنتهي بصدور قرار تسمية أعضاء المجلس.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "الفترة الانتخابية: المدة التي تبدأ من تاريخ بدء تنفيذ العملية الانتخابية الذي يحدده الوزير وتنتهي بصدور قرار تسمية أعضاء المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/5/1",
@@ -31,9 +37,12 @@
     "sentence": "يقر المجلس مشروع ميزانية البلدية وفقًا للإجراءات النظامية، وما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "يقر المجلس الحساب الختامي للبلدية بعد دراسته وفق الإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/8/1",
@@ -55,9 +67,12 @@
     "sentence": "6 - تقارير الزيارات التي تقوم بها اللجان المتخصصة التي يشكلها المجلس - بناء على ما يقرره أو بناءً على طلب أحد أعضائه - للاطلاع على المشروعات البلدية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/11/1",
@@ -67,9 +82,12 @@
     "sentence": "يعد المجلس تقريراً سنويًّا عن أعماله وفق ما تحدده اللائحة، ويرفعه إلى الوزير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/12/1",
@@ -79,9 +97,12 @@
     "sentence": "1 - يتكون المجلس من عدد من الأعضاء - يحدده الوزير وفقاً لفئات البلديات- لا يزيد على \"ثلاثين\" عضواً، يُختار ثلثاهم بالانتخاب، ويعين الثلث الآخر بقرار من الوزير، على أن تتوافر في الأعضاء المعينين شروط الترشح لعضوية المجلس الواردة في المادة (الثامنة عشرة) من هذا النظام، فيما عدا شرط القيد في جداول قيد الناخبين.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/12/2",
@@ -91,9 +112,12 @@
     "sentence": "1 - يتكون المجلس من عدد من الأعضاء - يحدده الوزير وفقاً لفئات البلديات- لا يزيد على \"ثلاثين\" عضواً، يُختار ثلثاهم بالانتخاب، ويعين الثلث الآخر بقرار من الوزير، على أن تتوافر في الأعضاء المعينين شروط الترشح لعضوية المجلس الواردة في المادة (الثامنة عشرة) من هذا النظام، فيما عدا شرط القيد في جداول قيد الناخبين.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/13/1",
@@ -103,9 +127,12 @@
     "sentence": "مدة المجلس أربع سنوات مالية تبدأ من تاريخ السنة المالية للدولة التي تلي تكوينه، ويجوز بقرار من مجلس الوزراء - في حالات استثنائية - تمديد هذه المدة بما لا يتجاوز سنتين.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/14/1",
@@ -115,9 +142,12 @@
     "sentence": "عند دمج نطاق إشراف بلديتين أو أكثر في نطاق إشراف بلدية واحدة، يصدر الوزير قراراً بتسمية أعضاء المجلس الجديد من بين أعضاء المجالس التي دمجت، على أن يكون ثلثا الأعضاء من المنتخبين الحائزين على أعلى الأصوات، والثلث الآخر من بين الأعضاء المعينين، وتكون مدة المجلس الجديد إلى حين إعادة تكوينه في أقرب انتخابات لأعضاء المجالس.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/15/1",
@@ -127,9 +157,12 @@
     "sentence": "عند فصل نطاق إشراف بلدية إلى نطاق إشراف بلديتين أو أكثر، يحتفظ أعضاء المجلس بعضويتهم في المجلسين أو المجالس الجديدة بحسب النطاق المكاني الذي يقيمون فيه في حدود ما يقضي به النظام، وتحدد اللائحة القواعد اللازمة لإكمال نصاب كل مجلس، وتكون مدة المجلسين أو المجالس الجديدة إلى حين تكوينها في أقرب انتخابات لأعضاء المجالس.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/16/1",
@@ -139,9 +172,12 @@
     "sentence": "تبدأ الفترة الانتخابية من التاريخ الذي يحدده الوزير لبدء تنفيذ العملية الانتخابية، على أن يكون البدء قبل أربعة أشهر على الأقل من موعد انتهاء مدة المجلس، وتحدد لائحة الانتخاب قواعد وإجراءات الانتخابات، والأحكام المتعلقة بالنشر والتبليغ.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/20/1",
@@ -151,9 +187,12 @@
     "sentence": "يحدد الوزير الدوائر الانتخابية قبل بداية كل فترة انتخابية وفقاً للضوابط التي تبينها لائحة الانتخاب.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/22/1",
@@ -163,9 +202,12 @@
     "sentence": "فيختار الوزير من يكمل العدد المطلوب، وتحدد اللائحة الإجراءات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/25/1",
@@ -175,9 +217,12 @@
     "sentence": "يصدر الوزير، بعد انتهاء إجراءات انتخاب أعضاء المجالس البلدية، قراراً بتسمية أعضاء هذه المجالس، على أن يصدر القرار قبل انتهاء مدة تلك المجالس بما لا يقل عن عشرة أيام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/30/1",
@@ -187,9 +232,12 @@
     "sentence": "1- تعقد الجلسة الأولى - خلال خمسة عشر يوماً من تاريخ صدور قرار الوزير بتسمية أعضاء المجلس - برئاسة أكبر الأعضاء سِنًّا وينتخب المجلس فيها رئيسًا له لمدة سنتين، وفي حالة تساوي الأصوات بين عضوين أو أكثر، تُجرى جولة أخرى من التصويت لترجيح فوز أي منهم، وفي حالة التساوي تجرى القرعة بينهم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/32/1",
@@ -199,9 +247,12 @@
     "sentence": "يجب تمكين عضو المجلس من التمتع بالحقوق المترتبة على عضويته، وتمكينه من تأدية واجبات العضوية، وإذا قرر المجلس تكليفه بمهمة أو عمل يتطلب تغيبه عن العمل، فعلى جهته - إن كان موظفاً عاماً - السماح له بذلك بناء على طلب من المجلس، وتحدد اللائحة الإجراءات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/34/1",
@@ -211,9 +262,12 @@
     "sentence": "يفقد عضو المجلس - بقرار من الوزير- صفة العضوية في أي من الحالات الآتية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/35/1",
@@ -223,9 +277,12 @@
     "sentence": "يقدم عضو المجلس استقالته إلى الوزير للبت فيها، ولا تعد الاستقالة نافذةً إلا بعد صدور قرار الوزير بقبولها، أو مضي تسعين يوماً على تاريخ النفاذ الذي حدده عضو المجلس.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/36/1",
@@ -235,9 +292,12 @@
     "sentence": "لرئيس المجلس أو نائبه في حال غيابه جميع الصلاحيات اللازمة لتسيير العمل في المجلس على النحو الذي تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/37/1",
@@ -247,9 +307,12 @@
     "sentence": "يعقد المجلس جلساته في المكان المخصص له بحضور أغلبية أعضائه، على أن يكون من بينهم رئيس المجلس أو نائبه في حال غيابه، فإن لم يحضر رئيس المجلس أو نائبه تؤجل الجلسة لمدة لا تزيد على سبعة أيام، فإن لم يحضرها الرئيس أو نائبه فيرأسها أكبر الأعضاء سنًّا، وتصدر قرارات المجلس بأغلبية أعضائه الحاضرين، وإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئيس الجلسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/40/1",
@@ -259,9 +322,12 @@
     "sentence": "4 - في الحالات التي يقرر المجلس إجراء الاقتراع فيها سريًّا.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/42/1",
@@ -271,9 +337,12 @@
     "sentence": "يبلغ قرار المجلس إلى البلدية خلال خمسة أيام من تاريخ صدوره، وللبلدية إبداء اعتراضها المسبب على قرار المجلس خلال خمسة عشر يوماً من تاريخ إبلاغها بالقرار، ويتخذ المجلس قراره في شأن اعتراض البلدية في الجلسة التالية للمجلس، وإذا لم تتفق وجهات النظر بين المجلس والبلدية يرفع المجلس الموضوع مفصلاً إلى مرجعه الإداري، ويعد قراره مرجحًا.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/42/2",
@@ -283,9 +352,12 @@
     "sentence": "يبلغ قرار المجلس إلى البلدية خلال خمسة أيام من تاريخ صدوره، وللبلدية إبداء اعتراضها المسبب على قرار المجلس خلال خمسة عشر يوماً من تاريخ إبلاغها بالقرار، ويتخذ المجلس قراره في شأن اعتراض البلدية في الجلسة التالية للمجلس، وإذا لم تتفق وجهات النظر بين المجلس والبلدية يرفع المجلس الموضوع مفصلاً إلى مرجعه الإداري، ويعد قراره مرجحًا.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/45/1",
@@ -295,9 +367,12 @@
     "sentence": "2 - يكون الصرف من تلك الاعتمادات - وفقاً للأنظمة واللوائح - وتشغل الوظائف وفقاً لما يقرره المجلس، مع التقيد بنظام الخدمة المدنية ولوائحه التنفيذية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/47/1",
@@ -307,9 +382,12 @@
     "sentence": "ينظم المجلس لقاءات دورية بالمواطنين، ويسهل التواصل معهم، ويتلقى شكاواهم واقتراحاتهم حيال الخدمات البلدية في حدود اختصاصه.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/49/1",
@@ -319,9 +397,12 @@
     "sentence": "للمجلس الاستعانة بمن يراه من الخبراء والمختصين من البلدية أو من خارجها، وتحدد اللائحة شروط الاستعانة بهم وإجراءاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/50/1",
@@ -331,9 +412,12 @@
     "sentence": "يكون إشغال وظيفة أمين المجلس عن طريق التكليف أو التعاقد بناء على موافقة المجلس، ويجب أن تتوافر فيمن يشغلها المؤهلات والشروط التي تحددها اللائحة، وأن يكون متفرغًا لأعمالها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/50/2",
@@ -343,9 +427,12 @@
     "sentence": "وتحدد اللائحة مهماته واختصاصاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/52/1",
@@ -355,9 +442,12 @@
     "sentence": "6 - جمع تبرعات أو هبات لتمويل حملة انتخابية خلافاً للضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/56/1",
@@ -367,9 +457,12 @@
     "sentence": "يتولى ضبط المخالفات الانتخابية موظفون يصدر بتعيينهم قرار من الوزير، ويعدون من مأموري الضبط، ويكونون تحت مسؤولية الوزارة وإشرافها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/59/1",
@@ -379,9 +472,12 @@
     "sentence": "إذا ارتكب عضو المجلس مخالفة لأحكام هذا النظام، يُعِدّ المجلس محضرًا بالمخالفة أو المخالفات المنسوبة إليه، ويرفعه إلى الوزير أو من يفوضه لإحالته إلى اللجنة المنصوص عليها في المادة (الثامنة والخمسين) من هذا النظام، وعلى اللجنة سماع أقوال عضو المجلس ودفاعه، والاطلاع على رد المجلس على ما يبديه العضو في هذا الشأن، وتصدر اللجنة قراراتها بالأغلبية، ويعتمدها الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/61/1",
@@ -391,9 +487,12 @@
     "sentence": "تصدر العقوبات بقرار من الوزير بناءً على توصية من لجنة النظر في مخالفات أعضاء المجالس البلدية، ويحق لمن صدر ضده القرار التظلم منه أمام المحاكم الإدارية في ديوان المظالم وفقاً لنظامه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/63/1",
@@ -403,9 +502,12 @@
     "sentence": "إذا انحل المجلس وفقاً للمادة (الثانية والستين) من هذا النظام، يكوِّن الوزير لجنة من ثلاثة أعضاء على الأقل تمارس المهمات والاختصاصات المسندة إلى المجلس إلى حين موعد انتهاء مدة عمل المجلس المنحل، وتحدد اللائحة الأحكام اللازمة لتكوين اللجنة، وقواعد عملها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/66/1",
@@ -415,9 +517,12 @@
     "sentence": "يصدر الوزير اللوائح اللازمة لتنفيذ هذا النظام، على أن تتضمن أحكاماً تتعلق بالضوابط الشرعية الواجب الالتزام بها عند مشاركة المرأة في انتخابات المجالس البلدية وأعمالها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/67/1",
@@ -427,9 +532,12 @@
     "sentence": "تصدر اللائحة المالية بقرار من مجلس الوزراء بناءً على اقتراح الوزير بالاتفاق مع وزارة المالية، وتحدد اللائحة جميع الأمور المالية المتعلقة بالمجالس البلدية بما في ذلك مكافآت أعضاء المجالس وأمنائها واللجان ذات الصلة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/67/2",
@@ -439,9 +547,12 @@
     "sentence": "تصدر اللائحة المالية بقرار من مجلس الوزراء بناءً على اقتراح الوزير بالاتفاق مع وزارة المالية، وتحدد اللائحة جميع الأمور المالية المتعلقة بالمجالس البلدية بما في ذلك مكافآت أعضاء المجالس وأمنائها واللجان ذات الصلة.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/67/3",
@@ -451,9 +562,12 @@
     "sentence": "تصدر اللائحة المالية بقرار من مجلس الوزراء بناءً على اقتراح الوزير بالاتفاق مع وزارة المالية، وتحدد اللائحة جميع الأمور المالية المتعلقة بالمجالس البلدية بما في ذلك مكافآت أعضاء المجالس وأمنائها واللجان ذات الصلة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   },
   {
     "id": "municipal-councils-law/69/1",
@@ -463,8 +577,11 @@
     "sentence": "يعمل بهذا النظام بعد مضي مائة وثمانين يوماً من تاريخ نشره، على أن تصدر اللوائح اللازمة لهذا النظام خلال هذه المدة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-councils-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-councils-law-q1"
   }
 ]

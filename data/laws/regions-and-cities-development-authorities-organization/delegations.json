@@ -7,9 +7,12 @@
     "sentence": "* عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (375) وتاريخ 1443/7/7هـ، وذلك على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-375-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "regions-and-cities-development-authorities-organization/6/1",

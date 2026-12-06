@@ -7,9 +7,12 @@
     "sentence": "- إيكال مهمات تقنية المعلومات إلى هيئة الاتصالات ، وتعديل مسمى الهيئة ليصبح \"هيئة الاتصالات وتقنية المعلومات\"، وذلك بموجب قرار مجلس الوزراء رقم (133) وتاريخ 1424/5/21هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-133-1424",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "communications-space-and-technology-commission-organization/4/1",

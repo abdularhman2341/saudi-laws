@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-b34a5885e0/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "6- الترخيص: وثيقة تصدر عن الهيئة تسمح للمنشأة بممارسة النشاط وفقًا لأحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b34a5885e0/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "17- بطاقة فني: بطاقة تصدرها الهيئة للفني بعد حصوله على اعتماد من الشركة المصنعة أو المنشأة الحاصلة على ترخيص تثبت صلاحيته لمزاولة النشاط.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b34a5885e0/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار يصدر من الهيئة",
+    "sentence": "5- قرار يصدر من الهيئة بناءً على ما تقتضيه المصلحة العامة بإلغاء الترخيص.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b34a5885e0/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "1- تصدر الهيئة بطاقة فني بعد حصول الفني على اعتماد من الشركة المصنعة أو من منشأة حاصلة على ترخيص لمزاولة النشاط، متضمنة البيانات الآتية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

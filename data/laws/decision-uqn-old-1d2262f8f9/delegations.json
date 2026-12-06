@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-1d2262f8f9/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير البلديات والإسكان -بعد التنسيق مع من يراه من الجهات ذات العلاقة- فئات تسمية المرافق العامة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1d2262f8f9/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تُلغي هذه القواعد الأحكام المتعلقة بتسمية الشوارع والميادين الواردة في قواعد تسمية الشوارع والميادين وترقيم العقارات بمدن المملكة وقراها، الصادرة بقرار مجلس الوزراء رقم (155) وتاريخ 1406/7/21هـ، وكل ما يتعارض مع هذه القواعد من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

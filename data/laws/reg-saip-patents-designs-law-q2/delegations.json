@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reg-saip-patents-designs-law-q2/5~2/1",
+    "num": "5~2",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "يصدر بتكوين اللج   قرار من مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saip-patents-designs-law-q2/9~2~2/1",
+    "num": "9~2~2",
+    "found_in": "text",
+    "phrase": "بقرار من\n. مجلس الوزراء",
+    "sentence": "ويجوز تعديله بقرار من\n. مجلس الوزراء ب اءً علر اقتراح من مجلس فدارك الهمئ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

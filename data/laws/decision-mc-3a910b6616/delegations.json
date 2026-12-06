@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-mc-3a910b6616/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "اللائحة: لائحة الجزاءات عن المخالفات البلدية الصادرة بقرار مجلس الوزراء رقم (۹۲) وتاريخ ۲٥/۲/۱٤٤۲هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-3a910b6616/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "جدول المخالفات والجزاءات البلدية: جدول المخالفات والجزاءات البلدية الصادر بقرار وزير الشؤون البلدية والقروية والإسكان رقم (٤۳۰۰۲۰٤٤۹۷) وتاريخ ۱۲/۳/۱٤٤۳هـ.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-3a910b6616/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "مع مراعاة ما نصت عليه المادة (الخامسة) من اللائحة، يتولى الموظفون ـ الذين يصدر بتسميتهم قرار من الوزير ـ ضبط المخالفات الواردة في جدول المخالفات والجزاءات البلدية ـ مخالفات البيع ـ وإيقاع الجزاءات المنصوص عليها وفقاً للجدول المرافق بالتعليمات.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

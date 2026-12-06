@@ -7,9 +7,12 @@
     "sentence": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433هـ،",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/2/2",
@@ -19,9 +22,12 @@
     "sentence": "تم تعديل آخر لهذه الفقرة بموجب قرار مجلس الوزراء رقم (88) وتاريخ 10 / 3 / 1437 هـ ، المعدلة بقرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433هـ ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-88-1437",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/2/3",
@@ -31,9 +37,12 @@
     "sentence": "تم تعديل آخر لهذه الفقرة بموجب قرار مجلس الوزراء رقم (88) وتاريخ 10 / 3 / 1437 هـ ، المعدلة بقرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433هـ ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-88-1437",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/2/4",
@@ -79,9 +88,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ ،",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/5/4",
@@ -163,9 +175,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ ، لتصبح كمايلى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/8/4",
@@ -175,9 +190,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 266 ) وتاريخ 21 / 6 / 1435 هـ ، تعديل البند (ثانيًا) من المادة (الثامنة) من تنظيم الهيئة العامة للطيران المدني المعدلة بقرار مجلس الوزراء رقم (28) وتاريخ 15 /2 /1433هـ، ليصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-266-1435-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-266-1435"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/8/5",
@@ -187,9 +205,12 @@
     "sentence": "تم بموجب قرار مجلس الوزراء رقم ( 266 ) وتاريخ 21 / 6 / 1435 هـ ، تعديل البند (ثانيًا) من المادة (الثامنة) من تنظيم الهيئة العامة للطيران المدني المعدلة بقرار مجلس الوزراء رقم (28) وتاريخ 15 /2 /1433هـ، ليصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-266-1435-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-266-1435"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/8/6",
@@ -223,9 +244,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ ، لتكون كما يلى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-28-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-of-civil-aviation-organization-1426/13/1",

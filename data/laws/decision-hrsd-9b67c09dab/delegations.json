@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-hrsd-9b67c09dab/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير العمل والتنمية الاجتماعية؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-9b67c09dab/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "الصادرة بقرار وزير الصحة رقم ‎١4/101417‏ وتاريخ 473//1//717 ١ه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-9b67c09dab/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "٠ه‏ اللائحة التنفيذية لنظام مكافحة التدخين الصادرة بقرار وزير الصحة رقم 101612-/سع|",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-9b67c09dab/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "‎٠‏ قرار حظر التدخين في أماكن العمل الصادر بقرار وزير العمل رقم ‎16901١‏ وتاريخ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-9b67c09dab/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "الصادرة بقرار وزير الصحة رقم )110016 - .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-9b67c09dab/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "بقرار وزير الصحة رقم 100161 - /ساءا وتاريخ /11/121/\"اعاه التالي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-92b64d5b00/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على نظام وزارة التجارة، الصادر بقرار مجلس الوزراء رقم (66) وتاريخ 1374/4/6هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-92b64d5b00/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على قواعد تنظيم المهن الحرة، الصادرة بقرار معالي وزير التجارة رقم (349) وتاريخ 1442/4/11هـ.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,9 +7,12 @@
     "sentence": "وتحدد اللائحة هذه النسبة طبقًا لمعايير تشمل تركيبة السوق ومدى سهولة دخول منشآت أخرى للسوق، وأي معايير أخرى يقررها المجلس.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/2/2",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة هذه النسبة طبقًا لمعايير تشمل تركيبة السوق ومدى سهولة دخول منشآت أخرى للسوق، وأي معايير أخرى يقررها المجلس.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/5/1",
@@ -31,9 +37,12 @@
     "sentence": "يحظر على المنشأة التي تتمتع بوضع مهيمن أي ممارسة تحد من المنافسة ، وفقًا لما تحدده اللائحة ، ومن ذلك:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/6/1",
@@ -43,9 +52,12 @@
     "sentence": "3- تحدد اللائحة مواعيد هذا الإبلاغ وشكله وبيانات محتواه والمعلومات والمستندات المطلوبة ، والإجراءات الواجب اتباعها في تقديمه، والمقابل المالي المستحق لفحصه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/8/1",
@@ -55,9 +67,12 @@
     "sentence": "4 - ينعقد المجلس برئاسة رئيسه أو من ينيبه من الأعضاء وبحضور ثلثي الأعضاء، وتصدر قرارات المجلس بالأغلبية .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/11/1",
@@ -67,9 +82,12 @@
     "sentence": "1- يصدر المجلس قرارًا بتحديد الموظفين الذين لهم صفة الضبطية القضائية في تطبيق أحكام هذا النظام.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/15/1",
@@ -79,9 +97,12 @@
     "sentence": "1- يشكل المجلس لجنة من خمسة أعضاء على أن يكون من بينهم مستشار نظامي على الأقل ويصدر بها قرار من الوزير وتختص بالنظر والفصل في المخالفات التي تستوجب عقوبة الغرامة .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/15/2",
@@ -91,9 +112,12 @@
     "sentence": "1- يشكل المجلس لجنة من خمسة أعضاء على أن يكون من بينهم مستشار نظامي على الأقل ويصدر بها قرار من الوزير وتختص بالنظر والفصل في المخالفات التي تستوجب عقوبة الغرامة .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/15/3",
@@ -103,9 +127,12 @@
     "sentence": "2 - تصدر اللجنة قراراتها وفقًا للقواعد والإجراءات التي تحددها اللائحة التنفيذية",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/16/1",
@@ -115,9 +142,12 @@
     "sentence": "1 - تكليف المخالف بتعديل أوضاعه وإزالة المخالفة خلال فترة زمنية تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/17/1",
@@ -127,9 +157,12 @@
     "sentence": "يجوز لمن صدر بشأنه قرار من المجلس التظلم منه وفقا لنظام ديوان المظالم ولوائحه.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "competition-law-1425/20/1",
@@ -139,8 +172,11 @@
     "sentence": "يصدر المجلس اللائحة التنفيذية لهذا النظام خلال تسعين يومًا من تاريخ نشره، وتنفذ بنفاذ هذا النظام.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-competition-law-1425-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "تنظم اللائحة أحكام مزاولة الشخص ذي الصفة الطبيعية أو المعنوية تمويل سلع منشآته أو خدماته لزبائنه؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "تقديم الهيكلة الإدارية للشركة ، ونظم تشغيلها، وخطة استثمار تبين القدرة الفنية لها على مزاولة النشاط، وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/5/2",
@@ -31,9 +37,12 @@
     "sentence": "د - ألا يكون قد أدين بأي جريمة مخلة بالأمانة، ما لم يكن قد رد إليه اعتباره وفقًا للأنظمة، أو وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/5/3",
@@ -43,9 +52,12 @@
     "sentence": "ج - ألا يكون قد أدين بأي جريمة مخلة بالأمانة، ما لم يكن قد رد إليه اعتباره وفقًا للأنظمة، أو وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/5/4",
@@ -55,9 +67,12 @@
     "sentence": "استيفاء أي شرط آخر تحدده اللائحة لإصدار الترخيص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/5/5",
@@ -67,9 +82,12 @@
     "sentence": "‌سادسًا: تحدد اللائحة المقابل المالي لإصدار الترخيص، وتجديده، وتعديله.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/6/1",
@@ -79,9 +97,12 @@
     "sentence": "يجب على شركة التمويل البدء في ممارسة نشاطها خلال مدة أقصاها سنة من تاريخ حصولها على الترخيص، ولا يجوز لها بعد ممارسة نشاطها التوقف مدة متصلة تزيد على (ثلاثة) أشهر إلا بموافقة المؤسسة، وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/7/1",
@@ -91,9 +112,12 @@
     "sentence": "يحق للمؤسسة إلغاء الترخيص إذا ظهر أن شركة التمويل زودت المؤسسة بمعلومات زائفة، أو أغفلت الإفصاح عن معلومات جوهرية كان يتعين عليها الإفصاح عنها لأغراض الترخيص وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/10/1",
@@ -103,9 +127,12 @@
     "sentence": "ترخص المؤسسة للمنشأة التي ترغب في ممارسة نشاطات مساندة لنشاط التمويل بما يحقق المنافسة في تقديم هذه الخدمات، وتحدد اللائحة الشكل القانوني لتلك المنشأة، والشروط الواجب توافرها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/11/1",
@@ -115,9 +142,12 @@
     "sentence": "قبول الودائع الآجلة، أو التسهيلات غير المصرفية، أو فتح الحسابات لعملائها بجميع أشكالها، ما لم ترخص لها المؤسسة بذلك، ويجب أن تودع لدى المؤسسة نسبة من قيمة الودائع بالقدر الذي تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/11/2",
@@ -127,9 +157,12 @@
     "sentence": "الحصول على تمويل أجنبي قصير الأجل إلا بموافقة المؤسسة، وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/12/1",
@@ -139,9 +172,12 @@
     "sentence": "أ - أن تقدم أي تمويل دون ضمان، واستثناءً من ذلك تحدد اللائحة قواعد التمويل دون ضمان.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/12/2",
@@ -151,9 +187,12 @@
     "sentence": "هـ - أن تمول أو تمنح تسهيلات لأي عضو من أعضاء مجلس إدارتها، أو أحد مديريها، أو أزواجهم، أو أحد أقربائهم إلى الدرجة (الثانية)، إلا وفقًا للضمانات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/12/3",
@@ -163,9 +202,12 @@
     "sentence": "و - أن تمول أو تمنح تسهيلات، أو تضمن أي التزام مالي لأحد منسوبيها بما يزيد على رواتبه للمدة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/12/4",
@@ -175,9 +217,12 @@
     "sentence": "ح - أن تمول أو تمنح تسهيلات لشركة أو منشأة تتملك فيها شركة التمويل - بشكل مباشر أو غير مباشر- نسبة تتجاوز النسبة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/12/5",
@@ -187,9 +232,12 @@
     "sentence": "ط - أن تمول أو تمنح تسهيلات لشركة أو منشأة تتملك في شركة التمويل - بشكل مباشر أو غير مباشر- نسبة تتجاوز النسبة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/12/6",
@@ -199,9 +247,12 @@
     "sentence": "معزولاً وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/13/1",
@@ -211,9 +262,12 @@
     "sentence": "على شركة التمويل أن تضع مخصصًا لمواجهة خسائر التشغيل المحتملة وفق المعايير التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/14/1",
@@ -223,9 +277,12 @@
     "sentence": "يجـوز لشـركـة التمويـل - وفق ما تحدده اللائحة وبما يتناسب مع أصولها ومركزها المالي - إصدار الأوراق المالية والصكوك وفقًا لأحكام نظام السوق المالية ولوائحه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/15/1",
@@ -235,9 +292,12 @@
     "sentence": "يجب على شركة التمويل ومنسوبيها المحافظة على سرية بيانات عملائها، وعملياتهم التي تم الاطلاع عليها من خلال قيام الشركة بنشاطها، وذلك وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/16/1",
@@ -247,9 +307,12 @@
     "sentence": "ألاّ يكون محكومًا عليه بعقوبة لإدانته في جريمة مخلة بالأمانـة، وذلك ما لم يكن قـد رد إليه اعتباره وفقًا للأنظمة، أو وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/22/1",
@@ -259,9 +322,12 @@
     "sentence": "تنظم اللائحة ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/23/1",
@@ -271,9 +337,12 @@
     "sentence": "يجب على شركة التمويل أن تتقيد بقواعد معدل كفاية رأس المال وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/24/1",
@@ -283,9 +352,12 @@
     "sentence": "يجب على شركة التمويل تنويع مخاطر نشاطها، ولا يجوز أن تمنح تمويلاً لمنشأة واحدة أو لمجموعة مترابطة الملكية بما يتجاوز النسبة التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/27/1",
@@ -295,9 +367,12 @@
     "sentence": "يجب على شركة التمويل تعيين مراجع حسابات خارجي مرخص أو أكثر، ويجوز للمؤسسة تعيين مراجع حسابات آخر على نفقة شركة التمويل في الأحوال التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/32/1",
@@ -307,9 +382,12 @@
     "sentence": "وتحدد اللائحة الإجراءات المنظمة لتنفيذ هذه المادة بما يتفق مع طبيعة هذه الأعمال، وبما لا يتعارض مع أحكام نظام الإجراءات الجزائية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/33/1",
@@ -319,9 +397,12 @@
     "sentence": "ليعمل بها عند الاتفاق عليه، وعند اللجوء إليه بحكم العقد أو النظام أو القضاء، وتحدد اللائحة معايير معادلة السداد المبكر بما يحقق العدالة بين طرفي العقد.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "finance-companies-control-law/39/1",
@@ -331,8 +412,11 @@
     "sentence": "يصدر المحافظ اللائحة خلال تسعين يوماً من تاريخ صدور النظام، ويعمل بها بعد نفاذه.",
     "delegate": "governor",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-finance-companies-control-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

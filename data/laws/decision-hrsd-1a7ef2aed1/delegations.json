@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-hrsd-1a7ef2aed1/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "بموجب قرار مجلس الوزراء رقم (416) وتاريخ 11/6/1444هــ، لتشكل إطارًا وطنيًا شاملاً يحدد المفاهيم والمبادئ الأساسية،",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-1a7ef2aed1/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم (416) وتاريخ 17/06/1444هـ الموافق 10 يناير 2023م.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-1a7ef2aed1/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الاستخدام والمهنة، المعتمدة بقرار مجلس الوزراء رقم (416) وتاريخ 17/06/1444هـ الموافق 10 يناير 2023م ، ونظام العمل",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-1a7ef2aed1/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\nمجلس الوزراء",
+    "sentence": "المعاملة على جميع الأفراد، مع إيلاء اهتمام خاص للفئات الأقل فرصـــاً المحددة في الســـياســـة الوطنية المعتمدة بقرار\nمجلس الوزراء رقم (416) وتاريخ 17/06/1444هـ الموافق 10 يناير 2023م:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,9 +7,12 @@
     "sentence": "اثنان من وزراء الدولة يصدر بتسمييتها قرار من مجلس الوزراء",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/2",
@@ -19,9 +22,12 @@
     "sentence": "تحدد مكافأة أعضاء المجلس بقرار من مجلس الوزراء.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/3",
@@ -31,9 +37,12 @@
     "sentence": "تحدد مكافأة أعضاء المجلس بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/4",
@@ -43,9 +52,12 @@
     "sentence": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (213) وتاريخ 11/ 4/ 1438هـ، وذلك بإضافة فقرة فرعية جديدة يكون ترتيبها (د) بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-213-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/5",
@@ -55,9 +67,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (390) وتاريخ 21/ 6 / 1438هـ ، وذلك بإضافة فقرة فرعية جديدة يكون ترتيبها (و) ، كما يلى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-390-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/6",
@@ -67,9 +82,12 @@
     "sentence": "\"و- عضو من ذوي الاختصاص أو الخبرة يصدر بتعيينه قرار من مجلس الوزراء\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/7",
@@ -79,9 +97,12 @@
     "sentence": "عُدلت الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم 241 وتاريخ 1441/3/29هـ لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-241-1441"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/8",
@@ -91,9 +112,12 @@
     "sentence": "1- \"يكون للمركز مجلس إدارة من خمسة أعضاء من القطاع الحكومي أو الخاص، يعينون بقرار من مجلس الوزراء، ويحدد القرار الرئيس من بينهم\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/9",
@@ -103,9 +127,12 @@
     "sentence": "عدلت الفقرة الفرعية (و) من الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم 388 وتاريخ 1439/8/17 هـ لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-388-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/6/10",
@@ -115,9 +142,12 @@
     "sentence": "\"و-عضوان من ذوي الاختصاص أو الخبرة يصدر بتعيينهما قرار مجلس الوزراء\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/9/1",
@@ -127,9 +157,12 @@
     "sentence": "يكون مدير عام المركز هو المسؤول التنفيذي عن إدارة شؤون المركز، وتسيير أعماله ومسؤولياته في حدود ما ينص عليه هذا التنظيم واللوائح الصادرة بموجبه وما يقرره المجلس، ويمارس الاختصاصات الآتية:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "national-centre-for-performance-measurement-organization/16/1",
@@ -139,8 +172,11 @@
     "sentence": "مع عدم الإخلال باختصاص ديوان المراقبة العامة بالرقابة على حسابات وعمليات المركز، يعين المجلس مراجع حسابات خارجي (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات ومعاملات المركز وبياناته وميزانيته السنوية وحسابه الختامي، ويحدد المجلس أتعابهم.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-241-1441-2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

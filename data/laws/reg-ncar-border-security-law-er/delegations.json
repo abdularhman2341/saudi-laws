@@ -1,0 +1,98 @@
+[
+  {
+    "id": "reg-ncar-border-security-law-er/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "وتحدد اللوائح تفاصيل العقوبات 4 نطاق الحدود المذكورة مع",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "‎)١(‏ أضيفت هذه المادة بموجب قرار مجلس الوزراء رقم 176-خ 17//1/٠19ه‏ المتوج بالمرسوم الملكي",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقضي بإعتماد اللائحة التنفيذية",
+    "sentence": "‎/7/١‏ 1ه المرفق صورته يقضي بإعتماد اللائحة التنفيذية المرفقة",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/53/1",
+    "num": "53",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الداخلية أو المدير العام يعتبر نهائياً.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/59/1",
+    "num": "59",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "على خط الحدود يصدر وزير الداخلية بناء على اقتراح المدير العام قرارا",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/12~2/1",
+    "num": "12~2",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "‏ واللائحة التنفيذية الصادرة بقرار وزير",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/12~2/2",
+    "num": "12~2",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "وتاريخ ‏ / / 1ه (قرار وزير الداخلية)",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-border-security-law-er/12~2/3",
+    "num": "12~2",
+    "found_in": "text",
+    "phrase": "قرار سمو وزير",
+    "sentence": "‎٠١/7/7١‏ 1ه المبتي على قرار سمو وزير الداخلية ورئيس",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

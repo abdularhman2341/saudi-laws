@@ -7,9 +7,12 @@
     "sentence": "المواد الكيميائية : أي مادة كيميائية بحالتها الغازية أو السائلة أو الصلبة، وتحدد اللائحة أسماءها وأنواعها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "المواد الكيميائية المتراكمة : مواد كيميائية موجودة منذ مدة طويلة في مخازن المستوردين لها أو المتعاملين معها وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/2/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللائحة إجراءات طلب إصدار الإذن والنماذج الخاصة به وشروطه ومدته وكيفية تجديده وإلغائه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/5/1",
@@ -43,9 +52,12 @@
     "sentence": "تضع الهيئة العربية السعودية للمواصفات والمقاييس المواصفات القياسية الخاصة بعبوات المواد الكيميائية ، من حيث نوعها، وحجمها، ولونها، والعلامات والتعليمات الواجب لصقها عليها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/6/1",
@@ -55,9 +67,12 @@
     "sentence": "تصدر وزارة النقل والهيئة العامة للطيران المدني– كل جهة بحسب اختصاصها– تراخيص نقل المواد الكيميائية وفق الشروط والمواصفات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/7/1",
@@ -67,9 +82,12 @@
     "sentence": "لا تجوز إدارة المواد الكيميائية إلا بعد الحصول على ترخيص بذلك، وتحدد اللائحة جهات الاختصاص، وإجراءات الحصول على الترخيص وشروطه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/8/1",
@@ -79,9 +97,12 @@
     "sentence": "2 - مرافقة الشاحنات المحملة بالمواد الكيميائية الخطرة – التي تحددها اللائحة– لتأمين سلامتها على الطرق.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/10/1",
@@ -91,9 +112,12 @@
     "sentence": "3 - إصدار تراخيص إنشاء محطات ومرافق معالجة النفايات الكيميائية وفق المعايير التي تحددها اللائحة، ومراقبة تلك المحطات والمرافق وما يتم التخلص منه فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/11/1",
@@ -103,9 +127,12 @@
     "sentence": "5 - تخزين المواد الكيميائية في أماكن مخصصة لها، وفق الشروط والتعليمات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/11/2",
@@ -115,9 +142,12 @@
     "sentence": "- تعديل الفقرة (12) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (476) وتاريخ 1444/7/9هـ، لتصبح بالنص الآتي: \"التخلص من النفايات الكيميائية بواسطة مرفق متخصص مرخص له من المركز الوطني لإدارة النفايات، على أن تبلّغ وزارة البيئة والمياه والزراعة (المركز البيئي المختص) قبل التخلص من هذه النفايات وفقاً لما تحدده اللائحة\".",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-476-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "chemicals-import-and-management-law/11/3",
@@ -127,9 +157,12 @@
     "sentence": "- تعديل الفقرة (12) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (476) وتاريخ 1444/7/9هـ، لتصبح بالنص الآتي: \"التخلص من النفايات الكيميائية بواسطة مرفق متخصص مرخص له من المركز الوطني لإدارة النفايات، على أن تبلّغ وزارة البيئة والمياه والزراعة (المركز البيئي المختص) قبل التخلص من هذه النفايات وفقاً لما تحدده اللائحة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-476-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "chemicals-import-and-management-law/12/1",
@@ -139,9 +172,12 @@
     "sentence": "وتحدد اللائحة إجراءات ضبط المخالفات وإثباتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/16/1",
@@ -151,9 +187,12 @@
     "sentence": "2 - المواد الكيميائية ذات الاستعمال المنزلي التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/17/1",
@@ -163,8 +202,11 @@
     "sentence": "مع مراعاة ما تقضي به الأنظمة والاتفاقات الدولية، يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال مائة وثمانين يومًا من تاريخ نشره، بناء على توصية من لجنة تكون من: وزارة الداخلية، ووزارة الصحة، ووزارة التجارة والصناعة، ووزارة النقل، ووزارة الزراعة، ووزارة المياه والكهرباء، ووزارة التعليم العالي، ووزارة المالية (مصلحة الجمارك)، والرئاسة العامة للأرصاد وحماية البيئة، ومدينة الملك عبد العزيز للعلوم والتقنية، والهيئة العامة للطيران المدني، والهيئة العامة للاستثمار.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-chemicals-import-and-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   }
 ]

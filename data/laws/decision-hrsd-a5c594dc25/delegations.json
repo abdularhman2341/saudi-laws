@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-a5c594dc25/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "ثـالثـاَ : تصـــدر هـذه العقوبـات بقرار من الوزير، ويجوز لمن صـــدر في حقـه قرار بـذلـك التظلم منـه أمـام ديوان المظـالم خلال",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-a5c594dc25/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القواعد التنفيذية لوضع هذه اللائحة موضع التنفيذ.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

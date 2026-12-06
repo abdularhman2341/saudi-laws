@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-ncar-traffic-law-er/7~2/1",
+    "num": "7~2",
+    "found_in": "text",
+    "phrase": "يصدرها وزير",
+    "sentence": "وتحدد الئحة خاصة يصدرها وزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-traffic-law-er/7~2/2",
+    "num": "7~2",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "صدر بقرار من وزير الداخلية .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-traffic-law-er/65/1",
+    "num": "65",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "الجهات المخولة صالحية ضبط -  أو من ينيبه- يحدد وزير الداخلية",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-traffic-law-er/71/1",
+    "num": "71",
+    "found_in": "text",
+    "phrase": "يحددها وزير",
+    "sentence": "تضبط مخالفات السير من الجهات التي يحددها وزير الداخلية \u0007   - 1",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-traffic-law-er/71/2",
+    "num": "71",
+    "found_in": "text",
+    "phrase": "تشكل من قبل الوزير",
+    "sentence": "تشكل من قبل الوزير وتحدد الالئحة الظروف المشددة وإجراءات",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-traffic-law-er/84/1",
+    "num": "84",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية الالئحة التنفيذية لهذا النظام خالل (مائة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

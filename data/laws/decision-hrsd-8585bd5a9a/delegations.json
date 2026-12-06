@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-8585bd5a9a/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "2 - يصدر الوزير - بالتنسيق مع الجهات المختصة - لائحة أو أكثر للفئات الواردة في الفقرات (أ) و(ج) و(د) و(ه) و(و) من",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-8585bd5a9a/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار مجلس الوزراء",
+    "sentence": "2- قرار مجلس الوزراء ذات الرقم ٦٦٣٢١/م ب والتاريخ11/12/٦٢٤١ه ، بشأن تفويض وزارة العمل والتنمية الاجتماعية باتخاذ ما تراه",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-8585bd5a9a/2/3",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "3- لائحة عمال الخدمة المنزلية ومن في حكمهم الصادرة بقرار مجلس الوزراء رقم ۰۱۳ وتاريخ 9/7/٤٣٤١ه، وما يطرأ عليها من",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

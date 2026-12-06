@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-39d93486e8/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "وتحدد اللوائح إجراءات التبليغ.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-39d93486e8/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحددها اللوائح التنفيذية",
+    "sentence": "لا يجوز الإفصــاح عن هوية المبلغ عن حالة إيذاء إلا برضــاه أو في الحالات التي تحددها اللوائح التنفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-39d93486e8/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة خلال تسعين يوما من تاريخ نشر النظام في الجريدة الرسمية .",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-7dd1609608/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة السعودية للبحر الأحمر، الصادر بقرار مجلس الوزراء رقم (306) وتاريخ 1445/4/16هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7dd1609608/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم الهيئة السعودية للبحر الأحمر -الصادر بقرار مجلس الوزراء رقم (306) وتاريخ 1445/4/16هـ- وفق الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

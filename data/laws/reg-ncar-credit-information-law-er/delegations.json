@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reg-ncar-credit-information-law-er/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر قرار من المحافظ",
+    "sentence": "في حالة الموافقة يصدر قرار من المحافظ بالموافقة على الترخيص بعد استكمال إجراءات",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-credit-information-law-er/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار المحافظ",
+    "sentence": "ّ الأحوال تقديم الشركة خدماتها قبل صدور قرار المحافظ والا عُدت إجراءات الترخيص لاغية.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

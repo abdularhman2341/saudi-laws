@@ -7,9 +7,12 @@
     "sentence": "ويجوز للجمعية أن تنشئ لها فروعا بعد الحصول على ترخيص من الوزارة ، وفق الضوابط التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/7/1",
@@ -19,9 +22,12 @@
     "sentence": "باب العضوية بالجمعية مفتوح لمن تنطبق عليهم شروط العضوية ، إلا في حالات استثنائية تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/12/1",
@@ -31,9 +37,12 @@
     "sentence": "وللمؤسسين حق الطعن في قرار الرفض أمام الوزير خِلال ستين يوماً من تاريخ إبلاغهم بذلك .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/19/1",
@@ -43,9 +52,12 @@
     "sentence": "مع مراعاة أنظمة المحاسبين المعمول بها، يصدر الوزير قرارات وزارية تنظم عملية المراجعة الحسابية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/21/1",
@@ -55,9 +67,12 @@
     "sentence": "يعين مجلس الإدارة مديرًا تنفيذيًا يقوم بتصريف شؤون الجمعية، ويحدد المجلس اختصاصاته، وواجباته، وحقوقه، ويكون مجلس الإدارة مسؤولاً عن أعمال المدير في مواجهة الجمعية العمومية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/24/1",
@@ -67,9 +82,12 @@
     "sentence": "7 - البت في الاعتراضات والاستئنافات المقدمة للجمعية طعنًا في أي قرار صادر من مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/27/1",
@@ -79,9 +97,12 @@
     "sentence": "2 - التبرعات والهبات والمنح والوصايا والأوقاف، وفقًا للقواعد التي تنظمها اللائحة الأساسية للجمعية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/28/1",
@@ -91,9 +112,12 @@
     "sentence": "4 - مع مراعاة ماقد تقرره الجمعية العمومية من مكافأة لأعضاء مجلس الإدارة وفق مانصت عليه المادة ( الرابعة عشرة) من هذا النظام ، تُخصَّص باقي الأرباح للعائد على المعاملات وفق ما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/29/1",
@@ -103,9 +127,12 @@
     "sentence": "يكون مجلس للجمعيات ، وتحدد اللائحة طريقة تكوينه وإختصاصاته وتنظيم شؤونه المالية والإدارية وعلاقته بالجمعيات ومدى استفادته من الاعانات والامتيازات التي تمنح للجمعيات .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/40/1",
@@ -115,9 +142,12 @@
     "sentence": "يوزع ناتج التصفية على الأعضاء، بحيث لا تتجاوز قيمة ما دفعُه الأعضاء فعلاً ثمناً لأسهُمهم وماتحقق من أرباح ، ويودع الباقي في أحد المصارِف على ذمة إنشاء جمعية تعاونية جديدة، أو بتحويله بقرار من الوزير إلى جمعية تعاونية تُمارِس نشاط الجمعية نفسه أو أي نشاط آخر يكون أقرب إلى نشاطِها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/42/1",
@@ -127,9 +157,12 @@
     "sentence": "يصدر الوزير اللائحة والقرارات اللازمة لتنفيذ أحكام هذا النظام، على أن تصدر اللائحة في مدة أقصاها (تسعون) يومًا من تاريخ صدوره، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/42/2",
@@ -139,9 +172,12 @@
     "sentence": "يصدر الوزير اللائحة والقرارات اللازمة لتنفيذ أحكام هذا النظام، على أن تصدر اللائحة في مدة أقصاها (تسعون) يومًا من تاريخ صدوره، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "cooperative-societies-law/43/1",
@@ -151,8 +187,11 @@
     "sentence": "يحل هذا النظام محل نظام الجمعيات التعاونية، الصادر بالمرسوم ذي الرقم 26 والتاريخ 25 / 6 / 1382 هـ، وكذا لائحة إعانة الجمعيات التعاونية، الصادرة بقرار مجلس الوزراء ذي الرقم 419 والتاريخ 10 / 5 / 1398 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cooperative-societies-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

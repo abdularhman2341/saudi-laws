@@ -7,9 +7,12 @@
     "sentence": "تم فصل وزارة العمل والشؤون الإجتماعية إلى وزارتين مستقلتين ، تسمى الأولى ( وزارة العمل ) و تسمى الثانية ( وزارة الشؤون الإجتماعية ) وذلك بموجب قرار مجلس الوزراء رقم ( 27 ) وتاريخ 1 / 2 / 1425 هـ .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-27-1425-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-27-1425"
   },
   {
     "id": "social-insurance-law-1421/2/2",
@@ -19,9 +22,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (419) وتاريخ 1442/7/25هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-419-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-419-1442-3, reg-ncar-dec-419-1442"
   },
   {
     "id": "social-insurance-law-1421/4/1",
@@ -31,9 +37,12 @@
     "sentence": "3 - يُشترط لتطبيق النِظام وِفقاً لحُكم الفقرتين الأولى والثانية ، أن يكون العامِل يعمل بموجب عقد عمل لمصلحة صاحِب عمل أو أكثر مهما كانت مُدة العقد أو طبيعتُه أو شكله، ومهما كان مبلغ الأجر المدفوع أو نوعه، وأن يكون أداء العمل بصورة رئيسة داخِل المملكة، أو أن يكون العامِل سعوديا ويعمل خارِج المملكة لحساب صاحِب عمل مقرُه الرئيس داخل المملكة، ووِفق ما تُحدِّدُه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/4/2",
@@ -43,9 +52,12 @@
     "sentence": "4 - يُطبق فرع المعاشات بصورة اختيارية على المواطنين السعوديين المُشتغلِين بالمِهن الحُرة، أو الذين يُزاوِلون لحساب أنفُسِهم، أو بالمُشاركة مع غيرِهم نشاطاً تجاريا أو صِناعيا أو زِراعيا أو في مجال الخِدمات، وعلى الحِرفيين، وعلى السعوديين الذين يعملون خارج المملكة دون أن يكونوا مُرتبِطين بعلاقة عمل مع صاحِب عمل مقرُه الرئيس داخل المملكة، وذلك وِفقاً لما تُحدِّدُه اللائحة من أحكام، ويجوز بقرار من الوزير - بناءً على موافقة مجلِس الإدارة - تطبيق فرع الأخطار المِهنية على هذه الفِئات وِفقاً للأحكام التي يُحدِّدُها القرار.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/4/3",
@@ -55,9 +67,12 @@
     "sentence": "4 - يُطبق فرع المعاشات بصورة اختيارية على المواطنين السعوديين المُشتغلِين بالمِهن الحُرة، أو الذين يُزاوِلون لحساب أنفُسِهم، أو بالمُشاركة مع غيرِهم نشاطاً تجاريا أو صِناعيا أو زِراعيا أو في مجال الخِدمات، وعلى الحِرفيين، وعلى السعوديين الذين يعملون خارج المملكة دون أن يكونوا مُرتبِطين بعلاقة عمل مع صاحِب عمل مقرُه الرئيس داخل المملكة، وذلك وِفقاً لما تُحدِّدُه اللائحة من أحكام، ويجوز بقرار من الوزير - بناءً على موافقة مجلِس الإدارة - تطبيق فرع الأخطار المِهنية على هذه الفِئات وِفقاً للأحكام التي يُحدِّدُها القرار.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/4/4",
@@ -67,9 +82,12 @@
     "sentence": "5 - مع عدم الإخلال بأحكام المادة الخامسة، يجوز بقرار مِن الوزير - بناءً على موافقة مجلِس الإدارة - اتِخاذ تدابير خاصة تهدف إلى أن يشمل أي فرع من فروع التأمينات مواطنين مِن غير الفئات المنصوص عليها في هذه المادة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/5/1",
@@ -79,9 +97,12 @@
     "sentence": "ج - العُمال الذين يعملون بالأعمال الزِراعية أو الحراجية أو الرعي، ولا يشمل هذا الاستثناء الخاضعين مِنهُم لنِظام العمل والعُمال والعاملين في الجهات الحُكومية والمؤسسات العامة، وكذلك العامِلين مِنهُم في المؤسسات الخاصة والشركات التي تتوافر لديها المعايير والضوابِط التي تُحدِّدُها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/5/2",
@@ -91,9 +112,12 @@
     "sentence": "د - البحارة بمن فيهُم الصيادون البحريون، ولا يشمل هذا الاستثناء الخاضعين مِنهُم لنِظام العمل والعُمال، وكذلك العاملين مِنهُم في المؤسسات والشركات البحريِّة وشركات الصيد التي تتوافر فيها المعايير والضوابِط التي تُحدِّدُها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/5/3",
@@ -103,9 +127,12 @@
     "sentence": "و - العُمال الأجانِب الذين يقدمون إلى المملكة لأعمال لا يستغرق إنجازُها في المُعتاد أكثر من ثلاثة أشهُر وتُحدِّد اللائحة الأعمال المقصودة في تطبيق هذا النص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/5/4",
@@ -115,9 +142,12 @@
     "sentence": "2 - يجوز بقرار من الوزير بناءً على موافقة مجلِس الإدارة، ووِفق أحكام المادة السادسة، أن يخضع للنظام كُل أو بعض الفِئات المذكورة في البنود (ج ، د ، هـ) من الفقرة السابِقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/6/1",
@@ -127,9 +157,12 @@
     "sentence": "يتم التطبيق الفعلي لفروع التأمينات الاجتِماعية المنصوص عليها في المادة الأولى على مراحِل تحدد بقرار من الوزير بناءً على اقتِراح مجلِس الإدارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/7/1",
@@ -139,9 +172,12 @@
     "sentence": "2 - تُحدِّد اللائحة طريقة التسجيل في المؤسسة لِكُلٍ مِن أصحاب العمل والمُشتركين الخاضعين لهذا النِظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/8/1",
@@ -151,9 +187,12 @@
     "sentence": "1- لكُل عامِل مُشترِك توقَّف اشتِراكُه في فرع المعاشات، ولم تعُد تتوافر فيه الشروط المنصوص عليها في هذا النِظام، الحق في أن يستمر في اشتِراكه بهذا الفرع بشرط أن يتقدَّم - خِلال المُهلة التي تُحدِّدُها اللائحة - بطلب يتعهد فيه بدفع الاشتِراكات المُقرَّرة لفرع المعاشات التي يقع دفعُها على كُلٍ مِن صاحِب العمل والعامل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/8/2",
@@ -163,9 +202,12 @@
     "sentence": "4 - تُحدِّد اللائحة قواعِد وإجراءات تنفيذ هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/9/1",
@@ -175,9 +217,12 @@
     "sentence": "3- للمؤسسة بقرار من مجلِس الإدارة إنشاء شركات أو الاشتِراك في تأسيسِها أو تملُّك وحدات استثمارية خاصة تكون مملوكة لها بالكامِل، وتُدار وِفقاً للأساليب التِجارية التي تُدار بِها الوحدات المماثِلة في القِطاع الخاص، ووِفق اللوائح التي يُصدِرُها مجلس إدارة المؤسسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/1",
@@ -187,9 +232,12 @@
     "sentence": "2 - يعين أعضاء المجلس – ما عدا الرئيس ونائبه - بقرار من مجلس الوزراء بناءً على اقتراح الوزير ، وتكون مدة عضويتهم في المجلس ثلاث سنوات فقط .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/2",
@@ -199,9 +247,12 @@
     "sentence": "5 - تحدد مكافآت رئيس المجلس ونائبه وبقية الأعضاء بقرار من مجلس الوزراء بناء على اقتراح الوزير وتصرف من ميزانية المؤسسة .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/3",
@@ -211,9 +262,12 @@
     "sentence": "5 - تحدد مكافآت رئيس المجلس ونائبه وبقية الأعضاء بقرار من مجلس الوزراء بناء على اقتراح الوزير وتصرف من ميزانية المؤسسة .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/4",
@@ -223,9 +277,12 @@
     "sentence": "6 - يضع المجلس لائحة داخلية لسير أعماله بما يتفق وأحكام هذا النظام .",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/5",
@@ -235,9 +292,12 @@
     "sentence": "وفي جميع الأحوال يتم الإخطار عن سقوط العضوية بقرار من رئيس مجلس الإدارة .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/6",
@@ -247,9 +307,12 @@
     "sentence": "تم فصل وزارة العمل والشؤون الإجتماعية إلى وزارتين مستقلتين، تسمى الأولى( وزارة العمل ) وتسمى الثانية( وزارة الشؤون الإجتماعية ) وذلك بموجب قرار مجلس الوزراء رقم ( 27 ) وتاريخ 1 / 2 / 1425 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-27-1425-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-27-1425"
   },
   {
     "id": "social-insurance-law-1421/10/7",
@@ -259,9 +322,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (190) وتاريخ 20/ 3/ 1438هـ ، وذلك على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-190-1438-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-190-1438"
   },
   {
     "id": "social-insurance-law-1421/10/8",
@@ -271,9 +337,12 @@
     "sentence": "تعديل الفقرتين (1) و (2) من هذه المادة، والمعدلتين بقرار مجلس الوزراء رقم (190) وتاريخ 1438/3/20هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-190-1438-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-190-1438"
   },
   {
     "id": "social-insurance-law-1421/10/9",
@@ -283,9 +352,12 @@
     "sentence": "أ- يكون تعيين الأعضاء المذكورين في الفقرتين (هـ) و(و) بقرار من مجلس الوزراء بناءً على ترشيح من رئيس المجلس.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/10/10",
@@ -295,9 +367,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (419) وتاريخ 1442/7/25هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-419-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-419-1442-3, reg-ncar-dec-419-1442"
   },
   {
     "id": "social-insurance-law-1421/15/1",
@@ -307,9 +382,12 @@
     "sentence": "1- يُحدِّد مجلِس الإدارة - بناءً على اقتراح المُحافِظ - الهيكل الإداري للمؤسسة، بما في ذلك تحديد عَّدد الموظفين وفئاتِهم ودرجاتِهم ورواتِبهم.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/15/2",
@@ -319,9 +397,12 @@
     "sentence": "2- يُصدِر المجلِس لائحة للتوظيف تُحدِّد شروط تعيين موظفي المؤسسة وتأديبهم وإنهاء خدماتِهم، مع بيان حقوقِهم وواجباتِهم.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/18/1",
@@ -331,9 +412,12 @@
     "sentence": "وتُحدَّد في اللائحة إجراءات تطبيق هذا الحُكم الأخير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/18/2",
@@ -343,9 +427,12 @@
     "sentence": "3 - يجوز تعديل نسب الاشتِراكات المنصوص عليها في الفقرتين السابقتين، وذلك بقرار من مجلس الوزراء، بناءً على اقتِراح الوزير، بعد إبداء مجلِس الإدارة رأياً مُسبَّباً ومُستنِداً على دراسة اكتوارية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/19/1",
@@ -355,9 +442,12 @@
     "sentence": "وتُحدِّد اللائحة ما يُعد أجراً أساسياً.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/19/2",
@@ -367,9 +457,12 @@
     "sentence": "ويجوز للائحة أنَّ تضيف إلى الأجر في مجال حِساب الاشتِراكات أياً مِن البدلات والمنافِع العينية المُستحقة للمُشترِك، كما تُحدِّد اللائحة كيفية تحديد أجور الاشتِراك للعُمال المُشتركين الذين تُحدَّد أجورهُم حسب الإنتاج، وكذلك كيفية تحديد مبلغ الاشتِراكات التي يجب دفعُها لمصلحة العامِل المُتدرج.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/19/3",
@@ -379,9 +472,12 @@
     "sentence": "2 - لا تؤدى الاشتِراكات المُستحقة طِبقاً لأحكام الفقرة (1/أ) عن الزيادات التي تطرأ على أجر اشتِراك العامِل ابتداءً من تاريخ بلوغِه سِن الخمسين إلا في حدود النِسبة التي تُحدِّدُها اللائحة، بعد مُراعاة مُستويات الأجور والصور المُختلِفة للزيادات التي تطرأ عليها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/19/4",
@@ -391,9 +487,12 @@
     "sentence": "3 - تُحدَّد في اللائحة كيفية حِساب الاشتِراكات، ويجوز أنَّ تنُص اللائحة على أنَّ تُحسب الاشتِراكات على أساس الأجور المُشار إليها في الفقرة (1/أ) المقبوضة فِعلاً شهراً بشهر مع ما يطرأ عليها من خفض أو زيادة، أو أنَّ تُحسب شهراً بشهر دون أنَّ تتأثر هذه الأجور بأي خفض طارئ، أو أنَّ تُحسب كُل أشهُر السنة التأمينية على أساس الأجور المُتفق عليها الخاضِعة للاشتِراك خِلال أول شهر من السنة، أو أنَّ يُنص على اشتِراكات مقطوعة دُفعة واحدة، أو على اشتِراكات تُحدَّد حسب درجات الأجور، وذلك فيما يخُص بعض فِئات المُشتركين، وفي جميع الأحوال تُحسب التعويضات على أساس الأجور التي حُدِّدت بموجبِها مبالغ الاشتِراكات المُستحقة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/19/5",
@@ -403,9 +502,12 @@
     "sentence": "وتُحدِّد اللائحة الحد الأقصى لغرامات التأخير، والحالات التي يُمكِن فيها الإعفاء من الغرامات كُلها أو بعضها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/19/6",
@@ -415,9 +517,12 @@
     "sentence": "7 - تُحدِّد اللائحة كيفية دفع الاشتِراكات، ولها أنَّ تنُص على دفع الاشتِراكات المُستحقة على بعض فِئات من العُمال بواسطة طوابِع تُلصق على بِطاقات أو دفاتِر تُعد لهذا الغرض.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/24/1",
@@ -427,9 +532,12 @@
     "sentence": "تُنظِم اللائحة المالية للمؤسسة ما يأتي :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/26/1",
@@ -439,9 +547,12 @@
     "sentence": "لا يجوز أنَّ تتجاوز النفقات الإدارية للمؤسسة نِسبة (5%) خمسة في المائة من موارِدِها، ويجوز بقرار من مجلس الوزراء بناءً على اقتِراح الوزير أنَّ يُخفِض النِسبة أو يزيدها لتصل إلى (7%) سبعة في المائة كحد أقصى.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/27/1",
@@ -451,9 +562,12 @@
     "sentence": "3- تُحدَّد الأمراض المِهنية بموجب جدول يُصدِرُه مجلِس الإدارة ويقوم بمراجعتِه كُلما دعت الحاجة إلى ذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/27/2",
@@ -463,9 +577,12 @@
     "sentence": "وتُحدِّد اللائحة المُدَّد القصوى التي يجب أنَّ تظهر خِلالِها أعراض المرض حتى يُعد مهنياً، وذلك في الحالات التي تظهر فيها أعراض المرض على المُشترِك بعد توقفُه عن مُّمارسة عمل أو مِهنة مِّما قد حُدِّد في الجدول، وتبدأ مسؤولية المؤسسة عن تقديم التعويضات المُقرَّرة بموجب هذا النِظام ابتداءً مِن تاريخ توقُف المُشترِك عن العمل أو المِهنة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/28/1",
@@ -475,9 +592,12 @@
     "sentence": "2 - لا تُستحق أي من هذه التعويضات إلا إذا كانت الإصابة قد وقعت بعد إتمام إجراءات تسجيل العامِل لدى مكتب التأمينات المُختص، أو خِلال المُهلة التي تُحدِّدُها اللائحة لصاحِب العمل لتسجيل عُمالِه، أو خِلال المُهلة التي تُحدِّدُها اللائحة للعامِل لطلب تسجيل نفسه إذا امتنع صاحِب العمل أو تراخى عن تسجيله، ومتى تحقَّق هذا الشرط فإن نشوء الحق بالاستِفادة مِن التعويضات المُشار إليها غير مُعلق على توافُر أي مُدة من مُدَّد الاشتِراك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/28/2",
@@ -487,9 +607,12 @@
     "sentence": "2 - لا تُستحق أي من هذه التعويضات إلا إذا كانت الإصابة قد وقعت بعد إتمام إجراءات تسجيل العامِل لدى مكتب التأمينات المُختص، أو خِلال المُهلة التي تُحدِّدُها اللائحة لصاحِب العمل لتسجيل عُمالِه، أو خِلال المُهلة التي تُحدِّدُها اللائحة للعامِل لطلب تسجيل نفسه إذا امتنع صاحِب العمل أو تراخى عن تسجيله، ومتى تحقَّق هذا الشرط فإن نشوء الحق بالاستِفادة مِن التعويضات المُشار إليها غير مُعلق على توافُر أي مُدة من مُدَّد الاشتِراك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/29/1",
@@ -499,9 +622,12 @@
     "sentence": "6 - تُحدِّد اللائحة كيفية تطبيق أحكام هذه المادة، كما تُحدِّد طُرق ومُهل الإبلاغ عن إصابات العمل التي يجب إرسالُها إلى المكاتِب المُختصة في المؤسسة، وكذلك نوع الإصابات التي يجب الإبلاغ عنها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/30/1",
@@ -511,9 +637,12 @@
     "sentence": "3- تُحدِّد اللائحة كيفية دفع البدلات اليومية ومواعيدِها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/31/1",
@@ -523,9 +652,12 @@
     "sentence": "3- يُزاد مبلغ العائدة المُستحقة بنِسبة (50%) خمسين في المائة كإعانة إذا كان المُصاب يحتاج لمعونة غيرِه بشكل دائم للقيام بأعباء حياتِه اليومية، على ألاَّ يتجاوز مبلغ هذه الإعانة الحد الأقصى الذي تُحدِّدُه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/34/1",
@@ -535,9 +667,12 @@
     "sentence": "1- توضع حدود العجز المُستديم تبعاً لطبيعة العاهة الحاصِلة والحالة العامة للمُصاب، وعُمرِه والمِهنة التي يُزاوِلُها ومُلكاتِه الجسدية والعقلية، وكذلك تبعاً لإمكاناتِه المِهنية، ويكون ذلك على أساس جدول دليل نسب العجز الذي يُصدِرُه مجلِس الإدارة ويقوم بمُراجعتِه كُلما دعت الحاجة إلى ذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/37/1",
@@ -547,9 +682,12 @@
     "sentence": "تلتزم المؤسسة بنفقات تجهيز ونقل جُثمان المُشترِك المتوفى الذي كان يتسلم عائدة إصابة عمل، وذلك وِفق التفاصيل التي تُحدِّدُها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/37/2",
@@ -559,9 +697,12 @@
     "sentence": "\"تلتزم المؤسسة بنفقات تجهيز ونقل جثمان المشترك المتوفى بإصابة عمل إلى موطنه، وكذا المشترك المتوفى الذي كان يتسلم عائدة إصابة عمل، وتلتزم كذلك بدفع تكاليف نقل المصاب - بعجز كلي مستديم - المحتاج لمعونة غيره إلى موطنه وفق التفاصيل التي تحددها اللائحة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/38/1",
@@ -571,9 +712,12 @@
     "sentence": "د- يحق للمشتركين الذين يعملون في أعمال شاقة أو ضارة بالصحة في حالة عدم خضوعهم لأحكام هذا النظام أن يتسلموا معاشهم المستحق إذا بلغت مدة اشتراكهم (120) مائة وعشرين شهراً ، على أن تحدد اللائحة ماهية هذه الأعمال والجهات التي يعملون فيها والسن التي يسمح لهم فيها بالتقاعد المبكر .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/38/2",
@@ -583,9 +727,12 @@
     "sentence": "هـ- تدفع المؤسسة معاش التقاعد لأسرة المشترك الذي يحكم عليه بالسجن متى بلغت مدة اشتراكه (120) مائة وعشرين شهر اشتراك على الأقل ولو كان سنه أقل من الستين ، وتحدد اللائحة قواعد وإجراءات تنفيذ هذا الحكم بما في ذلك تحديد مدة السجن المحكوم بها لإمكان الإفادة من هذا الحكم .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/38/3",
@@ -595,9 +742,12 @@
     "sentence": "2 - إذا بلغت مدة اشتراك المشترك خمس سنوات على الأقل وانتهت ببلوغ سن الستين دون أن يستكمل المدة المؤهلة لاستحقاق معاش التقاعد فإنه يجوز له أن يطلب ضم مدة اعتبارية إلى مدة اشتراكه على ألا تتجاوز المدة المضمومة خمس سنوات أو المدة اللازمة لاستحقاق معاش التقاعد أيهما أقل ، وعليه – في هذه الحالة – أن يؤدي إلى المؤسسة جملة اشتراكات فرع المعاشات المنصوص عليها في الفقرة (2/أ) من المادة الثامنة عشرة عن كل شهر من المدة المضمومة ، محسوبة على أساس متوسط الأجر الشهري للاشتراك الذي سيقدر على أساسه المعاش ، وتؤدى هذه القيمة إما دفعة واحدة أو على أقساط شهرية وفق ما تحدده اللائحة من أحكام .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/38/4",
@@ -607,9 +757,12 @@
     "sentence": "وتحدد اللائحة نسبة التفاوت في أجور الاشتراك بين مدة اشتراك وأخرى التي تبرر حسابها منفصلة ، والحد الأقصى لعدد المدد التي يجوز حساب كل منها مدة منفصلة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/38/5",
@@ -619,9 +772,12 @@
     "sentence": "هـ- تحدد اللائحة كيفية حساب المعاش عن مدة الاشتراك التي أديت كلها أو جزء منها لدى أكثر من صاحب عمل .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/38/6",
@@ -631,9 +787,12 @@
     "sentence": "أو المُدة اللازِمة لاستحقاق معاش التقاعُد أيُهما أقل، وعليه - في هذه الحالة - أنَّ يؤدي إلى المؤسسة جُملة اشتِراكات فرع المعاشات المنصوص عليها في الفقرة (٢/أ) من المادة الثامنة عشر عن كُل شهر من المُدة المضمومة، محسوبة على أساس مُتوسط الأجر الشهري للاشتِراك الذي سيُقدَّر على أساسِه المعاش، وتؤدى هذه القيمة إما دُفعة واحدة أو على أقساط شهرية وِفق ما تُحدِّدُه اللائحة من أحكام \".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/39/1",
@@ -643,9 +802,12 @@
     "sentence": "4 - يُزاد معاش العجز بنِسبة (50%) خمسين في المائة كإعانة إذا كان العاجز يحتاج إلى مُساعدة غيرِه للقيام بأعباء حياتِه العادية، على ألاَّ يتجاوز مبلغ الإعانة الحد الأقصى الذي تُحدِّدُه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/41/1",
@@ -655,9 +817,12 @@
     "sentence": "4 - إذا عاد المُشترِك إلى عمل خاضِع للنِظام بعد تسلُّمِه تعويض الدُفعة الواحدة، فإنهُ يحق له رد ما سبق أنَّ تقاضاه مُقابِل إعادة حِساب مُدة الاشتِراك التي استحق عنها مبلغ التعويض الذي رده، وِفقاً للأحكام التي تُحدِّدُها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/41/2",
@@ -667,9 +832,12 @@
     "sentence": "- عُدلت الفقرة (3) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/118) وتاريخ 1443/11/16هـ، لتكون بالنص الآتي: \"استثناءً من أحكام الفقرة (1) من هذه المادة، يحق للمشترك في حالة تركه العمل - الخاضع للنظام - تسلُّم تعويض الدفعة الواحدة المُستحق طبقاً لأحكام الفقرة المذكورة، دون بلوغ سن (الستين) أو حدوث عجز، وذلك في الحالات التي تحددها اللائحة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-118-1443-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-118-1443-3, reg-ncar-dec-118-1443"
   },
   {
     "id": "social-insurance-law-1421/42/1",
@@ -679,9 +847,12 @@
     "sentence": "تُطبَّق أحكام هذا القسم على المواطنين المُشترِكين اختياريا، وفيما عدا ما يتضمنهُ هذا القسم مِن أحكام، تُطبَّق عليهم سائر أحكام هذا النِظام التي تُطبَّق على غيرِهم من المُشتركِين وأفراد عوائلِهم، وِفق ما تُحدِدُه اللوائح التنفيذية من أحكام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/43/1",
@@ -691,9 +862,12 @@
     "sentence": "1 - استثناء من حُكم الفقرة الثانية من المادة التاسعة عشرة، يُحدِّد المُشترِك اختيارياً الشريحة التي يرغب الاشتِراك على أساسِها من بين الشرائح المُحدَّدة بموجب الجدول رقم (1) المُرفق، وتُأخذ شريحة الدخل الشهري حُكم أجر الاشتِراك في مجال تطبيق سائر أحكام النِظام، وتُحدِّد اللائحة ما يُتبع من أحكام في حالة رغبة المُشترِك تعديل الشريحة إلى فئة أعلى أو إلى فئة أقل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/43/2",
@@ -703,9 +877,12 @@
     "sentence": "2 - يجوز بقرار مِن الوزير بناءً على اقتِراح مجلِس إدارة المؤسسة إضافة فئات أعلى لشرائح الدخل إلى الجدول رقم (1) المُرفق، تبعاً لما قد يتقرَّر من زيادة الحد الأقصى لأجر الاشتِراك لسائر المُشترِكين من العُمال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/43/3",
@@ -715,9 +892,12 @@
     "sentence": "3 - تُحدِّد اللائحة إجراءات سداد الاشتِراكات المُستحقة على الفئات المُشار إليها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/47/1",
@@ -727,9 +907,12 @@
     "sentence": "1- تُحدِّد اللائحة كيفية حِساب أشهُر الاشتِراك التي تُسجل لمصلحة المُشترِك على ضوء الأسلوب الذي سيُتبع في حِِساب الاشتِراكات وِفق أحكام الفقرة الثالثة من المادة التاسعة عشرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/49/1",
@@ -739,9 +922,12 @@
     "sentence": "تُحدِّد اللوائح التنفيذية لهذا النِظام الآتي :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/51/1",
@@ -751,9 +937,12 @@
     "sentence": "وتُحدِّد اللائحة من تصرِّف إليهم المِنحة، كما يجوز لمجلِس الإدارة زيادة الحد الأقصى للمِنحة لأسباب مسوغة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/53/1",
@@ -763,9 +952,12 @@
     "sentence": "3 - تُحدِّد اللائحة كيفية تكوين اللِّجان الطبية المنصوص عليها في الفقرتين السابقتين من هذه المادة والقواعِد التي تُنظِم سير عملِها وطريقة تعيين أعضائها ومُكافآتِهم، إلى غير ذلك مِن الأحكام المُتعلِقة بهذه اللِّجان.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/58-مكرر/1",
@@ -775,9 +967,12 @@
     "sentence": "يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/58-مكرر/2",
@@ -787,9 +982,12 @@
     "sentence": "\" يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/58/1",
@@ -799,9 +997,12 @@
     "sentence": "\" يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/62/1",
@@ -811,9 +1012,12 @@
     "sentence": "وتبين اللوائح الأحكام اللازمة لتطبيق الفقرات السابقة من هذه المادة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/68/1",
@@ -823,9 +1027,12 @@
     "sentence": "1- يُصدِر الوزير بناءً على موافقة مجلِس الإدارة، خِلال سنة من تاريخ نشر هذا النِظام، القرارات واللوائح اللازِمة لتنفيذِه وتُنشر في الجريدة الرسمية .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/68/2",
@@ -835,9 +1042,12 @@
     "sentence": "3 - إلى أنَّ يصدُر جدول الأمراض المِهنية المنصوص عليه في الفقرة الثالثة من المادة السابعة والعشرين، يستمِر العمل بالجدول الصادِر بقرار مجلس الوزراء ذي الرقم 165 والتاريخ 17 / 10 / 1420 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/68/3",
@@ -847,9 +1057,12 @@
     "sentence": "4 - إلى أنَّ يصدُر جدول دليل نِسب العجز المنصوص عليه في الفقرة الأولى من المادة الرابعة والثلاثين يستمِر العمل بالجدول الصادِر بقرار مجلس الوزراء ذي الرقم 191 والتاريخ 11 / 11 / 1418 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   },
   {
     "id": "social-insurance-law-1421/69/1",
@@ -859,8 +1072,11 @@
     "sentence": "2 - يُحدِّد الوزير بقرار مِنه بناءً على موافقة مجلِس الإدارة ما يُطبَّق مِن أحكام هذا النِظام على المُشترِكين الذين انتهت مُدة اشتِراكِهم قبل العمل بهذا النِظام وأفراد عائلاتِهم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-insurance-law-1421-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
   }
 ]

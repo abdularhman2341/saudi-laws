@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-9a00f11ffa/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للتجارة الخارجية، الصادر بقرار مجلس الوزراء رقم (741) وتاريخ 23/11/1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-9a00f11ffa/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم الهيئة العامة للتجارة الخارجية، الصادر بقرار مجلس الوزراء رقم (741) وتاريخ 23/11/1441هـ، وفق الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

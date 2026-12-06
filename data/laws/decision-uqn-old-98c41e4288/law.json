@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-98c41e4288",
+  "title": "إعلان التسجيل العيني في مناطق عقارية بمنطقة الرياض",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1447/03/13",
+  "published_hijri": null,
+  "instruments": [
+    "2025-09-05"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=27419",
+    "sha256": "7c9e258a34caa7160f544c6c69a9768f2991fed12a505e9fc6c07eba0a18d076",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

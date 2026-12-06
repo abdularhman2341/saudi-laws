@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-af5b6faf53/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار معالي وزير",
+    "sentence": "صدر قرار معالي وزير الموارد البشرية والتنمية الاجتماعية رقم (52076), وتاريخ )11/03/1442هـ ( بشأن توطين عدد",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-af5b6faf53/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "يقصد به قرار وزير الموارد البشرية والتنمية الاجتماعية رقم )(52076 وتاريخ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-ncar-government-tenders-procurement-law-1427-er/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "‏تصدر الوزارة قواعد واجراءات استخدام البوابة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-government-tenders-procurement-law-1427-er/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تقرره الهيئة",
+    "sentence": "من تلك الفئة, وذلك حسب ما تقرره الهيئة العامة للمنشآت الصغيرة والمتوسطة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-government-tenders-procurement-law-1427-er/155/1",
+    "num": "155",
+    "found_in": "text",
+    "phrase": "يُصدر المجلس",
+    "sentence": "‎-١‏ يُصدر المجلس قراره بالأغلبية, ويوضح الرأي المخالف إن وَجد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-government-tenders-procurement-law-1427-er/155/2",
+    "num": "155",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "البت فيه خلال (خمسة عشر) يوماً, ويعد قرار المجلس حينها واجب النفاذ,.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-government-tenders-procurement-law-1427-er/155/3",
+    "num": "155",
+    "found_in": "text",
+    "phrase": "تحدد الوزارة",
+    "sentence": "‎-١‏ تحدد الوزارة مكافآت وأتعاب رئيس المجلس وممثلي الجهة الحكومية, وتدفع من قبلها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-government-tenders-procurement-law-1427-er/156/1",
+    "num": "156",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة العامة للصناعات العسكرية القواعد",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

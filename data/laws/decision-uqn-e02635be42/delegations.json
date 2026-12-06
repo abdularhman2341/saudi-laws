@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-e02635be42/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحددها مجلس الوزراء",
+    "sentence": "الجهة المختصة: الجهة التي يحددها مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-e02635be42/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "- تنظيم المركز الوطني لتنمية القطاع غير الربحي الصادر بقرار مجلس الوزراء رقم (618) وتاريخ 20/10/1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,9 +7,12 @@
     "sentence": "تحدد اللوائح ما يأتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/8/1",
@@ -19,9 +22,12 @@
     "sentence": "على المرخص له إشعار الوزارة عند وقوع أي ظرف أو حادث يُتوقع أن يؤدي إلى التوقف كليًّا أو جزئيًّا، بشكل دائم أو مؤقت، عن مزاولته للعمليات محل الترخيص، حسب ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "دون الإخلال باختصاص الهيئة السعودية للمواصفات والمقاييس والجودة، تعتمد الوزارة المواصفات والمقاييس الإلزامية للمواد البترولية والبتروكيماوية، وتعتمد طرق فحصها.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "على المرخّص له تزويد الوزارة عند طلبها بأي وثائق أو مستندات متعلقة بأعماله محل الترخيص، وتزويد الوزارة بتقارير دورية، وفق ما تحدده اللوائح من أحكام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/12/1",
@@ -55,9 +67,12 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من الوزير- مجتمعين أو منفردين أعمال الرقابة والتفتيش وضبط مخالفات أحكام النظام واللوائح، والتحقيق فيها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/12/2",
@@ -67,9 +82,12 @@
     "sentence": "لتقرير استمرار التحفظ أو إلغائه، وذلك وفقًا لما تُحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/16/1",
@@ -79,9 +97,12 @@
     "sentence": "دون إخلال بالمادتين (الثالثة عشرة) و(الرابعة عشرة)، يُصدر الوزير -بقرار منه- جدول تصنيف المخالفات المستحقة للعقوبات الفورية، على ألّا تتجاوز غرامة المخالفة الواحدة (10,000) عشرة آلاف ريال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/17/1",
@@ -91,9 +112,12 @@
     "sentence": "إذا تبيّن للوزارة أن شخصًا خالف أيًّا من أحكام النظام، أو اللوائح، أو شروط الترخيص، فيجوز للوزارة في الحالات العاجلة والضرورية -بقرار يصدر من الوزير- أن تتخذ واحدًا أو أكثر مما يأتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/17/2",
@@ -103,9 +127,12 @@
     "sentence": "لإدارة أي من أعمال المرخص له مؤقتاً لمدة محددة لا تتجاوز (ستة) أشهر قابلة للتجديد مرة واحدة، بما يكفل ضمان استمرار ذلك النشاط، وفقًا للقواعد والإجراءات التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/18/1",
@@ -115,9 +142,12 @@
     "sentence": "تشكَّل بقرار من الوزير لجنة -أو أكثر- من المختصين، لا يقل عدد أعضائها عن (ثلاثة)، يُحدَّد فيه رئيس اللجنة، على أن يكون من المختصين في الأنظمة، وتضم في عضويتها متخصصًا أو خبيرًا في الأنشطة الخاضعة للنظام، ويُنصّ في القرار على عضو احتياطي أو أكثر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/18/2",
@@ -127,9 +157,12 @@
     "sentence": "يصدر الوزير قرارًا يحدد قواعد عمل اللجنة وإجراءاتها، ويحدد مكافآت أعضائها وأمانتها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   },
   {
     "id": "petroleum-and-petrochemical-products-law/20/1",
@@ -139,8 +172,11 @@
     "sentence": "يصدر الوزير اللوائح خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moenergy-petroleum-and-petrochemical-products-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-petroleum-and-petrochemical-products-law-er"
   }
 ]

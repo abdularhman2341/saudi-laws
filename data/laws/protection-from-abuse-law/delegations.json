@@ -7,9 +7,12 @@
     "sentence": "2 - مع مراعاة ما تقضي به الأنظمة ذات العلاقة من إجراءات، يلتزم كل موظف عام - مدني أو عسكري - وكل عامل في القطاع الأهلي، اطلع على حالة إيذاء - بحكم عمله - إحاطة جهة عمله بالحالة عند علمه بها، وعليها إبلاغ الوزارة أو الشرطة بحالة الإيذاء فور العلم بها، وتحدد اللوائح إجراءات التبليغ.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-protection-from-abuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-53b94a5fbc"
   },
   {
     "id": "protection-from-abuse-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "1- لا يجوز الإفصاح عن هوية المبلغ عن حالة إيذاء إلا برضاه ، أو في الحالات التي تحددها اللوائح التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-protection-from-abuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-53b94a5fbc"
   },
   {
     "id": "protection-from-abuse-law/16/1",
@@ -31,8 +37,11 @@
     "sentence": "يصدر الوزير اللائحة خلال تسعين يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ سريانه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-protection-from-abuse-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-53b94a5fbc"
   }
 ]

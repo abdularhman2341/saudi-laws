@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-4bfd3fd68e/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على جدول (1) من اللائحة التنفيذية لتنمية الغطاء النباتي ومكافحة التصحر لنظام البيئة الصادرة بقرار معالي وزير البيئة والمياه والزراعة رقم (354566/1/1442) وتاريخ 25/6/1442هـ، المتضمنة المخالفات والعقوبات المتعلقة بذلك.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-4bfd3fd68e/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على البند (62) من جدول الصلاحيات الاستراتيجي الصادر بموجب قرار مجلس إدارة الهيئة الملكية لمحافظة العُلا رقم (ت/26/25) بتاريخ 19/5/1447هـ.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-4bfd3fd68e/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "وبعد الاطلاع على قرار الهيئة الملكية لمحافظة العُلا رقم (471109) وتاريخ 4/6/1447هـ، بشأن حصر أراضي الغطاء النباتي للنطاق الجغرافي للهيئة الملكية لمحافظة العُلا.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

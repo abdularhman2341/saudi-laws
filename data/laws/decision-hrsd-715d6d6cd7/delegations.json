@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-hrsd-715d6d6cd7/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "وثيقة تصدرها الهيئة وفق معايير محددة؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-715d6d6cd7/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "فيصدر الوزير",
+    "sentence": "فيصدر الوزير قراراً بإنهاء خدمته، ويرد له ما استقطع من عائدات تقاعدية ولا تحسب له العلاوات التي حصل عليها أثناء فترة التجربة،",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-715d6d6cd7/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تضع الوزارة",
+    "sentence": "تضع الوزارة بالاتفاق مع وزارة الموارد البشرية والتنمية الاجتماعية شروط وضوابط لإقرار عدم الصلاحية خلال مدة التجربة، وتنسق مع",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-715d6d6cd7/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "أن يجتاز الاختبارات والتقويمات المختلفة التي تضعها الوزارة لهذا الغرض.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-715d6d6cd7/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "النشاط، وذلك وفقاً للشروط والضوابط والمدد التي تضعها الوزارة بالاتفاق مع وزارة الموارد البشرية والتنمية الاجتماعية.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-715d6d6cd7/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "بقرار معالي الوزير",
+    "sentence": "1 عدلت بقرار معالي الوزير رئيس لجنة البت في شأن اللوائح التنفيذية لنظام الخدمة المدنية رقم )",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-715d6d6cd7/35/1",
+    "num": "35",
+    "found_in": "text",
+    "phrase": "بقرار معالي الوزير",
+    "sentence": "2 عدلت بقرار معالي الوزير رئيس لجنة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

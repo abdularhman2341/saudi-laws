@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reg-uqn-contractors-classification-law-er/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تُحدد وتُعدل وتُحدّث مجالات وأنشطة ودرجات التصنيف بقرار من الوزير وفق الضوابط التالية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-contractors-classification-law-er/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تُحدد بقرار من الوزير",
+    "sentence": "تُحدد بقرار من الوزير خدمات التصنيف والمقابل المالي لها بالاتفاق مع وزارة المالية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-contractors-classification-law-er/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1- تُشكّل اللجنة بقرار من الوزير ويُحدد فيه رئيس اللجنة والأعضاء على أن يكون رئيسها من المختصين بالشريعة أو في الأنظمة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-contractors-classification-law-er/17/2",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "يُحدد بقرار من الوزير",
+    "sentence": "2- يُحدد بقرار من الوزير مكافأة أعضاء اللجنة والفريق المساند لها بما لا يتجاوز مبلغ (30.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

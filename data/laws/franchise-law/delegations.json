@@ -142,9 +142,12 @@
     "sentence": "تنشأ بقرار من الوزير لجنة من ثلاثة أعضاء يكون أحدهم على الأقل متخصصاً في الأنظمة التجارية؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-1317e9e4b8",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "franchise-law/24/2",
@@ -154,9 +157,12 @@
     "sentence": "تصدر قواعد عمل اللجنة، وتحدد مكافآت رئيسها وأعضائها وأمانتها بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-1317e9e4b8",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "franchise-law/24/3",
@@ -166,9 +172,12 @@
     "sentence": "يجوز أن يضمَّن قرار العقوبة النص على نشر ملخصه على نفقة المخالف في واحدة -أو أكثر- من الصحف المحلية الصادرة في مقر إقامته أو مقره الرئيس، ويجوز أن يضمن القرار كذلك النص على نشر ملخصه في الموقع الإلكتروني للوزارة أو أي وسيلة أخرى تحددها الوزارة، على أن يكون النشر -في كل الأحوال- بعد تحصن القرار بمضي المدة المحددة نظاماً أو بتأييده من ديوان المظالم.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-mc-1317e9e4b8",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "franchise-law/26/1",

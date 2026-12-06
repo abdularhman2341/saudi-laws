@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-f820b70919/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "وتبين اللائحة التنفيذية",
+    "sentence": "وتبين اللائحة التنفيذية الأحكام المتصلة بذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f820b70919/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "والمعايير التي تحددها الوزارة بالتنسيق مع السلطة البحرية.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-f820b70919/37/1",
+    "num": "37",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من الوزير",
+    "sentence": "يصدر بقرار من الوزير أو من يفوضه جدولاً تحدد فيه المخالفات والعقوبات المقابلة لها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

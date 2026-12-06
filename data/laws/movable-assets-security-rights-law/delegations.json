@@ -7,9 +7,12 @@
     "sentence": "2- استثناءً من حكم الفقرة (1) من هذه المادة، تحدد اللائحة الحالات التي تُعد الحيازةُ الوسيلة الوحيدة لنفاذ حق الضمان في مواجهة الغير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-movable-assets-security-rights-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-f8931f668a, decision-uqn-old-9b4d170674"
   },
   {
     "id": "movable-assets-security-rights-law/23/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة الأحكام والإجراءات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-movable-assets-security-rights-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-f8931f668a, decision-uqn-old-9b4d170674"
   },
   {
     "id": "movable-assets-security-rights-law/27/1",
@@ -31,9 +37,12 @@
     "sentence": "1- تؤسس الوزارة السجل وتديره، ولها إسناد ذلك إلى جهة خاصة، وتحدد الوزارة شروط عمل هذه الجهة والضوابط اللازم التقيد بها، ويكون للوزارة جميع الصلاحيات اللازمة لضمان ممارسة هذه الجهة عملها بفعالية ونزاهة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-movable-assets-security-rights-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-f8931f668a, decision-uqn-old-9b4d170674"
   },
   {
     "id": "movable-assets-security-rights-law/28/1",
@@ -43,8 +52,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (ثلاثين) يومًا من تاريخ نشر النظام في الجريدة الرسمية، على أن تتضمن بوجه خاص الآتي:",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-movable-assets-security-rights-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-f8931f668a, decision-uqn-old-9b4d170674"
   }
 ]

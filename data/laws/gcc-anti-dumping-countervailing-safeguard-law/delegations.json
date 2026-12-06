@@ -7,9 +7,12 @@
     "sentence": "يكون حفظ الشكوى أو اتخاذ إجراءات بدء التحقيق أو إنهائها واتخاذ أية تدابير مؤقتة أو قبول تعهدات الأسعار بقرار من اللجنة الدائمة وفقًا لما تقرره اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-anti-dumping-countervailing-safeguard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-anti-dumping-countervailing-safeguard-law/8/1",
@@ -19,9 +22,12 @@
     "sentence": "وتبين اللائحة التنفيذية قواعد تشكيل اللجان والسكرتارية وبيان الأحكام التفصيلية والإجرائية لمكافحة الممارسات الضارة بالتجارة الدولية الموجهة ضد دول المجلس من الدول غير الأعضاء فيه مع بيان النماذج والأوراق والمستندات اللازمة لتحقيق هذا الغرض، كما يبين النظام الداخلي للجنة نظام العمل فيها ومكان مواعيد اجتماعاتها العادية والاستثنائية والأغلبية اللازمة لصحة انعقادها وإصدار قراراتها والأحكام المتعلقة بنفاذ هذه القرارات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-anti-dumping-countervailing-safeguard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-anti-dumping-countervailing-safeguard-law/11/1",
@@ -31,9 +37,12 @@
     "sentence": "تتولى الأمانة الفنية للجنة الدائمة القيام بالأعمال الإدارية والفنية للجنة الدائمة وتباشر أعمالها ووظائفها وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-anti-dumping-countervailing-safeguard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-anti-dumping-countervailing-safeguard-law/14/1",
@@ -43,8 +52,11 @@
     "sentence": "مع عدم الإخلال بأية عقوبة أشد ينص عليها أي قانون (نظام) آخر، يعاقب على مخالفة الحظر المنصوص عليه في المادة السابقة بغرامة مالية تقدر بحسب الضرر، وتحدد اللائحة التنفيذية لهذا القانون (النظام) كيفية احتسابها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-anti-dumping-countervailing-safeguard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

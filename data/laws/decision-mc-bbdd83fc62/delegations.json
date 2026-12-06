@@ -1,0 +1,122 @@
+[
+  {
+    "id": "decision-mc-bbdd83fc62/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تبينه اللائحة",
+    "sentence": "ج - المنتج الفاسد: كل منتج لم يعد صالحًا للاستغلال أو الاستعمال أو الاستهلاك وفق ما تبينه اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتعتمدها الهيئة",
+    "sentence": "المواصفات القياسية المعتمدة: المواصفات الصادرة من الهيئة العربية السعودية للمواصفات والمقاييس أو الصادرة من جهات أخرى محلية أو دولية وتعتمدها الهيئة المذكورة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يتولى موظفون من الوزارة، ووزارة الشئون البلدية والقروية، ووزارة الطاقة والصناعة والثروة المعدنية، ووزارة الصحة، والهيئة العامة للغذاء والدواء  - يصدر بتعيينهم قرار من الوزير بعد موافقة جهاتهم- مجتمعين أو منفردين ضبط مخالفات أحكام هذا النظام وإثباتها، ويعدون من مأموري الضبط القضائي، ويكونون تحت مسئولية وإشراف الوزارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تبينه اللائحة",
+    "sentence": "إذا وجدت لدى مأمور الضبط القضائي أسباب قوية تحمله على الاعتقاد بأن هناك مخالفة لأحكام هذا النظام، جاز له سحب عينات من المنتج المشتبه به لتحليلها، وتحرير محضر ضبط بهذه الواقعة يحتوي على جميع البيانات اللازمة للتثبت من العينات نفسها والمنتج الذي أخذت منه وفقًا لما تبينه اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "فتحدد اللائحة",
+    "sentence": "تلتزم الجهة المختصة بفحص المنتج وإظهار نتيجة الفحص خلال مدة لا تتجاوز خمسة عشر يومًا بالنسبة للمنتجات الغذائية، أما المنتجات الأخرى فتحدد اللائحة المدد اللازمة لها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من مجلس الوزراء",
+    "sentence": "تصدر بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد التنسيق مع وزير الشئون البلدية والقروية ورئيس الهيئة العامة للغذاء والدواء - قواعد تمنح بموجبها مكافآت مالية للموظفين المشار إليهم في المادة (الخامسة) من هذا النظام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "تمنح مكافأة تشجيعية بنسبة لا تزيد على (٢٥%) من مقدار الغرامة المستحصلة لمن يساعد من غير الموظفين المشار إليهم في المادة (الخامسة) من هذا النظام في الكشف عن حالات الغش التجاري التي تؤدي إلى ضبط المخالفين وإدانتهم، وفقًا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "وتبين اللائحة",
+    "sentence": "وتبين اللائحة كيفية التصرف فيها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "مع عدم الإخلال بحق من أصابه ضرر في التعويض نتيجة ارتكاب إحدى المخالفات المنصوص عليها في هذا النظام، يلتزم المخالف بسحب المنتج المغشوش وإعادة قيمته إلى المشتري، وذلك وفق الشروط والإجراءات التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-bbdd83fc62/28/1",
+    "num": "28",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام، وتنشر في الجريدة الرسمية خلال (تسعين) يومًا من تاريخ صدوره.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-d762d2d612/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإنَّ وزير",
+    "sentence": "قرار وزاري\r\nإنَّ وزير الموارد البشرية والتتمية الاجتماعية؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d762d2d612/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تقضي بأن \"يصدر الوزير",
+    "sentence": "التي تقضي بأن \"يصدر الوزير القرارات واللوائح اللازمة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-d762d2d612/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

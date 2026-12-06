@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-167fb03894/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم مركز دعم اتخاذ القرار، الصادر بقرار مجلس الوزراء رقم (337) وتاريخ 9/8/1437هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-167fb03894/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم مركز دعم اتخاذ القرار الصادر بقرار مجلس الوزراء رقم (337) وتاريخ 9/8/1437هـ، على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-f2b4cfd984/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها وزير",
+    "sentence": "القرارات: القرارات التي يصدرها وزير البلديات والإسكان، تنفيذاً لهذه اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f2b4cfd984/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تحدد وتعدل مجالات وأنشطة ودرجات التصنيف بقرار من الوزير وفق الضوابط التالية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f2b4cfd984/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد بقرار من الوزير",
+    "sentence": "8- رخصة السكن الجماعي للأفراد للمنشآت التي يزيد عدد عمالتها على (20) عشرين عاملاً فأكثر في المجالات التي تحدد بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f2b4cfd984/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يحدد بقرار من الوزير",
+    "sentence": "يحدد بقرار من الوزير خدمات التصنيف والمقابل المالي لها بالاتفاق مع وزارة المالية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f2b4cfd984/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1- تُشكل اللجنة بقرار من الوزير ويحدد فيه رئيس اللجنة والأعضاء على أن يكون رئيسها من المختصين بالشريعة أو بالأنظمة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f2b4cfd984/19/2",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "ويحدد بقرار من الوزير",
+    "sentence": "ويحدد بقرار من الوزير مكافأة أعضاء اللجنة والفريق المساند لها بما لا يتجاوز مبلغ (30.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

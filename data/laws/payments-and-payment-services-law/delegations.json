@@ -7,9 +7,12 @@
     "sentence": "خدمات المدفوعات: الخدمات ذات العلاقة بتنفيذ عمليات دفع الأموال وأدوات المدفوعات أو تحويلها أو معالجتها، وإدارة عمليات التحويلات ومدفوعات النقد الإلكتروني عبر منصّات أو أدوات المدفوعات، ومحافظ المدفوعات المتخذة هيئة حسابات أو سجلات إلكترونية، وتقديم خدمات معلومات وحسابات المدفوعات، وما تحدده اللوائح من خدمات أخرى ذات علاقة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "الأموال: النقود الورقية أو المعدنية من أي عُملة كانت مما يُحتفظ به فعليّاً أو إلكترونيّاً، ومن أي عُملة أخرى تحدّدها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/7/1",
@@ -31,9 +37,12 @@
     "sentence": "يتولى البنك المركزي التنظيم والإشراف والرقابة على نظم المدفوعات ومشغليها، وخدمات المدفوعات ومقدميها، وفقاً لأحكام النظام وما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/9/1",
@@ -43,9 +52,12 @@
     "sentence": "بالعمل وفق قواعد خاصة بـ (نظام المدفوعات المهم) يضعها لهذا الغرض، بحسب ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/11/1",
@@ -55,9 +67,12 @@
     "sentence": "إشعار مشغل نظام المدفوعات المهم بقيد أو افتتاح أي من إجراءات الإفلاس أو الإيداع القضائي -بناء على نظام الإفلاس- لأي عضو آخر في النظام نفسه عند علمه بذلك، وفقاً للضوابط التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/12/1",
@@ -67,9 +82,12 @@
     "sentence": "يصدر المجلس -بقرار منه- جدولاً لتصنيف المخالفات ولتحديد العقوبات ضمن حدها المنصوص عليه في الفقرة (1) من هذه المادة، مراعياً في ذلك طبيعة كل مخالفة وجسامتها، والظروف المشددة والمخففة لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/13/1",
@@ -79,9 +97,12 @@
     "sentence": "تخضع المنازعات الناشئة بين أطراف نظم المدفوعات ومقدمي خدمات المدفوعات قبل رفعها أمام الجهة القضائية المختصة، لإجراءات التسوية الودية التي تحددها اللوائح، على ألا تتجاوز مدة إجراءات التسوية (30) يوماً من تاريخ تسجيلها، ما لم يتفق أطراف النزاع -كتابةً- على تمديد المدة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/17/1",
@@ -91,9 +112,12 @@
     "sentence": "يجوز للبنك المركزي -وفقاً لما تحدده اللوائح- استثناء شخص أو مجموعة من الأشخاص من بعض الاشتراطات الخاصة بالتراخيص؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/18/1",
@@ -103,9 +127,12 @@
     "sentence": "تصدر اللوائح بقرار من المجلس.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "payments-and-payment-services-law/18/2",
@@ -115,8 +142,11 @@
     "sentence": "تصدر اللوائح بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-payments-and-payment-services-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

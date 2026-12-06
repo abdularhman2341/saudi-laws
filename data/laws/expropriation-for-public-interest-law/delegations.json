@@ -7,9 +7,12 @@
     "sentence": "أي أعمال أخرى تُحدد على أنها تحقق مصلحة عامة بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/7/1",
@@ -79,9 +82,12 @@
     "sentence": "يُدرس الطلب المقدم وفقاً للمادة (السابعة) من النظام من لجنة -أو أكثر- تُشكل في الهيئة تسمى (لجنة نزع ملكية العقارات ووضع اليد المؤقت على العقارات)، تكون برئاسة المحافظ -أو من ينيبه من الأعضاء- وعضوية ممثل من كل من: الهيئة، ووزارة الداخلية، ووزارة المالية، ووزارة الاقتصاد والتخطيط، ووزارة البلديات والإسكان، ووزارة الطاقة، ووزارة الاستثمار، ووزارة العدل، وهيئة كفاءة الإنفاق والمشروعات الحكومية، ويكون أعضاؤها بمرتبة لا تقل عن (الثالثة عشرة) أو ما يعادلها، ولها دعوة ممثل -أو أكثر- من الجهة صاحبة المشروع والجهة المشرفة -إن وجدت- لحضور اجتماعاتها دون أن يكون له حق التصويت.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/8/2",
@@ -106,9 +112,12 @@
     "sentence": "يُصدِر المجلس قواعد عمل لجنة نزع ملكية العقارات ووضع اليد المؤقت على العقارات.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/9/1",
@@ -118,9 +127,12 @@
     "sentence": "يُصدِر المحافظ قرار البدء في إجراءات نزع الملكية، وذلك في حال موافقة لجنة نزع ملكية العقارات ووضع اليد المؤقت على العقارات وفقاً للإجراءات المنصوص عليها في المادة (الثامنة) من النظام.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/11/1",
@@ -205,9 +217,12 @@
     "sentence": "تراجع التقارير -المعدة وفقاً للفقرة (3) من المادة (الرابعة عشرة) من النظام- لجنة تُشكل في الهيئة، تُكوَّن من ثلاثة مقيمين معتمدين، على أن يُراعى ألا يقل تصنيفهم المهني عن مستوى المقيمين المشار إليهم في المادة (الرابعة عشرة) من النظام؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/15/2",
@@ -217,9 +232,12 @@
     "sentence": "يُحدَّد رئيس اللجنة -المشكلة بالفقرة (1) من هذه المادة- بقرار من المحافظ، وتنعقد بحضور جميع أعضائها.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/15/3",
@@ -229,9 +247,12 @@
     "sentence": "يصدر باعتماد السعر -المشار إليه في الفقرة (4) من هذه المادة- قرارٌ من المحافظ، وتُبلغ به الهيئة الجهة صاحبة المشروع أو الجهة المشرفة -بحسب الأحوال- ومالكي العقارات المقرر نزع ملكيتها، وذلك خلال مدة لا تتجاوز (تسعين) يوماً من تاريخ إحالة التقرير إلى الهيئة وفقاً للفقرة (8) من المادة (الثالثة عشرة) من النظام.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/16/1",
@@ -301,9 +322,12 @@
     "sentence": "تُقدر قابلية الجزء الباقي من العقار ومن البناء ومن الغراس للانتفاع به من عدمه بواسطة لجنة تُشكل في الهيئة بعضوية ممثل عن وزارة البلديات والإسكان، وممثل عن الجهة صاحبة المشروع، وإذا كان العقار زراعياً يُضاف إلى اللجنة ممثل عن وزارة البيئة والمياه والزراعة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/23/1",
@@ -313,9 +337,12 @@
     "sentence": "تحدد الهيئة، بالاتفاق مع الجهة صاحبة المشروع، تاريخ إخلاء العقارات المقرر نزع ملكيتها، وتُبلِغ الهيئة مالكي العقارات المقرر نزع ملكيتها بذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moj-expropriation-for-public-interest-law-q2",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-expropriation-for-public-interest-law-q1"
   },
   {
     "id": "expropriation-for-public-interest-law/23/2",

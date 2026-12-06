@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-c62625c3d5/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تقررها الوزارة",
+    "sentence": "العمل الإضافي حسب المستويات الوظيفية التي تقررها الوزارة مع مراعاة ألا يعتمد العمل",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c62625c3d5/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "قبل التاريخ المرجح للوضع بموجب شهادة طبية مصدقة من جهة صحية أو طبيب تحدده الوزارة،",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

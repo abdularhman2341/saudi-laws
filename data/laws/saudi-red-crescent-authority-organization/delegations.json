@@ -31,9 +31,12 @@
     "sentence": "تم تعديل الفقرات (1) و(2) و(4) من هذه المادة بموجب قرار مجلس الوزراء رقم (217) وتاريخ 11/ 4/ 1438هـ ، وذلك كما يلى:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-217-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-red-crescent-authority-organization/12/1",
@@ -55,9 +58,12 @@
     "sentence": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (217) وتاريخ 11/ 4/ 1438هـ ، وذلك :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-217-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-red-crescent-authority-organization/12/3",
@@ -67,9 +73,12 @@
     "sentence": "- عُدلت الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (722) وتاريخ 1442/12/3هـ، لتصبح بالنص الآتي: \"إقرار اللوائح المالية والإدارية التي تسير عليها الهيئة، على أن يكون إقرار اللوائح الإدارية بالاتفاق مع وزارة الموارد البشرية والتنمية الاجتماعية، وأن يكون إقرار اللوائح المالية والأحكام ذات الأثر المالي في اللوائح الإدارية بالاتفاق مع وزارة المالية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-722-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-red-crescent-authority-organization/13/1",
@@ -79,9 +88,12 @@
     "sentence": "تم تعديل الفقرة (3) من هذه المادة بموجب قرار مجلس الوزراء رقم (217) وتاريخ 11/ 4/ 1438هـ ، وذلك:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-217-1438",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-red-crescent-authority-organization/14/1",
@@ -115,9 +127,12 @@
     "sentence": "- عُّدل صدر هذه المادة بموجب قرار مجلس الوزراء رقم (70) وتاريخ 27 / 1 / 1442هـ ، لتصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من مجلس إدارة الهيئة بعد موافقة رئيس مجلس الوزراء، ويحدد أجره ومزاياه المالية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-70-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-70-1442"
   },
   {
     "id": "saudi-red-crescent-authority-organization/14/4",
@@ -127,9 +142,12 @@
     "sentence": "- عُّدل صدر هذه المادة بموجب قرار مجلس الوزراء رقم (70) وتاريخ 27 / 1 / 1442هـ ، لتصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من مجلس إدارة الهيئة بعد موافقة رئيس مجلس الوزراء، ويحدد أجره ومزاياه المالية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-70-1442-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-70-1442"
   },
   {
     "id": "saudi-red-crescent-authority-organization/15/1",
@@ -151,9 +169,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (722) وتاريخ 1442/12/3هـ، لتصبح بالنص الآتي: \"يخضع منسوبو الهيئة لأحكام نظام العمل ونظام التأمينات الاجتماعية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-722-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-red-crescent-authority-organization/21/1",

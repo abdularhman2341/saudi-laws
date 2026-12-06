@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-7675b6e7d0",
+  "title": "اعتماد الدليل الفني لاشتراطات الإضاءة الخارجية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1447/02/07",
+  "published_hijri": null,
+  "instruments": [
+    "2025-08-01"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=27311",
+    "sha256": "4e341f6011a38e081c066e595d4a2cf3a0fec30c2defa47eeee109fc7664c3fd",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

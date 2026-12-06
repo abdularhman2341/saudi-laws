@@ -7,9 +7,12 @@
     "sentence": "7 - مركز جراحة اليوم الواحد : مؤسسة صحية مرخص لها بإدخال المرضى لعمل إجراء طبي مثل: بعض العمليات الصغيرة والمتوسطة، على أن يخرج المريض منها في اليوم نفسه، وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "د - المراكز المساندة التي يصدر قرار من وزير الصحة باعتمادها من الخدمات الصحية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/1",
@@ -31,9 +37,12 @@
     "sentence": "6 - يشترط أن يكون المدير الطبي في المستشفيات طبيبًا سعوديًّا مؤهلًا، وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/2",
@@ -43,9 +52,12 @@
     "sentence": "7 - تقصر إدارة المؤسسات الصحية الخاصة على ذوي التأهيل المناسب من السعوديين وفقًا للضوابط والشروط التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/3",
@@ -55,9 +67,12 @@
     "sentence": "8 - يستثنى مما ورد في الفقرات (1، 3، 5) من هذه المادة فيما يتعلق بجنسية المالك والمشرف المناطق النائية التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/4",
@@ -67,9 +82,12 @@
     "sentence": "ويجوز - وفقًا لما تحدده اللائحة التنفيذية - الاستثناء من هذا الشرط إذا لم يتوافر طبيب أو مهني سعودي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/5",
@@ -79,9 +97,12 @@
     "sentence": "5 - يشترط أن يكون المدير الطبي في المستشفيات طبيبًا سعوديًا مؤهلًا، وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/6",
@@ -91,9 +112,12 @@
     "sentence": "6 - تقصر إدارة المؤسسات الصحية الخاصة على ذوي التأهيل المناسب من السعوديين، وفقًا للضوابط والشروط التي تحددها اللائحة التنفيذية\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/7",
@@ -103,9 +127,12 @@
     "sentence": "ج- أن يكون سعودياً، وإذا لم يتحقق هذا الشرط يجوز أن يكون المشرف من جنسية أخرى، وفقاً لما تحدده اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/8",
@@ -115,9 +142,12 @@
     "sentence": "4- يشترط أن يكون المدير الطبي في المستشفيات طبيباً سعودياً مؤهلاً، وفقاً لما تحدده اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/2/9",
@@ -127,9 +157,12 @@
     "sentence": "5- تُقصر إدارة المؤسسات الصحية الخاصة على ذوي التأهيل المناسب من السعوديين ولا يسري حكم الفقرتين (4) و (5) من هذه المادة على المراكز الطبية العالمية والمستشفيات -وفروعها- في بعض المدن والمحافظات، وفقاً للضوابط التي تحددها اللائحة التنفيذية لهذا لنظام\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/3/1",
@@ -139,9 +172,12 @@
     "sentence": "يجب أن تتوافر في مبنى المؤسسة الصحية الخاصة الشروط الصحية والمواصفات الهندسية والتوزيع المناسب، وأن يكون محتويًا على الأثاث والمعدات والأجهزة الطبية وغير الطبية اللازمة، وأن يكون لدى المؤسسة نظام للتخلص من النفايات الطبية ونظام مكافحة العدوى، ونظام للمعلومات الصحية، وتحدد اللائحة التنفيذية المعايير والشروط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/6/1",
@@ -151,9 +187,12 @@
     "sentence": "تصنف المؤسسات الصحية الخاصة - عند الترخيص أو تجديده- وفقًا لمعايير وشروط تضعها لجنة متخصصة، وتحدد اللائحة التنفيذية هذه اللجنة، وإجراءات التصنيف، وطريقة تطبيقه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/7/1",
@@ -163,9 +202,12 @@
     "sentence": "ويصدر بتكوين اللجنة قرار من الوزير بعد ترشيح المندوبين من جهاتهم المعنية، ولا تعد اجتماعاتها نظامية إلا بحضور ثلثي أعضائها، وتصدر توصياتها بأغلبية أعضائها الحاضرين، وتعد توصياتها نافذة بعد اعتمادها من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/7/2",
@@ -175,9 +217,12 @@
     "sentence": "\"على كل مؤسسة صحية خاصة تحديد أسعار الخدمات التي تقدمها، ومن ثم تعتمدها الوزارة بعد مراجعتها والتأكد من مناسبتها وفقاً للمعايير التي تضعها، ولا يجوز تعديل هذه الأسعار إلا بعد موافقة الوزارة، وتلتزم المؤسسة بما يأتي:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/10/1",
@@ -187,9 +232,12 @@
     "sentence": "يلتزم المستشفى بتوفير العدد اللازم من الأطباء المقيمين، والاخصائيين، والاستشاريين، والصيادلة، والفنيين، والممرضين، والعمالة الصحية المساندة، وغيرها من الخدمات اللازمة، بحسب سعة المستشفى ودرجة تصنيفه، وذلك وفقًا للمعايير والضوابط التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/11/1",
@@ -199,9 +247,12 @@
     "sentence": "1 - الأجهزة والمعدات الطبية اللازمة، ومختبر ووحدة للأشعة بحسب تخصصاته، وغرف خاصة للعزل، وسرر للعناية المركزة، وجميع الخدمات الإسعافية اللازمة، وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/12/1",
@@ -211,9 +262,12 @@
     "sentence": "يجب على كل مؤسسة صحية إبلاغ الجهة الصحية المختصة عن أي حالة مرضية معدية فور تشخيصها، وإحالة حالات الحجر الصحي للأمراض المعدية إلى مستشفيات الوزارة مباشرة، مع إبلاغ الجهة الصحية المختصة عن ذلك فورًا، وتحدد اللائحة التنفيذية مقتضيات تنفيذ ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/13/1",
@@ -223,9 +277,12 @@
     "sentence": "يجب أن تتوافر في العيادات والمجمعات الطبية كمية كافية من الأدوية والوسائل الإسعافية التي تحددها اللائحة التنفيذية والتي يحظر عليها بيعها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/14/1",
@@ -235,9 +292,12 @@
     "sentence": "يشترط للترخيص لأي من المجمع الطبي العام والمجمع الطبي المتخصص أن يتوافر فيه- على الأقل- استشاري في كل من التخصصات الرئيسة المرخص بها، وأن يخصص ممرض أو ممرضة على الأقل لكل عيادة، واستثناء من ذلك يجوز في المناطق النائية التي تحددها الوزارة تخفيض عدد الاستشاريين إلى واحد أو الاكتفاء بالأخصائيين.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/15/1",
@@ -247,9 +307,12 @@
     "sentence": "متخصصون في المهنة مرخص لهم بذلك، وتحدد اللائحة التنفيذية شروط تقديم هذه الخدمات ومؤهلات المتخصصين العاملين فيها وإجراءات العمل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/16/1",
@@ -259,9 +322,12 @@
     "sentence": "تلتزم المؤسسة الصحية الخاصة بتقديم العلاج الإسعافي لجميع الحالات الطارئة الخطرة الواردة إليها، وذلك دون مطالبة مالية قبل تقديم العلاج، وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/17/1",
@@ -271,9 +337,12 @@
     "sentence": "تكون في كل مديرية للشؤون الصحية لجان للتفتيش على المؤسسات الصحية الخاصة، للتأكد من تطبيقها أحكام هذا النظام ولائحته التنفيذية والقرارات التي تصدرها الوزارة بموجبه، ومراقبة مستويات الجودة النوعية، وتحدد اللائحة التنفيذية كيفية تكوين هذه اللجان وأسلوب عملها.",
     "delegate": "ministry",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/17/2",
@@ -283,9 +352,12 @@
     "sentence": "تكون في كل مديرية للشؤون الصحية لجان للتفتيش على المؤسسات الصحية الخاصة، للتأكد من تطبيقها أحكام هذا النظام ولائحته التنفيذية والقرارات التي تصدرها الوزارة بموجبه، ومراقبة مستويات الجودة النوعية، وتحدد اللائحة التنفيذية كيفية تكوين هذه اللجان وأسلوب عملها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/19/1",
@@ -295,9 +367,12 @@
     "sentence": "2 - مضي ستة أشهر من وفاة صاحب المؤسسة الصحية الخاصة، ويجوز إبقاء الرخصة لمصلحة الورثة طوال المدة التي تحددها الوزارة وفقًا لظروف كل حالة، على أن يتقدم الورثة بطلب خلال ستة أشهر من تاريخ الوفاة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/25/1",
@@ -307,9 +382,12 @@
     "sentence": "1- تكون بقرار من الوزير لجان في مديريات الشؤون الصحية ، وتتكون كل منها من ثلاثة أعضاء على الأقل، على أن يكون أحدهم استشاريًّا في المهن الطبية ويكون الثاني مستشارًا نظاميًّا ؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/25/2",
@@ -319,9 +397,12 @@
     "sentence": "4 - تبين اللائحة التنفيذية مدة العضوية في هذه اللجان والإجراءات التي تتبعها في سير أعمالها وتبليغ قراراتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/27/1",
@@ -331,9 +412,12 @@
     "sentence": "تلتزم المؤسسة الصحية الخاصة بتمكين الممارسين الصحيين من حضور برامج التعليم الطبي المستمر في مجال تخصصهم، سواء داخل المملكة أو خارجها، وفقًا لما تحدده الهيئة السعودية للتخصصات الصحية .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/31/1",
@@ -343,9 +427,12 @@
     "sentence": "يحظر على المؤسسة الصحية الخاصة أن تقوم بالدعاية عن نفسها إلا في الحدود التي لا تتعارض مع أخلاق المهنة وفقًا للمعايير التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   },
   {
     "id": "private-health-institutions-law/32/1",
@@ -355,8 +442,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام خلال تسعين يومًا من تاريخ نشره في الجريدة الرسمية .",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-private-health-institutions-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "2 - قطعة الأرض المخصصة لمنفعة عامة وفقا للضوابط التي تحددها اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/5/1",
@@ -19,9 +22,12 @@
     "sentence": "يجوز بقرار من وزير العدل - بعد الاتفاق مع وزير الشؤون البلدية والقروية - أن تعد منطقة من مناطق السكنى أو غيرها وحدة عقارية في جملتها تفرد لها صحيفة عامة، وذلك في الحالات التي يصعب تطبيق ضوابط الوحدة العقارية عليها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/6/1",
@@ -31,9 +37,12 @@
     "sentence": "وتبين اللائحة التنفيذية كيفية إعداد هذا السجل وتحديد بياناته والوثائق المتعلقة به.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/8/1",
@@ -43,9 +52,12 @@
     "sentence": "وتوضح اللائحة التنفيذية شروط وإجراءات قيد تلك الحقوق.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/9/1",
@@ -55,9 +67,12 @@
     "sentence": "ويصدر وزير الشؤون البلدية والقروية القرارات والتعليمات اللازمة لذلك.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/15/1",
@@ -67,9 +82,12 @@
     "sentence": "يطبق هذا النظام تدريجيا، ويصدر وزير العدل - بعد الاتفاق مع وزير الشؤون البلدية والقروية - قرارا بتحديد المنطقة أو المناطق العقارية التي يبدأ فيها تطبيق النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/15/2",
@@ -79,9 +97,12 @@
     "sentence": "وينشر هذا القرار في الجريدة الرسمية، ويعلن عنه بالطرق التي تحددها اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/16/1",
@@ -91,9 +112,12 @@
     "sentence": "يصدر القاضي المشرف على القيد الأول - فور نشر قرار وزير العدل المشار إليه في المادة الخامسة عشرة - قرارا بتحديد موعد البدء في أعمال التحديد والتحرير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/16/2",
@@ -103,9 +127,12 @@
     "sentence": "وينشر هذا القرار في الجريدة الرسمية قبل بدء تلك الأعمال بمدة لا تقل عن ستين يوما، كما يعلن عنه بالطرق التي تحددها اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/20/1",
@@ -115,9 +142,12 @@
     "sentence": "يقيد في صحيفة الوحدة العقارية رقمها وحدودها وأطوالها ومساحتها والإنشاءات المقامة عليها، واسم المالك أو المالكين لها ومقدار حصصهم فيها، والوحدات العقارية المجاورة لها وبيان ما لها من حقوق وما عليها من التزامات، وتاريخ نشأتها وأصحابها، على النحو الذي توضحه اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/24/1",
@@ -127,9 +157,12 @@
     "sentence": "ويكون الإعلان والإشعار المشار إليهما على الوجه الذي تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/28/1",
@@ -139,9 +172,12 @@
     "sentence": "لكل ذي مصلحة أن يعترض على البيانات التي أدرجت في صحيفة الوحدة العقارية وأن يطلب من القاضي المشرف على القيد الأول تغييرها وذلك خلال سنة من تاريخ القيد في السجل العقاري ، ويجوز بقرار من وزير العدل تمديد تلك الفترة لمدة أو مدد إضافية لا تزيد على سنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/28/2",
@@ -151,9 +187,12 @@
     "sentence": "ويتبع في نظر الاعتراض والفصل فيه الإجراءات التي تبينها اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/30/1",
@@ -163,9 +202,12 @@
     "sentence": "وعليه أن يفصل في الاعتراض على وجه السرعة ولو لم يحضر ذوو الشأن بعد التحقق من إبلاغهم بموعد النظر في الاعتراض، على النحو الذي تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/43/1",
@@ -175,9 +217,12 @@
     "sentence": "يقدم طلب القيد إلى إدارة التسجيل العقاري والتوثيق التي يقع العقار في دائرة اختصاصها من قبل ذوي الشأن أو من يمثلهم شرعا، ويرفق بالطلب صك الملكية والمستندات المؤيدة له، وعلى الإدارة أن تعد دفترا لليومية تدون فيه طلبات ذوي الشأن وفقا لساعة وتاريخ تقديمها على النحو الذي تحدده اللائحة التنفيذية ، ولا يجوز إجراء القيد إذا تضمنت صحيفة الوحدة العقارية قيودا تمنع التصرف فيها .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/45/1",
@@ -187,9 +232,12 @@
     "sentence": "إذا قدم إلى إدارة التسجيل العقاري والتوثيق أكثر من طلب للقيد في شأن وحدة عقارية واحدة وجب بحثها وفقا لأسبقية إدراجها في دفتر اليومية، وذلك على النحو الذي تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/49/1",
@@ -199,9 +247,12 @@
     "sentence": "يحصل مقابل مالي -لا يقل عن مائة ريال ولا يزيد على خمسة آلاف ريال- عن القيود التالية للقيد الأول وعن استخراج الصكوك البديلة والشهادات والخرائط، وتحدد اللائحة التنفيذية فئات هذا المقابل وكيفية تحصيله، ولمجلس الوزراء تعديل هذا المقابل المالي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/50/1",
@@ -211,9 +262,12 @@
     "sentence": "لا يجوز إجراء أي تغيير في البيانات الواردة في السجل العقاري إلا بناء على طلب ممن يملك حق التصرف في الحقوق المقيدة بها، أو بموجب أحكام قضائية نهائية على النحو الذي تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/52/1",
@@ -223,9 +277,12 @@
     "sentence": "لرئيس إدارة التسجيل العقاري والتوثيق أن يصحح الأخطاء المادية البحتة في صحائف السجل من تلقاء نفسه، أو بناء على طلب من ذوي الشأن قبل القيد، فإذا كان القيد قد تم فلا يجوز إجراء هذا التصحيح إلا بعد إخطار ذوي الشأن على النحو الذي تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/53/1",
@@ -235,9 +292,12 @@
     "sentence": "للتأشير بها أمام كل وحدة عقارية على النحو الذي تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/57/1",
@@ -247,9 +307,12 @@
     "sentence": "يجب على إدارة التسجيل العقاري والتوثيق إخطار كل شخص تغيرت حقوقه أو زالت بقيد أو محو أو تأشير أو تصحيح، وكذلك إخطار إدارة الأراضي والمساحة بالتغييرات التي تطرأ على بيانات السجل العقاري كافة، ويدرج ذلك بالتفصيل في صك الملكية والشهادات المستخرجة من السجل وفقا لما تحدده اللائحة التنفيذية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/75/1",
@@ -259,9 +322,12 @@
     "sentence": "تتولى النظر في مخالفة أحكام هذا النظام واستيفاء ما تراه من تحقيقات لجان تشكل بقرار من وزير العدل في الأماكن التي يرى أن الحاجة تقتضي تشكيل لجان فيها، وتتكون كل لجنة من ممثل عن كل من: وزارة العدل ، وزارة الشئون البلدية والقروية ووزارة الداخلية ، ويجوز لمن صدر قرار عقوبة بحقه أن يتظلم منه أمام ديوان المظالم خلال ستين يوما من تاريخ إبلاغه بالقرار.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "real-estate-registration-law-1423/77/1",
@@ -271,8 +337,11 @@
     "sentence": "يصدر وزير العدل بعد الاتفاق مع وزير الشئون البلدية والقروية اللائحة التنفيذية لهذا النظام، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ نفاذ هذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-registration-law-1423-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

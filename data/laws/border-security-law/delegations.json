@@ -7,8 +7,11 @@
     "sentence": "وتحدد اللوائح تفاصيل العقوبات في نطاق الحدود المذكورة مع وجوب أن ينص فيها على حد أدنى وحد أقصى لكل عقوبة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-border-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

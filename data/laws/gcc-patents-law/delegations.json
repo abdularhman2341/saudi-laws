@@ -7,9 +7,12 @@
     "sentence": "كما لا يعتد بالكشف عن الاختراع للجمهور إذا تم في معرض معترف به رسميا خلال الأشهر الستة السابقة لتقديم الطلب، وتحدد اللائحة التنفيذية أحكام حماية الاختراع في هذه الحالة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccpo-gcc-patents-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-patents-law/24/1",
@@ -19,9 +22,12 @@
     "sentence": "يجوز التظلم أمام اللجنة من أي قرار صادر عن المكتب خلال ثلاثة أشهر من تاريخ علم الوصول بالقرار أو شهره حسب الأحوال، وتنظم اللائحة التنفيذية الإجراءات المتبعة أمام اللجنة ورسوم التظلم وتجديده.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccpo-gcc-patents-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-patents-law/28/1",
@@ -31,9 +37,12 @@
     "sentence": "يصدر المجلس الوزاري قرارا بتشكيل لجنة للتظلمات على النحو التالي:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccpo-gcc-patents-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-patents-law/30/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللوائح مقدار هذه الرسوم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccpo-gcc-patents-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "gcc-patents-law/32/1",
@@ -55,8 +67,11 @@
     "sentence": "يصدر المجلس الوزاري اللوائح المتعلقة بهذا النظام.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccpo-gcc-patents-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

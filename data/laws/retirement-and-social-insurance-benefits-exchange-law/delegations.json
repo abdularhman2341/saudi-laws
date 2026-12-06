@@ -7,9 +7,12 @@
     "sentence": "3 - تحسب القيمة الاكتوارية المشار إليها على أساس أنها مستحقة الدفع إلى النظام الأخير في تاريخ استحقاق استلام المعاش عند انتهاء الخدمة في النظام الأخير، فإذا كان الفرق بين تاريخ استحقاق استلام المعاش والتاريخ الفعلي لتحويل القيمة المحولة إلى النظام الأخير يبلغ ثلاثين يومًا أو يزيد، تضرب القيمة المحولة في المعامل المستخرج من الجدول رقم (4) المرفق، ويكون الناتج هو القيمة الواجب تحويلها، وعلى النظام الأخير مطالبة النظام الأول خلال ثلاثين يومًا من تاريخ علمه بالاستحقاق، وتحدد اللوائح التنفيذية الوسائل الملائمة لإثبات العلم بالاستحقاق.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-retirement-and-social-insurance-benefits-exchange-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "retirement-and-social-insurance-benefits-exchange-law/6/1",
@@ -19,8 +22,11 @@
     "sentence": "\"6 - يصدر وزير المالية بالاتفاق مع وزير العمل اللائحة التنفيذية .",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-retirement-and-social-insurance-benefits-exchange-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

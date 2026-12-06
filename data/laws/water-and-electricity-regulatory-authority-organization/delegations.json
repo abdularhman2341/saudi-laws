@@ -79,9 +79,12 @@
     "sentence": "- حذف عبارة \"نشاط المياه\" من تعريف الخدمات، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-918-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-918-1445-3, reg-ncar-dec-918-1445-4, reg-ncar-dec-918-1445"
   },
   {
     "id": "water-and-electricity-regulatory-authority-organization/1/8",
@@ -91,9 +94,12 @@
     "sentence": "- حذف تعريف \"نشاط المياه\"، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-918-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-918-1445-3, reg-ncar-dec-918-1445-4, reg-ncar-dec-918-1445"
   },
   {
     "id": "water-and-electricity-regulatory-authority-organization/4/1",
@@ -103,9 +109,12 @@
     "sentence": "- حذف الفقرة (4) المتصلة بتخصيص نشاط المياه، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-918-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-918-1445-3, reg-ncar-dec-918-1445-4, reg-ncar-dec-918-1445"
   },
   {
     "id": "water-and-electricity-regulatory-authority-organization/5/1",
@@ -115,9 +124,12 @@
     "sentence": "- إحلال عبارة \"توليد الكهرباء\" محل عبارة \"إنتاج المياه والكهرباء\" الواردة في الفقرتين الفرعيتين (أ) و(ج) من الفقرة (6) من هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-918-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-918-1445-3, reg-ncar-dec-918-1445-4, reg-ncar-dec-918-1445"
   },
   {
     "id": "water-and-electricity-regulatory-authority-organization/5/2",
@@ -127,9 +139,12 @@
     "sentence": "- حذف عبارة \"أو الماء\" الواردة في الفقرة (15) من هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-918-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-918-1445-3, reg-ncar-dec-918-1445-4, reg-ncar-dec-918-1445"
   },
   {
     "id": "water-and-electricity-regulatory-authority-organization/6/1",
@@ -235,8 +250,11 @@
     "sentence": "يحل التنظيم محل تنظيم هيئة تنظيم الكهرباء والإنتاج المزدوج، الصادر بقرار مجلس الوزراء رقم (154) وتاريخ 4 / 5 / 1428هـ، وتعديلاته.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-154-1428",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

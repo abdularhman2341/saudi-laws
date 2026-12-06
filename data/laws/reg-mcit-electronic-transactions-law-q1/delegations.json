@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reg-mcit-electronic-transactions-law-q1/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "وميار6س مهامه من خالل هيئة �إ7شرافية و�إدراية تعني بقرار من الوزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mcit-electronic-transactions-law-q1/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الهيئة",
+    "sentence": "يف حالة 8صدور قرار من الهيئة مبنح مقدم خدمات الت|صديق املوقف، �أو امللغي، �أو املنتهي ترخي|صه متديداً 4/16",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,9 +7,12 @@
     "sentence": "10 - جودة الغذاء : درجة تميز الغذاء أو خصائصه اللازمة لتلبية حاجة المستهلك وترغيبه فيه أو جعله مقبولاً لديه، أو التي تحقق متطلبات المواصفات القياسية أو القواعد الفنية للجودة التي تعتمدها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "22 - الاشتراطات البيئية والصحية : التعليمات أو الضوابط أو الإرشادات البيئية والصحية الإلزامية التي يجب الأخذ بها في تداول الغذاء، وفقاً للشروط والإجراءات التي تحددها اللوائح الفنية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/4/1",
@@ -31,9 +37,12 @@
     "sentence": "تصدر الهيئة اللوائح الفنية والمواصفات القياسية للغذاء، ومرافقه، والعاملين فيها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/7/1",
@@ -43,9 +52,12 @@
     "sentence": "لا يجوز فسح الغذاء المستورد إلا بعد موافقة الهيئة وفقاً للشروط والمتطلبات والإجراءات التي تحددها اللائحة، وتصدر الهيئة اللوائح المنظمة لإجراءات الإذن بفسح الغذاء المستورد إلى المملكة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/7/2",
@@ -55,9 +67,12 @@
     "sentence": "لا يجوز فسح الغذاء المستورد إلا بعد موافقة الهيئة وفقاً للشروط والمتطلبات والإجراءات التي تحددها اللائحة، وتصدر الهيئة اللوائح المنظمة لإجراءات الإذن بفسح الغذاء المستورد إلى المملكة.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/8/1",
@@ -67,9 +82,12 @@
     "sentence": "على المنشآت الغذائية التسجيل لدى الهيئة، بما في ذلك مرافق الإنتاج الأولية، وتحدد اللائحة شروط التسجيل وإجراءاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/9/1",
@@ -79,9 +97,12 @@
     "sentence": "على المنشأة الغذائية تسجيل منتجاتها الغذائية لدى الهيئة، وتحدد اللائحة شروط التسجيل، وإجراءاته، والمواد التي تستثنى من التسجيل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/10/1",
@@ -91,9 +112,12 @@
     "sentence": "على المختبرات التي تتعامل مع الغذاء التسجيل لدى الهيئة، وتحدد اللائحة شروط التسجيل، وإجراءاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/11/1",
@@ -103,9 +127,12 @@
     "sentence": "لا يجوز الإعلان عن الغذاء إلا بموافقة من الهيئة وفق الشروط والمتطلبات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/12/1",
@@ -115,9 +142,12 @@
     "sentence": "لا يجوز لأي مختبر التعامل مع الغذاء قبل الحصول على ترخيص من الهيئة وفق الشروط والمتطلبات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/13/1",
@@ -127,9 +157,12 @@
     "sentence": "لا يجوز لأي منشأة غذائية تداول الغذاء قبل الحصول على ترخيص فني من الهيئة، وفقاً للمتطلبات والشروط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/15/1",
@@ -139,9 +172,12 @@
     "sentence": "لا يجوز لأي فرد العمل في تداول الغذاء إلا بعد الحصول على رخصة ممارسة العمل في الأنشطة المتعلقة بالغذاء، وتحدد اللائحة متطلبات وشروط الحصول على تلك الرخصة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/16/1",
@@ -151,9 +187,12 @@
     "sentence": "5 - إذا لم يكن معبأ بالطريقة التي تحددها اللوائح الفنية، عدا ما يتم استثناؤه في اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/19/1",
@@ -163,9 +202,12 @@
     "sentence": "للهيئة أن تقوِّم الغذاء قبل تسويقه وفي أثنائه وبعد التسويق إذا تطلب الأمر ذلك، ولها - في ضوء نتيجة التقويم - اتخاذ الإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/20/1",
@@ -175,9 +217,12 @@
     "sentence": "وجب عليها إبلاغ الهيئة بذلك، واتخاذ الإجراءات اللازمة لسحب الغذاء وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/21/1",
@@ -187,9 +232,12 @@
     "sentence": "تنشئ الهيئة وتدير نظام إنذار سريع للتبليغ عن أي خطر مباشر أو غير مباشر على صحة الإنسان يكون مصدره الغذاء، وتوعية المستهلك بالوسائل التي تراها مناسبة، وذلك وفقاً للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/25/1",
@@ -199,9 +247,12 @@
     "sentence": "فله حجزه واتخاذ التدابير اللازمة وفقاً للإجراءات التي تحددها اللائحة، على أن يكون الحجز وجوبيًّا إذا كان الغذاء غير مأمون.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/28/1",
@@ -211,9 +262,12 @@
     "sentence": "فتصدر الهيئة تقريراً بذلك، وللهيئة اتخاذ الإجراءات اللازمة في ضوء نتائج التقرير، بما في ذلك إبلاغ المنشأة الغذائية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/31/1",
@@ -223,9 +277,12 @@
     "sentence": "أن تصدر أمراً بإغلاق هذه المنشأة أو أي من مرافقها وفقاً للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/33/1",
@@ -235,9 +292,12 @@
     "sentence": "فلها الأمر بسحب المنتج، أو استرجاعه ومنع تداوله وفقاً للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/34/1",
@@ -247,9 +307,12 @@
     "sentence": "للهيئة أن تأمر إداريًّا بإتلاف أي منتج غذائي مخالف لأحكام هذا النظام ولوائحه متى كان تداوله يسبب ضرراً على صحة المستهلك أو الصحة العامة، وتحدد اللائحة إجراءات الإتلاف.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/36/1",
@@ -259,9 +322,12 @@
     "sentence": "ثانياً : تتولى الهيئة توقيع العقوبات المنصوص عليها في الفقرات (1) و(2) و(3) و(4) من البند (أولاً/ أ) من هذه المادة، وفقاً لتصنيف للمخالفات وتحديد للعقوبات يعتمده المجلس، ولا تكون العقوبات نافذة إلا بعد اعتمادها من الرئيس أو من يفوضه، وتحدد اللائحة لهذا النظام الضوابط والإجراءات المتعلقة بذلك، ولا يخل ذلك بقيام الهيئة باتخاذ ما تراه من تدابير احترازية إذا رأت ضرورة لذلك.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/36/2",
@@ -271,9 +337,12 @@
     "sentence": "ثانياً : تتولى الهيئة توقيع العقوبات المنصوص عليها في الفقرات (1) و(2) و(3) و(4) من البند (أولاً/ أ) من هذه المادة، وفقاً لتصنيف للمخالفات وتحديد للعقوبات يعتمده المجلس، ولا تكون العقوبات نافذة إلا بعد اعتمادها من الرئيس أو من يفوضه، وتحدد اللائحة لهذا النظام الضوابط والإجراءات المتعلقة بذلك، ولا يخل ذلك بقيام الهيئة باتخاذ ما تراه من تدابير احترازية إذا رأت ضرورة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/36/3",
@@ -283,9 +352,12 @@
     "sentence": "2 - تظلم ذي الشأن من قرار العقوبة الذي تصدره الهيئة في حقه، على أن تبت اللجنة في التظلم خلال مدة لا تتجاوز (ستين) يوماً.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/39/1",
@@ -295,9 +367,12 @@
     "sentence": "يحدد المجلس المقابل المالي نظير الخدمات التي تقدمها الهيئة، والتراخيص وشهادات التسجيل والموافقات التي تصدرها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/40/1",
@@ -307,9 +382,12 @@
     "sentence": "يجوز منح مفتشي الهيئة مكافآت مالية بقرار من المجلس نظير ما يقدمونه من أعمال تؤدي إلى تفادي وقوع ضرر على المستهلك، أو على الصحة العامة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/41/1",
@@ -319,9 +397,12 @@
     "sentence": "يجوز منح مكافأة تشجيعية بنسبة لا تزيد على (25%) من مقدار الغرامة المستحقة بقرار من المجلس؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   },
   {
     "id": "food-law/44/1",
@@ -331,8 +412,11 @@
     "sentence": "يصدر المجلس اللائحة خلال (مائة وثمانين) يوماً من تاريخ نشر هذا النظام في الجريدة الرسمية، ويعمل بها ابتداءً من تاريخ العمل به.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-food-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
   }
 ]

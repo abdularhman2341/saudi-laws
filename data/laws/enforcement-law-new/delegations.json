@@ -7,9 +7,12 @@
     "sentence": "أمام دوائر الاستئناف في المحكمة التي يحددها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/4/1",
@@ -49,9 +52,12 @@
     "sentence": "يصدر الوزير -بالتنسيق مع المجلس ومجلس القضاء الإداري- قواعد تبين الأحكام والإجراءات اللازمة لما ورد في هذه المادة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/7/1",
@@ -106,9 +112,12 @@
     "sentence": "فيجوز لصاحب الحق التقدم إلى المحكمة بطلب تنفيذ السند مرافقًا له تقرير من إحدى جهات الخبرة التي تعتمدها الوزارة، يثبت فيه تنفيذ ذلك الالتزام.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/8/2",
@@ -658,9 +667,12 @@
     "sentence": "يحدد المجلس منازعات التنفيذ التي لا يجوز استئناف الأحكام الصادرة فيها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/46/1",
@@ -760,9 +772,12 @@
     "sentence": "تكوّن بقرار من الوزير لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة)، ويسمى أحدهم رئيسًا، ويكون من بينهم مختص نظامي؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/57/2",
@@ -772,9 +787,12 @@
     "sentence": "تتولى النظر في المخالفات وإيقاع العقوبات المنصوص عليها في الفقرة (1) من هذه المادة، وذلك بحسب نوع المخالفة المرتكبة وجسامتها ومدى تأثيرها، ويعتمد قرار اللجنة الوزير أو من يفوضه بذلك.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/57/3",
@@ -784,9 +802,12 @@
     "sentence": "ويصدر الوزير -بقرار منه- قواعد عمل اللجنة، وتحدد فيها مكافآت أعضائها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/60/1",
@@ -811,9 +832,12 @@
     "sentence": "‌ب- أن تتوافر لدى الجهة الخبرات الفنية والقدرات المالية اللازمة للقيام بالأعمال المسندة بحسب ما تقرره الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-enforcement-law-new-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
   },
   {
     "id": "enforcement-law-new/60/3",

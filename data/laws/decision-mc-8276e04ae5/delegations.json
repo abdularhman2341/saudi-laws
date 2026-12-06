@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-mc-8276e04ae5/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الإدارة",
+    "sentence": "يكون لمجلس الإدارة أمين سر من بين أعضائه أو من غيرهم يصدر بتعيينه وتحديد اختصاصاته قرار من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-8276e04ae5/35/1",
+    "num": "35",
+    "found_in": "text",
+    "phrase": "يضع مجلس الإدارة",
+    "sentence": "يضع مجلس الإدارة -في حال تشكيله مجلساً استشارياً- لائحة لأعمال هذا المجلس، وتعرض على الجمعية العامة العادية لاعتمادها واعتماد النفقات اللازمة لتطبيقها.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-8276e04ae5/37/1",
+    "num": "37",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يكون اختيار الرئيس التنفيذي للشركة وتحديد صلاحياته أو عزله بقرار من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

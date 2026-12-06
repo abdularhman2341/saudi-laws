@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-fc1d2c3fc0/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الإجراءات اللازمة لتنفيذ هذه المادة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fc1d2c3fc0/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتعد الهيئة محضرًا مفصلًا لتلك الأموال وحالتها بحضور صاحب المال -أو من يمثله- أو ذوي الخبرة والاختصاص، وتحدد اللائحة الإجراءات اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fc1d2c3fc0/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "للهيئة تخصيص نسبة لا تتجاوز (10٪) من عوائد الأموال المحجوزة، لتغطية المصروفات الإدارية والتشغيلية المترتبة على إدارتها لتلك الأموال، وبما يعود بالنفع العام على جميع الأغراض التي أنشئت من أجلها، وتحدد اللائحة ضوابط تنفيذ هذه المادة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fc1d2c3fc0/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من وزير",
+    "sentence": "3- تصدر بقرار من وزير المالية الآليات والترتيبات والإجراءات اللازمة لإنفاذ ما تضمنته هذه المادة، وذلك خلال (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fc1d2c3fc0/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وتقوم الهيئة بعد ذلك بإعادة تلك الأموال بما نتج عن حفظها وإدارتها وفقًا لأحكام النظام، وجميع المستندات والبيانات الخاصة بها إلى المحكمة المختصة خلال (تسعين) يومًا وفق ما تحدده اللائحة من إجراءات.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-fc1d2c3fc0/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس اللائحة خلال (تسعين) يومًا من تاريخ نشر النظام في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

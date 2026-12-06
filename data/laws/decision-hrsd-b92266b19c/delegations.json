@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-hrsd-b92266b19c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "الجهات ذات العلاقة: الجهات التي لها علاقة بحماية الطفل وفقا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b92266b19c/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b92266b19c/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة إجراءات التبليغ عن حالات الإيذاء والإهمال وكيفية التعامل معها",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b92266b19c/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "يصـدر وزير",
+    "sentence": "يصـدر وزير الشـؤون الاجتماعية اللائحة خلال (تسـعين) يومًا من تاريخ نشـر هذا النظام في الجريدة الرسـمية، بعد التنسـيق مع وزارة الداخلية",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,8 +7,11 @@
     "sentence": "يحل التنظيم محل تنظيم الهيئة العامة للسياحة والتراث الوطني، الصادر بقرار مجلس الوزراء رقم (78) وتاريخ 16 / 3 / 1429هـ وتعديلاته.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-78-1429-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-78-1429"
   }
 ]

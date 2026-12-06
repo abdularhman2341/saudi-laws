@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reg-uqn-security-surveillance-cameras-law-er/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكوَّن اللجنة أو اللجان المشار إليها في المادة الحادية عشرة من النظام بقرار من الوزير في شُرَط المناطق وفق الاحتياج الذي يحدده مدير الأمن العام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-security-surveillance-cameras-law-er/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يستثنى المبلِّغ من الأحكام الواردة في المادة السابعة عشرة من هذه اللائحة –عند تقرير استحقاق المكافأة التشجيعية– بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-security-surveillance-cameras-law-er/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1- تُشكَّل لجنة أو أكثر بقرار من الوزير من خمسة أعضاء لا تقل مرتبة كل منهم عن المرتبة العاشرة، أو ما يعادلها، ويكون رئيسها مؤهلاً نظامياً؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

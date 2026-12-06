@@ -31,9 +31,12 @@
     "sentence": "- إضافة ممثل من وزارة الصناعة والثروة المعدنية إلى عضوية مجلس إدارة المركز، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "saudi-energy-efficiency-centre-organization/6/1",
@@ -103,8 +106,11 @@
     "sentence": "1- يحل التنظيم محل تنظيم المركز السعودي لكفاءة الطاقة، الصادر بقرار مجلس الوزراء رقم (16) وتاريخ 1433/1/17هـ, ويلغي كل ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-16-1433",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

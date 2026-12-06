@@ -7,8 +7,11 @@
     "sentence": "- أربعة يمثلون الغرف التجارية الصناعية في المملكة من رجال الأعمال ذوي العلاقة بمجال عمل الهيئة، يرشحهم مجلس الغرف التجارية الصناعية السعودي لمدة ثلاث سنوات قابلة للتجديد مرة واحدة ويصدر بتعيينهم قرار من مجلس الوزراء أعضاء",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-1518f35d58",
+      "article": null
+    },
     "note": null
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "- اثنان من المتخصصين في مجال عمل الهيئة، أحدهما في الغذاء، والآخر في الدواء، ويرشحهما رئيس الهيئة لمدة ثلاث سنوات قابلة للتجديد مرة واحدة، ويصدر بتعيينهما قرار من مجلس الوزراء عضوين",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-1518f35d58",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,9 +37,12 @@
     "sentence": "- إحلال عبارة (ممثل من وزارة الطاقة) محل عبارة (ممثل من وزارة الطاقة والصناعة والثروة المعدنية)، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "food-and-drug-authority-law/6/4",
@@ -43,9 +52,12 @@
     "sentence": "- إضافة ممثل من وزارة الصناعة والثروة المعدنية إلى عضوية مجلس إدارة الهيئة وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "food-and-drug-authority-law/12/1",

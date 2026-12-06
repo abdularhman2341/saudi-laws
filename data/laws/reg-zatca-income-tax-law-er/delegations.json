@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-zatca-income-tax-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار وزير",
+    "sentence": ") تم إضافة هذه المادة بموجب قرار وزير المالية رقم2568",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-zatca-income-tax-law-er/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بموجب قرار وزير",
+    "sentence": ") تم تعديل المادة بموجب قرار وزير المالية رقم1/",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-zatca-income-tax-law-er/57/1",
+    "num": "57",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "للأغراض الضريبية الصادرة بقرار مجلس الوزراء رقم)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-zatca-income-tax-law-er/60/1",
+    "num": "60",
+    "found_in": "text",
+    "phrase": "قرار من\nالهيئة",
+    "sentence": "يجوز لمن صدر بشأنه قرار من\nالهيئة",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-zatca-income-tax-law-er/70/1",
+    "num": "70",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يسقط دين الضريبة والغرامات بقرار من الوزير في الحالات",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-zatca-income-tax-law-er/74/1",
+    "num": "74",
+    "found_in": "text",
+    "phrase": "وتصدر الهيئة",
+    "sentence": "أعمال التكرير والنقل والتسويق لمنتجات الزيت والمواد الهيدروكربونية، وتصدر الهيئة العامة للزكاة والدخل",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

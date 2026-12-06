@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-a6d1fd1f02",
+  "title": "إعلان التسجيل العيني في مناطق عقارية بمنطقة المدينة المنورة",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1447/01/02",
+  "published_hijri": null,
+  "instruments": [
+    "2025-06-27"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=27215",
+    "sha256": "cd3e90e96c7f83a6a4ce616264ecf61020b1aa1bd2f12a25a48a27e73b8d9350",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

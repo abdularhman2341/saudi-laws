@@ -7,9 +7,12 @@
     "sentence": "الخدمات الزراعية: خدمات مرتبطة بأعمال القطاع الزراعي، وتشمل: خدمات التوعية والإرشاد، والتسويق، وإقامة المعارض والمسابقات والفعاليات الزراعية، وتوثيق سلامة الإنتاج والممارسات الزراعية، والحجر، والوقاية والعلاج، والعناية والإيواء، والنقل، وما تحدده اللائحة من خدمات أخرى مرتبطة بأعمال القطاع الزراعي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "السجل الزراعي: مستند تصدره الوزارة، يتضمن بيانات ومعلومات عن الممارس الزراعي، والنشاط أو الخدمة التي يزاولها، وموقع النشاط ومساحته، وغير ذلك من البيانات والمعلومات.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/3",
@@ -31,9 +37,12 @@
     "sentence": "الترخيص: إذن مكتوب تصدره الوزارة لمزاولة نشاط زراعي أو تقديم خدمة زراعية أو توثيق زراعي.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/4",
@@ -43,9 +52,12 @@
     "sentence": "المنشأة الزراعية: منشأة مرتبطة بالقطاع الزراعي، وتشمل: المزارع، والمشاتل، والمناحل، وجهات توثيق سلامة المنتجات، والمحلات، والمستودعات، ومشاريع الإنتاج، ومرافئ الصيد، وأسواق النفع العام، والمسالخ، والمحاجر، وما تحدده اللائحة من منشآت أخرى مرتبطة بالقطاع الزراعي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/5",
@@ -55,9 +67,12 @@
     "sentence": "المنشأة البيطرية: منشأة مرتبطة بشأن من الشؤون البيطرية، وتشمل: المستشفى، والعيادة، والصيدلية، والمختبر، ومركز التلقيح الاصطناعي، ومستودع المستلزمات الحيوانية، وما تحدده اللائحة من منشآت أخرى مرتبطة بشأن من الشؤون البيطرية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/6",
@@ -67,9 +82,12 @@
     "sentence": "الأندية: كيانات تعنى بأي من ثروات القطاع الزراعي، وتشمل: الأندية الخاصة بالحيوانات أو الطيور، وما تحدده اللائحة من كيانات أخرى تعنى بأي من ثروات القطاع الزراعي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/7",
@@ -79,9 +97,12 @@
     "sentence": "التوثيق الزراعي: نشاط تقوم به الوزارة أو جهة التوثيق الزراعي، يؤكد مطابقة منتجات القطاع الزراعي والممارسات الزراعية للشروط والمعايير التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/1/8",
@@ -91,9 +112,12 @@
     "sentence": "الشهادة: وثيقة تمنحها الوزارة (أو مقدم الخدمة أو جهة التوثيق الزراعي) توضح مدى مطابقة الممارسات الزراعية الجيدة والأنشطة والخدمات الزراعية ومنتجات القطاع الزراعي للضوابط والشروط والمعايير التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/3/1",
@@ -103,9 +127,12 @@
     "sentence": "تحدد اللائحة الضوابط والشروط للسجلات، والضوابط والشروط والمقابل المالي للتراخيص، والموافقات والشهادات، المشار إليها في هذه المادة، وما يستثنى من ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/4/1",
@@ -115,9 +142,12 @@
     "sentence": "تحدد اللائحة منتجات القطاع الزراعي التي يلزم وضع بطاقة منتج عليها، والشروط والمعايير لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/7/1",
@@ -127,9 +157,12 @@
     "sentence": "وللوزارة أو مقدم الخدمة -بحسب الأحوال- القيام بنشاط المعالجة والتخلص الآمن من المخلفات المشار إليها في الفقرتين (1) و(2) من هذه المادة بمقابل مالي، وذلك وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/7/2",
@@ -139,9 +172,12 @@
     "sentence": "تعويض المالك وفق إجراءات التقدير والصرف التي تبينها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/9/1",
@@ -151,9 +187,12 @@
     "sentence": "تعد الوزارة -بالتنسيق مع من تراه- خططًا لتشجيع القطاع الخاص وجذبه للمشاركة في الأنشطة والخدمات الزراعية وتوفر المعلومات والبيانات اللازمة، وذلك وفقًا لأهداف السياسات والاستراتيجيات الوطنية المتعلقة بالقطاع الزراعي وما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/10/1",
@@ -163,9 +202,12 @@
     "sentence": "تقدم الخدمات الزراعية بوساطة الوزارة أو مقدمي الخدمة وفق الأحكام والضوابط والشروط التي تبينها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/12/1",
@@ -175,9 +217,12 @@
     "sentence": "حظر تداول أي نوع أو صنف من الثروة النباتية أو زراعته أو نقله، وذلك وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/12/2",
@@ -187,9 +232,12 @@
     "sentence": "حظر زراعة المحاصيل الزراعية المستنزفة للمياه أو تقييدها، مع مراعاة الميزة النسبية للمناطق التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/13/1",
@@ -199,9 +247,12 @@
     "sentence": "تحدد اللائحة الضوابط والشروط والمعايير المتعلقة بمدخلات الزراعة العضوية ومنتجاتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/14/1",
@@ -241,9 +292,12 @@
     "sentence": "تطبيق الإجراءات والتدابير المتعلقة بحماية الثروة الحيوانية، ووقايتها، وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/17/1",
@@ -253,9 +307,12 @@
     "sentence": "تنظيم مرافئ الصيد، وإدارتها، واستثمارها، وذلك وفق الشروط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/17/2",
@@ -265,9 +322,12 @@
     "sentence": "تحديد الأنشطة المرتبطة بالثروة المائية الحية، وفق ما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/20/1",
@@ -277,9 +337,12 @@
     "sentence": "تحدد اللائحة التدابير والاحتياطات والإجراءات الواجب اتباعها لحماية ثروات القطاع الزراعي وموارده، ومنع دخول الأمراض المعدية والآفات والأوبئة وانتشارها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/20/2",
@@ -289,9 +352,12 @@
     "sentence": "تتولى الوزارة تنظيم مراكز الحجر، وتشغيلها بشكل مباشر أو من خلال مقدم الخدمة، وفق ما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/21/1",
@@ -301,9 +367,12 @@
     "sentence": "تتحمل الوزارة التعويض عن أي تبعات تحدث نتيجة اتخاذ أي تدبير وقائي أو علاجي بشرط التقيد بالتعليمات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/22/1",
@@ -313,9 +382,12 @@
     "sentence": "وفق الإجراءات التي توضحها اللائحة وبالتنسيق مع الجهات المختصة بها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/24/1",
@@ -325,9 +397,12 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من الوزير- مجتمعين أو منفردين ضبط مخالفات أحكام النظام واللائحة، والتحقيق فيها، وإثباتها، وتحدد اللائحة آليات عملهم؛",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/24/2",
@@ -337,9 +412,12 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من الوزير- مجتمعين أو منفردين ضبط مخالفات أحكام النظام واللائحة، والتحقيق فيها، وإثباتها، وتحدد اللائحة آليات عملهم؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/24/3",
@@ -349,9 +427,12 @@
     "sentence": "وذلك وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/24/4",
@@ -361,9 +442,12 @@
     "sentence": "ج- التحفظ -في حال ثبوت المخالفة- على ثروات القطاع الزراعي محل المخالفة والتعامل معها وفق ما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/24/5",
@@ -373,9 +457,12 @@
     "sentence": "لتأكيد التحفظ أو إلغائه، وذلك وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/24/6",
@@ -385,9 +472,12 @@
     "sentence": "إلى شركات متخصصة، وذلك وفق ضوابط ومعايير تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/25/1",
@@ -397,9 +487,12 @@
     "sentence": "يصدر الوزير -بقرار منه- جداول تصنيف للمخالفات وتحديد للعقوبات ضمن حدها المنصوص عليه في هذه المادة؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/26/1",
@@ -409,9 +502,12 @@
     "sentence": "تشكل اللجنة المشار إليها في الفقرة (2) من هذه المادة بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، ويحدد القرار من يتولى رئاستها، على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، ويعتمد الوزير قراراتها الصادرة بالغرامة التي تتجاوز (1.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/26/2",
@@ -421,9 +517,12 @@
     "sentence": "تشكل اللجنة المشار إليها في الفقرة (2) من هذه المادة بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، ويحدد القرار من يتولى رئاستها، على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، ويعتمد الوزير قراراتها الصادرة بالغرامة التي تتجاوز (1.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/26/3",
@@ -433,9 +532,12 @@
     "sentence": "تحدد اللائحة قواعد وإجراءات عمل اللجنة ومكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/32/1",
@@ -445,9 +547,12 @@
     "sentence": "وتحدد اللائحة الإجراءات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/33/1",
@@ -457,9 +562,12 @@
     "sentence": "وتحدد بقرار من الوزير قواعد توزيع المكافآت، على ألَّا يتجاوز مبلغ المكافأة (50000) خمسين ألف ريال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-agriculture-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-agriculture-law-er, decision-uqn-9b74caeb7b"
   },
   {
     "id": "agriculture-law/36/1",

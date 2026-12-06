@@ -7,9 +7,12 @@
     "sentence": "وتقوم الجهة المختصة في وزارة الداخلية وممثليات المملكة في الخارج بإصدار جواز السفر و تذكرة المرور وفقا لهذا النظام، وتحدد اللائحة التنفيذية أوصافهما ومدة صلاحيتهما وإجراءات الحصول عليهما، والحالات التي تمنح فيها تذاكر المرور.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/2/1",
@@ -19,9 +22,12 @@
     "sentence": "يعطى جواز السفر لطالبه من السعوديين، ولوزير الداخلية عند الاقتضاء إصدار جواز سفر أو تذكرة مرور بصفة مؤقتة لأي شخص لا يتمتع بالجنسية العربية السعودية ليستخدمه في سفره خارج المملكة والعودة إليها، وتحدد اللائحة التنفيذية حالات إصدارهما وسحبهما، وإضافة الزوجة والأولاد إلى أي منهما.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/2/2",
@@ -31,9 +37,12 @@
     "sentence": "\"1- يمنح جواز السفر لكل من يقدم طلباً بذلك من حاملي الجنسية العربية السعودية، وذلك وفقاً لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/2/3",
@@ -43,9 +52,12 @@
     "sentence": "2- لوزير الداخلية عند الاقتضاء إصدار جواز سفر، أو تذكرة مرور بصفة مؤقتة لأي شخص لا يحمل الجنسية العربية السعودية، ليستخدمه في سفره خارج المملكة والعودة إليها، وتحدد اللائحة التنفيذية حالات إصدارهما وسحبهما\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/4/1",
@@ -55,9 +67,12 @@
     "sentence": "يتم إصدار جواز سفر مستقل للخاضعين لولاية أو وصاية أو قوامة وفقا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/4/2",
@@ -67,9 +82,12 @@
     "sentence": "عُدلت هذه المادة بموجب المرسوم الملكي رقم (م / 134) وتاريخ 27 / 11 / 1440هـ ، لتكون بالنص الآتي: \"يكون منح جواز السفر وتصريح السفر للخاضعين للحضانة والقصّر المتوفى وليّهم، وفقاً لما تحدده اللائحة التنفيذية\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-134-1440-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-134-1440-3, reg-ncar-dec-134-1440-4, reg-ncar-dec-134-1440"
   },
   {
     "id": "travel-documents-law/5/1",
@@ -79,9 +97,12 @@
     "sentence": "لا يجوز لأي شخص الاحتفاظ بأكثر من جواز سفر ساري المفعول صادر وفقا لهذا النظام، وتحدد اللائحة التنفيذية كيفية تأكد الجهة التي تصدره من ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/6/1",
@@ -91,9 +112,12 @@
     "sentence": "1- لا تجوز مغادرة المملكة إلا لمن يحمل وثيقة سفر سارية المفعول، كما لا تجوز مغادرة المملكة أو الدخول إليها إلا من المنافذ التي يحددها وزير الداخلية، وتبين اللائحة التنفيذية إجراءات الدخول والمغادرة.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/6/2",
@@ -103,9 +127,12 @@
     "sentence": "1- لا تجوز مغادرة المملكة إلا لمن يحمل وثيقة سفر سارية المفعول، كما لا تجوز مغادرة المملكة أو الدخول إليها إلا من المنافذ التي يحددها وزير الداخلية، وتبين اللائحة التنفيذية إجراءات الدخول والمغادرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/6/3",
@@ -115,9 +142,12 @@
     "sentence": "2- لا يجوز المنع من السفر إلا بحكم قضائي أو بقرار يصدره وزير الداخلية تتعلق بالأمن ولمدة معلومة، وفي كلتا الحالتين يبلغ الممنوع من السفر في فترة لا تتجاوز أسبوعا من تاريخ صدور الحكم أو القرار بمنعه من السفر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/7/1",
@@ -127,9 +157,12 @@
     "sentence": "يحدد وزير الداخلية البلدان التي لا يسمح بالسفر إليها، وتقوم إدارات الجوازات باتخاذ الإجراء المناسب لتحقيق ذلك، وفقا لما تحدده اللائحة التنفيذية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/7/2",
@@ -139,9 +172,12 @@
     "sentence": "يحدد وزير الداخلية البلدان التي لا يسمح بالسفر إليها، وتقوم إدارات الجوازات باتخاذ الإجراء المناسب لتحقيق ذلك، وفقا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/8/1",
@@ -151,9 +187,12 @@
     "sentence": "يتم الإبلاغ عن فقدان جواز السفر و تذكرة المرور أو تلفهما داخل المملكة أو خارجها خلال مدة لا تتجاوز أسبوعا من تاريخ العلم بالفقد أو التلف، ويوقف العمل بهما نتيجة ذلك، وتحدد اللائحة التنفيذية الجهات التي يتم إبلاغها وإجراءات منح بدل عن المفقود أو التالف .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/10-مكرر/1",
@@ -163,9 +202,12 @@
     "sentence": "- صدر المرسوم الملكي رقم (م/11) وتاريخ 1443/1/18هـ، وذلك إضافة مادة ترتيبها (العاشرة مكرر) بالنص الآتي: \"تحدد اللائحة التنفيذية تصنيف المخالفات لأحكام النظام واللائحة، والعقوبات لكل مخالفة بما لا يتجاوز العقوبات المنصوص عليها في المادة (العاشرة) من هذا النظام، ويراعى في ذلك: طبيعة كل مخالفة، وجسامتها، والظروف المشددة والمخففة لها، وحالات تكرارها\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-11-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "travel-documents-law/11/1",
@@ -175,9 +217,12 @@
     "sentence": "1- تشكل بقرار من وزير الداخلية لجنة أو أكثر، وتتكون كل لجنة من ثلاث أعضاء يكون أحدهم مستشارا نظاميا ، تختص بالنظر في المخالفات المنصوص عليها في المادة العاشرة من هذا النظام واقتراح العقوبات المناسبة لها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/11/2",
@@ -187,9 +232,12 @@
     "sentence": "2 - يصدر بتوقيع العقوبة قرار من وزير الداخلية أو من ينيبه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/12/1",
@@ -199,9 +247,12 @@
     "sentence": "ويجوز بقرار من مجلس الوزراء تعديل هذه الرسوم.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/12/2",
@@ -211,9 +262,12 @@
     "sentence": "ويجوز بقرار من مجلس الوزراء تعديل هذه الرسوم\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   },
   {
     "id": "travel-documents-law/14/1",
@@ -223,8 +277,11 @@
     "sentence": "يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام وتنشر في الجريدة الرسمية، وذلك خلال مدة لا تتجاوز ستة عشر شهرا من تاريخ نشر هذا النظام، على أن يعمل بها ابتداء من تاريخ العمل بهذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-travel-documents-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
   }
 ]

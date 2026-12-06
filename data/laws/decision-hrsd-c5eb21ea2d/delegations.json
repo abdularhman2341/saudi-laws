@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-hrsd-c5eb21ea2d/20~2/1",
+    "num": "20~2",
+    "found_in": "text",
+    "phrase": "يشكل الوزير",
+    "sentence": "‎١‏ يشكل الوزير أو من ينيبه لجنة للنظر في مخالفات أحكام هذه الضوابط - أو أكثر بحسب الحاجة -",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c5eb21ea2d/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "يحق للوزارة شراء الخدمة من المراكزالأهلية عند الحاجة لها وفق الاشتراطات التي تحددها الوزارة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c5eb21ea2d/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "تصدر الوزارة الدليل الإجراني لمراك زكبار السن الأهلية والذي يتضمن الأتي:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c5eb21ea2d/30~2~2/1",
+    "num": "30~2~2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "يحق للوزارة شراء الخدمة من المراكز الأهلية عند الحاجة لها وفق الاشتراطات التي تحددها الوزارة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-c5eb21ea2d/32~2/1",
+    "num": "32~2",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "تصدر الوزارة الدليل الإجراني لمراكزكبار السن الأهلية والذي يتضمن الآتي:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

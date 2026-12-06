@@ -7,9 +7,12 @@
     "sentence": "المشروعات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "لطالب الترخيص الصناعي الحصول على الموافقة المبدئية للمشروع الصناعي من الإدارة، وفقا لما تحدده اللائحة، وتكون الموافقة المبدئية لمدة سنة قابلة للتمديد وفقا لما تراه الجهة المختصة مناسبا.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/5/2",
@@ -31,9 +37,12 @@
     "sentence": "ُيقدم طلب الترخيص الصناعي إلى الإدارة على النماذج المعدة لذلك، مستوفيا كافة البيانات والمستندات والدراسات المطلوبة وفقا لما تبينه اللائحة، فإذا ما رأت الإدارة ضرورة استيفاء أية معلومات إضافية وجب إخطار مقدم الطلب بذلك، فإن لم يتم تقديمها خلال أسبوع من تاريخ إخطاره اعتبر الطلب كأن لم يكن.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/7/1",
@@ -43,9 +52,12 @@
     "sentence": "التقدم سنويا للإدارة بالمعلومات التي تحددها اللائحة، وفقاً للنماذج المعدة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/8/1",
@@ -55,9 +67,12 @@
     "sentence": "ينشأ في الإدارة سجل صناعي، وتحدد اللائحة الشروط والإجراءات الخاصة بالقيد في السجل الصناعي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/9/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد اللائحة بيانات شهادة القيد في السجل الصناعي وإجراءاتها وطريقة الحصول عليها واستخدامها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/10/1",
@@ -79,9 +97,12 @@
     "sentence": "يجوز لصاحب المشروع أو ورثته أو المتصرف إليه -بحسب الأحوال-، الحصول على مستخرج من بيانات مشروعه الصناعي المقيدة في السجل الصناعي، وذلك وفقا للإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/11/1",
@@ -91,9 +112,12 @@
     "sentence": "تُنشر المعلومات والبيانات والإحصائيات المتعلقة بالمشروعات المقيدة في السجل الصناعي وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/25/1",
@@ -103,9 +127,12 @@
     "sentence": "تصدر اللائحة، وفقا للإجراءات المتبعة في كل دولة، بعد إقرارها من اللجنة الوزارية، ويسري في شأن تعديلها ذات الإجراءات المنصوص عليها في هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   },
   {
     "id": "gcc-industrial-organization-law/26/1",
@@ -115,8 +142,11 @@
     "sentence": "يٌلغى نظام (قانون) التنظيم الصناعي الموحد لدول مجلس التعاون لدول الخليج العربية المقر بقرار المجلس الأعلى في دورته الخامسة والعشرين لعام ٢٠٠٤.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-gccsg-gcc-industrial-organization-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-gcc-industrial-organization-law-er"
   }
 ]

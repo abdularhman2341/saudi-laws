@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-9a3ce78616/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحـددهم الوزير",
+    "sentence": "مفتشـــي العمـل : موظفي الوزارة، أو غيرهم من الســـعوديين، الـذين يحـددهم الوزير أو من يفوضــــه للقيـام بـأعمـال التفتيش، وتكون لهم",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-9a3ce78616/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصـــدر من الوزارة",
+    "sentence": "يحمـل مفتش العمـل بطـاقـة اعتمـاد تثبـت عملـه بـالتفتيش تصـــدر من الوزارة أو الجهـة التي تفوضـــهـا بـالتفتيش، ويلتزم بـإبرازهـا عنـد أدائـه لمهـا",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-b2a93aaa10/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم صندوق التعليم العالي الجامعي، الصادر بقرار مجلس الوزراء رقم (216) وتاريخ 1421/9/8هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b2a93aaa10/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم صندوق التعليم العالي الجامعي، الصادر بقرار مجلس الوزراء رقم (216) وتاريخ 1421/9/8هـ، على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b2a93aaa10/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرر قبولها مجلس الإدارة",
+    "sentence": "2- تعديل الفقرة (6) من المادة (التاسعة) من التنظيم، لتكون بالنص الآتي: «الهبات والتبرعات والوصايا وريع الأوقاف التي يقرر قبولها مجلس الإدارة».",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reg-ncar-breast-milk-substitutes-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكون بقرار من الوزير لجنة أو أكثر من الجهات الآتية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-breast-milk-substitutes-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويعتمد الوزير",
+    "sentence": "أحكام هذا النظام وإصدار القرارات اللازمة بذلك ويعتمد الوزير قرارات اللجنة وتحدد",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-breast-milk-substitutes-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد\r\nاللائحة",
+    "sentence": "أحكام هذا النظام وإصدار القرارات اللازمة بذلك ويعتمد الوزير قرارات اللجنة وتحدد\r\nاللائحة التتفيذية لهذا النظام مدة العضوية 2 هذه اللجنة وكيفية العمل بها وتحدد",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-breast-milk-substitutes-law-er/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "مكافآت أعضاء اللجنة بقرار من مجلس الوزراء بناء على اقتراح الوزير.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-breast-milk-substitutes-law-er/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير بالتنسيق مع وزير التجارة والصناعة اللائحة والقرارات التنقيذية اللازمة",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

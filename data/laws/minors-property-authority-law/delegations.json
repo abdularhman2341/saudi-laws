@@ -46,9 +46,12 @@
     "sentence": "المادة الثالثة عدلت هذه المادة بموجب قرار مجلس الوزراء رقم (11) وتاريخ 1439/1/6هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-11-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "minors-property-authority-law/5/1",
@@ -70,9 +73,12 @@
     "sentence": "المادة الخامسة عُدل صدر هذه المادة بموجب قرار مجلس الوزراء رقم (11) وتاريخ 1439/1/6هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-11-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "minors-property-authority-law/6/1",
@@ -145,9 +151,12 @@
     "sentence": "المادة الثامنة عُدل صدر هذه المادة بموجب قرار مجلس الوزراء رقم (11) وتاريخ 1439/1/6هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-11-1439",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "minors-property-authority-law/15/1",

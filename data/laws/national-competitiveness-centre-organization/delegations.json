@@ -7,9 +7,12 @@
     "sentence": "-إحلال عبارة (وزارة الطاقة) محل عبارة (وزارة الطاقة والصناعة والثروة المعدنية)، الواردة في الفقرة (1/هـ) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "national-competitiveness-centre-organization/5/2",
@@ -19,9 +22,12 @@
     "sentence": "-إضافة ممثل من وزارة الصناعة والثروة المعدنية إلى عضوية مجلس إدارة المركز، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "national-competitiveness-centre-organization/8/1",
@@ -67,8 +73,11 @@
     "sentence": "- حذفت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (778) وتاريخ 1445/9/9هـ، وإعادة ترتيب المادة التالية في التنظيم تبعاً لذلك.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-778-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-778-1445"
   }
 ]

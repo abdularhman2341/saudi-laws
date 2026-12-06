@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-ncar-child-protection-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وفقاً لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-child-protection-law-er/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-child-protection-law-er/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يحددها وزير",
+    "sentence": "ا الحالات التي يحددها وزير الغمل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-child-protection-law-er/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "*- تحدد اللائحة إجراءات التبليغ عن حالات الإيذاء والإهمال وكيفية التعامل معها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-child-protection-law-er/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الشؤون الاجتماعية اللائحة خلال (تسعين) يوماً من تاريخ نشر هذا النظام ل",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-child-protection-law-er/24/2",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "1 يصدر وزير الشؤون الاجتماعية أي قواعد أو ضوابط أو آليات عملية تفصيلية",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

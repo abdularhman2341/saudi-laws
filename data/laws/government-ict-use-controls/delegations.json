@@ -19,9 +19,12 @@
     "sentence": "استخدام التوقيع الإلكتروني وكل ما يتعلق بالتصديق على البيانات والمستندات والوثائق الآلية والمراسلات الإلكترونية وفقاً لنظام التعاملات الإلكترونية, الصادر بالمرسوم الملكي رقم (م / 18) وتاريخ 8 / 3 / 1428هـ, وذلك بالتنسيق مع المركز الوطني للتصديق الرقمي, ووفق ما تصدره الهيئة الوطنية للأمن السيبراني لحماية البيانات في هذا الشأن.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-18-1428",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "government-ict-use-controls/9/1",
@@ -31,8 +34,11 @@
     "sentence": "تحل هذه الضوابط محل ضوابط استخدام الحاسبات الآلية وشبكات المعلومات في الجهات الحكومية، الصادرة بقرار مجلس الوزراء رقم (81) وتاريخ 19 / 3 / 1430هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-81-1430",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "تُنشأ بقرار من المجلس محكمة أو أكثر -بحسب الحاجة- تؤلف من رئيس وعدد كافٍ من القضاة، وتختص بتنفيذ السند والفصل في منازعة تنفيذه، وتباشر اختصاصاتها من خلال دوائر تكوّن كل منها من قاضٍ واحد.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-bf03711f2f",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enforcement-before-grievances-law/4/1",
@@ -49,9 +52,12 @@
     "sentence": "ويصدر المجلس الضوابط اللازمة لذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-bf03711f2f",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enforcement-before-grievances-law/35/1",
@@ -61,9 +67,12 @@
     "sentence": "ويصدر المجلس الضوابط اللازمة لذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-bf03711f2f",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "enforcement-before-grievances-law/37/1",

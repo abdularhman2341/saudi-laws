@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-7102d0b95f/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "برامج تحصين الإبل: برامج تصدرها الوزارة أو من تفوضه تتعلق بالتحصينات التي تعتمدها للأمراض الحيوانية.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-7102d0b95f/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدره الوزارة",
+    "sentence": "الترخيص التشغيلي: إذن تصدره الوزارة يخول (مقدم الخدمة) البدء في تشغيل المنشأة والإنتاج أو التشغيل الفعلي وتحدد مدته بحسب العمر الافتراضي لنشاط المشروع أو المنشأة أو ما تراه الوزارة مناسبًا بحسب الأحوال.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-7102d0b95f/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تصدره الوزارة",
+    "sentence": "الالتزام بما تصدره الوزارة من ضوابط لإقامة مزادات الإبل المؤقتة خارج أسواق النفع العام وما يطرأ عليها من تعديلات.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-7102d0b95f/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "وتحدد الوزارة",
+    "sentence": "لاتخاذ الإجراءات النظامية وضمان سلامة الحيوان، وتتولى الإدارة المختصة ضبط الواقعة وفق الإجراءات المتبعة، وتحدد الوزارة ضوابط التعامل مع البلاغات بما يكفل السرية والسرعة في التنفيذ.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

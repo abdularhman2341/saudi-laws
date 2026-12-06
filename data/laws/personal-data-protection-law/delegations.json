@@ -7,8 +7,11 @@
     "sentence": "الجهة المختصة: الجهة التي يصدر بتحديدها قرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-1c2082b5ae",
+      "article": null
+    },
     "note": null
   },
   {

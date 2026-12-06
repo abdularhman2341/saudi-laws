@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-0dca4d84ed/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "‌أ- يجب على مدير الصندوق أن يحتفظ بدفاتر وسجلات الصندوق، وذلك لمدة عشر سنوات ما لم تحدد الهيئة خلاف ذلك، وفي حال وجود دعوى قضائية أو مطالبة (بما في ذلك أي دعوى قائمة أو مهدد بإقامتها) أو أي إجراءات تحقيق قائمة تتعلق بتلك الدفاتر والسجلات، يجب على مدير الصندوق أن يحتفظ بتلك الدفاتر والسجلات مدة أطول وذلك إلى حين انتهاء تلك الدعوى القضائية أو المطالبة أو إجراءات التحقيق القائمة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-0dca4d84ed/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "2- رقم الهوية الوطنية لمالك الوحدات أو رقم إقامته أو رقم جواز سفره أو رقم سجله التجاري بحسب الحال، أو أي وسيلة تعريف أخرى تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-0dca4d84ed/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "4- سداد المقابل المالي للتسجيل حسبما تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-0dca4d84ed/22/2",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "2- أن تطلب من الشخص المعني أو غيره تقديم معلومات إضافية، أو تأكيد صحة المعلومات المقدمة بالطريقة التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-0dca4d84ed/22/3",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "فتصدر الهيئة",
+    "sentence": "هـ- إذا لم تتخذ الهيئة أياً من الإجراءات المنصوص عليها في الفقرة (ب) من هذه المادة، فتصدر الهيئة إشعاراً لمدير الصندوق بناءً على طلبه يبيّن عدم ممانعتها طرح وحدات الصندوق.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-0dca4d84ed/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "ترسَل الإشعارات بالطريقة التي تحددها الهيئة وذلك بحسب الآتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -115,9 +115,12 @@
     "sentence": "- عُدلت الفقرة (5) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (631) وتاريخ 1445/8/3هـ،",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-631-1445-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-631-1445"
   },
   {
     "id": "education-and-training-evaluation-commission-organization/4/10",
@@ -163,9 +166,12 @@
     "sentence": "-إحلال عبارة (وزارة الطاقة) محل عبارة ( وزارة الطاقة والصناعة والثروة المعدنية)، الواردة في الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "education-and-training-evaluation-commission-organization/7/2",
@@ -175,9 +181,12 @@
     "sentence": "-إضافة ممثل من وزارة الصناعة والثروة المعدنية إلى عضوية مجلس إدارة الهيئة، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "education-and-training-evaluation-commission-organization/10/1",

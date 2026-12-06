@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يحدد مجلس الإدارة",
+    "sentence": "يحدد مجلس الإدارة مكان الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "تنشأ في الهيئة بقرار من مجلس الإدارة شعب هندسية تمارس أعمالها ومهامها المهنية",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يقررها مجلس الإدارة",
+    "sentence": "وفقًا لقواعد العمل التي يقررها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/9/3",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يجوز للهيئة إفتتاح فروع أو مكاتب لها في داخل المملكة بقرار من مجلس الإدارة بناءً على",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/9/4",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدرها مجلس الإدارة",
+    "sentence": "قواعد يصدرها مجلس الإدارة تحدد العلاقة المالية والإدارية بين الفروع والأمانة العامة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/9/5",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يجوز بقرار من مجلس الإدارة مبني على توصية من الأمانة العامة تشكيل لجان تنسيقية",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يُشكل الوزير",
+    "sentence": "يُشكل الوزير لجنة للإشراف على إنتخابات أعضاء مجلس الإدارة، مكونة من ثلاثة أعضاء",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "يُشكل الوزير",
+    "sentence": "يُشكل الوزير لجنة مكونة من ثلاثة أعضاء للنظر في الطعون الواردة على نتائج الإنتخابات",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يقررها مجلس الإدارة",
+    "sentence": "تتقاضى الهيئة مقابلاً ماليًا يحدد بموجب قواعد يقررها مجلس الإدارة عن الخدمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saudieng-saudi-council-of-engineers-law-er/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "يصدرها مجلس الإدارة",
+    "sentence": "يجوز للهيئة تلقي التبرعات والهبات واستثمار أموالها وفق قواعد يصدرها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

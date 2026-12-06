@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-hrsd-34619e677d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\nمن الوزير",
+    "sentence": "أو أي فرد من أفراد اسرته مقابل أجر وتصدر قائمة بمسميات المهن المنزلية وما في حكمها بما يتوافق مع متطلبات سوق العمل بقرار\nمن الوزير أو من يفوضه .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وثيقة التأمين: التعليمات بشأن التأمين على العمالة المنزلية الصادر بقرار مجلس الوزراء رقم 591 وتاريخ 13/10/1442هـ .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تقررها الوزارة",
+    "sentence": "لنماذج العقود الالزامية التي تقررها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تقررها الوزارة",
+    "sentence": "لنماذج العقود الإلزامية التي تقررها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد الوزير",
+    "sentence": "عنهما ويحدد الوزير بقرار منه أو من ينيبه ضوابط السكن والمقابل النقدي لقاء طعام العامل المنزلي.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "للطرق التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "إذا انقطع العامل المنزلي عن العمل على أن يراعي صاحب العمل المنزلي الضوابط والإجراءات ذات الصلة التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/28/1",
+    "num": "28",
+    "found_in": "text",
+    "phrase": "تقررها الوزارة",
+    "sentence": "للأحكام التي تقررها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-34619e677d/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من الوزير",
+    "sentence": "في تنفيذ أحكام المادتين ) التاسعة والعشرون ( و ) الثلاثون ( يصدر بقرار من الوزير أو من يفوضه جدول تحدد فيه المخالفات والعقوبات",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

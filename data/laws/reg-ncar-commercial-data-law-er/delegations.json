@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reg-ncar-commercial-data-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر اللائحة التنفيذية",
+    "sentence": "تصدر اللائحة التنفيذية لنظام البيانات التجارية بالصيغة المرفقة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-commercial-data-law-er/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يكون للموظفين الصادر بتعيينهم قرار من وزير التجارة صسفة مأموري",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reg-moh-aids-prevention-law-er/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "يعتمد المجلس",
+    "sentence": "يعتمد المجلس الصحي السعودي األشخاص الذين ترشحهم الجهات الصحية العامة لمهمة ضبط مخالفات أحكام",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moh-aids-prevention-law-er/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "ّ ن بقرار من الوزير لجنة (أو أكثر) ال يقل عدد أعضائها عن ثالثة يكون من بينهم مستشار نظامي، وطبيب",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moh-aids-prevention-law-er/25/2",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "ويعتمدها الوزير",
+    "sentence": "تصدر اللجنة قراراتها باألغلبية، ويعتمدها الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moh-aids-prevention-law-er/25/3",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير قرار بتحديد مبلغ مكافأة األعضاء10-25",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moh-aids-prevention-law-er/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "- بعد التنسيق مع المجلس الصحي السعودي- يصدر الوزير الالئحة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

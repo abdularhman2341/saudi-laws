@@ -19,8 +19,11 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (307) وتاريخ 1445/4/16هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-307-1445",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

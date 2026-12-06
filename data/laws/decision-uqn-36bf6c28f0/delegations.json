@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-36bf6c28f0/47/1",
+    "num": "47",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "تكوّن بقرار من وزير التجارة لجنة (أو أكثر) من أعضاء لا يقل عددهم عن (ثلاثة)، يرأسها ذو تأهيل نظامي، وتختص بالنظر في مخالفات هذا الباب ولائحة السجلات المحاسبية وإيقاع العقوبات المنصوص عليها في المادة (السادسة والأربعين) من هذا النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-36bf6c28f0/47/2",
+    "num": "47",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "وتصدر قواعد عمل اللجنة وتحدد مكافآت رئيسها وأعضائها وأمانتها، بقرار من وزير التجارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-36bf6c28f0/176/1",
+    "num": "176",
+    "found_in": "text",
+    "phrase": "يحددها وزير",
+    "sentence": "1- إذا لم تقدم الكمبيالة للوفاء في يوم الاستحقاق أو في أحد يومي العمل التاليين له، جاز لكل مدين بها إيداع مبلغها لدى الجهة التي يحددها وزير العدل، ويكون الإيداع على نفقة الحامل وتحت مسؤوليته.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-36bf6c28f0/187/1",
+    "num": "187",
+    "found_in": "text",
+    "phrase": "يحددها وزير",
+    "sentence": "3- تحرر ورقة احتجاج عدم القبول أو عدم الوفاء وفق الإجراءات التي يحددها وزير العدل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-36bf6c28f0/270/1",
+    "num": "270",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير التجارة لائحة السجلات المحاسبية خلال (مائة وثمانين) يومًا من تاريخ نشر هذا النظام، ويُعمل بها من تاريخ العمل به.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

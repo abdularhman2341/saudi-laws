@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-mc-6f3db1af1f/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرّار من وزير",
+    "sentence": "يُقصد بالوكالات التجاريّة المتعلّقة بتطبيق نظام الوكالات التجاريّة وتعديلاته كل من يتعاقد مع المُنتِج أو من يقوم مقامه في بلده للقيام بالأعمال التجاريّة سواءً كان وكيلاً أو مُوزِّعاً بأيّة صورةٍ من صُور الوكالة أو التوزيع وذلك مقابل ربح أو عُمولة أو تسهيلات أيا كانت طبيعتها, ويشمل ذلك وكالات النقل البحري أو الجوي أو البري وأيّة وكالات يصدر بها قرّار من وزير التجارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرّار وزير",
+    "sentence": "ويجوز لمن رفض قيده أن يتظلّم إلى وزير التجارة خلال شهر من تاريخ إبلاغه بأسباب الرفض وعندئذ يُصار إلى دراسة طلبه مرة أخرى في ضوء الأسباب التي يجب أن يُبديها في تظلّمه, ويُعتبر قرّار وزير التجارة نهائيّاً في هذا الصدد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "قرّار الوزير",
+    "sentence": "يجوز لصاحب الشأن التظلم إلى وزير التجارة من القرّار الصادر بالشطب الإداري خلال شهرٍ من تاريخ إخطاره مع إيضاح المُسبّبات ويكون قرّار الوزير نهائيّاً في هذا الصدد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "بقرّارٍ من وزير",
+    "sentence": "تُشكّل هيئة من وزارة التجارة بقرّارٍ من وزير التجارة من ثلاثّة أعضاء أحدهم على الأقلّ من المُستشارين القانونييّن لتطبيق العُقوبات الواردّة في نظام الوكالات التجاريّة وتعديلاته.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "المركبات والأجهزة الكهربائية والإلكترونية إلا ما استثني منها بقرار من الوزير تقتضيه طبيعتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/24/2",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "أي سلعة أخرى يصدر بتحديدها قرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "ويكون تنظيم هذا السجل وتحديد أغراضه وفقاً لما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-6f3db1af1f/39/1",
+    "num": "39",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يجب ألا تقل مدة ضمان المنتج للمركبة عن عامين، أو قطعها مسافة يصدر بتحديدها قرار من الوزير بحسب نوع المركبة، أيهما أقرب.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-hrsd-b984cc5179/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "وتضع الوزارة",
+    "sentence": "إلحاقهم بمراكز التأهيل والتدريب الحكومية وتضع الوزارة الآلية والضوابط اللازمة بما فيها تحديد المراكز غير",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b984cc5179/77~2~2/1",
+    "num": "77~2~2",
+    "found_in": "text",
+    "phrase": "قرار من وكيل\r\nالوزارة",
+    "sentence": "يتم تنقيذ العقوبات المقررة يخ الفقرات (أ) و (ب) و (ج) من قبل إدارة التأهيل الأهلى بناء على قرار من وكيل\r\nالوزارة للرعاية الاجتماعية والأسرة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b984cc5179/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "١‏ تكون لجنة أو أكثر حسب الحاجة بقرار من الوزير على النحو الآتي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b984cc5179/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "ديوان المظالم خلال ستين يوماً من تاريخ الإبلاغ بقرار الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b984cc5179/75/1",
+    "num": "75",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "-يجوز التظلم من القرار أمام ديوان المظالم خلال ستين يوماً من تاريخ الإبلاغ بقرار الوزير حول الاعتراض المقدم.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b984cc5179/7~2~2~2~2~2~2~2~2~2/1",
+    "num": "7~2~2~2~2~2~2~2~2~2",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "للائحة التنظيمية لمراكز تأهيل ذوي الإعاقة غير الحكومية - الصادرة بقرار وزير",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-b984cc5179/7~2~2~2~2~2~2~2~2~2/2",
+    "num": "7~2~2~2~2~2~2~2~2~2",
+    "found_in": "text",
+    "phrase": "بقرار ,\r\nوزير",
+    "sentence": "للائحة التنظيمية لمراكز تأهيل ذوي الإعاقة غير الحكومية - الصادرة بقرار ,\r\nوزير العمل والتتمية الاجتماعية رقم ( ‎)١١7١07‏ وتاريخ ‎4079/8/١١‏ ١ه‏",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

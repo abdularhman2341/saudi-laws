@@ -7,9 +7,12 @@
     "sentence": "4 - تحدد اللائحة التنفيذية لهذا النظام إجراءات الترخيص ومتطلباته ، وإجراءات تجديده، وعدد مؤسسي النادي، وتكوينه، وأنواع العضوية وأحكامها، وأوقات العمل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-car-and-motorcycle-clubs-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "car-and-motorcycle-clubs-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "يزاول النادي النشاطات والبرامج التي تحددها اللائحة التنفيذية لهذا النظام؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-car-and-motorcycle-clubs-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "car-and-motorcycle-clubs-law/8/1",
@@ -31,9 +37,12 @@
     "sentence": "تحدد اللائحة التنفيذية لهذا النظام موارد النادي المالية، وسنته المالية، ومراجعة حساباته، ووسائل استثمار أمواله .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-car-and-motorcycle-clubs-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "car-and-motorcycle-clubs-law/10/1",
@@ -43,8 +52,11 @@
     "sentence": "1- تكوَّن بقرار من الرئيس العام لرعاية الشباب لجنة من خمسة أعضاء أحدهم شرعي أو نظامي للنظر في مخالفات هذا النظام، وسماع وجهة نظر النادي وتحقيق دفاعه وتقرير العقوبة المناسبة، وتحدد اللائحة التنفيذية قواعد وإجراءات عمل اللجنة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-car-and-motorcycle-clubs-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-hrsd-78dca4d917/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "- تصدر قرارات المجلس وتوصياته بأغلبية (أكثر من نصف) أصوات الأعضاء الحاضرين؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-78dca4d917/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يحدده\r\nرئيس المجلس",
+    "sentence": "- تعقد اجتماعات المجلس يخ وزارة الموارد البشرية والتنمية الاجتماعية ويجوز أن تعقد يخ أي مكان آخر يحدده\r\nرئيس المجلس القطاعي.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

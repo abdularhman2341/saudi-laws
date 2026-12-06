@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-bc781d777c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الموارد البشرية والتنمية الاجتماعية رقم (33232) وتاريخ 11/03/1447هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bc781d777c/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على أحكام المواد (الثالثة، والثانية عشرة) من تنظيم المجلس الوطني للسلامة والصحة المهنية والصادر بقرار مجلس الوزراء رقم 379 وتاريخ 7/7/ 1443هـ، وبناءً على الفقرة الثانية من قرار اعتماد إطار الحوكمة للسلامة والصحة المهنية رقم 144116 وتاريخ 15 /9/ 1444هـ،",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

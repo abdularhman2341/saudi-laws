@@ -7,9 +7,12 @@
     "sentence": "وتحدد اللائحة طريقة عمل اللجنة واجتماعاتها ، ومكافأة أعضائها وفقاً للأنظمة والقرارات والتعليمات المتبعة في هذا الشأن .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/9/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة قواعد عمل هذا المكتب وإجراءات العمل فيه .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/10/1",
@@ -31,9 +37,12 @@
     "sentence": "تُشكل كل منشأة لجنة محلية من خمسة أعضاء على الأقل ، وتحدد اللائحة كيفية تشكيلها والأحكام والقواعد التي تحكم أعمالها .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/11/1",
@@ -43,9 +52,12 @@
     "sentence": "لا يجوز لأي باحث مباشرة البحث على أي إنسان قبل الحصول منه أو من وليه على الموافقة بعد التبصير وفق الإجراءات التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/13/1",
@@ -55,9 +67,12 @@
     "sentence": "توثق الموافقة بعد التبصير وفقاً للشروط والإجراءات التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/21/1",
@@ -67,9 +82,12 @@
     "sentence": "لا يجوز إجراء الأبحاث على اللقائح الآدمية والأمشاج والأجنة، إلا وفق الضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/24/1",
@@ -79,9 +97,12 @@
     "sentence": "وتحدد اللائحة الضوابط الأخلاقية لإجراء الأبحاث على السجناء .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/25/1",
@@ -91,9 +112,12 @@
     "sentence": "وتحدد اللائحة الضوابط الأخلاقية لإجراء الأبحاث العلمية على هذه الفئات .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/26/1",
@@ -103,9 +127,12 @@
     "sentence": "لا يجوز استخدام المرأة الحامل والجنين وناتج الحمل في البحث العلمي إلا وفق الضوابط التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/31/1",
@@ -115,9 +142,12 @@
     "sentence": "ينشأ في المدينة بنك معلومات مركزي، لحفظ المعلومات المتعلقة بالمادة الوراثية، وتنظيم الاستفادة منها وفق الإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/32/1",
@@ -127,9 +157,12 @@
     "sentence": "تلتزم المنشآت التي تجري البحوث العلمية على المادة الوراثية – عند إنشائها بنوكًا محلية لحفظ المادة الوراثية – بالشروط والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/37/1",
@@ -139,9 +172,12 @@
     "sentence": "تحدد اللائحة الضوابط والمعايير الأخلاقية لبحوث العلاج الجيني.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/38/1",
@@ -151,9 +187,12 @@
     "sentence": "وتحدد اللائحة الشروط والإجراءات الأخلاقية لاستخدام الحيوان في البحوث.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/39/1",
@@ -163,9 +202,12 @@
     "sentence": "وتحدد اللائحة شروط أخلاقيات البحث على النباتات وإجراءاته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/41/1",
@@ -175,9 +217,12 @@
     "sentence": "يحدد رئيس المدينة الموظفين الذين يتولون ضبط ما يقع من مخالفات لأحكام هذا النظام ولائحته، وفق الإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/42/1",
@@ -187,9 +232,12 @@
     "sentence": "د - تحدد اللائحة قواعد عمل اللجنة واجتماعاتها وإجراءات العمل فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   },
   {
     "id": "research-ethics-on-living-creatures-law/48/1",
@@ -199,8 +247,11 @@
     "sentence": "يصدر رئيس المدينة اللائحة خلال تسعين يومًا من تاريخ نشر النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-research-ethics-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-research-ethics-on-living-creatures-law-q1, reg-uqn-research-ethics-on-living-creatures-law-q2, reg-ncar-research-ethics-on-living-creatures-law-er"
   }
 ]

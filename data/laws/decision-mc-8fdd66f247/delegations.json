@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-mc-8fdd66f247/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "o\tأن يكون تحليل الدم لم يمض عليه (۳۰) ثلاثين يومًا من تاريخ سحب العينة وأن يكون التحليل يشتمل على الأمراض التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-8fdd66f247/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "\tأن تكون الشهادة الصحية المعتمدة من الجهات الحكومية في البلد المصدر وموضحًا في الشهادة الصحية خلوها من الأمراض التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

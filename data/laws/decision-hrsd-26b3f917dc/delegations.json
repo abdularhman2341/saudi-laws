@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-26b3f917dc/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "ويحدد وزير",
+    "sentence": "عودتهم للتسول، ويحدد وزير الداخلية الضوابط المنظمة لذلك.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-26b3f917dc/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "والأطفال المرافقين لممتهني التسول إلى الدور المخصصة التي تحددها الوزارة ليتم ايواؤهم",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-26b3f917dc/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "3- تسجيل الواقعة في قاعدة البيانات المشتركة والقنوات التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

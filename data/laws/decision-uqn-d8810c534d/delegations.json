@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-d8810c534d/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "يحدد المفتشون بقرار من المحافظ وفقًا للفقرة (1) من البند (ثانيًا) من الممكنات، وتمنح الهيئة للمفتش ما يثبت صفته النظامية؛",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر عن الهيئة",
+    "sentence": "2- التقيد بأحكام الممكنات النظامية، وهذه القواعد، وما يصدر عن الهيئة في هذا الشأن.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "4- تحرير محضر للتفتيش وتوثيق جميع الإجراءات التي جرت أثناء التفتيش، وفق النموذج الذي تحدده الهيئة، ويتم توثيق حالات المنع أو الإعاقة عن أداء أعماله في المحضر.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار يصدر من المحافظ",
+    "sentence": "إذا ارتكبت أيٍّ من المخالفات فللهيئة في الحالات العاجلة والضرورية، للحفاظ على الأمن السيبراني -بقرار يصدر من المحافظ أو من ينيبه- تعليق أو إيقاف عمل أي من الأنشطة ذات الصلة بالأمن السيبراني أو الشبكات أو أنظمة تقنية المعلومات أو أنظمة التقنيات التشغيلية، أو مكوناتها من أجهزة ومعدات وبرمجيات، محل المخالفة وفق الإجراءات التي تحددها الهيئة.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "إذا ارتكبت أيٍّ من المخالفات فللهيئة في الحالات العاجلة والضرورية، للحفاظ على الأمن السيبراني -بقرار يصدر من المحافظ أو من ينيبه- تعليق أو إيقاف عمل أي من الأنشطة ذات الصلة بالأمن السيبراني أو الشبكات أو أنظمة تقنية المعلومات أو أنظمة التقنيات التشغيلية، أو مكوناتها من أجهزة ومعدات وبرمجيات، محل المخالفة وفق الإجراءات التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "3- تحرير محضر تحقيق في المخالفة، وفق النموذج الذي تحدده الهيئة، ويجوز للهيئة الاكتفاء بطلب الإفادات الكتابية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "2- تقديم جميع الوثائق المطلوبة وكذلك المعلومات والبيانات والسجلات ونحو ذلك خلال المدة وعلى النحو الذي تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-d8810c534d/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "5- التقيد بالمدد التي تحددها الهيئة؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

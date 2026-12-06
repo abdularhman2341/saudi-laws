@@ -1,0 +1,122 @@
+[
+  {
+    "id": "decision-uqn-b62afa5575/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "اللائحة: اللائحة التنظيمية للمنطقة الاقتصادية الخاصة بـ(جازان، رأس الخير، مدينة الملك عبدالله الاقتصادية، الحوسبة السحابية والمعلوماتية)، الصادرة بموجب قرار مجلس الوزراء رقم (468) وتاريخ 10/7/1447هـ، وأي تعديلات تطرأ عليها.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "المنطقة/ المناطق: المنطقة الاقتصادية الخاصة بـ(جازان، رأس الخير، مدينة الملك عبدالله الاقتصادية، الحوسبة السحابية والمعلوماتية) المنشأة بموجب قرار مجلس الوزراء رقم (233) وتاريخ 29/3/1444هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "1- الإفصاح عن المستفيد الحقيقي للهيئة وتقديم البيانات والمستندات المطلوبة من قبلها، وفقًا للمتطلبات والآليات والمعايير التي تحددها الهيئة بالتنسيق مع الجهة المختصة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "3- إعداد سجل خاص لقيد بيانات كافية ودقيقة ومحدثة عن المستفيد الحقيقي وفق المتطلبات التي تحددها الهيئة، يتضمن جميع المستندات الداعمة، ويقيد فيه كل تغيير أو تعديل يطرأ عليها، ويحفظ هذا السجل في المنشأة وتُقدم تلك البيانات والمعلومات للهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "ك- أي بيانات أخرى تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "1- يتولى ضبط ما يقع من مخالفات لأحكام القواعد موظفون يصدر بتسميتهم قرار من المجلس، وتكون لهم صفة الضبط، ويحدد القرار صلاحياتهم.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/25/2",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "و- إيقاع الجزاءات للمخالفات التي يصدر بتحديدها قرار من المجلس، والتي يجوز إيقاعها مباشرة دون العرض على اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تكوّن بقرار من المجلس لجنة تختص بالنظر في المخالفات المنصوص عليها في المادة (الرابعة والعشرين) من القواعد وإيقاع أي من الجزاءات المنصوص عليها في المادة (السابعة والعشرين) من القواعد، ويكون للمجلس تحديد المخالفات التي يجوز إيقاع الجزاءات الإدارية مباشرة بشأنها دون عرضها على اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يحدد المجلس",
+    "sentence": "يحدد المجلس المقابلات المالية للخدمات المتعلقة بسجل الشركات، وفقًا للإجراءات النظامية ذات العلاقة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-b62afa5575/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تتم مراجعة القواعد دوريًّا، وتُعتمد التعديلات بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

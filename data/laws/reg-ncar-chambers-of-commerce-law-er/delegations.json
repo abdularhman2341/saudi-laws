@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reg-ncar-chambers-of-commerce-law-er/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يحدد الوزير",
+    "sentence": "يحدد الوزير عدد أعضيا حال مإدارات الغرف/يحسب عدد المشكركين قي كل غرفة» وذلك وفق ما يأي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-chambers-of-commerce-law-er/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تشكل‏ بقرار من الوزير يصدر قبل (خمسة) أشهر على الأقل من انتهاء مدة مجلس إدارة الغرفة لجنة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-chambers-of-commerce-law-er/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من الوزير",
+    "sentence": "تشكل بقرار من الوزير لجنة الاعتراضات والطعون من ثلاثة أعضاء من الوزارة» يكون أحدهم على الأقل",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-chambers-of-commerce-law-er/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "بقرار سمن الوزير",
+    "sentence": "لا يجوز إعادة الانتخخائات إلا بقرار سمن الوزير بنا حلي أسبابا بموجبةبلذلك.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-chambers-of-commerce-law-er/3~2/1",
+    "num": "3~2",
+    "found_in": "text",
+    "phrase": "يحدد قرار الوزير",
+    "sentence": "يحدد قرار الوزير الصادر بتشكيل مجلس إدارة الغرفة بداية دورة المجلس المنصوص عليها في الفقرة ‎)١(‏ من",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

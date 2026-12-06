@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-7b266c2a40/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار التوطين يقصد به قرار وزير الموارد البشرية والتنمية الاجتماعية الخاص بقصر العمل على السعوديين",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-7b266c2a40/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار التوطين يقصد به قرار وزير الموارد البشرية والتنمية الاجتماعية الخاص بقصر العمل على السعوديين في منافذ بيع",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-7b266c2a40/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار التوطين يقصد به قرار وزير الموارد البشرية والتنمية الاجتماعية الخاص بتوطين",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

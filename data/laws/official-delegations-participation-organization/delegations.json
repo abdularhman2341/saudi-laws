@@ -7,9 +7,12 @@
     "sentence": "- عدُلت الفقرة الفرعية (أ) من الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (507) وتاريخ 1443/9/4هـ ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-507-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "official-delegations-participation-organization/11/1",
@@ -19,9 +22,12 @@
     "sentence": "4 - تسري أحكام هذا التنظيم على الاجتماعات التي تعقد داخل المملكة بالقدر الذي تتفق مع طبيعتها ، وبما لا يخل بالضوابط الموافق عليها بقرار مجلس الوزراء رقم (81) وتاريخ 22 /3 /1431هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-81-1431",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "official-delegations-participation-organization/12/1",
@@ -31,8 +37,11 @@
     "sentence": "يحل هذا التنظيم محل تنظيم مشاركة الوفود الرسمية المشتركة في الاجتماعات والمؤتمرات والمنتديات الخارجية، الموافق عليه بقرار مجلس الوزراء رقم (248) وتاريخ 30 /7 /1428هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-248-1428",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

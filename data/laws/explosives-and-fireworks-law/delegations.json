@@ -7,9 +7,12 @@
     "sentence": "يهدف هذا النظام إلى تنظيم التعامل مع المتفجرات المعدة للاستخدام غير العسكري، و المفرقعات ، وكيفية تصنيعها، وحيازتها، وتصديرها، واستيرادها، وبيعها، واستعمالها، وتداولها، ونقلها، وتخزينها، وإتلافها، وفق ضوابط تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/3/1",
@@ -19,9 +22,12 @@
     "sentence": "تحدد اللائحة أسماء وأصناف المواد المتفجرة، وتوابعها، والمكملات اللازمة لها، و المفرقعات ، وإجراءات إصدار التصاريح، أو تجديدها، أو استبدالها عند التلف أو الفقدان.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/6/1",
@@ -31,9 +37,12 @@
     "sentence": "يجب على المصرح له بصناعة المتفجرات ، أو استيرادها، أو تصديرها، أو استعمالها، أن ينظم لها سجلات خاصة، وفقا للنماذج والإجراءات التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/10/1",
@@ -43,9 +52,12 @@
     "sentence": "تحدد اللائحة الشروط والإجراءات، والمواصفات الفنية والأمنية، ومتطلبات السلامة، الواجب توافرها في الآتي:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/11/1",
@@ -55,9 +67,12 @@
     "sentence": "أ - يقوم رجال الضبط –الذين يصدر بتحديدهم قرار من الوزارة – بضبط مخالفات أحكام هذا النظام، وتحرير محضر بذلك.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/11/2",
@@ -67,9 +82,12 @@
     "sentence": "ب - يجوز لرجال الأمن أو غيرهم –ممن يصدر بتسميتهم قرار من الوزارة – الدخول إلى مستودعات المتفجرات وأماكن إنتاجها؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/26/1",
@@ -79,9 +97,12 @@
     "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/29/1",
@@ -91,9 +112,12 @@
     "sentence": "تحدد اللائحة المقابل المالي للخدمات التي تقدمها الوزارة لحراسة المتفجرات و المفرقعات أثناء النقل أو التخزين أو الاستعمال، على أن يؤخذ في الاعتبار الكميات والمسافات عند تحديد هذا المقابل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/30/1",
@@ -103,8 +127,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام خلال مائة وعشرين يوما، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ نفاذ هذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-explosives-and-fireworks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   }
 ]

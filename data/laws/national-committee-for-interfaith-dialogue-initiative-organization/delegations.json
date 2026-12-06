@@ -7,9 +7,12 @@
     "sentence": "- عُدلت الفقرتين (1) و (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (298) وتاريخ 1442/5/28هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-298-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "national-committee-for-interfaith-dialogue-initiative-organization/6/1",

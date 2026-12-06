@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reg-ncar-contractors-classification-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها وزير",
+    "sentence": "القرارات: القرارات التي يصدرها وزير الشؤون البلدية والكروية والاسكان؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-contractors-classification-law-er/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تحدد بقرار من الوزير",
+    "sentence": "تحدد بقرار من الوزير خدمات التصنيف والمقابل المالي لها بالاتفاق مع وزارة المالية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-contractors-classification-law-er/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "‎١‏ تُشكل اللجنة بقرار من الوزير ويحدد فيه رئيس اللجنة والأعضاء على أن يكون رئيسها من |",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-contractors-classification-law-er/16/2",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يحدد بقرار من الوزير",
+    "sentence": "يحدد بقرار من الوزير مكافأة أعضاء اللجنة والفؤيق المساند لها بما لا يتجاوز مبلغ 009 15.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-ncar-cooperative-societies-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "النظام: نجلسام الجمغعيات التعاودية الصادر بقرار مجلس الوزراء رقم(2077",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-cooperative-societies-law-er/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "تحدد الوزارة",
+    "sentence": "تحدد الوزارة عدد أعضاء مجلس إدارة الجمعية بحيث لايقل عن خمسة ولايزيد عن",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-cooperative-societies-law-er/7~2/1",
+    "num": "7~2",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الإدارة",
+    "sentence": "- قرار من مجلس الإدارة",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-cooperative-societies-law-er/7~2/2",
+    "num": "7~2",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الإدارة",
+    "sentence": "‎-١١‏ (دراسات ‎-١‏ أن يكون البحث أو الدراسة 2 ا ‎-١‏ قرار من مجلس الإدارة",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-cooperative-societies-law-er/50/1",
+    "num": "50",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "‎١‏ التظام : نظام الجمعيات التعاونية الصادر بقرار مجلس الوزراء رقم (77) .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-cooperative-societies-law-er/50/2",
+    "num": "50",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "' مراجعة وتعديل عدد المقاعد يخ المجلس بقرار من الوزير عند الحاجة .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

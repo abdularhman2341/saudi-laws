@@ -31,9 +31,12 @@
     "sentence": "- حذف تعريف \"الوزارة\" وذلك بموجب قرار مجلس الوزراء رقم (283) وتاريخ 1447/4/22هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-283-1447-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-283-1447"
   },
   {
     "id": "saudi-organization-for-chartered-and-professional-accountants-organization/1/4",
@@ -43,9 +46,12 @@
     "sentence": "- تعديل تعريف \"الوزير\" وذلك بموجب قرار مجلس الوزراء رقم (283) وتاريخ 1447/4/22هـ، ليصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-283-1447-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-283-1447"
   },
   {
     "id": "saudi-organization-for-chartered-and-professional-accountants-organization/2/1",
@@ -55,9 +61,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (283) وتاريخ 1447/4/22هـ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-283-1447-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-283-1447"
   },
   {
     "id": "saudi-organization-for-chartered-and-professional-accountants-organization/3/1",
@@ -103,9 +112,12 @@
     "sentence": "- عُدلت الفقرة (14) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (283) وتاريخ 1447/4/22هـ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-283-1447-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-283-1447"
   },
   {
     "id": "saudi-organization-for-chartered-and-professional-accountants-organization/10/1",

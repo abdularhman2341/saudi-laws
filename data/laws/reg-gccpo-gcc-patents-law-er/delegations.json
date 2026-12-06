@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reg-gccpo-gcc-patents-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "قرار المجلس ا[أعلى في دورته العشرين",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gccpo-gcc-patents-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتنظم\r\nاللائحة التنفيذية",
+    "sentence": "وتنظم\r\nاللائحة التنفيذية الإجراءات المتبعة أمام اللجنة ورسوم التظلم",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gccpo-gcc-patents-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس الوزاري قراراً بتشكيل لجنة للتظلمات على النحو",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gccpo-gcc-patents-law-er/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "قرار المجلس الوزاري في دورته الرابعة والسبعين",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gccpo-gcc-patents-law-er/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "استذكر قرار المجلس الأعلى في دورته العشرين التي عقدت في",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

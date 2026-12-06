@@ -43,8 +43,11 @@
     "sentence": "تحل هذه الترتيبات التنظيمية محل تنظيم المؤسسة العامة للحبوب، الصادر بقرار مجلس الوزراء رقم (328) وتاريخ 2 / 8 / 1437هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-328-1437",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

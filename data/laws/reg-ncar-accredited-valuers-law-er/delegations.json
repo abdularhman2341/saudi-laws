@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reg-ncar-accredited-valuers-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكّل الوزير",
+    "sentence": "يشكّل الوزير لجنة للإشراف على الانتخابات من ثلاثة أعضاء.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-accredited-valuers-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "تُنشر في الموقع الرسمي للهيثة وفي الأنظمة الإلكترونية التي تحددها الهيئة مواعيد وإجراءات وتعليمات التصويت",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-accredited-valuers-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "تحل هذه اللائحة محل اللائحة التنفيذية للنظام الصادرة بقرار الوزير رقم (639) وتاريخ 1441/12/3ه ولائحة",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-accredited-valuers-law-er/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "العضوية الصادرة بقرار المجلس رقم (1/م/20) وتاريخ 3ه وتلغي كل ما يتعارض معها من أحكام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

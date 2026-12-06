@@ -132,6 +132,8 @@ def main() -> None:
     q.add_argument("file"); q.add_argument("law_slug")
     dd = sub.add_parser("import-decisions", help="raw/decisions folder (one JSON per decision)")
     dd.add_argument("dir")
+    rg = sub.add_parser("import-regulations", help="raw/ folder: raw/regulations documents + delegations-resolved list (run after import-decisions and detect-all)")
+    rg.add_argument("raw_dir")
     qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
     qd.add_argument("dir")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
@@ -157,6 +159,15 @@ def main() -> None:
     elif a.cmd == "import-decisions":
         from . import decisions
         print(decisions.import_dir(Path(a.dir), DATA))
+    elif a.cmd == "import-regulations":
+        from . import regulations
+        raw = Path(a.raw_dir)
+        counts, paths = regulations.import_dir(raw / "regulations", DATA)
+        print(counts)
+        paths.update(regulations.decision_paths(raw / "decisions"))
+        resolved = json.loads((raw / "regulations/_lists/delegations-resolved.json").read_text(encoding="utf-8"))
+        targets = json.loads((DATA / "_pending/delegation-targets.json").read_text(encoding="utf-8"))
+        print(regulations.apply_resolutions(resolved, targets, paths, DATA))
     elif a.cmd == "import-qadha-dir":
         mp = json.loads((Path(a.dir) / "_map.json").read_text(encoding="utf-8"))
         for pdf in mp:

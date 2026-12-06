@@ -1,0 +1,110 @@
+[
+  {
+    "id": "reg-mt-tourism-law-er/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "ما يصدر عن الوزارة من قرارات وتعليمات",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرارٍ من مجلس الوزراء",
+    "sentence": "، بقرارٍ من مجلس الوزراء-وما يتصل بها- تُ حدّ د الوجهات السياحية",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من الوزير",
+    "sentence": "-دون إخال باألنظمة واللوائح ذات العالقة، يصدر بقرار من الوزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "تصدر الوزارة أذونات التأشيرات السياحية وفق ضوابط متفق علي¶ها",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "ضبط مخالفات-يصدر بتحديدهم قرار من الوزير- يتولى مفتشون",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/10/3",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تكوّ ن بقرار من الوزير لجنة (أو أكثر) ال يقل عدد أعضائها عن",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/10/4",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويحدد الوزير",
+    "sentence": "تحدد الالئحة آلية عمل اللجنة، ويحدد الوزير مكافآت أعضائها",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/10/5",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يصدر من الوزارة",
+    "sentence": "يجوز التظلم عما يصدر من الوزارة من قرارات أمام المحكمة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-mt-tourism-law-er/10/6",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير الالئحة خال (تسعين) يوماً من تاريخ نشر النظام في",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

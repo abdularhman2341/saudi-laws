@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-hrsd-a67953a080/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس\nالوزراء",
+    "sentence": "ثانيا : 1- يعين أعضاء مجلس الإدارة – المشار إليهم في الفقرت (7) و(8) و(9) من البند أولاً من هذه المادة - بقرار من مجلس\nالوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-a67953a080/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "التنفيذي عن المركز، ومرجعه رئيس المجلس، وتتركز مسؤولياته في حدود ما ينص عليه هذا التنظيم، وما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-a67953a080/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "1- الإشراف على العاملين في المركز طبقا للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

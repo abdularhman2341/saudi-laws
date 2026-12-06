@@ -7,9 +7,12 @@
     "sentence": "2 - يكون تطبيق الكود تدريجيًّا وفقاً لما تحدده اللوائح خلال مدة لا تتجاوز خمس سنوات من تاريخ نفاذ النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "1 - دراسة الملحوظات الواردة حيال الكود، واقتراح ما يلزم من تعديلات لتحديثه وتطويره، وذلك بالتنسيق مع الجهات المختصة، وتصدر هذه التعديلات بقرار من وزير التجارة والاستثمار رئيس مجلس إدارة الهيئة السعودية للمواصفات والمقاييس والجودة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/5/1",
@@ -31,9 +37,12 @@
     "sentence": "يُحدَّث الكود ويعاد إصداره كل خمس سنوات بقرار من وزير التجارة والاستثمار رئيس مجلس إدارة الهيئة السعودية للمواصفات والمقاييس والجودة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/8/1",
@@ -43,9 +52,12 @@
     "sentence": "2- يكون المصمم المشرف على تنفيذ البناء، والمنفذ، مسؤولين بالتضامن عن تعويض المالك عما يحدث خلال مدة معينة من تهدم كلي أو جزئي فيما أقيم من بناء، وعن كل عيب يهدد متانة البناء وسلامته بما في ذلك العيوب الخفية، وتحدد اللوائح الأحكام اللازمة لذلك\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/9/1",
@@ -55,9 +67,12 @@
     "sentence": "لا يجوز إشغال البناء إلَّا بموجب شهادة إشغال بحسب تصنيف الإشغال الوارد في الكود، ووفقاً للإجراءات والمدد التي تحددها اللوائح، وتعد شهادة الإشغال شرطاً أساساً لإيصال الخدمات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/9/2",
@@ -67,9 +82,12 @@
     "sentence": "حذف عبارة \"وتعد شهادة الإشغال شرطاً أساساً لإيصال الخدمات\" لتصبح بالنص الآتي: \"لا يجوز إشغال البناء إلا بموجب شهادة إشغال بحسب تصنيف الإشغال الوارد في الكود، وفقاً للإجراءات والمدد التي تحددها اللوائح\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/9/3",
@@ -79,9 +97,12 @@
     "sentence": "\" لا يجوز إشغال البناء إلا بموجب شهادة إشغال بحسب تصنيف الإشغال الوارد في الكود، ووفقاً للإجراءات والمدد التي تحددها اللوائح، وتعد شهادة الإشغال شرطاً أساسياً للإطلاق الكلي للتيار الكهربائي\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/10/1",
@@ -91,9 +112,12 @@
     "sentence": "وإذا لم يُزِل المخالف المخالفة أو يصححها خلال المدة المحددة، تحيل الجهة ذات العلاقة المخالفة إلى اللجنة المنصوص عليها في المادة (الرابعة عشرة) من النظام وفق ما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/13/1",
@@ -103,9 +127,12 @@
     "sentence": "يتولى ضبط مخالفات الكود وتوثيقها مختصون مؤهلون في الكود من الجهات ذات العلاقة، يصدر بتسميتهم قرار من جهاتهم، على أن يكون ضبط المخالفة بموجب محضر تدون فيه المعلومات وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/14/1",
@@ -115,9 +142,12 @@
     "sentence": "1- تكوَّن بقرار من وزير الشؤون البلدية والقروية لجنة (أو أكثر) في كل منطقة من مناطق المملكة - بحسب الحاجة - من متخصصين من الجهات ذات العلاقة، على ألَّا يقل عدد أعضائها عن (ثلاثة) يكون من بينهم من يحمل مؤهلاً شرعيًّا أو نظاميًّا، وتصدر - بقرار من وزير الشؤون البلدية والقروية - قواعد عمل تلك اللجان وإجراءاتها ومكافأة أعضائها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/14/2",
@@ -127,9 +157,12 @@
     "sentence": "1- تكوَّن بقرار من وزير الشؤون البلدية والقروية لجنة (أو أكثر) في كل منطقة من مناطق المملكة - بحسب الحاجة - من متخصصين من الجهات ذات العلاقة، على ألَّا يقل عدد أعضائها عن (ثلاثة) يكون من بينهم من يحمل مؤهلاً شرعيًّا أو نظاميًّا، وتصدر - بقرار من وزير الشؤون البلدية والقروية - قواعد عمل تلك اللجان وإجراءاتها ومكافأة أعضائها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-saudi-building-code-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-saudi-building-code-law-q1, reg-ncar-saudi-building-code-law-er, decision-uqn-13c4fd5c66"
   },
   {
     "id": "saudi-building-code-law/15/1",

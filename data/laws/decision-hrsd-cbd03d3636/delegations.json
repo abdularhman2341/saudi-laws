@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-hrsd-cbd03d3636/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "\" وضع إجراءات وا ضحة لتلقى وتوثيق شكاوى العملاء ودراستها والرد عليها خلال المدة التي تحددها الوزارة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-cbd03d3636/21/2",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "إقفال الشكوى خلال المدة التي تحددها الوزارة؛",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-cbd03d3636/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "تقوم الوكالة المختصة بالنظر يع مخالفات المرخص لبهم لأحكام هذه القواعد والتعليمات التي تصدرها الوزارة؛",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-cbd03d3636/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "تشكل الوزارة",
+    "sentence": "تشكل الوزارة لجنة من ثلاثة أعضاء من بينهم مستشاراً قانونياً للنظر يخ طلبات التظلم اتجاه القرارات الصادرة من",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

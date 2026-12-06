@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-b46180d1ed/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة السعودية للمراجعين والمحاسبين، الصادر بقرار مجلس الوزراء رقم (416) وتاريخ 1442/7/25هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b46180d1ed/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ثانياً: تعديل تنظيم الهيئة السعودية للمراجعين والمحاسبين -الصادر بقرار مجلس الوزراء رقم (416) وتاريخ 1442/7/25 هـ- على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

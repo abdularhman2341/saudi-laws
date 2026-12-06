@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reg-ncar-anti-smoking-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير الصحة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-anti-smoking-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "بقرار من مجلس الوزراء:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-anti-smoking-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة\r\nالتنفيذية",
+    "sentence": "لا يفسح للتبغ ومشتقاته بشكل نهاني إلا بعد تحليل عينات منه في المختبرات التي تحددها اللائحة\r\nالتنفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-anti-smoking-law-er/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة\r\nالتنفيذية",
+    "sentence": "وتحدد اللائحة\r\nالتنفيذية معايير تطبيق هذه الفقّة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-anti-smoking-law-er/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "‎-١‏ ألا يباع إلا داخل عبوة مغلقة تحتوي على العدد أو الكمية التي تحددها اللائحة التنفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-anti-smoking-law-er/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الصحة اللائحة التنفيذية لهذا النظام بالتنسيق مع الجهات المعنية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

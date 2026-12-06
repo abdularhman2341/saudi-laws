@@ -7,9 +7,12 @@
     "sentence": "تزاد الرسوم على التبغ ومشتقاته، بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "يجب أن يكون موضحاً على علبة التبغ ومشتقاته البيانات الإيضاحية والتحذيرية التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/6/1",
@@ -31,9 +37,12 @@
     "sentence": "لا يفسح للتبغ ومشتقاته بشكل نهائي إلا بعد تحليل عينات منه في المختبرات التي تحددها اللائحة التنفيذية، للتأكد من مطابقتها للمواصفات التي تعدها الجهة المختصة بالتنسيق مع وزارة الصحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/7/1",
@@ -43,9 +52,12 @@
     "sentence": "5 - وسائل النقل العامة برية أو جوية أو بحرية، وفق ما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/7/2",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللائحة التنفيذية معايير تطبيق هذه الفقرة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/8/1",
@@ -67,9 +82,12 @@
     "sentence": "1 - ألَّا يباع إلا داخل عبوة مغلقة تحتوي على العدد أو الكمية التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/18/1",
@@ -79,9 +97,12 @@
     "sentence": "وينشأ لهذا الغرض حساب بنكي يصرف منه بحسب التعليمات التي يصدرها وزير الصحة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/19/1",
@@ -91,8 +112,11 @@
     "sentence": "يصدر وزير الصحة اللائحة التنفيذية لهذا النظام بالتنسيق مع الجهات المعنية، خلال ستة أشهر من تاريخ نشره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-smoking-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "المدينة الصناعية المحددة : المدينة الصناعية القائمة ، والأرض الحكومية التي يرفع عنها إلى المجلس الاقتصادي الأعلى للموافقة عليها مدينةً صناعية أو منطقة تقنية واعتمادها من مجلس الوزراء أو الأرض المملوكة للقطاع الخاص التي تعتمد من المجلس مدينةً صناعية أو منطقة تقنية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/1/2",
@@ -19,9 +22,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (403) وتاريخ 1442/7/18هـ، وكان على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-403-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/1/3",
@@ -31,9 +37,12 @@
     "sentence": "تعديل تعريف \"المدينة الصناعية المحدةة\" ليكون \"المدينة الصناعية القائمة، أو الأرض الحكومية التي يعتمدها مجلس الوزراء مدينةً صناعية أو منطقة تقنية، أو الأرض المخصصة للاستعمال الصناعي المملوكة للقطاع الخاص أو العام التي يعتمدها المجلس مدينةً صناعية أو منطقة تقنية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/1/4",
@@ -43,9 +52,12 @@
     "sentence": "تعديل تعريف \"المدينة الصناعية المحدةة\" ليكون \"المدينة الصناعية القائمة، أو الأرض الحكومية التي يعتمدها مجلس الوزراء مدينةً صناعية أو منطقة تقنية، أو الأرض المخصصة للاستعمال الصناعي المملوكة للقطاع الخاص أو العام التي يعتمدها المجلس مدينةً صناعية أو منطقة تقنية\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/1/5",
@@ -55,9 +67,12 @@
     "sentence": "\"الرخصة: الوثيقة التي تصدر من الهيئة للمطور أو المشغل أو المستثمر لمزاولة نشاط أو تقديم خدمة داخل مدينة صناعية محددة\".",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/1",
@@ -67,9 +82,12 @@
     "sentence": "يشكّل مجلس إدارة الهيئة على النحو الآتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/2",
@@ -79,9 +97,12 @@
     "sentence": "9- ستة أعضاء من القطاع الخاص يعينون بقرار من مجلس الوزراء بناء على اقتراح الوزير بالتشاور مع مجلس الغرف التجارية والصناعية السعودية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/3",
@@ -91,9 +112,12 @@
     "sentence": "عدلت هذه المادة بموجب قرار مجلس الوزراء رقم ( 136 ) وتاريخ 21 / 5 / 1424 هـ، لتكون بالنص التالى :",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-136-1424",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/4",
@@ -103,9 +127,12 @@
     "sentence": "\" يشكّل مجلس إدارة الهيئة على النحو الآتي :",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/5",
@@ -115,9 +142,12 @@
     "sentence": "10- ستة أعضاء من القطاع الخاص يعينون بقرار من مجلس الوزراء بناء على اقتراح الوزير بالتشاور مع مجلس الغرفة التجارية والصناعية السعودية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/6",
@@ -127,9 +157,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (403) وتاريخ 1442/7/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-403-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/4/7",
@@ -139,9 +172,12 @@
     "sentence": "-عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (17) وتاريخ 1444/1/4هـ، وذلك بإضافة فقرة تحمل الرقم (8) تنص على الآتي: \"ممثل من وزارة النقل والخدمات اللوجستية\" ، وإعادة ترتيب فقرات المادة تبعاً لذلك.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-17-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/6/1",
@@ -151,9 +187,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (403) وتاريخ 1442/7/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-403-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/8/1",
@@ -163,9 +202,12 @@
     "sentence": "المدير العام هو المسؤول التنفيذي عن إدارة الهيئة وتسيير أعمالها وتتركز مسؤولياته في حدود ما ينص عليه هذا التنظيم وما يقرره المجلس،",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/8/2",
@@ -175,9 +217,12 @@
     "sentence": "4 - الإشراف على منسوبي الهيئة طبقًا للصلاحيات الممنوحة له وما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/10/1",
@@ -187,9 +232,12 @@
     "sentence": "5 - أي أموال أخرى يقرر المجلس قبولها كالتبرعات والهبات والمنح والإعانات.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/17/1",
@@ -199,9 +247,12 @@
     "sentence": "لتقديم عروضهم الفنية والمالية وفقًا لما يقرره المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/18/1",
@@ -211,9 +262,12 @@
     "sentence": "1 - لا يتم إنشاء أي مدينة صناعية أو إدارتها أو تطويرها أو تشغيلها أو صيانتها إلا بموافقة الهيئة، وتصدر الهيئة الرخصة اللازمة موضحًا فيها الضوابط والاشتراطات وفقًا لأحكام هذا التنظيم ولائحته التنفيذية.",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/21/1",
@@ -223,9 +277,12 @@
     "sentence": "مع مراعاة ما تضمنته المادة الثالثة والعشرون تحدد الهيئة الإيجار ومقابل التشغيل والصيانة في المدن الصناعية المحددة الذي يتقاضاه المطور أو المشغل من المستأجرين والمنتفعين بناء على نتائج المنافسة بين المطورين أو المشغلين.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "saudi-industrial-cities-and-technology-zones-authority-organization/25/1",
@@ -235,8 +292,11 @@
     "sentence": "تصدر اللائحة التنفيذية خلال ستين يومًا من تاريخ صدور هذا التنظيم وتنشر في الجريدة الرسمية ، ويعمل بها من تاريخ نفاذ هذا التنظيم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

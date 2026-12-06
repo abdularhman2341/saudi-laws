@@ -7,9 +7,12 @@
     "sentence": "لا يجوز ممارسة أي نشاط يتعلق بإدارة النفايات إلا بعد الحصول على رخصة أو تصريح من المركز، وذلك بحسب شروط ومتطلبات كل نشاط، ووفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/6/1",
@@ -19,9 +22,12 @@
     "sentence": "استيفاء الضوابط الصادرة من المركز، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/7/1",
@@ -31,9 +37,12 @@
     "sentence": "ويجوز للجهات المختصة التصرف بالنفايات بعد موافقة المركز، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/8/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/9/1",
@@ -55,9 +67,12 @@
     "sentence": "يعد المركز المخطط الاستراتيجي الشامل لإدارة النفايات في المملكة بالتنسيق مع الجهات ذات العلاقة مع تحديثه بحسب الحاجة، ويعد أيضاً خططاً للطوارئ، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/11/1",
@@ -67,9 +82,12 @@
     "sentence": "تخزين النفايات في الأماكن المخصصة لها، وذلك وفقًا لما تحدده اللائحة من اشتراطات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/11/2",
@@ -79,9 +97,12 @@
     "sentence": "وتحدد اللائحة أنواع هذه النفايات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/12/1",
@@ -91,9 +112,12 @@
     "sentence": "التعاقد مع مقدم خدمة مرخص له، وذلك وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/13/1",
@@ -103,9 +127,12 @@
     "sentence": "على الهيئة العامة للموانئ توفير الآلية اللازمة لمرافق استقبال النفايات الناتجة عن أنشطة الموانئ، ونفايات الوسائط البحرية، أو إرسالها إلى مرافق أخرى مرخصة من المركز للتخلص منها، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/14/1",
@@ -115,9 +142,12 @@
     "sentence": "وتحدد اللائحة الإجراءات والضوابط والاشتراطات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/15/1",
@@ -127,9 +157,12 @@
     "sentence": "وتحدد اللائحة الشروط والضوابط والمعايير اللازمة لذلك، وفقًا للأنظمة ذات العلاقة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/16/1",
@@ -139,9 +172,12 @@
     "sentence": "على مقدم الخدمة المتعاقد مع إحدى الجهات الحكومية تقديم تقارير دورية للمركز، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/16/2",
@@ -151,9 +187,12 @@
     "sentence": "الالتزام بمتطلبات وثيقة النقل، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/17/1",
@@ -163,9 +202,12 @@
     "sentence": "وتحدد اللائحة السجلات والوثائق التي يجب أن يحتفظ بها مقدم خدمة نقل النفايات الخطرة، وكذلك الضوابط والشروط اللازمة لتنفيذ ما ورد في هذه المادة من أحكام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/18/1",
@@ -175,9 +217,12 @@
     "sentence": "على مقدم خدمة النقل -في حال عدم إمكان إيصال النفايات بمختلف أنواعها إلى وجهتها المعتمدة- إرجاعها إلى منتج النفاية ليتحمل مسؤولية اتخاذ الإجراءات اللازمة لمعالجتها والتخلص منها وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/19/1",
@@ -187,9 +232,12 @@
     "sentence": "يحظر استيراد أو إدخال النفايات الخطرة إلى المملكة أو إلى مياهها الإقليمية أو المناطق البحرية الأخرى التي تمارس عليها المملكة حقوق السيادة أو حقوق الولاية طبقاً للقانون الدولي، دون الحصول على الرخصة، وتحدد اللائحة الشروط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/20/1",
@@ -199,9 +247,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/21/1",
@@ -211,9 +262,12 @@
     "sentence": "أن يشعر المركز بذلك، وأن يقدم تقريراً يبين فيه أسباب الحادث والتدابير التي اتخذها للسيطرة عليه، وما ترتب على ذلك من آثار، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/22/1",
@@ -238,9 +292,12 @@
     "sentence": "على مقدم الخدمة الذي يقوم بتشغيل منشأة لإدارة النفايات -عند حصوله على الرخصة- أن يقدم ضماناً ماليًّا أو تأميناً يغطي مسؤوليته عن الأضرار المتعلقة بالمسؤولية المدنية، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/27/1",
@@ -250,9 +307,12 @@
     "sentence": "تجاه الأضرار الناتجة عن نشاطاتهما المتعلقة بإدارة النفايات واتخاذ الإجراءات النظامية لاعتماده من الوزير، وذلك وفقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/28/1",
@@ -262,9 +322,12 @@
     "sentence": "دون إخلال بحكم المادة (الثلاثين) من النظام، يتولى مفتشون -يصدر بتحديدهم قرار من الوزير- مجتمعين أو منفردين ضبط مخالفات أحكام النظام واللائحة، وإثباتها، والتحقيق فيها، وتحدد اللائحة آليات عملهم.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/28/2",
@@ -274,9 +337,12 @@
     "sentence": "دون إخلال بحكم المادة (الثلاثين) من النظام، يتولى مفتشون -يصدر بتحديدهم قرار من الوزير- مجتمعين أو منفردين ضبط مخالفات أحكام النظام واللائحة، وإثباتها، والتحقيق فيها، وتحدد اللائحة آليات عملهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/28/3",
@@ -286,9 +352,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/28/4",
@@ -298,9 +367,12 @@
     "sentence": "وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/28/5",
@@ -310,9 +382,12 @@
     "sentence": "للوزير إسناد بعض مهمات التفتيش وضبط المخالفات ذات الطبيعة الإدارية إلى شركات متخصصة ومؤهلة، وذلك وفقاً للضوابط والمعايير التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/32/1",
@@ -322,9 +397,12 @@
     "sentence": "يُصدر الوزير -بقرار منه- جدول تصنيف للمخالفات -عدا المخالفات الواردة في المادة (التاسعة والعشرين) من النظام- وتحديداً للعقوبات ضمن حدها المنصوص عليه في هذه المادة، يراعى فيه طبيعة كل مخالفة وجسامتها، والظروف المشددة والمخففة لها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/33/1",
@@ -334,9 +412,12 @@
     "sentence": "لجنة (أو أكثر) تشكل بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، وتتكون من أعضاء لا يقل عددهم عن (ثلاثة) أعضاء، ويحدد قرار تشكيلها من يتولى رئاستها؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/33/2",
@@ -346,9 +427,12 @@
     "sentence": "على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، ويعتمدها الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/33/3",
@@ -358,9 +442,12 @@
     "sentence": "تحدد اللائحة قواعد عمل اللجنة وإجراءاتها ومكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/35/1",
@@ -370,9 +457,12 @@
     "sentence": "على المخالف إزالة الآثار المترتبة على المخالفة وإعادة التأهيل ودفع التعويضات المترتبة على المخالفة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/36/1",
@@ -382,8 +472,11 @@
     "sentence": "يصدر الوزير اللائحة بالتنسيق مع وزير الشؤون البلدية والقروية والإسكان ووزير الصحة، خلال (ستين) يوماً من تاريخ نشر النظام في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mwan-waste-management-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   }
 ]

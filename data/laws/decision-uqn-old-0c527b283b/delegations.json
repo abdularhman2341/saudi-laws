@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-0c527b283b/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبناءً على تنظيم المركز، الصادر بقرار مجلس الوزراء رقم (816) وتاريخ 20 /10/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0c527b283b/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الإدارة",
+    "sentence": "وبعد الاطلاع على لائحة مصفوفة الصلاحيات المعتمدة بموجب قرار مجلس الإدارة رقم (ق/13/ 2/ 2022) وتاريخ 17 /9/ 1443هـ، وتعديلاتها.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,9 +7,12 @@
     "sentence": "الأنشطة السياحية: ما يخضع لاختصاص الوزارة، ويشمل الإرشاد السياحي وخدمات السفر والسياحة وإدارة مرافق الضيافة أو تشغيلها وتقديم الاستشارات السياحية، والأنشطة التجريبية ونحوها، التي تحددها اللائحة، وما يحدد -بقرار من مجلس الوزراء- إخضاعه للترخيص من قبل الوزارة، بناءً على اقتراح من الوزير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "الأنشطة السياحية: ما يخضع لاختصاص الوزارة، ويشمل الإرشاد السياحي وخدمات السفر والسياحة وإدارة مرافق الضيافة أو تشغيلها وتقديم الاستشارات السياحية، والأنشطة التجريبية ونحوها، التي تحددها اللائحة، وما يحدد -بقرار من مجلس الوزراء- إخضاعه للترخيص من قبل الوزارة، بناءً على اقتراح من الوزير.",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/1/3",
@@ -31,9 +37,12 @@
     "sentence": "الترخيص: وثيقة تصدرها الوزارة لممارسة نشاط أو تقديم خدمة في مجال السياحة بموجب النظام.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/2/1",
@@ -88,9 +97,12 @@
     "sentence": "الاستمرار بالالتزام بجميع الاشتراطات والمتطلبات اللازمة للترخيص والتصنيف المحدد له أثناء سريانهما، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/3/2",
@@ -100,9 +112,12 @@
     "sentence": "تقديم البيانات والمعلومات والإحصاءات السياحية إلى الوزارة، وفقاً لما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/3/3",
@@ -112,9 +127,12 @@
     "sentence": "ما يصدر عن الوزارة من قرارات وتعليمات.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/4/1",
@@ -124,9 +142,12 @@
     "sentence": "وتحدد اللائحة تلك الأنشطة والأحكام ذات الصلة بالضمانات، ومقدارها، وشروطها، وكيفية استيفاء الغرامات والحقوق المالية للغير منها، وذلك بالاتفاق مع وزارة المالية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/6/1",
@@ -136,9 +157,12 @@
     "sentence": "تُحدّد الوجهات السياحية -وما يتصل بها- بقرارٍ من مجلس الوزراء، بناءً على اقتراح من الوزير، وبخاصة ما يأتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/6/2",
@@ -148,9 +172,12 @@
     "sentence": "وتبين اللائحة المتطلبات الأخرى اللازمة لتحديد الوجهات السياحية وما يتصل بها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/8/1",
@@ -160,9 +187,12 @@
     "sentence": "دون إخلال بالأنظمة واللوائح ذات العلاقة، يصدر بقرار من الوزير-بالتنسيق مع الجهات المختصة- قواعد استثمار الوجهات السياحية والتسهيلات اللازمة لها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/9/1",
@@ -172,9 +202,12 @@
     "sentence": "للوزير بقرار منه -بعد التنسيق مع الجهات ذات العلاقة- إنشاء مركز خدمة شامل أو منصة إلكترونية، لتقديم الخدمات اللازمة في قطاع السياحة والسياح ومقدمي خدمات الأنشطة السياحية، أو الربط مع مراكز أو منصات إلكترونية أخرى تابعة لجهات حكومية، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/9/2",
@@ -184,9 +217,12 @@
     "sentence": "وتوفير المعلومات اللازمة للمتعاملين في قطاع السياحة من مستثمرين وجمعيات ذات العلاقة بالمجال السياحي ومقدمي خدمات الأنشطة السياحية والسيّاح وغيرهم، على أن تحدَّث هذه البيانات والإحصاءات والمعلومات بانتظام -بالتنسيق مع الجهات ذات العلاقة- وتنشر على الموقع الإلكتروني للوزارة، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/9/3",
@@ -196,9 +232,12 @@
     "sentence": "دون إخلال بالأنظمة واللوائح ذات العلاقة، على الجهات الحكومية والشركات والمؤسسات العاملة في قطاع السياحة -التي تحددها اللائحة- تزويد الوزارة بأي معلومات أو وثائق لديها ترى الوزارة أهميتها لتوفير المعلومات اللازمة للقطاع السياحي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/10/1",
@@ -208,9 +247,12 @@
     "sentence": "وإذا كان ذلك المرفق السياحي مرفق ضيافة، فيخلى فوراً ويوفر سكن بديل لجميع النزلاء المقيمين فيه بصورةٍ نظامية، وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/11/1",
@@ -235,9 +277,12 @@
     "sentence": "تصدر الوزارة أذونات التأشيرات السياحية وفق ضوابط متفق عليها بينها وبين وزارتي الداخلية والخارجية.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/12/2",
@@ -247,9 +292,12 @@
     "sentence": "وتوضح اللائحة إجراءات وآليات إصدار أذونات التأشيرات السياحية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/13/1",
@@ -259,9 +307,12 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من الوزير- ضبط مخالفات أحكام النظام واللائحة، والتحقيق فيها، والتحقق من استيفاء شروط وضوابط الأنشطة السياحية، ولهم -في سبيل ذلك- الاطلاع على السجلات والبيانات، وتلقي الشكاوى والتحقيق مع العاملين في المنشأة محل التفتيش، والحصول على المعلومات التي يطلبونها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/14/1",
@@ -271,9 +322,12 @@
     "sentence": "للقيام ببعض المهمات الموكولة إلى الوزارة بموجب النظام، وفق ضوابط تحددها اللائحة، وذلك دون إخلال بالمهمات الأساسية المسندة إليها بموجب أحكام هذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/15/1",
@@ -283,9 +337,12 @@
     "sentence": "تكوّن بقرار من الوزير لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة)، يكون أحدَهم مختصٌ في الأنظمة؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/15/2",
@@ -295,9 +352,12 @@
     "sentence": "تحدد اللائحة آلية عمل اللجنة، ويحدد الوزير مكافآت أعضائها بقرار منه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/15/3",
@@ -307,9 +367,12 @@
     "sentence": "تحدد اللائحة آلية عمل اللجنة، ويحدد الوزير مكافآت أعضائها بقرار منه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   },
   {
     "id": "tourism-law/16/1",
@@ -349,8 +412,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (تسعين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-mt-tourism-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-666a498ba7, decision-uqn-89e8c97f82, decision-uqn-ab4b8b9e4a"
   }
 ]

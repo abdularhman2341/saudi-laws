@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-057ac5bd6e/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار رئيس الهيئة",
+    "sentence": "قرار رئيس الهيئة العامة للنقل المكلف رقم (257/47/1) وتاريخ 13/04/1447هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-057ac5bd6e/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل، الصادر بموجب قرار مجلس الوزراء رقم (323) وتاريخ 14 /9/ 1434هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

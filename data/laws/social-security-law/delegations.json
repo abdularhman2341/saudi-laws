@@ -7,9 +7,12 @@
     "sentence": "وتحدد اللائحة إجراءات تقديم الطلب والبيانات والشروط والمستندات والوثائق اللازمة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللائحة الإجراءات المتبعة في ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/6/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللائحة الإجراءات المتبعة في ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/8/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة الأحكام المنظمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/9/1",
@@ -100,9 +112,12 @@
     "sentence": "وتحدد اللائحة الضوابط اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/11/1",
@@ -112,9 +127,12 @@
     "sentence": "لا يجوز لأي مستفيد، غير العائل، أن يكون في أكثر من أسرة، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/12/1",
@@ -124,9 +142,12 @@
     "sentence": "إذا كان للعائل أكثر من أسرة، فتُعدّ كل أسرة مستقلة وتستحق معاشاً مستقلاً، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/12/2",
@@ -136,9 +157,12 @@
     "sentence": "لا يؤثر في استحقاق الأسرة للمعاش كون أحد أفرادها يقيم -لغرض الدراسة- خارج المدينة التي تقيم فيها الأسرة، وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/13/1",
@@ -148,9 +172,12 @@
     "sentence": "إذا ثبت -وفق الآلية التي تحددها اللائحة- عدم أهلية العائل أو عجزه لمرض يصعب معه التصرف في المعاش؛",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/14/1",
@@ -160,9 +187,12 @@
     "sentence": "بما يتناسب مع الموارد المتاحة للضمان الاجتماعي، وذلك وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/15/1",
@@ -172,9 +202,12 @@
     "sentence": "يحدد الحد الأدنى الأساسي لاحتساب المعاش بقرار من مجلس الوزراء، بناءً على اقتراح من الوزارة بالاتفاق مع وزارة المالية، ووزارة الاقتصاد والتخطيط؛",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/17/1",
@@ -184,9 +217,12 @@
     "sentence": "إذا ثبت أن المستفيد القادر على العمل لا يبحث عن عمل أو لم يتقدم إلى منصات التوظيف المعتمدة في الوزارة، وما في حكمها، أو لم يقبل عروض العمل والتدريب المناسبة، وذلك وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/18/1",
@@ -196,9 +232,12 @@
     "sentence": "ويكون التصنيف بناءً على البيانات والمعلومات المتعلقة بالحالة الصحية والبدنية والاجتماعية للمستفيد، وتحدد اللائحة الضوابط المتعلقة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/19/1",
@@ -208,9 +247,12 @@
     "sentence": "إعداد خطة تأهيل لكل مستفيد قابل للتأهيل وفقاً لما تحدده اللائحة من شروط السن والمؤهلات واللياقة الطبية ونحوها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   },
   {
     "id": "social-security-law/22/1",
@@ -250,8 +292,11 @@
     "sentence": "يصدر الوزير اللائحة خلال (مائة وعشرين) يوماً من تاريخ نشر النظام في الجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-social-security-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
   }
 ]

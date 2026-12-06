@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-2404e6517d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل، الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 1434/9/14هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-2404e6517d/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على اللائحة التنفيذية لأنشطة النقل بسيارة الأجرة والوساطة في نقل الركاب بسيارة الأجرة الصادرة بقرار مجلس إدارة الهيئة العامة للنقل رقم (6/16 ت ر/2025/4) وتاريخ 1447/3/1هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-2404e6517d/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على اللائحة التنفيذية لنشاط تأجير السيارات الخاصة ونشاط الوساطة في تأجير السيارات الخاصة، الصادرة بقرار مجلس إدارة الهيئة العامة للنقل رقم (6/14 ت ر/2025/4) وتاريخ 1447/3/1هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

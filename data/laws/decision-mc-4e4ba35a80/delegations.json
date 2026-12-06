@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-mc-4e4ba35a80/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "ويحدد وزير",
+    "sentence": "ويحدد وزير التجارة والصناعة هذه الفترة بالنسبة لكل وكيل على حدة مراعيًا في ذلك سرعة التصفية وطبيعة عمله والقيد الزمني المشار إليه آنفًا.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-4e4ba35a80/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "ويصدر وزير",
+    "sentence": "لا يجوز أن يقوم بعمل الوكيل التجاري إلا من كان مقيدًا في السجل المعد لهذا الغرض في وزارة التجارة والصناعة، ويصدر وزير التجارة والصناعة قرارًا بإنشاء هذا السجل، وتشتمل بيانات السجل المذكور على اسم التاجر أو الشركة، ونوع البضاعة الموكل فيها، والشركة والمؤسسة الموكلة، وتاريخ التوكيل، ومدته إن كانت الوكالة محددة بأجل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-mc-4e4ba35a80/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير التجارة اللائحة التنفيذية به لنظام الوكالات التجارية وتنشر في الجريدة الرسمية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

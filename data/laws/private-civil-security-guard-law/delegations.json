@@ -7,9 +7,12 @@
     "sentence": "أ‌ - تلتزم الجهات التي تحددها اللائحة، بوضع الحراسة الأمنية المدنية الخاصة على منشآتها وفق أحكام هذا النظام ولائحته .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/2/2",
@@ -19,9 +22,12 @@
     "sentence": "ولا يجوز لأي جهة أخرى اتخاذ حراسة أمنية مدنية إلا بإذن من الجهة المختصة وفقا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/2/3",
@@ -31,9 +37,12 @@
     "sentence": "ب‌ - تحدد اللائحة مجال الحراسة الأمنية المدنية الخاصة ومكانها وأوقاتها وأدواتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/3/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللائحة مهمات هذه الإدارة وواجباتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/4/1",
@@ -55,9 +67,12 @@
     "sentence": "5 - أن يتوافر لديه رأس المال الكافي والوسائل اللازمة التي تمكنه من تأمين الحراس الأمنيين وتجهيزهم بمتطلبات الحراسة وأدواتها وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/4/2",
@@ -67,9 +82,12 @@
     "sentence": "6 - أن تقدم المؤسسة أو الشركة الضمان البنكي اللازم وفقا للتصنيف والضوابط التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/4/3",
@@ -79,9 +97,12 @@
     "sentence": "ب - يصدر الترخيص من وزير الداخلية أو ممن ينيبه، وتحدد مدة الترخيص بخمس سنوات، ويجوز تجديده لمدة أو مدد مماثلة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/4-مكرر/1",
@@ -91,9 +112,12 @@
     "sentence": "يصدر وزير الداخلية - أو من ينيبه - الترخيص لمؤسسات وشركات الحراسات الأمنية المدنية الخاصة، والترخيص لمراكز التدريب التابعة للقطاع الخاص لتقديم الدورات التدريبية في مجالات الأمن والسلامة المرتبطة بالدفاع المدني والإطفاء.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/4-مكرر/2",
@@ -103,9 +127,12 @@
     "sentence": "وتحدد اللائحة الإجراءات اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/5/1",
@@ -115,9 +142,12 @@
     "sentence": "وتحدد اللائحة مهمات الحراس الأمنيين والشروط الواجب توافرها فيهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/6/1",
@@ -127,9 +157,12 @@
     "sentence": "تلتزم المؤسسة أو الشركة المرخص لها بالعمل في مجال الحراسة الأمنية المدنية الخاصة بتدريب الحراس وتأهيلهم لأداء واجباتهم وفق ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/8/1",
@@ -139,9 +172,12 @@
     "sentence": "يلتزم الحراس بارتداء الزي الذي تحدده الجهة التي يعملون لديها وفق ما تقضي به اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/11/1",
@@ -151,9 +187,12 @@
     "sentence": "أ‌ - تكون بقرار من وزير الداخلية لجان – بحسب الحاجة – من ثلاثة أعضاء يكون من بينهم مستشار شرعي أو نظامي؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/11/2",
@@ -163,9 +202,12 @@
     "sentence": "للنظر في مخالفات أحكام هذا النظام وتقرير العقوبة المناسبة، وتعتمد قراراتها من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {
     "id": "private-civil-security-guard-law/13/1",
@@ -175,8 +217,11 @@
     "sentence": "يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال تسعين يوما، وتنشر في الجريدة الرسمية، ويعمل بها بعد نفاذ هذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-private-civil-security-guard-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   }
 ]

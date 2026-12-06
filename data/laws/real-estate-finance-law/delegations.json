@@ -7,9 +7,12 @@
     "sentence": "1 - السماح للبنوك بمزاولة التمويل العقاري بتملك المساكن لأجل تمويلها - استثناءً من حكم الفقرة (5) من المادة (العاشرة) من نظام مراقبة البنوك - وفقاً لهذا النظام وما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "تنشر وزارة التجارة والصناعة، ووزارة العدل، والوزارة - كل فيما يخصها - البيانات المتعلقة بنشاط السوق العقارية، وذلك في نشرات دورية وفقًا لاحتياجات السوق، وطبقًا لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/5/1",
@@ -31,9 +37,12 @@
     "sentence": "يجب على الجهات المنوط بها تسجيل الملكية العقارية (المحاكم وكتابات العدل) تمكين الممولين العقاريين (المرخص لهم) من الاطلاع والحصول على المعلومات المدرجة في سجلات العقار لديها، وفقًا لما تحدده اللائحة بالاتفاق مع وزارة العدل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/7/1",
@@ -43,9 +52,12 @@
     "sentence": "يجب أن يكون للمستفيد سجل ائتماني لدى أحد مقدمي الخدمة المرخص لهم وفقًا لنظام المعلومات الائتمانية، وأن تدرج فيه بيانات سلوكه الائتماني خلال مدة التمويل، وتحدد اللائحة وتعليمات المؤسسة الحد الأدنى لمدة سجل المستفيد، وبيانات السجل خلال مدة التمويل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/8/1",
@@ -55,9 +67,12 @@
     "sentence": "يخصص صندوق التنمية العقارية جزءًا من ميزانيته المعتمدة ضمانات ومعونات لدعم التمويل العقاري لمستحقي الدعم وجمعيات الإسكان، وتنظم اللائحة كيفية ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/10/1",
@@ -67,9 +82,12 @@
     "sentence": "يجوز بقرار من مجلس الوزراء - بناءً على اقتراح من الوزير - منح حوافز ضريبية للاستثمار في الأوراق المالية العقارية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/14/1",
@@ -79,8 +97,11 @@
     "sentence": "تعد المؤسسة اللائحة لهذا النظام، وتصدر بقرار من الوزير خلال (تسعين) يومًا من تاريخ صدوره، ويعمل بها بعد نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-sama-real-estate-finance-law-q1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
   }
 ]

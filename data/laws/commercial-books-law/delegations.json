@@ -7,9 +7,12 @@
     "sentence": "يجوز أن تدون البيانات الخاصة بالدفاتر التجارية عن طريق الحاسب الآلي، وذلك بالنسبة للمؤسسات والشركات التي تستخدم الحاسب الآلي في حساباتها، وتحدد اللائحة التنفيذية الإجراءات والقواعد التي تكفل صحة وسلامة البيانات التي يثبتها الحاسب الآلي.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-books-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-9dda83ad46"
   },
   {
     "id": "commercial-books-law/11/1",
@@ -19,8 +22,11 @@
     "sentence": "يتولى ضبط ما يقع من مخالفات لأحكام هذا النظام والقرارات الصادرة تنفيذا له موظفون يصدر بتعيينهم قرار من وزير التجارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-books-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-9dda83ad46"
   }
 ]

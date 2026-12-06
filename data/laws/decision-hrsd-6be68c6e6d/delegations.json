@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-hrsd-6be68c6e6d/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة ما يلزم حيال",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-6be68c6e6d/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "المنسوبة إليه، وتحدد اللائحة إجراءات القبض.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-6be68c6e6d/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "عمر الحدث، وتحدد اللائحة الإجراءات والضوابط اللازمة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-6be68c6e6d/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الوزراء",
+    "sentence": "يصدر مجلس الوزراء اللائحة -بعد أن تعدّها وزارة العدل ووزارة الداخلية ووزارة العمل والتنمية الاجتماعية",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

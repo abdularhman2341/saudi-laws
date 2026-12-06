@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reg-ncar-beekeeping-law-er/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "0 الحجر الزراعي الداخلي لمدة تحددها الوزارة ويمنع نقلها من مكان الحجرنهائياً.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-beekeeping-law-er/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "© >- تقوم إدارة الإرشاد الزراعي أو جهات أخرى رسمية تحددها الوزارة بإجراء التجربة وفقا",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-beekeeping-law-er/12/2",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "أخرى رسمية تحددها الوزارة لمعرفة كفاءتها ومأمونيتها على طوائف النحل.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-beekeeping-law-er/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "أولا: تشكل لجنة بقرار من الوزير من ثلاثة أعضاء على الأقل؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-beekeeping-law-er/13/2",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويعتمد الوزير",
+    "sentence": "'! المناسبة ويعتمد الوزير قرارات اللجنة؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -55,9 +55,12 @@
     "sentence": "- حُذفت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/8/1",
@@ -67,9 +70,12 @@
     "sentence": "- حذف الفقرة (6) من هذه المادة وإعادة ترتيب فقرات المادة تبعاً لذلك، وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/8/2",
@@ -79,9 +85,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/9/1",
@@ -91,9 +100,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ، وذلك على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/9/2",
@@ -127,9 +139,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/12/1",
@@ -163,9 +178,12 @@
     "sentence": "- عُدلت الفقرة (3) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ، لتصبح بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/13/3",
@@ -175,9 +193,12 @@
     "sentence": "- إضافة فقرة إلى هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ، وتنص على الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   },
   {
     "id": "saudi-bar-association-organization/15/1",
@@ -187,8 +208,11 @@
     "sentence": "- تعديل عجز هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ، ليكون على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-143-1447",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-sba-143-1447"
   }
 ]

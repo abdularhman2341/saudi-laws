@@ -7,9 +7,12 @@
     "sentence": "أ - يصدر وزير الصحة قراراً بتشكيل مجلس باسم \"مجلس المراقبة العام للرعاية الصحية النفسية\"؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/5/1",
@@ -19,9 +22,12 @@
     "sentence": "هـ - يجب على المجلس البت في التظلمات التي يقدمها المرضى أو ذووهم أو من يمثلهم خلال مدة تحافظ على حقوق المريض، وتُحدَّد في اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/9/1",
@@ -31,9 +37,12 @@
     "sentence": "8 - المحافظة على حريته، وعدم تقييدها بعزله إلا عند الحاجة التي يقررها الطبيب المعالج ولمدة محددة، وبأقل الوسائل المقيدة لحريته، ويكون ذلك في ظروف إنسانية توضحها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/9/2",
@@ -43,9 +52,12 @@
     "sentence": "11- تمكينه من استقبال الزوار ضمن نظام الزيارة المعلن عنه في المنشأة العلاجية النفسية، ويمكن أن تُمنع الزيارة أو يحد منها وفقاً للمتطلبات العلاجية، مع ضمان السبل الكفيلة بتواصل ذويه به، وإطلاعهم على حالته وعلى خطته العلاجية وتمكينهم من الاطمئنان عليه في جميع الأحوال، وذلك بحسب ما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/12/1",
@@ -55,9 +67,12 @@
     "sentence": "ب - على من يتخذ قرار التحفظ الإلزامي المؤقت إبلاغ الطبيب المناوب وإدارة المنشأة العلاجية النفسية عن حالة المريض النفسي وفق إجراءات توضحها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/14/1",
@@ -67,9 +82,12 @@
     "sentence": "هـ - يجوز للمريض النفسي التظلم من قرار الدخول الإلزامي، أو من تمديده، أمام مجلس المراقبة المحلي للرعاية الصحية النفسية، بالكتابة، أو الاتصال، أو عن طريق وليه، أو وكيله الشرعي، وتحدد اللائحة إجراءات التظلم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/15/1",
@@ -79,9 +97,12 @@
     "sentence": "أ - يحدد وزير الصحة المنشآت العلاجية النفسية الحكومية التي تجري تقويم الحالة النفسية للمشتبه بأن لديه مرضاً نفسيًّا أو تخلفاً عقليًّا، بناءً على طلب جهات القضاء أو جهات التحقيق بحسب الحاجة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/15/2",
@@ -91,9 +112,12 @@
     "sentence": "ويشكل الوزير في هذه المنشآت لجاناً طبية جنائية نفسية، تتكون كل منها من ثلاثة أطباء - على الأقل - من استشاريي الطب النفسي السعوديين ما أمكن ذلك، وينص في التشكيل على الأعضاء الاحتياطيين بنفس الدرجة، ويعين سكرتير للجنة، وتحدد مكافآت أعضائها، وتوضح اللائحة إجراءات عملها، ويعاد تشكيلها كل (ثلاث) سنوات، وتعتمد تقاريرها من المنشأة العلاجية النفسية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/15/3",
@@ -103,9 +127,12 @@
     "sentence": "ويشكل الوزير في هذه المنشآت لجاناً طبية جنائية نفسية، تتكون كل منها من ثلاثة أطباء - على الأقل - من استشاريي الطب النفسي السعوديين ما أمكن ذلك، وينص في التشكيل على الأعضاء الاحتياطيين بنفس الدرجة، ويعين سكرتير للجنة، وتحدد مكافآت أعضائها، وتوضح اللائحة إجراءات عملها، ويعاد تشكيلها كل (ثلاث) سنوات، وتعتمد تقاريرها من المنشأة العلاجية النفسية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/15/4",
@@ -115,9 +142,12 @@
     "sentence": "د - تنظم اللائحة آلية التنسيق بين الجهات القضائية وجهات التحقيق والجهات الأمنية والمنشآت العلاجية النفسية، وفقاً لأحكام هذا النظام ونظام الإجراءات الجزائية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/17/1",
@@ -127,9 +157,12 @@
     "sentence": "و- تنظم اللائحة إجراءات طلب المريض النفسي المتلقي للرعاية العلاجية الإلزامية تحويل علاجه إلى منشأة أخرى.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/18/1",
@@ -139,9 +172,12 @@
     "sentence": "يلتزم أعضاء الفريق الطبي العلاجي بأن يسجلوا في ملف المريض النفسي كل تدخل علاجي يقوم به أي منهم، بما في ذلك العلاج بالصدمات الكهربائية وإجراءاته، وذلك وفقاً لما توضحه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/19/1",
@@ -151,9 +187,12 @@
     "sentence": "وتوضح اللائحة الإجراءات اللازمة لاستخدام العلاج بالصدمات الكهربائية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/20/1",
@@ -163,9 +202,12 @@
     "sentence": "وتوضح اللائحة التفاصيل اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/28/1",
@@ -175,9 +217,12 @@
     "sentence": "ينظم وزير الصحة - بالتنسيق مع الجهات ذات العلاقة - ما يأتي :",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/29/1",
@@ -187,8 +232,11 @@
     "sentence": "يصدر وزير الصحة اللائحة التنفيذية لهذا النظام خلال (تسعين) يوماً من تاريخ صدوره ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-mental-health-care-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   }
 ]

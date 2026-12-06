@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-6b34dd52d9/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "تعتمد توصيات اللجنة بقرار من وزير الاستثمار.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-6b34dd52d9/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "5- تعتمد التسمية التسويقية بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

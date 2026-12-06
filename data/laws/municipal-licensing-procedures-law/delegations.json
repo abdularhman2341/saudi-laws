@@ -7,9 +7,12 @@
     "sentence": "أ - تصدر الوزارة الترخيص البلدي بعد اكتمال جميع إجراءاته خلال مدة لا تتجاوز عشرة أيام عمل من تاريخ تقديم الطلب، فإن رفض الطلب فيجب أن يكون الرفض مكتوباً ومسبباً، وتكون مخاطبة مقدم الطلب على عنوانه المحدد فيه.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/5/2",
@@ -19,9 +22,12 @@
     "sentence": "وتبين اللائحة كيفية الحصول على هذه الموافقة ومدتها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/7/1",
@@ -31,9 +37,12 @@
     "sentence": "أ - تحدد اللائحة صلاحية من يملك إصدار الترخيص البلدي أو إيقافه أو إلغاءه أو عدم تجديده أو تعديله وفقاً لما تقضي به الأنظمة واللوائح والتعليمات ذات الصلة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/9/1",
@@ -43,9 +52,12 @@
     "sentence": "تحدد اللائحة مدة الترخيص البلدي وفقاً لطبيعة النشاط، ويجدد الترخيص لمدة أو لمدد مماثلة بعد التأكد من استيفاء شروطه ومتطلباته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/10/1",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللائحة الأحكام اللازمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/13/1",
@@ -67,9 +82,12 @@
     "sentence": "1 - تكوّن بقرار من الوزير لجان في الأمانات والبلديات - بحسب الحال - للنظر في الآتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/13/2",
@@ -79,9 +97,12 @@
     "sentence": "2 - تحدد اللائحة عدد أعضاء كل لجنة، وصفاتهم، ومدة العضوية، والأعضاء الاحتياطيين، وكيفية إصدار القرارات، والمدد اللازمة للبت في هذه التظلمات والشكاوى، وإجراءات عمل اللجان، ومكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/14/1",
@@ -91,8 +112,11 @@
     "sentence": "يصدر الوزير اللائحة خلال تسعين يوماً من تاريخ نشر النظام، وتحدد فيها شروط التراخيص البلدية وضوابطها ونماذجها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-momah-municipal-licensing-procedures-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
   }
 ]

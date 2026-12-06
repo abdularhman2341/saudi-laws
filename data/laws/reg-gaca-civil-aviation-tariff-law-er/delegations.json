@@ -1,0 +1,86 @@
+[
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "‏تستوفي الهيئة أجوراً تحددها اللائحة مقابل إصدار التصاريح الآتية :",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تصريحاً بدلا متنا وطق آلية تحددها اللائحة ؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "تستوفى الهيئة أجوراً تحددها اللائحة مقابل الخدمات الآثية :",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس الهيئة",
+    "sentence": "وتحدد فئة كل مطار بقرار من رئيس الهيئة .",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة قواعد وفئات إيجارات مرافق ومواقع مطارات المملكة ؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "يصدر مجلس الإدارة اللائحة ب والقرارات اللازمة لتنفيذ أحكام هذا النظام ويجوز له",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-gaca-civil-aviation-tariff-law-er/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "الدولي بإعفائها من هذا الرسم وفقاً لما تحدده اللائحة\" .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

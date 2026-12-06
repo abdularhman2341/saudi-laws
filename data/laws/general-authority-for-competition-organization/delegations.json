@@ -31,9 +31,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (653) وتاريخ 1442/11/5هـ، وذلك بإضافة ممثل من وزارة الطاقة إلى عضوية مجلس إدارة الهيئة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-653-1442",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/4/4",
@@ -43,9 +46,12 @@
     "sentence": "- حذف عبارة \"ونائباً للرئيس\" من عجز الفقرة (1) من البند (أولاً)، وذلك بموجب قرار مجلس الوزراء رقم (234) وتاريخ 1443/4/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-234-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/5/1",
@@ -67,9 +73,12 @@
     "sentence": "- تعديل الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (234) وتاريخ 1443/4/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-234-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/6/1",
@@ -139,9 +148,12 @@
     "sentence": "وذل بموجب قرار مجلس الوزراء رقم (234) وتاريخ 1443/4/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-234-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/9/1",
@@ -163,9 +175,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (234) وتاريخ 1443/4/18هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-234-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/11/1",
@@ -175,9 +190,12 @@
     "sentence": "- حذف عبارة \"وتحتفظ الهيئة باحتياطي عام يعادل ضعف إجمالي نفقاتها المبينة في ميزانيتها السنوية السابقة\"، الواردة في عجز هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (97) وتاريخ 1441/2/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-97-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/11/2",
@@ -187,9 +205,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (376) وتاريخ 1444/6/3هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-376-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/12/1",
@@ -199,9 +220,12 @@
     "sentence": "- حذف الفقرتين (ج) و (د) من هذه المادة وإعادة ترتيب بقية فقرات المادة تبعاً لذلك، وذلك بموجب قرار مجلس الوزراء رقم (97) وتاريخ 1441/2/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-97-1441",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/13/1",
@@ -211,9 +235,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (376) وتاريخ 1444/6/3هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-376-1444",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-authority-for-competition-organization/16/1",
@@ -223,8 +250,11 @@
     "sentence": "يحل هذا التنظيم محل الترتيبات التنظيمية الصادرة بقرار مجلس الوزراء رقم (319) وتاريخ 14 / 9 / 1434هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-319-1434",
+      "article": null
+    },
+    "note": "auto: named instrument"
   }
 ]

@@ -7,9 +7,12 @@
     "sentence": "يقدم طلب تسجيل العلامة إلى الجهة المختصة بتسجيل العلامات التجارية على الاستمارة المعدة لذلك من صاحب الشأن أو من ينوب عنه، وفقًا للشروط التي تحددها اللائحة التنفيذية لهذا القانون (النظام).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/9/1",
@@ -19,9 +22,12 @@
     "sentence": "1 - يجوز تسجيل العلامة التجارية عن فئة واحدة أو أكثر من فئات السلع أو الخدمات وفقًا لما تحدده اللائحة التنفيذية لهذا القانون (النظام).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/13/1",
@@ -31,9 +37,12 @@
     "sentence": "1- يجوز لطالب التسجيل أو من ينيبه التظلم من قرار الجهة المختصة برفض التسجيل أو تعليقه على شرط، خلال ستين يوما من تاريخ إبلاغه به، أمام لجنة تحددها اللائحة التنفيذية لهذا القانون (النظام)، ويجوز له الطعن في قرار اللجنة أمام المحكمة المختصة، خلال ستين يوما من تاريخ إبلاغه به.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/14/1",
@@ -43,9 +52,12 @@
     "sentence": "1- إذا قبلت الجهة المختصة العلامة التجارية، وجب عليها قبل تسجيلها أن تعلن عنها بوسيلة النشر التي تحددها اللائحة التنفيذية لهذا القانون (النظام) ويلزم طالب التسجيل بتكاليف الإشهار.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/20/1",
@@ -55,9 +67,12 @@
     "sentence": "4 - يتم التجديد دون أي فحص جديد ويعلن عنه بوسيلة النشر التي تحددها اللائحة التنفيذية لهذا القانون (النظام) ودون الاعتداد بأي اعتراض من الغير.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/21/1",
@@ -67,9 +82,12 @@
     "sentence": "وتحدد اللائحة التنفيذية القواعد والإجراءات الخاصة بمنح الحماية المؤقتة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/23/1",
@@ -79,9 +97,12 @@
     "sentence": "لمالك العلامة التجارية أن يطلب من الجهة المختصة شطب العلامة من السجل، سواء عن كل السلع أو الخدمات التي سجلت عنها العلامة أو عن جزء منها فقط، ويقدم طلب الشطب وفقًا للشروط والإجراءات التي تحددها اللائحة التنفيذية لهذا القانون (النظام).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/26/1",
@@ -91,9 +112,12 @@
     "sentence": "يجب إشهار شطب العلامة من السجل بوسيلة النشر التي تحددها اللائحة التنفيذية لهذا القانون (النظام).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/27/1",
@@ -103,9 +127,12 @@
     "sentence": "3 - وفي جميع الأحوال لا يكون نقل ملكية العلامة أو رهنها أو الحجز عليها حجة على الغير إلا بعد التأشير به في سجل العلامات التجارية، وإشهاره بأي وسيلة نشر تحددها اللائحة التنفيذية لهذا القانون (النظام).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/31/1",
@@ -115,9 +142,12 @@
     "sentence": "لا يعتد بعقد الترخيص باستعمال العلامة التجارية إلا إذا كان مكتوبًا، ولا يشترط التأشير به في السجل، وفي حال تم التأشير به في السجل تحدد اللائحة التنفيذية الكيفية التي يتم بها التأشير وإشهاره.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/37/1",
@@ -127,9 +157,12 @@
     "sentence": "2 - تحدد اللائحة التنفيذية الشروط والقواعد الخاصة بتسجيل العلامات المنصوص عليها في المواد (34) و(35) و(36) من هذا القانون (النظام) والمستندات التي يتعين تقديمها لغرض التسجيل، وسائر الأمور التنظيمية المتعلقة بها، ويترتب على تسجيل أي من تلك العلامات جميع الآثار المنصوص عليها في هذا القانون (النظام).",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/38/1",
@@ -139,9 +172,12 @@
     "sentence": "8 - يصدر وزير المالية، بعد التنسيق مع الوزير المختص، قرارًا بتحديد البيانات والشروط والضوابط والإجراءات المتعلقة بتقديم طلب وقف الإفراج الجمركي والبت فيه، وما يجب إرفاقه بهذا الطلب من مستندات.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/43/1",
@@ -151,9 +187,12 @@
     "sentence": "في حالة العود يعاقب العائد بعقوبة لا تزيد عن ضعف الحد الأقصى للعقوبة المقررة للمخالفة مع إغلاق المحل التجاري أو المشروع لمدة لا تقل عن خمسة عشر يومًا ولا تزيد عن ستة أشهر مع نشر الحكم على نفقة المخالف وفقًا للإجراءات التي تحددها اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   },
   {
     "id": "gcc-trademarks-law/50/1",
@@ -163,8 +202,11 @@
     "sentence": "تحدد اللائحة التنفيذية الرسوم التي تستوفى عن الإجراءات التي تتم بموجب هذا النظام (القانون) ولائحته التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-gcc-trademarks-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-gcc-trademarks-law-er"
   }
 ]

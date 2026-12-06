@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reg-uqn-financial-control-law-er/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "تقرره الوزارة",
+    "sentence": "اجتياز ما تقرره الوزارة من اختبارات ومقابالت 7شخصية تتطلبها الوظيفة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-financial-control-law-er/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يعتمدها الوزير",
+    "sentence": "هذه املكاف�أة وفق معايري يعتمدها الوزير �أو من يفو9ضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-uqn-financial-control-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تصدر بقرار من الوزير �أو من يفو9ضه �أدلة اإلإجراءات والتعاميم والنماذج، و�أي خطط �أو برامج �أو مبادرات �أو �أطر",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

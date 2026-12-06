@@ -7,9 +7,12 @@
     "sentence": "أ - المكاسب الرأسمالية المتحققة من التخلص من الأوراق المالية المتداولة في السوق المالية بالمملكة وفقا للضوابط التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/14/1",
@@ -19,9 +22,12 @@
     "sentence": "ب - يجوز حسم الدين المعدوم عند شطبه من دفاتر المكلف متى توفر دليل الإثبات المناسب على استحالة تحصيله وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/15/1",
@@ -31,9 +37,12 @@
     "sentence": "لا يجوز حسم أي احتياطيات أو مخصصات خلاف مخصصات الديون المشكوك في تحصيلها في البنوك ، وتحدد اللائحة قواعد وضوابط تحديد هذه المخصصات .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/21/1",
@@ -43,9 +52,12 @@
     "sentence": "أ - يجوز ترحيل صافي الخسائر التشغيلية إلى السنة الضريبية التي تلي السنة التي تحققت فيها الخسارة ، وتحسم الخسارة المرحلة من الوعاء الضريبي للسنوات الضريبية التالية إلى أن يتم استرداد كامل الخسارة المتراكمة ، وتحدد اللائحة الحدود العليا المسموح بحسمها سنويا.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/22/1",
@@ -55,9 +67,12 @@
     "sentence": "ب - يجوز للمكلف استخدام فترة اثني عشر شهرا مختلفة عما ورد في الفقرة (أ) من هذه المادة كسنة ضريبية وفقا للضوابط التي تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/34/1",
@@ -67,9 +82,12 @@
     "sentence": "ب - للوزير صلاحية السماح لقطاعات أخرى محددة باستخدام الأسلوب التقديري لتحديد وعائها الضريبي وفقا لأسس ومعدلات تحددها اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/56/1",
@@ -79,9 +97,12 @@
     "sentence": "ب - يكون إيقاع العقوبة بقرار من المحافظ أو من يفوضه مجلس إدارة الهيئة بذلك\".",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/57/1",
@@ -91,9 +112,12 @@
     "sentence": "000) ريال عن عدم التسجيل ، وتحدد اللائحة ضوابط ومقدار الغرامة على الفئات المختلفة للمكلفين .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/61/1",
@@ -103,9 +127,12 @@
     "sentence": "ج - على جميع الأشخاص والجهات الحكومية تزويد المصلحة بمعلومات عن العقود التي تبرمها مع القطاع الخاص خلال ثلاثة أشهر من تاريخ إبرام العقد ، تتضمن اسم وعنوان كل من طرفي العقد ، وموضوع العقد ، وقيمته ، وشروطه المالية ، وتاريخ بدء تنفيذه ، وانتهائه ، ويعد الشخص الذي لا يزود المصلحة بالمطلوب وفقا لهذه الفقرة ، أو لا يشعر المصلحة بتاريخ توقف العمل الوارد في العقد ، مسئولا بالتضامن عن أي مطالبة ضريبية تستحق على العقد ، وتحدد اللائحة الضوابط والإجراءات المطلوبة لتنفيذ هذا الالتزام .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/66/1",
@@ -115,9 +142,12 @@
     "sentence": "وذلك بإحلال نص محل النص أعلاه يقضي بأنه \"يجوز لمن صدر في شأنه قرار من الهيئة الاعتراض عليه وفقاً لما تقضي به قواعد عمل لجان الفصل في المخالفات والمنازعات الضريبية\".",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/1",
@@ -127,9 +157,12 @@
     "sentence": "أ - يتم تشكيل لجان الاعتراض الابتدائية المختصة بالفصل في الخلافات الضريبية بقرار من الوزير .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/2",
@@ -139,9 +172,12 @@
     "sentence": "ب - يصدر بقرار من مجلس الوزراء بناء على اقتراح من الوزير تشكيل لجنة استئنافية للنظر في قرارات لجان الاعتراض الابتدائية الضريبية المستأنفة من قبل المكلف أو المصلحة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/3",
@@ -151,9 +187,12 @@
     "sentence": "ج - تحدد اللائحة صلاحيات واختصاصات وإجراءات عمل اللجان الابتدائية والاستئنافية ، والخبرات العلمية والعملية لأعضائها ومكافآتهم .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/4",
@@ -163,9 +202,12 @@
     "sentence": "10- يحدد مجلس إدارة الهيئة مكافآت أعضاء اللجنتين والمستشارين والموظفين والسكرتارية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/68/1",
@@ -175,9 +217,12 @@
     "sentence": "6 - أي دفعات أخرى تحددها اللائحة على ألا يتجاوز سعر الضريبة 15% في حالة المبالغ المدفوعة من قبل شخص طبيعي تنطبق شروط الاستقطاع التي تقضي بها هذه المادة على الدفعات الخاصة بالنشاط لهذا الشخص.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/68/2",
@@ -187,9 +232,12 @@
     "sentence": "4 - الاحتفاظ بالسجلات المطلوبة لإثبات صحة الضريبة المستقطعة وفقا لما تحدده اللائحة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/71/1",
@@ -199,9 +247,12 @@
     "sentence": "أ - للوزير صلاحية تقسيط المبالغ المستحقة على المكلف متى توفرت الأسباب والمبررات الكافية في إطار الضوابط والشروط التي تحددها اللائحة ، وله الحق في تفويض مدير عام المصلحة فيما يراه من هذه الصلاحية .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/79/1",
@@ -211,9 +262,12 @@
     "sentence": "د - إسقاط دين الضريبة والغرامات متى توفرت أسباب استحالة تحصيلها ، وتحدد اللائحة الحالات التي يستحيل معها التحصيل .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/79/2",
@@ -223,8 +277,11 @@
     "sentence": "هـ - منح مكافآت بناء على توصيات مدير عام المصلحة للموظفين المتميزين في أداء أعمالهم ، وتحدد اللائحة شروط وضوابط منح هذه المكافأة .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-income-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   }
 ]

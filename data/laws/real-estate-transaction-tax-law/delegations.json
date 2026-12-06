@@ -7,9 +7,12 @@
     "sentence": "الشركة العقارية: أي شركة أو صندوق أو كيان - بصرف النظر عن غرض التأسيس - يمتلك بشكل مباشر أو غير مباشر عقارات داخل المملكة بهدف توليد إيرادات منها ببيعها أو تأجيرها، على أن تزيد القيمة السوقية العادلة لتلك العقارات على نسبة معينة من إجمالي القيمة السوقية العادلة لأصولها، وفقًا لما تحدده اللائحة وبما لا يقل عن نسبة (50%) من قيمة تلك الأصول.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "وفقاً لما تحدده اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/2/1",
@@ -31,9 +37,12 @@
     "sentence": "وتحدد اللائحة الأحكام والضوابط اللازمة لتطبيق هذه المادة، بما في ذلك ما يتصل بالشركة العقارية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/1",
@@ -43,9 +52,12 @@
     "sentence": "التصرف العقاري الذي يُقدَّم حصة عينية في رأس مال شركة مؤسسة في المملكة، بشرط عدم التصرف في الأسهم أو الحصص المقابلة للحصة العينية للمدة التي تحددها اللائحة بما لا يزيد على (5) سنوات، وأن تحتفظ الشركة بقوائم مالية مدققة من مراجع حسابات خارجي معتمد طيلة تلك المدة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/2",
@@ -55,9 +67,12 @@
     "sentence": "التصرف العقاري من شخص طبيعي لشركة أو صندوق استثماري مؤسسين في المملكة ويملك هذا الشخص - بشكل مباشر أو غير مباشر- جميع حصص الشركة أو أسهمها أو وحدات الصندوق، وبشرط عدم حدوث تغيير في نسبة ملكيته في الشركة أو الصندوق للمدة التي تحددها اللائحة بما لا يزيد على (5) سنوات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/3",
@@ -67,9 +82,12 @@
     "sentence": "ويشترط - في جميع الأحوال - أن تظل جميع أسهم الشركة المتصرف لها أو حصصها أو وحدات الصندوق المتصرف له مملوكة - بشكل مباشر أو غير مباشر - للشخص نفسه للمدة التي تحددها اللائحة بما لا يزيد على (5) سنوات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/4",
@@ -79,9 +97,12 @@
     "sentence": "التصرف العقاري دون مقابل لشركة أو صندوق استثماري مؤسسين في المملكة، وتكون جميع حصص الشركة أو أسهمها أو وحدات الصندوق مملوكة - بشكل مباشر أو غير مباشر - من قبل وقف عام أو خاص أو مشترك، وبشرط عدم حدوث تغيير في نسبة ملكية الوقف في الشركة أو الصندوق للمدة التي تحددها اللائحة بما لا يزيد على (5) سنوات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/5",
@@ -91,9 +112,12 @@
     "sentence": "وتحدد اللائحة معايير وضوابط الإعفاء الكلي من الضريبة لكل حالة من الحالات المشار إليها في الفقرة (أ) من هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/6",
@@ -103,9 +127,12 @@
     "sentence": "وفقاً لما يحدده مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/4/1",
@@ -115,9 +142,12 @@
     "sentence": "تضع اللائحة الأحكام المتعلقة بتحديد تاريخ التصرف العقاري في الحالات التي لا يتم فيها التوثيق.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/5/1",
@@ -127,9 +157,12 @@
     "sentence": "استثناءً من الفقرة (1) من هذه المادة، يجوز سداد الضريبة بعد تاريخ التصرف العقاري، وذلك في الحالات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/7/1",
@@ -139,9 +172,12 @@
     "sentence": "وفقاً للإجراءات وفي المواعيد التي تحددها اللائحة، وذلك دون إخلال بحكم المادة (الخامسة) من النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/8/1",
@@ -151,9 +187,12 @@
     "sentence": "للهيئة - خلال مدة لا تتجاوز (ثلاث) سنوات من تاريخ التصرف العقاري - التحقق من قيمة التصرف العقاري المفصح عنها، وعليها إعادة احتساب الضريبة المستحقة في الحالات التي يثبت لها فيها أن تلك القيمة أقل من حدود القيمة السوقية العادلة بما فيها حالات التهرب الضريبي، وذلك وفق ما تبينه اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/8/2",
@@ -163,9 +202,12 @@
     "sentence": "وتبين اللائحة الأحكام والضوابط اللازمة لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/9/1",
@@ -175,9 +217,12 @@
     "sentence": "وتحدد اللائحة الإجراءات والضوابط والمدد الخاصة بذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/11/1",
@@ -187,9 +232,12 @@
     "sentence": "دون إخلال بالنصوص النظامية ذات الصلة، على موظفي الهيئة وجميع العاملين لديها أو لمصلحتها المحافظة على سرية المعلومات التي تلقوها أو اطلعوا عليها بحكم عملهم، والمتعلقة بتطبيق أحكام النظام واللائحة، ولا يجوز لهم الكشف عن تلك المعلومات إلا في الحالات التي تحددها اللائحة، ووفقاً للضوابط والشروط الواردة فيها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/12/1",
@@ -199,9 +247,12 @@
     "sentence": "دون إخلال باختصاصات الجهات الأخرى وبما تقضي به أحكام النظام وغيره من الأنظمة الأخرى ذات العلاقة، تحدد اللائحة الضوابط والإجراءات والنماذج والمستندات اللازمة لتنفيذ أحكام النظام، ومنها:",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/13/1",
@@ -211,9 +262,12 @@
     "sentence": "تُصدر الهيئة ما يلزم من أدلة إرشادية ونشرات ضريبية؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/13/2",
@@ -223,9 +277,12 @@
     "sentence": "ويكون إصدار القرار - المشار إليه في هذه الفقرة - وفقاً للأحكام والإجراءات التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/16/1",
@@ -235,9 +292,12 @@
     "sentence": "تتولى الهيئة إيقاع العقوبات المنصوص عليها في النظام وفقاً لتصنيف يضعه المجلس للمخالفات وما يقابلها من عقوبات، ويُراعى فيه التناسب بين المخالفة والعقوبة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/16/2",
@@ -247,9 +307,12 @@
     "sentence": "توقع العقوبة بقرار من المحافظ أو من يفوضه المجلس بذلك.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/17/1",
@@ -259,9 +322,12 @@
     "sentence": "يجوز لمن صدر في شأنه قرار من الهيئة استناداً إلى أحكام النظام واللائحة التظلم أمامها خلال ستين يوماً من تاريخ الإبلاغ به، وعلى الهيئة أن تبت في التظلم خلال تسعين يوماً من تاريخ تقديمه، فإذا صدر القرار برفض التظلم أو مضت مدة تسعين يوماً دون البت فيه، فللمتظلم الاعتراض على قرار الهيئة أمام الجهة القضائية المختصة خلال ثلاثين يوماً من تاريخ إبلاغه برفض تظلمه أمام الهيئة أو مضي تلك المدة دون البت فيه، وإذا لم يتم التظلم أو الاعتراض على القرار - بحسب الأحوال - خلال المدد السابقة؛",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/17/2",
@@ -271,9 +337,12 @@
     "sentence": "يجوز لمن صدر في شأنه قرار من الهيئة استناداً إلى أحكام النظام واللائحة التظلم أمامها خلال ستين يوماً من تاريخ الإبلاغ به، وعلى الهيئة أن تبت في التظلم خلال تسعين يوماً من تاريخ تقديمه، فإذا صدر القرار برفض التظلم أو مضت مدة تسعين يوماً دون البت فيه، فللمتظلم الاعتراض على قرار الهيئة أمام الجهة القضائية المختصة خلال ثلاثين يوماً من تاريخ إبلاغه برفض تظلمه أمام الهيئة أو مضي تلك المدة دون البت فيه، وإذا لم يتم التظلم أو الاعتراض على القرار - بحسب الأحوال - خلال المدد السابقة؛",
     "delegate": "authority",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/17/3",
@@ -283,9 +352,12 @@
     "sentence": "يصبح القرار قطعياً غير قابل للتظلم أو الاعتراض عليه أمام أي جهة قضائية أخرى، وتحدد اللائحة القواعد والإجراءات التفصيلية لتطبيق هذه المادة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/18/1",
@@ -295,9 +367,12 @@
     "sentence": "يتولى موظفون، يصدر بتسميتهم قرار من المحافظ، الرقابة والتفتيش وضبط مخالفات أحكام النظام واللائحة.",
     "delegate": "governor",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/18/2",
@@ -307,9 +382,12 @@
     "sentence": "وتحدد اللائحة إجراءات ممارستهم لأعمالهم.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/20/1",
@@ -319,9 +397,12 @@
     "sentence": "يُصدر المجلس اللائحة خلال (مائة وثمانين) يوماً من تاريخ صدور النظام، ويُعمل بها من تاريخ نفاذه، كما يصدر المجلس - أو من ينيبه - القرارات والتعليمات اللازمة لتنفيذ أحكام النظام واللائحة.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/20/2",
@@ -331,8 +412,11 @@
     "sentence": "يُصدر المجلس اللائحة خلال (مائة وثمانين) يوماً من تاريخ صدور النظام، ويُعمل بها من تاريخ نفاذه، كما يصدر المجلس - أو من ينيبه - القرارات والتعليمات اللازمة لتنفيذ أحكام النظام واللائحة.",
     "delegate": "board",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
   }
 ]

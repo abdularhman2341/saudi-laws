@@ -19,9 +19,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، وهي إحلال تعرف (الرئيس التنفيذي: الرئيس التنفيذي للهيئة) محل تعريف (المحافظ: محافظ الهيئة)",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/4/1",
@@ -43,9 +46,12 @@
     "sentence": "- إحلال عبارة (ممثل من وزارة الطاقة) محل عبارة (ممثل عن وزارة الطاقة والصناعة والثروة المعدنية)، الواردة في الفقرة (1/و) من هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "general-real-estate-authority-organization/4/3",
@@ -55,9 +61,12 @@
     "sentence": "- إضافة ممثل عن وزارة الصناعة والثروة المعدنية إلى عضوية مجلس إدارة الهيئة، المنصوص على تشكيله في الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-693-1441-10",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-693-1441-11, reg-ncar-dec-693-1441-12, reg-ncar-dec-693-1441-13"
   },
   {
     "id": "general-real-estate-authority-organization/4/4",
@@ -79,9 +88,12 @@
     "sentence": "- عُدلت الفقرة الفرعية (أ) من الفقرة (1) لهذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، لتكون بالنص الآتي: \"أ- الرئيس التنفيذي\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/4/6",
@@ -91,9 +103,12 @@
     "sentence": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (16) وتاريخ 1447/1/6هـ، وصدر قرار مجلس الوزراء رقم (63) وتاريخ 1447/1/20هـ وذلك بإضافة فقرة فرعية جديدة، لتكون الفقرة على النحو الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-16-1447-2",
+      "article": null
+    },
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-16-1447"
   },
   {
     "id": "general-real-estate-authority-organization/4/7",
@@ -139,9 +154,12 @@
     "sentence": "- إحلال عبارة (الرئيس التنفيذي) محل كلمة (المحافظ) الورادة في الفقرة (11) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، وكذلك في الفقرة (8) من المادة السادسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/6/1",
@@ -151,9 +169,12 @@
     "sentence": "- إحلال عبارة (الرئيس التنفيذي) محل كلمة (المحافظ) الواردة في الفقرة (8) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، وكذلك في الفقرة (11) من المادة الخامسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/8/1",
@@ -163,9 +184,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، لتكون بالنص الآتي: \"يكون للهيئة رئيس تنفيذي يعين ويعفى بقرار من المجلس بناء على ترشيح من الرئيس، ويحدد القرار أجره ومزاياه المالية الأخرى\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/8/2",
@@ -175,9 +199,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، لتكون بالنص الآتي: \"يكون للهيئة رئيس تنفيذي يعين ويعفى بقرار من المجلس بناء على ترشيح من الرئيس، ويحدد القرار أجره ومزاياه المالية الأخرى\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/9/1",
@@ -223,9 +250,12 @@
     "sentence": "وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/11/1",
@@ -247,9 +277,12 @@
     "sentence": "- تعديل الفقرة الفرعية (ج) من الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (69) وتاريخ 1443/1/23هـ، المتضمن إضافة عبارة \"وفقاً للأنظمة\" ، لتكون بالنص الآتي: \"المقابل المالي الذي تتقاضاه عن الخدمات والأعمال التي تقدمها للغير مما يدخل ضمن اختصاصها، وفقاً للأنظمة، واللوائح والقرارات التي يعتمدها المجلس\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-69-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/11/3",
@@ -259,9 +292,12 @@
     "sentence": "- تعديل الفقرة الفرعية (ج) من الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (69) وتاريخ 1443/1/23هـ، المتضمن إضافة عبارة \"وفقاً للأنظمة\" ، لتكون بالنص الآتي: \"المقابل المالي الذي تتقاضاه عن الخدمات والأعمال التي تقدمها للغير مما يدخل ضمن اختصاصها، وفقاً للأنظمة، واللوائح والقرارات التي يعتمدها المجلس\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-69-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/13-مكرر/1",
@@ -271,9 +307,12 @@
     "sentence": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، لتكون بالنص الآتي: \"يخضع منسوبو الهيئة لأحكام نظام العمل ونظام التأمينات الاجتماعية\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-dec-426-1443",
+      "article": null
+    },
+    "note": "auto: named instrument"
   },
   {
     "id": "general-real-estate-authority-organization/14/1",

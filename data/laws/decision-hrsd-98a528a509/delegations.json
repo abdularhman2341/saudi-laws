@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-hrsd-98a528a509/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "التوثيق توثيق عقد التأفيل والتدريب من خلال المنصة التي تحددها الوزارة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-98a528a509/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره الوزير",
+    "sentence": "وشروطهاء وما يقرره الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-98a528a509/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "ويمكن نشر هذه المتطلبات على المنصة التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-98a528a509/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقررة الوزير",
+    "sentence": "وما يقررة الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-hrsd-98a528a509/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزاري\r\nإن وزير",
+    "sentence": "قرار وزاري\r\nإن وزير الموارد البشرية والتنمية الاجتماعية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]
