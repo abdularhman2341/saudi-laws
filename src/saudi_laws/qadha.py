@@ -10,6 +10,7 @@ of Experts; the edition's law text is only used to check it.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from .ordinals import article_key
@@ -78,6 +79,12 @@ def import_edition(edition: dict, law_slug: str | None, law_titles: dict[str, st
                                          "amendments": [], "page": item.get("page")})
     for inst in instruments.values():
         inst.pop("_seen"); inst.pop("_byhead")
+        # the edition prints regulation articles under the law article they implement, so print order is not
+        # the regulation's own order: sort numbered articles by number (then sub-number), unnumbered ones last
+        def _order(a):
+            m = re.match(r"(\d+)(?:\D+(\d+))?", a["num"])
+            return (0, int(m.group(1)), int(m.group(2) or 0)) if m else (1, 0, 0)
+        inst["articles"].sort(key=_order)
         for i, a in enumerate(inst["articles"], 1):
             a["seq"] = i
     return instruments, links, skipped

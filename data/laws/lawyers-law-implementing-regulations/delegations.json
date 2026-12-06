@@ -24,6 +24,30 @@
     "note": null
   },
   {
+    "id": "lawyers-law-implementing-regulations/28/1",
+    "num": "28",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "يجتاز الحد الأدنى من التدريب النظري الذي تحدده الوزارة بالتنسيق مع الهيئة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "lawyers-law-implementing-regulations/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "3- ألا تقل ساعات العمل لدى المحامي عن الساعات التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
     "id": "lawyers-law-implementing-regulations/71/1",
     "num": "71",
     "found_in": "text",
@@ -54,30 +78,6 @@
     "phrase": "بقرار من الوزير",
     "sentence": "يسمى -بقرار من الوزير- عضو احتياطي -أو أكثر- يحل محل عضو لجنة التأديب الأساسي عند غيابه أو تنحيه.",
     "delegate": "minister",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
-    "id": "lawyers-law-implementing-regulations/28/1",
-    "num": "28",
-    "found_in": "text",
-    "phrase": "تحدده الوزارة",
-    "sentence": "يجتاز الحد الأدنى من التدريب النظري الذي تحدده الوزارة بالتنسيق مع الهيئة.",
-    "delegate": "ministry",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
-    "id": "lawyers-law-implementing-regulations/32/1",
-    "num": "32",
-    "found_in": "text",
-    "phrase": "تحددها الوزارة",
-    "sentence": "3- ألا تقل ساعات العمل لدى المحامي عن الساعات التي تحددها الوزارة.",
-    "delegate": "ministry",
     "instrument": "decision",
     "status": "detected",
     "target": null,

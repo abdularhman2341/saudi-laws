@@ -24,18 +24,6 @@
     "note": null
   },
   {
-    "id": "enforcement-law-new-implementing-regulations/52/1",
-    "num": "52",
-    "found_in": "text",
-    "phrase": "تحدده الوزارة",
-    "sentence": "مضمون الإخطار أو التبليغ في الموقع الإلكتروني الذي تحدده الوزارة، ويقوم الإعلان مقام الإخطار أو",
-    "delegate": "ministry",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
     "id": "enforcement-law-new-implementing-regulations/17/1",
     "num": "17",
     "found_in": "text",
@@ -77,6 +65,18 @@
     "found_in": "text",
     "phrase": "تحدده الوزارة",
     "sentence": "١٢- أي قرار أو أمر تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-law-new-implementing-regulations/52/1",
+    "num": "52",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "مضمون الإخطار أو التبليغ في الموقع الإلكتروني الذي تحدده الوزارة، ويقوم الإعلان مقام الإخطار أو",
     "delegate": "ministry",
     "instrument": "decision",
     "status": "detected",

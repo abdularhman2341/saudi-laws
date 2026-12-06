@@ -48,6 +48,18 @@
     "note": null
   },
   {
+    "id": "social-insurance-law-implementing-regulations/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "ويحدد - بقرار من المحافظ - الضوابط والإجراءات اللازمة لتطبيق هذه المادة بما في ذلك تحديد تاريخ بدء",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
     "id": "social-insurance-law-implementing-regulations/25/1",
     "num": "25",
     "found_in": "text",
@@ -72,47 +84,11 @@
     "note": null
   },
   {
-    "id": "social-insurance-law-implementing-regulations/44/1",
-    "num": "44",
-    "found_in": "text",
-    "phrase": "يحددها المحافظ",
-    "sentence": "يحددها المحافظ - المثبتة لعلاقة العمل.",
-    "delegate": "governor",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
     "id": "social-insurance-law-implementing-regulations/34/1",
     "num": "34",
     "found_in": "text",
     "phrase": "ويضع المحافظ",
     "sentence": "ويضع المحافظ التفاصيل اللازمة لتطبيق هذه المادة.",
-    "delegate": "governor",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
-    "id": "social-insurance-law-implementing-regulations/45/1",
-    "num": "45",
-    "found_in": "text",
-    "phrase": "يحددها المحافظ",
-    "sentence": "المستندات - التي يحددها المحافظ - المثبتة تركه للعمل الذي اشترك في النظام على أساسه.",
-    "delegate": "governor",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
-    "id": "social-insurance-law-implementing-regulations/85/1",
-    "num": "85",
-    "found_in": "text",
-    "phrase": "ويحدد المحافظ",
-    "sentence": "ويحدد المحافظ بقرار منه الضوابط والمستندات اللازمة لإثبات الإعالة.",
     "delegate": "governor",
     "instrument": "decision",
     "status": "detected",
@@ -132,11 +108,23 @@
     "note": null
   },
   {
-    "id": "social-insurance-law-implementing-regulations/22/1",
-    "num": "22",
+    "id": "social-insurance-law-implementing-regulations/44/1",
+    "num": "44",
     "found_in": "text",
-    "phrase": "بقرار من المحافظ",
-    "sentence": "ويحدد - بقرار من المحافظ - الضوابط والإجراءات اللازمة لتطبيق هذه المادة بما في ذلك تحديد تاريخ بدء",
+    "phrase": "يحددها المحافظ",
+    "sentence": "يحددها المحافظ - المثبتة لعلاقة العمل.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-insurance-law-implementing-regulations/45/1",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "يحددها المحافظ",
+    "sentence": "المستندات - التي يحددها المحافظ - المثبتة تركه للعمل الذي اشترك في النظام على أساسه.",
     "delegate": "governor",
     "instrument": "decision",
     "status": "detected",
@@ -185,6 +173,18 @@
     "found_in": "text",
     "phrase": "يحددها المحافظ",
     "sentence": "المادة التقدم للمؤسسة بطلب صرف التعويض وفق الآلية التي يحددها المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "social-insurance-law-implementing-regulations/85/1",
+    "num": "85",
+    "found_in": "text",
+    "phrase": "ويحدد المحافظ",
+    "sentence": "ويحدد المحافظ بقرار منه الضوابط والمستندات اللازمة لإثبات الإعالة.",
     "delegate": "governor",
     "instrument": "decision",
     "status": "detected",

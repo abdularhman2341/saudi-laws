@@ -48,18 +48,6 @@
     "note": null
   },
   {
-    "id": "unemployment-insurance-law-implementing-regulations/21/1",
-    "num": "21",
-    "found_in": "text",
-    "phrase": "تشكل -بقرار من الوزير",
-    "sentence": "في تطبيق أحكام المادة (السادسة) من النظام، تشكل -بقرار من الوزير- لجنة من كل من الوزارة والصندوق",
-    "delegate": "minister",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
     "id": "unemployment-insurance-law-implementing-regulations/7/1",
     "num": "7",
     "found_in": "text",
@@ -125,6 +113,18 @@
     "found_in": "text",
     "phrase": "يشكل الوزير",
     "sentence": "2- يشكل الوزير لجنة أو أكثر للتحقيق في المخالفات المتعلقة بمهام الصندوق في تطبيق أحكام النظام،",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "unemployment-insurance-law-implementing-regulations/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "تشكل -بقرار من الوزير",
+    "sentence": "في تطبيق أحكام المادة (السادسة) من النظام، تشكل -بقرار من الوزير- لجنة من كل من الوزارة والصندوق",
     "delegate": "minister",
     "instrument": "decision",
     "status": "detected",

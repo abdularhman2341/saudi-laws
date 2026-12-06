@@ -1,17 +1,5 @@
 [
   {
-    "id": "non-saudi-real-estate-ownership-law-implementing-regulations/7/1",
-    "num": "7",
-    "found_in": "text",
-    "phrase": "بقرار من مجلس الوزراء",
-    "sentence": "حددت النطاقات الجغرافية بقرار من مجلس الوزراء بتاريخ 1448/01/8ه وهي وفق الجدول الآتي:",
-    "delegate": "council_of_ministers",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
     "id": "non-saudi-real-estate-ownership-law-implementing-regulations/1/2/1",
     "num": "1/2",
     "found_in": "text",
@@ -137,6 +125,18 @@
     "found_in": "text",
     "phrase": "يحددها قرار مجلس الوزراء",
     "sentence": "3- يلتزم الكيان المسجل بإبلاغ الجهة التي يحددها قرار مجلس الوزراء المشار إليه في الفقرة (4) من تعريف",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "non-saudi-real-estate-ownership-law-implementing-regulations/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "حددت النطاقات الجغرافية بقرار من مجلس الوزراء بتاريخ 1448/01/8ه وهي وفق الجدول الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
     "status": "detected",

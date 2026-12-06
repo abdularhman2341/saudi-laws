@@ -1,29 +1,5 @@
 [
   {
-    "id": "real-estate-contributions-law-implementing-regulations/18/1",
-    "num": "18",
-    "found_in": "text",
-    "phrase": "تصدر الهيئة",
-    "sentence": "تصدر الهيئة - بقرار من المجلس - الضوابط المنظمة لتأهيل وتصنيف ممارسي نشاط المساهمات العقارية.",
-    "delegate": "authority",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
-    "id": "real-estate-contributions-law-implementing-regulations/18/2",
-    "num": "18",
-    "found_in": "text",
-    "phrase": "بقرار من المجلس",
-    "sentence": "تصدر الهيئة - بقرار من المجلس - الضوابط المنظمة لتأهيل وتصنيف ممارسي نشاط المساهمات العقارية.",
-    "delegate": "board",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
     "id": "real-estate-contributions-law-implementing-regulations/9/1",
     "num": "9",
     "found_in": "text",
@@ -60,6 +36,42 @@
     "note": null
   },
   {
+    "id": "real-estate-contributions-law-implementing-regulations/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة - بقرار من المجلس - الضوابط المنظمة لتأهيل وتصنيف ممارسي نشاط المساهمات العقارية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-contributions-law-implementing-regulations/18/2",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تصدر الهيئة - بقرار من المجلس - الضوابط المنظمة لتأهيل وتصنيف ممارسي نشاط المساهمات العقارية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "real-estate-contributions-law-implementing-regulations/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تعتمد الهيئة",
+    "sentence": "1- تعتمد الهيئة متوسط القيمة بين تقارير تقييم العقار المعدة من المقيمين المعتمدين.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
     "id": "real-estate-contributions-law-implementing-regulations/27/1",
     "num": "27",
     "found_in": "text",
@@ -77,18 +89,6 @@
     "found_in": "text",
     "phrase": "بقرار الهيئة",
     "sentence": "3- على المرخص له تعيين مدير للمساهمة خلال (خمسة) أيام عمل من تاريخ تبليغه بقرار الهيئة بالموافقة",
-    "delegate": "authority",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
-    "id": "real-estate-contributions-law-implementing-regulations/23/1",
-    "num": "23",
-    "found_in": "text",
-    "phrase": "تعتمد الهيئة",
-    "sentence": "1- تعتمد الهيئة متوسط القيمة بين تقارير تقييم العقار المعدة من المقيمين المعتمدين.",
     "delegate": "authority",
     "instrument": "decision",
     "status": "detected",

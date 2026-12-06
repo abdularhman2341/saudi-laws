@@ -24,18 +24,6 @@
     "note": null
   },
   {
-    "id": "enforcement-before-grievances-law-implementing-regulations/2/34/1",
-    "num": "2/34",
-    "found_in": "text",
-    "phrase": "قرار يصدره المجلس",
-    "sentence": "يجوز -وفق قرار يصدره المجلس- الاستعانة بالقطاع الخاص للقيام بأعمال التنفيذ أو",
-    "delegate": "board",
-    "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
-  },
-  {
     "id": "enforcement-before-grievances-law-implementing-regulations/1/37/1",
     "num": "1/37",
     "found_in": "text",
@@ -43,6 +31,18 @@
     "sentence": "تُعَدّ الإجراءات والنماذج اللازمة لإنفاذ النظام واللائحة، وتعتمد بقرار من رئيس\nالمجلس.",
     "delegate": "board",
     "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "enforcement-before-grievances-law-implementing-regulations/2/34/1",
+    "num": "2/34",
+    "found_in": "text",
+    "phrase": "قرار يصدره المجلس",
+    "sentence": "يجوز -وفق قرار يصدره المجلس- الاستعانة بالقطاع الخاص للقيام بأعمال التنفيذ أو",
+    "delegate": "board",
+    "instrument": "decision",
     "status": "detected",
     "target": null,
     "note": null

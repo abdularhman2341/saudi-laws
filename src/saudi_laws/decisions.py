@@ -63,6 +63,12 @@ def to_law(d: dict, issuer_dir: str) -> dict:
     }
 
 
+def is_new_law(d: dict) -> bool:
+    """A law published in Umm al-Qura that the BOE catalogue does not hold yet (no parent law, title «نظام …», articles)."""
+    return (not d.get("law_slug") and re.match(r"^\s*نظام\s", d.get("title") or "") is not None
+            and len(d.get("articles") or []) >= 5)
+
+
 def _articles(d: dict) -> list[str]:
     """law_articles may be plain numbers or {article: «الثامنة والعشرين», law, law_slug}.
     Keep those that belong to the decision's own law."""
@@ -81,6 +87,7 @@ def _articles(d: dict) -> list[str]:
 
 def import_dir(src: Path, data: Path) -> dict:
     counts = {"decisions": 0, "with_law": 0, "linked_delegations": 0}
+    new_laws: set[str] = set()
     for f in sorted(src.rglob("*.json")):
         if f.name.startswith("_"):
             continue
@@ -88,6 +95,13 @@ def import_dir(src: Path, data: Path) -> dict:
         if not isinstance(d, dict) or "title" not in d:
             continue
         law = to_law(d, f.parent.parent.name if f.parent.name == "json" else f.parent.name)
+        if is_new_law(d):
+            law["kind"] = "law"
+            law["note"] = "نظام منشور في أم القرى ولم يظهر بعد في هيئة الخبراء."
+            key = re.sub(r"\s+", " ", law["title"]).strip() + "|" + str(law.get("issued_hijri"))
+            if key in new_laws:
+                continue
+            new_laws.add(key)
         if law["parent"] and not (data / "laws" / law["parent"] / "law.json").exists():
             law["warnings"].append(f"law {law['parent']} not in the dataset")
             law["parent"] = None
