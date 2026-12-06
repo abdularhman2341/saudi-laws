@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-2b29b1888d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "المفتشون: موظفون يصدر بتحديدهم قرار من الوزير أو رئيس مجلس إدارة المركز للتفتيش والرقابة البيئية وضبط مخالفات أحكام النظام واللوائح والتحقيق فيها وإثباتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2b29b1888d/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "8- رصد مؤشرات تلوث التربة، ونشرها وفق ما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2b29b1888d/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "9- إعداد التقارير الوطنية بشأن مستويات تلوث التربة والاجراءات المتخذة للحد من تلوثها واجراءات إعادة تأهيل المواقع الملوثة، ونشرها وفق ما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

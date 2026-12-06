@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-2497fe118c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "المفتشون: موظفون يصدر بتحديدهم قرار من الوزير أو رئيس مجلس إدارة المركز للتفتيش والرقابة البيئية وضبط مخالفات أحكام النظام واللوائح، والتحقيق فيها وإثباتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2497fe118c/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "المناطق المحمية: مواقع برية أو بحرية أو ساحلية تحددها الوزارة أو المركز الوطني لتنمية الحياة الفطرية، والمخصصة لحماية الكائنات الفطرية وتنميتها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2497fe118c/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "(2) نشر التقارير عن مؤشرات جودة الأوساط البيئية –حسب الاختصاص- على المواقع الإلكترونية الحكومية أو وسائل مناسبة أخرى، وفقاً لما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2497fe118c/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "(5) نشر التقارير عن مؤشرات حالة الكائنات الفطرية وموائلها في البيئة البحرية والساحلية على المواقع الإلكترونية الحكومية أو وسائل مناسبة أخرى، وفقاً لما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

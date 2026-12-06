@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-c9044426ea",
+  "title": "كود تخطيط وتصميم محطات سفن الرحلات البحرية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/04/01",
+  "published_hijri": null,
+  "instruments": [
+    "2024-10-04"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=26576",
+    "sha256": "7a83baa135a35a39fc3492330c7bdf2378814cd733b560fe79b8565933980d7d",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

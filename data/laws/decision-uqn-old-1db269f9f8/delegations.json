@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-1db269f9f8/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم جمعية حماية المستهلك، الصادر بقرار مجلس الوزراء رقم (120) وتاريخ 23 /2/ 1436هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1db269f9f8/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ثانيـاً: إلغاء تنظيم جمعية حماية المستهلك، الصادر بقرار مجلس الوزراء رقم (120) وتاريخ 23 /2/ 1436هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

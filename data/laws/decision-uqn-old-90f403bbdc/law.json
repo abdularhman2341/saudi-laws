@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-90f403bbdc",
+  "title": "اعتماد تحديث وتعديل 3 لوائح فنية سعودية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1445/03/28",
+  "published_hijri": null,
+  "instruments": [
+    "2023-10-13"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=23866",
+    "sha256": "fb6dc548f3726cbd596b9e216af20f50755ea482659da167a07459cf0f00d6f0",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

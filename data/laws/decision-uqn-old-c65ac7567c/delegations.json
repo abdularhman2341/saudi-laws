@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-c65ac7567c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "1- يكون للألفاظ والعبارات الواردة في هذه القواعد المعاني المبينة أمام كلٍّ منها في المادة (الأولى) من نظام المقيّمين المعتمدين الصادر بالمرسوم الملكي رقم (م/43) وتاريخ 9 /7/ 1433هـ، وتعديلاته، والمادة (الأولى) من اللائحة التنفيذية للنظام الصادرة بقرار معالي وزير المالية رقم (107) وتاريخ 28 /1/ 1445هـ، وتعديلاتها.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "يعد المقيّم المعتمد أو الحاصل على الموافقة المؤقتة -بحسب الأحوال- مسؤولاً بشكل كامل عن تطبيق الأحكام الواردة في القواعد وما تصدره الهيئة من ضوابط وتعليمات، ويلتزم العاملون في المراكز بهذه الأحكام في حدود مشاركتهم في مزاولة مهنة التقييم.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة الترخيص بعد استيفاء الشروط الواردة في الأحكام والقواعد المنظمة لمهنة التقييم وهذه القواعد.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "10- توفير منطقة مخصصة للمعدات المتنقلة وفقاً للقائمة التي تحددها الهيئة، وتُحدّث هذه القائمة بشكل دوري.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "1- الحصول على التأهيل اللازم، والتأكد من تأهيل جميع العاملين وفقاً لما تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "3- التزام جميع العاملين بالزي الموَحّد وفق ما تحدده الهيئة، ووضع البطاقة التعريفية في مكان واضح موضحاً فيها بيانات العامل.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "تعتمدها الهيئة",
+    "sentence": "دون إخلال بحق الهيئة في قياس مستوى جودة الخدمة، فإنه يجب على المراكز أن تقيس جودة الخدمة المقدمة منها وفقاً للمؤشرات الرئيسية الواردة في هذه الوثيقة، ووفق النماذج والقوالب التي تعتمدها الهيئة، ويجب عليها أن تقدم تقريرها للهيئة كل ثلاثة أشهر أو عند طلب الهيئة ذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c65ac7567c/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "3- يُقدّم طلب الاعتراض عبر الأنظمة الإلكترونية التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

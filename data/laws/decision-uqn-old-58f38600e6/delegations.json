@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-58f38600e6/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "اللائحة التنفيذية لنظام ضريبة القيمة المضافة: اللائحة التنفيذية لنظام ضريبة القيمة المضافة، الصادرة بموجب قرار مجلس إدارة الهيئة العامة للزكاة والدخل (سابقاً) رقم (3839) وتاريخ 14 /12/ 1438هـ، وتعديلاتها اللاحقة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58f38600e6/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "2- يتم دراسة اعتراض المنشأة من قبل لجنة مستقلة يسمى أعضاؤها بقرار من المحافظ أو من يفوضه، على أن تكون هذه اللجنة مستقلة عن الإدارة مصدرة القرار محل الاعتراض.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58f38600e6/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار يصدره المحافظ",
+    "sentence": "المادة الحادية عشرة: صلاحية اعتماد المشغل الاقتصادي المعتمديتم اعتماد المشغل الاقتصادي بموجب قرار يصدره المحافظ أو من يفوضه.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58f38600e6/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار من المجلس",
+    "sentence": "المادة الثالثة عشرة: اعتماد السياسةتصدر هذه السياسة وتُعدل بموجب قرار من المجلس، وتكون نافذة بعد نشرها في الجريدة الرسمية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

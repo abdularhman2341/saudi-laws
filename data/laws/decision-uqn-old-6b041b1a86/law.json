@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-6b041b1a86",
+  "title": "كود تشغيل المراسي البحرية السياحية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/04/01",
+  "published_hijri": null,
+  "instruments": [
+    "2024-10-04"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=26577",
+    "sha256": "4008bf8e9dfcac6ac13123524a95180aa26f9e745f62397b25cca5dce66d3a90",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

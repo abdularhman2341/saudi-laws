@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-a12ffae1bb/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تُصدر الوزارة",
+    "sentence": "3- تُصدر الوزارة قرارها برفض طلب التخصيص مع توضيح سبب الرفض.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a12ffae1bb/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تُصدر الوزارة",
+    "sentence": "4- تُصدر الوزارة وثيقة تخصيص الطاقة عند الموافقة على طلب التخصيص، على أن تكون مشتملة على بيانات المخصَّص له، وغرض التخصيص، ونوع الطاقة المخصّصة وكميتها، ومدة الوثيقة، وأحكامها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a12ffae1bb/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "قرار الوزارة",
+    "sentence": "4- صدور قرار الوزارة بإنهاء الوثيقة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a12ffae1bb/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1- الالتزام بضوابط التفتيش وضبط المخالفات الصادرة بقرار من الوزير، وما تحدده الوزارة من إجراءات بما في ذلك وجوب التنسيق المسبق مع الوزارة قبل التفتيش.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a12ffae1bb/14/2",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "1- الالتزام بضوابط التفتيش وضبط المخالفات الصادرة بقرار من الوزير، وما تحدده الوزارة من إجراءات بما في ذلك وجوب التنسيق المسبق مع الوزارة قبل التفتيش.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

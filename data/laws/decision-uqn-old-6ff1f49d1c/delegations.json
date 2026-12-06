@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-6ff1f49d1c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدره الوزارة",
+    "sentence": "الترخيص: إذن تصدره الوزارة لمزاولة نشاط زراعي أو تقديم خدمة زراعية أو توثيق زراعي.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6ff1f49d1c/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "1- تصدر الوزارة ترخيص المحال والحظائر والمباسط، وكذلك تصاريح لمقدمي الخدمة والعاملين بالسوق والتابعين للمحلات والمؤسسات والشركات المرخصة للعمل في السوق، كما هو موضح بضوابط مقدمي الخدمة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6ff1f49d1c/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تصدره الوزارة",
+    "sentence": "ب- يكون نقل الثروة الحيوانية ومنتجاتها وفق ما ورد في دليل نقل الثروة الحيوانية ومنتجاتها الذي تصدره الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

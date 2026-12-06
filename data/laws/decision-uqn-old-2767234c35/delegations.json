@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-2767234c35/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار وزير",
+    "sentence": "المعتمد بموجب قرار وزير المالية رقم (1321) وتاريخ 17 /11/ 1444هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2767234c35/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "اللائحة التنفيذية لنظام التحكيم الصادرة بقرار مجلس الوزراء رقم (541) وتاريخ 26 /8/ 1438هـ، المعدّلة",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2767234c35/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم (249) وتاريخ 7 /4/ 1444هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2767234c35/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ب- اتفق الطرفان أن يكون المركز السعودي للتحكيم التجاري -بصفتها مؤسسة تتمتع بالشخصية الاعتبارية وبالاستقلال المالي والإداري ولا تهدف إلى الربح، تأسّست بقرار مجلس الوزراء السعودي رقم (257) وتاريخ 1435/6/14هـ–، هو الجهة المعنية بالإشراف وإدارة النزاع والتحكيم في المسائل المشمولة في التحكيم وفضها.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-uqn-old-0faf663ae0/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر عن الهيئة",
+    "sentence": "المخالفات: أي مخالفة لأحكام القواعد، بالإضافة للمخالفات المنصوص عليها في نظام الجمارك الموحد ولائحته التنفيذية، وكل ما يصدر عن الهيئة من أدلة وقرارات.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "تنشأ مناطق الإيداع داخل الدائرة الجمركية أو خارجها بقرار من المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتم تحديد المقابل المالي للخدمات اللازمة للحصول على رخصة مناطق الإيداع بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تقرره الهيئة",
+    "sentence": "أ- يسمح فيها بجميع العمليات التي تتم في مناطق الإيداع وفقاً لما تقرره الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "4-  تجهيز المنطقة والمستودعات بما يحول دون اختلاط الشحنات الواردة للمنطقة والصادرة منها، وتخصيص منطقة أو مستودع خاص بالبضائع المحجوزة بمساحات كافية حسب المواصفات التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تقرره الهيئة",
+    "sentence": "8-  تتم معالجة كل الثغرات الأمنية من قِبَل المشغّل بحسب ما تقرره الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تقررها الهيئة",
+    "sentence": "ب- أن يكون إعادة تصدير شحنات التجارة الالكترونية وفقاً لنظام الجمارك الموحد ولائحته التنفيذية ووفقاً للمعدلات التي تقررها الهيئة وما يصدر من ضوابط وتعليمات.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "5-  تسجيل التاجر غير المقيم دون الحصول على الرقم الوطني الموحد للسجل التجاري، ويكتفى بتسجيله بالسجل التجاري الأجنبي للتاجر، وفقاً للاشتراطات التي تضعها الهيئة على أن يكون ذلك تحت إشراف ومسؤولية المشغّل، ودون الإخلال بالأنظمة ذات العلاقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0faf663ae0/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "تصدر هذه القواعد وتُعدل بقرار من المحافظ وتكون نافذة بعد مضي (90) تسعين يوماً من تاريخ نشرها في الجريدة الرسمية، وتلغي ما يتعارض معها من قرارات وأحكام.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-73613f99dc/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس إدارة الهيئة",
+    "sentence": "قرار مجلس إدارة الهيئة العامة للطيران المدني رقم (574/36) وتاريخ 18 /11/ 1444هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-73613f99dc/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بناءً على الصلاحيات الممنوحة له نظاماً، واستناداً على الفقرة (12) من المادة (6) من تنظيم الهيئة العامة للطيران المدني الصادرة بقرار مجلس الوزراء رقم (33) بتاريخ 11 /2/ 1426هـ، التي تضمنت أن من صلاحيات مجلس إدارة الهيئة اعتماد اللوائح التنظيمية لهذا التنظيم.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

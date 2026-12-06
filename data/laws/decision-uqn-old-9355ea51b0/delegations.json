@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-9355ea51b0/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "أ- مستوردات القوات المسلحة وقوى الأمن الداخلي بجميع قطاعاتها من ذخائر وأسلحة وتجهيزات ووسائط نقل عسكرية وقطعها وأي مادة أخرى بقرار من مجلس الوزراء أو من الجهة المخولة بذلك",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9355ea51b0/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ب- مستوردات الجمارك ذات الطابع الأمني بقرار من مجلس الوزراء أو من الجهة المخولة بذلك في كل دولة».",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

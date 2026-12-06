@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-5a42474caa/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "4- تصدر قرارات المجلس وتوصياته بأغلبية أصوات الأعضاء الحاضرين على الأقل.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5a42474caa/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "10- يصدر المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته وآليات اتخاذ توصياته وقراراته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5a42474caa/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يشكلها المجلس",
+    "sentence": "3- متابعة أعمال اللجان التي يشكلها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

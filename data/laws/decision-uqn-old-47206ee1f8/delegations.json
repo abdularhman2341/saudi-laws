@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-47206ee1f8/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يصدر من الهيئة",
+    "sentence": "4- العمل على نشر الوعي لدى المكلفين وتقوية درجة التزامهم الطوعي، والتأكد من التزامهم بما يصدر من الهيئة من تعليمات وضوابط في مجال اختصاصها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-47206ee1f8/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "11- ممثلين اثنين من القطاع الخاص يعينان بقرار من مجلس الوزراء بناءً على ترشيح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-47206ee1f8/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة محافظ بمرتبة (وزير)، وهو المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى –بوجه خاص– الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-47206ee1f8/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجياً (أوأكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-47206ee1f8/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يلغي التنظيم كلاً من تنظيم الهيئة العامة للزكاة والدخل الصادر بقرار مجلس الوزراء رقم (465) وتاريخ 1438/7/20هـ، وتنظيم الهيئة العامة للجمارك الصادر بقرار مجلس الوزراء رقم (352) وتاريخ 1439/7/3هـ، وكل ما يتعارض معه من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-47206ee1f8/15/2",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يلغي التنظيم كلاً من تنظيم الهيئة العامة للزكاة والدخل الصادر بقرار مجلس الوزراء رقم (465) وتاريخ 1438/7/20هـ، وتنظيم الهيئة العامة للجمارك الصادر بقرار مجلس الوزراء رقم (352) وتاريخ 1439/7/3هـ، وكل ما يتعارض معه من أحكام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

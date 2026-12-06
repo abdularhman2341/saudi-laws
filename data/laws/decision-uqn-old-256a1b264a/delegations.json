@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-256a1b264a/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تعتمده الهيئة",
+    "sentence": "يلتزم الناقلُ الجويُّ بتوفير نظام يختصُّ بحمايةِ حقوقِ المسافرين تعتمده الهيئة، على أن يتضمن النظام آلية مناسبة لمعالجة المشاكل التي تواجه المسافر، وأن يضمن توفير الموارد اللازمة لدعم المسافر عند حدوث أي اضطراب تشغيلي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-256a1b264a/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "ت‌- استلام شكاوى المسافرين ضد الناقلات الجوية فيما يدخل في نطاق حماية حقوقهم، ومراجعتها وتحليلها ومعالجتها وفق سياسةٍ تصدرها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-256a1b264a/30/1",
+    "num": "30",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "يسري العمل بهذه اللائحة بعد (90) تسعين يوماً من تاريخ نشرها في الجريدة الرسمية، وتَحُلُّ محلَّ اللائحة التنفيذية لحماية حقوق العملاء الصادرة بقرار المجلس رقم (20/380) وتاريخ 26 /5/ 1438هـ، ويلغى كلّ ما يتعارض مع أحكامِها.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

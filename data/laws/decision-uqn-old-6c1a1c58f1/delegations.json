@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "7- الترخيص: وثيقة تصدر عن الهيئة بالموافقة للمنشأة على ممارسة النشاط وفق أحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "29- نظام إيرادات الدولة ولائحته التنفيذية: نظام إيرادات الدولة الصادر بالمرسوم الملكي رقم (م/86) وتاريخ 18 /11/ 1431هـ، ولائحته التنفيذية المعدلة بقرار وزير المالية رقم (901) وتاريخ 24 /2/ 1439هـ، وما يطرأ عليهما من تعديلات.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "6- اجتياز اختبار الدورات التدريبية الأخرى التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "22- أي التزامات أو متطلبات أخرى تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "28- أي التزامات أو متطلبات أخرى تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/46/1",
+    "num": "46",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "تحل هذه اللائحة محل أحكام اللائحة التنفيذية لنظام النقل العام على الطرق بالمملكة العربية السعودية الخاصة بمزاولة نشاط نقل وترحيل الركاب بالحافلات إلى خارج المملكة، الصادرة بقرار معالي وزير النقل والخدمات اللوجستية رقم (3) وتاريخ 5 /1/ 1412هـ، وتلغي جميع ما يتعارض معها من تعليمات سابقة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6c1a1c58f1/47/1",
+    "num": "47",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "عدم   الارتباط بالأنظمة الإلكترونية التي تحددها الهيئة أو أي منها",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

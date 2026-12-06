@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-61da1b5c67/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "المادة الخامسة والعشرون:1- تنشأ بقرار من الوزير لجنة للنظر في المخالفات وإيقاع العقوبات المنصوص عليها في القواعد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-61da1b5c67/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "المادة الثالثة والثلاثون:يصدر الوزير القرارات التنفيذية ذات الصلة بالوحدة بما في ذلك الآتي:1- إنشاء الوحدة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-61da1b5c67/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتعتمد من الوزير",
+    "sentence": "المادة الرابعة والثلاثون:1- تعد الوحدة الإجراءات اللازمة لعملها، وتعتمد من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

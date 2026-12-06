@@ -134,6 +134,8 @@ def main() -> None:
     dd.add_argument("dir")
     rg = sub.add_parser("import-regulations", help="raw/ folder: raw/regulations documents + delegations-resolved list (run after import-decisions and detect-all)")
     rg.add_argument("raw_dir")
+    pj = sub.add_parser("import-judgments", help="MoJ judgments shards folder (judgments-*.jsonl.gz) → data/precedents/moj-*.jsonl")
+    pj.add_argument("dir")
     qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
     qd.add_argument("dir")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
@@ -168,6 +170,9 @@ def main() -> None:
         resolved = json.loads((raw / "regulations/_lists/delegations-resolved.json").read_text(encoding="utf-8"))
         targets = json.loads((DATA / "_pending/delegation-targets.json").read_text(encoding="utf-8"))
         print(regulations.apply_resolutions(resolved, targets, paths, DATA))
+    elif a.cmd == "import-judgments":
+        from . import precedents
+        print(precedents.import_shards(Path(a.dir), DATA))
     elif a.cmd == "import-qadha-dir":
         mp = json.loads((Path(a.dir) / "_map.json").read_text(encoding="utf-8"))
         for pdf in mp:

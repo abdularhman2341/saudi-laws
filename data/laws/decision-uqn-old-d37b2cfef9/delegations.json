@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-d37b2cfef9/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من المجلس",
+    "sentence": "المؤسسات الصحية المعتمدة: المؤسسات المقدمة لخدمات الرعاية الصحية أو المنتجات المتعلقة بها، والتي يعتمدها المركز وفق لائحة تصدر من المجلس.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d37b2cfef9/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتعتمد بقرار من المجلس",
+    "sentence": "المادة الخامسة:تُعد الوزارة (لائحة تغطية الرعاية الصحية)، على أن تراعى فيها التغطية الكافية لحاجة المستفيدين، والحماية من المخاطر، وعدالة توزيع الخدمات وجودتها، بما يتوافق مع الأنظمة واللوائح والقرارات ذات الصلة، وتعتمد بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d37b2cfef9/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "2- يصدر بتعيين الأعضاء المشار إليهم في الفقرة (1/د) من هذه المادة قرار من مجلس الوزراء بناءً على اقتراح من الوزير وبعد موافقة مجلس الشؤون الاقتصادية والتنمية، وتكون مدة عضويتهم ثلاث سنوات قابلة للتجديد لمرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d37b2cfef9/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "4- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين على الأقل، وفي حالة تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d37b2cfef9/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "17- متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-fa28641305/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الصناعة والثروة المعدنية رقم (1905 /1 /1444) وتاريخ 02/ 04 /1444هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa28641305/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "وبعد الاطلاع على المادة التاسعة عشرة، والتي تنصّ على أن «للوزارة تحديد أراضٍ أو مناطق بحرية لطرحها للمنافسة، ولا يجوز منح الرخص عليها إلا عن طريق المنافسة، وفقاً لأحكام النظام وما تحدده اللوائح».",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

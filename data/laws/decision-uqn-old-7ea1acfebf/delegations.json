@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-7ea1acfebf/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "2- يكون مقر المجمع الرئيس في مدينة الرياض، وله -بقرار من المجلس- إنشاء فروع أو مكاتب تابعة له بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7ea1acfebf/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "1- يكون للمجمع أمين عام من المختصين في اللغة العربية وعلومها يُعيَّن بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7ea1acfebf/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يُقرره المجلس",
+    "sentence": "ويتولى إدارة المجمع في حدود ما يقضي به التنظيم، وما يُقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

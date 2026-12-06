@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-ec8647e08c/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "وثيقة تصدر من الهيئة العامة   للنقل، تتضمن صلاحية الواسطة البحرية للملاحة البحرية في النطاق الجغرافي، بعد استيفائها كافة متطلبات الأمن   والسلامة والاشتراطات البيئية اللازمة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ec8647e08c/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "الترخيص الفني (السياحي   والترفيهي): وثيقةٌ تصدر من الهيئة تسمح للواسطة البحرية بالدخول والإبحار   والتنقل داخل النطاق الجغرافي لغرض السياحة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ec8647e08c/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "ترخيص التأجير السياحي: وثيقةٌ   تصدر من الهيئة بموجب هذه اللائحة للسماح بتأجير الواسطة البحرية لأغراض السياحة   في النطاق الجغرافي.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

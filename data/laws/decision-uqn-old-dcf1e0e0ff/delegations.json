@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-dcf1e0e0ff/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "2-  تُعلق الضريبة على السلع الانتقائية وفقاً للأحكام النظامية الواردة في نظام الضريبة الانتقائية الصادر بالمرسوم الملكي رقم (م/86) وتاريخ 1438/8/27هـ، ولائحته التنفيذية الصادرة بموجب قرار مجلس إدارة الهيئة رقم (9-1-17) وتاريخ 13 /9/ 1438هـ، وما طرأ عليهما من تعديلات.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dcf1e0e0ff/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "9-  تقديم ضمان بنكي أو مستندي للهيئة وفقاً للمعايير التي تحددها الهيئة، ويكون الحد الأدنى لقيمة الضمان لكل شركة بما يضمن تغطية قيمة الرسوم الجمركية والضرائب غير المباشرة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dcf1e0e0ff/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "تصدر هذه الضوابط وتعدل بقرار من المحافظ وتكون نافذة بعد مضي (30) ثلاثين يوماً من تاريخ نشرها في الجريدة الرسمية، وتلغي جميع ما يتعارض معها من أحكام.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

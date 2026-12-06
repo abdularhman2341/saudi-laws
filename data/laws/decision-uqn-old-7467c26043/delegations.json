@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-uqn-old-7467c26043/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئـة",
+    "sentence": "الترخيص: وثيقة تصدر من الهيئـة تمنح المرخص له صلاحية تقديم خدمـات الملكية الفكرية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "تحقيق النسبـة المئوية المقررة للاجتياز وفقاً لما تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر الهيئـة",
+    "sentence": "تصدر الهيئـة قرارها بقبول الطلب أو رفضـه وإفادة مقدم الطلب إلكترونياً.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بموجب قرار مسبب من الهيئة",
+    "sentence": "يجوز تعليق الترخيص بموجب قرار مسبب من الهيئة، وفقاً للحالات التاليـة:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بموجب قرار مسبب من الهيئة",
+    "sentence": "يجوز شطب الترخيص بموجب قرار مسبب من الهيئة، وفقاً للحالات التالية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "قرار الهيئـة",
+    "sentence": "يجوز الاعتراض على قرار الهيئـة القاضي برفض طلب منح الترخيص، أو رفض طلب إنهاء الترخيص، أو قرار تعليق الترخيص، أو شطبه، أمام الرئيس التنفيذي خلال ستين يوماً من تاريخ التبليغ بالقرار.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "الالتزام بإكمال الحد الأدنى من الساعات التدريبية للدورات وورش العمل التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يحدد بقرار من المجلس",
+    "sentence": "يحدد بقرار من المجلس المقابل المالي للترخيص.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7467c26043/20/2",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "لا يترتب على شطب، أو إنهاء، أو تعليق الترخيص، أي استرداد للمقابل المالي، إلا في الحالات التي قد يصدر المجلس بموجبها قراراً.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

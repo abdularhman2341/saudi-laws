@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-52dcd69ffc/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "رمز المخالفة: VN200136تصنيف المخالفة: الترخيص والتصنيفبند المخالفة: عدم التزام المرخص له بما يصدر عن الوزارة من قرارات، وتعليمات، وتعاميم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-52dcd69ffc/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "رمز المخالفة: VN200256تصنيف المخالفة: جودة الخدمة المقدمةبند المخالفة: عدم الالتحاق بالبرامج التأهيلية والتدريبية التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

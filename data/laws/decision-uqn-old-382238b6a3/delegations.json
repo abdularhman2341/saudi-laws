@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-382238b6a3/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الشؤون البلدية والقروية والإسكان رقم (1/ 4500665986) وتاريخ 05 /08/ 1445هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-382238b6a3/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "وبناءً على المادة (14) من ذات النظام التي تنص على: (يصدر الوزير اللائحة خلال تسعين يوماً من تاريخ نشر النظام، وتحدد فيها شروط التراخيص البلدية وضوابطها ونماذجها).",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

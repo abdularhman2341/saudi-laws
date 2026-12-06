@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-d400d40d8f/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "ويصدر الوزير",
+    "sentence": "1- تُشكّل اللجنة من خمسة أعضاء أساسيين وعضوين احتياطيين ويصدر الوزير قراراً بتكليفهم.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d400d40d8f/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "بقرار تلقائي من الوزير",
+    "sentence": "1- يجوز تعديل هذه القواعد بتوصية من الأمانة أو اللجنة يقرّها الوزير، أو بقرار تلقائي من الوزير، وترقم الأمانة وتحفظ نسخ القواعد وتعديلاتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

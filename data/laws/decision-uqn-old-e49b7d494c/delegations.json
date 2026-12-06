@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-e49b7d494c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "تم اعتماد هذه القواعد بقرار مجلس إدارة الهيئة العامة للأوقاف رقم 45 /1 /22 /44 وتاريخ 25 /2/ 1444هـ.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e49b7d494c/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "المادة (8)مكافأة المبلغ1- تحدد الهيئة مكافأة المُبلَّغ بعد قبول الإبلاغ وتقييمه -وفق أحكام هذه القواعد- بمبلغ مالي لا يزيد على (5%) من قيمة عين الوقف، وبما لا يتجاوز مبلغ مليون ريال.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e49b7d494c/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "المادة (9)تشكيل اللجنة واختصاصاتهاتشكل في الهيئة -بقرار من المجلس- لجنة تسمى: (لجنة الأوقاف المجهولة)، وتختص بالمهام الآتية:1- التوصية بمبلغ المكافأة، وبند الصرف، وآلية الصرف.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e49b7d494c/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "المادة (10)قرارات الهيئة1- تصدر الهيئة قراراً برفض الإبلاغ أو قبوله، واعتماد مكافأة الإبلاغ، وطريقة صرفها، وأتعاب إثبات الوقف.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

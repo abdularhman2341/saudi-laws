@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-995d249d86/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار بتحديدهم من الوزير",
+    "sentence": "المفتشون: موظفون يصدر قرار بتحديدهم من الوزير أو رئيس مجلس إدارة المركز للتفتيش والرقابة البيئية وضبط مخالفات أحكام النظام واللائحة والتحقيق فيها وإثباتها.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-995d249d86/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "6- نشر المعلومات والبيانات والتقارير البيئية المتعلقة بالضوضاء وفق ما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

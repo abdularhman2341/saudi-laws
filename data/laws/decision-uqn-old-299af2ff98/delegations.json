@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-299af2ff98/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "المادة السابعة والعشرين من نظام الجنسية العربية السعودية التي نصّت على: «يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام…».",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-299af2ff98/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "أولاً: حذف المادة الثامنة والعشرين من اللائحة التنفيذية لنظام الجنسية العربية السعودية، والتي نصّت على: «يصدر وزير الداخلية القرارات اللازمة لمنح الجنسية بموجب المادة (8) من النظام».",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

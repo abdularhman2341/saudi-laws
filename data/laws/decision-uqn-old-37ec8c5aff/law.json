@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-37ec8c5aff",
+  "title": "اعتماد 106 مواصفات قياسية سعودية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1445/03/28",
+  "published_hijri": null,
+  "instruments": [
+    "2023-10-13"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=23867",
+    "sha256": "3b2f0ffd6842f96253740f8a20fe20ae9dd5b6c9f0eb1070fea1fa5f6a23d0b2",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

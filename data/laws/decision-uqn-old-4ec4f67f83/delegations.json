@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-4ec4f67f83/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "8- الجهة المختصة: الجهة أو الجهات المحددة بموجب البند (ثانياً) من قرار مجلس الوزراء رقم (61) وتاريخ 18 /2 /1437هـ، والمعدل بقرار مجلس الوزراء رقم (367) وتاريخ 29 /6 /1443هـ، وأي تعديل يطرأ عليه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-4ec4f67f83/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون تفسير هذه اللائحة للمركز، وله صلاحية مراجعتها -بالتنسيق مع الجهات المشرفة- واقتراح التعديلات اللازمة كلما دعت الحاجة إلى ذلك، وتُعتمد تلك التعديلات بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

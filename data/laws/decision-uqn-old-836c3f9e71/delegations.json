@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-836c3f9e71/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس إدارة الهيئة",
+    "sentence": "قرار مجلس إدارة الهيئة السعودية للمقيّمين المعتمدين رقم (6/ 40/م/23) وتاريخ 06 /01/ 1445هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-836c3f9e71/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "وبعد الاطلاع على برنامج مراقبة جودة الأداء المهني، الموافق عليه بقرار المجلس رقم (6/ 39/م/23) وتاريخ 11 /9/ 1444هـ.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-836c3f9e71/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "ثانياً: يحل البرنامج -الموافق عليه بالبند (أولاً) من هذا القرار- محل برنامج مراقبة جودة الأداء المهني الموافق عليه بقرار المجلس رقم (6/ 39/م/23) وتاريخ 11 /9/ 1444هـ، ويعمل به من تاريخه، ويُبلَّغ لمن يلزم لتنفيذه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

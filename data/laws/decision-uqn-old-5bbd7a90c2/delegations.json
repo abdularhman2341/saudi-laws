@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-5bbd7a90c2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "هـ- عدد لا يتجاوز (ثلاثة) أعضاء من ذوي الخبرة والاختصاص يصدر بتعيينهم قرار من الوزير بالاتفاق مع وزير الاستثمار.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5bbd7a90c2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويصدر الوزير",
+    "sentence": "المادة السابعة عشرة:للجهة الحكومية مقدمة الطلب المشار إليه في المادة (الرابعة عشرة) الاعتراض على قرار اللجنة الصادر بشأنه، أمام الوزير، ويصدر الوزير قراره حيال الاعتراض ويكون القرار نهائياً ونافذاً من تاريخ صدوره.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5bbd7a90c2/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "المادة التاسعة عشرة:يصدر الوزير قواعد عمل اللجنة وأمانتها ويجب أن تشمل ضوابط الاستعانة بالخبراء، ومكافآت أعضاء اللجنة، والعاملين في أمانتها والخبراء الذين تستعين بهم.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

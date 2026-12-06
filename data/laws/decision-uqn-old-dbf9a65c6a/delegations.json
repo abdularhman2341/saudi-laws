@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-dbf9a65c6a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الموارد البشرية والتنمية الاجتماعية رقم (192891) وتاريخ 25 /10/ 1442هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dbf9a65c6a/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على المادة (الرابعة والعشرين) من نظام الضمان الاجتماعي الصادر بقرار مجلس الوزراء رقم (211)، بتاريخ 2 /4 /1442هـ، المصادق عليه بالمرسوم الملكي رقم (م/32) بتاريخ 4 /4 /1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

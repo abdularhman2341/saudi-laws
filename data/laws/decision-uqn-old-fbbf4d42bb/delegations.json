@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-fbbf4d42bb/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "التصريح: وثيقة محددة المدة تصدرها الوزارة بالموافقة لممارسة النشاط وفق أحكام النظام واللائحة.",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fbbf4d42bb/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تنظم اللائحة",
+    "sentence": "المادة الثانية:تنظم اللائحة ممارسة النشاط التجريبي، وتحدد ضوابط الحصول على التصريح واشتراطاته وإجراءاته، والالتزامات المستمرة الواجب اتباعها، والأحكام العامة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fbbf4d42bb/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدر قرار من الوزير",
+    "sentence": "المادة السادسة:يصدر قرار من الوزير -أو من يفوضه- بناءً على الدراسة التي تعدها الوزارة المشار إليها في المادة (الخامسة) من اللائحة، بالموافقة على تجربة النشاط التجريبي أو رفضه، على أن يتضمن قرار الموافقة الآتي:1- اسم النشاط التجريبي ووصفه.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fbbf4d42bb/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "المادة التاسعة:1- يجب أن يحتوي التصريح على بيانات المصرّح له، وتاريخ بداية سريان التصريح وانتهائه وأي معلومات أخرى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fbbf4d42bb/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "7- ما يصدر عن الوزارة من قرارات، وتعليمات، وتعاميم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fbbf4d42bb/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "المادة الثامنة عشرة:يلتزم المصرّح له -لضمان شفافية أسعار الخدمات المقدمة- بوضع قائمة أسعار الخدمات المقدمة باللغتين العربية والإنجليزية للسائح، وإعلانها، وفق الضوابط التي تضعها الوزارة، على أن تشتمل الرسوم والضرائب النظامية، والتقيّد بها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

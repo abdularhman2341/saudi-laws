@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-63e6a301b0",
+  "title": "إعلان التسجيل العيني للعقار في المناطق العقارية بمنطقة القصيم",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/04/08",
+  "published_hijri": null,
+  "instruments": [
+    "2024-10-11"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=26606",
+    "sha256": "a46b172a3b66cb3269e93107ceca45e841e26a1cc7a602e7a31231dcde7e1a53",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

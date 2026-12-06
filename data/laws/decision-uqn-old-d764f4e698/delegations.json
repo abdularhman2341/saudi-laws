@@ -1,0 +1,122 @@
+[
+  {
+    "id": "decision-uqn-old-d764f4e698/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يجوز للصندوق -بقرار من المجلس- تقديم القروض مباشرةً للمستفيدين.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "ويضع المجلس",
+    "sentence": "ويضع المجلس الآلية والضوابط اللازمة لذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ز- ثلاثة من المختصين وذوي الخبرة في مجال عمل الصندوق، يرشحهم الوزير ويصدر بتعيينهم قرار من مجلس الوزراء، وتكون مدة عضويتهم (ثلاث) سنوات قابلة للتجديد مرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "3- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين على الأقل، وعند حال تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "6- يصدر المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته وآليات إصدار قراراته، بما في ذلك قواعد الاجتماع عن بعد.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للصندوق رئيس تنفيذي، يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد قرار التعيين أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الصندوق، وتتركز مسؤولياته في حدود ما ينص عليه النظام وما يقرره المجلس، ويتولى -بوجه خاص- الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للصندوق رئيس تنفيذي، يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد قرار التعيين أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الصندوق، وتتركز مسؤولياته في حدود ما ينص عليه النظام وما يقرره المجلس، ويتولى -بوجه خاص- الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "000) مائة وتسعون ملياراً وثمانمائة وسبعة وتسعون مليوناً وتسعمائة ألف ريال سعودي، وتجوز زيادته بقرار من مجلس الوزراء، بناءً على اقتراح من مجلس إدارة صندوق التنمية الوطني.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة في الرقابة على حسابات الصندوق، يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الصندوق ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d764f4e698/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس اللائحة خلال (تسعين) يوماً من تاريخ نشر النظام، وتنشر في الجريدة الرسمية، ويعمل بها من تاريخ العمل بالنظام.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

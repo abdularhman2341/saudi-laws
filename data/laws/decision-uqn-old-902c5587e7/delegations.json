@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-902c5587e7/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "أذونات تأشيرة الزيارة لغرض السياحة: الموافقة التي تصدرها الوزارة على طلبات الحصول على تأشيرات الزيارة لغرض السياحة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-902c5587e7/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "المادة الثامنة:تصدر الوزارة أذونات التأشيرة وفقاً للضوابط التي تضعها بالاتفاق مع وزارتي الداخلية والخارجية.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-902c5587e7/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر اللائحة",
+    "sentence": "المادة الثانية عشرة:تصدر اللائحة بقرار من الوزير، وتنشر في الجريدة الرسمية، ويعمل بها اعتباراً من تاريخ نشرها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-902c5587e7/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "المادة الثانية عشرة:تصدر اللائحة بقرار من الوزير، وتنشر في الجريدة الرسمية، ويعمل بها اعتباراً من تاريخ نشرها.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-902c5587e7/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "المادة الثالثة عشرة:1- كل ما لم يرد به نص في هذه اللائحة يصدر بشأنه قرار من الوزير بعد التنسيق مع وزارتي (الخارجية، والداخلية) والجهات الأخرى ذات العلاقة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-72eeda01df/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "وعلى اللوائح التنفيذية للنظام الصادرة بقرار وزير العمل والشؤون الاجتماعية رقم (128/تأمينات) وتاريخ 25 /10/ 1421هـ.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-72eeda01df/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحددها المحافظ",
+    "sentence": "أ - توكيلاً رسمياً صادراً من الجهة المختصة أو توكيلاً يحرره الموكل أمام الموظف المختص، ويعتمد من الإدارة المختصة بالمؤسسة، على أن ينص التوكيل في الحالتين على صلاحية الوكيل بتسلم المعاش أو التعويض المستحق للموكل وأن يتجدد التوكيل في فترات دورية يحددها المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

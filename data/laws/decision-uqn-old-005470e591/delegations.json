@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-005470e591/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "الجهة المختصة: الوزارة أو المركز أو فروعهما كل بحسب اختصاصه، ووفقاً لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-005470e591/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "المفتشون: موظفون يصدر بتحديدهم قرار من الوزير أو رئيس مجلس إدارة المركز لضبط مخالفات أحكام النظام أو اللوائح والتحقيق فيها وإثباتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-005470e591/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يعتمد الوزير",
+    "sentence": "(5) يعتمد الوزير قرارات اللجنة الصادرة بالغرامة التي تتجاوز (5.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-005470e591/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "(1) تُشكل لجنة أو أكثر بقرار من الوزير لمدة ثلاث سنوات قابلة للتجديد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-005470e591/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يحدد الوزير",
+    "sentence": "يحدد الوزير -بقرار منه- مكافآت أعضاء اللجنة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

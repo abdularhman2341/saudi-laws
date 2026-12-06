@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-f6abfea3e0/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار رئيس الهيئة",
+    "sentence": "قرار رئيس الهيئة العامة للنقل المكلَّف رقم (692 /44 /1) وتاريخ 20 /10 /1444هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f6abfea3e0/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل، الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 14 /9 /1434هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f6abfea3e0/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على اللائحة التنفيذية لنظام النقل بالخطوط الحديدية، الصادرة بقرار مجلس إدارة الهيئة العامة للنقل رقم (71 /8 /2020 /2) بتاريخ 14 /1 /1442هـ، والمعدلة بقرار مجلس إدارة الهيئة العامة للنقل رقم (98 /11 /2021 /2) بتاريخ 21 /9 /1442هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f6abfea3e0/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على اللائحة التنفيذية لنظام النقل بالخطوط الحديدية، الصادرة بقرار مجلس إدارة الهيئة العامة للنقل رقم (71 /8 /2020 /2) بتاريخ 14 /1 /1442هـ، والمعدلة بقرار مجلس إدارة الهيئة العامة للنقل رقم (98 /11 /2021 /2) بتاريخ 21 /9 /1442هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

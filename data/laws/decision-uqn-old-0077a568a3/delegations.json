@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-0077a568a3/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "2- تصدر الهيئة موافقة مشروطة على طلب الترخيص لاستكمال إجراءات الترخيص، أو ترفض الطلب مع ذكر مسببات الرفض.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "4- تصدر الهيئة الترخيص -بعد استكمال ما ورد في الفقرتين (2) و(3) من هذه المادة- متضمناً البيانات التالية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تضع الهيئة",
+    "sentence": "تضع الهيئة نموذجاً لاتفاقية المساهمة، على أن يتضمن -بحد أدنى- البيانات الآتية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة -بقرار من المجلس- الضوابط المنظمة لتأهيل وتصنيف ممارسي نشاط المساهمات العقارية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/18/2",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تصدر الهيئة -بقرار من المجلس- الضوابط المنظمة لتأهيل وتصنيف ممارسي نشاط المساهمات العقارية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تعتمد الهيئة",
+    "sentence": "1- تعتمد الهيئة متوسط القيمة بين تقارير تقييم العقار المعدة من المقيّمين المعتمدين.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "4- أي مهمة أخرى تتصل باختصاصاته وفقاً لما تصدره الهيئة من تعليمات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0077a568a3/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "بقرار الهيئة",
+    "sentence": "3- على المرخص له تعيين مدير للمساهمة خلال (خمسة) أيام عمل من تاريخ تبليغه بقرار الهيئة بالموافقة على عزل مدير المساهمة السابق.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-661e2fc27d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "بناءً على المادة التاسعة من تنظيم الهيئة الصادر بموجب قرار مجلس الوزراء رقم 216 وتاريخ 1431/6/17هـ والتي تقضي بأن:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-661e2fc27d/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تقضي بأن:\nالمجلس",
+    "sentence": "بناءً على المادة التاسعة من تنظيم الهيئة الصادر بموجب قرار مجلس الوزراء رقم 216 وتاريخ 1431/6/17هـ والتي تقضي بأن:\nالمجلس هو السلطة المختصة بإدارة شؤون الهيئة، وتصريف أمورها، ويتخذ جميع القرارات اللازمة لتحقيق أغراضها في حدود أحكام هذا التنظيم، وله بوجه خاص اعتماد المواصفات القياسية في صورتها النهائية وطرق تطبيقها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-661e2fc27d/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار معالي محافظ الهيئة",
+    "sentence": "3- اللائحة الفنية للسلامة الغذائية في الأدوات والأجهزة المستخدمة في المطبخ)، فقد صدر قرار معالي محافظ الهيئة نائب رئيس مجلس الإدارة رقم (4528) وتاريخ 06 /05/ 1442هـ المتضمن:",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

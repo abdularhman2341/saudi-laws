@@ -19,8 +19,11 @@
     "sentence": "د - أن يكون حاصلًا على مؤهل مناسب، وفق ما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2cf4cd56d2",
+      "article": null
+    },
     "note": null
   },
   {
@@ -31,8 +34,11 @@
     "sentence": "3 - تنظم اللائحة التنفيذية الشروط اللازمة لعمل مكاتب وسائل الإعلام الأجنبية ومراسليها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2cf4cd56d2",
+      "article": null
+    },
     "note": null
   },
   {
@@ -43,8 +49,11 @@
     "sentence": "عُدلت الفقرة (أ / 1) من هذه المادة لتكون بالنص الآتي: \"أن يكون سعودي الجنسية، ويجوز -بقرار من مجلس إدارة الهيئة العامة للاستثمار- استثناء أي من النشاطات الواردة في المادة ( الثانية ) من النظام من هذا الشرط\".",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2cf4cd56d2",
+      "article": null
+    },
     "note": null
   },
   {
@@ -226,8 +235,11 @@
     "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام، في مدة أقصاها ثمانية عشر شهرًا من تاريخ نشره، وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
     "note": null
   }
 ]

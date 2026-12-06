@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-d13b7e47ca/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "الشهادة: وثيقة تصدرها الهيئة للمنشأة، تشهد فيها بأن المنشأة تندرج تحت تعريف المنشآت متناهية الصغر أو الصغيرة أو المتوسطة الوارد في هذه القواعد.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d13b7e47ca/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "قرار المحافظ",
+    "sentence": "للمنشأة التظلم للهيئة من القرار الصادر عليها خلال ستين يوماً من تاريخ إبلاغها بالقرار، وإذا صدر قرار المحافظ برفض التظلم كان للمنشأة حق الطعن عليه أمام ديوان المظالم خلال ستين يوماً من تاريخ إبلاغها به.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d13b7e47ca/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يصدر المحافظ",
+    "sentence": "5- يصدر المحافظ القرارات والتعليمات اللازمة لتنفيذ أحكام هذه القواعد.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

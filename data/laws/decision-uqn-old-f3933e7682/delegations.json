@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-f3933e7682/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "3- استحصال المقابل المالي على التراخيص والخدمات التي يقدمها، ويكون تحديد المقابل المالي بقرار من المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3933e7682/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "5- لا يجوز تعديل رأس المال لأي شركة تأمين أو شركة إعادة تأمين إلا بموافقة البنك المركزي السعودي، وطبقاً لأحكام نظام الشركات، وتحدد اللائحة التنفيذية الحد الأدنى لرأس المال المدفوع لشركة التأمين أو شركة إعادة التأمين، على ألا يقل عن ثلاثمائة مليون ريال سعودي.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3933e7682/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "لما يقع من مخالفات لأحكام هذا النظام أو لائحته التنفيذية، وتحدد اللائحة التنفيذية اختصاصهم وقواعد عملهم.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3933e7682/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "ح- أي إجراء آخر تحدده اللائحة التنفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3933e7682/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من مجلس الوزراء",
+    "sentence": "تشكل بقرار من مجلس الوزراء لجنة ابتدائية (أو أكثر) من أعضاء من ذوي الاختصاص لا يقل عددهم عن ثلاثة، ويكونون متفرغين إن أمكن، ويكون أحدهم -على الأقل- مستشاراً نظامياً، وتكون مدة العضوية ثلاث سنوات قابلة للتجديد؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

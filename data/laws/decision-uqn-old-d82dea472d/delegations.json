@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-d82dea472d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للإحصاء، الصادر بقرار مجلس الوزراء رقم (11) وتاريخ 13 /1/ 1437هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d82dea472d/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "أولاً: تعديل تنظيم الهيئة العامة للإحصاء، الصادر بقرار مجلس الوزراء رقم (11) وتاريخ 13 /1/ 1437هـ، وذلك على النحو الآتي:1- تعديل المادة (الأولى) على النحو الآتي:أ- تعديل تعريف عبارة «المنشآت الخاصة» ليكون بالنص الآتي: «جميع الشركات بما فيها الشركات التي تسهم فيها الدولة، والمنشآت الفردية الخاصة، والجمعيات والمؤسسات الأهلية وما في حكمها».",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d82dea472d/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "ب- إضافة فقرة تنص على الآتي: «3- إقرار أساليب وإجراءات تنفيذ البرامج الإحصائية المتعلقة بالآتي:أ- جمع وتصنيف وتحليل واستخراج ونشر المعلومات الإحصائية التي تصدرها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d82dea472d/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "ب- محتوى النشرات والمنشورات الإحصائية التي تصدرها الهيئة، وتوقيت وطرق توزيعها ونشرها».",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,8 +7,11 @@
     "sentence": "الترخيص: ترخيص مساهمة عقارية يصدر من الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-0077a568a3",
+      "article": null
+    },
     "note": null
   },
   {
@@ -328,8 +331,11 @@
     "sentence": "تُكوّن بقرار من رئيس الهيئة لجنة أو أكثر لا يقل عدد أعضائها عن ثلاثة ويسمى أحدهم رئيساً، ويكون من بينهم مستشار شرعي أو نظامي؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2d61581d5d",
+      "article": null
+    },
     "note": null
   },
   {
@@ -340,8 +346,11 @@
     "sentence": "تتولى النظر في المخالفات وإيقاع العقوبات المنصوص عليها في المادة (الثانية والثلاثين) من النظام، وذلك بحسب نوع المخالفة المرتكبة وجسامتها ومدى تأثيرها، ويعتمد قرار اللجنة من رئيس الهيئة أو من يفوضه بذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2d61581d5d",
+      "article": null
+    },
     "note": null
   },
   {

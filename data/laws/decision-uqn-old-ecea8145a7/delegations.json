@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-ecea8145a7/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "الترخيص: وثيقة تصدرها الوزارة وفق اشتراطات محددة، يكون الحاصل عليها مؤهلاً لمزاولة مهنة الاستشارات الصناعية أو مهنة الاستشارات التعدينية، بحسب فئات محددة، ومدة زمنية محددة قابلة للتجديد.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ecea8145a7/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "و- أن تكون الخبرة العملية معتمدة من الجهات المختصة التي تحددها الوزارة على موقعها الرسمي.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ecea8145a7/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تُشكل بقرار من الوزير",
+    "sentence": "تُشكل بقرار من الوزير لجنة من (ثلاثة) أعضاء -يكون من بينهم مستشار نظامي واحد على الأقل- للنظر في مخالفات هذه القواعد وإصدار العقوبات، ويحدد في قرار تشكيل اللجنة آلية عملها، وضوابط إصدار قراراتها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

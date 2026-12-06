@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-f8328ebfb6/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الترخيص من وزير",
+    "sentence": "أولاً: الموافقة على تعديل نظام الحراسة الأمنية المدنية الخاصة، الصادر بالمرسوم الملكي رقم (م/24) وتاريخ 8 /7/ 1426هـ، على النحو الآتي:أ- حذف الفقرتين (ب) و(ج) من المادة (الرابعة)، اللتين تنصان على ما يأتي:«ب- يصدر الترخيص من وزير الداخلية أو ممن ينيبه، وتُحدّد مدة الترخيص بخمس سنوات، ويجوز تجديده لمدة أو مدد مماثلة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f8328ebfb6/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "ب- إضافة مادة يكون ترتيبها (الرابعة مكرر) بالنص الآتي:المادة الرابعة مكرر:«1- يصدر وزير الداخلية –أو من ينيبه- الترخيص لمؤسسات وشركات الحراسات الأمنية المدنية الخاصة، والترخيص لمراكز التدريب التابعة للقطاع الخاص لتقديم الدورات التدريبية في مجالات الأمن والسلامة المرتبطة بالدفاع المدني والإطفاء.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f8328ebfb6/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الإجراءات اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f8328ebfb6/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وذلك وفق ما تحدده اللائحة من ضوابط وشروط.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f8328ebfb6/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الإجراءات اللازمة لذلك.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

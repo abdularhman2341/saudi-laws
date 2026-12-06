@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-21b8e92315/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "هـ- عزله أو استبداله بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-21b8e92315/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تُشكل في الهيئة",
+    "sentence": "1- تُشكل في الهيئة -بقرار من الرئيس- أمانة للجنة، ترتبط فنياً برئيس اللجنة وإدارياً بوكالة الهيئة للأنظمة والشؤون القانونية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-21b8e92315/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "لا تتجاوز عشرين مليون ريال سعودي، وتحدد العقوبة بما فيها قيمة الغرامة المالية تبعاً للمخالفة ومدى خطورتها في كل حالة على حدة وفقاً لما تحدده اللائحة من ضوابط.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-21b8e92315/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "1- تحدد مكافآت أعضاء اللجنة بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-21b8e92315/21/2",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "2- تحدد مكافآت أمين اللجنة والأمانة بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

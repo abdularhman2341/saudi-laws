@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-uqn-old-77757e5195/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "الترخيص: وثيقة تصدرها الوزارة تمكّن صاحبها من ممارسة نشاط إدارة مرافق الضيافة السياحية.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تنظّم اللائحة",
+    "sentence": "المادة الثانية:تنظّم اللائحة ممارسة نشاط إدارة مرافق الضيافة السياحية، وتحدد إجراءات الحصول على الترخيص اللازم لممارسته وضوابطه وشروطه، وتحدد الالتزامات المستمرة على المرخص له والأحكام العامة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "4- المستندات والوثائق المتعلّقة بآليات إدارة مرافق الضيافة السياحية وفقاً لما تحدده الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "المادة الثامنة:1- يجب أن يحتوي الترخيص على بيانات المرخص له، وفئته، وتاريخ إصداره وانتهائه، وأي معلومات أخرى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/2/3",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "2- بعد استيفاء ما تضمنته الفقرة (1) من هذه المادة تصدر الوزارة الترخيص المجدد، ويسري التجديد من تاريخ انتهاء الترخيص السابق ولمدة لا تتجاوز (3) سنوات.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "المادة الثالثة عشرة:يجوز بقرار من الوزير -أو من يفوّضه- الإعفاء من الاشتراطات المحددة في المادة (الخامسة) والفقرتين (4،3) من المادة (السادسة) من اللائحة وذلك وفقاً للاعتبارات الآتية:1- حاجة القطاع السياحي في المملكة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تعتمد بقرار من الوزير",
+    "sentence": "3- أي اعتبارات أخرى تعتمد بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "4- ما يصدر عن الوزارة من قرارات، وتعليمات، وتعاميم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-77757e5195/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر من الوزارة",
+    "sentence": "4- مراعاة التعليمات التي تصدر من الوزارة، بناءً على التنسيق المشترك بين الوزارة والجهات المختصة، بشأن ضوابط العمل وتنفيذ خطط التدريب الإدارية والتخصصية للعاملين.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

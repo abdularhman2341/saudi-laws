@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-e1493c121a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر من الهيئة",
+    "sentence": "تصريح الإبحار: تصريح يصدر من الهيئة السعودية للبحر الأحمر يسمح لليخت الزائر بالإبحار داخل النطاق الجغرافي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e1493c121a/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تُصدرها الهيئة",
+    "sentence": "7- يلتزم المالك أو الربّان بتعليمات السلامة التي تُصدرها الهيئة، والتقيد بتعليمات المرسى البحري السياحي والجهات المختصة وإجراءات السلامة عند التنقل أو الرسو في النطاق الجغرافي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e1493c121a/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "1- تصدر الهيئة الضوابط والإجراءات اللازمة لتنفيذ أحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e1493c121a/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "2- يلتزم جميع من تسري عليه أحكام هذه اللائحة بما تصدره الهيئة تنفيذاً لها.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e1493c121a/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر هذه اللائحة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e1493c121a/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بموجب قرار من مجلس إدارة الهيئة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e1493c121a/10/3",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "ويعتمد المجلس",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

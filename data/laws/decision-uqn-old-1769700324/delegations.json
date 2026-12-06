@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-1769700324/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدده الوزير",
+    "sentence": "الدائرة الجمركية: النطاق الذي يحدده الوزير في كل ميناء بحري أو جوي أو بري أو في أي مكان آخر يوجد فيه مركز للإدارة يرخص فيه بإتمام كل الإجراءات الجمركية أو بعضها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1769700324/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يحدد المحافظ",
+    "sentence": "2- يحدد المحافظ -بقرار منه- فئات الأسواق الحرة ومعايير تصنيفها والمدد التي يجوز عدم فرض المقابل المالي السنوي عنها، وفقاً للفئات المشار إليها.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1769700324/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تصدر هذه الوثيقة وتعدل بقرار من المجلس وتكون نافذة بعد مضي (30) ثلاثين يوماً من تاريخ نشرها في الجريدة الرسمية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

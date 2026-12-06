@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-ac77d7a8b2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة السعودية للمقاولين، الصادر بقرار مجلس الوزراء رقم (510) وتاريخ 23 /11/ 1436هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ac77d7a8b2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "أولاً: تعديل تنظيم الهيئة السعودية للمقاولين، الصادر بقرار مجلس الوزراء رقم (510) وتاريخ 23 /11/ 1436هـ، على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ac77d7a8b2/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "وتحدد اللائحة الإجراءات اللازمة لذلك وما يشترط في المرشحين.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ac77d7a8b2/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ج- عضو من ذوي الخبرة والاختصاص يصدر بتعيينه قرار من مجلس الوزراء، بناءً على ترشيح من رئيس المجلس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ac77d7a8b2/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ثانياً: إضافة ممثل من البرنامج الوطني لدعم إدارة المشروعات والتشغيل والصيانة في الجهات العامة إلى عضوية مجلس إدارة الهيئة السعودية للمقاولين، المنصوص عليه في الفقرة (1) من المادة (التاسعة) من تنظيم الهيئة السعودية للمقاولين، الصادر بقرار مجلس الوزراء رقم (510) وتاريخ 23 /11/ 1436هـ .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

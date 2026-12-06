@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-1da30b39f3/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار من الهيئة",
+    "sentence": "يجوز لمن صدر بشأنه قرار من الهيئة الاعتراض عليه وفقاً لما تقضي به قواعد عمل لجان الفصل في المخالفات والمنازعات الضريبية الصادرة بالأمر الملكي رقم (26040) وتاريخ 21 /4/ 1441هـ، وما يطرأ عليها من تعديلات أو أوامر.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1da30b39f3/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "2- للهيئة -حسب تقديرها- أن تصدر قراراً تفسيرياً لإيضاح المعالجة الزكوية لأي معاملة وفقاً لأحكام النظام واللائحة، من خلال قرار تفسيري يصدر لمن يقدم الطلب أو ينشر للعموم، ويبيِّن القرار التفسيري الفترة التي يسري عليها كما يكون إصدار القرار التفسيري وفقاً للأحكام والإجراءات التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1da30b39f3/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "6- الغرض من أي مستند تصدره الهيئة وفقاً لهذه المادة هو توضيح كيفية تطبيق أحكام النظام واللائحة على معاملة معينة تتضمن مجموعة محددة من الوقائع.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

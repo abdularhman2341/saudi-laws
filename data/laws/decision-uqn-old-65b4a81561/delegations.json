@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-65b4a81561/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "9- العضو المشترك: هو كل عضو مشترك في الصندوق من المؤسسين أو غيرهم، وتحدد اللائحة الأساسية مستويات العضوية للمشتركين (إن وجدت).",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-65b4a81561/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "2- تنحصر الخدمات التي يقدمها الصندوق على أعضائه المشتركين، وتحدد اللائحة الأساسية تلك الخدمات، ويجوز تقديم الخدمات إلى غيرهم ممن تحددهم اللائحة الأساسية شريطة موافقة المركز.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-65b4a81561/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددهم اللائحة",
+    "sentence": "2- تنحصر الخدمات التي يقدمها الصندوق على أعضائه المشتركين، وتحدد اللائحة الأساسية تلك الخدمات، ويجوز تقديم الخدمات إلى غيرهم ممن تحددهم اللائحة الأساسية شريطة موافقة المركز.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-65b4a81561/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "4- تصدر القواعد بقرار من المجلس، وتطبق بعد (30) يوماً من تاريخ صدورها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

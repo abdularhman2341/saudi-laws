@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-uqn-old-fa2a595233/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تعتمدها الهيئة",
+    "sentence": "9- المعايير: مجموعة من المقاييس والقواعد والضوابط المنظمة للعمليات والمهمات ذات العلاقة بالحكومة الرقمية التي تعتمدها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "13- الترخيص: وثيقة تصدرها الهيئة لشخص لتقديم الخدمات في مجال الحكومة الرقمية، نيابةً عن الجهة الحكومية، وفقاً للضوابط التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "13- الترخيص: وثيقة تصدرها الهيئة لشخص لتقديم الخدمات في مجال الحكومة الرقمية، نيابةً عن الجهة الحكومية، وفقاً للضوابط التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "٢- يكون المقر الرئيس للهيئة في مدينة الرياض، ولها أن تنشئ فروعاً ومكاتب داخل المملكة بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "6- متابعة التزام الجهات الحكومية بالقرارات والأوامر الصادرة في شأن التعاملات الحكومية الرقمية، وفق الأطر والمعايير التي تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة محافظ بالمرتبة الممتازة، يعين بناء على ترشيح الرئيس، ويكون هو المسؤول عن إدارة الهيئة وتسيير أعمالها، وتتركز مسؤولياته وصلاحياته في حدود ما ينص عليه التنظيم، وما يقرره المجلس، وله على وجه الخصوص، ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "4- الإشراف على سير العمل في الهيئة طبقاً للصلاحيات الممنوحة له وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/9/3",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تقضي به اللوائح",
+    "sentence": "9- تشكيل لجان عمل داخل الهيئة (دائمة أو مؤقتة) وفقاً لما تقضي به اللوائح والإجراءات المعتمدة لدى الهيئة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fa2a595233/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزود الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

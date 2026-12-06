@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-737a6e3ed4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بموجب الصلاحيات الممنوحة لهيئة تنظيم المياه والكهرباء (الهيئة) في المادة الرابعة من نظام الكهرباء، الصادر بالمرسوم الملكي ذي الرقم (م/44) والتاريخ 16 /5 /1442هـ، والمادتين الرابعة والخامسة من تنظيم الهيئة، الصادر بقرار مجلس الوزراء ذي الرقم (263) والتاريخ 14 /5 /1442هـ، أصدرت الهيئة هذه الوثيقة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-737a6e3ed4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "ج- يقوم المرخّص له بالتوزيع بتزويد الهيئة بتقارير دورية عن نتائج التفتيش الدوري، وفق ما تحدده الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

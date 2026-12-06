@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-93132ca4bc/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "8- يضع المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته عن بعد، بما في ذلك تحديد إجراءات الدعوة للاجتماعات وكيفية انعقادها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-93132ca4bc/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمؤسسة رئيس تنفيذي يعين بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية، ويكون هو المسؤول عن إدارة المؤسسة وتسيير أعمالها، وتنسيق العمل فيها، ويمارس الاختصاصات والصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-93132ca4bc/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدده له المجلس",
+    "sentence": "10- تمثيل المؤسسة أمام الغير والقضاء داخل المملكة وخارجها في نطاق ما يحدده له المجلس في هذا الشأن، وله تفويض غيره في ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-93132ca4bc/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "11- الاستعانة بالخبراء وبيوت الخبرة والمستشارين والشركات المتخصصة في مجال عمل المؤسسة بما يحقق أهدافها، وفقاً لضوابط يحددها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-93132ca4bc/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "وللرئيس التنفيذي تفويض بعض مهماته إلى من يراه من منسوبي المؤسسة وفق ما تحدده اللوائح المقرة من المجلس.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-93132ca4bc/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات المؤسسة ومعاملاتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

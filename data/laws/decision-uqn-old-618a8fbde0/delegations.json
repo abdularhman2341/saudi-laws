@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-618a8fbde0/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "الترخيص: وثيقة تصدرها الوزارة تمكّن صاحبها من ممارسة نشاط الاستشارات السياحية.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تنظم اللائحة",
+    "sentence": "المادة الثانية:تنظم اللائحة نشاط الاستشارات السياحية، وتحدد ضوابط الحصول على الترخيص اللازم لممارسته وشروطه ومتطلباته وإجراءاته، والالتزامات المستمرة الواجب اتباعها، والأحكام العامة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "ويصدر بقرار من الوزير",
+    "sentence": "ويصدر بقرار من الوزير -أو من يفوضه- فئات للترخيص -بنوعيه-، ويحدد القرار المؤهلات العلمية والخبرات العملية المطلوبة لكل فئة ومجاله وآليات تطبيقه، وينشر القرار في الموقع الإلكتروني الرسمي للوزارة ويعمل به من تاريخ نشره.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "المادة الثامنة:1- يجب أن يحتوي الترخيص على بيانات المرخص له، ونوع الترخيص وفئته، وتاريخ إصداره وانتهائه، وأي معلومة أخرى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/2/3",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تصدر الوزارة",
+    "sentence": "2- بعد استيفاء ما تضمنته الفقرة (1) من هذه المادة، تصدر الوزارة الترخيص المجدد، ويسري التجديد من تاريخ انتهاء الترخيص السابق لمدة لا تتجاوز (3) سنوات.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يعتمدها الوزير",
+    "sentence": "3- أي اعتبارات أخرى يعتمدها الوزير بقرار منه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "4- ما يصدر عن الوزارة من قرارات وتعليمات وتعاميم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-618a8fbde0/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر من الوزارة",
+    "sentence": "4- مراعاة التعليمات التي تصدر من الوزارة، بناءً على التنسيق المشترك بين الوزارة والجهات المختصة، في شأن ضوابط العمل وتنفيذ خطط التدريب الإدارية والتخصصية للعاملين.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

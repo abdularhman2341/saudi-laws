@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-09be4d42e0/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تعتمد الوزارة",
+    "sentence": "تعتمد الوزارة ملاءمة البرامج المهنية بحسب أنواع الإعاقات وشدتها، وتحدد القواعد التنفيذية الاشتراطات اللازمة لذلك، على أن يراعى الآتي:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-09be4d42e0/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يحدد الوزير",
+    "sentence": "2- يحدد الوزير بالاتفاق مع وزير العدل العمر الذي لا يجوز فيه لأي من الجنسين خدمة الجنس الآخر.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-09be4d42e0/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "تحدد الوزارة",
+    "sentence": "تحدد الوزارة المنشآت غير الحكومية التي يحوَّل الأشخاص ذوو الإعاقة إليها للاستفادة من برامجها استفادة كاملة أو جزئية وفق الاشتراطات المذكورة في القواعد التنفيذية، على أن يراعى في ذلك التغطية الجغرافية لأماكن إقامة الأشخاص ذوي الإعاقة وبما يتناسب مع احتياجاتهم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-09be4d42e0/37/1",
+    "num": "37",
+    "found_in": "text",
+    "phrase": "يشكل الوزير",
+    "sentence": "1- يشكل الوزير بقرار منه لجنة (أو أكثر ) للنظر في التظلمات التي تقدم للوزارة من القرارات الناتجة عن تطبيق اللائحة، على ألا يقل عدد أعضائها عن (ثلاثة) أعضاء، من مستشارين نظاميين، ومختصين في مجال البرامج الاجتماعية والبرامج المهنية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-09be4d42e0/37/2",
+    "num": "37",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "2- تحدد قواعد وإجراءات عمل اللجنة ومكافآت أعضائها بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-09be4d42e0/38/1",
+    "num": "38",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القواعد التنفيذية خلال (مائة وثمانين) يوماً من تاريخ صدور اللائحة، وتُنشر في موقع الوزارة الإلكتروني، ويُعمل بها من تاريخ العمل باللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-09be4d42e0/39/1",
+    "num": "39",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تحل اللائحة محل اللائحة الأساسية لبرامج تأهيل المعوقين، الصادرة بقرار مجلس الوزراء رقم (34) وتاريخ 10 /3/ 1400هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

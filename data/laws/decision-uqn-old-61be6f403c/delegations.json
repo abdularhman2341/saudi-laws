@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-61be6f403c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير التجارة رئيس مجلس إدارة الهيئة السعودية للمواصفات والمقاييس والجودة رقم (00072) وتاريخ 29 /02 /1443هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-61be6f403c/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الفحص الفني الدوري للمركبات الصادر بقرار مجلس الوزراء رقم (386) وتاريخ 11 /07 /1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

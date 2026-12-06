@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-8776347628/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمده المجلس",
+    "sentence": "التسجيل المهني: برنامج يعتمده المجلس لتسجيل العاملين في وظائف المحاسبة والمراجعة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8776347628/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "الشهادات المهنية: شهادة الزمالة والشهادات المهنية الأخرى التي تمنح لأي شخص يتقدم لنيلها وفقاً للقواعد التي يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8776347628/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يحدده المجلس",
+    "sentence": "1- وضع السياسات والاستراتيجيات واقتراح الأنظمة واللوائح ذات الصلة بالمهنة، وفق ما يحدده المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8776347628/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "2- يصدر المجلس ضوابط العضوية بما في ذلك ما يتعلق بمنحها وتعليقها وشطبها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8776347628/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "٣- تصدر قرارات المجلس بأغلبية أصوات الحاضرين على الأقل، فإذا تساوت الأصوات يرجح الجانب الذي صوت معه رئیس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8776347628/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "3- الهبات والتبرعات والمنح والوصايا وريع الأوقاف التي يقرر المجلس قبولها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8776347628/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يحددها المجلس",
+    "sentence": "6- الاشتراكات السنوية التي يحددها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

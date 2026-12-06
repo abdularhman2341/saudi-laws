@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-0f409e5217/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "1- يشكل المجلس برئاسة الوزير، وعضوية كل من:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f409e5217/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "5- يكون تعيين العضوين –المشار إليهما في الفقرة (ط)– مدة (ثلاث) سنوات قابلة للتجديد مرة واحدة بقرار من مجلس الوزراء بناءً على ترشيح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f409e5217/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "3- تصدر قرارات المجلس وتوصياته بأغلبية أصوات الأعضاء الحاضرين على الأقل، وفي حال تساوي الأصوات، يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f409e5217/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "8- يصدر المجلس القواعد والإجراءات المنظمة لعقد اجتماعاته وآليات اتخاذ توصياته وقراراته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f409e5217/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "يشكلها المجلس",
+    "sentence": "3- متابعة أعمال اللجان التي يشكلها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f409e5217/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس القرارات اللازمة لتنفيذ التنظيم.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,8 +7,11 @@
     "sentence": "يطبق هذا النظام على المرافق العامة التالية: المياه والمجاري وتصريف السيول والكهرباء والهاتف والطرق العامة والسكك الحديدية والمرافق الأخرى التي يصدر بتحديدها قرار من مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-1b6bc8e607",
+      "article": null
+    },
     "note": null
   },
   {
@@ -46,8 +49,11 @@
     "sentence": "يتم ضبط مخالفات هذا النظام وإثباتها والتحقيق فيها وفق الإجراءات التي تضعها لجنة تشكل من وزارة الداخلية ، ووزارة الشؤون البلدية والقروية ، ووزارة الزراعة والمياه ، ووزارة المواصلات ، ووزارة الصناعة والكهرباء ووزارة البرق والبريد والهاتف ، ويعتمدها وزير الداخلية .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-046b7e0055",
+      "article": null
+    },
     "note": null
   },
   {

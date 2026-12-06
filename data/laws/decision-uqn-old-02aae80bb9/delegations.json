@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-02aae80bb9/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير النقل والخدمات اللوجستية رقم (1327) وتاريخ 13 /10/ 1444هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-02aae80bb9/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "2- تنظيم الهيئة العامة للنقل الصادر بموجب قرار مجلس الوزراء رقم (٣٢٣) وتاريخ 14 /9/ 1434هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

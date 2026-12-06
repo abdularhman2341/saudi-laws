@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-472a76ca1b/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تشكَّل اللجنة في الأمانة العامة بقرار من الوزير، ويحدِّد القرار الصادر بتشكيلها تنظيم عملها وأمانتها، وتتولى دراسة طلبات إنشاء فروع الجامعات وترفع توصياتها إلى المجلس.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-472a76ca1b/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "1- دون الإخلال بأي جزاء أشد منصوص عليه نظاماً، تطبق على مخالفي اللوائح والقواعد والمعايير المنظمة لفروع الجامعات الأجنبية -التي يضعها المجلس أو التي يضعها الوزير- الجزاءات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-472a76ca1b/20/2",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يضعها الوزير",
+    "sentence": "1- دون الإخلال بأي جزاء أشد منصوص عليه نظاماً، تطبق على مخالفي اللوائح والقواعد والمعايير المنظمة لفروع الجامعات الأجنبية -التي يضعها المجلس أو التي يضعها الوزير- الجزاءات الآتية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-472a76ca1b/24/1",
+    "num": "24",
+    "found_in": "text",
+    "phrase": "يُصدر الوزير",
+    "sentence": "يُصدر الوزير القواعد التنفيذية لهذه اللائحة خلال (60) يوماً من موافقة المجلس عليها، ولمجلس الجامعة الأجنبية إقرار قواعد تنفيذية خاصة بها بما لا يتعارض مع هذه اللائحة وقواعدها التنفيذية.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

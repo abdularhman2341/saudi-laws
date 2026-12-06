@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-7b364f62f9/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "3 أ (15)أ- يستثنى من نطاق تطبيق الضريبة -كليًا أو جزئيًا- كلاً مما يأتي: 15- أي حالات أخرى يصدر بموجبها قرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7b364f62f9/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتعتمد بقرار من الوزير",
+    "sentence": "4  (د)د- للمحافظ اقتراح أية تعديلات على الحالات الموضحة بالفقرة (أ) من هذه المادة، واقتراح أية استثناءات بموجب الفقرة الثالثة عشرة من المادة الثالثة من هذه اللائحة وتعتمد بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7b364f62f9/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتعتمد بقرار من الوزير",
+    "sentence": "د- للمحافظ اقتراح أية تعديلات على الحالات الموضحة بالفقرة (أ) من هذه المادة، أو الحالات الموضحة بالفقرة (أ) من المادة الثالثة من هذه اللائحة، وتعتمد بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

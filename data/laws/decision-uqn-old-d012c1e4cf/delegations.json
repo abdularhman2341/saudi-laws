@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-d012c1e4cf/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "11- تحديد أولويات نقل التقنية الخاصة بصناعة الأدوية واللقاحات والأمصال وتطويرها، وبخاصة المضادة للفيروسات، وذلك بحسب الأولويات الصحية التي تحددها الهيئة، بالتنسيق مع الجهات ذات العلاقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d012c1e4cf/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "بقرار من مجلس الوزراء بناء على ترشيح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d012c1e4cf/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى بقرار من المجلس، ويحدد فيه أجره ومزاياه المالية الأخرى، يتولى إدارة شؤون الهيئة، وله على وجه خاص مايلي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d012c1e4cf/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "7- الصرف من الميزانية المعتمدة، واتخاذ الإجراءات المالية وفقاً للأنظمة ولما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d012c1e4cf/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "وللرئيس التنفيذي تفويض بعض اختصاصاته وصلاحياته إلى من يراه من منسوبي الهيئة، وفق ما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

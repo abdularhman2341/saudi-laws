@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-d33c07e2f3/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار محافظ الهيئة",
+    "sentence": "قرار محافظ الهيئة العامة للزكاة والدخل رقم (69877) وتاريخ 24 /11 /1444هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d33c07e2f3/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على لائحة الفوترة الإلكترونية الصادرة بقرار مجلس إدارة الهيئة رقم (2 -6 -20) وتاريخ 04 /04 /1442هـ، وبناءً على الفقرة (أ) من المادة السادسة من اللائحة المشار إليها.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

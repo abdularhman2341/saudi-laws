@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-1535c28be4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار  وزير",
+    "sentence": "قرار  وزير النقل والخدمات اللوجستية رقم (71 /45 /1) وتاريخ 01 /06/ 1445هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-1535c28be4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 14 /9/ 1434هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

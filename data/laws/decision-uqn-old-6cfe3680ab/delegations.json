@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-6cfe3680ab/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تُحدّد من الهيئة",
+    "sentence": "5/10 يجوز للمورِّد تقديم طلب جديد بعد زوال أسباب رفض طلب الحصول على إجراءات تقويم المطابقة الأول، وبعد إجراء التصحيحات اللازمة للأسباب التي أدت إلى الرفض، ودفع أي تكاليف إضافية تستدعي ذلك تُحدّد من الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6cfe3680ab/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يصدر عن الهيئة",
+    "sentence": "9/10  للهيئة فقط حق تفسير مواد هذه اللائحة، وعلى جميع المستفيدين من تطبيق هذه اللائحة الالتزام بما يصدر عن الهيئة من تفسيرات.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

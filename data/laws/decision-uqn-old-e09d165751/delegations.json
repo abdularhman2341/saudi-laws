@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-e09d165751/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير الضوابط والشروط والمتطلبات اللازمة للآتي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "1- يكون ضبط المخالفات المنصوص عليها في المادة (الرابعة) من اللائحة عن طريق موظفي المركز أو غيرهم، الذين يصدر بتسميتهم قرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "2- يصدر الوزير قراراً بتحديد إجراءات ضبط المخالفات، وإثباتها، والتحقيق فيها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "1- تكون بقرار من الوزير لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة) من موظفي المركز أو من غيرهم، على أن يكون من بينهم –على الأقل- مستشار قانوني أو شرعي، ويحدد القرار رئيس اللجنة ونائبه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "3- تصدر قواعد عمل اللجنة وإجراءاتها وتحديد مكافآت أعضائها، بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/6/3",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يعتمد الوزير",
+    "sentence": "4- يعتمد الوزير قرارات تلك اللجنة، ويجوز له أن يفوّض من يراه باعتماد القرارات الصادرة بإلغاء الترخيص أو بغرامة تقل قيمتها عن (100.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "4- مع مراعاة ما ورد في اللائحة من أحكام، يضع المركز جدولاً للمخالفات يشتمل على تصنيف لها وما يقابلها من عقوبات، على أن يراعى فيه التناسب بين المخالفة والعقوبة، ويصدر الجدول بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e09d165751/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القرارات اللازمة لتنفيذ أحكام اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

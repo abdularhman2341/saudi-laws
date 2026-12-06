@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-bd574a0c67/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "علامة الجودة: علامة تدل على أن خصائص المنتَج تحقق متطلبات أعلى فنياً من متطلبات المواصفات، أو تحقق متطلبات أخرى تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bd574a0c67/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "الترخيص: شهادة مطابقة تصدرها الهيئة للمنشأة، بحيث يحق لها -بموجب هذه الشهادة- استعمال علامة الجودة على المنتجات والسلع المرخص لها، وذلك للدلالة على استيفاء المنشأة لمتطلبات هذه اللائحة وإجراء المنح المحدد، وأن المنتجات والسلع المرخص لها مطابقة للمواصفات القياسية و/أو اللوائح الفنية ذات العلاقة، استناداً إلى تقارير الاختبار التي أُجريت عليها، وأن المنشأة لديها نظام إدارة فعّال يضمن استمرار إنتاج المنتجات والسلع بالجودة المطلوبة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bd574a0c67/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "3- أن يكون بيع المواصفة والوثيقة ذات الصلة وفقاً للأسعار التي تحددها الهيئة ويلتزم الطرف المفوض له بعدم البيع بسعر أقل إلا بعد الحصول على موافقة كتابية من الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bd574a0c67/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "يحق للهيئة سحب ترخيص استخدام علامة الجودة أو تعليقه في الحالات التي تحددها اللائحة العامة لعلامة الجودة السعودية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bd574a0c67/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يتولى المفتشون المعينون بقرار من المجلس مجتمعين أو منفردين، ضبط مخالفات أحكام النظام واللوائح ولهم على وجه الخصوص القيام بالتالي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bd574a0c67/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "تعد الهيئة دليلاً للمواصفات ليكون مرجعاً لكل ما يتعلق بها على أن يحدث بشكل دوري، ويعتمد الدليل وتحديثاته بقرار من المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-bd574a0c67/23/1",
+    "num": "23",
+    "found_in": "text",
+    "phrase": "تعتمد اللائحة",
+    "sentence": "تعتمد اللائحة من قبل المجلس وتُنشر في الجريدة الرسمية، وتكون نافذة من تاريخ نشرها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-86ac0dd3b8/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده الوزارة",
+    "sentence": "نقطة الدخول: المنفذ الحدودي للمملكة الذي تحدده الوزارة لإدخال الشحنة من خلاله.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-86ac0dd3b8/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "مع عدم الإخلال بمتطلبات استيراد المنتجات النباتية المنصوص عليها في نظام (قانون) الحجر الزراعي لدول مجلس التعاون لدول الخليج العربية ولائحته التنفيذية، والقرارات التي تصدرها الوزارة، يجب على المستورد الذي يرغب في استيراد (خضروات أو فواكه طازجة) إلى المملكة، التقدم للوزارة (إلكترونياً) بطلب الحصول على ترخيص استيراد، وذلك وفق الاشتراطات التالية:",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-86ac0dd3b8/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "5- يحق للوزارة وكذلك هيئة الغذاء والدواء سحب عينات من الشحنة في منفذ الدخول وإخضاعها للفحوصات في المختبرات المعتمدة داخل أو خارج المملكة التي تحددها الوزارة أو الهيئة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

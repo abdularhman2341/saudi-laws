@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-5df1252f7f/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "تهدف هذه الضوابط إلى تنظيم تشغيل الأنشطة السياحية البيئية في محمية الملك عبدالعزيز الملكية بما يساهم في تنشيط السياحة البيئية استناداً إلى الترتيبات التنظيمية لمجلس المحميات الملكية وهيئات تطوير المحميات الملكية، الصادر بموجب قرار مجلس الوزراء رقم (437) وتاريخ 1/ 7 /1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5df1252f7f/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "4- يتعهد طالب التصريح بالالتزام باستيفاء المكافئ البيئي، الذي تحدده الهيئة وآلية تطبيقه حسب نوع النشاط وبناء على مخرجات دراسة تقييم الأثر البيئي المقدمة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5df1252f7f/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "1- تصدر الهيئة التصريح للأنشطة السياحية التالية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-5df1252f7f/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "4- إشعال النار في الأماكن المخصصة لها، والتي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

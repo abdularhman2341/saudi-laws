@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-eeccd40253/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من المحافظ",
+    "sentence": "ب- أن يكون العميل شخصاً اعتبارياً، أو شخصاً طبيعياً وفق ضوابط تصدر بقرار من المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eeccd40253/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "تخضع لضريبة القيمة المضافة بنسبة الصفر بالمائة التوريدات إلى البعثات الدبلوماسية من الموردين المؤهلين، وتحدد آلية التطبيق وضوابط وشروط اعتبار الموردين مؤهلين لأغراض هذه المادة بقرار من المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eeccd40253/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتصدر بقرار من مجلس الإدارة",
+    "sentence": "2- وفقاً للأحكام الواردة في الاتفاقية والنظام، لوزير المالية تخويل السماح لحكومات أجنبية ومنظمات دولية وهيئات وبعثات دبلوماسية كأشخاص مخولين بطلب استرداد الضريبة المتكبدة على السلع والخدمات في المملكة، وتعد قائمة بأسماء هؤلاء الأشخاص وتصدر بقرار من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eeccd40253/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار تفسيري تصدره الهيئة",
+    "sentence": "5- أي رأي أو قرار تفسيري تصدره الهيئة وفقاً لهذه المادة لن يكون ملزماً للهيئة أو لأي شخص خاضع للضريبة فيما يتعلق بأي معاملة يجريها الشخص الذي طلب الرأي أو القرار أو يجريها أي شخص آخر.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

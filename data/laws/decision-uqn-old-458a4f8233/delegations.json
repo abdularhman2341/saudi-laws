@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-458a4f8233/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "وبقرار من المجلس",
+    "sentence": "تتمتع الهيئة بالشخصية الاعتبارية العامة والاستقلال المالي والإداري، وترتبط تنظيمياً برئيس مجلس الشؤون الاقتصادية والتنمية، ويكون مقرها الرئيس في مدينة الرياض، ولها -بحسب الحاجة وبقرار من المجلس- إنشاء فروع أو مكاتب داخل المملكة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-458a4f8233/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "على أن يكون إعدادها وفق العناصر والمرتكزات والمعايير التي تضعها الهيئة ودون إخلال بما ورد في الفقرة (4) من هذه المادة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-458a4f8233/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "قرار من مجلس الوزراء بناءً على اقتراح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-458a4f8233/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى بقرار من المجلس بناء على ترشيح من الرئيس، ويحدد القرار أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الهيئة وتسيير أعمالها ومسؤولياتها في حدود ما ينص عليه التنظيم واللوائح الصادرة بناءً عليه، وما يقرره المجلس، وله على وجه الخصوص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-458a4f8233/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يعين ويعفى بقرار من المجلس بناء على ترشيح من الرئيس، ويحدد القرار أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الهيئة وتسيير أعمالها ومسؤولياتها في حدود ما ينص عليه التنظيم واللوائح الصادرة بناءً عليه، وما يقرره المجلس، وله على وجه الخصوص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-458a4f8233/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

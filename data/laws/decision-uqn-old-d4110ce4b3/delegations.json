@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-d4110ce4b3/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبناءً على المادتين (الرابعة) و(الخامسة) من تنظيم الهيئة الصادر بقرار مجلس الوزراء ذي الرقم (263) وتاريخ 14 /5/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d4110ce4b3/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الإدارة",
+    "sentence": "وبناءً على المادة (13) من اللائحة التنفيذية لنظام الكهرباء فيما يتعلق بمهمات الهيئة الصادرة بقرار مجلس الإدارة ذي الرقم (02 /43) وتاريخ 13 /4/ 1443هـ.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d4110ce4b3/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "ثالثاً: إلغاء العمل بمقابل الإيصال المعتمد بموجب قرار مجلس إدارة الهيئة ذي الرقم (3 /28 /34) وتاريخ 24 /1/ 1434هـ.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

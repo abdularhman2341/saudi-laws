@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "شهادة تسجيل اليخت: وثيقة تصدر من الهيئة العامة للنقل تثبت اكتمال تسجيل اليخت واكتسابها الجنسية السعودية بعد استيفاء شروط واجراءات التسجيل.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "وثيقة تصدر من الهيئة العامة للنقل تتضمن صلاحية الواسطة البحرية للملاحة البحرية في النطاق الجغرافي، بعد استيفائها كافة متطلبات الأمن والسلامة والاشتراطات البيئية اللازمة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "الترخيص الفني (السياحي والترفيهي): وثيقة تصدر من الهيئة تسمح للواسطة البحرية بالدخول والإبحار والتنقل داخل النطاق الجغرافي لغرض السياحة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "تصريح رحلة سياحية: موافقة مكتوبة دورية تصدر من الهيئة بحيث تسمح للواسطة البحرية من التنقل بين الوجهات، والغرض منه التأكد من اتباع إجراءات الأمن والسلامة، على أن يتضمن التصريح معلومات الواسطة البحرية، محدداً به المدة الزمنية وتاريخ الرحلة، ومواقع ومسارات  وأنشطة الرحلة، مع تحديد نقطة الذهاب والعودة، وكذلك تحديد الطاقم والركاب والغرض من الرحلة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تصدر هذه اللائحة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها، سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/18/2",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بموجب قرار من مجلس إدارة الهيئة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها، سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2f45ff3ac5/18/3",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "ويعتمد المجلس",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها، سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

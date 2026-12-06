@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-dd5b6f9084/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "د- أي حالة أخرى تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd5b6f9084/31/1",
+    "num": "31",
+    "found_in": "text",
+    "phrase": "وتُصدر الهيئة",
+    "sentence": "1- مع مراعاة المادة (الرابعة عشرة) من النظام يحظر على المحاسب القانوني صرف المبلغ المحتفظ به في حساب الضمان، إذا تبيَّن للمكتب الاستشاري، أو المشتري، أو المستأجر، وجود عيوب في الإنشاءات أو التشطيب، بموجب تقرير من خبير مرخص نظاماً، وتُصدر الهيئة قراراً بإصلاح العيوب.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd5b6f9084/36/1",
+    "num": "36",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "1- تصدر الهيئة دليلاً فنياً لمعالجة المشروعات العقارية المتأخرة والمتعثرة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd5b6f9084/38/1",
+    "num": "38",
+    "found_in": "text",
+    "phrase": "تشكل الهيئة",
+    "sentence": "1- تشكل الهيئة لجنة متخصصة للإشراف على معالجة المشروعات العقارية المتأخرة والمتعثرة، ولها الاستعانة بالخبراء لدعم اللجنة بالخبرة اللازمة، ويكون للجنة كامل الاختصاصات المقررة في النظام واللائحة، والدليل الفني لمعالجة المشروعات العقارية المتأخرة والمتعثرة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd5b6f9084/42/1",
+    "num": "42",
+    "found_in": "text",
+    "phrase": "بقرار من الهيئة",
+    "sentence": "1- يتولى مسؤولو الضبط الذين يصدر تعيينهم بقرار من الهيئة، ضبط مخالفات أنشطة البيع أو التأجير على الخارطة وممارساتها، التي لا تتفق مع أحكام النظام واللائحة؛",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd5b6f9084/48/1",
+    "num": "48",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس جدولاً للمقابل المالي الذي تتقاضاه الهيئة لما تقدمه من خدمات بناءً على أحكام النظام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

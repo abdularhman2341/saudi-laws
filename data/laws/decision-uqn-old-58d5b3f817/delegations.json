@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-58d5b3f817/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "المادة الخامسة: المركز الرئيس للشركةيقع مركز الشركة الرئيس في مدينة الرياض في المملكة، ويجوز أن تُنشأ لها فروع أو مكاتب أو توكيلات داخل المملكة أو خارجها بقرار من مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58d5b3f817/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "المادة السابعة عشرة: صلاحيات رئيس مجلس الإدارة والنائب والعضو المنتدب والرئيس التنفيذي وأمين السر1- يعين مجلس الإدارة من بين أعضائه رئيساً ونائباً للرئيس، ويحدد مجلس الإدارة بقرار منه سلطات الرئيس وصلاحياته، ويحل نائب الرئيس محل رئيس المجلس عند غيابه ويمارس صلاحياته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58d5b3f817/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "3- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين أو الممثلين فيه على الأقل، وعند التساوي يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58d5b3f817/4/3",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار مجلس الوزراء",
+    "sentence": "المادة الحادية والعشرون:الجمعية التأسيسيةتنعقد الجمعية التأسيسية خلال خمسة وأربعين يوماً من تاريخ قرار مجلس الوزراء بالترخيص بتأسيس الشركة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-58d5b3f817/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "ويضع المجلس",
+    "sentence": "ويضع المجلس هذه الوثائق تحت تصرف مراجع الحسابات قبل الموعد المحدد لانعقاد الجمعية العامة بخمسة وأربعين يوماً على الأقل.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

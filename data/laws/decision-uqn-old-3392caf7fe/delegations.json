@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-3392caf7fe/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "المادة الرابعة عشرة:يصدر وزير العدل بالتنسيق مع رئيس المجلس الأعلى للقضاء ما يلزم في شأن إجراءات الاعتراض على قرار الإدارة المختصة بتحديد مبلغ التكاليف القضائية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-3392caf7fe/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "المادة السادسة عشرة:يصدر وزير العدل ما يلزم من قرارات لتنفيذ أحكام اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

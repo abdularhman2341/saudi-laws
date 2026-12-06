@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-fd718d19da",
+  "title": "اعتماد تحديث (89) مواصفة قياسية سعودية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/04/22",
+  "published_hijri": null,
+  "instruments": [
+    "2024-10-25"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=26676",
+    "sha256": "57d2fd90e0bfcfafab446e3ff1cd40f19a1869d2c13af04528a69273279752f9",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

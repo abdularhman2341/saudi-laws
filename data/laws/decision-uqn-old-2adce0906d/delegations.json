@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-2adce0906d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرهــا الهيئة",
+    "sentence": "الترخيــص: وثيقــة تصدرهــا الهيئة تمكن صاحبها من ممارسة نشاط خدمات تنظيم الرحلات البحرية السياحية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "2- تقوم الهيئة بإصدار أو تجديد أو إلغاء التراخيص اللازمة لمنظم الرحلات البحرية السياحية في النطاق الجغرافي وفق المتطلبات والاشتراطات التي تضعها الهيئة على ألا يخل ذلك باستكمال المتطلبات والاشتراطات المعتمدة لدى الجهات المعنية الأخرى.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر عن الهيئة",
+    "sentence": "4- تمكيـن مفتـش السياحة من أداء مهماته المنصوص عليها فيما يصدر عن الهيئة من قرارات، وتعليمات، وتعاميم، والنظام ولوائحه، والتعاون معه، وتقديم التسهيلات له.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "1- تصدر الهيئة الضوابط والإجراءات اللازمة لتنفيذ أحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "2- يلتزم جميع من تسري عليهم أحكام هذه اللائحة بما تصدره الهيئة تنفيذاً لها.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر هذه اللائحة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بموجب قرار من مجلس إدارة الهيئة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2adce0906d/9/3",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "ويعتمد المجلس",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

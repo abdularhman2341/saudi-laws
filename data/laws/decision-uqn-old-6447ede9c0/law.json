@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-6447ede9c0",
+  "title": "كود مشارع البنية التحية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/08/08",
+  "published_hijri": null,
+  "instruments": [
+    "2025-02-07"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=26982",
+    "sha256": "976ab2aa1763514edff1f91ae8c02c77b307a0a621e378b0b13897f00c8ab5bc",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

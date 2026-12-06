@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-38e1cee707/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير بناءً على توصية من السلطة المختصة قراراً بتشكيل لجنة أو أكثر لتسجيل المبيدات، مكونة من المؤهلين علمياً ومن الجهات ذات العلاقة ويحدد آلية عملها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38e1cee707/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "يصدر قرار من الوزير",
+    "sentence": "- في حالة موافقة السلطة المختصة على منح ترخيص تصنيع أو تجهيز المبيدات، يصدر قرار من الوزير أو رئيس السلطة المختصة بتوصية من السلطة المختصة بإصدار قرار بالترخيص، وتتولى إخطار صاحب الطلب كتابياً بذلك.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38e1cee707/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "- يصدر الوزير المختص بناءً على توصية من السلطة المختصة قراراً بالحدود القصوى لمتبقيات المبيدات المختلفة على المحاصيل.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38e1cee707/27/2",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "- يصدر الوزير بناءً على توصية السلطة المختصة، قراراً يمنع المنتجات النباتية والحيوانية التي تحتوي على متبقيات مبيدات أعلى من المعدل المسموح به من بيعها بالأسواق أو المحلات التجارية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38e1cee707/52/1",
+    "num": "52",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "- يصدر الوزير قراراً باعتماد هذه اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

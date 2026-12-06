@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-a8d94ba223/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يحدد الوزير",
+    "sentence": "يحدد الوزير عدد أعضاء مجالس إدارات الغرف بحسب عدد المشتركين في كل غرفة، وذلك وفق ما يأتي:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8d94ba223/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من الوزير",
+    "sentence": "1- تشكل بقرار من الوزير يصدر قبل (خمسة) أشهر على الأقل من انتهاء مدة مجلس إدارة الغرفة لجنة الانتخابات من ثلاثة أعضاء: اثنين من الوزارة، وواحد من اتحاد الغرف؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8d94ba223/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من الوزير",
+    "sentence": "تشكل بقرار من الوزير لجنة الاعتراضات والطعون من ثلاثة أعضاء من الوزارة، يكون أحدهم على الأقل متخصصاً في الأنظمة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8d94ba223/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "لا يجوز إعادة الانتخابات إلا بقرار من الوزير بناءً على أسباب موجبة لذلك.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8d94ba223/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "يحدد قرار الوزير",
+    "sentence": "يحدد قرار الوزير الصادر بتشكيل مجلس إدارة الغرفة بداية دورة المجلس المنصوص عليها في الفقرة (1) من المادة (الحادية عشرة) من النظام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8d94ba223/41/1",
+    "num": "41",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "1- ينشأ بالوزارة قاعدة بيانات لكل غرفة، تتضمن: اسم الغرفة، ونسخة القرار الصادر بإنشائها، ومقرها، ونطاق اختصاصها، وفروعها (إن وجدت)، وعدد المشتركين بنهاية كل سنة مالية، وأسماء أعضاء مجلس إدارتها، وأي بيانات أخرى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8d94ba223/44/1",
+    "num": "44",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "1- يعد اتحاد الغرف معايير لتقييم أداء الغرف تعتمدها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

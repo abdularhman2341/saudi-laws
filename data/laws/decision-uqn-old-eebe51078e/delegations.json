@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-eebe51078e/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من رئيس المجلس",
+    "sentence": "1- يكون للأكاديمية مجلس أمناء برئاسة الوزير، وعضوية أحد عشر من المتخصصين من ذوي الخبرة في المجالات ذات العلاقة باختصاصات الأكاديمية، يصدر بتعيينهم قرار من رئيس المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eebe51078e/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "1- يكون للأكاديمية مدير يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد قرار التعيين أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الأكاديمية، وتتركز مسؤولياته في حدود ما تنص عليه الترتيبات وما يقرره المجلس، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eebe51078e/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "1- يكون للأكاديمية مدير يعين في منصبه ويعفى منه بقرار من المجلس، ويحدد قرار التعيين أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الأكاديمية، وتتركز مسؤولياته في حدود ما تنص عليه الترتيبات وما يقرره المجلس، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eebe51078e/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "د- تعيين العاملين في الأكاديمية والإشراف عليهم وإنهاء خدماتهم، وفقاً لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eebe51078e/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة، يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الأكاديمية ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

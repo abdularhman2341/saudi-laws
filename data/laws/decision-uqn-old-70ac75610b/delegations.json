@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-70ac75610b/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده ”هذه اللائحة",
+    "sentence": "2- تقوم الجهات ذات العلاقة بتعيين الجهات المقبولة من الهيئة حسب الاختصاص ووفق مجال القبول المحدد وذلك وفق ما تحدده ”هذه اللائحة“ والأحكام التفصيلية الصادرة عن هذه الجهات.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-70ac75610b/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "1- يجب تقديم طلب القبول بالشكل والطريقة التي تحددها الهيئة، بما في ذلك إلكترونياً، ويعتبر هذا الطلب بمثابة إقرار من جانب جهة التفتيش بالتزاماتها وفق اللوائح الصادرة عن الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-70ac75610b/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تصدر هذه اللائحة",
+    "sentence": "4- تصدر هذه اللائحة بقرار من وزير التجارة رئيس مجلس إدارة الهيئة ولا تعدل إلا بنفس الآلية التي صدرت بها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-70ac75610b/18/2",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "4- تصدر هذه اللائحة بقرار من وزير التجارة رئيس مجلس إدارة الهيئة ولا تعدل إلا بنفس الآلية التي صدرت بها.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

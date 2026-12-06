@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-11df35a3e4/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر بتشكيل المجلس",
+    "sentence": "2- يصدر بتشكيل المجلس قرار من رئيس مجلس الهيئة، ويحدد القرار رئيس المجلس ونائبه، على أن يكون أحدهما من ممثلي الهيئة والآخر من ممثلي البنك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-11df35a3e4/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار من رئيس مجلس الهيئة",
+    "sentence": "2- يصدر بتشكيل المجلس قرار من رئيس مجلس الهيئة، ويحدد القرار رئيس المجلس ونائبه، على أن يكون أحدهما من ممثلي الهيئة والآخر من ممثلي البنك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-11df35a3e4/4/3",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "ويحدد القرار رئيس المجلس",
+    "sentence": "2- يصدر بتشكيل المجلس قرار من رئيس مجلس الهيئة، ويحدد القرار رئيس المجلس ونائبه، على أن يكون أحدهما من ممثلي الهيئة والآخر من ممثلي البنك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-11df35a3e4/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للأكاديمية رئيس تنفيذي يعيَّن في منصبه ويعفى منه بقرار من المجلس، ويُحدّد قرار التعيين أجره ومزاياه المالية، ويعدّ المسؤول عن إدارة شؤون الأكاديمية، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-11df35a3e4/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للأكاديمية رئيس تنفيذي يعيَّن في منصبه ويعفى منه بقرار من المجلس، ويُحدّد قرار التعيين أجره ومزاياه المالية، ويعدّ المسؤول عن إدارة شؤون الأكاديمية، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم وما يقرره المجلس، ويتولى الاختصاصات والمهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-11df35a3e4/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويُحدد المجلس",
+    "sentence": "لتدقيق حسابات الأكاديمية ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويُحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-11df35a3e4/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "يحلّ التنظيم محل الترتيبات التنظيمية للأكاديمية المالية، الصادرة بقرار مجلس الوزراء رقم (٥٣٨) وتاريخ 1441/8/21هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

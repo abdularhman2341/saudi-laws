@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-70d05c8efd/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبناءً على الفقرة (ج) من الفقرة (1) من المادة الخامسة من تنظيم هيئة تنظيم المياه والكهرباء الصادر بقرار مجلس الوزراء ذي الرقم (263) وتاريخ 14 /5/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-70d05c8efd/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "وبناءً على الفقرة (1) من المادة الخامسة عشرة من اللائحة التنفيذية لنظام الكهرباء فيما يتعلق بمهمات هيئة تنظيم المياه والكهرباء، الصادرة بموجب قرار مجلس إدارة الهيئة ذي الرقم (02 /43) وتاريخ 13 /4/ 1443هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-c86433b456/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "يشكل المجلس برئاسة الوزير وعضوية كل من:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c86433b456/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "2- تصدر قرارات المجلس وتوصياته بأغلبية أصوات الحاضرين من أعضاء المجلس على الأقل، وعند تساوي الأصوات يرجح الجانب الذي صوّت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

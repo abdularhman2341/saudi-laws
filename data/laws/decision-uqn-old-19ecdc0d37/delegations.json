@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-19ecdc0d37/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "استناداً إلى المادة (24) والمادة (25) من اللائحة التنفيذية لنظام إدارة النفايات، والصادرة بقرار معالي وزير البيئة والمياه والزراعة رقم 332291 /1/ 1443 وتاريخ 18 /10/ 1443هـ، يحقّ للمركز أن يعفي -مع مراعاة الأنظمة القائمة- بعض أنشطة إدارة النفايات من بعض شروط أو متطلبات الرخصة أو التصريح في نطاق جغرافي محدد أو لمدة مؤقتة أو من المقابل المالي المحدد لهذا النشاط.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-19ecdc0d37/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "8-  يصدر قرار الإعفاء من بعض شروط أو متطلبات الرخصة أو المقابل المالي لها أو التصريح بمبادرة أو نشاط ما بقرار من الوزير أو من يفوضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-19ecdc0d37/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تعتمد الموافقة من وزير",
+    "sentence": "تعتمد الموافقة من وزير البيئة والمياه والزراعة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

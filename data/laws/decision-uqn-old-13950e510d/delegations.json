@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-13950e510d/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "أ- العضو العادي: هو الذي يلتزم بسداد رسوم العضوية العادية وفق ما تحدده اللائحة الأساسية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-13950e510d/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "تحدد اللائحة الأساسية حقوق فئات العضوية في الجمعية على ألا تقل عن الحقوق التالية:",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-13950e510d/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار مجلس الإدارة",
+    "sentence": "ج- تزويد المركز بنسخة من قرار مجلس الإدارة الخاص بمنح العضوية الفخرية في المجلس أو سحبها مشتملاً على أسماء الأعضاء الفخريين، وصفاتهم، ومبررات ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-13950e510d/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "قرار من قبل المجلس",
+    "sentence": "تشكل لجنة دائمة في المركز تسمى (لجنة الطعون والتظلمات الانتخابية)، مكونة من ثلاثة أعضاء برئاسة مستشار شرعي أو قانوني، ويصدر قرار من قبل المجلس بتسمية أعضاء هذه اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

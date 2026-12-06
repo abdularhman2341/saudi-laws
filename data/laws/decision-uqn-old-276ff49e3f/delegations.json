@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-276ff49e3f/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر هذه اللائحة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-276ff49e3f/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بموجب قرار من مجلس إدارة الهيئة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-276ff49e3f/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "ويعتمد المجلس",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد المجلس أي تعديلات عليها سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

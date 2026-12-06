@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-b1872aee38/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس إدارة الهيئة",
+    "sentence": "قرار مجلس إدارة الهيئة السعودية للمقيّمين المعتمدين رقم (4/ 40/م/23) وتاريخ 06 /01/ 1445هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b1872aee38/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "وبعد الاطلاع على قواعد برامج التعليم المهني المستمر، الصادرة بقرار المجلس رقم (2/ 33/م/21) وتاريخ 26 /2/ 1443هـ.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

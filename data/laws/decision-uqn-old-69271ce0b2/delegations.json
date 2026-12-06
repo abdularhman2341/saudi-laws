@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-uqn-old-69271ce0b2/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحددها قرارات المجلس",
+    "sentence": "4- أي أسباب أخرى تحددها قرارات المجلس، أو المعايير، أو الأدلة الإجرائية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "1- تحدد الهيئة معايير الاعتراف بالمؤهلات الصحية ومعادلتها مهنياً، وفق إطار الكفايات المهنية المعتمد في الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تعتمدها الهيئة",
+    "sentence": "3- تقبل الهيئة البرامج الصحية التعليمية أو التدريبية، على أن تُقدم البرامج في مراكز تدريبية تعتمدها الهيئة أو تعتمدها جهة أخرى تعترف بها الهيئة، شريطة أن يتوفر في هذه البرامج التدريب المحقق للحد الأدنى من الكفايات المهنية التي تحققها برامج الهيئة أو برامج وطنية تعادلها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/9/3",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "قرار من الهيئة",
+    "sentence": "كتغيير جسيم في المناهج أو البرامج التدريبية، ولا يؤثر ذلك على الممارسين الصحيين المسجلين مسبقاً بناءً على تلك المؤهلات قبل صدور قرار من الهيئة بالإلغاء.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "5- أي شروط أخرى تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يضع المجلس",
+    "sentence": "3- يضع المجلس ضوابط منح العضوية الفخرية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/27/2",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "4- تُمنح العضوية الفخرية بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "1- حق الترشح لمجالس ولجان الهيئة وفق الضوابط التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-69271ce0b2/38/1",
+    "num": "38",
+    "found_in": "text",
+    "phrase": "يحدد المجلس",
+    "sentence": "4- يحدد المجلس الفئات المعفاة من الرسوم والمقابلات المالية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

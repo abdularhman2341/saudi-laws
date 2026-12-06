@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-51dc5845db/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "رمز المخالفة: VN5001130تصنيف المخالفة: الترخيص والتصنيفبند المخالفة: عدم التزام المرخص له بما يصدر عن الوزارة من قرارات، وتعليمات، وتعاميم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-51dc5845db/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "رمز المخالفة: VN5002165تصنيف المخالفة: جودة الخدمة المقدمةبند المخالفة: عدم الرد على الاستفسارات والشكاوى المتعلقة بالخدمات المقدمة وفق المدة التي تحددها الوزارة",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-51dc5845db/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الوزارة",
+    "sentence": "رمز المخالفة: VN5004209تصنيف المخالفة: كفاءة العاملينبند المخالفة: عدم التقيد بالتعليمات التي تصدر من الوزارة، بناءً على التنسيق المشترك بين الوزارة والجهات المختصة، بشأن ضوابط العمل.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

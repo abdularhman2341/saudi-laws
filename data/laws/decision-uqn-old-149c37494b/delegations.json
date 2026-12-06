@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-149c37494b/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدره مجلس إدارة الهيئة",
+    "sentence": "7- يجب على مقدم الطلب إيداع المقابل المالي المقرر إلى حساب الهيئة لإصدار تصريح التأجير، وفقاً لما يصدره مجلس إدارة الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-149c37494b/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "1- تصدر الهيئة الضوابط والإجراءات اللازمة لتنفيذ أحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-149c37494b/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "2- تصدر الهيئة اللائحة والضوابط والإجراءات اللازمة للأشخاص ذوي الإعاقة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-149c37494b/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "3- يلتزم جميع من تسري عليهم أحكام هذه اللائحة بما تصدره الهيئة تنفيذاً لها.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-149c37494b/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدر هذه اللائحة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد أي تعديلات عليها، سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-149c37494b/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بموجب قرار من مجلس إدارة الهيئة",
+    "sentence": "تصدر هذه اللائحة بموجب قرار من مجلس إدارة الهيئة، ويعتمد أي تعديلات عليها، سواءً بالحذف أو الإضافة أو الإلغاء.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

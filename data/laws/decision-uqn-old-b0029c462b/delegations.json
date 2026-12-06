@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-b0029c462b/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير النقل والخدمات اللوجستية رقم (1 /1067) وتاريخ 15 /02 /1446هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b0029c462b/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 14 /4 /1434هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b0029c462b/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على اللائحة المنظمة لنشاط وسيط الشحن (الخدمات اللوجستية) الصادرة بقرار معالي وزير النقل والخدمات اللوجستية رقم (548) وتاريخ 28 /3 /1443هـ.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b0029c462b/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "أولاً: تعديل المادة الرابعة والعشرين من اللائحة المنظمة لنشاط وسيط الشحن (الخدمات اللوجستية) لتكون بالنص الآتي: «يحق لكل ذي مصلحة خلال (60) يوماً من تاريخ إشعار المخالف بالمخالفة الاعتراض أمام الهيئة، ويحق له التظلم من قرار الهيئة أمام المحكمة الإدارية خلال (60) يوماً من تاريخ الإشعار بالقرار».",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

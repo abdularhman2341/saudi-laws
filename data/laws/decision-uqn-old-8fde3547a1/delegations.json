@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-8fde3547a1/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم هيئة تنظيم الكهرباء والإنتاج المزدوج، الصادر بقرار مجلس الوزراء رقم (154) وتاريخ 1428/5/4هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8fde3547a1/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يضع وزير",
+    "sentence": "2- تحل وزارة البيئة والمياه والزراعة محل هيئة تنظيم المياه والكهرباء في ممارسة الصلاحيات والاختصاصات والحقوق والواجبات ذات العلاقة بتنظيم قطاع المياه الواردة في تنظيم الهيئة ما عدا أنشطة الإنتاج المزدوج، على أن يضع وزير البيئة والمياه والزراعة الترتيبات التنفيذية اللازمة لذلك.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-3ee866f124/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجوز تمديد المهلة المشار إليها في هذه الفقرة بقرار من مجلس الوزراء بناءً على اقتراح من رئيس مجلس إدارة هيئة الزكاة والضريبة والجمارك.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-3ee866f124/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ويجوز تمديد هذه المهلة بقرار من مجلس الوزراء بناءً على اقتراح من رئيس مجلس إدارة هيئة الزكاة والضريبة والجمارك.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-2eb023a813/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تشكل في الهيئة",
+    "sentence": "«تشكل في الهيئة بقرار من المجلس لجنة تسمى (لجنة قيد المقيّمين)، من ثلاثة أعضاء يكون من بينهم مستشار قانوني، ومقيّم مزاول للمهنة من كل فرع من فروع التقييم المختلفة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2eb023a813/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "«تشكل في الهيئة بقرار من المجلس لجنة تسمى (لجنة قيد المقيّمين)، من ثلاثة أعضاء يكون من بينهم مستشار قانوني، ومقيّم مزاول للمهنة من كل فرع من فروع التقييم المختلفة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2eb023a813/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "«بعد القيد في السجل، تصدر الهيئة الترخيص بمزاولة مهنة التقييم في الفرع الوارد في طلب القيد، وتحدد اللائحة التنفيذية إجراءات إصداره، والمقابل المالي له، ومدته، وشروط تجديده».",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2eb023a813/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "«بعد القيد في السجل، تصدر الهيئة الترخيص بمزاولة مهنة التقييم في الفرع الوارد في طلب القيد، وتحدد اللائحة التنفيذية إجراءات إصداره، والمقابل المالي له، ومدته، وشروط تجديده».",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2eb023a813/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "«15- التصرف في أصول الهيئة الثابتة والمنقولة وفقاً لما تحدده اللوائح الداخلية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2eb023a813/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد -بقرار من المجلس",
+    "sentence": "خامس عشر: إضافة عبارة «وتحدد -بقرار من المجلس- مكافآت» قبل عبارة «أعضاء لجنة قيد المقيّمين»، من المادة (السادسة والثلاثين).",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-2eb023a813/1/7",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "سابع عشر: إضافة عبارة «على أن يجتازوا الاختبارات التي تحددها الهيئة من أجل تأهيلهم» إلى عجز المادة (الثانية والأربعين).",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

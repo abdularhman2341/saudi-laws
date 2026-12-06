@@ -19,8 +19,11 @@
     "sentence": "ويحدد وزير المواصلات إجراءات وشروط الترخيص ومدته على ألا تزيد على سنة، ويجوز تجديدها لمدة أو لمدد أخرى.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-8a5d0c3fb4",
+      "article": null
+    },
     "note": null
   },
   {

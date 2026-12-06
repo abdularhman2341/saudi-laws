@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-86e65756a4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس إدارة الهيئة",
+    "sentence": "قرار مجلس إدارة الهيئة السعودية للمراجعين والمحاسبين رقم (4/ 1) وتاريخ 02 /09/ 1443هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-86e65756a4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بناءً على المادة (التاسعة) من تنظيم الهيئة، الصادر بقرار مجلس الوزراء رقم (416) وتاريخ 25 /07/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-86e65756a4/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على نظام مهنة المحاسبة والمراجعة، الصادر بالمرسوم الملكي رقم (م/59) وتاريخ 27 /07/ 1442هـ، ولائحته التنفيذية، الصادرة بقرار معالي وزير التجارة رقم (658) وتاريخ 14 /11/ 1442هـ.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-86e65756a4/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على قواعد تنظيم المهن الحرة، الصادرة بقرار معالي وزير التجارة رقم (349) وتاريخ 11 /04/ 1442هـ.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-86e65756a4/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "ثانياً: تلتزم المنشآت القائمة قبل صدور هذا القرار بتصحيح أوضاعها بما يتوافق مع القواعد المشار إليها في البند (أولاً) من هذا القرار، وذلك خلال مدة لا تتجاوز ثلاث سنوات من تاريخ نشر هذا القرار، ووفقاً للآلية التصحيحية التي تصدرها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

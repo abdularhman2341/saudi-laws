@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-d7b76ce625/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "تقررها الوزارة",
+    "sentence": "لا يخل بأحكام المادة (الثلاثين) من النظام إخراج الأوعية التوثيقية وحفظها في مراكز الحفظ المركزي التابعة لكتابات العدل والإدارة المختصة، على أن يتم نقل الوثائق وفق العناية اللازمة والوسائل التي تقررها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d7b76ce625/25/1",
+    "num": "25",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "2- يجب التقيد في التحقيق مع كاتب العدل والمرخص له بالإجراءات والضوابط التي تصدرها الوزارة، وبضمانات التحقيق، ومنها:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d7b76ce625/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يصدر وكيل الوزارة",
+    "sentence": "يصدر وكيل الوزارة للتوثيق والتسجيل العيني للعقار -بعد موافقة الوزير- قواعد السلوك المهني، وما يلزم للعمل بأحكام النظام واللائحة من أدلة إجرائية ونماذج ومواصفات.",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-dd0213910a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "واستناداً إلى المادة (الخامسة) من تنظيم الهيئة الصادر بقرار مجلس الوزراء ذي الرقم (263) والتاريخ 14 /05/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd0213910a/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الإدارة",
+    "sentence": "وبعد الاطلاع على المادة (العاشرة) من اللائحة التنفيذية لنظام الكهرباء الخاصة بمهام الهيئة الصادرة بقرار مجلس الإدارة ذي الرقم (3 /11/ 27) والتاريخ 15 /4/ 1427هـ.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd0213910a/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار يصدر من المحافظ",
+    "sentence": "ثانيـــاً: يتم تحديد نسبة مساهمة كل نشاط من الأنشطة الواردة في البند (أولاً) من هذا القرار بقرار يصدر من المحافظ، وذلك حسب تطور أنشطة الكهرباء وتبريد المناطق الخاضعة لتنظيم الهيئة، وتسمى هذه النسبة (ن).",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd0213910a/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يُحدد بقرار من المحافظ",
+    "sentence": "رابعــاً: يُحدد بقرار من المحافظ مقدار المقابل المالي لرخص أنشطة (توليد الكهرباء من وحدات التوليد الثابتة، وتوليد الكهرباء من وحدات التوليد المتنقلة، وتوليد الكهرباء باستخدام إحدى تقنيات الطاقة المتجددة، والمتاجرة بالكهرباء، والإنتاج المزدوج، وتبريد المناطق) على أساس مبلغ محدد لكل وحدة سعة مرخصة، وذلك وفقاً للمعادلة التالية:",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-dd0213910a/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر المحافظ",
+    "sentence": "خامساً: يصدر المحافظ القرارات التفصيلية والإجرائية اللازمة لتنفيذ هذا القرار.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

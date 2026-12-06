@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-14f8566453/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدده الوزير",
+    "sentence": "الدائرة الجمركية: النطاق الذي يحدده الوزير في كل ميناء بحري أو جوي أو بري أو في أي مكان آخر يوجد فيه مركز للإدارة يرخص فيه بإتمام كل الإجراءات الجمركية أو بعضها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-14f8566453/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "ويصدر الوزير",
+    "sentence": "المادة الثالثة: مواقع الأسواق الحرة وإنشاؤهايجوز إنشاء الأسواق الحرة في المنافذ الجوية والبحرية والبرية ويسمح البيع فيها للمسافرين القادمين للمملكة والمغادرين منها، ويصدر الوزير أياً من القرارات ذات العلاقة بإنشائها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-14f8566453/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "المادة الرابعة: تشغيل الأسواق الحرةيجوز بقرار من المحافظ الموافقة على طلب تشغيل السوق الحرة في الدائرة الجمركية، وذلك بعد استيفاء كافة المتطلبات الموضحة في القواعد وأي متطلبات أخرى تضعها الهيئة.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-14f8566453/2/3",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "المادة الرابعة: تشغيل الأسواق الحرةيجوز بقرار من المحافظ الموافقة على طلب تشغيل السوق الحرة في الدائرة الجمركية، وذلك بعد استيفاء كافة المتطلبات الموضحة في القواعد وأي متطلبات أخرى تضعها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-14f8566453/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بموجب قرار يصدره المجلس",
+    "sentence": "المادة الخامسة:المقابل المالي للرخصةيتم تحديد المقابل المالي لرخصة تشغيل السوق الحرة بموجب قرار يصدره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-14f8566453/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يحددها المحافظ",
+    "sentence": "11- الحصول على موافقة الهيئة في حالة إدخال أو إخراج البضائع من متاجر الأسواق الحرة أو مستودعاتها ونقل البضائع كلياً أو جزئياً من مستودع إلى آخر داخل منطقة السوق الحرة تحت الإشراف الجمركي، ووفق الكفالات والتعهدات والإجراءات التي يحددها المحافظ.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-14f8566453/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "2- في حالة صدور قرار من الوزير بإغلاق السوق الحرة، أو عند انتهاء الرخصة، أو شطبها من قبل الهيئة؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

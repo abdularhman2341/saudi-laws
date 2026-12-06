@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-aa1fdac527/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 14 /9 /1434هـ وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aa1fdac527/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "وبعد الاطلاع على قرار وزير النقل رئيس مجلس إدارة الهيئة العامة للنقل رقم (200 /41 /1) وتاريخ 22 /8 /1441هـ، القاضي باعتماد لائحة مزاولة أعمال النقل البحري، والمعدل بقرار وزير النقل رئيس مجلس إدارة الهيئة العامة للنقل رقم (243 /42 /1) وتاريخ 10 /8 /1442هـ.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aa1fdac527/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "وبعد الاطلاع على قرار وزير النقل رئيس مجلس إدارة الهيئة العامة للنقل رقم (200 /41 /1) وتاريخ 22 /8 /1441هـ، القاضي باعتماد لائحة مزاولة أعمال النقل البحري، والمعدل بقرار وزير النقل رئيس مجلس إدارة الهيئة العامة للنقل رقم (243 /42 /1) وتاريخ 10 /8 /1442هـ.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

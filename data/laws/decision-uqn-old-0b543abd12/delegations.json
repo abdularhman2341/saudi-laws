@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-0b543abd12/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر مجلس إدارة الهيئة",
+    "sentence": "ثانيـاً: يصدر مجلس إدارة الهيئة العامة للأوقاف ما يأتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0b543abd12/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "ج- إيقاف عمل الناظر لمدة تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0b543abd12/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "د- عزل الناظر أو من تعهد إليه إدارة الوقف، وتحدد اللائحة الإجراءات المترتبة على ذلك، وآلية إثبات العزل وتعيين الناظر البديل، وذلك بالتنسيق مع وزارة العدل.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

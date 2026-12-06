@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-e0fc7a851e/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يعتمدها الوزير",
+    "sentence": "أولاً: إيقاف زراعة الأعلاف المعمرة -تدريجياً- ضمن خطة يعتمدها الوزير في مدة لا تتجاوز ثلاث سنوات، والتحول لزراعة الأعلاف الموسمية كحد أقصى (50) هكتاراً، لكل من لديه رخصة زراعية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e0fc7a851e/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتصدر الوزارة",
+    "sentence": "ثامناً: لا يسمح بزراعة الأعلاف الموسمية إلا بتطبيق الدورة الزراعية وتصدر الوزارة الترخيص اللازم لتنفيذ ذلك.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e0fc7a851e/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "عاشراً: يلتزم المرخّص له قبل البدء في زراعة القمح والأعلاف الموسمية بتركيب عدادات ونواقل البيانات على جميع الآبار في المساحة المرخّص له بزراعتها، حسب المواصفات التي تضعها الوزارة، وتحت إشرافها، وفقاً للشروط المنظمة لذلك.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e0fc7a851e/3/3",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "ثالث عشر: يجوز للوزارة منح رخصة أعلاف موسمية لمساحات إضافية في حال كان مصدر المياه مياهاً مجدّدة تتوافق مع المعايير التي تعتمدها الوزارة والمؤسسة العامة للري.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e0fc7a851e/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يتم النظر في طلبات الاعتراض على عدم منح الرخص من قبل لجنة مشكّلة بقرار من الوزير مكوّنة من ثلاثة أعضاء برئاسة مختص شرعي أو نظامي، ويجوز التظلم على قرار اللجنة أمام المحكمة الإدارية وفقاً لنظامها.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

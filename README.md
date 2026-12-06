@@ -48,3 +48,10 @@ pytest
 
 ## تنبيه
 النص كما ينشره مصدره الرسمي وقت الجلب، والمرجع هو المصدر. الإحالات اللي حالتها `detected` استخرجتها الآلة ولم يراجعها أحد.
+
+## Data sources (as of 2026-12-06)
+
+- Laws: Bureau of Experts (laws.boe.gov.sa), 489 laws.
+- Executive regulations, rules and decisions: issuing bodies' sites, Umm al-Qura (new site and the old archive), the National Center for Archives and Records, Ministry of Human Resources, Ministry of Commerce, Qadha editions. 4,218 instruments.
+- Precedents: Ministry of Justice judgments portal; each judgment is linked to the articles its text cites (`find_precedents`).
+- Every link between a delegation and the instrument that fills it, and every judgment citation, is automatic and not yet reviewed by a person.

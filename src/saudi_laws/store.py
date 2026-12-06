@@ -101,8 +101,19 @@ def build(data_dir: Path, db_path: Path) -> dict:
                            (k["from"]["law"], k["from"]["article"], k["to"]["law"], k["to"].get("article"),
                             k["relation"], k.get("source"), k["status"]))
                 counts["links"] = counts.get("links", 0) + 1
-    for p_file in sorted((data_dir / "precedents").glob("*.json")):
-        p = json.loads(p_file.read_text(encoding="utf-8"))
+    def _precedents():
+        for p_file in sorted((data_dir / "precedents").glob("*.json")):
+            yield json.loads(p_file.read_text(encoding="utf-8"))
+        for p_file in sorted((data_dir / "precedents").glob("*.jsonl")):
+            for line in p_file.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    yield json.loads(line)
+
+    seen_ids: set[str] = set()
+    for p in _precedents():
+        if p["id"] in seen_ids:
+            continue
+        seen_ids.add(p["id"])
         db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
                    (p["id"], p.get("court"), p.get("case_no"), p.get("judgment_no"), p.get("date_hijri"),
                     p.get("publication"), p.get("principle"), p.get("summary"), p.get("source_url")))
@@ -193,7 +204,10 @@ class Store:
         a["precedents"] = self._rows(
             """SELECT p.id, p.court, p.date_hijri, p.publication, p.principle, c.relation, c.quote, p.source_url
                FROM precedent_cites c JOIN precedents p ON p.id=c.precedent
-               WHERE c.law=? AND (c.num=? OR c.num IS NULL)""", (slug, n))
+               WHERE c.law=? AND (c.num=? OR c.num IS NULL)
+               ORDER BY p.date_hijri DESC LIMIT 10""", (slug, n))
+        a["precedents_total"] = self._rows(
+            "SELECT count(*) AS n FROM precedent_cites WHERE law=? AND (num=? OR num IS NULL)", (slug, n))[0]["n"]
         return a
 
     def search(self, query: str, law: str | None = None, limit: int = 10) -> list[dict]:
@@ -223,6 +237,20 @@ class Store:
                 sql += f" AND {col}=?"
                 args.append(val)
         return self._rows(sql + " ORDER BY d.law, d.id", args)
+
+    def find_precedents(self, law: str, article: str | None = None, court: str | None = None,
+                        limit: int = 20, offset: int = 0) -> list[dict]:
+        sql = """SELECT p.id, p.court, p.date_hijri, p.publication, c.num AS article, c.quote, p.source_url
+                 FROM precedent_cites c JOIN precedents p ON p.id=c.precedent WHERE c.law=?"""
+        args: list = [law]
+        if article:
+            sql += " AND c.num=?"
+            args.append(article_num(article))
+        if court:
+            sql += " AND p.court LIKE ?"
+            args.append(f"%{court}%")
+        sql += " ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"
+        return self._rows(sql, tuple(args) + (min(limit, 100), offset))
 
     def get_precedent(self, pid: str) -> dict | None:
         rows = self._rows("SELECT * FROM precedents WHERE id=?", (pid,))

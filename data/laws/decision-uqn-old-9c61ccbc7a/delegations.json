@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "وذلك وفقاً لما تحدده اللوائح التي يقرها المجلس.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "4- تصميم الحديقة وتخطيطها وتنفيذها وإدارتها وتشغيلها وتطويرها وصيانتها، والمرافق والخدمات التابعة لها، ولها أن توكل أياً من ذلك إلى من تراه وفقاً لضوابط يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "6- التصرف في العقارات المملوكة لها، واستثمارها وفقاً لضوابط يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/4/3",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "وفقاً لضوابط يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "4- تصدر قرارات المجلس بأصوات أغلبية أعضائه على الأقل، وعند تساوي الأصوات يرجح الجانب الذي صوَّت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمؤسسة رئيس تنفيذي يُعيّن ويعفى بقرار من المجلس بناءً على ترشيح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المؤسسة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم واللوائح الصادرة بناءً عليه، وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للمؤسسة رئيس تنفيذي يُعيّن ويعفى بقرار من المجلس بناءً على ترشيح من رئيسه، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المؤسسة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم واللوائح الصادرة بناءً عليه، وما يقرره المجلس، وله بوجه خاص مباشرة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9c61ccbc7a/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "دون إخلال باختصاص الديوان العام للمحاسبة يُعيّن المجلس مراجع حسابات خارجياً (أو) أكثر من المرخص لهم بالعمل في المملكة، لتدقيق حسابات المؤسسة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويُزود المجلس الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

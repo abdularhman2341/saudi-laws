@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-91dfe001cc/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل الفقرتين (1) و (2) من المادة (العاشرة) من نظام التأمينات الاجتماعية –الصادر بالمرسوم الملكي رقم (م/33) وتاريخ 1421/9/3هـ - المعدلتين بقرار مجلس الوزراء رقم (190)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-91dfe001cc/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "2- أ- يكون تعيين الأعضاء المذكورين في الفقرتين (هـ) و (و) بقرار من مجلس الوزراء بناءً على ترشيح من رئيس المجلس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

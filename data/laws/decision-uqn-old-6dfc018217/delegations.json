@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-6dfc018217/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "66عدم التزام المنصات الإلكترونية التشاركية والمنشآت المشغلة بمشاركة الوزارة بالبيانات المطلوبة، وفق الآلية التي تحددها الوزارة أو مشاركة الوزارة ببيانات غير مكتملة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-6dfc018217/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "67مشاركة المنصات الإلكترونية التشاركية والمنشآت المشغلة الوزارة بيانات غير صحيحة للعاملين بما يخالف الآلية التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

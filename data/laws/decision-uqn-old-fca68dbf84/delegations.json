@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-fca68dbf84/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يُعيّن ويعفى بقرار من المجلس، بناءً على ترشيح من الرئيس، وهو المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويتولى المهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fca68dbf84/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي يُعيّن ويعفى بقرار من المجلس، بناءً على ترشيح من الرئيس، وهو المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود الترتيبات وما يقرره المجلس، ويتولى المهمات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fca68dbf84/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "3- الإشراف على سير العمل في الهيئة وفق اللوائح والقرارات التي يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fca68dbf84/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده لوائح الهيئة",
+    "sentence": "وله تفويض غيره بذلك وفقاً لما تحدده لوائح الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fca68dbf84/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة وتعاملاتها المالية وميزانياتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

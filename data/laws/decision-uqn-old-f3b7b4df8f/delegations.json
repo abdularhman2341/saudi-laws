@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس إدارة الهيئة",
+    "sentence": "ط- المواصفات القياسية المعتمدة: المواصفات القياسية السعودية أو المواصفات القياسية الخليجية وفي حالة عدم وجود مواصفات قياسية سعودية أو خليجية يتم تطبيق أي مواصفات قياسية يعتمدها مجلس إدارة الهيئة السعودية للمواصفات والمقاييس والجودة أو مجلس إدارة الهيئة العامة للغذاء والدواء أو مجلس إدارة الهيئة العامة للصناعات العسكرية بحسب الاختصاص».",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "أ- يصدر وزير الداخلية القرار اللازم فيما يخص السلع التالية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "ب- يصدر وزير البيئة والمياه والزراعة القرار اللازم فيما يخص السلع التالية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "ج- يصدر وزير الصناعة والثروة المعدنية القرار اللازم فيما يخص الكيماويات -من غير المتفجرات الخطرة والكيماويات التي تحتاج إجازة من وزارة الصحة- التي تستوردها المصانع الوطنية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "د- يصدر وزير الطاقة القرار اللازم فيما يخص المواد البترولية والبتروكيميائية.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر محافظ الهيئة",
+    "sentence": "و- يصدر محافظ الهيئة العامة للصناعات العسكرية القرار اللازم في كل ما يخص المنتجات العسكرية وكل ما يدخل في تصنيعها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f3b7b4df8f/1/7",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر محافظ الهيئة",
+    "sentence": "ح- يصدر محافظ الهيئة السعودية للمواصفات والمقاييس والجودة القرار اللازم فيما يخص جميع السلع الأخرى المستوردة التي لم تذكر في الفقرات السابقة من هذه المادة».",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

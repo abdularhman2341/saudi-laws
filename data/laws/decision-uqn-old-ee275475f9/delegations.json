@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-ee275475f9/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "أ- ألا تتجاوز المنشأة معادلة الفروقات الجمركية أو الضريبية أو الزكوية التي تحددها الهيئة على ألا تنطوي على شبهة تهرب جمركي أو ضريبي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ee275475f9/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "تُشكَّل بقرار من المحافظ",
+    "sentence": "1- يتم إنشاء لجنة دائمة لدراسة الاعتراضات تُشكَّل بقرار من المحافظ أو من يفوضه، على أن تكون هذه اللجنة مستقلة عن الإدارة مصدرة القرار محل الاعتراض.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ee275475f9/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بموجب قرار يصدره المحافظ",
+    "sentence": "يتم اعتماد المشغّل الاقتصادي بموجب قرار يصدره المحافظ أو من يفوضه.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ee275475f9/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بموجب قرار من المجلس",
+    "sentence": "تصدر هذه السياسة وتُعدّل بموجب قرار من المجلس، وتكون نافذة من تاريخ نشرها في الجريدة الرسمية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-858bd3cd25/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الإعلام بتاريخ 07 /09/ 1442هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-858bd3cd25/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تقضي بأن (يصدر الوزير",
+    "sentence": "وبناء على المادة (السادسة والأربعين) من نظام المطبوعات والنشر، الصادر بالمرسوم الملكي رقم (م/32) وتاريخ 1421/9/3هـ، التي تقضي بأن (يصدر الوزير اللائحة التنفيذية لهذا النظام.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

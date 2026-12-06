@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-a9e534a0c0/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وإشارة إلى اللائحة التنفيذية لنظام التسجيل العيني للعقار ، الصادرة بقرار مجلس إدارة الهيئة العامة للعقار رقم (1 /20 /ت/ 22) وتاريخ 27 /1/ 1444هـ، التي نصّت في «المادة الثانية» منها على:",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a9e534a0c0/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يُشكل في الهيئة",
+    "sentence": "«1- يُشكل في الهيئة لجنة عليا للتسجيل العيني للعقار، برئاسة الرئيس التنفيذي للهيئة أو من ينيبه، وستة أعضاء من ذوي الخبرة والاختصاص يعينون بقرار من المسؤول الأول، وتتولى اللجنة المهام التالية: .",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

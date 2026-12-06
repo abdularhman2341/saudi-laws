@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-83f22ae551/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "4- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين، وفي حالة تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-83f22ae551/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي يعين ويعفى من منصبه بقرار من المجلس يحدد فيه أجره ومزاياه المالية الأخرى، ويكون المسؤول التنفيذي عن إدارة المركز وأعماله اليومية، وله على وجه الخصوص ممارسة الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-83f22ae551/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لتدقيق حسابات المركز ومعاملاته وبياناته وحسابه الختامي، ويحدد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس لإقراره، ومن ثم يزود الديوان العام للمحاسبة بنسخة منه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

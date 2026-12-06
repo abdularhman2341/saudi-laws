@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-4fa5613616/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "1- يصدر المجلس قراراً بتشكيل اللجنة من ثلاثة أعضاء أساسيين وعضو احتياطي، ويحدد في القرار الرئيس، على أن يكون من بينهم مستشار شرعي أو نظامي.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-4fa5613616/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "د- صدور قرار من المجلس بإنهاء العضوية أو إعادة تشكيل اللجنة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-4fa5613616/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس إدارة الهيئة",
+    "sentence": "يكون للجنة أمين يُعيّن بقرار من مجلس إدارة الهيئة، ويكون تحت إشراف اللجنة التي لها حق تقويم أدائه، وليس له حق التصويت، وله في سبيل القيام بمهامه -على وجه الخصوص- الآتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

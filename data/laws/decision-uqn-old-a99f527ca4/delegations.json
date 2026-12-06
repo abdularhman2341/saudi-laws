@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-a99f527ca4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "5- الترخيص: وثيقة تصدر عن الهيئة بالموافقة للمنشأة على ممارسة النشاط وفق أحكام هذه الإجراءات والشروط.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a99f527ca4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "22- نظام المرور ولائحته التنفيذية: نظام المرور الصادر بالمرسوم الملكي رقم (م/85) وتاريخ 26 /10/ 1428هـ، ولائحته التنفيذية، الصادرة بقرار وزير الداخلية رقم (7019) وتاريخ 3 /7/ 1429هـ، وما يطرأ عليهما من تعديلات.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

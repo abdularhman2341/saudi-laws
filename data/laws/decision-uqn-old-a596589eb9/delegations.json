@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-a596589eb9/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "القاعدة التاسعة:يتولى الادعاء أمام اللجنة موظفون ومستشارون من ذوي الخبرة والاختصاص، الذين تتوافر فيهم شروط القيد في سجل المحامين الممارسين، ويصدر بتسميتهم قرار من الوزير أو من يفوضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a596589eb9/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "القاعدة العاشرة:يكون للَّجنة أمين يصدر بتسميته قرار من الوزير، يتولى الإشراف على أمانة اللجنة، وإعداد محاضرها وقراراتها وحفظها، والتهيئة الفنية والإدارية لأعمال اللجنة واجتماعاتها، وكافة الأعمال التي يكلفه بها رئيس اللجنة في حدود اختصاصه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a596589eb9/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "القاعدة الحادية عشرة:يسمى -بقرار من الوزير- عضو احتياطي (أو أكثر) يحلون محل عضو اللجنة الأساسي عند غيابه أو تنحيه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-50113ffda8/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم المركز الوطني للأرصاد، الصادر بقرار مجلس الوزراء رقم (417) وتاريخ 19 /7/ 1440هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-50113ffda8/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "رابعاً: تشكل لجنة تنسيقية لقطاع الأرصاد بقرار من مجلس الوزراء -بناءً على اقتراح وزیر البيئة والمياه والزراعة رئيس مجلس إدارة المركز الوطني للأرصاد- برئاسته أو من ينيه، تتولى الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

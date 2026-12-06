@@ -85,8 +85,11 @@
     "sentence": "يدير الصندوق مجلس إدارة يرأسه وزير المالية والاقتصاد الوطني ويشكل أعضاء المجلس كما يلي:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-96ed5f04a3",
+      "article": null
+    },
     "note": null
   },
   {
@@ -97,8 +100,11 @@
     "sentence": "أ ) نائب للرئيس وعضو منتدب للمجلس – يصدر بتعيينه قرار من مجلس الوزراء يحدد راتبه وشروط خدمته وكيفية إنهائها – بناء على اقتراح وزير المالية والاقتصاد الوطني.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-96ed5f04a3",
+      "article": null
+    },
     "note": null
   },
   {
@@ -109,8 +115,11 @@
     "sentence": "ب ) أربعة أعضاء آخرين من ذوي الخبرة والاختصاص يصدر باختيارهم قرار من مجلس الوزراء بناء على اقتراح وزير المالية والاقتصاد الوطني، وتكون مدة عضوية هؤلاء الأعضاء ثلاث سنوات، ويجوز دائمًا إعادة اختيارهم عند انتهاء مدة عضويتهم.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-96ed5f04a3",
+      "article": null
+    },
     "note": null
   },
   {
@@ -136,8 +145,11 @@
     "sentence": "ويحدد راتب نائب رئيس المجلس وشروط خدمته وكيفية إنهائها بقرار من مجلس الوزراء، بناء على اقتراح من رئيس مجلس الشؤون الاقتصادية والتنمية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-96ed5f04a3",
+      "article": null
+    },
     "note": null
   },
   {

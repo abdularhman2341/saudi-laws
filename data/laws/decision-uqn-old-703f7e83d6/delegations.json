@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-703f7e83d6/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "1- أن يكون حاصلاً على درجة جامعية في أحد التخصصات المعتمدة بحسب كل فرع من فروع التقييم وفقاً لما تحدده اللائحة التنفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-703f7e83d6/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "تحل هذه القواعد محل القواعد العامة لشهادة زمالة الهيئة السعودية للمقيّمين المعتمدين، الصادرة بقرار المجلس رقم (2/م/20) وتاريخ 3 /12/ 1441هـ، وتلغي كل ما يتعارض معها من أحكام.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

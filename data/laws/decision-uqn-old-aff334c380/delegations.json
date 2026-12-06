@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-aff334c380/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "13- الموافقة على إبرام الاتفاقيات والبروتوكولات والعقود، وفقاً للآليات والإجراءات التي تعتمدها الوزارة وبحسب الإجراءات النظامية المتبعة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aff334c380/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتصدر قرارات المجلس",
+    "sentence": "4- يكون اجتماع المجلس صحيحاً إذا حضره أغلبية الأعضاء -على الأقل- بمن فيهم رئيس المجلس أو نائبه، وتصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين وفي حالة تساوي الأصوات يرجح الجانب الذي صوت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aff334c380/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يُعيَّن ويعفى من منصبه بقرار من المجلس، ويحدد المجلس بقرار منه أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aff334c380/8/2",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يُعيَّن ويعفى من منصبه بقرار من المجلس، ويحدد المجلس بقرار منه أجره ومزاياه المالية، ويعد المسؤول عن إدارة شؤون الهيئة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aff334c380/8/3",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "وتتركز مسؤولياته في حدود التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-aff334c380/8/4",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "12- التعاقد مع الخبراء والمستشارين في حدود أغراض الهيئة، ووفقاً لما تحدده اللوائح المعتمدة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

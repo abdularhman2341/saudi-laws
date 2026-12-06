@@ -47,9 +47,28 @@ def test_mcp_tools_end_to_end(db, monkeypatch):
 
     async def run():
         tools = {t.name for t in await mcp_server.mcp.list_tools()}
-        assert tools == {"list_laws", "get_law", "get_article", "search_articles", "find_delegations", "get_precedent"}
+        assert tools == {"list_laws", "get_law", "get_article", "search_articles", "find_delegations", "find_precedents", "get_precedent"}
         return await mcp_server.mcp.call_tool("get_article", {"law": "demo-law", "article": "2"})
 
     result = asyncio.run(run())
     text = json.dumps(result, ensure_ascii=False, default=str)
     assert "demo-regulation" in text and "demo-1" in text
+
+
+def test_precedents_from_judgment_text(tmp_path):
+    import gzip, json, shutil
+    from saudi_laws import precedents
+    data = tmp_path / "data"
+    shutil.copytree(Path(__file__).parent / "fixtures" / "data", data)
+    law = json.loads((data / "laws/demo-law/law.json").read_text(encoding="utf-8"))
+    title = law["title"]
+    rec = {"id": "abc", "sha256": "0", "fetched_at": "x", "list": {"caseNumber": "1", "courtName": "المحكمة التجارية"},
+           "detail": {"judgmentNumber": "9", "judgmentHijriiDate": "1446-01-01",
+                      "judgmentTextofRulling": f"<p>واستناداً للمادة (٢) من {title}؛ والمادة الأولى من النظام ذاته.</p>"}}
+    src = tmp_path / "shards"; src.mkdir()
+    with gzip.open(src / "judgments-0000.jsonl.gz", "wt", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    counts = precedents.import_shards(src, data)
+    assert counts["with_cites"] == 1
+    p = json.loads((data / "precedents/moj-0000.jsonl").read_text(encoding="utf-8").splitlines()[0])
+    assert {(c["law"], c["article"]) for c in p["cites"]} == {("demo-law", "2"), ("demo-law", "1")}

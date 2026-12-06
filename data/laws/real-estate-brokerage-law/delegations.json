@@ -37,8 +37,11 @@
     "sentence": "تحديد المقابل المالي للتراخيص التي تصدرها الهيئة بناءً على النظام وتجديدِها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-52e4adcb1c",
+      "article": null
+    },
     "note": null
   },
   {

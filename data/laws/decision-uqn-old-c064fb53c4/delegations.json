@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-c064fb53c4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الوزارة",
+    "sentence": "التصريح: وثيقة تصدرها الوزارة بالموافقة لممارسة نشاط مرفق الضيافة السياحي الخاص.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c064fb53c4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تنظم اللائحة",
+    "sentence": "المادة الثانية:تنظم اللائحة ممارسة نشاط مرفق الضيافة السياحي الخاص، وتحدد ضوابط الحصول على التصريح واشتراطاته وإجراءاته، والالتزامات المستمرة الواجب اتباعها، والأحكام العامة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c064fb53c4/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "المادة الثامنة:1- يجب أن يحتوي التصريح على بيانات المصرح له ومرفق الضيافة السياحي الخاص، وتاريخ إصداره وانتهائه، وأي معلومات أخرى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c064fb53c4/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزارة",
+    "sentence": "4- ما يصدر عن الوزارة من قرارات، وتعليمات، وتعاميم.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c064fb53c4/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تضعها الوزارة",
+    "sentence": "المادة الثالثة عشرة:يلتزم المصرح له -لضمان الشفافية في أسعار الخدمات المقدمة- بوضع قائمة أسعار الخدمات المقدمة باللغتين العربية والإنجليزية للسائح، وإعلانها من خلال مقدم خدمات السفر والسياحة، وفق الضوابط التي تضعها الوزارة، على أن تشتمل على الرسوم والضرائب النظامية، والتقيد بها.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

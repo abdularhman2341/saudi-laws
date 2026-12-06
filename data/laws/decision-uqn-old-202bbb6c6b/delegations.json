@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية، الصادر بقرار مجلس الوزراء رقم (235) وتاريخ 1422/8/27هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرر\nتعديل تنظيم الهيئة",
+    "sentence": "يقرر\nتعديل تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية، الصادر بقرار مجلس الوزراء رقم (235) وتاريخ 1422/8/27هـ، على النحو الآتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية، الصادر بقرار مجلس الوزراء رقم (235) وتاريخ 1422/8/27هـ، على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الوزراء",
+    "sentence": "1- تعديل تعريف ”المدينة الصناعية المحددة“ ليكون ”المدينة الصناعية القائمة، أو الأرض الحكومية التي يعتمدها مجلس الوزراء مدينة صناعية أو منطقة تقنية، أو الأرض المخصصة للاستعمال الصناعي المملوكة للقطاع الخاص أو العام التي يعتمدها المجلس مدينة صناعية أو منطقة تقنية“.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "1- تعديل تعريف ”المدينة الصناعية المحددة“ ليكون ”المدينة الصناعية القائمة، أو الأرض الحكومية التي يعتمدها مجلس الوزراء مدينة صناعية أو منطقة تقنية، أو الأرض المخصصة للاستعمال الصناعي المملوكة للقطاع الخاص أو العام التي يعتمدها المجلس مدينة صناعية أو منطقة تقنية“.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "”الرخصة: الوثيقة التي تصدر من الهيئة للمطور أو المشغل أو المستثمر لمزاولة نشاط أو تقديم خدمة داخل مدينة صناعية محددة“.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/7",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل مجلس إدارة الهيئة",
+    "sentence": "“يشكل مجلس إدارة الهيئة على النحو الآتي:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/8",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "8- اثنان من القطاع الخاص يعينان بقرار من مجلس الوزراء بناءً على اقتراح الوزير عضوين",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-202bbb6c6b/1/9",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ويبدأ العمل بهذا البند بعد انتهاء مدة عضوية الأعضاء المعينين بقرار مجلس الوزراء رقم (213) وتاريخ 1442/4/2هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

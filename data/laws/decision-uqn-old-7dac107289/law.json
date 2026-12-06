@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-7dac107289",
+  "title": "التعرفة الجمركية المتكاملة",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/02/13",
+  "published_hijri": null,
+  "instruments": [
+    "2024-08-17"
+  ],
+  "parent": null,
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=25353",
+    "sha256": "a3492f23f222b03f0278aab5ed28f4271ab439e83faa4f2fd20f115c2893f082",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

@@ -265,8 +265,11 @@
     "sentence": "يحق للمشترك الحصول على المعاش إذا بلغ السن النظامية للاستحقاق، وكانت مدة اشتراكه لا تقل عن المدة المحددة بقرار من مجلس الوزراء -بناء على اقتراح مجلس الإدارة-.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-4bea70d863",
+      "article": null
+    },
     "note": null
   },
   {
@@ -277,8 +280,11 @@
     "sentence": "ج- يجوز بقرار من مجلس الوزراء -بناءً على اقتراح مجلس الإدارة مبنياً على دراسة اكتوارية- تعديل الحد الأدنى للمعاش الوارد في الفقرتين الفرعيتين (أ) و (ب) من هذه الفقرة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-fea4d8fc38",
+      "article": null
+    },
     "note": null
   },
   {
@@ -772,8 +778,11 @@
     "sentence": "تشكل اللجان الطبية الابتدائية والاستئنافية المنصوص عليها في الفقرتين (1) و(2) من هذه المادة -بقرار من مجلس الإدارة- من ثلاثة أطباء على الأقل لكل لجنة، على أن يكون أحدهم رئيساً، ويكون جميع أعضاء اللجان الطبية الاستئنافية من خارج المؤسسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-69eaa4b054",
+      "article": null
+    },
     "note": null
   },
   {
@@ -784,8 +793,11 @@
     "sentence": "وتحدد مكافأة أعضاء اللجان وقواعد عملها بقرار من مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-69eaa4b054",
+      "article": null
+    },
     "note": null
   },
   {
@@ -931,8 +943,11 @@
     "sentence": "يصدر مجلس الإدارة جدول تصنيف المخالفات.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-fea4d8fc38",
+      "article": null
+    },
     "note": null
   },
   {
@@ -958,8 +973,11 @@
     "sentence": "تنشأ بقرار من مجلس الإدارة لجنة (أو أكثر) من (ثلاثة) أعضاء يكون أحدهم رئيسا، ويكون من بينهم على الأقل متخصص في الأنظمة؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-fea4d8fc38",
+      "article": null
+    },
     "note": null
   },
   {
@@ -970,8 +988,11 @@
     "sentence": "بقرار من مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-fea4d8fc38",
+      "article": null
+    },
     "note": null
   },
   {

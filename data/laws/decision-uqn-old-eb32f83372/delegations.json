@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-eb32f83372/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "المطارات المحددة: هي المطارات التي تحددها الهيئة وفق عدة عوامل ليتم تنظيمها بما يتماشى مع الأحكام المحددة في هذه اللائحة ويمكن أن تشمل مطارات من الفئة (أ).",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eb32f83372/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "المطارات غير المحددة: المطارات التي تحددها الهيئة بطريقة أخرى ليتم تنظيمها بما يتماشى مع الأحكام المحددة في هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eb32f83372/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "يجب على مشغلي المطار في المطارات المحددة عند تحديد أجور الخدمات الملاحية لأول مرة أو تحديث أجور الخدمات الملاحية المطبقة حالياً، تطبيق إحدى المنهجيات التالية عند تحديد الإيرادات المطلوبة من أجور الخدمات الملاحية وفق ما تحدده الهيئة لكل مطار منها بعد التشاور مع مشغل المطار المعني:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eb32f83372/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "يتمّ تطبيق المنهجية من خلال آلية تنفيذ إطار عمل أجور السنوات المتعددة لكافة الخدمات الملاحية المحددة في هذه اللائحة والواردة في التعليمات التي تصدرها الهيئة لتحديد أجور الخدمات الملاحية في المطارات المُحدّدة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-eb32f83372/9/3",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "(RAB) وهي العوائد المالية من الأصول الثابتة التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -7,8 +7,11 @@
     "sentence": "- عٌدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (385) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-a1b48ec502",
+      "article": null
+    },
     "note": "names قرار مجلس الوزراء 385 1443/7/14: not held"
   },
   {

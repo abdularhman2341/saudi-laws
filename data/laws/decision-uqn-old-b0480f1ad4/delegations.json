@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-b0480f1ad4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للصناعات العسكرية، الصادر بقرار مجلس الوزراء رقم (210) وتاريخ 25 /4/ 1440هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b0480f1ad4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من رئيس مجلس الوزراء",
+    "sentence": "و- (ثلاثة) من ذوي الخبرة يصدر بتعيينهم قرار من رئيس مجلس الوزراء بناءً على اقتراح من رئيس مجلس إدارة الهيئة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-ddbbc8939d/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تكون للجنة أمانة عامة مقرّها في الهيئة، ويعين الأمين العام وتحدد مكافأته بقرار من المجلس بناءً على توصية من الرئيس، ويرتبط مباشرة بالرئيس فيما يتعلق بأعمال الأمانة العامة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ddbbc8939d/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "وتحدد مكافآتهم بقرار من المجلس بناءً على توصية من الرئيس، ويرتبطون بالأمين العام فيما يتعلق بأعمال الأمانة العامة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ddbbc8939d/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "يصدر المجلس",
+    "sentence": "يصدر المجلس ما يلزم من قرارات لتنفيذ أحكام التنظيم.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

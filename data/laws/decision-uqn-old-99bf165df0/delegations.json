@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-99bf165df0/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يضمن مجلس الإدارة",
+    "sentence": "اليقين والثقة من أنه يتم استشارة القوى العاملة بشكل صحيح بشأن مسائل السلامة، وأن ملاحظاتهم ومخاوفهم بخصوص السلامة تصل إلى المستوى المناسب بما في ذلك وحسب الضرورة أن يضمن مجلس الإدارة أنه يتم تقييم المخاطر أولاً بأول، وأن تدابير الرقابة المناسبة قد تم وضعها والحفاظ عليها (مشاركة الموظفين).",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-99bf165df0/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "وعلى المرخص لهم تقديم سجل شامل محدث لأصول الخطوط الحديدية وبيانات الصيانة بالشكل والصيغة التي تحددها الهيئة من وقت لآخر.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-99bf165df0/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد الهيئة",
+    "sentence": "وتحدد الهيئة الحد الأدنى من المتطلبات التالية لتقليل التأثير السلبي لتخزين ومناولة ونقل البضائع الخطرة داخل بيئة الخطوط الحديدية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

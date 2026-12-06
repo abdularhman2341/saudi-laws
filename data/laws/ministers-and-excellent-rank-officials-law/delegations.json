@@ -7,8 +7,11 @@
     "sentence": "يُمنح الوزراء ومن في مرتبتِهم ونواب الوزراء وموظفو المرتبة الممتازة إجازة سنوية يُحدِّد رئيس مجلس الوزراء مُدتها ووقت التمتع بِها.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-f69572189f",
+      "article": null
+    },
     "note": null
   },
   {

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "التنظيم: تنظيم الفحص الفني الدوري للمركبات الصادر بقرار مجلس الوزراء رقم (386) وتاريخ 11 /07 /1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "الترخيص: وثيقة تصدرها الهيئة وفقاً لهذه اللائحة والضوابط والأحكام تخول الجهة المرخص لها ممارسة نشاط الفحص الفني.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "تحدد الهيئة جميع النطاقات الجغرافية لكل مجموعة داخل المملكة وتصنيفاتها بعد اعتماد اللجنة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "تصدر الهيئة الترخيص بعد استيفاء جميع الإجراءات واعتماد اللجنة، وفي حال رفض الطلب فيجب أن يكون الرفض مكتوباً، وتكون مخاطبة مقدم الطلب على عنوانه المحدد بطلب الترخيص.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "للجهة المرخص لها بعد موافقة اللجنة طلب مهلة لا تتجاوز الأربعة والعشرين شهراً من التاريخ الذي تحدده الهيئة لكل موقع على حدة لمباشرة البدء بتقديم الخدمة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "تعتمد الهيئة",
+    "sentence": "تعتمد الهيئة برنامجاً تقنياً لتسجيل جميع عمليات الفحص الفني والبيانات المتعلقة بها للجهة المرخص لها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-9dc5d4d6d6/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من المجلس",
+    "sentence": "يجب على الجهة المرخص لها الالتزام بالبرنامج التقني، وللهيئة أن تطلب نظير التكامل الفني والإداري وربط جميع إجراءات الفحص الفني مقابلاً مالياً يصدر بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

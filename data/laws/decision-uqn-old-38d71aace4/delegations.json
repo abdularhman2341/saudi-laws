@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-38d71aace4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها وزير",
+    "sentence": "القرارات: القرارات التي يصدرها وزير الشؤون البلدية والقروية والإسكان، تنفيذاً لهذه اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38d71aace4/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "1- شهادة علمية وتصدر من الجهات التي تحددها الوزارة في موقعها الإلكتروني.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38d71aace4/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "2- شهادة اجتياز اختبار الفحص المهني أو الحرفي وتصدر من الجهات التي تحددها الوزارة في موقعها الإلكتروني.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-38d71aace4/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يوقف بقرار من الوزير أو من يفوضه ترخيص مزاولة المهن أو الحرف وذلك في حال ثبوت مخالفة أحد أحكام هذه اللائحة، ويعاد النظر في طلب الترخيص بعد تصحيح الوضع.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

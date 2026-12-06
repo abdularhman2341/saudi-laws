@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-3cc653076b/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار وزير",
+    "sentence": "قرار وزير الصناعة والثروة المعدنية رقم (6463 /1/ 1444) وتاريخ 09 /11/ 1444هـ",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-3cc653076b/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "واستناداً إلى المادة التاسعة عشرة من نظام الاستثمار التعديني، الصادر بالمرسوم الملكي رقم (م/140) وتاريخ 19 /10/ 1441هــ، والتي تنص على: «للوزارة تحديد أراضٍ أو مناطق بحرية لطرحها للمنافسة، ولا يجوز منح رخص عليها إلا عن طريق المنافسة، وفقاً لأحكام النظام وما تحدده اللوائح»، وإعمالاً لنص المادة الثامنة والخمسين من اللائحة التنفيذية للنظام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-c007a9017a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "6- الترخيص: وثيقة تصدر عن الهيئة بالموافقة للمنشأة على ممارسة النشاط وفق أحكام هذه اللائحة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c007a9017a/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "3- الارتباط بأي أنظمة إلكترونية تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c007a9017a/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يصدر من الهيئة",
+    "sentence": "يجوز للمنشأة المرخصة ممارسة النشاط فتح فروع لها في نفس المدينة محل الترخيص أو خارج المدينة محل الترخيص على أن يصدر من الهيئة ترخيص فرعي لكل فرع بعد سداد المقابل المالي والغرامات المالية (إن وجدت)، ويكون الترخيص باسم المنشأة ويرتبط في مدة سريانه بصلاحية الترخيص الرئيسي ووفق الضوابط التالية:",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c007a9017a/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "ص- أي بيانات أخرى تحددها الهيئة أو تتطلبها عملية الشحن أو إجراءات أي جهة حكومية أخرى.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c007a9017a/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "تلغي هذه اللائحة الفصل الرابع من اللائحة المنظمة لنشاط نقل البضائع ووسطاء الشحن وتأجير الشاحنات على الطرق البرية الصادرة بقرار وزير النقل رقم (122/ 41/ 1) وتاريخ 7/ 5/ 1441هـ، والأحكام المتصلة بالوساطة في الشحن، وكذلك لائحة وسيط شحن البضائع بحراً الصادرة بقرار مجلس إدارة الهيئة رقم (43/ 9/ 39) وتاريخ 15/ 9/ 1439هـ، وتلغي جميع ما يتعارض معها من تعليمات سابقة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c007a9017a/29/2",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "تلغي هذه اللائحة الفصل الرابع من اللائحة المنظمة لنشاط نقل البضائع ووسطاء الشحن وتأجير الشاحنات على الطرق البرية الصادرة بقرار وزير النقل رقم (122/ 41/ 1) وتاريخ 7/ 5/ 1441هـ، والأحكام المتصلة بالوساطة في الشحن، وكذلك لائحة وسيط شحن البضائع بحراً الصادرة بقرار مجلس إدارة الهيئة رقم (43/ 9/ 39) وتاريخ 15/ 9/ 1439هـ، وتلغي جميع ما يتعارض معها من تعليمات سابقة.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

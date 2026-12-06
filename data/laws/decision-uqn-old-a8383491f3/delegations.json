@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-a8383491f3/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الجمعية السعودية للمراجعين الداخليين، الصادر بقرار مجلس الوزراء رقم (84) وتاريخ 25 /3/ 1432هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8383491f3/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم الجمعية السعودية للمراجعين الداخليين، الصادر بقرار مجلس الوزراء رقم (84) وتاريخ 25 /3/ 1432هـ، وذلك على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a8383491f3/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "ويشرف الرئيس التنفيذي على الجهاز التنفيذي، ويحدد مجلس الإدارة صلاحياته ومسؤولياته وحقوقه والتزاماته، والشروط التي يجب توافرها فيه».",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-ff8e72414a/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار رئيس الهيئة",
+    "sentence": "قرار رئيس الهيئة العامة للنقل المكلف رقم (59 /45 /1) وتاريخ 16 /04/ 1445هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ff8e72414a/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل، الصادر بموجب قرار مجلس الوزراء رقم (323) وتاريخ 14 /9/ 1434هـ وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ff8e72414a/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على اللائحة المنظمة لنشاط نقل البضائع وتأجير الشاحنات على الطرق البرية الصادرة بقرار معالي وزير النقل والخدمات اللوجستية رقم (122 /41 /1) وتاريخ 7 /5/ 1441هـ، وتعديلاتها.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

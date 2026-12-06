@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-64508a6356/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبناءً على تنظيم وزارة السياحة الصادر بقرار مجلس الوزراء رقم (96) وتاريخ 5/ 2/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-64508a6356/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "وبناءً على المادة الثامنة عشرة من نظام السياحة الصادر بالمرسوم الملكي رقم (م/ 2) وتاريخ 9/ 1/ 1436هـ، التي نصت على أن \"يصدر الوزير اللوائح اللازمة لهذا النظام\".",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

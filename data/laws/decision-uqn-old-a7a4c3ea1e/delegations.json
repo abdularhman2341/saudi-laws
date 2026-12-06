@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-a7a4c3ea1e/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس إدارة الهيئة",
+    "sentence": "قرار مجلس إدارة الهيئة السعودية للمقيّمين المعتمدين رقم (5/ 40/م/23) وتاريخ 06 /01/ 1445هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-a7a4c3ea1e/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "وبعد الاطلاع على قواعد سلوك مهنة التقييم وآدابها، الصادرة بقرار المجلس رقم (7/ 39/م/23) وتاريخ 11 /9/ 1444هـ.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

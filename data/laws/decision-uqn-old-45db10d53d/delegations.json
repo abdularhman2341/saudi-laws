@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-45db10d53d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "رخصة بناء مرسى بحري سياحي: موافقة مكتوبة تصدر من الهيئة تمكّن صاحبها من بناء مرسى بحري سياحي حسب تصميم المرسى المتوافق مع كود تخطيط وتصميم المراسي البحرية السياحية المعتمد من الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-45db10d53d/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "رخصة مشغل مرسى بحري: موافقة مكتوبة تصدر من الهيئة تمكن صاحبها من مزاولة نشاط تشغيل مرسى بحري سياحي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-45db10d53d/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تضعها الهيئة",
+    "sentence": "1- تقوم الهيئة بتجديد الترخيص في حال تم استيفاء جميع المتطلبات المذكورة في الضوابط والإجراءات والتي تضعها الهيئة وسداد المقابل المالي، مع مراعاة سجل الامتثال ومستوى الخدمة المقدمة، كما يجوز للمشغل التقدم بطلب لتجديد رخصته قبل 30 يوماً على الأقل من انتهاء صلاحية الترخيص الحالي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-45db10d53d/12/2",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تضعه الهيئة",
+    "sentence": "3- تقوم الهيئة بتعديل الترخيص بعد تقديم طلب تعديل من قبل المرخص وذلك بعد استيفاء جميع متطلبات الخدمة بحسب ما تضعه الهيئة من متطلبات للتعديل.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

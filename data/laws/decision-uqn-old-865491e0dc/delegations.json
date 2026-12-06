@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-865491e0dc/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم هيئة الاتصالات والفضاء والتقنية، الصادر بقرار مجلس الوزراء رقم (74) وتاريخ 5/3/1422هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-865491e0dc/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "1- الموافقة على تعديل تنظيم هيئة الاتصالات والفضاء والتقنية الصادر بقرار مجلس الوزراء رقم (74) وتاريخ 5/3/1422هـ، وذلك على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-865491e0dc/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ز- ثلاثة من القطاع الخاص يرشحهم الوزير، ويصدر بتعيينهم قرار من مجلس الوزراء، وتكون مدة عضوية كل منهم (ثلاث) سنوات قابلة للتجديد مرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-865491e0dc/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "1- إضافة فقرة إليها تكون الفقرة (ي) بالنص الآتي: \"إصدار القرارات اللازمة لتنفيذ أحكام التنظيم وما يقرره المجلس بحسب الصلاحيات المخولة له\".",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-865491e0dc/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "أ- ما يُخصص للهيئة من المقابل المالي الذي تتقاضاه الدولة من التراخيص التي تصدرها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

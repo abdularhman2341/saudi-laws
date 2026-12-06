@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-ae7bcbf2a7/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "من صدر في شأنه -منفرداً أو مع غيره- قرار من الوزير؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ae7bcbf2a7/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدّد -بقرار من مجلس   الوزراء",
+    "sentence": "ما يخضع لاختصاص الوزارة، ويشمل الإرشاد السياحي وخدمات   السفر والسياحة وإدارة مرافق الضيافة أو تشغيلها وتقديم الاستشارات السياحية   والأنشطة التجريبية ونحوها، التي تحددها لوائح النظام، وما يحدّد -بقرار من مجلس   الوزراء- إخضاعه للترخيص من قبل الوزارة، بناءً على اقتراح من الوزير.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ae7bcbf2a7/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تعتمدها الوزارة",
+    "sentence": "يلتزم المخالف الذي لم يقدِّم ضماناً للوزارة، بدفع التعويضات عن الضرر والمبالغ المالية المقررة للمتضرر، على الحساب البنكي للمتضرر أو إحدى القنوات التي تعتمدها الوزارة، وذلك خلال (60) ستين يوماً من تاريخ الإبلاغ بقرار تحديد العقوبة وما تضمنه من مبالغ مالية مقررة للمتضرر، ويتم إشعار الوزارة بذلك.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-ae7bcbf2a7/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "تصدر هذه القواعد بقرار من الوزير -أو من يفوضه-.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

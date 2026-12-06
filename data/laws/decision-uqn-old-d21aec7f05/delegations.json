@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-d21aec7f05/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "2- إصدار التراخيص والتصاريح اللازمة لتنظيم الأنشطة الملاحية في النطاق الجغرافي، وفق متطلبات واشتراطات يضعها المجلس، على ألا يخل ذلك باستكمال المتطلبات والاشتراطات المعتمدة لأي جهة معنية أخرى.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d21aec7f05/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "8- إسناد بعض مهماتها إلى جهات حكومية، وذلك بالاتفاق مع الجهة المسند إليها، وإسناد بعض مهماتها إلى القطاع الخاص، وفق ضوابط يعتمدها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d21aec7f05/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "3- اعتماد المتطلبات والاشتراطات المتعلقة بالتراخيص والتصاريح التي تصدرها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d21aec7f05/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي -يرشحه الرئيس- يُعيَّن ويعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون الهيئة، وتتركز مسؤولياته في حدود الترتيبات وما يقره المجلس، ويتولى الاختصاصات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d21aec7f05/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد اللوائح",
+    "sentence": "تحدد اللوائح الإدارية للهيئة جميع الأحكام المنظمة لشؤونها الإدارية، بما في ذلك الأحكام المنظمة لأوضاع منسوبيها، وما يتصل بتسيير شؤونها.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-d21aec7f05/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "يعين المجلس مراجع حسابات خارجياً (أو أكثر) من المرخص لهم بالعمل في المملكة، لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

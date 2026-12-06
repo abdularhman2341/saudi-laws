@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-17640beffa/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تقرره الهيئة",
+    "sentence": "الضمان: ضمان نقدي أو مصرفي صادر عن أحد البنوك المرخص لها من البنك المركزي باسم الهيئة، وذلك لضمان الوفاء بكامل مبلغ البيع وفقاً لأحكام القواعد وما تقرره الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-17640beffa/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تقرره الهيئة",
+    "sentence": "وفقاً لما تقرره الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-17640beffa/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "1- يلتزم من رسا عليه المزاد بسداد كامل المبلغ خلال المهلة التي تحددها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-17640beffa/18/1",
+    "num": "18",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تصدر هذه القواعد وتعدّل بقرار من المجلس، وتكون نافذة بعد مضي (60) ستين يوماً من تاريخ نشرها في الجريدة الرسمية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

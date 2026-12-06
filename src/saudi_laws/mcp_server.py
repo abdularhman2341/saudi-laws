@@ -47,7 +47,8 @@ def get_law(slug: str) -> dict:
 @mcp.tool()
 def get_article(law: str, article: str) -> dict:
     """One article. article: "26", "21 مكرر" or the heading «المادة السادسة والعشرون». Returns its text, amendment notes, the delegations it makes
-    (and which decision/regulation fills each one), what delegates to it, and precedents applying it."""
+    (and which decision/regulation fills each one), what delegates to it, and the 10 latest judgments citing it
+    (precedents_total gives the count; use find_precedents for more)."""
     return store().get_article(law, article) or {"error": f"no article {article} in '{law}'"}
 
 
@@ -62,6 +63,14 @@ def find_delegations(law: str | None = None, status: str | None = None, delegate
     """Delegation clauses («يصدر الوزير»، «تحدد اللائحة»...). status: detected | linked | verified | not_issued.
     delegate: minister | executive_regulation | council_of_ministers | board | authority | ministry."""
     return store().delegations(law, status, delegate)
+
+
+@mcp.tool()
+def find_precedents(law: str, article: str | None = None, court: str | None = None, limit: int = 20, offset: int = 0) -> list[dict]:
+    """Published judgments (MoJ judgments portal) citing a law, or one article of it, newest first.
+    court: part of the court name, e.g. «التجارية». Each row has the citing passage (quote). Citations are matched
+    automatically from the judgment text and not reviewed by a person."""
+    return store().find_precedents(law, article, court, limit, offset)
 
 
 @mcp.tool()

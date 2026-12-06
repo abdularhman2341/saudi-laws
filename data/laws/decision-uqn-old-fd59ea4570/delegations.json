@@ -1,0 +1,86 @@
+[
+  {
+    "id": "decision-uqn-old-fd59ea4570/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار صادر من الهيئة",
+    "sentence": "الخلاف: أي خلاف ينشأ عن قرار صادر من الهيئة بموجب صلاحياتها النظامية المنصوص عليها في الأنظمة واللوائح، ويضع في ذمة المكلّف التزامات يتوجب عليه سدادها نظاماً، بما في ذلك المبالغ أو الحقوق التي تكون للمكلّف على الهيئة كخلافات الأرصدة الدائنة وطلبات الاسترداد.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fd59ea4570/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تُشكّل -بقرار من وزير",
+    "sentence": "1-  تُشكّل -بقرار من وزير المالية- لجنة أو أكثر من رئيس وأعضاء من ذوي الخبرة والتأهيل القانوني والمحاسبي والفني في مجال الزكاة والضريبة والجمارك، ويُحدد في قرار التشكيل النطاق النوعي للخلافات التي تختص اللجنة بتسويتها، ويجوز أن يتضمن قرار التشكيل تحديداً لسقف الخلاف الذي تختص به إحدى اللجان وصلاحيتها في مراجعة القرارات الصادرة عن لجنة أخرى.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fd59ea4570/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "4- للجنة أن تقرر عدم تحصن قرار الهيئة إذا ثبت لديها عدم استيفاء قرار الهيئة للمتطلبات النظامية المنصوص عليها في الأنظمة واللوائح.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fd59ea4570/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "4- للجنة أن تقرر عدم تحصن قرار الهيئة إذا ثبت لديها عدم استيفاء قرار الهيئة للمتطلبات النظامية المنصوص عليها في الأنظمة واللوائح.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fd59ea4570/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "1- في حال رفض المكلّف قرار التسوية أو انقضت المدة المحددة في التبليغ دون أن يرد للجنة رد من المكلّف أو من يمثله، فيعد الخلاف مستمراً بين الهيئة والمكلّف ويكون قرار الهيئة قبل البدء بإجراءات التسوية قائماً ويعد طلب التسوية كأن لم يكن وتستكمل إجراءات الفصل في الخلاف والنظر فيه وفقاً لقواعد العمل.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fd59ea4570/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "يصدر المحافظ",
+    "sentence": "9- يصدر المحافظ كافة القرارات اللازمة لتنفيذ هذه القواعد.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-fd59ea4570/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تصدر هذه القواعد وتعدل بقرار من المجلس بناءً على اقتراح من المحافظ، وتُنشر في الجريدة الرسمية، ويُعمل بها من تاريخ نشرها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-f5bc9961ad/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على الإطار التنظيمي لمنظومات الطاقة الشمسية الكهروضوئية الصغيرة الصادر بموجب قرار مجلس إدارة الهيئة ذي الرقم (182) والتاريخ 04 /11/ 1438هـ، وتعديلاته.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f5bc9961ad/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس إدارة الهيئة",
+    "sentence": "وبناءً على المادة (39) من اللائحة التنفيذية لنظام الكهرباء الخاصة بمهام الهيئة المعتمدة بموجب قرار مجلس إدارة الهيئة ذي الرقم (27/11/3) والتاريخ 15 /04/ 1427هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f5bc9961ad/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبناءً على المادة (9) من تنظيم الهيئة الصادر بقرار مجلس الوزراء ذي الرقم (263) والتاريخ 14 /05/ 1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

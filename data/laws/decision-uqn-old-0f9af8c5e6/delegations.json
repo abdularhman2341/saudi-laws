@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-0f9af8c5e6/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "وثيقة تصدر من الهيئة العامة للنقل تتضمن صلاحية الواسطة   البحرية للملاحة البحرية في النطاق الجغرافي، بعد استيفائه كافة متطلبات الأمن   والسلامة والاشتراطات البيئية اللازمة",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f9af8c5e6/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "وثيقة تصدر من الهيئة تسمح للواسطة البحرية بالدخول   والإبحار والتنقل داخل النطاق الجغرافي لغرض السياحة",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f9af8c5e6/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "وثيقة تصدر من الهيئة بموجب هذه اللائحة للسماح بتأجير الواسطة   البحرية لأغراض السياحة في النطاق الجغرافي",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0f9af8c5e6/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "1- أي متطلبات فنية منصوص عليها في اللائحة التنظيمية لليخوت الزائرة وضوابطها وإجراءاتها وما تصدره الهيئة من تعليمات وتعاميم.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

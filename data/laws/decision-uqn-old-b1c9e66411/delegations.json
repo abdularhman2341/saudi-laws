@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-b1c9e66411/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "3) شراء أو بيع صانع السوق للأوراق المالية إذا كان ذلك وفقًا لما تصدره الهيئة أو السوق من لوائح أو قواعد أو إجراءات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b1c9e66411/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "ما لم يتم ذلك وفقاً لما تصدره الهيئة أو السوق من لوائح أو قواعد أو إجراءات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

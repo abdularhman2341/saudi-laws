@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-c009da2c14/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تُصدِر الهيئة",
+    "sentence": "المادة التاسعة عشرة: تُصدِر الهيئة صك تسجيل الملكية بناءً على السجل العقاري ويتضمن ما يلي:1- رقم العقار.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c009da2c14/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "وتصدر الهيئة",
+    "sentence": "2- إذا لم يتقدم مالك العقار خلال (ثلاثين) يوماً، فيجوز بناءً على قرار صادر الجهة المرخصة لمشروع العقار الموصوف على الخارطة -بعد استيفاء المتطلبات المنصوص عليها في الفقرة (1) من هذه المادة- طلب تحويل بيانات العقار من سجل العقار الموصوف على الخارطة إلى السجل العقاري، وتصدر الهيئة صك تسجيل الملكية بناءً على ذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c009da2c14/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "ب- رقم قرار الهيئة بإعلان المنطقة العقارية وتاريخه.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

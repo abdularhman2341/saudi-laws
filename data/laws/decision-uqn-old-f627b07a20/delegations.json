@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-f627b07a20/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "1- الجهاز: أي جهاز ينشأ بقرار من مجلس الوزراء –أو بأداة نظامية أعلى– أياً كانت صفته أو اسمه (هيئة، مؤسسة عامة، مركز، برنامج، لجنة وطنية، جهاز ذو نفع عام.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f627b07a20/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس المجلس",
+    "sentence": "2- يكون تشكيل لجنة المكافآت في كل جهاز من الأجهزة القائمة بقرار من مجلس إدارته، أما الأجهزة التي تنشأ بعد صدور هذه الضوابط، فيكون تشكيل أول لجنة للمكافآت في كل منها بقرار من رئيس المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

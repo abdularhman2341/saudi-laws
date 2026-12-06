@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-0fd1365133/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "ثانياً: الفئات (أ، ب، ج، د) في الجدول الأول المذكورة أعلاه تعرف بالقائمة الصفراء والتي تصدر عن الهيئة الدولية لمراقبة المخدرات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0fd1365133/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر عن الهيئة",
+    "sentence": "ثانياًً: الفئات (أ، ب، ج، د) في الجدول الثاني المذكورة أعلاه تعرف بالقائمة الخضراء والتي تصدر عن الهيئة الدولية لمراقبة المخدرات.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-0fd1365133/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وما عدا ذلك فتطبق عليها الأحكام الواردة في نظام استيراد المواد الكيميائية وإدارتها الصادر بقرار مجلس الوزراء الموقر رقم (143) وتاريخ 14 /6/ 1427هـ, والمصادق عليه بالمرسوم الملكي الكريم رقم (م/38) وتاريخ 16 /6/ 1427هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

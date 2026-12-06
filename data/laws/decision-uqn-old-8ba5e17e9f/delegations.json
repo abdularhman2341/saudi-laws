@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-8ba5e17e9f/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "ستطلب الهيئة من المرخص له إجراء تحقيق في شروط الاختصاص التي تحددها الهيئة على ان تشرف على إجراءات المرخص له.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8ba5e17e9f/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "وعند اكتمال إجراءات التحقيق، تصدر الهيئة تقريرًا لغرض تحسين سلامة الخطوط الحديدية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

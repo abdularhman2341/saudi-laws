@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-b450960089/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار مجلس الإدارة",
+    "sentence": "- قرار مجلس الإدارة الخاصّ بالموافقة على فتح الحساب الاستثماري ومنح الصلاحيات للمفوض إليهم تشغيل الحساب الاستثماري.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b450960089/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "تحدد الهيئة",
+    "sentence": "2) يجب على مؤسسة السوق المالية عند تلقيها طلباً من الهيئة بالإفصاح عن أيّ معلومات متعلقة بالحساب الاستثماري لأيٍّ من عملائها تزويد الهيئة بالمعلومات المطلوبة في مدة أقصاها ثلاثة أيام عمل ما لم تحدد الهيئة غير ذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b450960089/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "قرار مجلس الإدارة",
+    "sentence": "- قرار مجلس الإدارة أو قرار الشركاء الخاصّ بالموافقة على فتح الحساب الاستثماري ومنح الصلاحيات للمفوض إليهم تشغيل الحساب الاستثماري.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-b450960089/17/2",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "وقرار مجلس الادارة",
+    "sentence": "- قائمة بأسماء الأشخاص المفوض إليهم تشغيل الحساب الاستثماري بما يتفق مع ما ورد في السجلّ التجاري وعقد التأسيس والنظام الأساسي للشركة وقرار مجلس الادارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

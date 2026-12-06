@@ -1,0 +1,98 @@
+[
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدد بقرار من الوزير",
+    "sentence": "1- تحدد بقرار من الوزير إيرادات المشروعات التي تديرها الهيئة المختصة، التي تدخل ضمن موارد الصندوق.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/4/2",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يصدر من الوزير",
+    "sentence": "تحت أي اسم (تبرع، هبة، هدية، مساهمة…) وذلك بعد موافقة الوزير أو من يفوضه، وبما لا يتعارض مع القواعد التي تنظم وتحكم الرقابة على تلقي الجهات الحكومية تبرعات عينية أو نقدية، وما يصدر من الوزير أو من يفوضه من قرارات بشأن الهبات والتبرعات.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تشكل بقرار من الوزير",
+    "sentence": "1- تشكل بقرار من الوزير لجنة لإدارة الصندوق من ممثلين من: هيئة التراث، هيئة المتاحف، الإدارة العامة للشؤون المالية في الوزارة ويحدد القرار رئيس اللجنة وأمين الصندوق.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "4- تصدر ضوابط عمل الصندوق بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "وتقدر القيمة السوقية بواسطة لجنة تشكل لهذا الغرض بقرار من الوزير أو من يفوضه.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "وفي حالة تحقق الغرض بوسيلة أخرى -أو كان الغرض غير محدد- فيجوز- بقرار من الوزير أو من يفوضه توجيه تلك المساعدة، أو التبرع، أو المنحة، أو الهبة لغرض آخر من أغراض الصندوق.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يجوز بقرار من الوزير أو من يفوضه في حال استيفاء الغرض من التبرع، أو عدم تحديد ذلك الغرض- أن توجه مبالغ التبرع إلى الأغراض التالية:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-7d7ca7f4a6/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "في حال وجود فائض في أموال الصندوق يجوز توظيفها في الاستثمارات المأمونة التي تتفق مع أحكام الشريعة الإسلامية وتقترح اللجنة المنصوص عليها في المادة السابعة من هذه اللائحة المجالات والمبالغ المناسبة وتعتمد توصياتها بقرار من الوزير أو من يفوضه.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "decision-uqn-old-550b6cb855/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبعد الاطلاع على شروط وضوابط استيراد الخضروات والفواكه الطازجة للمملكة العربية السعودية الصادرة بقرار معالي وزير البيئة والمياه والزراعة رقم (514035 /1 /1442)، وتاريخ 28 /9 /1442هـ، والمتضمنة إلزام المستوردين الحصول على ترخيص استيراد.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-550b6cb855/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار معالي وزير",
+    "sentence": "وبناءً على الفقرة (أ) من البند (ثالثاً) من دليل تراخيص الاستيراد، الصادر بقرار معالي وزير التجارة رقم (107) وتاريخ 7 /4 /1441هـ.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-550b6cb855/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبناءً على المادة (الحادية عشرة) من إجراءات تراخيص الاستيراد، الصادرة بقرار مجلس الوزراء رقم (88) وتاريخ 6 /4 /1423هـ، والمعدلة بقرار وزير التجارة رقم (10٦) وتاريخ 7/ 4 /1441هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-550b6cb855/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "وبناءً على المادة (الحادية عشرة) من إجراءات تراخيص الاستيراد، الصادرة بقرار مجلس الوزراء رقم (88) وتاريخ 6 /4 /1423هـ، والمعدلة بقرار وزير التجارة رقم (10٦) وتاريخ 7/ 4 /1441هـ.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

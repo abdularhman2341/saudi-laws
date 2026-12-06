@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-52e4adcb1c/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على لائحة تنظيم المكاتب العقارية، الصادر بقرار مجلس الوزراء رقم (334) وتاريخ 7 /3/ 1398هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-52e4adcb1c/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للعقار، الصادر بقرار مجلس الوزراء رقم (239) وتاريخ 25 /4/ 1438هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

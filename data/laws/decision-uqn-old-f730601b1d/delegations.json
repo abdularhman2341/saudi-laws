@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-f730601b1d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم المؤسسة العامة للتقاعد، الصادر بقرار مجلس الوزراء رقم (3) وتاريخ 3 /1 /1425هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-f730601b1d/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من رئيس مجلس الوزراء",
+    "sentence": "ويتم تسمية ممثل القطاعات العسكرية والخبيرين بقرار من رئيس مجلس الوزراء بناءً على ترشيح رئيس مجلس الإدارة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

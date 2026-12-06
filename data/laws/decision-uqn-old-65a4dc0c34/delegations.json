@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-65a4dc0c34/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس إدارة الهيئة",
+    "sentence": "قرار مجلس إدارة الهيئة السعودية للمقيّمين المعتمدين رقم (3/ 40/م/23) وتاريخ 06 /01/ 1445هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-65a4dc0c34/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "وبعد الاطلاع على القواعد العامة لشهادة زمالة الهيئة السعودية للمقيّمين المعتمدين، الصادرة بقرار المجلس رقم (2/م/20) وتاريخ 3 /12/ 1441هـ.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

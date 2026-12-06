@@ -1,0 +1,74 @@
+[
+  {
+    "id": "decision-uqn-old-e6d93564a2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "المسارات السياحية: المسارات التي تحددها الهيئة بالتنسيق مع الوزارة، لاستهداف فئات معينة في مجالات محددة ببرامج ومشروعات سياحية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e6d93564a2/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "20- اقتراح الفرص الاستثمارية للوزارة التي يتطلبها الارتقاء بتجربة السياحة في المملكة لجميع مسارات السياحة التي تحددها الهيئة، وذلك في ضوء استراتيجية القطاع السياحي.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e6d93564a2/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تحدده الهيئة",
+    "sentence": "وفقاً لما تحدده الهيئة، وبما لا يتعارض مع الأنظمة واللوائح والقرارات ذات العلاقة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e6d93564a2/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "3- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين على الأقل، وفي حال تساوي الأصوات يرجح الجانب الذي صوّت معه رئيس الاجتماع.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e6d93564a2/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذي، يعيّن في منصبه ويعفى منه بقرار من المجلس بناءً على ترشيح من الرئيس، ويحدد القرار أجره ومزاياه المالية، ويعدّ المسؤول الأول عن إدارة شؤون الهيئة، وتتركز مسؤولياته وصلاحياته في حدود ما ينص عليه التنظيم وما يقرره أو يفوضه به المجلس، وله -على وجه الخصوص- ممارسة الصلاحيات الآتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-e6d93564a2/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "ويُحدّد المجلس",
+    "sentence": "لتدقيق حسابات الهيئة ومعاملاتها وبياناتها وميزانيتها السنوية وحسابها الختامي، ويُحدّد المجلس أتعابه، ويرفع تقرير مراجع الحسابات إلى المجلس، ويزوَّد الديوان العام للمحاسبة بنسخة منه بعد اعتماده.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-679708d94e/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم هيئات تطوير المناطق والمدن، الموافق عليه بقرار مجلس الوزراء رقم (475) وتاريخ 7 /9 /1439هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-679708d94e/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على اللائحتين المالية والإدارية لهيئات تطوير المناطق والمدن، الموافق عليهما بقرار مجلس الوزراء رقم (475) وتاريخ 7 /9 /1439هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-679708d94e/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ثالثاً: تُطبَّق على المكتب الاستراتيجي لتطوير منطقة الحدود الشمالية اللائحتان المالية والإدارية لهيئات تطوير المناطق والمدن، الموافق عليهما بقرار مجلس الوزراء رقم (475) وتاريخ 7 /9 /1439هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

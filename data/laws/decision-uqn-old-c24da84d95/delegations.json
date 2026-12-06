@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-c24da84d95/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تحدد الوزارة",
+    "sentence": "8- تحدد الوزارة عدد المسالخ وأنواعها وطاقتها اليومية حسب الحاجة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c24da84d95/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "1- يجب أخذ الموافقات اللازمة من وزارة البيئة والمياه والزراعة ومركز وقاء وجميع الجهات ذات العلاقة التي تحددها الوزارة على موقع ونوع مشروع المسلخ قبل البدء بالإنشاء.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-c24da84d95/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدره الوزارة",
+    "sentence": "2- اتباع الأحكام الواردة بهذه اللائحة وما تصدره الوزارة ومركز وقاء من أنظمة وتعليمات.",
+    "delegate": "ministry",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

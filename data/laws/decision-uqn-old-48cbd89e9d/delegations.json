@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-48cbd89e9d/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "موظف الضبط: الموظف الذي له صفة الضبط الجنائي، الصادر بتسميته قرار من الوزير لضبط ما يقع من جرائم ومخالفات منصوص عليها في النظام، وجمع المعلومات والأدلة اللازمة للتحقيق وتوجيه الاتهام.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-48cbd89e9d/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من الوزير",
+    "sentence": "- ممارسة الصلاحيات المخولة له في النظام واللائحة وفقًا لمصفوفة الصلاحيات التي تصدر بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-48cbd89e9d/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من الوزير",
+    "sentence": "يكون طلب الوزارة منع المشتبه في ارتكابه أيًّا من الجرائم المنصوص عليها في النظام، من السفر، وطلب رفع المنع، وفقًا لمصفوفة الصلاحيات التي تصدر بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-48cbd89e9d/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "تتلقى الوزارة البلاغات الواردة إليها عن الاشتباه في ارتكاب الجرائم أو المخالفات المنصوص عليها في النظام وفق نموذج تعده لذلك، بما يكفل السرعة والجودة في إجراءات التعامل معها، من خلال القنوات التي تحددها الوزارة، ومن ذلك:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-48cbd89e9d/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "2- يجب أن يتضمن البلاغ المعلومات والبيانات التي تحددها الوزارة، ومن ذلك:",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "slug": "decision-uqn-old-eb6c9c500e",
+  "title": "جدول المخالفات والعقوبات لنظام الخطوط الحديدية",
+  "kind": "decision",
+  "issuer": null,
+  "status": "ساري",
+  "issued_hijri": "1446/04/22",
+  "published_hijri": null,
+  "instruments": [
+    "2024-10-25"
+  ],
+  "parent": "railways-law",
+  "law_articles": [],
+  "source": {
+    "name": "uqn-old",
+    "url": "https://www.uqn.gov.sa/details?p=26677",
+    "sha256": "096f0d945a7b64355431dfb8bbcabe27c3700dd8cacf0fa0043634ed4ef58d06",
+    "fetched_at": null
+  },
+  "note": "قرار من موقع الجهة المصدرة أو أم القرى.",
+  "warnings": [
+    "decision text not extracted",
+    "article 1: no text on the source page"
+  ],
+  "articles": [
+    {
+      "num": "1",
+      "seq": 1,
+      "label": "نص القرار",
+      "text": "",
+      "changed": false,
+      "status": "in_force",
+      "amendments": []
+    }
+  ]
+}

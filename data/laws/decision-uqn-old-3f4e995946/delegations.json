@@ -1,0 +1,38 @@
+[
+  {
+    "id": "decision-uqn-old-3f4e995946/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "”أ- الجهة المختصة: وزارة التجارة، أو وزارة الصحة، أو وزارة البيئة والمياه والزراعة، أو وزارة الصناعة والثروة المعدنية، أو وزارة الشؤون البلدية والقروية والإسكان، أو الهيئة العامة للغذاء والدواء، أو غيرها من الجهات الحكومية التي تحددها اللائحة التنفيذية، وذلك بحسب ما يقتضيه النص أو السياق“.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-3f4e995946/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "”تحدد اللائحة التنفيذية فئات المختبرات والشروط اللازم توافرها لكل فئة، بناءً على توصية من المركز“.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-3f4e995946/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "”يصدر وزير التجارة -بالاتفاق مع كل من وزارات: (الداخلية، والصحة، والبيئة والمياه والزراعة، والصناعة والثروة المعدنية، والشؤون البلدية والقروية والإسكان)، والهيئة العامة للغذاء والدواء- اللائحة التنفيذية لهذا النظام“.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

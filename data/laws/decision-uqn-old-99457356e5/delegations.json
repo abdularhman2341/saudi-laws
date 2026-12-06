@@ -1,0 +1,62 @@
+[
+  {
+    "id": "decision-uqn-old-99457356e5/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للعقار، الصادر بقرار مجلس الوزراء رقم (239) وتاريخ 25/ 4/ 1438هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-99457356e5/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "أولاً: تعديل تنظيم الهيئة العامة للعقار –الصادر بقرار مجلس الوزراء رقم (239) وتاريخ 25/ 4/ 1438هـ- على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-99457356e5/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "ط - ثلاثة من القطاع الخاص ذي العلاقة بنشاط الهيئة، يعينون بقرار من مجلس الوزراء بناءً على اقتراح من الوزير، وتكون عضويتهم لمدة ثلاث سنوات قابلة للتجديد مرة واحدة».",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-99457356e5/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "10- تعديل الفقرة (5) من المادة (الخامسة) لتكون بالنص الآتي: «إقرار المقابل المالي للرخص التي تصدرها الهيئة، بالاتفاق مع وزارة المالية ومركز تنمية الإيرادات غير النفطية».",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-99457356e5/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها المجلس",
+    "sentence": "13- تعديل الفقرة الفرعية (ج) من الفقرة (1) من المادة (الحادية عشرة)، بإضافة عبارة «وفقاً للأنظمة»، لتكون بالنص الآتي: «المقابل المالي الذي تتقاضاه عن الخدمات والأعمال التي تقدمها للغير مما يدخل ضمن اختصاصها، وفقاً للأنظمة، واللوائح والقرارات التي يعتمدها المجلس».",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

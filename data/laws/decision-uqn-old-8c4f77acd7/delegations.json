@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-8c4f77acd7/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار رئيس الهيئة",
+    "sentence": "قرار رئيس الهيئة العامة للنقل المكلّف رقم (63/ 46/ 1) وتاريخ 21/ 04/ 1446هـ",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-8c4f77acd7/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للنقل، الصادر بقرار مجلس الوزراء رقم (323) وتاريخ 14/ 9/ 1434هـ، وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

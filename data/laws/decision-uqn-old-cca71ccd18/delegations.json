@@ -1,0 +1,26 @@
+[
+  {
+    "id": "decision-uqn-old-cca71ccd18/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على المادتين الرابعة والخامسة من تنظيم الهيئة، الصادر بقرار مجلس الوزراء ذي الرقم (263) والتاريخ 14 /5 /1442هـ.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "decision-uqn-old-cca71ccd18/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس إدارة الهيئة",
+    "sentence": "وبعد الاطلاع على المادة (24) من اللائحة التنفيذية لنظام الكهرباء فيما يتعلق بمهام الهيئة، الصادرة بقرار مجلس إدارة الهيئة ذي الرقم (02 /43) والتاريخ 13 /4 /1443هـ.",
+    "delegate": "authority",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]
