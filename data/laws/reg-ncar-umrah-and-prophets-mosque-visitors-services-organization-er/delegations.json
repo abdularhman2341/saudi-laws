@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها\r\nالوزارة",
+    "sentence": "الهيكل التنظيمي الإداري للشاط خدمات المعتمرين وفق المتطلبات التي تحددها\r\nالوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يجوز بقرار من وزير الحج إيقاف طلبات ترخيص جديدة إذا رأت الوزارة في فترة من",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار مسبب من وزير",
+    "sentence": "كما يلغي الترخيص بقرار مسبب من وزير الحج في الحالات التالية :",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الحج قر ارا بإعتماد القائمة الخاصة بمستويات الخدمة وأنوا عها ودرجاتها ض",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

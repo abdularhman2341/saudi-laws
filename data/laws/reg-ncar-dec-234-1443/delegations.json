@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-234-1443/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (56)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-234-1443/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "0 يعين ويعفى بقرار من المجلس » ويحدد القرار أجره ومزاياه المالية الأخرى» ويعد ]",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-234-1443/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ض والتنظيم وما يقرره المجلس من مهمات وصلاحياً تت ) ومن ذلك ما ب تي للها",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

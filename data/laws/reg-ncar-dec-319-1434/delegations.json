@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-319-1434/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يعينون بقرار من مجلس الوزراء بناء على اقتراح رئيس المجلس ؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-319-1434/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره\r\nالمجلس",
+    "sentence": "وما يقرره\r\nالمجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-319-1434/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "‎-١‏ متابعة تنفيذ القرارات التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

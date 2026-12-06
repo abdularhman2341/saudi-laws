@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-105-1440/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم هيئة تنمية الصادرات السعودية» الصادر بقرار مجلس\r\nالوزراء رقم (7 ؟) وتاريخ 7//8/1١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-105-1440/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادر بقرار\r\nمجلس الوزراء رقم (1694) وتاريخ 77///1 ١ه‏ لتكون بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-105-1440/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "يصدر بتعيينهم قرار من مجلس الوزراء؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-105-1440/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادر بقرار\r\nمجلس الوزراء رقم ( 9 ؟) بتاريخ 47///1١ه؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-16-1447-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ويعد الاطلاع على تنظيم الهيئة العامة للعقار» الصادر بقرار مجلس الوزراء رقم لضفه",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-16-1447-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس\r\nالوزراء",
+    "sentence": "يعينون بقرار من مجلس\r\nالوزراء بناءً على اقتراح من الوزير» وتكون عضويتهم لمدة (ثلاث» سنوات قابلة",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

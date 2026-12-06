@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-31-1444-2/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "للمؤسسة إدارة الأوقاف أو النظارة عليهاء وفقًا للأحكام التي يضعها المجلس» ودون إخلال",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-31-1444-2/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "»- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين على الأقل» وعند تساوي الأصوات",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-31-1444-2/12/2",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "ويجوز إصدار قرار من المجلس -دون عقد",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-31-1444-2/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "يصدرها المجلس",
+    "sentence": "‎-٠‏ أي مورد آخر من داخل المملكة أو خارجها وفق القواعد التي يصدرها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

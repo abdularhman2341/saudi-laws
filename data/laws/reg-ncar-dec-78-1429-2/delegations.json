@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-78-1429-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويعتمدها مجلس الوزراء",
+    "sentence": "وكذلك الاماكن التي تقترحها الهيئة ويعتمدها مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-78-1429-2/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يعتمدها مجلس الوزراء",
+    "sentence": "وتطويرها التي يعتمدها مجلس الوزراء ؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-78-1429-2/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يُقرر في\r\nاللوائح",
+    "sentence": "1- تحديد المقابل المالي للخدمات التي تقدمها الهيئة في مجال اختصاصهاء وفقا لما يُقرر في\r\nاللوائح المالية المشار إليها في الفقرة (4/1) من هذه المادة -",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-78-1429-2/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "يضعها مجلس الإدارة",
+    "sentence": "وفقاً للقواعد التي يضعها مجلس الإدارة .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-78-1429-2/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يقرر مجلس الإدارة",
+    "sentence": "7- الموارد الأخرى العي يقرر مجلس الإدارة إضافتها إلى أموال الهيثة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-78-1429-2/12/2",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "ويحدد مقداره بقرار من مجلس الإدارة ؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

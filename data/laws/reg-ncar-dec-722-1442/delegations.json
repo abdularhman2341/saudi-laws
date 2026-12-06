@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-722-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم هيئة الهلال الأحمر السِعودى» الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-722-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "القطاعات المستهدفة بالتحول والتخصتيص, الصادرة بقرار مجلس الوزراء رقم ‎()1٠(‏",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-722-1442/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم هيئة الهلال الاحمر السعودي - الصادر بقرار مجلس الوزراء رقم (717)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

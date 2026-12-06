@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-284-1447/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم صندوق التنمية الوطني» الصادر بقرار مجلس الوزراء رقم",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-284-1447/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)١7(‏ وتاريخ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-284-1447/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من\r\nالمجلس",
+    "sentence": "ملكي\" محل عبارة \"يكون للصندوىٌ محافظ يعين في منصبه ويعفى منه بقرار من\r\nالمجلس»؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

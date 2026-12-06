@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-505-1440-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-505-1440-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (177) |",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-505-1440-2/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "في منصبه ويعفى منه بقرار من المجلس؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

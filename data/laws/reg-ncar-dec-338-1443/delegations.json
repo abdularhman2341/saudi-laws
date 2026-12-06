@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-338-1443/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادر بقرار\r\nمجلس الوزراء رقم (189) وتاريخ 11/71/+1144ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-338-1443/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصحة النفسية الصادر بقرار مجلس الوزراء رقم (189) وتاريخ 6)4/11/77١ه؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

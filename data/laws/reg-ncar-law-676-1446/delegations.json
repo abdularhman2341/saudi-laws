@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "reg-ncar-law-676-1446/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "د- الأعمال القانونية في القطاع العام أو الخاص وفقاً للضوابط التي تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-676-1446/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "التى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-676-1446/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "تحدده\r\nالوزارة",
+    "sentence": "وأن يجتاز الحد الأدنى من التدريب النظري الذي تحدده\r\nالوزارة بالتتنسيق مع الهيئة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-676-1446/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "تحددها الوزارة",
+    "sentence": "»- ألا تقل ساعات العمل لدى المحامى عن الساعات التى تحددها الوزارة.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-676-1446/71/1",
+    "num": "71",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "ويصدر بتسميتهم قرار من الوزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-676-1446/71/2",
+    "num": "71",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "يكون للجنة التأديب أمين يصدر بتسميته قرار من الوزير أو من يفوضه؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-676-1446/73/1",
+    "num": "73",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "‏يسمى -بقرار من الوزير- عضو احتياطي -أو أكثر- يحل محل عضو لجنة التأديب",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

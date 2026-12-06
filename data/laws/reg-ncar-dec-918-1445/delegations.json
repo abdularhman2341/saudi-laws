@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-918-1445/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الكهرباء) وتعديل تنظيمها الصادر بقرار مجلس الوزراء رقم (©1) وتاريخ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-918-1445/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بالتحول والتخصيص , الصادرة بقرار مجلس الوزراء رقم (117) وتاريخ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

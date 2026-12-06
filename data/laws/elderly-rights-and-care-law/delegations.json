@@ -112,8 +112,11 @@
     "sentence": "تكوّن بقرار من الوزير لجنة أو أكثر، لا يقل عدد أعضائها عن (ثلاثة) يكون أحدهم مستشارًا نظاميًّا، تتولى النظر في مخالفة أحكام المواد (الرابعة) و(الحادية عشرة) و(الثالثة عشرة) من النظام، وتوقيع العقوبة المنصوص عليها، وترفع قرارها إلى الوزير أو من يفوضه لاعتماده، ويجوز لمن صدر ضده قرار بالعقوبة التظلم منه أمام المحكمة الإدارية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-722a99bf1a",
+      "article": null
+    },
     "note": "candidates (not linked): decision-hrsd-722a99bf1a"
   },
   {
@@ -124,8 +127,11 @@
     "sentence": "يتولى من يصدر بتسميته قرار من الوزير ضبط المخالفات المنصوص عليها في الفقرة (1) من هذه المادة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-722a99bf1a",
+      "article": null
+    },
     "note": "candidates (not linked): decision-hrsd-722a99bf1a"
   },
   {

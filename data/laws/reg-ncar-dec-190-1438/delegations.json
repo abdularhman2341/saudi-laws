@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-190-1438/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر بتعيينه قرارمن مجلس الوزراء",
+    "sentence": "الاقتصادية والتنمية , يصدر بتعيينه قرارمن مجلس الوزراء\".",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1438/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "ثانياً: تعديل المادة (الخامسة) من تنظيم المؤسسة العامة للتقاعد» الصادر بقرار مجلس\r\nالوزراء رقم 9( بتاريخ 7 // ااه وذلك على النحو الوارد في القرار.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

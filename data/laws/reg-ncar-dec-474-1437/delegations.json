@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-474-1437/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس الوزراء",
+    "sentence": "أبعحث لسموكم صورة من قرار مجلس الوزراء وم اد بتاريخ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-474-1437/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من\r\nمجلس الوزراء",
+    "sentence": "ويحدد راتب نائب رئيس المجلس وشروط خدمثه وكيفية إنهاثها بقرار من\r\nمجلس الوزراء؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

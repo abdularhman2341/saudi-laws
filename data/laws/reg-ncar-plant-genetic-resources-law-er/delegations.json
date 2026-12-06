@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-plant-genetic-resources-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "ويكيدر بقرار من الوزير تسمية أعضاء",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-plant-genetic-resources-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من الوزير",
+    "sentence": "يصدر بقرار من الوزير تحديد الجهات التي تتولى رصد وضبط ما يقع من مخالفات لأحكام",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-plant-genetic-resources-law-er/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "‎١‏ تُكون - بقرار من الوزير - لجنة من ثلاثة أعضاء على الأقل يكون من بينهم مستشار نظامي",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

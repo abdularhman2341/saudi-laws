@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-255-1444/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم ‎*١(‏ ©) وتاريخ ‎71/7/1١‏ ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-255-1444/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار\r\nمجلس الوزراء",
+    "sentence": "البنك اختصاصات مجلس إدارة الهيئة المنصوص عليها في البند (أولأً) من قرار\r\nمجلس الوزراء الآنف ذكره» وأن يخصص له برنامج خاص ضمن ميزانية البنك؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-255-1444/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "والمتوسطة الصادر بقرار مجلس الوزراء رقم (9*1) وتاريخ 277/17/11 ١ه‏",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

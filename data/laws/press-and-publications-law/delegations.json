@@ -7,9 +7,12 @@
     "sentence": "2- تحدد اللائحة التنفيذية مدة الترخيص لكل نشاط، كما تحدد المهلة المناسبة لتجديد الترخيص قبل انتهائه بعد التأكد من مزاولة المهنة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/5/1",
@@ -21,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "decision-uqn-old-2cf4cd56d2",
+      "law": "decision-uqn-old-858bd3cd25",
       "article": null
     },
-    "note": null
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/5/2",
@@ -36,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "decision-uqn-old-2cf4cd56d2",
+      "law": "decision-uqn-old-858bd3cd25",
       "article": null
     },
-    "note": null
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/5/3",
@@ -54,7 +57,7 @@
       "law": "decision-uqn-old-2cf4cd56d2",
       "article": null
     },
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-858bd3cd25, decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/5/4",
@@ -79,9 +82,12 @@
     "sentence": "يجب أن تدون على كل مطبوعة تطبع داخل المملكة البيانات الورقية الضرورية بحسب ما تقرره اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/13/1",
@@ -93,7 +99,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-858bd3cd25, decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/17/1",
@@ -103,9 +109,12 @@
     "sentence": "لا تجوز إضافة مواد الدعاية والإعلان إلى الأفلام، أو الأشرطة أو نحوها المسجلة عليها مواد فنية أو رياضية أو غيرها، التي يتعاقد على استغلالها في المملكة، إلا عن طريق مؤسسات أو شركات دعاية وإعلان محلية، وبعد إجازتها من الوزارة، وتحدد اللائحة التنفيذية المدة الزمنية للإعلانات في كل عمل.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/19/1",
@@ -115,9 +124,12 @@
     "sentence": "تجاز المطبوعات الخارجية، أو ترفض مع بيان الأسباب خلال ثلاثين يومًا من تاريخ تسلم الطلب، أما الصحف فتعامل وفقًا لما تحدده اللائحة التنفيذية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/22/1",
@@ -127,9 +139,12 @@
     "sentence": "تحدد اللائحة التنفيذية- في حدود أحكام هذا النظام- تنظيم استيراد المطبوعات الخارجية وتوزيعها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/23/1",
@@ -139,9 +154,12 @@
     "sentence": "يجوز بعد موافقة رئيس مجلس الوزراء أن تطبع صحف أجنبية في المملكة وفقًا لما تحدده اللائحة التنفيذية، وبما يتفق مع أحكام هذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/28/1",
@@ -151,9 +169,12 @@
     "sentence": "تحدد اللائحة التنفيذية القواعد المنظمة لبدل الاشتراك السنوي في الصحف وقيمة النسخة الواحدة، وشؤون الإعلانات.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/37/1",
@@ -165,7 +186,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-858bd3cd25, decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/38/1",
@@ -177,7 +198,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-858bd3cd25, decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/40/1",
@@ -189,7 +210,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-858bd3cd25, decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/43/1",
@@ -201,7 +222,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-858bd3cd25, decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/44/1",
@@ -211,9 +232,12 @@
     "sentence": "يجوز بقرار من الوزير إنشاء جمعيات لنشاطات مما هو منصوص عليه في المادة الثانية، لمعالجة مشكلاتها، وتنسيق مهماتها، وعلى كل جمعية أن تضع لائحة يعتمدها الوزير، توضح أهدافها، وتنظم عملها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/44/2",
@@ -223,9 +247,12 @@
     "sentence": "يجوز بقرار من الوزير إنشاء جمعيات لنشاطات مما هو منصوص عليه في المادة الثانية، لمعالجة مشكلاتها، وتنسيق مهماتها، وعلى كل جمعية أن تضع لائحة يعتمدها الوزير، توضح أهدافها، وتنظم عملها.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-858bd3cd25",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   },
   {
     "id": "press-and-publications-law/46/1",
@@ -240,6 +267,6 @@
       "law": "decision-uqn-old-858bd3cd25",
       "article": null
     },
-    "note": null
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
   }
 ]

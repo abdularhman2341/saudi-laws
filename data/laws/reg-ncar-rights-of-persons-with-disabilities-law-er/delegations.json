@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-rights-of-persons-with-disabilities-law-er/43/1",
+    "num": "43",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من مجلس الإدارة",
+    "sentence": "تنفيذاً للأحكام الواردة في الباب الرابع من النظام يصدر بقرار من مجلس الإدارة الوثائق التالية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rights-of-persons-with-disabilities-law-er/44/1",
+    "num": "44",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "يصدر مجلس الإدارة السياسات والقرارات اللازمة لتنفيذ ماورد في هذه اللائحة.",
+    "delegate": "board",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

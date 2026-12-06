@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-461-1436/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر بتعيبنهما قرارمن\r\nمجلس الوزراء",
+    "sentence": "‎-١‏ اثنان من المتقاعدين أحدهما مدني والآخر عسكري يصدر بتعيبنهما قرارمن\r\nمجلس الوزراء بناء على ترشيج رئيس المجلس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-461-1436/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "+- اثنان من القطاع الخاص يصدر بتعيينهما قرار من مجلس الوزراء بناء على",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

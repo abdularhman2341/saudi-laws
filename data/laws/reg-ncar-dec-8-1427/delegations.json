@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-8-1427/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "القطاع الخاص » يعينون بقرار من مجلس الوزراء بناءً على ترشيح رئيس مجلس",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-8-1427/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "التي يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

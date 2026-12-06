@@ -136,6 +136,8 @@ def main() -> None:
     rg.add_argument("raw_dir")
     pj = sub.add_parser("import-judgments", help="MoJ judgments shards folder (judgments-*.jsonl.gz) → data/precedents/moj-*.jsonl")
     pj.add_argument("dir")
+    cq = sub.add_parser("consolidate-qadha", help="current wording of partially amended articles from Qadha editions that include the latest amendment")
+    cq.add_argument("dir")
     qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
     qd.add_argument("dir")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
@@ -173,6 +175,9 @@ def main() -> None:
     elif a.cmd == "import-judgments":
         from . import precedents
         print(precedents.import_shards(Path(a.dir), DATA))
+    elif a.cmd == "consolidate-qadha":
+        from .consolidate import from_qadha
+        print(from_qadha(Path(a.dir), DATA))
     elif a.cmd == "import-qadha-dir":
         mp = json.loads((Path(a.dir) / "_map.json").read_text(encoding="utf-8"))
         for pdf in mp:

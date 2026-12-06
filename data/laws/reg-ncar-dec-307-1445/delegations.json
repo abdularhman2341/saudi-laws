@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-307-1445/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادرة بقرار مجلس الوزراء رقم (017",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-307-1445/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "أولاً : تعديل المدة المحددة للعمل بضوابط إيقاف الخدمات الصادرة بقرار مجلس الوزراء |",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

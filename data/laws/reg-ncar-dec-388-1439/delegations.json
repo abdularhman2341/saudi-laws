@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-388-1439/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎١‏ 173 ) وَتَاريخٌ 41774/7 اله .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-388-1439/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر بتعيينهما قرارمن مجلس الوزراء",
+    "sentence": "“و-عضوانمن ذوي الاختصاص أو الخبرة يصدر بتعيينهما قرارمن مجلس الوزراء؟.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

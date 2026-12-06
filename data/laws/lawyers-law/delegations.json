@@ -37,9 +37,12 @@
     "sentence": "ويضع وزير العدل أنموذج إقرار يوقعه طالب القيد، يتضمن إقراره بتوافر الشروط الواردة في الفقرات (د، هـ، و) من هذه المادة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-0958378a86",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/3/2",
@@ -49,9 +52,12 @@
     "sentence": "3- تعد كل سنة من سنوات التدريب في البرامج المعتمدة نظاماً -التي يحددها وزير العدل بالتنسيق مع الهيئة السعودية للمحامين وهيئة تقويم التعليم والتدريب- معادلة لسنة من سنوات الخبرة المطلوبة إذا أتم المتدرب متطلبات البرنامج\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-0958378a86",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/5/1",
@@ -121,9 +127,12 @@
     "sentence": "\" يصدر وزير العدل قواعد وإجراءات الضبط ورفع الدعوى التأديبية ونظرها بما يتناسب مع طبيعتها\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-158350d392",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/31/1",
@@ -135,7 +144,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/35/1",
@@ -147,7 +156,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/39/1",
@@ -159,7 +168,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/41/1",
@@ -276,7 +285,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, reg-ncar-law-1517-1439, reg-ncar-law-2040-1439"
+    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
   },
   {
     "id": "lawyers-law/49/1",

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-552-1438/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار مجلس الوزراء",
+    "sentence": "أبعحث لسموكم صورة من قرار مجلس الوزراء ركم (567) بتاريح 7 )اه",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-552-1438/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (3*1) بتاريخ 471/17/11 اف",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

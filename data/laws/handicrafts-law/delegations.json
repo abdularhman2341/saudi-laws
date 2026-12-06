@@ -139,8 +139,11 @@
     "sentence": "للهيئة، وفق ضوابط يعتمدها المجلس، وفي حدود الاعتمادات والموارد المالية المتاحة لها، منح مكافآت تشجيعية للحرفيين.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-36a052e87a",
+      "article": null
+    },
     "note": "candidates (not linked): decision-uqn-fe833f042d"
   },
   {

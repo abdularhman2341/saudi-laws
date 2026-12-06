@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-686-1445/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم دارة الملك عبدالعزيز, الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-686-1445/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "تعديل الفقرة (7) من المادة (الخامسة) من ليم دارة الملك عبدالعزيز الصادر بقرار\r\nمجلس الوزراء رقم (187) وتاريخ 74/9/16 ١ه‏ لتصبح فقرتين بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -109,8 +109,11 @@
     "sentence": "يصدر وزير الداخلية - أو من ينيبه - الترخيص لمؤسسات وشركات الحراسات الأمنية المدنية الخاصة، والترخيص لمراكز التدريب التابعة للقطاع الخاص لتقديم الدورات التدريبية في مجالات الأمن والسلامة المرتبطة بالدفاع المدني والإطفاء.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-b7fa9fbf83",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-private-civil-security-guard-law-er, decision-uqn-old-b05bd56f12, decision-uqn-old-6fbbd288e7, reg-uqn-private-civil-security-guard-law-q1"
   },
   {

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-123-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "الصادر بقرار مجلس\r\nالوزراء رقم ‎)١٠٠(‏ وتاريخ 71/6/7494 1ه وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-123-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "البشرية -الصادر بقرار مجلس الوزراء رقم ‎)٠٠١(‏ وتاريخ ‎١/4/7496‏ 7ه التي",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

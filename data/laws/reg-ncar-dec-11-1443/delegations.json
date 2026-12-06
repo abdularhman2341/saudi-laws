@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-11-1443/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "\"تحدد اللائحة التنفيذية تصنيف المخالفات لأحكام النظام واللائحة» والعقويات لكل",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-11-1443/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "\"تحدد اللائحة التنفيذية تصنيف المخالفات لاحكام النظام واللائحة؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-travel-documents-law-er/29/1",
+    "num": "29",
+    "found_in": "text",
+    "phrase": "يصدر عن الوزير",
+    "sentence": "| ا تحديد تلك البددان وفقاً لما يصدر عن الوزير بعد اسعيفاء الإجراءات المنظفة |",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-travel-documents-law-er/6~2/1",
+    "num": "6~2",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "‎١‏ يسحب جواز السفر بقرار من وزير الداخلية أو من يفوضه؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

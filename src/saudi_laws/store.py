@@ -36,7 +36,7 @@ CREATE TABLE articles (
   status TEXT NOT NULL DEFAULT 'in_force',   -- in_force | repealed
   amendments TEXT NOT NULL DEFAULT '[]',     -- the source's amendment notes, which carry the amended wording
   current_text TEXT,                   -- wording after the latest amendment, when it could be built (see consolidate.py)
-  consolidation TEXT,                  -- original | auto_whole | repealed | needs_review
+  consolidation TEXT,                  -- original | auto_whole | repealed | qadha_edition | needs_review
   PRIMARY KEY (law, num)
 );
 CREATE VIRTUAL TABLE articles_fts USING fts5(law UNINDEXED, num UNINDEXED, key);

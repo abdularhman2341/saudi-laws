@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-240-1441/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويضع المجلس",
+    "sentence": "ويضع المجلس القواعد المنظمة لذلك\".",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-240-1441/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدده قرار مجلس الوزراء",
+    "sentence": "وفقاً لما يحدده قرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-240-1441/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تضع الهيئة",
+    "sentence": "به الأنظمة ذات العلاقة» تضع الهيئة بعد التنسيق مع المركز",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

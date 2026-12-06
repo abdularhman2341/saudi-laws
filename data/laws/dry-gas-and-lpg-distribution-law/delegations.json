@@ -43,8 +43,11 @@
     "sentence": "5- اعتماد التعريفة بقرار من الوزير، مع مراعاة الآتي",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-e4f61843b5",
+      "article": null
+    },
     "note": "candidates (not linked): reg-moenergy-dry-gas-and-lpg-distribution-law-er, reg-ncar-dry-gas-and-lpg-distribution-law-er, reg-uqn-dry-gas-and-lpg-distribution-law-q1, decision-uqn-70f1ae7468"
   },
   {

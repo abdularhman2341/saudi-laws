@@ -7,9 +7,12 @@
     "sentence": "رخصة استخدام مصدر: وثيقة تصدرها الوزارة لاستخدام مصادر المياه -باستثناء مياه البحر- بموجب النظام ولوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/1/2",
@@ -19,9 +22,12 @@
     "sentence": "رخصة تنمية مصدر: وثيقة تصدرها الوزارة للإذن بممارسة نشاط تنمية مصدر المياه بموجب النظام ولوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/1/3",
@@ -31,9 +37,12 @@
     "sentence": "رخصة تقديم الخدمة: وثيقة تصدرها الهيئة للقيام بنشاط تقديم الخدمة بموجب النظام ولوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/1/4",
@@ -43,9 +52,12 @@
     "sentence": "الإعـــفــاء: وثيقة تصدرها الهيئة للقيام بنشاط تقديم الخدمة، مع الإعفاء من شرط أو أكثر من شروط رخصة تقديم الخدمة، أو إذن عام للقيام بنشاط تقديم الخدمة، وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/1/5",
@@ -55,9 +67,12 @@
     "sentence": "الإعـــفــاء: وثيقة تصدرها الهيئة للقيام بنشاط تقديم الخدمة، مع الإعفاء من شرط أو أكثر من شروط رخصة تقديم الخدمة، أو إذن عام للقيام بنشاط تقديم الخدمة، وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/1/6",
@@ -67,9 +82,12 @@
     "sentence": "الحقن: ضخ المياه في الطبقات الجوفية المطابقة للمعايير الفنية التي تحددها لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/5/1",
@@ -81,7 +99,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/5/2",
@@ -93,7 +111,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/5/3",
@@ -105,7 +123,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/5/4",
@@ -117,7 +135,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/9/1",
@@ -127,9 +145,12 @@
     "sentence": "وفقًا للمقابل المالي للرخصة الذي تحدده اللجنة الوزارية، والاشتراطات التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-eff49688da",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/16/1",
@@ -141,7 +162,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/16/2",
@@ -153,7 +174,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/18/1",
@@ -165,7 +186,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/23/1",
@@ -177,7 +198,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/24/1",
@@ -189,7 +210,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/25/1",
@@ -201,7 +222,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/26/1",
@@ -213,7 +234,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/27/1",
@@ -225,7 +246,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/28/1",
@@ -237,7 +258,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/29/1",
@@ -249,7 +270,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/30/1",
@@ -261,7 +282,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/31/1",
@@ -273,7 +294,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/33/1",
@@ -285,7 +306,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/34/1",
@@ -297,7 +318,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/36/1",
@@ -309,7 +330,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/36/2",
@@ -321,7 +342,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/38/1",
@@ -333,7 +354,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/39/1",
@@ -345,7 +366,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/40/1",
@@ -357,7 +378,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/45/1",
@@ -369,7 +390,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/46/1",
@@ -381,7 +402,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/46/2",
@@ -393,7 +414,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/47/1",
@@ -405,7 +426,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/48/1",
@@ -417,7 +438,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/50/1",
@@ -429,7 +450,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/54/1",
@@ -441,7 +462,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/54/2",
@@ -453,7 +474,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/55/1",
@@ -465,7 +486,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/56/1",
@@ -477,7 +498,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/57/1",
@@ -489,7 +510,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/58/1",
@@ -501,7 +522,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/58/2",
@@ -513,7 +534,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/59/1",
@@ -525,7 +546,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/62/1",
@@ -537,7 +558,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/64/1",
@@ -549,7 +570,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/65/1",
@@ -561,7 +582,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/65/2",
@@ -573,7 +594,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/66/1",
@@ -585,7 +606,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/66/2",
@@ -597,7 +618,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/67/1",
@@ -609,7 +630,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/67/2",
@@ -621,7 +642,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/70/1",
@@ -738,7 +759,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/72/1",
@@ -748,9 +769,12 @@
     "sentence": "يُصدر الوزير أو مجلس الإدارة -كلٌ فيما يخصه- الضوابط الخاصة بتحديد تكاليف الإصلاح، وتقدير التعويضات عن المنفعة التي فقدها المرفق.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-94deeb728f",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/76/1",
@@ -765,7 +789,7 @@
       "law": "decision-uqn-c948921280",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-5557da001a"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/76/2",
@@ -780,7 +804,7 @@
       "law": "decision-uqn-c948921280",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-5557da001a"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   },
   {
     "id": "water-law/76/3",
@@ -790,8 +814,11 @@
     "sentence": "تصدر الهيئة اللوائح اللازمة للقيام بمهماتها التنظيمية بموجب النظام وتشمل الآتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-c595d66e66",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
   }
 ]

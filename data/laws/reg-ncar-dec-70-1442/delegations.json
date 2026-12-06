@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-70-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "‎٠‏ المدشات الصحية: الجهات العامة أو الخاصة -التي تحددها اللائحة- التي تقدم خدمات",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "الضوابط التي تحددها اللائحة بما لا يتعارض مع أحكام الشريعة الإسلامية المقررة في شأن إجراء",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "\"- عدم تبليغ المركز أو التأخر في تبليغه عن حالات الوفاة التي تحددها اللائحة حال وقوعها",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442/10~2/1",
+    "num": "10~2",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "‏\"- تحدد اللائحة الأحكام الخاصة بتجديد الترخيص.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "النموذج الموحد الخاص بالتبرع» على أن تحدد اللائحة البيانات اللازم توافرها في هذا النموفج.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

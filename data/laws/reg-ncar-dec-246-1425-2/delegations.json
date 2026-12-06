@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-246-1425-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم صندوق تدمية الموارد البشرية » الصادز بقرار\r\nمجلس الوزراء رقم ‎)٠١١(‏ وتاريخ 71/6/78 ١ه‏ .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-246-1425-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "ويصدر بتعيينهم قرار من مجلس الوزراء .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

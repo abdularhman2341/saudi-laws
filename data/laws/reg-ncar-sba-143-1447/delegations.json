@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-sba-143-1447/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-143-1447/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرر\r\nتعديل تنظيم الهيئة",
+    "sentence": "يقرر\r\nتعديل تنظيم الهيئة السعودية للمحامين ؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-143-1447/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)9١7(‏",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-143-1447/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يعينون بقرار من وزير العدل أعضاء\".",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

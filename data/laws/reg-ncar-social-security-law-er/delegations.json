@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "reg-ncar-social-security-law-er/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "وتحدد الوزارة",
+    "sentence": "الاجتماعي رفع توصياتة هذا الخصوص إلى الوزارة بعد زظارة المكىي وتقهي الحالة وتحدد الوزارة العائل بناء",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-social-security-law-er/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "قرار الوزارة",
+    "sentence": "والوظيفية والدحل الذي يحصل عليه كلافرا م أفراد الأثثرة» ولأفاد الأطرة التظلم من قرار الوزارة أمام",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-social-security-law-er/2/3",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "تُحدد الوزارة",
+    "sentence": "وصحتهاء وتوافر شروط الاستحقاق» تُحدد الوزارة موعداً خلال مدة لا تتحاوز (عشرين) يوم من تاريخ",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-social-security-law-er/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من الوزارة",
+    "sentence": "فإن مضت هذه المدة دون صدور قرار من الوزارة بشأن الطلب» أو صدر قرار برفضه»",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-social-security-law-er/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار الوزارة",
+    "sentence": "القرار أو من تاريخ قرار الوزارة برفض الطلب.",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-social-security-law-er/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "بقرار الوزارة",
+    "sentence": "المستفيت/التظلم من ذلك أمام اللجنة خلال مدة لا تتحاوز ثلاثين يوما من تاريخ تبليغه بقرار الوزارة باتخاذ الإجراء",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

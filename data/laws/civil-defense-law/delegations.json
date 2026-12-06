@@ -9,7 +9,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/7/1",
@@ -21,7 +21,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/7/2",
@@ -33,7 +33,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/9/1",
@@ -45,7 +45,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/13/1",
@@ -57,7 +57,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/14/1",
@@ -69,7 +69,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/17/1",
@@ -79,9 +79,12 @@
     "sentence": "يجوز للدفاع المدني الاستعانة بمن تقتضي المصلحة استدعاءهم، ويتم تنظيم حقوق هؤلاء وواجباتهم وعلاقتهم بالجهات التي يعملون فيها وفق لائحة تصدر بقرار من مجلس الوزراء بناء على اقتراح مجلس الدفاع المدني .",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-6a754799d3",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/25/1",
@@ -91,9 +94,12 @@
     "sentence": "على الوزارات والمصالح الحكومية والأشخاص ذوي الشخصية المعنوية العامة وكذلك المؤسسات الخاصة التي يصدر بتحديدها قرار من وزير الداخلية ورئيس مجلس الدفاع المدني أن تعين أو تكلف من يكون مسئولا عن جميع ما يتعلق بأعمال السلامة والأمن الصناعي فيها وذلك وفقا للائحة يصدرها مجلس الدفاع المدني .",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-6a754799d3",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/28/1",
@@ -105,7 +111,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/29/1",
@@ -117,7 +123,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/29/2",
@@ -129,7 +135,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/29/3",
@@ -141,7 +147,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/30/1",
@@ -153,7 +159,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   },
   {
     "id": "civil-defense-law/32/1",
@@ -165,6 +171,6 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6a754799d3, decision-uqn-old-9f0bf23294, decision-uqn-old-aa27225c4f, decision-uqn-old-53fe1b4e7d"
   }
 ]

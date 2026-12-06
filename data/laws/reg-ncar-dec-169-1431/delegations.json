@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-169-1431/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار وزير",
+    "sentence": "7-7- اللائحة المنفذة للفحص الفني الدوري للسيارات الصادرة بقرار وزير الداخلية رقم",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-169-1431/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يعتمدها مختبر تعتمده الهيئة",
+    "sentence": "أو يعتمدها مختبر تعتمده الهيئة السعودية للمواصفات والمقاييس",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-169-1431/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "المواصفات التي تحددها الهيئة .",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-169-1431/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل وزير",
+    "sentence": "‏ب ‎-7-1١-4‏ يشكل وزير الداخلية لجنة من مستشارين قانونين لا يتل عددهم عن",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "reg-ncar-sba-317-1436/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرر مجلس إدارة الهيئة",
+    "sentence": "ويتمتع بها من يقرر مجلس إدارة الهيئة منحها لهم ممن يقدمون إسهامات مميزة",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-317-1436/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "قرار مسبب من مجلس الإدارة",
+    "sentence": "؟- صدور قرار مسبب من مجلس الإدارة بإنهاء العضوية.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-317-1436/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "وتبين اللوائح",
+    "sentence": "وتبين اللوائح الأحكام المنظمة لعمل اللجنة؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-317-1436/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "المادة (التاسعة) بقرار من المجلس» في أي من الحالتين الآتيتين:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-317-1436/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "وتصدر\r\nقرارات المجلس",
+    "sentence": "وتصدر\r\nقرارات المجلس بموافقة أغلبية الاعضاء الحاضرين» وإذا تساوت الاصوات يرجح",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-sba-317-1436/12/2",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "وفقاً لما تحدده اللوائح",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

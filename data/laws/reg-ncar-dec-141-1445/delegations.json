@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-141-1445/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادر بقرار\r\nمجلس الوزراء رقم 60 وتاريخ © 1/1 اه:؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-141-1445/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "الرئيس التنفيذي على الجهاز التنفيذي» ويحدد مجلس الإدارة صلاحياته ومسؤولياته",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

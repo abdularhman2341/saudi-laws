@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-protection-from-abuse-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تُعتمد اللائحة",
+    "sentence": "أولاً: تُعتمد اللائحة التثفينية الام الحملية كن الإيذاء بالصيقة#رفقة؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-protection-from-abuse-law-er/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "7 /؟يصدر الوزير أية قَواعد”أو ضوابط أو آلياتٌ عمليةتفصيلية خاظقة؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-law-152-1448/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "مهدية وفقاً للاحكام النظامية ذات الصلة» ووفقاً للضوابط التي تحددها اللائحة التنفيذية لهذا",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-152-1448/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "ووفقاً للضوابط التي تحددها اللائحة التنفيذية",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

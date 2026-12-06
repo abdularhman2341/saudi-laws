@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-429-1440/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم المؤسسة العامة للتقاعد, الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-429-1440/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "تعديل المادة (الثانية عشرة) من تنظيم المؤسسة العامة للتقاعد» الصادر بقرار\r\nمجلس الوزراء رقم (©) وتاريخ 2706/1/7 ١ه‏ لتكون بالنص الآتي: \"تبداً السنة المالية",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

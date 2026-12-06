@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-707-1440/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم (7) ؟) وتاريخ 71/7/0016؟١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-707-1440/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "تعديل تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين » الصادر بقرار\r\nمجلس الوزراء رقم (أ ‎(\"١‏ وتاريخ 7/78/1162 ٠هء‏ والمعدل بقراري مجلس الوزداء |",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

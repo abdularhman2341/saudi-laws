@@ -9,7 +9,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/5/1",
@@ -24,7 +24,7 @@
       "law": "decision-uqn-old-8a5d0c3fb4",
       "article": null
     },
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/7/1",
@@ -36,7 +36,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/7/2",
@@ -48,7 +48,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/9/1",
@@ -58,9 +58,12 @@
     "sentence": "يصدر وزير المواصلات لائحة لتنظيم سيارات الأجرة الصغيرة \" التاكسي\" على نحو يكفل التنسيق بينها وبين تسيير حافلات النقل العام ، ويحقق مصلحة مرفق النقل.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-6c1a1c58f1",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/14/1",
@@ -72,7 +75,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/18/1",
@@ -84,7 +87,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   },
   {
     "id": "public-road-transport-law/21/1",
@@ -96,6 +99,6 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-6c1a1c58f1, decision-uqn-old-1399530a88, decision-uqn-old-5026f52fe4, decision-uqn-old-a37abd91b0"
   }
 ]

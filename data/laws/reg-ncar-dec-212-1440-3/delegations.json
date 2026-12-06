@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-212-1440-3/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للمركز رئيس تنفيذي» يعين ويعفى بقرار من المجلس » ويحدد القرار أجره ومزاياه",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-212-1440-3/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ما ينص عليه التنظيم واللوائح الصادرة بموجبه وما يقرره المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-212-1440-3/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس أتعابه؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-445-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرر\r\nتعديل تنظيم الهيئة",
+    "sentence": "ض ض يقرر\r\nتعديل تنظيم الهيئة العامة للمساحة والمعلومات الجيُومكانية» الموافق عليه بالبند (أولاً)",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-445-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يعيين بقرار من المجلس» بعد موافقة رئيس مجلس الوزراء» ويحدد القرار أجره ومزاياه",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

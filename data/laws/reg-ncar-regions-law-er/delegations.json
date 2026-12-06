@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-regions-law-er/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "وتبعيتها إدارياً بقرار من وزير الداخليّة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-regions-law-er/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "- يحدد وزير الداخلية مكان وزمان جدول الأعمال للاجتماع السنوي",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-regions-law-er/2~2/1",
+    "num": "2~2",
+    "found_in": "text",
+    "phrase": "ؤيحدد المجلس",
+    "sentence": "السنة المالية على الأقل ؤيحدد المجلس في نهاية انعقاد كل دورة الموعد",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-3-1429/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "قرار من المجلس",
+    "sentence": "ا 7- فيما عدا الحالتين 0) و (ب) يصدر بفقدان العضوية قرار من المجلس .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-3-1429/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "تحدده اللوائح الداخلية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-3-1429/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "ز التنظيم وما يقرره المجلس ‎٠‏ وعليه بوجه خاص القيام بما يلي :",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-3-1429/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "يشكل المجلس اللجان العالية",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-3-1429/17/2",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "وتحدد اللوائح",
+    "sentence": "وتحدد اللوائح الداخلية هذين",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-403-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (176) وتاريخ 277/78/71 ١ه‏ وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-403-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "الصادر بقرار مجلس\r\nالوزراء رقم (176) وتاريخ 77/8/71 ١ه‏ على النحو الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-403-1442/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يُعتمدها مجلس الوزراء",
+    "sentence": "الارض الحكومية التي يُعتمدها مجلس الوزراء مدينة صناعية أو منطقة تقنية؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-403-1442/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر من الهيئة",
+    "sentence": "\"الرخصة: الوثيقة التي تصدر من الهيئة للمطون أو المشغل أو المستثمر لمزاولة",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-403-1442/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "4- اثنان من القطاع الخاص يعّنان بقرار من مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-403-1442/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ويبداً العمل بهذا البند بعد انتهاء مدة عضوية الأعضاء المعينين بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

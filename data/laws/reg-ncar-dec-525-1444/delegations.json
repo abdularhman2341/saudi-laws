@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-525-1444/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم اللجنة الوطنية لمكافحة المخدرات» الموافق عليه بقرار\r\nمجلس الوزراء رقم ‎)١١9(‏ وتاريخ 4/11 /+ 47 ١ه‏ وتعديلاته.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-525-1444/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "- ثلاثة أعضاء يختارون لذواتهم » ويعينون بقرار من مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

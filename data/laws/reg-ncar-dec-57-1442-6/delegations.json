@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-57-1442-6/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة السعودية للمقاولين» الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-57-1442-6/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ثالغاً : تعديل تنظيم الهيئة السعودية للمقاولين» الصادر بقرار مجلس الوزراء رقم (01)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-57-1442-6/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "رابعاً: تعديل تنظيم الجمعية السعودية للمراجعين الداخليين» الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-57-1442-6/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "ولها -بقرار من مجلس الإدارة- إنشاء فروع أو مكاتب في مدن أخرى",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

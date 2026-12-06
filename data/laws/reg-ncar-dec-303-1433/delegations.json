@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-303-1433/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يعينان بقرار من مجلس الوزراء بناء على اقتراح",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-303-1433/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد مكافات أعضاء المجلس",
+    "sentence": "7- تحدد مكافات أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-303-1433/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "7- تحدد مكافات أعضاء المجلس بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-303-1433/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس مكافاته ؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

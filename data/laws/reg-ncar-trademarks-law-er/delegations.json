@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-trademarks-law-er/1~2/1",
+    "num": "1~2",
+    "found_in": "text",
+    "phrase": "بقرار الوزير",
+    "sentence": "‏”7 مادة (4) : ‎٠‏ يخطر المتظلم بقرار الوزير كتابيا وإذا صدر برفض التظلم كان لصاحب الشأن حق",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-trademarks-law-er/1~2/2",
+    "num": "1~2",
+    "found_in": "text",
+    "phrase": "قرار الوزير",
+    "sentence": "التسجيل أو صدور قرار الوزير بقبول التظلم ويقوم طالب التسجيل بنشر الإعلان في",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-trademarks-law-er/35/1",
+    "num": "35",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "للمعارض التي يصدر بتحديدها قرار من وزير التجارة .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-trademarks-law-er/77~2~2/1",
+    "num": "77~2~2",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يتولى الموظفون الذين يصدر بتعيينهم قرار من وزير التجارة المشار إليهم بالمادة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-trademarks-law-er/74~2~2/1",
+    "num": "74~2~2",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "يكون للموظفين الصادر بتعيينهم قرار من وزير التجارة صفة مأموري الضبط",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-134-1440-4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وذلك وفقا لما تحدده اللائحة التتفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-134-1440-4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد\r\nاللائحة",
+    "sentence": "ليستخدمه في صغره خارج المملكة وانعودة إنيهاً وتحدد\r\nاللائحة التتنفيذية حالات إصدارهما وسحيهما\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-134-1440-4/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "لما تحدده اللائحة التنفيذية\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-134-1440-4/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "أ- المنشآت الصحية المرتبطة إلكتزونيا بالأحوال المدنية» وف ما تحدده اللائحة التنفيذية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

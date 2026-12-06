@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-179-1441/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "وبيعد الاطلاع على تنظيم الهيئثة العامة للصناعات العسكرية الصادر بقرار\r\nمجلس الوزراء رقم ‎)١١١(‏ وتاريخ 24/60/76 ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-179-1441/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)11١(‏ وتاريخ 4/4/7 24 ١ه؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

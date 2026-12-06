@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-241-1440/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل المادة (الرابعة) من تنظيمها الصادر بقرار مجلس الوزراء رقم ‎)٠١٠(‏",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-241-1440/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "الصادر بقرار مجلس\r\nالوزراء رقم ‎)١١(‏ وتاريخ 4/7/9 47١ه؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-241-1440/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمن مجلس الوزراء",
+    "sentence": "‎٠‏ ثلاثة أعضاء من ذوي الاختضاص يُخْمَارون لمكانتهم العلمية والمهنية يعينون بقرار\r\nمن مجلس الوزراء بناء على ترشيح من رئيس مجلس الإدارة؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

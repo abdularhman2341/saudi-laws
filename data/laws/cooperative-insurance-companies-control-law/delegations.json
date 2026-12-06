@@ -34,8 +34,11 @@
     "sentence": "لا يجوز تأسيس أي شركة تأمين أو شركة إعادة تأمين في المملكة العربية السعودية إلا بترخيص يصدر بمرسوم ملكي بناءً على قرار من مجلس الوزراء وعرض وزير التجارة والصناعة وفقًا لما جاء في المادة ( الثانية ) من هذا النظام ،",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-649507a80f",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-cooperative-insurance-companies-control-law-er, reg-ia-cooperative-insurance-companies-control-law-er"
   },
   {

@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-209-1440/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "الفقرة (ب/١)‏ قرار من مجلس الوزراء بناء على اقتراح من الرئيس؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-209-1440/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "*- تحدد مكافات الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-209-1440/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يكون للهيئة رئيس تنفيذى يعين ويعفى بقرار من المجلس ؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-209-1440/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "| الترتيبات وما يقرره المجلس ؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-209-1440/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

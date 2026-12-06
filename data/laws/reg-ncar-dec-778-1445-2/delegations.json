@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-778-1445-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم ( 0 وتاريخ 6ه التي تنص على الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-778-1445-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "من تنظيمه -الصادر بقرار مجلس الوزراء رقم ‎)1١١(‏ وتاريخ 06 ‎١)‏ هب\"",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

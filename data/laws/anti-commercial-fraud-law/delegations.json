@@ -12,7 +12,7 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/1/2",
@@ -24,7 +24,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c"
+    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/5/1",
@@ -34,9 +34,12 @@
     "sentence": "يتولى موظفون من الوزارة، ووزارة الشئون البلدية والقروية، والهيئة العامة للغذاء والدواء– يصدر بتعيينهم قرار من الوزير بعد موافقة جهاتهم– مجتمعين أو منفردين ضبط مخالفات أحكام هذا النظام وإثباتها، ويعدون من مأموري الضبط القضائي، ويكونون تحت مسؤولية وإشراف الوزارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2f8bb3b1cb",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/6/1",
@@ -51,7 +54,7 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/8/1",
@@ -66,7 +69,7 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/10/1",
@@ -78,7 +81,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c"
+    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/11/1",
@@ -93,7 +96,7 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/21/1",
@@ -108,7 +111,7 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/22/1",
@@ -123,7 +126,7 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   },
   {
     "id": "anti-commercial-fraud-law/28/1",
@@ -138,6 +141,6 @@
       "law": "reg-ncar-anti-commercial-fraud-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c, decision-uqn-old-3f02380e7a, decision-uqn-old-863f966ee5"
   }
 ]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-43-1435/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمن وزير",
+    "sentence": "بقرار\r\nمن وزير الداخلية أو من يفوضه؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-43-1435/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال تسعين يوم من",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

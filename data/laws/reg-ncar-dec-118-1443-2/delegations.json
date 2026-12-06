@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-118-1443-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "(الستين)» أو حدوث عجزء وذلك فى الحالات التى تحددها اللائحة\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-118-1443-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددهاً اللائحة",
+    "sentence": "تحددهاً اللائحة\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

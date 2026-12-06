@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-471-1446/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "الصادر بقرار مجلس\r\nالوزراء رقم ‎)١١9(‏ وتاريخ 76/4/17 ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-471-1446/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم ‎)١١(‏ وتاريخ ‎14/١7‏ /+٠7١ه‏ المعدلة بقرار مجلس",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-471-1446/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم ‎)١١(‏ وتاريخ ‎14/١7‏ /+٠7١ه‏ المعدلة بقرار مجلس\r\nالوزراء رقم ‎١(‏ ؟) وتاريخ /3/4١ه؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-471-1446/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بموجب\r\nقرار مجلس الوزراء",
+    "sentence": "هذا القرار اعتبارا من تاريخ تشكيلهاء وتحل هذه اللجنة محل اللجنة المشكلة بموجب\r\nقرار مجلس الوزراء رقم ‎)/*١1(‏ وتاريخ 1446/1/19ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

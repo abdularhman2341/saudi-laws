@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-440-1437-4/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدد وزير",
+    "sentence": "--إحلال عبارة ويعدد مجلس إدارة المؤسسة العامة للتشاعد: محل عبارة و يحدد وزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-440-1437-4/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (؟ )",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

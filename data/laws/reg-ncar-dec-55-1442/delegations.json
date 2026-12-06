@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-55-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم المركز الوطني للتخصيض , الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-55-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يحدد مجلس الإدارة",
+    "sentence": "ولمجلس الإدارة إضافة عضو آخر» على أن يحدد مجلس الإدارة في قراره صلاحيات",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-55-1442/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "‎-١‏ يصدر مجلس الإدارة ما يأ :",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

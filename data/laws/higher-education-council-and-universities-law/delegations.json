@@ -9,7 +9,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-477fa42b33"
   },
   {
     "id": "higher-education-council-and-universities-law/27/1",
@@ -19,9 +19,12 @@
     "sentence": "يُعاون الوكلاء مدير الجامعة في إدارة شئونها، وتُحدد اللوائح صلاحيتهم، ويقوم أقدمهم عند تعددهم مقام مدير الجامعة عند غياب أو خلو منصبه.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-477fa42b33",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "higher-education-council-and-universities-law/31/1",
@@ -33,7 +36,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-477fa42b33"
   },
   {
     "id": "higher-education-council-and-universities-law/36/1",
@@ -45,7 +48,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-477fa42b33"
   },
   {
     "id": "higher-education-council-and-universities-law/39/1",
@@ -57,7 +60,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-477fa42b33"
   },
   {
     "id": "higher-education-council-and-universities-law/55/1",
@@ -69,7 +72,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-477fa42b33"
   },
   {
     "id": "higher-education-council-and-universities-law/56/1",
@@ -79,8 +82,11 @@
     "sentence": "يستمر العمل باللوائح الجامعية الحالية والقرارات التنظيمية الأخرى فيما لا يتعارض مع هذا النظام إلى أن تصدر اللوائح الجديدة على أن يتم ذلك خلال سنتين على الأكثر من تاريخ العمل بهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-477fa42b33",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

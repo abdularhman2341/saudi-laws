@@ -7,8 +7,11 @@
     "sentence": "أ - النيابة عن الوزير في مجلس الوزراء لا تكون إلا لوزير آخر وبموجب أمر يصدر من رئيس مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-65e89c0e7c",
+      "article": null
+    },
     "note": "candidates (not linked): decision-uqn-old-cdfd645c9d"
   },
   {
@@ -19,8 +22,11 @@
     "sentence": "مداولات المجلس سرية أما قراراته فالأصل فيها العلنية عدا ما اعتبر منها سريا بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-603a14bf3f",
+      "article": null
+    },
     "note": "candidates (not linked): decision-uqn-old-cdfd645c9d"
   },
   {

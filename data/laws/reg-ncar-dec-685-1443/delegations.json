@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-685-1443/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-685-1443/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "تعديل الفقرة ‎)١(‏ من المادة (الرابعة» من تنظيم مركز الإسناد والتصفية» الصادر بقرار\r\nمجلس الوزراء رقم (416) وتاريخ 7/19/+ 44 ١هء‏ وذلك بإضافة فقرة فرعية تحمل",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

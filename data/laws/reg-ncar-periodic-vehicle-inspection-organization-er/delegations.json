@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-periodic-vehicle-inspection-organization-er/33/1",
+    "num": "33",
+    "found_in": "text",
+    "phrase": "يصدر بقرار من المجلس",
+    "sentence": "الفني مقابل مالي يصدر بقرار من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-periodic-vehicle-inspection-organization-er/45/1",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ض إشارة إلى المادة ( ‎١‏ ) من تنظيم الفحص الفني الدوري للمركبات الصادر بقرار مجلس الوزراء ض",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-periodic-vehicle-inspection-organization-er/45/2",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "يُصدر الرئيس اللائحة",
+    "sentence": "الموقر رقم (07\") وتاريخ ‎547/07/1١‏ ٠ه‏ والتي تنص على الآتي: \"يُصدر الرئيس اللائحة؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-651-1438/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "المخدرات , الصادر بقرار مجلس الوزراء رقم ‎١١(‏ ) وتاريخ 91/١67اه‏ .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-651-1438/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)١١9(‏ بتاريخ 70/6/17 1ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

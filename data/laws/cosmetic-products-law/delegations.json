@@ -301,8 +301,11 @@
     "sentence": "1 - يصدر المجلس جدولًا يتضمن تصنيفًا للمخالفات والعقوبات المقررة لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-01529520a3",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-cosmetic-products-law-er, reg-sfda-cosmetic-products-law-er"
   },
   {
@@ -313,8 +316,11 @@
     "sentence": "2 - تتولى الهيئة النظر في المخالفات الإدارية وتوقيع العقوبات المنصوص عليها في المادة (الرابعة والثلاثين) من هذا النظام - عدا عقوبة السجن - وفقًا للضوابط والإجراءات التي يضعها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-01529520a3",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-cosmetic-products-law-er, reg-sfda-cosmetic-products-law-er"
   },
   {

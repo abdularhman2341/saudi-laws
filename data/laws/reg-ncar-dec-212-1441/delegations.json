@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-212-1441/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الموافق عليه بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-212-1441/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يقرر\r\nتعديل تنظيم الهيئة",
+    "sentence": "يقرر\r\nتعديل تنظيم الهيئة العامة للإحصاء؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-212-1441/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الموافق عليه بقرار مجلس الوزراء رقم ‎)١١(‏",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-212-1441/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "‎-١\"‏ يشكل المجلس على النحو الآتي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

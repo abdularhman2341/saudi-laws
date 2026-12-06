@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-111-1434/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (167) وتاريخ 1571/7/1ه .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-111-1434/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ,",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-111-1434/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تصدر الهيئة",
+    "sentence": "\"تصدر الهيئة الطبية العليا نك وزارة الصتحة القترازات الطبية للعلاج ب |",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

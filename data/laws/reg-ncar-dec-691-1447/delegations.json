@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-691-1447/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "الصادر بقرار مجلس\r\nالوزراء رقم ‎)3١١١(‏ وتاريخ 44/4/70 ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-691-1447/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "تعديل المادة (الرابعة) من تنظيم الهيئة العامة للصناعات العسكرية» الصادر بقرار مجلس\r\nالوزراء رقم ‎)1٠١(‏ وتاريخ 44/4/76 ١ه؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

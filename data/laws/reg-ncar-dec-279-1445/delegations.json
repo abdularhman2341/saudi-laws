@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-279-1445/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم المركز السعودي للشراكات الاستراتيجية الدولية» الصادر بقرار\r\nمجلس الوزراء رقم ‎)١77(‏ وتاريخ 74/1/7١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-279-1445/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)١77(‏ وتاريخ 6794/7/7 1ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

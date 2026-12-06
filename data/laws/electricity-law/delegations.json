@@ -136,8 +136,11 @@
     "sentence": "على المرخص له الالتزام بالنظام واللوائح، وشروط الرخصة الممنوحة له، والتعليمات والقرارات التي تصدرها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-dd0213910a",
+      "article": null
+    },
     "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
@@ -406,8 +409,11 @@
     "sentence": "يتولى النظر والفصل في مخالفات أحكام النظام واللوائح وشروط الرخصة أو الإعفاء، وإيقاع العقوبات المنصوص عليها في النظام، لجنة -أو أكثر- تشكل بقرار من المجلس لمدة ثلاث سنوات قابلة للتجديد، من خمسة أعضاء، على أن يكون من بينهم اثنان من المختصين في الشريعة أو الأنظمة، وخبير في أنشطة الكهرباء، ويحدد القرار من يتولى رئاسة اللجنة على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية على الأقل، وتكون مسببة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-db2095a0da",
+      "article": null
+    },
     "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
@@ -418,8 +424,11 @@
     "sentence": "تحدد قواعد عمل اللجنة -المنصوص عليها في الفقرة (2) من هذه المادة- وإجراءاتها ومكافآت أعضائها بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-db2095a0da",
+      "article": null
+    },
     "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
@@ -430,8 +439,11 @@
     "sentence": "يصدر المجلس الضوابط الخاصة بضبط مخالفات النظام واللوائح وشروط الرخصة أو الإعفاء وإثباتها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-db2095a0da",
+      "article": null
+    },
     "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
@@ -442,8 +454,11 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من المحافظ- مجتمعين أو منفردين ضبط مخالفات أحكام النظام، والتحقيق فيها، وإثباتها، ويكون من صلاحياتهم الاطلاع على دفاتر وسجلات المخالف، والحصول على صورة من الوثائق الثبوتية ذات العلاقة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-db2095a0da",
+      "article": null
+    },
     "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
@@ -481,8 +496,11 @@
     "sentence": "يصدر المجلس الضوابط الخاصة بتحديد تكاليف الإصلاح وتقدير التعويضات عن المنفعة التي فقدها المرفق أو الغير بسبب المخالفة المذكورة في الفقرة (1) من هذه المادة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-ff75988262",
+      "article": null
+    },
     "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {

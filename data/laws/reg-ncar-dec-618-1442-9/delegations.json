@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-618-1442-9/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "ويكون مقره الرئيس في مدينة الرياض» وله -بقرار من المجلس- إنشاء فروع داخل المملكة بحسب",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-618-1442-9/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس\r\nالوزراء",
+    "sentence": "ثالثاً: يعين الأعضساء مشا إليُهُم في الفقراك (0) و(2) و(0)بوله) و(١٠)‏ بقرار من مجلس\r\nالوزراء» لمدة ثلإث سنوات قابلة, للتجديد مرة واحدة.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-618-1442-9/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "ما لم يقرر المجلس غير ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-618-1442-9/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "وما يقرره المجلس» وكارس الاختصاصات الأتية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

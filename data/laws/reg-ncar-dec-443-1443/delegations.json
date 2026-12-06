@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-443-1443/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-443-1443/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-443-1443/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من\r\nمجلس الوزراء",
+    "sentence": "المشار إليهم في الفقرة الفرعية (ي) من الفقرة (1) من هذه المادة بقرار من\r\nمجلس الوزراء بناء على ترشيح من الرئيس؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-443-1443/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل المجلس",
+    "sentence": "- تعديل المادة (السادسة) لتصبح بالنص الآتي: “\"يشكل المجلس ما يلزم من لجان",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-443-1443/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "المرأة) ويحدد المجلس أعضاء كل لجنة ومهماتها وآلية عملها وحوكمتها\".",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

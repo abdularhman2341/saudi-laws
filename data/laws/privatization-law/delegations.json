@@ -9,7 +9,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/5/1",
@@ -24,7 +24,7 @@
       "law": "reg-uqn-privatization-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/6/1",
@@ -39,7 +39,7 @@
       "law": "reg-uqn-privatization-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/7/1",
@@ -49,9 +49,12 @@
     "sentence": "تضع الوزارة بالتنسيق مع المركز آلية للعمل بما تضمنته الفقرة (1) من هذه المادة، وعلى الجهات ذات العلاقة الالتزام بهذه الآلية.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2051fd0400",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/8/1",
@@ -63,7 +66,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/10/1",
@@ -75,7 +78,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/11/1",
@@ -87,7 +90,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "candidates (not linked): reg-uqn-privatization-law-er, reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/14/1",
@@ -102,7 +105,7 @@
       "law": "reg-uqn-privatization-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/21/1",
@@ -117,7 +120,7 @@
       "law": "reg-uqn-privatization-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/40/1",
@@ -132,7 +135,7 @@
       "law": "reg-uqn-privatization-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   },
   {
     "id": "privatization-law/41/1",
@@ -147,6 +150,6 @@
       "law": "reg-uqn-privatization-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-privatization-law-q1, reg-ncar-privatization-law-er, decision-uqn-old-c5e8848f9f"
   }
 ]

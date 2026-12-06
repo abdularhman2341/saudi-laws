@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-72-1434/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (116) وتازيخ 1571/1/17ه لتكون بالتص الآتي :",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-72-1434/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "والجودة الصادر بقرار مجلس الوزراء رقم ‎\"١(‏ بتاريخ 711/7 1ه لتكون بالنص",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-2-1421-2/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة",
+    "sentence": "*- متابعة و تقييم أر ا الاستثمار المحلي وا لأجنبى وإعداد تقرير دوري بذلك وتحدد اللائحة",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-2-1421-2/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها مجلس الإدارة",
+    "sentence": "التي يضعها مجلس الإدارة",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-2-1421-2/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يقرره مجلس الإدارة",
+    "sentence": "وما يقرره مجلس الإدارة؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-2-1421-2/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدده\r\nاللوائح",
+    "sentence": "- الإشراف على موظفي الهيئة ومستخدميها وعمالها طبقا للصلاحيات الممنوحة له وما تحدده\r\nاللوائح .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-2-1421-2/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرر مجلس الإدارة",
+    "sentence": "- أي أمو ال أخر ى يقرر مجلس الإدارة قبولها كااتبر عات والهبات و المتح والإعانات .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

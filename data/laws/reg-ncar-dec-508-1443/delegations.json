@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-508-1443/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم بنك التصدير والاستيراد السعودى» الصادر بقرار مجلس\r\nالوزراء رقم (477) وتاريخ 64 41/3/7)١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-508-1443/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "أولاً: الموافقة على تعديل تنظيم بنك التصدير والاستيراد السعودي» الصادر بقرار مجلس\r\nالوزراء رقم (677) وتاريخ 4 4417 1ه) على النحو الآتى: ٍْ ,",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

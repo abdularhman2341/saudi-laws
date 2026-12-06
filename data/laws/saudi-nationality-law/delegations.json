@@ -7,9 +7,12 @@
     "sentence": "( يجوز منح الجنسية العربية السعودية بقرار من وزير الداخلية لمن ولد داخل المملكة العربية السعودية من أب أجنبي وأم سعودية إذا توفرت الشروط التالية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-5705929f38",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er, decision-uqn-old-299af2ff98"
   },
   {
     "id": "saudi-nationality-law/8/2",
@@ -21,10 +24,10 @@
     "instrument": "decision",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-dec-88-1444",
+      "law": "decision-uqn-old-5705929f38",
       "article": null
     },
-    "note": "auto: named instrument"
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-88-1444"
   },
   {
     "id": "saudi-nationality-law/16/1",
@@ -39,7 +42,7 @@
       "law": "reg-ncar-saudi-nationality-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate)"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-299af2ff98"
   },
   {
     "id": "saudi-nationality-law/21/1",
@@ -51,7 +54,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er, decision-uqn-old-299af2ff98"
   },
   {
     "id": "saudi-nationality-law/24/1",
@@ -63,7 +66,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er, decision-uqn-old-299af2ff98"
   },
   {
     "id": "saudi-nationality-law/26/1",
@@ -75,7 +78,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er, decision-uqn-old-299af2ff98"
   },
   {
     "id": "saudi-nationality-law/27/1",
@@ -85,9 +88,12 @@
     "sentence": "يصدر وزير الداخلية القرارات اللازمة لتنفيذ هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-299af2ff98",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er, decision-uqn-old-299af2ff98"
   },
   {
     "id": "saudi-nationality-law/27/2",
@@ -102,6 +108,6 @@
       "law": "reg-ncar-saudi-nationality-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate)"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-299af2ff98"
   }
 ]

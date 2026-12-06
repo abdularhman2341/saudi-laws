@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-postal-law-er/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "تصدر عن المجلس",
+    "sentence": "ض بيهم وتجقيز الاستثمار في قطاع البريد يجند موافقة تصدر عن المجلس؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-postal-law-er/72/1",
+    "num": "72",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "4 للمجلس اقتراج تعديل اللائخة وتضدن التجديلات بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

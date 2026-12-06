@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-organic-agriculture-law-er/1~2/1",
+    "num": "1~2",
+    "found_in": "text",
+    "phrase": "بقرار من معالي الوزير",
+    "sentence": "تشكل لجنة بقرار من معالي الوزير من ثلاثة أعضاء أحدهم قانوني وآخرين من المختصين بالزراعة العضوية",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-organic-agriculture-law-er/1~2/2",
+    "num": "1~2",
+    "found_in": "text",
+    "phrase": "ويعتمد الوزير",
+    "sentence": "ويعتمد الوزير قرار اللجنة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

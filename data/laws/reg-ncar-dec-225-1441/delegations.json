@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-225-1441/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادرة بقرار مجلس الوزراء رقم (4) تاريخ 0701/1/17 1ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-225-1441/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيئة العامة للمنشآات الصغيرة والمتوضطة الصادر بقرار\r\nمجلس الوزراء رقم ‎١(‏ * 3) وتاريخ ,1 171//17/1 ‎١‏ هن:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-225-1441/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "خامساً: تعديل تنظيم الهيثة الغامة للمنشآت الصغيرة والمتوسطة الصادر بقرار مجلس\r\nالوزراء رقم (3*1) وتتاريخ 2717/7166 ١هنت»‏ وذلدلك بإضافة فقرة تحمل",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

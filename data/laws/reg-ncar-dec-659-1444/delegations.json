@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-659-1444/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-659-1444/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "تعديل صدر المادة (السابعة) من تنظيم الهيثة العليا للامن الصناعي الصادر بقرار\r\nمجلس الوزراء رقم (7* 7) وتاريخ 447/17/71 ١ه‏ وذلك بإحلال عبارة \"يكون للهيشة",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-press-establishments-law-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تعتمد اللائحة التنفيذية",
+    "sentence": "ْ تعتمد اللائحة التنفيذية لنظام المؤمسات الصحفية بالصيغة المرفقة بهذا القرار .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-press-establishments-law-er/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بموجب قرار مجلس الوزراء",
+    "sentence": "ل , الصادرة بموجب قرار مجلس الوزراء رقم 64 ١بتاريخ‏ 6 7/1/7 :4ه | ]",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-press-establishments-law-er/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "يعقد أعضاء المجلس جلساتهم وفق ما حدده النظام أو تحدده اللائحة الداخلية للمؤسسة .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-press-establishments-law-er/10/2",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة",
+    "sentence": "١‏ تحدد اللائحة الداخلية للمؤسسة صلاحيات إدارية ومالية تكفل له إمكانية التصرق فيما , -",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

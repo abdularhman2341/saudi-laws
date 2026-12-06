@@ -9,7 +9,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-shumoos-security-information-transfer-law-q1"
+    "note": "candidates (not linked): decision-uqn-old-55b0723ca8, decision-uqn-old-adaedef210, reg-uqn-shumoos-security-information-transfer-law-q1"
   },
   {
     "id": "shumoos-security-information-transfer-law/13/1",
@@ -21,9 +21,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-shumoos-security-information-transfer-law-q1",
+      "law": "decision-uqn-old-55b0723ca8",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate)"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-adaedef210, reg-uqn-shumoos-security-information-transfer-law-q1"
   }
 ]

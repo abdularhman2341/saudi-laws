@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-259-1428/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يقرره مجلس الإدارة",
+    "sentence": "وتتركز مسؤولياته في حدود ما ينص عليه هذا التنظيم » وما يقرره مجلس الإدارة؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-259-1428/6/2",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "وما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-259-1428/6/3",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يكون للامين العام نواب يعينون بقرار من مجلس الإدارة بناء على ترشيح الأمين العام؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-259-1428/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يصدر مجلس الإدارة",
+    "sentence": "يصدر مجلس الإدارة اللاثئحة التنفيذية لهذا التنظيم خلال ستين يوماً من تاريخ صدوره؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

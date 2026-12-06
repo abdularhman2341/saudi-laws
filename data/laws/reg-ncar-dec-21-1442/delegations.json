@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-21-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يُصدر وزير",
+    "sentence": "بتاريخ ‎417/١١/74‏ ١ه‏ لتكون بالنصن الاتي: \"يُصدر وزير الداخلية - بناءً؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-21-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "ويعتمد وزير",
+    "sentence": "ويعتمد وزير الداخلية آلية وقواعد عمل اللجنة\".",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

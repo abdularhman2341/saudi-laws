@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-28-1442-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يجوز بقرار من الوزير منح الضابط الذي يرغب في مرافقة زوجته المبتعشثة للدراسة في",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-28-1442-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "يجوز بقرار من الوزير منح الفرد الذي يرغب في مرافقة زوجته المبتعشة للدراسة في",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

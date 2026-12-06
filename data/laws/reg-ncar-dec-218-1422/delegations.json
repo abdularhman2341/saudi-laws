@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-218-1422/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "وتحدد التعليمات_التنفيذية لهذه اللائحة",
+    "sentence": "وتحدد التعليمات_التنفيذية لهذه اللائحة لجراءات ضبط المُخلقَات",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-218-1422/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "قرار الوزير",
+    "sentence": "كما يجوز التظلم من قرار الوزير أمام ديوان",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-218-1422/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "يصدر وزير الشئون البدية والقروية القرارات والتعليمات",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-218-1422/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمن وزير",
+    "sentence": "للمصلحة العامة بقرار\r\nمن وزير الشسؤون",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-218-1422/9/2",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمن وزير",
+    "sentence": ": للمصلحة العامة بقرار\r\nمن وزير الشؤون",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

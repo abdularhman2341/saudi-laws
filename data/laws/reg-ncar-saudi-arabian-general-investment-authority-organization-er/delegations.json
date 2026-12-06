@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (؟) وتاريخ 1471/1/8ه م",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "| الصادر بقرار مجلس الوزراء رقم (7) وتاريخ 71/1/85 ١ه‏ 1",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)١(‏ وتاريخ 1671/1/8ه 1",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (7) وتاريخ 1171/1/5ه ًُ",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/12/1",
+    "num": "12",
+    "found_in": "text",
+    "phrase": "يعتمد مجلس الإدارة",
+    "sentence": "يعتمد مجلس الإدارة؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "| الصادر بقرار مجلس الوزراء رقم ‎)١(‏ وتاريخ 71//59؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/14/2",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "يحددها مجلس الإدارة",
+    "sentence": "و العقودء وفقا للقواعد التي يحددها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/19/1",
+    "num": "19",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": ": الصادر بقرار مجلس الوزراء رقم (؟) وتاريخ 1471/1/0 1",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-arabian-general-investment-authority-organization-er/21/1",
+    "num": "21",
+    "found_in": "text",
+    "phrase": "يصدر المحافظ",
+    "sentence": "يصدر المحافظ بعد التنسيق مع الدو ائر الحكومية ذات العلاقة و المشار إليها بالمادة",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

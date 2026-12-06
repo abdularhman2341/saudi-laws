@@ -139,8 +139,11 @@
     "sentence": "تنشأ المناطق والأسواق الحرة بالأداة القانونية لكل دولة، وتحدد القواعد والشروط والإجراءات الجمركية الخاصة بها بقرار من الوزير أو الجهة المختصة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-08a6231f2c",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-gcc-common-customs-law-er, reg-zatca-gcc-common-customs-law-er, reg-zatca-gcc-common-customs-law-q1, decision-uqn-old-d9661606df"
   },
   {
@@ -307,8 +310,11 @@
     "sentence": "ويحدد الوزير أو الجهة المختصة بقرار الشروط الواجب توافرها للاستفادة من أحكام هذه المادة .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-abb73aba72",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-gcc-common-customs-law-er, reg-zatca-gcc-common-customs-law-er, reg-zatca-gcc-common-customs-law-q1, decision-uqn-old-d9661606df"
   },
   {
@@ -319,8 +325,11 @@
     "sentence": "ج - تحدد الخدمات والرسوم الواردة في هذه المادة وشروط استيفائها بموجب قرار يصدره الوزير أو الجهة المختصة .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-02600d006e",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-gcc-common-customs-law-er, reg-zatca-gcc-common-customs-law-er, reg-zatca-gcc-common-customs-law-q1, decision-uqn-old-d9661606df"
   },
   {

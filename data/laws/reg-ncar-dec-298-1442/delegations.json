@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-298-1442/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادر بقرار\r\nمجلس الوزراء رقم ‎)١(‏ وتاريخ 1717/1/37 11لف.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-298-1442/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "والثقافات - الصادر بقرار مجلس الوزراء رقم ‎)١7(‏ وتاريخ 177/1/17ه- لتكونا",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

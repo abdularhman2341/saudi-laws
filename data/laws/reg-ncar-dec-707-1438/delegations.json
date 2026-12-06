@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-707-1438/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "وتاريخ 1474/9/14ه , والمعدل بقرار مجلس الوزراء رقم 148 ) وتاريخ 4117/1/17 اه .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-707-1438/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "والمعدل بقرار مجلس الوزراء رقم ( 158 ) وتاريخ 1477/1/17ه ,؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-707-1438/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "‏ والمعدل بقرار مجلس الوزراء رقم 071 بتاريخ ‎١/1/١‏ ااه",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

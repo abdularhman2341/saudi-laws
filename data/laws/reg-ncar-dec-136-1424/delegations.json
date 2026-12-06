@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-136-1424/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم (178) وتاريخ 77/8/71 ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-136-1424/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "‎٠‏ - ستة أعضاء من القطاع الخاص يعينون بقرار من مجلس الوزراء بناءٍ على",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-136-1424/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل مجلس إدارة الهيئة",
+    "sentence": "يشكل مجلس إدارة الهيئة على النحو الآتى: .",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

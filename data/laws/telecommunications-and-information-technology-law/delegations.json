@@ -12,7 +12,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/1/2",
@@ -24,7 +24,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/3/1",
@@ -39,7 +39,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/3/2",
@@ -51,7 +51,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/4/1",
@@ -61,9 +61,12 @@
     "sentence": "يُستقطع مبلغ للوزارة -تُحدده الوزارة بالاتفاق مع وزارة المالية ومركز الإيرادات غير النفطية-من المقابل المالي من تقديم خدمات الاتصالات أو تقنية المعلومات تجاريًّا؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-7f18304d86",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/4/2",
@@ -73,9 +76,12 @@
     "sentence": "مع مراعاة ما ورد في المادة (الثانية) من النظام، تحدد الوزارة –بناء على اقتراح الهيئة- المقابل المالي لتقديم خدمات الاتصالات أو تقنية المعلومات تجاريّاً، وإصدار التراخيص وتجديدها، واستخدام الترددات.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-7f18304d86",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/5/1",
@@ -87,7 +93,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/5/2",
@@ -99,7 +105,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/5/3",
@@ -111,7 +117,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/1",
@@ -123,7 +129,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/2",
@@ -138,7 +144,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/3",
@@ -153,7 +159,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/4",
@@ -168,7 +174,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/5",
@@ -183,7 +189,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/7/1",
@@ -198,7 +204,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/7/2",
@@ -210,7 +216,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/9/1",
@@ -225,7 +231,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/10/1",
@@ -237,7 +243,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/11/1",
@@ -252,7 +258,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/1",
@@ -267,7 +273,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/2",
@@ -279,7 +285,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/3",
@@ -291,7 +297,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/4",
@@ -303,7 +309,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/18/1",
@@ -318,7 +324,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/19/1",
@@ -333,7 +339,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/20/1",
@@ -348,7 +354,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/21/1",
@@ -363,7 +369,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/22/1",
@@ -378,7 +384,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/23/1",
@@ -390,7 +396,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/24/1",
@@ -402,7 +408,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/25/1",
@@ -417,7 +423,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/25/2",
@@ -432,7 +438,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/25/3",
@@ -447,7 +453,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/26/1",
@@ -459,7 +465,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/28/1",
@@ -471,7 +477,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/28/2",
@@ -483,7 +489,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/28/3",
@@ -495,7 +501,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/29/1",
@@ -507,7 +513,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/31/1",
@@ -522,7 +528,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/33/1",
@@ -537,7 +543,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/34/1",
@@ -552,7 +558,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/36/1",
@@ -562,9 +568,12 @@
     "sentence": "تضع الهيئة المواصفات والمقاييس الفنية لأجهزة الاتصالات وتقنية المعلومات بالتنسيق مع الهيئة السعودية للمواصفات والمقاييس والجودة، وتتّخذ الإجراءات اللازمة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-71b86e5aed",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/38/1",
@@ -579,7 +588,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/39/1",
@@ -589,9 +598,12 @@
     "sentence": "تضع الهيئة الخطة الوطنية للترقيم، وتكون مسؤولة عن هيكلتِها وإدارتها وتعديلها، وتحدد شروط تخصيص موارد الترقيم واستخدامها والمقابل المالي لذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-7f18304d86",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/39/2",
@@ -606,7 +618,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/40/1",
@@ -621,7 +633,7 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   },
   {
     "id": "telecommunications-and-information-technology-law/40/2",
@@ -636,6 +648,6 @@
       "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er, decision-uqn-old-139c84f3b8, decision-uqn-old-e6c4beb66e"
   }
 ]

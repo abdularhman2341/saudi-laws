@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-265-1422/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "ويحدد ‏ مجلس الإدارة",
+    "sentence": "مجلس الإدارة مراجعا أو أكثر للحسايات ويحدد ‏ مجلس الإدارة مكاقاتهم ‏ وحقوقهم",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-265-1422/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يضعها مجلس الإدارة",
+    "sentence": "يضعها مجلس الإدارة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-265-1422/3/3",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يقرر مجلس الإدارة",
+    "sentence": "ه) أي موارد أخرى يقرر مجلس الإدارة إضافتها.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-265-1422/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "يضعها مجلس الإدارة",
+    "sentence": "حصب ما تقتضية مصلحة المؤسسة وطبقًا للقواعد التي يضعها مجلس الإدارة .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

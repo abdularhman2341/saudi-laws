@@ -7,9 +7,12 @@
     "sentence": "وتحدد اللوائح الأنواع التي تدخل تحت كل فئة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-d61d2a0597",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "documents-and-archives-law/4/1",
@@ -19,9 +22,12 @@
     "sentence": "وتحدد اللوائح تفاصيل ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-d61d2a0597",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "documents-and-archives-law/5/1",
@@ -31,9 +37,12 @@
     "sentence": "تحفظ الوثائق والمحفوظات في الجهاز أو في المركز أو فيهما معًا وتحدد اللوائح ما يلي :",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-d61d2a0597",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "documents-and-archives-law/6/1",
@@ -43,9 +52,12 @@
     "sentence": "وتحدد اللوائح المشار إليها في المادة الثالثة فئات هذه الوثائق والمحفوظات وأساليب ومواعيد إتلافها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-d61d2a0597",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "documents-and-archives-law/7/1",
@@ -55,9 +67,12 @@
     "sentence": "وتحدد اللوائح تلك الفئات، وقواعد الاطلاع على كل فئة منها، وضوابط إخراج بعض الوثائق والمحفوظات أو صورها داخل المملكة وخارجها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-d61d2a0597",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   },
   {
     "id": "documents-and-archives-law/8/1",
@@ -67,8 +82,11 @@
     "sentence": "وتحدد اللوائح أساليب التعامل مع أصول تلك الوثائق، والمحفوظات وأوعيتها والاستفادة من تلك الأصول أو مادتها الأولية.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-d61d2a0597",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate)"
   }
 ]

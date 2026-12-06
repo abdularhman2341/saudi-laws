@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-70-1442-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس إدارة الهيئة",
+    "sentence": "ليصبح تعيين رثييس الهيئة بقرار من مجلس إدارة الهيئة بعد موافقة رئيس",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء |",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-70-1442-2/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم ‎)7١7(‏ وتاريخ ١1177/7/1هء‏ لتصبح بالنص الآتي:",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

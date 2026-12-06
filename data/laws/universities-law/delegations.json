@@ -9,7 +9,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-849574e205, decision-uqn-old-472a76ca1b, decision-uqn-old-60640404f3"
   },
   {
     "id": "universities-law/6/1",
@@ -36,7 +36,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-849574e205, decision-uqn-old-472a76ca1b, decision-uqn-old-60640404f3"
   },
   {
     "id": "universities-law/23/1",
@@ -48,7 +48,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-849574e205, decision-uqn-old-472a76ca1b, decision-uqn-old-60640404f3"
   },
   {
     "id": "universities-law/34/1",
@@ -58,9 +58,12 @@
     "sentence": "يعاون النواب رئيس الجامعة في إدارة شؤونها، وتحدد اللوائح صلاحياتهم، ولرئيس الجامعة تكليف أحدهم -عند تعددهم- للقيام بمهمات رئيس الجامعة عند غيابه، ولرئيس مجلس شؤون الجامعات تكليف من يراه من النواب -أو غيرهم- بإدارة الجامعة عند خلو منصب رئيسها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-849574e205",
+      "article": null
+    },
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-472a76ca1b, decision-uqn-old-60640404f3"
   },
   {
     "id": "universities-law/41/1",
@@ -72,7 +75,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-849574e205, decision-uqn-old-472a76ca1b, decision-uqn-old-60640404f3"
   },
   {
     "id": "universities-law/51/1",
@@ -84,6 +87,6 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": null
+    "note": "candidates (not linked): decision-uqn-old-849574e205, decision-uqn-old-472a76ca1b, decision-uqn-old-60640404f3"
   }
 ]

@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-211-1441/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "تنشع -بقرار من المجلس- فروعاً أو مكائئب داخل المملكة بحسب الحاجة.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يضعها المجلس",
+    "sentence": "‎١‏ تأسيس اتحادات نوعية فى الانشطة غير التنافسية وفق ضوابط يضعها المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/3/2",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يضعها\r\nالمجلس",
+    "sentence": "وذلك وفق ضوابط يضعها\r\nالمجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/3/3",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "يضعهًا المجلس",
+    "sentence": "‎-١‏ تصنيف العاملين فى المجالات الرياضية » وفق مغايير يضعهًا المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/3/4",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "يعينون بقرار من مجلس الوزراء بناء على اقتراح من رئيس مجلس الشؤون",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "ما لم يقرر المجلس غير ذلك.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرارٍ من المجلس",
+    "sentence": "‏يكون للهيئة رئيس تنفيذي يُعَيِن ويُعفى من منصَّب بقرارٍ من المجلس؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "التنظيم وما يقرره المجلس» ويمارس الاختصاصات الآتية: ٍ",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-211-1441-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادرة بقرار\r\nمجلس الوزراء رقم (* ‎)١‏ وتاريخ//؟/47/8 ١ه‏ .",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-211-1441-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "التنظيمية للهيئثة العامة للرياضة» الصادرة بقرار مجلس الوزراء رقم (++*)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

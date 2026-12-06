@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-28-1433/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يشكل مجلس إدارة الهيئة",
+    "sentence": "' \"يشكل مجلس إدارة الهيئة على النحو الآتي : إ!",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-28-1433/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "(م/ !0 بتاريخ /71/7 اه مت الهيكة العامة للطيران المدنى الصادر بقرار\r\nمجلس الوزراء رقم (97) بتاريخ 4671/7/1 ١1هء‏ ونظام المؤسنسة العامة للخطوط",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

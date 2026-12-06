@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-190-1444/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "‎١٠\"‏ التصرف في أصول الهيثة الثابتة والمنقولة وفقاً لما تحدده اللوائح الداخلية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "خامس عشر: إضافة عبارة \"وتحدد ‏ بقرار من المجلس - مكافات\" قبل عبارة \"أعضاء لجنة قيد",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها الهيئة",
+    "sentence": "سابع عشر: إضافة عبارة \"على أن يجتازوا الاختبارات التي تحددها الهيئة من أجل تاهيلهم\" إلى",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تشكل في الهيئة",
+    "sentence": "\"تشكل في الهيئة بقرار من المجلس لجنة تسمى (لجدة قيد المقيمين)؛",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "\"تشكل في الهيئة بقرار من المجلس لجنة تسمى (لجدة قيد المقيمين)؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/6",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد اللائحة التنفيذية",
+    "sentence": "وتحدد اللائحة التنفيذية إجراءات إصداره؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/7",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "‎١٠\"‏ - العصرف فى أصول الهيئة الثابتة والمنقولة وفقا لما تحدده اللوائح الداغلية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-190-1444/1/8",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتحدد -بقرار من المجلس",
+    "sentence": "الحامس عشر: إضافة عبارة “وتحدد -بقرار من المجلس- مكافآت\" قبل عبارة “أعضاء لجنة",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

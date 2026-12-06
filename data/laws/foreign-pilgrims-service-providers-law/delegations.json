@@ -64,8 +64,11 @@
     "sentence": "على شركات تقديم الخدمة الحصول على ترخيص من الوزارة، تكون مدته خمس سنوات قابلة للتجديد، وتحدد الوزارة المقابل المالي لإصدار الترخيص والشروط والإجراءات اللازمة لذلك.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-f1177852fd",
+      "article": null
+    },
     "note": "candidates (not linked): reg-ncar-foreign-pilgrims-service-providers-law-er, reg-haj-foreign-pilgrims-service-providers-law-er"
   },
   {

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-42-1442-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nض مجلس الوزراء",
+    "sentence": "الصادرة بقرار\r\nض مجلس الوزراء رقم 47/0 3) وتاريخ (8//4/+164ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-42-1442-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ‎)1١(‏ وتاريخ 44/6/76 1ه",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

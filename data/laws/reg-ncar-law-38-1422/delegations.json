@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-law-38-1422/3/1",
+    "num": "3",
+    "found_in": "text",
+    "phrase": "ويضع وزير",
+    "sentence": "ويضع وزير العدل أنموذج إقرار روقعا.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-38-1422/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يصدر الترخيصن بمزاولة مهنة المحاماة بعد القيد في الجدول بقرار من وزير العدل وفقا",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-38-1422/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "لأنموذج تحدده اللائحة التنفيذية لهذا النظام؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-law-38-1422/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة التنفيذية",
+    "sentence": "بذلك وفقاً لأنموذج تحدده اللائحة التنفيذية لَيْذا النذلام.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

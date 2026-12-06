@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-353-1432/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": ", د - رفض المستفيد عرضا مناسبا للعمل وفقا لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-353-1432/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "عن بعد أو عدم إكماله لهاء وفقاً للشروط التي تحددها اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-353-1432/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "ض ' لما تحدده اللائحة.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

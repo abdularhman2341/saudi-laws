@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-216-1435/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تصدر قرارات المجلس",
+    "sentence": "؟- تصدر قرارات المجلس بأغلبية أصوات الأعضاء الحاضرين» فإن تساوت الاصوات",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-216-1435/10/1",
+    "num": "10",
+    "found_in": "text",
+    "phrase": "يقرر المجلس",
+    "sentence": "ه- أي مورد آخر يقرر المجلس إضافته.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-216-1435/11/1",
+    "num": "11",
+    "found_in": "text",
+    "phrase": "قرار\r\nمن الوزير",
+    "sentence": "يكون لكل مدينة طبية ومستشفى تخصصي مدير عام تنفيذيّ يصدر بتكليفه قرار\r\nمن الوزير» يتولى إدارة المدينة الطبية أو المستشفى التخصصي وتصريف شؤونه؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

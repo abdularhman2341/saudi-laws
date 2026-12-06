@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-465-1438/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدر من الهيئة",
+    "sentence": "‎٠‏ بما يصدر من الهيئة من تعليمات وضوابط في مجال اختصاصها.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-465-1438/2/2",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس\r\nالوزراء",
+    "sentence": "يعينان بقرار من مجلس\r\nالوزراء بتاء على اقتراح من الرئيس.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-465-1438/2/3",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الوزراء",
+    "sentence": "وتجدد مكافاآات الأعضاء بقرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-465-1438/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يعينون بقرار من المجلس بناءً على ترشيح المحافظ؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

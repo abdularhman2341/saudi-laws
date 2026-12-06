@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-265-1439/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "تعديل تنظيم الهيئة العامة للإعلام المرئي والمسموع , الصادر بقرار مجلس الوزراء رقم",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-265-1439/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "بقرار مجلس الوزراء رقم (377) بتاريخ 477/16/11 ١ه‏ وذلك على النحو الوارد فى",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

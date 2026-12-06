@@ -7,9 +7,12 @@
     "sentence": "يعين الأعضاء المشار إليهم في الفقرات (ي، ك، ل، م، ن) بقرار مجلس الوزراء بناء على ترشيح من الرئيس لمدة ثلاث سنوات قابلة للتجديد لمرة واحدة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-e7a6509a89",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/6/2",
@@ -19,9 +22,12 @@
     "sentence": "تحدد مكافأت حضور جلسات المجلس للرئيس والأعضاء بقرار مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-e7a6509a89",
+      "article": null
+    },
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/6/3",
@@ -93,7 +99,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/8/2",
@@ -105,7 +111,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/8/3",
@@ -120,7 +126,7 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/9/1",
@@ -132,7 +138,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/9/2",
@@ -144,7 +150,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/9/3",
@@ -156,7 +162,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/9/4",
@@ -171,7 +177,7 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/10/1",
@@ -183,7 +189,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/11/1",
@@ -195,7 +201,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/11/2",
@@ -210,7 +216,7 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/12/1",
@@ -222,7 +228,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/12/2",
@@ -237,7 +243,7 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/13/1",
@@ -252,7 +258,7 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/14/1",
@@ -264,7 +270,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/18/1",
@@ -276,7 +282,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/18/2",
@@ -288,7 +294,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/18/3",
@@ -303,7 +309,7 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/19/1",
@@ -315,7 +321,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/20/1",
@@ -327,7 +333,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "candidates (not linked): decision-uqn-bf31a1b9b7, decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   },
   {
     "id": "general-authority-for-awqaf-law/22/1",
@@ -342,6 +348,6 @@
       "law": "decision-uqn-bf31a1b9b7",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-aa1ec1a147, decision-uqn-16ec22d991, reg-awqaf-general-authority-for-awqaf-law-q1"
   }
 ]

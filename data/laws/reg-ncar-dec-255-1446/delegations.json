@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-255-1446/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الموافق عليه بقرار مجلس الوزراء رقم (",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-255-1446/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادرة بقرار مجلس الوزراء رقم ‎)77١(‏ وتاريخ ‎524/1١/76‏ ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

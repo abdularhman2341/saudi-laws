@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-283-1447/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "وبعد الاطلاع على تنظيم الهيكة السعودية للمراجعين والمحاسبين» الصادر بقرار\r\nمجلس الوزراء رقم (4) وتاريخ 47/7/76 ١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-283-1447/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "ثانياً: تعديل تنظيم الهيئة السعودية للمراجعين والمحاسبين -الصادر بقرار مجلس الوزراء",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

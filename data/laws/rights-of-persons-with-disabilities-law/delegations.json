@@ -12,7 +12,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/7/1",
@@ -27,7 +27,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/8/1",
@@ -42,7 +42,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/9/1",
@@ -57,7 +57,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/10/1",
@@ -72,7 +72,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/13/1",
@@ -87,7 +87,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/14/1",
@@ -102,7 +102,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/15/1",
@@ -117,7 +117,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/16/1",
@@ -132,7 +132,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/17/1",
@@ -144,7 +144,7 @@
     "instrument": "decision",
     "status": "detected",
     "target": null,
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/20/1",
@@ -159,7 +159,7 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/27/1",
@@ -169,9 +169,12 @@
     "sentence": "ويحدد مجلس إدارة الهيئة القواعد المنظمة لذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-e7597f1ef0",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/28/1",
@@ -181,9 +184,12 @@
     "sentence": "تنشأ بقرار من مجلس إدارة الهيئة لجنة (أو أكثر)، لا يقل عدد أعضائها عن (ثلاثة) يكون من بينهم مستشار شرعيٌّ أو نظاميٌّ.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-85f1bb7d46",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/28/2",
@@ -193,9 +199,12 @@
     "sentence": "تصدر قواعد عمل اللجنة، وتحدد مكافآت رئيسها وأعضائها وأمينها، بقرار من مجلس إدارة الهيئة، وتصرف من ميزانية الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-85f1bb7d46",
+      "article": null
+    },
+    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/31/1",
@@ -210,6 +219,6 @@
       "law": "reg-uqn-rights-of-persons-with-disabilities-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
   }
 ]

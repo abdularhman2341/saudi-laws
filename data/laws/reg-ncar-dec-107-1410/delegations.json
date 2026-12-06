@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-107-1410/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "يجوز بقرار من وزير العمل والشئون الاجتماعية حل الجمعية في إحدى الحالات",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-107-1410/26/1",
+    "num": "26",
+    "found_in": "text",
+    "phrase": "بقرار من وُزير",
+    "sentence": "تصدر القواعد التنفيذية لهذه اللائحة بقرار من وُزير العمل والشثون الاجتاعية ؛",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

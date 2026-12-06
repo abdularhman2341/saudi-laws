@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-337-1442-2/2/1",
+    "num": "2",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير الضوابط والشروط والمتطلبات اللازمة للاني:",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "قرار من الوزير",
+    "sentence": "المركز أو غيرهم» الذين يصدر بتسميتهم قرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/2",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "‏\"- يصدر الوزير قراراً بتحديد إجراءات ضبط المخالفات؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/3",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "‎١‏ - تكوّن بقرار من الوزير لجنة (أو أكثر) لا يقل عَدد أعتائها عن (ثلاثة) من موظفي المركز",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/4",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/5",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يعتمد الوزير",
+    "sentence": "‏4- يعتمد الوزير قرازات تلك اللجنة؛",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/6",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "بقرار من الوزير",
+    "sentence": "ويصدر الجدول بقرار من الوزير.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-337-1442-2/5/7",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير القرارات اللازمة لتنفيذ أحكام اللائحة.",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

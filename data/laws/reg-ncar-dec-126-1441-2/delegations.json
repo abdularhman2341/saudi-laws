@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-126-1441-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الإدارة",
+    "sentence": "التنظيمي لتبريد المناطق المعتمدة بقرار مجلس الإدارة ذي الرقم (9/47/5 ) والتاريخ",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-126-1441-2/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بِقرارِ مجلس الوزراء",
+    "sentence": "‎١-8‏ مع مراعاة أحكام لائحة حماية المعلومات التجارية التسرية الصّادرة بِقرارِ مجلس الوزراء رقم (80)",
+    "delegate": "council_of_ministers",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-126-1441-2/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "يتم اعتماد الآتيٍ بقرار من المحافظ:",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-126-1441-2/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "بقرار من المحافظ",
+    "sentence": "والإجراءات بقرار من المحافظ» ويجوز للهيعة قبل التعلايل اسمتظلاع تزثيانك' الأشخاص المهكمين.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

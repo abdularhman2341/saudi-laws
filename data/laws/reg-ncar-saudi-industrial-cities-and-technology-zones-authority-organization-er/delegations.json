@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "وتعتمد من المجلس",
+    "sentence": "‏تضع الهينّة التنظيمات واللوائح الداخلية وتعتمد من المجلس وتشمل ما يلي:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/8/1",
+    "num": "8",
+    "found_in": "text",
+    "phrase": "وتعتمد من المجلس",
+    "sentence": "وتعتمد من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/17/1",
+    "num": "17",
+    "found_in": "text",
+    "phrase": "تصدره الهيئة",
+    "sentence": "‏؟- يتم تقديم هذا الطلب على نموذج تصدره الهيئة ويحدد بالنموذج جميع",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/15/1",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تقررها الهيئة",
+    "sentence": "ه - أي شروط اخرى تقررها الهيئة.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/15/2",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "تصدرها الهيئة",
+    "sentence": "تكون رخصة التطوير أو التشغيل التي تصدرها الهيئة سارية المفعول لفترة",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/15/3",
+    "num": "15",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "للمجلس لإعادة النظر في الطلب ويكون قرار المجلس في هذه الحالة نهائيا .",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/79/1",
+    "num": "79",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "او المستثمر والهيثة ويحدد مجلس الإدارة الغرامات والجزاءات وإجراءات",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/79/2",
+    "num": "79",
+    "found_in": "text",
+    "phrase": "قرار المخالفة من المجلس",
+    "sentence": "ويصدر قرار المخالفة من المجلس.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-saudi-industrial-cities-and-technology-zones-authority-organization-er/7~2~2/1",
+    "num": "7~2~2",
+    "found_in": "text",
+    "phrase": "ويحدد مجلس الإدارة",
+    "sentence": "لتكون مدينة صناعية محددة ويحدد مجلس الإدارة المبلغ السنوي نظير",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

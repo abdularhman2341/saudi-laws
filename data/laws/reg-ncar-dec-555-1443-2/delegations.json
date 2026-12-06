@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-555-1443-2/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار\r\nمجلس الوزراء",
+    "sentence": "الصادرة بقرار\r\nمجلس الوزراء رقم (477 1) وتاريخ 0/49/+4١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-555-1443-2/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "لمركز الإقامة المميزة الصادرة بقرار مجلس الوزراء رقم 4170 1) وتاريخ 0/4/+64١ه.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

@@ -9,10 +9,10 @@
     "instrument": "decision",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-dec-57-1442-2",
+      "law": "decision-uqn-old-fda71e6c93",
       "article": null
     },
-    "note": "auto: named instrument; other candidates: reg-ncar-dec-57-1442-3, reg-ncar-dec-57-1442-4, reg-ncar-dec-57-1442-5"
+    "note": "auto: named instrument; other candidates: reg-ncar-dec-57-1442-2, reg-ncar-dec-57-1442-3, reg-ncar-dec-57-1442-4"
   },
   {
     "id": "saudi-council-of-engineers-law/4/1",
@@ -37,8 +37,11 @@
     "sentence": "7- ستة من الأعضاء الأساسيين في الهيئة تنتخبهم الجمعية العمومية للهيئة لمدة ثلاث سنوات قابلة للتجديد مرة واحدة، واستثناءً من ذلك يعين ممثلو الجمعية العمومية في مجلس الإدارة الأول بقرار من وزير التجارة .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-249edd79dc",
+      "article": null
+    },
     "note": "candidates (not linked): reg-saudieng-saudi-council-of-engineers-law-er, reg-saudieng-saudi-council-of-engineers-law-q1"
   },
   {
@@ -64,8 +67,11 @@
     "sentence": "5 - تصدر قرارات المجلس بأغلبية أصوات الحاضرين، فإذا تساوت الأصوات يرجح الجانب الذي صوت معه الرئيس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-249edd79dc",
+      "article": null
+    },
     "note": "candidates (not linked): reg-saudieng-saudi-council-of-engineers-law-er, reg-saudieng-saudi-council-of-engineers-law-q1"
   }
 ]

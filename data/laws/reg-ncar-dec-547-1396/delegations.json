@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-547-1396/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار فن الوزير",
+    "sentence": "‏المعقوية بقرار فن الوزير بعد اجرا* تحقيق كافي يثبتابه ارتكاث المغالغة .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-547-1396/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "ادف ‎١\"‏ - يصدر الوزير التعليمات اللازمة لتنفيذ' هذه اللاكحة .",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

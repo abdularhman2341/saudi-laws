@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-164-1438/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بالمرسوم الملكي رقم ( م/48 ) وتشاريخ 1344/8/14ه المعدلة بقرار مجلس الوزراء رشم (471 )",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-164-1438/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "408/86 ٠ه‏ المعدلة بقرار مجلس الوزراء رقم (؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

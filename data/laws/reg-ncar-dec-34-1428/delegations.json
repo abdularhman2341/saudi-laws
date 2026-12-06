@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-34-1428/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادرة بقرار مجلس الوزراء رقم (؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-34-1428/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة التنفيذية",
+    "sentence": "\"صرف للفرذ بل ترحيل وفقاً للاحكام التي تحددها اللائحة التنفيذية ؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-34-1428/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس\r\nالوزراء",
+    "sentence": "الصادر بقرار مجلس\r\nالوزراء رقم (374) وتاريخ 1497/7/16 وتعديلاتها.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-34-1428/1/4",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "\" يصرف للفرد بدل ترحيل وفقاً للأحكام التي تحددها اللائحة التنفينية ؛",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-34-1428/1/5",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادرة بقرار مجلس الوزراء رقم (24+)",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

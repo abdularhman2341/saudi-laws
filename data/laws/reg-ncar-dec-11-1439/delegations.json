@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-11-1439/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس الإدارة",
+    "sentence": "يكون للهينة رئيس يعبن ويعفى من منصبه بقرار من مجلس الإدارة , ويحدد القرار",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-11-1439/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "القاصرين ومن في حكمهم - غير المشمولة بقرار مجلس الوزراء المشار إليه - والمرائقة",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

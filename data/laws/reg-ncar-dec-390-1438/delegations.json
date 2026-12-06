@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-390-1438/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "- الصادر بقرار مجلس الوزراء رقم ( 17 ) وتاريخ 8/9م/1437ه - وذلك بإضافة فقرة فرعية",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-390-1438/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "العامة الصادر بقرار مجلس الوزراء رقم (7) بتاريخ 4717/8/7 ١ه‏ وذلك بإضافة فقرة",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

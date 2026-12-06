@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-555-1443/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "بقرار من المجلس",
+    "sentence": "يعين بقرار من المجلس بناء على ترشيح من رئيسه؛",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-555-1443/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "يقرره المجلس",
+    "sentence": "عليه التنظيم وما يقرره المجلس» وله بوجه خاص مباشرة الاختصاصات الآنية:",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-555-1443/7/3",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "وما لما تحدده اللوائح :",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-555-1443/7/4",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحدده اللوائح",
+    "sentence": "/- التعاقد مع الخبراء والمستشارين في حدود أهداف الركز» وفقًا لما تحدده اللوائح.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-555-1443/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "ويحدد المجلس",
+    "sentence": "لمركز ومعاملاته وبياناته وميزانيته السنوية وحسابه الختامي» ويحدد المجلس أتعابه.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

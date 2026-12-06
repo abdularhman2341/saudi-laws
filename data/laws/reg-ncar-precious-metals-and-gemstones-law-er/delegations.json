@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-precious-metals-and-gemstones-law-er/4/1",
+    "num": "4",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من وزير",
+    "sentence": "وفقًَا لتعليمات تصدر بقرار من وزير التجارة.",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-precious-metals-and-gemstones-law-er/13/1",
+    "num": "13",
+    "found_in": "text",
+    "phrase": "قرار من وزير",
+    "sentence": "‏يكون للموظفين الصادر بتعيينهم قرار من وزير التجارة بالاتفاق مع وزير الصناعة والثروة المعدنية وفقًا للمادة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-precious-metals-and-gemstones-law-er/20/1",
+    "num": "20",
+    "found_in": "text",
+    "phrase": "بقرار من وزير",
+    "sentence": "قواعد عمل اللجنة وتحدد مكافآت رئيسها وأعضائها وأمانتهاء بقرار من وزير التجارة بالاتفاق مع وزير الصناعة",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

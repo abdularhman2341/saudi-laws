@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "reg-ncar-rev-68-1431/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "قرار من مجلس الوزراء",
+    "sentence": "/- أي مصتدر آخر يصدر به قرار من مجلس الوزراء.",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rev-68-1431/5/1",
+    "num": "5",
+    "found_in": "text",
+    "phrase": "تحدد اللائحة التنفيذية",
+    "sentence": "‎١ 5‏ تحدد اللائحة التنفيذية لهذا النظام المبالغ القصوى لكل جهة جبائية.",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rev-68-1431/6/1",
+    "num": "6",
+    "found_in": "text",
+    "phrase": "وتحدد\r\nاللائحة",
+    "sentence": "وتحدد\r\nاللائحة ضوابط منح هذه المكافأة: ٍ",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rev-68-1431/7/1",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تضع الوزارة",
+    "sentence": "سب تضع الوزارة > مع الجهة ذات العلاقة - الإجراءات الكفيلة:بتحصيل الإيرادات ؛",
+    "delegate": "ministry",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rev-68-1431/7/2",
+    "num": "7",
+    "found_in": "text",
+    "phrase": "تحددها اللائحة",
+    "sentence": "نظاماً © ووفقاً للنماذج والأساليب التي تحددها اللائحة .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rev-68-1431/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "وفقاً لما تحدده اللائحة .",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-rev-68-1431/27/1",
+    "num": "27",
+    "found_in": "text",
+    "phrase": "يصدر الوزير",
+    "sentence": "يصدر الوزير اللائحة التنفيذية لهذا النظام ‎٠»‏ خلال مدة لا تتجاوز تسعين يوماً",
+    "delegate": "minister",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

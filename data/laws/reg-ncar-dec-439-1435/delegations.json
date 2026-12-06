@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-ncar-dec-439-1435/1/1",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "بقرار مجلس الوزراء",
+    "sentence": "الصادر بقرار مجلس الوزراء رقم ( 43 ) وتاريخ ١1470/1/1ه‏ ؛",
+    "delegate": "council_of_ministers",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-439-1435/1/2",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "تحدده اللائحة",
+    "sentence": "ونسب التخلف, والعقوباتالسابقة , وذلك وفقاًلما تحدده اللائحة التنفينية\".",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ncar-dec-439-1435/1/3",
+    "num": "1",
+    "found_in": "text",
+    "phrase": "يصدر وزير",
+    "sentence": "‎-٠‏ تعديل المادة (الثالثة عشرة ) لتكون بالنص الآتي : يصدر وزير ا لحج بالاتشاق مع وزير",
+    "delegate": "minister",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]
