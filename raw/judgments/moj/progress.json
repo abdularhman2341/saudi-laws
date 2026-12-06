@@ -1,0 +1,13 @@
+{
+ "source": "https://laws.moj.gov.sa (gateway https://laws-gateway.moj.gov.sa/apis/legislations/v1)",
+ "listed": 57067,
+ "listed_by_court": {
+  "first_instance": 39507,
+  "appeal": 15806,
+  "supreme": 1754
+ },
+ "fetched": 1000,
+ "shard_size": 1000,
+ "shards": 1,
+ "updated": "2026-12-06T06:30:03Z"
+}
