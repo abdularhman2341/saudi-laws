@@ -155,3 +155,68 @@ def import_shards(src: Path, data: Path) -> dict:
         name = "moj-" + shard.name.removeprefix("judgments-").removesuffix(".jsonl.gz") + ".jsonl"
         (out_dir / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     return counts
+
+
+COMMITTEES = {"gstc": "الأمانة العامة للجان الزكوية والضريبية والجمركية",
+              "crsd": "لجان الفصل في منازعات الأوراق المالية",
+              "idc": "لجان الفصل في المنازعات والمخالفات التأمينية",
+              "bfc": "لجنة المنازعات المصرفية والتمويلية"}
+_HDATE = re.compile(r"(1[34]\d\d)\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})|(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(1[34]\d\d)")
+
+
+def _date_from_text(text: str) -> str | None:
+    m = _HDATE.search(text[:3000])
+    if not m:
+        return None
+    y, mo, d = (m.group(1), m.group(2), m.group(3)) if m.group(1) else (m.group(6), m.group(5), m.group(4))
+    return f"{y}-{int(mo):02d}-{int(d):02d}"
+
+
+def committee_to_precedent(rec: dict, idx: LawIndex) -> dict | None:
+    text = (rec.get("text") or "").translate(_DIGITS)
+    cites = cites_in(text, idx)
+    if not cites:
+        return None
+    src = rec.get("source") or ""
+    kind = rec.get("kind") or "decision"
+    return {
+        "id": f"{src}-{rec['id']}",
+        "court": " - ".join(x for x in [rec.get("body") or COMMITTEES.get(src, src), rec.get("city")] if x),
+        "case_no": None,
+        "judgment_no": rec.get("number"),
+        "date_hijri": rec.get("date_hijri") or _date_from_text(text),
+        "publication": " ؛ ".join(x for x in [COMMITTEES.get(src, src), kind, rec.get("collection"),
+                                             f"استئناف للقرار {rec['appeal_of']}" if rec.get("appeal_of") else None,
+                                             "نص آلي من PDF" if rec.get("text_method") else None] if x),
+        "principle": rec.get("title") if kind == "principles" else None,
+        "summary": None,
+        "source_url": rec.get("url"),
+        "sha256": rec.get("pdf_sha256") or rec.get("html_sha256"),
+        "fetched_at": rec.get("fetched_at"),
+        "cites": cites,
+    }
+
+
+def import_committees(src: Path, data: Path) -> dict:
+    """raw/committees/<source>/shards/docs-*.jsonl.gz → data/precedents/<source>-*.jsonl.
+    Compendia (many decisions in one PDF) are kept whole for now: one record citing all the articles it cites."""
+    idx = LawIndex(data)
+    out_dir = data / "precedents"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    counts: dict = {}
+    for shard in sorted(src.glob("*/shards/docs-*.jsonl.gz")):
+        source = shard.parent.parent.name
+        c = counts.setdefault(source, {"docs": 0, "with_cites": 0, "needs_ocr": 0})
+        rows = []
+        with gzip.open(shard, "rt", encoding="utf-8") as f:
+            for line in f:
+                rec = json.loads(line)
+                c["docs"] += 1
+                c["needs_ocr"] += bool(rec.get("needs_ocr"))
+                p = committee_to_precedent(rec, idx)
+                if p:
+                    rows.append(p)
+        c["with_cites"] += len(rows)
+        name = f"{source}-" + shard.name.removeprefix("docs-").removesuffix(".jsonl.gz") + ".jsonl"
+        (out_dir / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    return counts

@@ -81,3 +81,20 @@ def test_consolidate_whole_and_partial():
     part = {"text": "x", "amendments": ['عُدلت الفقرة (ب) من هذه المادة لتكون بالنص الآتي: "ب- شيء آخر طويل بما يكفي للاختبار"']}
     assert consolidate(part) == (None, "needs_review")
     assert consolidate({"text": "y", "amendments": []}) == ("y", "original")
+
+
+def test_committee_decision_cites(tmp_path):
+    import gzip, json, shutil
+    from saudi_laws import precedents
+    data = tmp_path / "data"
+    shutil.copytree(Path(__file__).parent / "fixtures" / "data", data)
+    title = json.loads((data / "laws/demo-law/law.json").read_text(encoding="utf-8"))["title"]
+    src = tmp_path / "committees/gstc/shards"; src.mkdir(parents=True)
+    rec = {"id": "x1", "source": "gstc", "kind": "decision", "number": "IR-1", "url": "about:test",
+           "text": f"في يوم 1441/3/5 ... واستناداً إلى المادة (2) من {title}"}
+    with gzip.open(src / "docs-0000.jsonl.gz", "wt", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    c = precedents.import_committees(tmp_path / "committees", data)
+    assert c["gstc"]["with_cites"] == 1
+    p = json.loads((data / "precedents/gstc-0000.jsonl").read_text(encoding="utf-8"))
+    assert p["date_hijri"] == "1441-03-05" and p["cites"][0]["article"] == "2"
