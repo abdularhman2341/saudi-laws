@@ -54,6 +54,12 @@ CREATE TABLE precedent_cites (
   precedent TEXT NOT NULL REFERENCES precedents(id), law TEXT NOT NULL, num TEXT,
   relation TEXT, quote TEXT
 );
+CREATE TABLE amendment_refs (
+  law TEXT NOT NULL, num TEXT NOT NULL, note INTEGER NOT NULL,   -- index into the article's amendments list
+  kind TEXT NOT NULL, number TEXT NOT NULL, date TEXT,           -- rd = royal decree (م/N), cm = Council of Ministers decision
+  target TEXT                                                     -- slug of the amending instrument when held
+);
+CREATE INDEX amendrefs ON amendment_refs(law, num);
 CREATE TABLE links (
   from_law TEXT NOT NULL, from_num TEXT NOT NULL, to_law TEXT NOT NULL, to_num TEXT,
   relation TEXT NOT NULL,              -- implements | related
@@ -127,6 +133,7 @@ def build(data_dir: Path, db_path: Path) -> dict:
                        (p["id"], c["law"], None if c.get("article") is None else str(c["article"]),
                         c.get("relation"), c.get("quote")))
         counts["precedents"] += 1
+    _amendment_refs(db)
     db.commit()
     db.close()
     return counts
@@ -178,6 +185,11 @@ class Store:
         law["articles"] = self._rows("SELECT num, label, changed, status FROM articles WHERE law=? ORDER BY seq", (slug,))
         law["regulations_and_decisions"] = self._rows(
             "SELECT slug, title, kind FROM laws WHERE parent=? ORDER BY title", (slug,))
+        amends = self._rows(
+            """SELECT r.law, l.title, group_concat(DISTINCT r.num) AS articles FROM amendment_refs r
+               JOIN laws l ON l.slug=r.law WHERE r.target=? GROUP BY r.law""", (slug,))
+        if amends:
+            law["amends"] = amends
         return law
 
     def get_article(self, slug: str, num) -> dict | None:
@@ -189,6 +201,8 @@ class Store:
         a["amendments"] = json.loads(a["amendments"])
         if a["amendments"]:
             a["reading_note"] = AMENDED_NOTE
+            a["amendment_refs"] = self._rows(
+                "SELECT note, kind, number, date, target FROM amendment_refs WHERE law=? AND num=? ORDER BY note", (slug, n))
         a["changed"] = bool(a["changed"])
         a["law_title"] = self._rows("SELECT title FROM laws WHERE slug=?", (slug,))[0]["title"]
         a["delegations"] = self._rows(
@@ -266,3 +280,26 @@ class Store:
         p = rows[0]
         p["cites"] = self._rows("SELECT law, num, relation, quote FROM precedent_cites WHERE precedent=?", (pid,))
         return p
+
+
+def _amendment_refs(db) -> None:
+    from .amendrefs import refs, title_key
+    held = {}
+    for slug, title, inst in db.execute("SELECT slug, title, instruments FROM laws WHERE kind='decision'").fetchall():
+        k = title_key(title)
+        if not k:
+            # Council of Ministers decisions are titled by subject; the number is in the instruments field
+            m = re.search(r"قرار\s+رقم\s*\(\s*(\d+)\s*\)\s*وتاريخ\s*([\d/\s]+)", inst or "")
+            if m:
+                first = db.execute("SELECT text FROM articles WHERE law=? ORDER BY seq LIMIT 1", (slug,)).fetchone()
+                y = re.search(r"1[34]\d\d", m.group(2))
+                if y and first and "مجلس الوزراء" in (first[0] or "")[:300]:
+                    k = ("cm", m.group(1), y.group(0))
+        if k and k not in held:
+            held[k] = slug
+    rows = db.execute("SELECT law, num, amendments FROM articles WHERE amendments != '[]'").fetchall()
+    for law, num, notes in rows:
+        for i, note in enumerate(json.loads(notes)):
+            for r in refs(note):
+                db.execute("INSERT INTO amendment_refs VALUES (?,?,?,?,?,?,?)",
+                           (law, num, i, r["kind"], r["number"], r["date"], held.get((r["kind"], r["number"], r["year"]))))

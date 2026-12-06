@@ -46,8 +46,8 @@ def to_law(d: dict, issuer_dir: str) -> dict:
         "kind": "decision",
         "issuer": d.get("issuer"),
         "status": d.get("status") or "ساري",
-        "issued_hijri": d.get("date_hijri"),
-        "published_hijri": None,
+        "issued_hijri": _title_date(d) or d.get("date_hijri"),
+        "published_hijri": d.get("date_hijri") if _title_date(d) else None,
         "instruments": [x for x in [d.get("instrument") or (d.get("number") not in (None, "None") and f"رقم {d['number']}"),
                                     d.get("date_gregorian")] if x],
         "parent": d.get("law_slug"),
@@ -61,6 +61,11 @@ def to_law(d: dict, issuer_dir: str) -> dict:
         "articles": articles or [{"num": "1", "seq": 1, "label": "نص القرار", "text": "", "changed": False,
                                   "status": "in_force", "amendments": []}],
     }
+
+
+def _title_date(d: dict) -> str | None:
+    from .amendrefs import title_date
+    return title_date(d.get("title") or "")
 
 
 def is_new_law(d: dict) -> bool:
