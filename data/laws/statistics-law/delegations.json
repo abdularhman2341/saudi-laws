@@ -7,12 +7,9 @@
     "sentence": "الإحصاءات الرسمية: معلومات كمية أو نوعية أو مؤشرات تُصدرها الهيئة في المجالات الإحصائية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/5/1",
@@ -22,12 +19,9 @@
     "sentence": "على الجهات العامة، عند قيامها بإحصاءات أو إجراء أي مسح متعلق باختصاصاتها، التقيد بالمفاهيم والتعريفات والتصنيفات والمعايير الفنية والأساليب الإحصائية والأساليب العلمية التي تضعها الهيئة، أو المعتمدة من المنظمات الدولية المتخصصة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/6/1",
@@ -52,12 +46,9 @@
     "sentence": "ويحدد موعد تنفيذه بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/7/2",
@@ -67,12 +58,9 @@
     "sentence": "ويحدد موعد تنفيذه بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/7/3",
@@ -82,12 +70,9 @@
     "sentence": "ويحدد موعد تنفيذه بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/7/4",
@@ -97,12 +82,9 @@
     "sentence": "تُعد المشاركة في التعدادات إلزامية على المكلفين بها وفقاً لما يقرره المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/7/5",
@@ -112,12 +94,9 @@
     "sentence": "يصدر رئيس المجلس القرارات اللازمة لتنفيذ التعدادات.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/8/1",
@@ -202,12 +181,9 @@
     "sentence": "تكوَّن بقرار من المجلس لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة)، يكون منهم -على الأقل- مستشار نظامي، وآخر من ذوي الاختصاص الإحصائي؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/17/2",
@@ -217,12 +193,9 @@
     "sentence": "تصدر قواعد وإجراءات عمل اللجنة وتحدد مكافآت رئيسها وأعضائها بقرار من المجلس، وتصرف من ميزانية الهيئة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/17/3",
@@ -232,12 +205,9 @@
     "sentence": "يصدر المجلس جدولاً يتضمن تصنيفًا للمخالفات والعقوبات المحددة لكل منها، ويراعى في ذلك طبيعة المخالفة المرتكبة وخطورتها وجسامتها في كل حالة على حدة، والظروف المشددة والمخففة، وحالات العود.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/19/1",
@@ -247,12 +217,9 @@
     "sentence": "يُصدر المجلس ميثاق أخلاقيات العمل الإحصائي والخدمات الإحصائية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-stats-statistics-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-stats-statistics-law-violations-committee-rules"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-stats-statistics-law-er, reg-stats-statistics-law-violations-committee-rules"
   },
   {
     "id": "statistics-law/20/1",

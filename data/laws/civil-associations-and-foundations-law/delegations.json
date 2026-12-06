@@ -7,12 +7,9 @@
     "sentence": "10 - الجهة المختصة : الجهة التي يحددها مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-associations-and-foundations-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-associations-and-foundations-law-er, decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/1/2",
@@ -42,7 +39,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/4/1",
@@ -57,7 +54,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/7/1",
@@ -72,7 +69,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/7/2",
@@ -102,7 +99,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/8/2",
@@ -117,7 +114,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/10/1",
@@ -132,7 +129,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/18/1",
@@ -147,7 +144,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/21/1",
@@ -162,7 +159,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/21/2",
@@ -177,7 +174,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/24/1",
@@ -187,12 +184,9 @@
     "sentence": "لا يجوز للقائمين على شؤون الجمعية التي صدر قرار من الوزير بتعليق نشاطها مؤقتاً أو حلها أو دمجها في جمعية أخرى؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-associations-and-foundations-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-associations-and-foundations-law-er, decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/24/2",
@@ -207,7 +201,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/25/1",
@@ -222,7 +216,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/25/2",
@@ -237,7 +231,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/25/3",
@@ -267,7 +261,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/31/1",
@@ -282,7 +276,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/34/1",
@@ -297,7 +291,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/35/1",
@@ -312,7 +306,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/35/2",
@@ -327,7 +321,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/35/3",
@@ -337,12 +331,9 @@
     "sentence": "3 - يصدر أي إجراء تتخذه الوزارة - استناداً إلى الفقرة (2) من هذه المادة - بقرار مسبَّب من الوزير بعد إنذار المؤسسة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-associations-and-foundations-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-associations-and-foundations-law-er, decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/36/1",
@@ -357,7 +348,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/38/1",
@@ -397,12 +388,9 @@
     "sentence": "2 - الأحكام التي يقرر مجلس الوزراء عدم سريانها على تلك المؤسسات.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-associations-and-foundations-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-associations-and-foundations-law-er, decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/42/1",
@@ -417,7 +405,7 @@
       "law": "reg-ncar-civil-associations-and-foundations-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-25397be9e5, decision-uqn-efc1fc12b3, reg-ncar-dec-107-1410"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-efc1fc12b3, decision-uqn-25397be9e5, reg-ncar-dec-107-1410"
   },
   {
     "id": "civil-associations-and-foundations-law/43/1",

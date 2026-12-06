@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/1/2",
@@ -22,12 +22,9 @@
     "sentence": "التصريح: وثيقة تصدرها الهيئة لشخص -ذي صفة طبيعية أو اعتبارية- خارج المملكة، يقدم خدمات ذات علاقة بخدمات اتصالات أو تقنية معلومات -بما فيها منصات المحتوى الرقمي- داخل المملكة من خلال عرضها بطريقة تمكن المستخدم من الوصول إليها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/3/1",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/3/2",
@@ -52,12 +49,9 @@
     "sentence": "ويجوز بقرار من مجلس الوزراء تعديل أحكام هذه المادة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/4/1",
@@ -67,12 +61,9 @@
     "sentence": "يُستقطع مبلغ للوزارة -تُحدده الوزارة بالاتفاق مع وزارة المالية ومركز الإيرادات غير النفطية-من المقابل المالي من تقديم خدمات الاتصالات أو تقنية المعلومات تجاريًّا؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/4/2",
@@ -82,12 +73,9 @@
     "sentence": "مع مراعاة ما ورد في المادة (الثانية) من النظام، تحدد الوزارة –بناء على اقتراح الهيئة- المقابل المالي لتقديم خدمات الاتصالات أو تقنية المعلومات تجاريّاً، وإصدار التراخيص وتجديدها، واستخدام الترددات.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/5/1",
@@ -97,12 +85,9 @@
     "sentence": "أ- تقديم ‌خدمات معينة ذات علاقة بالاتصالات أو تقنية المعلومات -بما فيها منصات المحتوى الرقمي- ويحدد المجلس طبيعة هذه الخدمات والأحكام المتعلقة بها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/5/2",
@@ -112,12 +97,9 @@
     "sentence": "ويضع المجلس الضوابط اللازمة للحصول على الترخيص أو التسجيل أو التصريح.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/5/3",
@@ -127,12 +109,9 @@
     "sentence": "تحدد الهيئة الحالات التي يشترط فيها الحصول على موافقتها قبل ربط شبكة اتصالات خاصة بشبكة اتصالات عامة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/1",
@@ -142,12 +121,9 @@
     "sentence": "أ- عدم معالجة المرخص له أو المسجل أو المصرح له -خلال مدة معقولة تحددها الهيئة- للمخالفات التي ارتكبها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/2",
@@ -159,10 +135,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/3",
@@ -174,10 +150,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/4",
@@ -189,10 +165,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/6/5",
@@ -204,10 +180,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/7/1",
@@ -219,10 +195,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/7/2",
@@ -232,12 +208,9 @@
     "sentence": "وفي حال مضي المدة المشار إليها في هذه الفقرة دون صدور قرار من الهيئة فيعد ذلك في حكم الموافقة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/9/1",
@@ -249,10 +222,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/10/1",
@@ -262,12 +235,9 @@
     "sentence": "تعتمد الوزارة الخطة الوطنية للطيف الترددي بالتنسيق مع الجهات العسكرية والأمنية.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/11/1",
@@ -279,10 +249,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/1",
@@ -294,10 +264,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/2",
@@ -307,12 +277,9 @@
     "sentence": "وتضع الهيئة الضوابط اللازمة لتحديد مقدم الخدمة المسيطر.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/3",
@@ -322,12 +289,9 @@
     "sentence": "يحق لكل مقدم خدمة التفاوض مع أي مقدم خدمة للاتفاق على ربط الاتصال البيني أو النفاذ، وفي حال عدم التوصل إلى اتفاق بينهما، فله التقدم بطلب إلى الهيئة للبت في ذلك، ويكون قرار الهيئة في هذا الشأن ملزِمًا لجميع الأطراف.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/15/4",
@@ -337,12 +301,9 @@
     "sentence": "تضع الهيئة القواعد اللازمة لربط الاتصال البيني أو النفاذ بما في ذلك التزامات مقدمي الخدمات.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/18/1",
@@ -354,10 +315,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/19/1",
@@ -369,10 +330,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/20/1",
@@ -384,10 +345,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/21/1",
@@ -399,10 +360,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/22/1",
@@ -414,10 +375,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/23/1",
@@ -427,12 +388,9 @@
     "sentence": "دون إخلال بالأحكام النظامية ذات العلاقة، يلتزم مقدم الخدمة بالاحتفاظ بمعلومات المستخدم ووثائقه للمدة التي تحددها الهيئة، وتحتسب تلك المدة من تاريخ آخر تقديم للخدمة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/24/1",
@@ -442,12 +400,9 @@
     "sentence": "وتضع الهيئة الضوابط والاشتراطات المنظمة لذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/25/1",
@@ -459,10 +414,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/25/2",
@@ -474,10 +429,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/25/3",
@@ -489,10 +444,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/26/1",
@@ -502,12 +457,9 @@
     "sentence": "حيازة أو بيع أو تأجير أو إتاحة أو صنع أو إنتاج أو تداول -بأي صورة كانت- أي جهاز أو عتاد أو أداة أو خدمة أو نظام أو برنامج أو نحوها -مما يتعلق بالاتصالات أو تقنية المعلومات- لا تتوافق مع المواصفات والمعايير الفنية المعتمدة، أو لا تتوافق مع الاشتراطات والضوابط التي تضعها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/28/1",
@@ -517,12 +469,9 @@
     "sentence": "يشكل المجلس لجنة أو أكثر؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/28/2",
@@ -532,12 +481,9 @@
     "sentence": "تُكوَّن اللجنة من ثلاثة أعضاء يكون أحدهم رئيسًا للجنة، ومن عضو احتياطي يصدر بتسميتهم قرار من المجلس بناءً على ترشيح محافظ الهيئة، وتكون العضوية في اللجنة لمدة (أربع) سنوات قابلة للتجديد، ويحدد القرار مكافآتهم.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/28/3",
@@ -547,12 +493,9 @@
     "sentence": "تنظر اللجنة في المخالفات وفقاً للقواعد والإجراءات التي يحددها المجلس، ويكون قرارها قابلاً للتظلم منه أمام المحكمة الإدارية خلال (ثلاثين) يوماً من تاريخ تبليغ المخالف به.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/29/1",
@@ -562,12 +505,9 @@
     "sentence": "لمن صدر بشأنه قرار من الهيئة التظلم لدى الوزير، وفق الإجراءات النظامية المتبعة للاعتراض على القرار الإداري.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/31/1",
@@ -579,10 +519,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/33/1",
@@ -594,10 +534,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/34/1",
@@ -609,10 +549,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/36/1",
@@ -622,12 +562,9 @@
     "sentence": "تضع الهيئة المواصفات والمقاييس الفنية لأجهزة الاتصالات وتقنية المعلومات بالتنسيق مع الهيئة السعودية للمواصفات والمقاييس والجودة، وتتّخذ الإجراءات اللازمة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/38/1",
@@ -639,10 +576,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/39/1",
@@ -652,12 +589,9 @@
     "sentence": "تضع الهيئة الخطة الوطنية للترقيم، وتكون مسؤولة عن هيكلتِها وإدارتها وتعديلها، وتحدد شروط تخصيص موارد الترقيم واستخدامها والمقابل المالي لذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-telecommunications-and-information-technology-law-er, reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/39/2",
@@ -669,10 +603,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/40/1",
@@ -684,10 +618,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   },
   {
     "id": "telecommunications-and-information-technology-law/40/2",
@@ -699,9 +633,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-telecommunications-and-information-technology-law-er",
+      "law": "reg-uqn-telecommunications-and-information-technology-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-telecommunications-and-information-technology-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-telecommunications-and-information-technology-law-er"
   }
 ]

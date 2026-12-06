@@ -52,12 +52,9 @@
     "sentence": "للنظر في التوصية بجزاء الفصل ومناسبته، وتعتمد توصياتها بقرار من الوزير، وإذا لم تر اللجنة الأخذ بجزاء الفصل؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-hrsd-9e5c2bcdbb",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-hrsd-9e5c2bcdbb"
   },
   {
     "id": "public-service-discipline-law/16/1",

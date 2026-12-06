@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/8/1",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/9/1",
@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/9/2",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/10/1",
@@ -69,10 +69,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/11/1",
@@ -84,10 +84,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/12/1",
@@ -97,12 +97,9 @@
     "sentence": "وتحدد فئة كل مطار بقرار من رئيس الهيئة .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-aviation-tariff-law-er, reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/13/1",
@@ -114,10 +111,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   },
   {
     "id": "civil-aviation-tariff-law/19/1",
@@ -129,9 +126,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-gaca-civil-aviation-tariff-law-er",
+      "law": "reg-ncar-civil-aviation-tariff-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-gaca-civil-aviation-tariff-law-er, reg-uqn-civil-aviation-tariff-law-q1"
   }
 ]

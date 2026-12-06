@@ -67,12 +67,9 @@
     "sentence": "يجوز بقرار من الوزير إلزام مالكي الثروة الحيوانية بما يأتي :",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-livestock-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-livestock-law-er"
   },
   {
     "id": "livestock-law/12/1",
@@ -142,12 +139,9 @@
     "sentence": "يشكل الوزير لجنة أو أكثر للنظر في مخالفات أحكام هذا النظام وتوقيع العقوبات المناسبة الواردة في المادة (السابعة عشرة) من هذا النظام، ويراعى ألا يقل عدد أعضاء اللجنة عن (ثلاثة) ويكون من بينهم طبيب بيطري مختص ومستشار نظامي.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-livestock-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-livestock-law-er"
   },
   {
     "id": "livestock-law/16/2",

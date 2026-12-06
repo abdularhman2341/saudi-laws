@@ -82,12 +82,9 @@
     "sentence": "يصدر المجلس -بقرار منه- جدولاً لتصنيف المخالفات ولتحديد العقوبات ضمن حدها المنصوص عليه في الفقرة (1) من هذه المادة، مراعياً في ذلك طبيعة كل مخالفة وجسامتها، والظروف المشددة والمخففة لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-sama-payments-and-payment-services-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-sama-payments-and-payment-services-law-q1"
   },
   {
     "id": "payments-and-payment-services-law/13/1",
@@ -142,11 +139,8 @@
     "sentence": "تصدر اللوائح بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-sama-payments-and-payment-services-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-sama-payments-and-payment-services-law-q1"
   }
 ]

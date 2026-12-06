@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/2/1",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/2/2",
@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/2/3",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/4/1",
@@ -69,10 +69,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/4/2",
@@ -99,10 +99,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/6/1",
@@ -114,10 +114,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/6/2",
@@ -129,10 +129,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/6/3",
@@ -142,12 +142,9 @@
     "sentence": "2- لا يجوز المنع من السفر إلا بحكم قضائي أو بقرار يصدره وزير الداخلية تتعلق بالأمن ولمدة معلومة، وفي كلتا الحالتين يبلغ الممنوع من السفر في فترة لا تتجاوز أسبوعا من تاريخ صدور الحكم أو القرار بمنعه من السفر.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-travel-documents-law-er, reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/7/1",
@@ -159,10 +156,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/7/2",
@@ -174,10 +171,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/8/1",
@@ -189,10 +186,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/10-مكرر/1",
@@ -217,12 +214,9 @@
     "sentence": "1- تشكل بقرار من وزير الداخلية لجنة أو أكثر، وتتكون كل لجنة من ثلاث أعضاء يكون أحدهم مستشارا نظاميا ، تختص بالنظر في المخالفات المنصوص عليها في المادة العاشرة من هذا النظام واقتراح العقوبات المناسبة لها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-travel-documents-law-er, reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/11/2",
@@ -232,12 +226,9 @@
     "sentence": "2 - يصدر بتوقيع العقوبة قرار من وزير الداخلية أو من ينيبه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-travel-documents-law-er, reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/12/1",
@@ -247,12 +238,9 @@
     "sentence": "ويجوز بقرار من مجلس الوزراء تعديل هذه الرسوم.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-travel-documents-law-er, reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/12/2",
@@ -262,12 +250,9 @@
     "sentence": "ويجوز بقرار من مجلس الوزراء تعديل هذه الرسوم\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-travel-documents-law-er, reg-uqn-travel-documents-law-q1"
   },
   {
     "id": "travel-documents-law/14/1",
@@ -279,9 +264,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-uqn-travel-documents-law-q1",
+      "law": "reg-ncar-travel-documents-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-travel-documents-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-travel-documents-law-q1"
   }
 ]

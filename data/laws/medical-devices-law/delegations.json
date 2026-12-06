@@ -7,12 +7,9 @@
     "sentence": "الترخيص: وثيقة تصدرها الهيئة لمزاولة أي من الأنشطة الخاضعة للنظام.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/1/2",
@@ -22,12 +19,9 @@
     "sentence": "الإذن بالتسويق: وثيقة تصدرها الهيئة لأي جهاز أو مستلزم طبي تسمح بتداوله في الأسواق.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/1/3",
@@ -37,12 +31,9 @@
     "sentence": "شهادة حرية البيع: وثيقة تصدرها الهيئة للمصنع تفيد بأن المصنع مسجل في المملكة وأن الأجهزة والمستلزمات الطبية المراد تصديرها حاصلة على الإذن بالتسويق.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/1/4",
@@ -52,12 +43,9 @@
     "sentence": "نظام التصنيف: هو نظام تعتمده الهيئة يعمل على تقويم درجة الخطورة المتعلقة بالجهاز أو المستلزم الطبي، وتقويم مأمونيته.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/1/5",
@@ -97,12 +85,9 @@
     "sentence": "توكيد الجودة: مجموعة من الاختبارات والقياسات والمعايرة الفنية تعتمدها الهيئة، للتأكد من مأمونية أجهزة الأشعة الطبية وسلامتها ودقة الصور وجودتها، بما يضمن فاعلية التشخيص والعلاج وكفايتهما.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/1/8",
@@ -112,12 +97,9 @@
     "sentence": "اللوائح الفنية: وثائق إلزامية تصدرها الهيئة خاصة بالأجهزة والمستلزمات الطبية تحدد مبادئ السلامة والأداء والتصنيع والتعليمات المنظمة لذلك، بما في ذلك: المصطلحات، والرموز، والتعبئة، ومتطلبات المعلومات التعريفية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/7/1",
@@ -232,12 +214,9 @@
     "sentence": "وتصدر الهيئة قائمة بتلك الأجهزة والمستلزمات الطبية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/24/1",
@@ -307,12 +286,9 @@
     "sentence": "ويكون الإتلاف بعد صدور قرار به من الهيئة، وذلك وفقًا للأصول الفنية المتعارف عليها، وتتولى تنفيذه لجنة -أو أكثر- تكوَّن لهذا الغرض بقرار من رئيس المجلس.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/33/3",
@@ -322,12 +298,9 @@
     "sentence": "ويكون الإتلاف بعد صدور قرار به من الهيئة، وذلك وفقًا للأصول الفنية المتعارف عليها، وتتولى تنفيذه لجنة -أو أكثر- تكوَّن لهذا الغرض بقرار من رئيس المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/38/1",
@@ -337,12 +310,9 @@
     "sentence": "تضع الهيئة بالاتفاق مع وزارة المالية الضوابط المنظمة لمنح المكافآت المشار إليها في المادتين (السادسة والثلاثين) و(السابعة والثلاثين) من النظام.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/39/1",
@@ -367,12 +337,9 @@
     "sentence": "نقل أو خزَّن جهازًا أو مستلزمًا طبيًّا بالمخالفة لشروط النقل والتخزين التي تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/43/1",
@@ -382,12 +349,9 @@
     "sentence": "تتولى الهيئة توقيع العقوبات المنصوص عليها في الفقرة (1) من المادة (الثانية والأربعين) من النظام، وذلك وفقًا لجدول يصدره المجلس يتضمن تصنيفًا للمخالفات والعقوبات المحددة لكل منها، ويراعى في ذلك طبيعة النشاط والمخالفة المرتكبة وجسامتها في كل حالة على حدة والظروف المشددة والمخففة لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/44/1",
@@ -397,12 +361,9 @@
     "sentence": "تكوَّن بقرار من المجلس لجنة (أو أكثر) لا يقل عدد أعضائها عن (ثلاثة)، يكون أحدَهم -على الأقل- مستشارٌ نظاميٌّ؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/44/2",
@@ -412,12 +373,9 @@
     "sentence": "تحدد قواعد وإجراءات عمل اللجنة ومكافآت أعضائها بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-medical-devices-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-medical-devices-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-medical-devices-law-er, reg-ncar-medical-devices-law-er"
   },
   {
     "id": "medical-devices-law/48/1",

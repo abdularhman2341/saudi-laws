@@ -7,12 +7,9 @@
     "sentence": "( يجوز منح الجنسية العربية السعودية بقرار من وزير الداخلية لمن ولد داخل المملكة العربية السعودية من أب أجنبي وأم سعودية إذا توفرت الشروط التالية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-saudi-nationality-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
   },
   {
     "id": "saudi-nationality-law/8/2",
@@ -52,12 +49,9 @@
     "sentence": "\" يجوز – بقرار من مجلس الوزراء – سحب الجنسية العربية السعودية من المتجنس بها خلال السنوات العشر التالية لتجنسه، وذلك بناء على اقتراح من وزير الداخلية في أي من الحالتين الآتيتين:",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-saudi-nationality-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
   },
   {
     "id": "saudi-nationality-law/24/1",
@@ -67,12 +61,9 @@
     "sentence": "ويجوز بقرار من وزير الداخلية أن يرخص لأي موظف آخر في تسلم هذه الإقرارات والإعلانات والطلبات والأوراق.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-saudi-nationality-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
   },
   {
     "id": "saudi-nationality-law/26/1",
@@ -82,12 +73,9 @@
     "sentence": "مع عدم الإخلال بأية عقوبة أخرى أشد يعاقب بالحبس مدة لا تتجاوز سنتين أو بغرامة لا تتجاوز ألف ريال عربي سعودي كل من أبدى أمام السلطة المختصة بقصد إثبات الجنسية العربية السعودية له أو لغيره أو بقصد نفيها عنه وعن غيره أقوالا كاذبة أو قدم إليها أوراقا غير صحيحة مع علمه بذلك وتصدر الموافقة بقرار مسبب من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-saudi-nationality-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
   },
   {
     "id": "saudi-nationality-law/27/1",
@@ -97,12 +85,9 @@
     "sentence": "يصدر وزير الداخلية القرارات اللازمة لتنفيذ هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-saudi-nationality-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-saudi-nationality-law-er"
   },
   {
     "id": "saudi-nationality-law/27/2",

@@ -7,12 +7,9 @@
     "sentence": "الجهة المختصة: الجهة التي يصدر بتحديدها قرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-rega-real-estate-registration-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-registration-law-er, decision-uqn-af52bf45e7"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-rega-real-estate-registration-law-er, reg-ncar-real-estate-registration-law-er, decision-uqn-af52bf45e7"
   },
   {
     "id": "real-estate-registration-law/1/2",
@@ -382,12 +379,9 @@
     "sentence": "دون إخلال بمجانية إجراءات التسجيل العيني الأول، وما تضمنته الفقرة (5) من المادة (الثالثة) من النظام، يُحصل مقابل مالي لخدمات التسجيل العيني وفقاً لجدول تعده الجهة المختصة لهذا الغرض يعتمد بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-rega-real-estate-registration-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-registration-law-er, decision-uqn-af52bf45e7"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-rega-real-estate-registration-law-er, reg-ncar-real-estate-registration-law-er, decision-uqn-af52bf45e7"
   },
   {
     "id": "real-estate-registration-law/37/1",

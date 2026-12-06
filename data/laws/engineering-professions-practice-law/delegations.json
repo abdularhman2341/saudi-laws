@@ -22,12 +22,9 @@
     "sentence": "6 - أن يجتاز اختبارات القدرات الفنية في مجال تخصصه، للحصول على الدرجات المهنية، وفقاً للشروط والضوابط التي يصدر بها قرار من مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/7/1",
@@ -37,12 +34,9 @@
     "sentence": "تقدم طلبات الاعتماد المهني إلى اللجنة وفقاً للإجراءات التي يعتمدها مجلس الإدارة، ويتم الاعتماد المهني بعد التحقق من توافر الشروط اللازمة للاعتماد.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/9/1",
@@ -54,10 +48,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
+      "law": "reg-uqn-engineering-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/9/2",
@@ -69,10 +63,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
+      "law": "reg-uqn-engineering-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/10/1",
@@ -82,12 +76,9 @@
     "sentence": "مع مراعاة ما تقضي به الأنظمة ذات الصلة، وما ورد في الفقرة (1) من المادة (الثانية) من النظام، لا يجوز للمكاتب والشركات الهندسية مزاولة أي من المهن الهندسية إلَّا بعد الحصول على الترخيص اللازم من الوزارة، وفقاً لمعايير مزاولة المهنة وشروط التراخيص التي تضعها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/12/1",
@@ -97,12 +88,9 @@
     "sentence": "1 - تكوّن بقرار من الوزير لجنة أو أكثر لا يقل عدد أعضائها عن ثلاثة، على أن يكون من بينهم مستشار نظامي؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/12/2",
@@ -112,12 +100,9 @@
     "sentence": "2 - تصدر قرارات اللجنة بأغلبية أعضائها، على أن تكون مسببة، وتعتمد بقرار من الوزير، ولمن صدر ضده قرار الحق في التظلم منه أمام ديوان المظالم وفقاً لنظامه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/14/1",
@@ -129,10 +114,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
+      "law": "reg-uqn-engineering-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   },
   {
     "id": "engineering-professions-practice-law/16/1",
@@ -144,9 +129,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-engineering-professions-practice-law-er",
+      "law": "reg-uqn-engineering-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-er, reg-uqn-engineering-professions-practice-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-engineering-professions-practice-law-q1, reg-ncar-engineering-professions-practice-law-er"
   }
 ]

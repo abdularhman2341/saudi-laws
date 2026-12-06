@@ -7,12 +7,9 @@
     "sentence": "الإجراءات التصحيحية: خطط العمل التي تضعها الوزارة والجهة؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-financial-control-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-financial-control-law-er, reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/3/1",
@@ -24,10 +21,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/4/1",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/6/1",
@@ -54,10 +51,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/13/1",
@@ -69,10 +66,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/15/1",
@@ -84,10 +81,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/15/2",
@@ -99,10 +96,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/16/1",
@@ -114,10 +111,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/17/1",
@@ -129,10 +126,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/18/1",
@@ -144,10 +141,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/19/1",
@@ -159,10 +156,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/21/1",
@@ -174,10 +171,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/22/1",
@@ -189,10 +186,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   },
   {
     "id": "financial-control-law/27/1",
@@ -204,9 +201,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-financial-control-law-er",
+      "law": "reg-uqn-financial-control-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-financial-control-law-er, reg-uqn-financial-control-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-financial-control-law-er, reg-uqn-financial-control-law-q1"
   }
 ]

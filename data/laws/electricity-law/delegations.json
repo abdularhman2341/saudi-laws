@@ -7,12 +7,9 @@
     "sentence": "اللوائح: اللوائح التي تصدرها الهيئة اللازمة لقيامها بمهماتها التنظيمية وفقاً لأحكام النظام.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/1/2",
@@ -22,12 +19,9 @@
     "sentence": "المشتري الرئيس: المرخص له لشراء الطاقة، أو أي خلف له تحدده الهيئة، يقوم بنشاط المتاجرة وطرح مشاريع التوليد وفقاً لما تحدده الهيئة في الرخصة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/1/3",
@@ -37,12 +31,9 @@
     "sentence": "المشتري الرئيس: المرخص له لشراء الطاقة، أو أي خلف له تحدده الهيئة، يقوم بنشاط المتاجرة وطرح مشاريع التوليد وفقاً لما تحدده الهيئة في الرخصة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/1/4",
@@ -52,12 +43,9 @@
     "sentence": "المستهلك الكبير: المستهلك الذي يكون استهلاكه من الكهرباء أعلى من الحد الذي تقرره الهيئة من وقت لآخر ووفقاً للضوابط التي تصدرها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/1/5",
@@ -67,12 +55,9 @@
     "sentence": "الرخصة: وثيقة تصدرها الهيئة لشخص للقيام بنشاط كهربائي.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/1/6",
@@ -82,12 +67,9 @@
     "sentence": "الإعفاء: وثيقة تصدرها الهيئة لشخص للقيام بنشاط كهربائي دون الحصول على رخصة، أو بالإعفاء من شرط أو أكثر من شروط الرخصة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/5/1",
@@ -102,7 +84,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/5/2",
@@ -112,12 +94,9 @@
     "sentence": "وتضع الهيئة الشروط الخاصة بذلك، على ألا يترتب على أي من هذه التصرفات إخلال بأداء نشاط الكهرباء.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/5/3",
@@ -132,7 +111,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/6/1",
@@ -147,7 +126,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/6/2",
@@ -157,12 +136,9 @@
     "sentence": "على المرخص له الالتزام بالنظام واللوائح، وشروط الرخصة الممنوحة له، والتعليمات والقرارات التي تصدرها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/7/1",
@@ -177,7 +153,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/7/2",
@@ -187,12 +163,9 @@
     "sentence": "يجوز للجهة الحكومية -لأغراض تقديم الخدمة للمواقع التابعة لها- التنازل عن أصول الأنشطة الكهربائية لمصلحة المرخص له، وفق الضوابط التي تضعها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/8/1",
@@ -202,12 +175,9 @@
     "sentence": "المنشآت الصحية التي تحدد بقرار من وزير الصحة بالتنسيق مع الهيئة، ومستودعات اللقاحات، وبنوك الدم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/8/2",
@@ -217,12 +187,9 @@
     "sentence": "المصانع ومستودعات الأغذية المبردة والمثلجة، التي تحدد بقرار من الوزير المختص بالتنسيق مع الهيئة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/8/3",
@@ -232,12 +199,9 @@
     "sentence": "المنشآت الأخرى التي يصدر بتحديدها قرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/9/1",
@@ -252,7 +216,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/11/1",
@@ -262,12 +226,9 @@
     "sentence": "على المرخص له بنشاط توزيع الطاقة الكهربائية القيام بالتفتيش الدوري -وفق برنامج يضعه المرخص له وتعتمده الهيئة- على المصادر الاحتياطية للطاقة الكهربائية لضمان الالتزام بأحكام النظام، وإعداد سجل تدون فيه مواقع المصادر الاحتياطية للطاقة الكهربائية، والجهات الملتزمة بتأمينها، وذلك وفقاً لما تحدده اللوائح.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/11/2",
@@ -282,7 +243,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/12/1",
@@ -292,12 +253,9 @@
     "sentence": "ويعتمدها المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/12/2",
@@ -307,12 +265,9 @@
     "sentence": "يعتمد المجلس مقدار العجز الناتج عن الفرق بين الدخل المفترض لنشاط الكهرباء -الذي تقدره الهيئة بناءً على أسس تجارية- والدخل الحقيقي المتحقق من التعريفة المعتمدة للسنة المعنية، وتقوم وزارة المالية بسداد ذلك العجز بالاتفاق مع المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/12/3",
@@ -327,7 +282,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/13/1",
@@ -342,7 +297,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/13/2",
@@ -357,7 +312,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/13/3",
@@ -372,7 +327,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/13/4",
@@ -387,7 +342,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/17/1",
@@ -397,12 +352,9 @@
     "sentence": "التقصير بالالتزام بأي قرار صادر من الهيئة فيما يخص المهمات المنوطة بها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/17/2",
@@ -417,7 +369,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/18/1",
@@ -427,12 +379,9 @@
     "sentence": "يحدد مقدار الغرامة عن كل مخالفة ضمن حدها المنصوص عليه في النظام، وفق قواعد يصدرها المجلس، يراعى فيها طبيعة كل مخالفة وجسامتها، والظروف المشددة والمخففة لها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/19/1",
@@ -447,7 +396,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/19/2",
@@ -457,12 +406,9 @@
     "sentence": "يتولى النظر والفصل في مخالفات أحكام النظام واللوائح وشروط الرخصة أو الإعفاء، وإيقاع العقوبات المنصوص عليها في النظام، لجنة -أو أكثر- تشكل بقرار من المجلس لمدة ثلاث سنوات قابلة للتجديد، من خمسة أعضاء، على أن يكون من بينهم اثنان من المختصين في الشريعة أو الأنظمة، وخبير في أنشطة الكهرباء، ويحدد القرار من يتولى رئاسة اللجنة على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية على الأقل، وتكون مسببة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/19/3",
@@ -472,12 +418,9 @@
     "sentence": "تحدد قواعد عمل اللجنة -المنصوص عليها في الفقرة (2) من هذه المادة- وإجراءاتها ومكافآت أعضائها بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/19/4",
@@ -487,12 +430,9 @@
     "sentence": "يصدر المجلس الضوابط الخاصة بضبط مخالفات النظام واللوائح وشروط الرخصة أو الإعفاء وإثباتها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/19/5",
@@ -502,12 +442,9 @@
     "sentence": "يتولى مفتشون -يصدر بتحديدهم قرار من المحافظ- مجتمعين أو منفردين ضبط مخالفات أحكام النظام، والتحقيق فيها، وإثباتها، ويكون من صلاحياتهم الاطلاع على دفاتر وسجلات المخالف، والحصول على صورة من الوثائق الثبوتية ذات العلاقة.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/20/1",
@@ -517,12 +454,9 @@
     "sentence": "إذا خالف شخص أيًّا من أحكام النظام أو اللوائح أو شروط الرخصة أو الإعفاء، أو شرع في ذلك، يحق للهيئة في الحالات العاجلة والضرورية -بقرار يصدر من المحافظ أو من ينيبه- أن تتخذ في حقه واحداً أو أكثر مما يأتي:",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/20/2",
@@ -537,7 +471,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/21/1",
@@ -547,12 +481,9 @@
     "sentence": "يصدر المجلس الضوابط الخاصة بتحديد تكاليف الإصلاح وتقدير التعويضات عن المنفعة التي فقدها المرفق أو الغير بسبب المخالفة المذكورة في الفقرة (1) من هذه المادة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-electricity-law-er-authority",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-electricity-law-er-authority, reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/22/1",
@@ -567,7 +498,7 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   },
   {
     "id": "electricity-law/22/2",
@@ -582,6 +513,6 @@
       "law": "reg-uqn-electricity-law-er-authority",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q1, reg-uqn-electricity-law-q2"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-electricity-law-q2, reg-uqn-electricity-law-er-ministry, reg-uqn-electricity-law-q3"
   }
 ]

@@ -37,12 +37,9 @@
     "sentence": "1- تؤسس الوزارة السجل وتديره، ولها إسناد ذلك إلى جهة خاصة، وتحدد الوزارة شروط عمل هذه الجهة والضوابط اللازم التقيد بها، ويكون للوزارة جميع الصلاحيات اللازمة لضمان ممارسة هذه الجهة عملها بفعالية ونزاهة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-movable-assets-security-rights-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-f8931f668a, decision-uqn-old-9b4d170674"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-movable-assets-security-rights-law-er, decision-mc-f8931f668a, decision-uqn-old-9b4d170674"
   },
   {
     "id": "movable-assets-security-rights-law/28/1",

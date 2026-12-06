@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/3/2",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/4/1",
@@ -37,12 +37,9 @@
     "sentence": "يجوز بقرار من الوزير- بناء على مقتضيات المصلحة العامة- قصر منح الترخيص بمزاولة إحدى المهن المنصوص عليها في هذا النظام على السعوديين دون غيرهم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/7/1",
@@ -52,12 +49,9 @@
     "sentence": "أ - يجب على الممارس الصحي أن يعمل على تنمية معلوماته، وأن يتابع التطورات العلمية والاكتشافات الحديثة في مجال تخصصه، وعلى إدارات المنشآت الصحية تسهيل حضوره للندوات والدورات وفقًا للضوابط التي تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/10/1",
@@ -69,10 +63,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/11/1",
@@ -82,12 +76,9 @@
     "sentence": "أن يبلغ الجهات الأمنية والصحية المختصة، ويصدر الوزير قرارًا بتحديد الأمراض التي يجب التبليغ عنها، والجهة التي تبلغ إليها، والإجراءات الواجب اتباعها في هذا الشأن.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/22/1",
@@ -99,10 +90,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/23/1",
@@ -112,12 +103,9 @@
     "sentence": "2 - أن يصرف أي دواء إلا بوصفة طبية صادرة من طبيب مرخص له بمزاولة المهنة في المملكة، ويستثنى من ذلك الأدوية التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/23/2",
@@ -127,12 +115,9 @@
     "sentence": "3 - مخالفة محتوى الوصفة الطبية دون موافقة الطبيب الذي اعتمدها، وللصيدلي صرف البدائل المماثلة في التركيب دون الرجوع إلى الطبيب بعد أخذ موافقة المريض على ذلك، ويستثنى من ذلك الأدوية التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/23/3",
@@ -142,12 +127,9 @@
     "sentence": "4 - تكرار صرف الوصفة الطبية، إلا إذا كانت الوصفة تنص على ذلك، فيما عدا الأدوية التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/33/1",
@@ -157,12 +139,9 @@
     "sentence": "و- يكون مقر هذه الهيئة وزارة الصحة بالرياض، ويجوز إنشاء هيئات أخرى في المناطق التي يصدر بتحديدها قرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/33/2",
@@ -174,10 +153,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/35/1",
@@ -187,12 +166,9 @@
     "sentence": "تنعقد (الهيئة الصحية الشرعية) بحضور جميع الأعضاء، وتصدر قراراتها بالأغلبية على أن يكون من بينهم القاضي، ويجوز التظلم من اللجنة أمام ديوان المظالم خلال ستين يومًا من تاريخ إبلاغ قرار الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/36/1",
@@ -202,12 +178,9 @@
     "sentence": "يمثل الإدعاء العام أمام (الهيئة الصحية الشرعية) الموظفون الذين يصدر بتحديدهم قرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/37/1",
@@ -219,10 +192,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/38/1",
@@ -232,12 +205,9 @@
     "sentence": "فيما عدا الاختصاصات المنصوص عليها ( للهيئة الصحية الشرعية)، تنظر المخالفات الناشئة عن تطبيق هذا النظام- لجان تشكل بقرار من الوزير المختص، ويراعى في تشكيل هذه اللجان أن يكون من أعضائها أحد المختصين بالأنظمة، وأحد المختصين بالمهنة الصحية من السعوديين، ويعتمد الوزير المختص قرارات اللجان، ويجوز التظلم من قرارات هذه اللجان أمام ديوان المظالم خلال ستين يومًا من تاريخ إبلاغها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/38/2",
@@ -247,12 +217,9 @@
     "sentence": "فيما عدا الاختصاصات المنصوص عليها ( للهيئة الصحية الشرعية)، تنظر المخالفات الناشئة عن تطبيق هذا النظام- لجان تشكل بقرار من الوزير المختص، ويراعى في تشكيل هذه اللجان أن يكون من أعضائها أحد المختصين بالأنظمة، وأحد المختصين بالمهنة الصحية من السعوديين، ويعتمد الوزير المختص قرارات اللجان، ويجوز التظلم من قرارات هذه اللجان أمام ديوان المظالم خلال ستين يومًا من تاريخ إبلاغها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/38/3",
@@ -264,10 +231,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/40/1",
@@ -279,10 +246,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/41/1",
@@ -292,12 +259,9 @@
     "sentence": "ويمكن أن يشمل هذا التأمين التعاوني الإلزامي فئات أخرى من الممارسين الصحيين، وذلك بقرار من مجلس الوزراء بناءً على اقتراح وزير الصحة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   },
   {
     "id": "health-professions-practice-law/43/1",
@@ -309,9 +273,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-health-professions-practice-law-q1",
+      "law": "reg-ncar-health-professions-practice-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
   }
 ]

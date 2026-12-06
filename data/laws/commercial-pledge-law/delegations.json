@@ -187,11 +187,8 @@
     "sentence": "يصدر الوزير القرارات اللازمة لتنظيم أعمال الخدمات المساندة بما في ذلك وكلاء التنفيذ.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-commercial-pledge-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-7c2651f012"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-commercial-pledge-law-er, decision-mc-7c2651f012"
   }
 ]

@@ -7,12 +7,9 @@
     "sentence": "ثالثاً : تعتمد العقوبات المشار إليها سابقا بقرار من وزير الداخلية .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-rega-non-saudi-real-estate-ownership-and-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-rega-non-saudi-real-estate-ownership-and-investment-law-er"
   },
   {
     "id": "non-saudi-real-estate-ownership-and-investment-law/8/1",

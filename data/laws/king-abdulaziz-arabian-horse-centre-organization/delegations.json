@@ -22,12 +22,9 @@
     "sentence": "2- يكون مقر المركز الرئيس في الرياض، وله بقرار من المجلس إنشاء فروع له داخل المملكة أو خارجها بحسب الحاجة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-337-1442-2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-337-1442-2"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/4/1",
@@ -37,12 +34,9 @@
     "sentence": "و- ثلاثة من القطاع الخاص من المختصين أو المهتمين بالمجالات ذات العلاقة بنشاط المركز، يعينون بقرار من مجلس الوزراء بناء على اقتراح من رئيس المجلس، وتكون مدة عضويتهم ثلاث سنوات قابلة للتجديد مرة واحدة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-337-1442-2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-337-1442-2"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/6/1",
@@ -67,12 +61,9 @@
     "sentence": "يكون للمركز مدير عام، يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود هذا التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-337-1442-2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-337-1442-2"
   },
   {
     "id": "king-abdulaziz-arabian-horse-centre-organization/7/2",
@@ -82,11 +73,8 @@
     "sentence": "يكون للمركز مدير عام، يُعين ويعفى من منصبه بقرار من المجلس، ويحدد القرار أجره ومزاياه المالية الأخرى، ويعد المسؤول عن إدارة شؤون المركز، وتتركز مسؤولياته في حدود هذا التنظيم وما يقرره المجلس، ويتولى الاختصاصات الآتية:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-337-1442-2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-337-1442-2"
   }
 ]

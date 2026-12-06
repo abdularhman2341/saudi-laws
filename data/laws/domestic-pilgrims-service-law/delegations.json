@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/4/1",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/5/1",
@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/8/1",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/10/1",
@@ -69,10 +69,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/14/1",
@@ -84,10 +84,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/16/1",
@@ -99,10 +99,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/16/2",
@@ -114,10 +114,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/19/1",
@@ -127,12 +127,9 @@
     "sentence": "1- تكون بقرار من وزير الحج لجنة أو أكثر- بحسب الحاجة- من ثلاثة أعضاء من وزارة الداخلية ووزارة الحج ووزارة التجارة متخصصين في النواحي الشرعية والقانونية لا تقل مراتبهم عن الثامنة، للنظر في مخالفات المرخص لهم لأحكام هذا النظام وعدم وفائهم بالتزاماتهم تجاه الحجاج المتعاقدين معهم والتحقيق فيها، ورد قيمة الخدمات التي لم يؤدوها أو ما قد يترتب عليها من مساس بأداء مناسك الحج إلى الحجاج، وتقرير العقوبات المناسبة على المخالفين، ويصدق وزير الحج على قرارات اللجنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-domestic-pilgrims-service-law-er, reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/19/2",
@@ -144,10 +141,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/24/1",
@@ -159,10 +156,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/24/2",
@@ -174,10 +171,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/25/1",
@@ -187,12 +184,9 @@
     "sentence": "يصدر وزير الحج قرارًا بإلغاء الترخيص في إحدى الحالات الآتية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-domestic-pilgrims-service-law-er, reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/28/1",
@@ -202,12 +196,9 @@
     "sentence": "يجوز- بقرار من وزير الحج بالتنسيق مع وزير الداخلية ورئيس لجنة الحج العليا – تعديل المواعيد الواردة في المادتين التاسعة والثانية عشرة من هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-domestic-pilgrims-service-law-er, reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/31/1",
@@ -219,10 +210,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
+      "law": "reg-ncar-domestic-pilgrims-service-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-haj-domestic-pilgrims-service-law-er"
   },
   {
     "id": "domestic-pilgrims-service-law/32/1",
@@ -232,11 +223,8 @@
     "sentence": "يلغي هذا النظام قواعد تنظيم خدمات حجاج الداخل الصادرة بقرار مجلس الوزراء ذي الرقم 82 والتاريخ 6/ 5/ 1410هـ، كما يلغي كل ما يتعارض معه من أحكام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-haj-domestic-pilgrims-service-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-domestic-pilgrims-service-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-domestic-pilgrims-service-law-er, reg-haj-domestic-pilgrims-service-law-er"
   }
 ]

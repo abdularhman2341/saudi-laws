@@ -67,12 +67,9 @@
     "sentence": "أ - يقوم رجال الضبط –الذين يصدر بتحديدهم قرار من الوزارة – بضبط مخالفات أحكام هذا النظام، وتحرير محضر بذلك.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-explosives-and-fireworks-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-explosives-and-fireworks-law-er, decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/11/2",
@@ -82,12 +79,9 @@
     "sentence": "ب - يجوز لرجال الأمن أو غيرهم –ممن يصدر بتسميتهم قرار من الوزارة – الدخول إلى مستودعات المتفجرات وأماكن إنتاجها؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-explosives-and-fireworks-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-explosives-and-fireworks-law-er, decision-uqn-old-3c3fb9f819, reg-uqn-explosives-and-fireworks-law-q1"
   },
   {
     "id": "explosives-and-fireworks-law/26/1",

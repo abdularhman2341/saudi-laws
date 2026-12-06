@@ -7,12 +7,9 @@
     "sentence": "أما النواحي والمراكز فيصدر بإنشائها وارتباطها قرار من وزير الداخلية، بناء على اقتراح من أمير المنطقة .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/3/2",
@@ -22,12 +19,9 @@
     "sentence": "أما النواحي والمراكز فيصدر بانشائها وارتباطها قرار من وزير الداخلية، بناء على اقتراح من أمير المنطقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/7/1",
@@ -52,12 +46,9 @@
     "sentence": "أ - يعين لكل منطقة وكيل أو أكثر، بمرتبة لا تقل عن المرتبة الرابعة عشرة، بقرار من مجلس الوزراء، بناء على توصية من وزير الداخلية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/10/2",
@@ -67,12 +58,9 @@
     "sentence": "ب- يكون لكل محافظة محافظ لاتقل مرتبته عن الرابعة عشرة، يعين بأمر من رئيس مجلس الوزراء، بناء على توصية من وزير الداخلية، ويكون لها وكيل لاتقل مرتبته عن الثانية عشرة، يعين بقرار من وزير الداخلية، بناء على توصية من أمير المنطقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/10/3",
@@ -82,12 +70,9 @@
     "sentence": "جـ - يكون لكل ناحية مدير لا تقل مرتبته عن الثامنة، يعين بقرار من وزير الداخلية، بناء على توصية من أمير المنطقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/13/1",
@@ -127,12 +112,9 @@
     "sentence": "د - رؤساء الأجهزة الحكومية في المنطقة التي يصدر بتحديدها قرار من رئيس مجلس الوزراء، بناء على توصية من وزير الداخلية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/25/1",
@@ -142,12 +124,9 @@
     "sentence": "يحظر على مجلس المنطقة النظر في أي موضوع يخرج عن الاختصاصات المقررة له حسب هذا النظام، وتكون قراراته باطلة إذا تجاوز ذلك، ويصدر وزير الداخلية قرارا بذلك.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/37/1",
@@ -157,12 +136,9 @@
     "sentence": "يحدد مجلس الوزراء بناء على اقتراح وزير الداخلية مكافآت لرئيس مجلس المنطقة وأعضائه، ويراعى في تقديرها تكاليف المواصلات والإقامة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/37/2",
@@ -172,12 +148,9 @@
     "sentence": "\"يحدد رئيس مجلس الوزراء بناء على اقتراح وزير الداخلية مكافآت لرئيس مجلس المنطقة وأعضائه، ويراعى في تقديرها تكاليف المواصلات والاقامة",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   },
   {
     "id": "regions-law/40/1",
@@ -187,11 +160,8 @@
     "sentence": "يصدر وزير الداخلية اللوائح اللازمة لتنفيذ هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-regions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-regions-law-er"
   }
 ]

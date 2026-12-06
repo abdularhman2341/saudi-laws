@@ -352,12 +352,9 @@
     "sentence": "4 - تتولى الهيئة إيقاع العقوبات المنصوص عليها في الفقرة (1) من هذه المادة، وفقاً لتصنيفٍ للمخالفات وتحديدٍ للعقوبات يعتمده المجلس، ولا تكون العقوبات نافذة إلا بعد اعتمادها من الرئيس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-animal-feed-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-animal-feed-law-er, reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/32/2",
@@ -382,12 +379,9 @@
     "sentence": "8 - يكوِّن المجلس لجنة (أو أكثر) لا يقل عدد أعضائها عن ثلاثة، يكون من بينهم مستشار نظامي، تختص بالنظر في تظلمات ذوي الشأن من قرارات العقوبات التي تصدرها الهيئة، على أن تبت في التظلم خلال مدة لا تتجاوز ستين يوماً، وفي حالة انتهاء هذه المدة دون البت في التظلم أو عدم قبول المتظلم لقرار اللجنة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-animal-feed-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-animal-feed-law-er, reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/33/1",
@@ -457,12 +451,9 @@
     "sentence": "تصدر الهيئة اللوائح الفنية والمواصفات القياسية لتداول الأعلاف ومكوناتها واستخدامها، ولمنشآتها والعاملين فيها؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-animal-feed-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-animal-feed-law-penalties-table"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-animal-feed-law-er, reg-uqn-animal-feed-law-penalties-table"
   },
   {
     "id": "animal-feed-law/38/1",

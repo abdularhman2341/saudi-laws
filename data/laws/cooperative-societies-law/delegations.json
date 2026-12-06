@@ -37,12 +37,9 @@
     "sentence": "وللمؤسسين حق الطعن في قرار الرفض أمام الوزير خِلال ستين يوماً من تاريخ إبلاغهم بذلك .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-cooperative-societies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-cooperative-societies-law-er"
   },
   {
     "id": "cooperative-societies-law/19/1",
@@ -52,12 +49,9 @@
     "sentence": "مع مراعاة أنظمة المحاسبين المعمول بها، يصدر الوزير قرارات وزارية تنظم عملية المراجعة الحسابية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-cooperative-societies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-cooperative-societies-law-er"
   },
   {
     "id": "cooperative-societies-law/21/1",
@@ -67,12 +61,9 @@
     "sentence": "يعين مجلس الإدارة مديرًا تنفيذيًا يقوم بتصريف شؤون الجمعية، ويحدد المجلس اختصاصاته، وواجباته، وحقوقه، ويكون مجلس الإدارة مسؤولاً عن أعمال المدير في مواجهة الجمعية العمومية.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-cooperative-societies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-cooperative-societies-law-er"
   },
   {
     "id": "cooperative-societies-law/24/1",
@@ -82,12 +73,9 @@
     "sentence": "7 - البت في الاعتراضات والاستئنافات المقدمة للجمعية طعنًا في أي قرار صادر من مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-cooperative-societies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-cooperative-societies-law-er"
   },
   {
     "id": "cooperative-societies-law/27/1",
@@ -142,12 +130,9 @@
     "sentence": "يوزع ناتج التصفية على الأعضاء، بحيث لا تتجاوز قيمة ما دفعُه الأعضاء فعلاً ثمناً لأسهُمهم وماتحقق من أرباح ، ويودع الباقي في أحد المصارِف على ذمة إنشاء جمعية تعاونية جديدة، أو بتحويله بقرار من الوزير إلى جمعية تعاونية تُمارِس نشاط الجمعية نفسه أو أي نشاط آخر يكون أقرب إلى نشاطِها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-cooperative-societies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-cooperative-societies-law-er"
   },
   {
     "id": "cooperative-societies-law/42/1",

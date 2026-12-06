@@ -37,12 +37,9 @@
     "sentence": "تختص المحكمة العامة في البلد الذي ليس فيه محكمة جزائية بما تختص به المحكمة الجزائية، ما لم يقرر المجلس الأعلى للقضاء خلاف ذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-da18ff4859",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-2abc75aa2c"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-2abc75aa2c, decision-uqn-da18ff4859"
   },
   {
     "id": "criminal-procedure-law/139/1",
@@ -67,12 +64,9 @@
     "sentence": "كل حكم يجب أن يسجل في سجل الأحكام، ما لم يقرر المجلس الأعلى للقضاء خلاف ذلك، ثم يحفظ في ملف الدعوى، وتسلم صورة مصدقة منه لكل من المتهم والمدعي العام، والمدعي بالحق الخاص إن وجد، وبعد اكتسابه صفة القطعية يبلغ رسميًا لمن ترى المحكمة إبلاغه.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-da18ff4859",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-2abc75aa2c"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-2abc75aa2c, decision-uqn-da18ff4859"
   },
   {
     "id": "criminal-procedure-law/192/1",
@@ -82,12 +76,9 @@
     "sentence": "2 - يحدد المجلس الأعلى للقضاء الأحكام التي يكتفى بتدقيقها من محكمة الاستئناف.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-da18ff4859",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-2abc75aa2c"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-2abc75aa2c, decision-uqn-da18ff4859"
   },
   {
     "id": "criminal-procedure-law/220/1",

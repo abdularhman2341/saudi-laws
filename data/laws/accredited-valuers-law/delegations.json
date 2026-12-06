@@ -7,12 +7,9 @@
     "sentence": "10 ـ معايير التقييم : المعايير التي تعتمدها الهيئة .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/1/2",
@@ -69,10 +66,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/6/1",
@@ -84,10 +81,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/7/1",
@@ -97,12 +94,9 @@
     "sentence": "أ ـ تشكل في الوزارة بقرار من الوزير لجنة تسمى \" لجنة قيد المقيّمين\"، وذلك من ثلاثة أعضاء على النحو الآتي :",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/7/2",
@@ -112,12 +106,9 @@
     "sentence": "أ ـ تشكل في الوزارة بقرار من الوزير لجنة تسمى \" لجنة قيد المقيّمين\"، وذلك من ثلاثة أعضاء على النحو الآتي :",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/7/3",
@@ -127,12 +118,9 @@
     "sentence": "\" تشكل في الهيئة بقرار من المجلس لجنة تسمى (لجنة قيد المقيّمين)، من ثلاثة أعضاء يكون من بينهم مستشار قانوني، ومقيّم مزاول من كل فرع من فروع التقييم المختلفة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/7/4",
@@ -142,12 +130,9 @@
     "sentence": "\" تشكل في الهيئة بقرار من المجلس لجنة تسمى (لجنة قيد المقيّمين)، من ثلاثة أعضاء يكون من بينهم مستشار قانوني، ومقيّم مزاول من كل فرع من فروع التقييم المختلفة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/8/1",
@@ -159,10 +144,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/8/2",
@@ -174,10 +159,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/8/3",
@@ -189,10 +174,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/8/4",
@@ -204,10 +189,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/9/1",
@@ -219,10 +204,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/10/1",
@@ -234,10 +219,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/12/1",
@@ -249,10 +234,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/13/1",
@@ -264,10 +249,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/13/2",
@@ -292,12 +277,9 @@
     "sentence": "يجب على المقيّم المعتمد التقيد بسلوك المهنة وآدابها، ومعايير التقييم، والمعايير الفنية التي تصدرها الهيئة، والواجبات المحددة بموجب الأنظمة واللوائح التي تحكم عمل الهيئة .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/16/1",
@@ -307,12 +289,9 @@
     "sentence": "يلتزم العضو الأساسي بحضور برامج التعليم المهني وفق ما تحدده الهيئة .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/20/1",
@@ -324,10 +303,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/21/1",
@@ -339,10 +318,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/24/1",
@@ -352,12 +331,9 @@
     "sentence": "أ - الحاصلون على درجة جامعية في أحد التخصصات التي تعتمدها الهيئة، بشرط الحصول على شهادة الزمالة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/24/2",
@@ -367,12 +343,9 @@
     "sentence": "2 - أعضاء منتسبون : وهم الحاصلون على درجة جامعية في أحد التخصصات التي تعتمدها الهيئة دون الحصول على شهادة الزمالة .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/27/1",
@@ -384,10 +357,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/27/2",
@@ -397,12 +370,9 @@
     "sentence": "5 - تصدر قرارات المجلس بأغلبية أصوات الحاضرين، فإن تساوت الأصوات رجح الجانب الذي صوت معه رئيس الاجتماع.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/27/3",
@@ -429,10 +399,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/28/1",
@@ -444,10 +414,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/30/1",
@@ -457,12 +427,9 @@
     "sentence": "3 - الهبات، والتبرعات، والوصايا، والأوقاف، التي يقرر مجلس الإدارة قبولها .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/30/2",
@@ -472,12 +439,9 @@
     "sentence": "7 - الموارد الأخرى التي يعتمدها مجلس الإدارة .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/32/1",
@@ -489,10 +453,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/34/1",
@@ -502,12 +466,9 @@
     "sentence": "أ - مع مراعاة ما ورد في المادة (الثالثة والثلاثين) من هذا النظام، يتولى النظر في مخالفات أحكام هذا النظام وإيقاع العقوبة المناسبة من بين العقوبات المنصوص عليها في البند (أولاً) من المادة (الثانية والثلاثين) من هذا النظام - فيما عدا عقوبة السجن - لجنة يشكلها الوزير من ثلاثة أعضاء ، على أن يكون من بينهم مستشار قانوني، وأحد أعضاء مجلس إدارة الهيئة من المقيّمين المعتمدين، وفي جميع الأحوال يجب أن يكون قرار اللجنة مسبباً ، وللصادر في حقه قرار العقوبة أن يتظلم من القرار إلى ديوان المظالم وفقاً لنظامه .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/35/1",
@@ -519,10 +480,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/36/1",
@@ -532,12 +493,9 @@
     "sentence": "تحدد ـ بقرار من الوزير ـ مكافآت أعضاء لجنة النظر في مخالفات أحكام هذا النظام المنصوص عليهم في المادة (الرابعة والثلاثين) من هذا النظام ، وأعضاء لجنة قيد المقيّمين المنصوص عليهم في المادة (السابعة) من هذا النظام .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/36/2",
@@ -564,10 +522,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/40/1",
@@ -579,10 +537,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   },
   {
     "id": "accredited-valuers-law/42/1",
@@ -609,9 +567,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-accredited-valuers-law-er",
+      "law": "reg-taqeem-accredited-valuers-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-er, reg-taqeem-accredited-valuers-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-taqeem-accredited-valuers-law-q1, reg-ncar-accredited-valuers-law-er"
   }
 ]

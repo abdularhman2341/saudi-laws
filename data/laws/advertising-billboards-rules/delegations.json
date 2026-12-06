@@ -82,12 +82,9 @@
     "sentence": "يضع الوزير المختص -أو من في حكمه- معايير تحديد مقدار كل رسم بحسب نوع اللوحة، وموقعها، والتقنية المستخدمة، ومدة الترخيص، وغيرها من المعايير، وله تحديد أساس احتساب الرسم على أساس (يومي، أسبوعي، شهري، سنوي) بناءً على ما يقدره في هذا الشأن، على ألا يتجاوز الحد الأقصى المقرر سنوياً، وذلك بالاتفاق مع مركز تنمية الإيرادات غير النفطية\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-586-1444-2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-dec-586-1444-6"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-586-1444-2, reg-ncar-dec-586-1444-6"
   },
   {
     "id": "advertising-billboards-rules/4/1",
@@ -187,11 +184,8 @@
     "sentence": "يجوز تعديل هذه القواعد بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-586-1444-2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-dec-586-1444-6"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-586-1444-2, reg-ncar-dec-586-1444-6"
   }
 ]

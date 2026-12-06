@@ -52,12 +52,9 @@
     "sentence": "تضع الهيئة العربية السعودية للمواصفات والمقاييس المواصفات القياسية الخاصة بعبوات المواد الكيميائية ، من حيث نوعها، وحجمها، ولونها، والعلامات والتعليمات الواجب لصقها عليها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-chemicals-import-and-management-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-chemicals-import-and-management-law-er, reg-uqn-chemicals-import-and-management-law-q1, reg-uqn-chemicals-import-and-management-law-er-approval"
   },
   {
     "id": "chemicals-import-and-management-law/6/1",

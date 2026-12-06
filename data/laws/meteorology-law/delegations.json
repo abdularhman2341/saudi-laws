@@ -52,12 +52,9 @@
     "sentence": "يتولى مفتشون من المركز -يصدر بتحديدهم قرار من الوزير- ضبط مخالفات أحكام النظام واللوائح، والتحقيق فيها وإثباتها، وتُحدد اللوائح آليات وإجراءات عملهم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-meteorology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-meteorology-law-er"
   },
   {
     "id": "meteorology-law/11/2",
@@ -127,12 +124,9 @@
     "sentence": "يُصدر الوزير جداول تصنيف المخالفات المنصوص عليها في المادة (العاشرة) من النظام، وتحديد العقوبات المقابلة لها من العقوبات المنصوص عليها في الفقرات الفرعية (أ، ب، ج) من الفقرة (1) من هذه المادة؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-meteorology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-meteorology-law-er"
   },
   {
     "id": "meteorology-law/13/1",
@@ -142,12 +136,9 @@
     "sentence": "لجنة (أو أكثر) تُكوَّن بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، تتكون من (ثلاثة) أعضاء، ويحدد قرار تكوينها من يتولى رئاستها، على أن يكون من المتخصصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية على الأقل، وتكون مسببة، ويعتمد الوزير قراراتها الصادرة بالغرامة التي تزيد على (100.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-meteorology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-meteorology-law-er"
   },
   {
     "id": "meteorology-law/13/2",
@@ -157,12 +148,9 @@
     "sentence": "لجنة (أو أكثر) تُكوَّن بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، تتكون من (ثلاثة) أعضاء، ويحدد قرار تكوينها من يتولى رئاستها، على أن يكون من المتخصصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية على الأقل، وتكون مسببة، ويعتمد الوزير قراراتها الصادرة بالغرامة التي تزيد على (100.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-meteorology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-meteorology-law-er"
   },
   {
     "id": "meteorology-law/13/3",
@@ -187,11 +175,8 @@
     "sentence": "يُصِدر الوزير اللوائح خلال (مائة وثمانين) يوماً من تاريخ نشر النظام في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-meteorology-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-meteorology-law-er"
   }
 ]

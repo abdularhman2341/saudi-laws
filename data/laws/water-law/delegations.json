@@ -7,12 +7,9 @@
     "sentence": "رخصة استخدام مصدر: وثيقة تصدرها الوزارة لاستخدام مصادر المياه -باستثناء مياه البحر- بموجب النظام ولوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/1/2",
@@ -22,12 +19,9 @@
     "sentence": "رخصة تنمية مصدر: وثيقة تصدرها الوزارة للإذن بممارسة نشاط تنمية مصدر المياه بموجب النظام ولوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/1/3",
@@ -37,12 +31,9 @@
     "sentence": "رخصة تقديم الخدمة: وثيقة تصدرها الهيئة للقيام بنشاط تقديم الخدمة بموجب النظام ولوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/1/4",
@@ -52,12 +43,9 @@
     "sentence": "الإعـــفــاء: وثيقة تصدرها الهيئة للقيام بنشاط تقديم الخدمة، مع الإعفاء من شرط أو أكثر من شروط رخصة تقديم الخدمة، أو إذن عام للقيام بنشاط تقديم الخدمة، وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/1/5",
@@ -67,12 +55,9 @@
     "sentence": "الإعـــفــاء: وثيقة تصدرها الهيئة للقيام بنشاط تقديم الخدمة، مع الإعفاء من شرط أو أكثر من شروط رخصة تقديم الخدمة، أو إذن عام للقيام بنشاط تقديم الخدمة، وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/1/6",
@@ -82,12 +67,9 @@
     "sentence": "الحقن: ضخ المياه في الطبقات الجوفية المطابقة للمعايير الفنية التي تحددها لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/5/1",
@@ -97,12 +79,9 @@
     "sentence": "وفقاً للخطة الطويلة المدى التي تعتمدها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/5/2",
@@ -112,12 +91,9 @@
     "sentence": "يجوز بقرار من مجلس الإدارة -وفقًا لتطور قطاع المياه- تحديد أنشطة معينة لتكون ضمن أنشطة تقديم الخدمة، أو ألا تستمر في بقائها ضمن تلك الأنشطة التي تتطلب رخصة، كما يجوز بقرار من مجلس الإدارة إنشاء أنواع جديدة من رخص تقديم الخدمة، أو تعديلها حسب ما تقرره لوائح الهيئة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/5/3",
@@ -127,12 +103,9 @@
     "sentence": "يجوز بقرار من مجلس الإدارة -وفقًا لتطور قطاع المياه- تحديد أنشطة معينة لتكون ضمن أنشطة تقديم الخدمة، أو ألا تستمر في بقائها ضمن تلك الأنشطة التي تتطلب رخصة، كما يجوز بقرار من مجلس الإدارة إنشاء أنواع جديدة من رخص تقديم الخدمة، أو تعديلها حسب ما تقرره لوائح الهيئة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/5/4",
@@ -142,12 +115,9 @@
     "sentence": "يجوز بقرار من مجلس الإدارة -وفقًا لتطور قطاع المياه- تحديد أنشطة معينة لتكون ضمن أنشطة تقديم الخدمة، أو ألا تستمر في بقائها ضمن تلك الأنشطة التي تتطلب رخصة، كما يجوز بقرار من مجلس الإدارة إنشاء أنواع جديدة من رخص تقديم الخدمة، أو تعديلها حسب ما تقرره لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/9/1",
@@ -157,12 +127,9 @@
     "sentence": "وفقًا للمقابل المالي للرخصة الذي تحدده اللجنة الوزارية، والاشتراطات التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/16/1",
@@ -172,12 +139,9 @@
     "sentence": "تستخدم المياه المخصصة للأغراض الزراعية، وفقًا للاستراتيجيات الوطنية المعتمدة للوزارة التي تُحدد بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/16/2",
@@ -187,12 +151,9 @@
     "sentence": "وفقًا للمقابل المالي للرخصة الذي تحدده اللجنة الوزارية والاشتراطات التي تحددها الوزارة:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/18/1",
@@ -202,12 +163,9 @@
     "sentence": "وتقوم الوزارة بالتنسيق مع الهيئة خلال مدة تحددها لوائح الوزارة قبل أي إجراء في هذا الشأن إذا كان مقامًا على المصدر نشاط تقديم الخدمة مرخصًا به من الهيئة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/23/1",
@@ -217,12 +175,9 @@
     "sentence": "ما عدا الشرب والاستخدامات المنزلية والصناعات الغذائية، يُسمح باستخدام المياه المعالجة ثلاثيًا بعد التأكد من سلامتها، وخلوها من الملوثات، ومواءمتها، وفق الضوابط والاشتراطات التي تحددها لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/24/1",
@@ -232,12 +187,9 @@
     "sentence": "للمحافظة على مصادر المياه من التلوث، وفقًا لما تحدده لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/25/1",
@@ -247,12 +199,9 @@
     "sentence": "بعد التأكد من سلامتها، وخلوِّها من الملوثات، وفق الضوابط والاشتراطات التي تحددها لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/26/1",
@@ -262,12 +211,9 @@
     "sentence": "على جميع الجهات الحكومية والخاصة التنسيق مع المرخّص له بنشاط تقديم الخدمة قبل ربط مياه الصرف الصحي بشبكات الصرف، أو تجميع مياه الصرف الصحي بوساطة الصهاريج، وتفريغها في محطة المعالجة -في حال عدم توفر شبكة للصرف للصحي- وفق ما تبينه لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/27/1",
@@ -277,12 +223,9 @@
     "sentence": "يخضع استخدام الحمأة للضوابط والمعايير اللازمة لحماية الصحة العامة والبيئة التي تصدرها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/28/1",
@@ -292,12 +235,9 @@
     "sentence": "تحدد لوائح الهيئة المنشآت (الحكومية أو الخاصة) الملزَمة بتطبيق الفقرتين (أ) و(ب) من الفقرة (1) من هذه المادة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/29/1",
@@ -307,12 +247,9 @@
     "sentence": "عند توفر شبكات الصرف الصحي، يجب على المالك التوصيل بها، أو إنشاء محطة خاصة لمعالجة مياه الصرف الصحي، وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/30/1",
@@ -322,12 +259,9 @@
     "sentence": "وفقاً للاشتراطات التي تحددها الهيئة في رخصته.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/31/1",
@@ -337,12 +271,9 @@
     "sentence": "وفقًا للاشتراطات التي تحددها الهيئة في رخصته.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/33/1",
@@ -352,12 +283,9 @@
     "sentence": "تعتمد الهيئة التعريفات المتعلقة بأنشطة تقديم الخدمة، ومراجعتها بشكل دوري، وعليها أثناء مراجعتها لهذه التعريفات مراعاة الآتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/34/1",
@@ -367,12 +295,9 @@
     "sentence": "تقوم الوزارة بالتنسيق مع الهيئة خلال مدة تحددها لوائح الوزارة قبل نقل رخصة استخدام المصدر من مستخدم إلى آخر إذا كان مقاماً على المصدر نشاط تقديم الخدمة مرخص به.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/36/1",
@@ -382,12 +307,9 @@
     "sentence": "لا يجوز استيراد المياه غير المعبأة، أو تصديرها إلا بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/36/2",
@@ -397,12 +319,9 @@
     "sentence": "تحدد الوزارة -بالتنسيق مع الجهات ذات العلاقة- المنتجات الزراعية والحيوانية ومشتقاتها المستهلكة للمياه، التي يُحظر تصديرها إلى خارج المملكة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/38/1",
@@ -412,12 +331,9 @@
     "sentence": "يجب على جميع القطاعات الحكومية والخاصة استخدامُ الأدوات الصحية ومواد السباكة المرشِّدة والمطابقة للوائح الفنية والمواصفات القياسية المعتمدة، والاستفادة من المياه الرمادية، وإعادة تدويرها، وذلك وفق ما تحدده لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/39/1",
@@ -427,12 +343,9 @@
     "sentence": "تقوم الجهات الحكومية والمرخص لهم بتقديم الخدمة باعتماد مبدأ \"ترشيد استخدام المياه\" من ضمن محاور برامجهم التوعوية، والتثقيفية، والتسويقية، وذلك وفق ما تبينه لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/40/1",
@@ -442,12 +355,9 @@
     "sentence": "عند استخدام المياه لأغراض الري في الأنشطة الحضرية أو الزراعية، يجب استخدام أنظمة مرشدة لاستهلاك المياه، وفقًا لما تحدده لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/45/1",
@@ -457,12 +367,9 @@
     "sentence": "وفقًا لما تحدده لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/46/1",
@@ -472,12 +379,9 @@
     "sentence": "يتم بقرار من اللجنة الوزارية -بناءً على اقتراح الوزارة- حظر استخدام مصدر أو أكثر من مصادر المياه في مناطق محددة لأغراض ضمان توافر الاحتياطات المائية، والخزن الاستراتيجي، ورفع صفة الحظر عنها، وتعويض أصحاب رخص استخدام هذه المصادر وفق ما تبينه لوائح الوزارة، مع مراعاة حماية حقوق المستثمرين في أي مشاريع.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/46/2",
@@ -487,12 +391,9 @@
     "sentence": "وتقوم الوزارة بالتنسيق مع الهيئة خلال مدة تحددها لوائح الوزارة قبل اتخاذ أي إجراء في هذا الشأن إذا كان مقامًا على المصدر نشاط تقديم الخدمة مرخصًا به من الهيئة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/47/1",
@@ -502,12 +403,9 @@
     "sentence": "فيما عدا الأنشطة المعفاة من الرخصة أو بعض شروطها التي تحددها لوائح الهيئة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/48/1",
@@ -517,12 +415,9 @@
     "sentence": "لا يجوز للمرخَّص له بنشاط تقديم الخدمة -قبل الحصول على إذن مكتوب من الهيئة- التنازل عن رخصته، أو التصرف في الأصول المرخَّص لها، سواءً بالنقل، أو البيع، أو الرهن، أو أي تصرف آخر، وتحدد لوائح الهيئة الشروط الخاصة بذلك، على ألا يترتب على أي من هذه التصرفات إخلال بأداء النشاط المرخَّص به.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/50/1",
@@ -532,12 +427,9 @@
     "sentence": "لضمان استمرار تقديم الخدمة، وذلك وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/54/1",
@@ -547,12 +439,9 @@
     "sentence": "لنقل ملكية الأصول -بقيمة عادلة تعتمدها الهيئة- إلى الوزارة، أو إلى مرخَّص له آخر يتم اختياره وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/54/2",
@@ -562,12 +451,9 @@
     "sentence": "لنقل ملكية الأصول -بقيمة عادلة تعتمدها الهيئة- إلى الوزارة، أو إلى مرخَّص له آخر يتم اختياره وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/55/1",
@@ -577,12 +463,9 @@
     "sentence": "فيما عدا المناطق الخاصة، يقوم المرخَّص له بإعداد مخططات للبنى الأساسية للمياه، وتعتمدها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/56/1",
@@ -592,12 +475,9 @@
     "sentence": "يُحظر القيامُ بأي عمل أو حفر داخل حدود البنى الأساسية، أو محطات التحلية، أو التنقية، أو المعالجة، أو حُرمها التي تحددها لوائح الوزارة أو الهيئة إلا بعد التنسيق مع المرخَّص له، أو ملاكها، واتخاذ التدابير اللازمة؛",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/57/1",
@@ -607,12 +487,9 @@
     "sentence": "يُمنع تدفق المياه خارج حدود المباني العامة والخاصة، أو تسربها من الخزانات أو الشبكات الداخلية أو الصهاريج، وفقًا لما تحدده لوائح الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/58/1",
@@ -622,12 +499,9 @@
     "sentence": "لا تجوز مزاولة أي من الأنشطة الآتية إلا بعد الحصول على الرخصة اللازمة وفقاً للمقابل المالي للرخصة -الذي تحدده اللجنة الوزارية- والاشتراطات التي تحددها الوزارة:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/58/2",
@@ -637,12 +511,9 @@
     "sentence": "على من انتقلت إليه ملكية أي عقار فيه بئر غير مرخصة التقدم إلى الوزارة بطلب الحصول على الرخصة اللازمة خلال المدة التي تحددها لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/59/1",
@@ -652,12 +523,9 @@
     "sentence": "لا تخول رخصة حفر الآبار، أو رخصة التنقيب عن المياه، أو رخصة التنقيب للاستخدامات الأخرى التي تصدر من غير الوزارة حاملها حق استخدام مصدر المياه المكتشف.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/62/1",
@@ -667,12 +535,9 @@
     "sentence": "وفقاً لما تحدده لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/64/1",
@@ -682,12 +547,9 @@
     "sentence": "على المرخص له وضعُ مسافة فاصلة وآمنة -تحددها لوائح الهيئة- بين شبكات تجميع مياه الصرف وبين مصادر المياه، وأنظمة نقلها، وتوزيعها، وخزاناتها، ويجب عليه اتخاذ جميع التدابير اللازمة؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/65/1",
@@ -697,12 +559,9 @@
     "sentence": "تتولى الوزارة والهيئة -كلٌّ فيما يخصه- ضبط مخالفات أحكام النظام، ولوائح الوزارة، ولوائح الهيئة، والتحقيق فيها، واتخاذ الإجراءات النظامية حيالها، وفقًا لما تحدده لوائح الوزارة، ولوائح الهيئة، بحسب الاختصاص.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/65/2",
@@ -712,12 +571,9 @@
     "sentence": "للقيام بمهمات المراقبة، وضبط المخالفات، وفق ضوابط ومعايير تحددهما لوائح الوزارة، ولوائح الهيئة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/66/1",
@@ -727,12 +583,9 @@
     "sentence": "يعتمد الوزير ومجلس الإدارة -كل فيما يخصه- الضوابط الخاصة بضبط مخالفات النظام، وإثباتها، والتحقيق فيها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/66/2",
@@ -742,12 +595,9 @@
     "sentence": "يُحدّد الوزير، والمحافظ -كل فيما يخصه- من منسوبي الوزارة، أو الهيئة -بحسب الاختصاص- أو من غيرهم، من يتولى ضبط مخالفات أحكام النظام، والتحقيق فيها، وتكون لهم صفة (مأموري الضبط)، ولهم كذلك صلاحيات التفتيش، والضبط، والاطلاع على دفاتر المخالف، وسجلاته، والحصول على صورة من الوثائق الثبوتية ذات العلاقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/67/1",
@@ -757,12 +607,9 @@
     "sentence": "عدم الالتزام بالقرارات والتعليمات التي تصدرها الوزارة أو الهيئة تنفيذًا لأحكام النظام.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/67/2",
@@ -772,12 +619,9 @@
     "sentence": "عدم الالتزام بالمواصفات والمعايير التي تعتمدها الوزارة أو الهيئة، المتعلقة بالصحة العامة، أو البيئة، أو السلامة، أو الأمن.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/70/1",
@@ -892,12 +736,9 @@
     "sentence": "د- اتخاذ ما يلزم لإدارة مصدر المياه أو نشاط تقديم الخدمة -بحسب الحال- لمدة محددة لا تتجاوز (ستة) أشهر قابلة للتجديد مرة واحدة، بما يكفل ضمان استمرار ذلك المصدر أو النشاط، وفقًا للقواعد والإجراءات التي تحددها الوزارة أو الهيئة بحسب الاختصاص.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/72/1",
@@ -907,12 +748,9 @@
     "sentence": "يُصدر الوزير أو مجلس الإدارة -كلٌ فيما يخصه- الضوابط الخاصة بتحديد تكاليف الإصلاح، وتقدير التعويضات عن المنفعة التي فقدها المرفق.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   },
   {
     "id": "water-law/76/1",
@@ -924,10 +762,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "decision-uqn-5557da001a",
+      "law": "decision-uqn-c948921280",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-5557da001a"
   },
   {
     "id": "water-law/76/2",
@@ -939,10 +777,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "decision-uqn-5557da001a",
+      "law": "decision-uqn-c948921280",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-5557da001a"
   },
   {
     "id": "water-law/76/3",
@@ -952,11 +790,8 @@
     "sentence": "تصدر الهيئة اللوائح اللازمة للقيام بمهماتها التنظيمية بموجب النظام وتشمل الآتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "decision-uqn-5557da001a",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-c948921280"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a"
   }
 ]

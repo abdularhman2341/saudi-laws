@@ -7,12 +7,9 @@
     "sentence": "أ - يصدر وزير الصحة قراراً بتشكيل مجلس باسم \"مجلس المراقبة العام للرعاية الصحية النفسية\"؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-mental-health-care-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-mental-health-care-law-er, reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/5/1",
@@ -97,12 +94,9 @@
     "sentence": "أ - يحدد وزير الصحة المنشآت العلاجية النفسية الحكومية التي تجري تقويم الحالة النفسية للمشتبه بأن لديه مرضاً نفسيًّا أو تخلفاً عقليًّا، بناءً على طلب جهات القضاء أو جهات التحقيق بحسب الحاجة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-mental-health-care-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-mental-health-care-law-er, reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/15/2",
@@ -217,12 +211,9 @@
     "sentence": "ينظم وزير الصحة - بالتنسيق مع الجهات ذات العلاقة - ما يأتي :",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-mental-health-care-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-mental-health-care-law-er, reg-moh-mental-health-care-law-q1, reg-ncar-mental-health-care-law-er"
   },
   {
     "id": "mental-health-care-law/29/1",

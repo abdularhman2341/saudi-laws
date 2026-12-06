@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "law": "reg-saso-periodic-vehicle-inspection-organization-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/2/1",
@@ -22,12 +22,9 @@
     "sentence": "تتولى الهيئة الترخيص لجهة الفحص بممارسة نشاط الفحص الفني الدوري، وفق النطاقات الجغرافية التي تحددها الهيئة داخل المملكة وبحسب التصنيف الذي تراه، وذلك بعد توافر ما يأتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-saso-periodic-vehicle-inspection-organization-er, reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/2/2",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "law": "reg-saso-periodic-vehicle-inspection-organization-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/3/1",
@@ -54,10 +51,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "law": "reg-saso-periodic-vehicle-inspection-organization-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/4/1",
@@ -67,12 +64,9 @@
     "sentence": "تصدر الهيئة ترخيص كل جهة فحص على حدة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-saso-periodic-vehicle-inspection-organization-er, reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/6/1",
@@ -82,12 +76,9 @@
     "sentence": "يُجرى الفحص الفني الدوري للمركبة والقاطرة والمقطورة ونصف المقطورة وفقاً لما تصدره الهيئة من تعليمات ولوائح فنية ومواصفات قياسية ذات علاقة بها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-saso-periodic-vehicle-inspection-organization-er, reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/14/1",
@@ -99,10 +90,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-periodic-vehicle-inspection-organization-er",
+      "law": "reg-saso-periodic-vehicle-inspection-organization-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saso-periodic-vehicle-inspection-organization-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-periodic-vehicle-inspection-organization-er"
   },
   {
     "id": "periodic-vehicle-inspection-organization/15/1",

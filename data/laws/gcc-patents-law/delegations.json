@@ -37,12 +37,9 @@
     "sentence": "يصدر المجلس الوزاري قرارا بتشكيل لجنة للتظلمات على النحو التالي:",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-gccpo-gcc-patents-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-gccpo-gcc-patents-law-er"
   },
   {
     "id": "gcc-patents-law/30/1",
@@ -67,11 +64,8 @@
     "sentence": "يصدر المجلس الوزاري اللوائح المتعلقة بهذا النظام.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-gccpo-gcc-patents-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-gccpo-gcc-patents-law-er"
   }
 ]

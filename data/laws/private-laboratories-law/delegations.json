@@ -37,12 +37,9 @@
     "sentence": "يجوز بقرار من الوزير المُختص الاستِعانة بالمُختبرات الوطنية الخاصة المؤهلة، والمُرخصة لغرض فحص السلع المحلية والمُستوردة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-private-laboratories-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-84ac563360"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-laboratories-law-er, decision-mc-84ac563360"
   },
   {
     "id": "private-laboratories-law/3/1",
@@ -52,12 +49,9 @@
     "sentence": "جـ - التِزام طالِب الترخيص بتوفير الجهاز اللازِم من المتخصصين المؤهلين علميًّا، والمعدات والأجهزة اللازِمة للعمل بالمُختبر بما يتفق مع حجم العمل وطبيعته، وفقًا لما تحدده الوزارة المختصة والهيئة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-private-laboratories-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-84ac563360"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-laboratories-law-er, decision-mc-84ac563360"
   },
   {
     "id": "private-laboratories-law/4/1",
@@ -112,12 +106,9 @@
     "sentence": "أ - تُصدِر الوزارة المُختصة الترخيص للمُختبر الخاص، بعد استيفاء ما يأتي :",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-private-laboratories-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-84ac563360"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-laboratories-law-er, decision-mc-84ac563360"
   },
   {
     "id": "private-laboratories-law/13/1",

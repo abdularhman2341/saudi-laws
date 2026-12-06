@@ -22,11 +22,8 @@
     "sentence": "يتولى ضبط ما يقع من مخالفات لأحكام هذا النظام والقرارات الصادرة تنفيذا له موظفون يصدر بتعيينهم قرار من وزير التجارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-commercial-books-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-9dda83ad46"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-commercial-books-law-er, decision-mc-9dda83ad46"
   }
 ]

@@ -202,12 +202,9 @@
     "sentence": "يتم تطبيق العقوبات المنصوص عليها في المادة السابعة من هذا التنظيم بقرار من وزير الحج.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-umrah-and-prophets-mosque-visitors-services-organization-er"
   },
   {
     "id": "umrah-and-prophets-mosque-visitors-services-organization/12/1",

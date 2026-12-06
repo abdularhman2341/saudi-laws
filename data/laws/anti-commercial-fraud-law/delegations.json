@@ -22,12 +22,9 @@
     "sentence": "المواصفات القياسية المعتمدة: المواصفات الصادرة من الهيئة العربية السعودية للمواصفات والمقاييس أو الصادرة من جهات أخرى محلية أو دولية وتعتمدها الهيئة المذكورة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-anti-commercial-fraud-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c"
   },
   {
     "id": "anti-commercial-fraud-law/5/1",
@@ -37,12 +34,9 @@
     "sentence": "يتولى موظفون من الوزارة، ووزارة الشئون البلدية والقروية، والهيئة العامة للغذاء والدواء– يصدر بتعيينهم قرار من الوزير بعد موافقة جهاتهم– مجتمعين أو منفردين ضبط مخالفات أحكام هذا النظام وإثباتها، ويعدون من مأموري الضبط القضائي، ويكونون تحت مسؤولية وإشراف الوزارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-anti-commercial-fraud-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c"
   },
   {
     "id": "anti-commercial-fraud-law/6/1",
@@ -82,12 +76,9 @@
     "sentence": "تصدر بقرار من مجلس الوزراء – بناء على اقتراح الوزير بعد التنسيق مع وزير الشئون البلدية والقروية ورئيس الهيئة العامة للغذاء والدواء – قواعد تمنح بموجبها مكافآت مالية للموظفين المشار إليهم في المادة (الخامسة) من هذا النظام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-anti-commercial-fraud-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-0acca8d53c"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-anti-commercial-fraud-law-er, decision-mc-0acca8d53c"
   },
   {
     "id": "anti-commercial-fraud-law/11/1",

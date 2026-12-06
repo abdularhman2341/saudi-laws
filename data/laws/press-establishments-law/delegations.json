@@ -7,12 +7,9 @@
     "sentence": "أ - يصدر الوزير الترخيص بإنشاء المؤسسة بعد موافقة رئيس مجلس الوزراء، بناءً على طلب يتقدم به عدد من السعوديين لا يقل عن ثلاثين شخصًا، يتضمن أهداف المؤسسة، وأسماء المؤسسين، ومؤهلاتهم، ومهنهم، وأعمارهم، واسم المؤسسة، والمطبوعات التي ستقوم بإصدارها، واللغة أو اللغات التي ستصدر بها، ورأس مالها، ومركزها الرئيس، وغير ذلك من البيانات التي تحددها الوزارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-press-establishments-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-press-establishments-law-er"
   },
   {
     "id": "press-establishments-law/3/2",
@@ -22,12 +19,9 @@
     "sentence": "أ - يصدر الوزير الترخيص بإنشاء المؤسسة بعد موافقة رئيس مجلس الوزراء، بناءً على طلب يتقدم به عدد من السعوديين لا يقل عن ثلاثين شخصًا، يتضمن أهداف المؤسسة، وأسماء المؤسسين، ومؤهلاتهم، ومهنهم، وأعمارهم، واسم المؤسسة، والمطبوعات التي ستقوم بإصدارها، واللغة أو اللغات التي ستصدر بها، ورأس مالها، ومركزها الرئيس، وغير ذلك من البيانات التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-press-establishments-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-press-establishments-law-er"
   },
   {
     "id": "press-establishments-law/3/3",
@@ -37,12 +31,9 @@
     "sentence": "ب - يجوز بقرار من الوزير الإذن للمؤسسة بإصدار مطبوعات دورية إضافية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-press-establishments-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-press-establishments-law-er"
   },
   {
     "id": "press-establishments-law/12/1",
@@ -52,12 +43,9 @@
     "sentence": "ج - تصدر قرارات المجلس بالأغلبية المطلقة لأصوات الأعضاء الحاضرين، فإذا تساوت الأصوات رجح الجانب الذي صوت معه الرئيس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-press-establishments-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-press-establishments-law-er"
   },
   {
     "id": "press-establishments-law/13/1",

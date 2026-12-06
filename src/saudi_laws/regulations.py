@@ -126,6 +126,12 @@ def apply_resolutions(resolved: list, targets: list, paths: dict[str, str], data
                 if not slugs:
                     counts["pending"] += 1
                     continue
+                if st != "linked" and "executive_regulation" not in (m.get("delegate"), m.get("instrument")):
+                    # a minister/board decision is not filled by the law's regulation just because one exists:
+                    # keep the candidates as a hint for a reviewer, leave the delegation unlinked
+                    m["note"] = "candidates (not linked): " + ", ".join(slugs[:4])
+                    counts["candidate_only"] = counts.get("candidate_only", 0) + 1
+                    continue
                 m["status"], m["target"] = "linked", {"law": slugs[0], "article": None}
                 m["note"] = ("auto: named instrument" if st == "linked" else "auto: the law's regulation (candidate)") + \
                             (f"; other candidates: {', '.join(slugs[1:4])}" if len(slugs) > 1 else "")
@@ -141,8 +147,16 @@ def apply_resolutions(resolved: list, targets: list, paths: dict[str, str], data
 
 
 def _prefer_issued_regulation(slugs: list[str], data: Path) -> list[str]:
+    """Issued before draft, executive regulation before other kinds, the regulation of the law itself
+    (title «اللائحة التنفيذية ل<law title>») before narrower ones, text before none, longer before shorter."""
+    from .normalize import normalize
+
     def rank(s):
         law = json.loads((data / "laws" / s / "law.json").read_text(encoding="utf-8"))
+        parent = data / "laws" / (law.get("parent") or "") / "law.json"
+        ptitle = json.loads(parent.read_text(encoding="utf-8"))["title"] if law.get("parent") and parent.exists() else ""
+        t = normalize(law["title"])
+        own = bool(ptitle) and normalize("اللائحة التنفيذية ل" + re.sub(r"\s*\(.*?\)", "", ptitle)).strip() in t
         has_text = any(a["text"].strip() for a in law["articles"])
-        return (law["status"] == "مشروع", law["kind"] != "executive_regulation", not has_text)
+        return (law["status"] == "مشروع", law["kind"] != "executive_regulation", not own, not has_text, -len(law["articles"]))
     return sorted(slugs, key=rank)

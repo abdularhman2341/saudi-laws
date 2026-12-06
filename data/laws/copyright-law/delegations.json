@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/15/1",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/16/1",
@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/16/2",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/22/1",
@@ -69,10 +69,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/24/1",
@@ -84,10 +84,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/25/1",
@@ -97,12 +97,9 @@
     "sentence": "1 - تكون بقرار من الوزير لجنة للنظر في المخالفات لا يقل عدد أعضائها عن ثلاثة، على أن يكون أحدهم مستشارًا قانونيًّا، والآخر مستشارًا شرعيًّا.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-copyright-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-copyright-law-er2, reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   },
   {
     "id": "copyright-law/26/1",
@@ -114,9 +111,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-copyright-law-er",
+      "law": "reg-uqn-copyright-law-er2",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-copyright-law-er, reg-uqn-copyright-law-er2, reg-uqn-copyright-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-copyright-law-er, reg-uqn-copyright-law-er, reg-uqn-copyright-law-q1"
   }
 ]

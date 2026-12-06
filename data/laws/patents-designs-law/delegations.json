@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/8/1",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/13/1",
@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/32/1",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/35/1",
@@ -67,12 +67,9 @@
     "sentence": "جـ - يصدر بتكوين اللجنة قرار من مجلس الوزراء لمدة ثلاث سنوات قابلة للتجديد مرة واحدة، ويحدد القرار من يتولى رئاسة اللجنة من النظاميين.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-saip-ip-compendium-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-saip-patents-designs-law-q1, reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/36/1",
@@ -84,10 +81,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/42/1",
@@ -97,12 +94,9 @@
     "sentence": "يحدد المقابل المالي المستحق تطبيقًا لأحكام هذا النظام وفقًا للجدول المرافق، ويجوز تعديله بقرار من مجلس الوزراء بناء على اقتراح من رئيس المدينة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-saip-ip-compendium-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-saip-patents-designs-law-q1, reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/44/1",
@@ -114,10 +108,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/55/1",
@@ -129,10 +123,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/58/1",
@@ -144,10 +138,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/59/1",
@@ -159,10 +153,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   },
   {
     "id": "patents-designs-law/63/1",
@@ -174,9 +168,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-saip-ip-compendium-er",
+      "law": "reg-saip-patents-designs-law-q1",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-saip-patents-designs-law-q1, reg-saip-patents-designs-law-q2, reg-ncar-patents-designs-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-patents-designs-law-er, reg-saip-ip-compendium-er, reg-saip-patents-designs-law-q2"
   }
 ]

@@ -7,12 +7,9 @@
     "sentence": "يعاون إدارات الأحوال المدنية في أداء مسئولياتها مكاتب للأحوال المدنية تنشأ بقرار من وزير الداخلية حسب مقتضى الحاجة، ويعين القرار إدارة الأحوال المدنية التي يتبعها كل مكتب للأحوال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/6/1",
@@ -22,12 +19,9 @@
     "sentence": "ينشأ بمقتضى هذا النظام سجل مدني مركزي تثبت فيه الحالة المدنية لكل مواطن سعودي سواء كان مقيما داخل المملكة أو خارجها، ويتم تنظيم هذا السجل وتصنيفه والقيد فيه وفق تنظيم يعتمده وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/8/1",
@@ -37,12 +31,9 @@
     "sentence": "يجب أن تشمل سجلات الواقعات للسعوديين والأجانب سجلا لتسجيل المواليد وسجلا لتسجيل الوفيات وسجلا لتسجيل الزواج والطلاق، ويمكن إضافة غيرها من سجلات الواقعات للسعوديين والأجانب بقرار من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/10/1",
@@ -307,12 +298,9 @@
     "sentence": "تشكل بقرار من وزير الداخلية وبقدر الحاجة لجان فرعية في المناطق وتتكون كل لجنة من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/82/2",
@@ -322,12 +310,9 @@
     "sentence": "\" أ - تشكل بقرار من وزير الداخلية وبقدر الحاجة لجان محلية في كل إدارة أو مكتب للأحوال المدنية، وتتكون كل لجنة من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/82/3",
@@ -337,12 +322,9 @@
     "sentence": "ب - تشكل بقرار من وزير الداخلية وبقدر الحاجة لجان فرعية في المناطق، وتتكون كل لجنة من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/83/1",
@@ -352,12 +334,9 @@
     "sentence": "ب - طلبات تصحيح أو تعديل قيود الأحوال المدنية وتظلمات رفض القيد على أنه فيما يتعلق بتعديل تاريخ الميلاد فيستمر العمل بالقرارات والتعليمات المطبقة حاليا حتى يتم وضع القواعد الخاصة بذلك بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/83/2",
@@ -367,12 +346,9 @@
     "sentence": "على أنه فيما يتعلق بتعديل تاريخ الميلاد فيستمر العمل بالقرارات والتعليمات المطبقة حاليا حتى يتم وضع القواعد الخاصة بذلك بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/88/1",
@@ -397,12 +373,9 @@
     "sentence": "يتم الاعتماد على حفائظ النفوس إلى أن يتم سحبها وصرف عوض عنها، وذلك خلال أربع سنوات من تاريخ نفاذ هذا النظام، وبانتهاء هذه المدة تعتبر حفائظ النفوس ملغاة ما لم يتم تمديد مهلة استبدالها بقرار من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/92/1",
@@ -412,12 +385,9 @@
     "sentence": "بعد نفاذ هذا النظام تصدر شهادات المواليد والوفيات وفقا لأحكامه، وتستمر المكاتب الصحية في إصدار هذه الشهادات إلى أن يتم نقل هذا الاختصاص بوظائفه المعتمدة والعاملين فيه بشكل تدريجي إلى مكاتب الأحوال المدنية خلال خمس سنوات، ويجوز تعديل هذه المدة بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/93/1",
@@ -442,12 +412,9 @@
     "sentence": "يصدر وزير الداخلية اللوائح والقرارات التنفيذية لهذا النظام وتنشر في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-civil-status-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-civil-status-law-er"
   },
   {
     "id": "civil-status-law/95/1",

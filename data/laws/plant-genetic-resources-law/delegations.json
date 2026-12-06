@@ -82,12 +82,9 @@
     "sentence": "تكوَّن -بقرار من الوزير- لجنة من ثلاثة أعضاء على الأقل، يكون من بينهم مستشار نظامي وآخر مختص في مجال الموارد الوراثية النباتية؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-plant-genetic-resources-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-plant-genetic-resources-law-er"
   },
   {
     "id": "plant-genetic-resources-law/10/2",

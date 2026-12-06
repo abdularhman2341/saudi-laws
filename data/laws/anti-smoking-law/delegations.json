@@ -7,12 +7,9 @@
     "sentence": "تزاد الرسوم على التبغ ومشتقاته، بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-sfda-anti-smoking-law-er, reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/5/1",
@@ -24,10 +21,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
+      "law": "reg-sfda-anti-smoking-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/6/1",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
+      "law": "reg-sfda-anti-smoking-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/7/1",
@@ -54,10 +51,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
+      "law": "reg-sfda-anti-smoking-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/7/2",
@@ -69,10 +66,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
+      "law": "reg-sfda-anti-smoking-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/8/1",
@@ -84,10 +81,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
+      "law": "reg-sfda-anti-smoking-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/18/1",
@@ -97,12 +94,9 @@
     "sentence": "وينشأ لهذا الغرض حساب بنكي يصرف منه بحسب التعليمات التي يصدرها وزير الصحة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-sfda-anti-smoking-law-er, reg-ncar-anti-smoking-law-er"
   },
   {
     "id": "anti-smoking-law/19/1",
@@ -114,9 +108,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-anti-smoking-law-er",
+      "law": "reg-sfda-anti-smoking-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-anti-smoking-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-anti-smoking-law-er"
   }
 ]

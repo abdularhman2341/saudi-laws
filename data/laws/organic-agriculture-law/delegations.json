@@ -7,12 +7,9 @@
     "sentence": "معايير نشاط الزراعة العضوية: معايير الزراعة العضوية التي تعتمدها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-organic-agriculture-law-er, reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/8/1",
@@ -24,10 +21,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/9/1",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/10/1",
@@ -54,10 +51,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/13/1",
@@ -69,10 +66,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/14/1",
@@ -84,10 +81,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/16/1",
@@ -97,12 +94,9 @@
     "sentence": "تكوَّن - بقرار من الوزير – لجنة (أو أكثر) من ثلاثة أعضاء على الأقل يكون من بينهم مستشار نظامي؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-organic-agriculture-law-er, reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/16/2",
@@ -114,10 +108,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   },
   {
     "id": "organic-agriculture-law/17/1",
@@ -129,9 +123,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-mewa-organic-agriculture-law-er",
+      "law": "reg-ncar-organic-agriculture-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-organic-agriculture-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-mewa-organic-agriculture-law-er"
   }
 ]

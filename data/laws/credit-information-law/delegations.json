@@ -37,12 +37,9 @@
     "sentence": "تكوَّن بقرار من وزير المالية لجنة أو أكثر للنظر في مخالفات أحكام هذا النظام، وتوقيع العقوبات، والفصل في النزاعات والخلافات التي تنشأ بين المستهلك والأعضاء والشركات، على ألا يقل عدد أعضائها عن (ثلاثة) من أهل الخبرة في هذا المجال، يكون من بينهم مستشار نظامي على الأقل.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-credit-information-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-credit-information-law-er"
   },
   {
     "id": "credit-information-law/14/2",

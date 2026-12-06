@@ -7,12 +7,9 @@
     "sentence": "8 - أي مصدر آخر يصدر به قرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-rev-901-1439",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rev-860-1432"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-rev-901-1439, reg-ncar-rev-860-1432"
   },
   {
     "id": "state-revenues-law/5/1",
@@ -52,12 +49,9 @@
     "sentence": "تضع الوزارة ـ مع الجهة ذات العلاقة ـ الإجراءات الكفيلة بتحصيل الإيرادات بما يضمن المحافظة والرقابة عليها، ولها أن تستعين في ذلك بالقطاع الخاص .",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-rev-901-1439",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-rev-860-1432"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-rev-901-1439, reg-ncar-rev-860-1432"
   },
   {
     "id": "state-revenues-law/8/1",

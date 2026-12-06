@@ -7,12 +7,9 @@
     "sentence": "أ - تصدر الوزارة الترخيص البلدي بعد اكتمال جميع إجراءاته خلال مدة لا تتجاوز عشرة أيام عمل من تاريخ تقديم الطلب، فإن رفض الطلب فيجب أن يكون الرفض مكتوباً ومسبباً، وتكون مخاطبة مقدم الطلب على عنوانه المحدد فيه.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-momah-municipal-licensing-procedures-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-momah-municipal-licensing-procedures-law-er, reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/5/2",
@@ -82,12 +79,9 @@
     "sentence": "1 - تكوّن بقرار من الوزير لجان في الأمانات والبلديات - بحسب الحال - للنظر في الآتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-momah-municipal-licensing-procedures-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-momah-municipal-licensing-procedures-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-momah-municipal-licensing-procedures-law-er, reg-momah-municipal-licensing-procedures-law-q1"
   },
   {
     "id": "municipal-licensing-procedures-law/13/2",

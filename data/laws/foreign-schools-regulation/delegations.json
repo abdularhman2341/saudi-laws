@@ -37,12 +37,9 @@
     "sentence": "تكون بالوزارة لجنة بقرار من الوزير برئاسة وكيل الوزارة وعضوية كل من:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-220-1424",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-220-1424"
   },
   {
     "id": "foreign-schools-regulation/18/1",

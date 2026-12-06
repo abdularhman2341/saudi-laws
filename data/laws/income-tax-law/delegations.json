@@ -97,12 +97,9 @@
     "sentence": "ب - يكون إيقاع العقوبة بقرار من المحافظ أو من يفوضه مجلس إدارة الهيئة بذلك\".",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-income-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-income-tax-law-er, reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/57/1",
@@ -142,12 +139,9 @@
     "sentence": "وذلك بإحلال نص محل النص أعلاه يقضي بأنه \"يجوز لمن صدر في شأنه قرار من الهيئة الاعتراض عليه وفقاً لما تقضي به قواعد عمل لجان الفصل في المخالفات والمنازعات الضريبية\".",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-income-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-income-tax-law-er, reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/1",
@@ -157,12 +151,9 @@
     "sentence": "أ - يتم تشكيل لجان الاعتراض الابتدائية المختصة بالفصل في الخلافات الضريبية بقرار من الوزير .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-income-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-income-tax-law-er, reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/2",
@@ -172,12 +163,9 @@
     "sentence": "ب - يصدر بقرار من مجلس الوزراء بناء على اقتراح من الوزير تشكيل لجنة استئنافية للنظر في قرارات لجان الاعتراض الابتدائية الضريبية المستأنفة من قبل المكلف أو المصلحة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-income-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-income-tax-law-er, reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/67/3",
@@ -202,12 +190,9 @@
     "sentence": "10- يحدد مجلس إدارة الهيئة مكافآت أعضاء اللجنتين والمستشارين والموظفين والسكرتارية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-income-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-income-tax-law-er, reg-zatca-income-tax-law-er, reg-zatca-income-tax-law-q1, reg-zatca-income-tax-law-q2"
   },
   {
     "id": "income-tax-law/68/1",

@@ -7,12 +7,9 @@
     "sentence": "المبيد المقيد : المبيد الوارد في قائمة المبيدات المقيدة التي يصدرها الوزير نظرا لخطورته عند الاستخدام ولا يسمح باستخدامه إلا بمعرفة الأشخاص المعتمدين وتحت إشراف الجهات الحكومية ذات العلاقة أو الشركات أو المؤسسات المتخصصة المصرح لها من قبل الوزارة .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-gcc-pesticides-law-q2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-gcc-pesticides-law-q2"
   },
   {
     "id": "gcc-pesticides-law/2/2",
@@ -22,12 +19,9 @@
     "sentence": "المبيد المحظور : المبيد الوارد في قائمة المبيدات المحظورة التي يصدرها الوزير نظراً لسميته العالية أو لتأثيره الضار على عناصر البيئة المختلفة ولا يسمح بتداوله.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-gcc-pesticides-law-q2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-gcc-pesticides-law-q2"
   },
   {
     "id": "gcc-pesticides-law/5/1",
@@ -37,11 +31,8 @@
     "sentence": "يصدر الوزير بناء على اقتراح السلطة المختصة القرارات الآتية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-gcc-pesticides-law-q2",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-gcc-pesticides-law-q2"
   }
 ]

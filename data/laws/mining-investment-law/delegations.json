@@ -7,12 +7,9 @@
     "sentence": "الرخصة: وثيقة تصدرها الوزارة تتضمن الموافقة على قيام شخص بممارسة نشاط تعديني في منطقة محددة وفقا لأحكام النظام واللوائح.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/3/1",
@@ -24,10 +21,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/3/2",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/6/1",
@@ -52,12 +49,9 @@
     "sentence": "ب- الأراضي التي تشغلها المنشآت العسكرية أو المناطق المحجوزة لعمليات المواد الهيدروكربونية، أو مناطق اكتشاف المواد الهيدروكربونية، ما لم يصدر قرار من الوزير المختص برفع الحظر عنها بناءً على طلب من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/6/2",
@@ -67,12 +61,9 @@
     "sentence": "ج- الأراضي والمناطق البحرية التي تحدد بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/11/1",
@@ -84,10 +75,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/12/1",
@@ -99,10 +90,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/14/1",
@@ -114,10 +105,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/15/1",
@@ -129,10 +120,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/16/1",
@@ -144,10 +135,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/18/1",
@@ -159,10 +150,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/19/1",
@@ -174,10 +165,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/20/1",
@@ -187,12 +178,9 @@
     "sentence": "لا يعد طلب التحويل نافذاً إلا بعد صدور قرار من الوزارة بذلك.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/22/1",
@@ -204,10 +192,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/25/1",
@@ -219,10 +207,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/26/1",
@@ -234,10 +222,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/31/1",
@@ -249,10 +237,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/35/1",
@@ -264,10 +252,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/35/2",
@@ -279,10 +267,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/35/3",
@@ -294,10 +282,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/37/1",
@@ -309,10 +297,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/38/1",
@@ -322,12 +310,9 @@
     "sentence": "تصدر الوزارة رخصة استطلاع مدتها لا تتجاوز سنتين، على أي منطقة يحددها طالب الرخصة، ويجوز تمديدها أو تجديدها لفترة إضافية واحدة مدتها لا تزيد على سنتين، وتحدد اللوائح شروط الرخصة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/38/2",
@@ -339,10 +324,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/40/1",
@@ -352,12 +337,9 @@
     "sentence": "تصدر الوزارة رخصة كشف، وتحدد مساحة الرخصة ومدتها وتجديدها وفقاً لما يلي:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/40/2",
@@ -369,10 +351,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/40/3",
@@ -384,10 +366,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/42/1",
@@ -397,12 +379,9 @@
     "sentence": "تصدر الوزارة رخصة تعدين، لمدة لا تتجاوز ثلاثين سنة، قابلة للتجديد أو التمديد لمدة أو مدد لا تتجاوز في مجموعها ثلاثين سنة أخرى، على ألا يزيد مجموع سنوات مدة الرخصة ومدد تجديدها أو تمديدها على ستين سنة، وألا تزيد مساحة موقع الرخصة على خمسين كيلو متر مربع، وأن تكون أجزاؤه على شكل تجمعات متجاورة بشكل مقبول للوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/42/2",
@@ -414,10 +393,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/43/1",
@@ -427,12 +406,9 @@
     "sentence": "تصدر الوزارة رخصة منجم صغير لمدة لا تتجاوز عشرين سنة، قابلة للتجديد أو التمديد لمدة أو مدد لا تتجاوز عشرين سنة أخرى، على ألا يزيد مجموع سنوات مدة الرخصة ومدد تجديدها أو تمديدها على أربعين سنة، وأن تكون أجزاؤه على شكل تجمعات متجاورة بشكل مقبول للوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/43/2",
@@ -444,10 +420,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/44/1",
@@ -457,12 +433,9 @@
     "sentence": "تصدر الوزارة رخصة محجر مواد بناء لمدة لا تتجاوز عشر سنوات، قابلة للتمديد لمدة أو مدد لا يتجاوز كل منها خمس سنوات، على ألا تزيد مساحة موقع الرخصة على كيلو متر مربع، وأن تكون أجزاؤه متماسكة بشكل مقبول للوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/44/2",
@@ -474,10 +447,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/45/1",
@@ -489,10 +462,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/45/2",
@@ -504,10 +477,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/45/3",
@@ -519,10 +492,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/47/1",
@@ -534,10 +507,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/1",
@@ -549,10 +522,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/2",
@@ -564,10 +537,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/3",
@@ -579,10 +552,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/4",
@@ -594,10 +567,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/50/5",
@@ -609,10 +582,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/54/1",
@@ -624,10 +597,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/55/1",
@@ -637,12 +610,9 @@
     "sentence": "يكون رأس مال الشركات المشار إليها في الفقرة (1) من هذه المادة من موارد صندوق التعدين المشار إليه في المادة (الرابعة والخمسين) وفقاً لقرار يصدر من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/57/1",
@@ -652,12 +622,9 @@
     "sentence": "مع مراعاة ما ورد في الفقرة (1) من هذه المادة، تكوّن لجنة أو أكثر بقرار من الوزير من خمسة من المختصين يكون من بينهم عضو مؤهل تأهيلاً شرعياً أو نظامياً وآخر مالياً وآخر فنياً، تتولى النظر في المخالفات وتقرير العقوبات المنصوص عليها في الفقرة (2) من المادة (السادسة والخمسين) عدا ما يأتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/57/2",
@@ -667,12 +634,9 @@
     "sentence": "أ‌- عقوبة إنهاء الرخصة فتكون بقرار من الوزير بناءً على توصية مسببة من اللجنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/57/3",
@@ -682,12 +646,9 @@
     "sentence": "ويجوز تظلم صاحب الشأن من القرارات الصادرة في حقه أمام المحكمة الإدارية خلال (60) يوماً من تاريخ إبلاغه بالقرار، ويصدر الوزير القواعد المنظمة لعمل تلك اللجان ومكافآت أعضائها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/60/1",
@@ -699,10 +660,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-mining-investment-law-er",
+      "law": "reg-uqn-mining-investment-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   },
   {
     "id": "mining-investment-law/62/1",
@@ -712,11 +673,8 @@
     "sentence": "يصدر الوزير اللوائح، وتنشر في الجريدة الرسمية، ويُعمل بها من تاريخ العمل بالنظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-mining-investment-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-mining-investment-law-er, reg-ncar-mining-investment-law-er, reg-uqn-mining-investment-law-q1"
   }
 ]

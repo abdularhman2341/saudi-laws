@@ -7,12 +7,9 @@
     "sentence": "10 - جودة الغذاء : درجة تميز الغذاء أو خصائصه اللازمة لتلبية حاجة المستهلك وترغيبه فيه أو جعله مقبولاً لديه، أو التي تحقق متطلبات المواصفات القياسية أو القواعد الفنية للجودة التي تعتمدها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/1/2",
@@ -37,12 +34,9 @@
     "sentence": "تصدر الهيئة اللوائح الفنية والمواصفات القياسية للغذاء، ومرافقه، والعاملين فيها.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/7/1",
@@ -262,12 +256,9 @@
     "sentence": "فتصدر الهيئة تقريراً بذلك، وللهيئة اتخاذ الإجراءات اللازمة في ضوء نتائج التقرير، بما في ذلك إبلاغ المنشأة الغذائية.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/31/1",
@@ -352,12 +343,9 @@
     "sentence": "2 - تظلم ذي الشأن من قرار العقوبة الذي تصدره الهيئة في حقه، على أن تبت اللجنة في التظلم خلال مدة لا تتجاوز (ستين) يوماً.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/39/1",
@@ -367,12 +355,9 @@
     "sentence": "يحدد المجلس المقابل المالي نظير الخدمات التي تقدمها الهيئة، والتراخيص وشهادات التسجيل والموافقات التي تصدرها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/40/1",
@@ -382,12 +367,9 @@
     "sentence": "يجوز منح مفتشي الهيئة مكافآت مالية بقرار من المجلس نظير ما يقدمونه من أعمال تؤدي إلى تفادي وقوع ضرر على المستهلك، أو على الصحة العامة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/41/1",
@@ -397,12 +379,9 @@
     "sentence": "يجوز منح مكافأة تشجيعية بنسبة لا تزيد على (25%) من مقدار الغرامة المستحقة بقرار من المجلس؛",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-food-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-sfda-food-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-food-law-er, reg-sfda-food-law-er"
   },
   {
     "id": "food-law/44/1",

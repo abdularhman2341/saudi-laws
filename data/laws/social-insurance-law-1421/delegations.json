@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/4/2",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/4/3",
@@ -69,10 +69,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/4/4",
@@ -82,12 +82,9 @@
     "sentence": "5 - مع عدم الإخلال بأحكام المادة الخامسة، يجوز بقرار مِن الوزير - بناءً على موافقة مجلِس الإدارة - اتِخاذ تدابير خاصة تهدف إلى أن يشمل أي فرع من فروع التأمينات مواطنين مِن غير الفئات المنصوص عليها في هذه المادة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/5/1",
@@ -99,10 +96,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/5/2",
@@ -114,10 +111,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/5/3",
@@ -129,10 +126,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/5/4",
@@ -142,12 +139,9 @@
     "sentence": "2 - يجوز بقرار من الوزير بناءً على موافقة مجلِس الإدارة، ووِفق أحكام المادة السادسة، أن يخضع للنظام كُل أو بعض الفِئات المذكورة في البنود (ج ، د ، هـ) من الفقرة السابِقة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/6/1",
@@ -157,12 +151,9 @@
     "sentence": "يتم التطبيق الفعلي لفروع التأمينات الاجتِماعية المنصوص عليها في المادة الأولى على مراحِل تحدد بقرار من الوزير بناءً على اقتِراح مجلِس الإدارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/7/1",
@@ -174,10 +165,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/8/1",
@@ -189,10 +180,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/8/2",
@@ -204,10 +195,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/9/1",
@@ -217,12 +208,9 @@
     "sentence": "3- للمؤسسة بقرار من مجلِس الإدارة إنشاء شركات أو الاشتِراك في تأسيسِها أو تملُّك وحدات استثمارية خاصة تكون مملوكة لها بالكامِل، وتُدار وِفقاً للأساليب التِجارية التي تُدار بِها الوحدات المماثِلة في القِطاع الخاص، ووِفق اللوائح التي يُصدِرُها مجلس إدارة المؤسسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/1",
@@ -232,12 +220,9 @@
     "sentence": "2 - يعين أعضاء المجلس – ما عدا الرئيس ونائبه - بقرار من مجلس الوزراء بناءً على اقتراح الوزير ، وتكون مدة عضويتهم في المجلس ثلاث سنوات فقط .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/2",
@@ -247,12 +232,9 @@
     "sentence": "5 - تحدد مكافآت رئيس المجلس ونائبه وبقية الأعضاء بقرار من مجلس الوزراء بناء على اقتراح الوزير وتصرف من ميزانية المؤسسة .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/3",
@@ -262,12 +244,9 @@
     "sentence": "5 - تحدد مكافآت رئيس المجلس ونائبه وبقية الأعضاء بقرار من مجلس الوزراء بناء على اقتراح الوزير وتصرف من ميزانية المؤسسة .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/4",
@@ -279,10 +258,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/5",
@@ -292,12 +271,9 @@
     "sentence": "وفي جميع الأحوال يتم الإخطار عن سقوط العضوية بقرار من رئيس مجلس الإدارة .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/6",
@@ -352,12 +328,9 @@
     "sentence": "أ- يكون تعيين الأعضاء المذكورين في الفقرتين (هـ) و(و) بقرار من مجلس الوزراء بناءً على ترشيح من رئيس المجلس.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/10/10",
@@ -382,12 +355,9 @@
     "sentence": "1- يُحدِّد مجلِس الإدارة - بناءً على اقتراح المُحافِظ - الهيكل الإداري للمؤسسة، بما في ذلك تحديد عَّدد الموظفين وفئاتِهم ودرجاتِهم ورواتِبهم.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/15/2",
@@ -399,10 +369,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/18/1",
@@ -414,10 +384,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/18/2",
@@ -427,12 +397,9 @@
     "sentence": "3 - يجوز تعديل نسب الاشتِراكات المنصوص عليها في الفقرتين السابقتين، وذلك بقرار من مجلس الوزراء، بناءً على اقتِراح الوزير، بعد إبداء مجلِس الإدارة رأياً مُسبَّباً ومُستنِداً على دراسة اكتوارية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/19/1",
@@ -444,10 +411,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/19/2",
@@ -459,10 +426,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/19/3",
@@ -474,10 +441,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/19/4",
@@ -489,10 +456,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/19/5",
@@ -504,10 +471,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/19/6",
@@ -519,10 +486,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/24/1",
@@ -534,10 +501,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/26/1",
@@ -547,12 +514,9 @@
     "sentence": "لا يجوز أنَّ تتجاوز النفقات الإدارية للمؤسسة نِسبة (5%) خمسة في المائة من موارِدِها، ويجوز بقرار من مجلس الوزراء بناءً على اقتِراح الوزير أنَّ يُخفِض النِسبة أو يزيدها لتصل إلى (7%) سبعة في المائة كحد أقصى.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/27/1",
@@ -562,12 +526,9 @@
     "sentence": "3- تُحدَّد الأمراض المِهنية بموجب جدول يُصدِرُه مجلِس الإدارة ويقوم بمراجعتِه كُلما دعت الحاجة إلى ذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/27/2",
@@ -579,10 +540,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/28/1",
@@ -594,10 +555,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/28/2",
@@ -609,10 +570,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/29/1",
@@ -624,10 +585,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/30/1",
@@ -639,10 +600,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/31/1",
@@ -654,10 +615,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/34/1",
@@ -667,12 +628,9 @@
     "sentence": "1- توضع حدود العجز المُستديم تبعاً لطبيعة العاهة الحاصِلة والحالة العامة للمُصاب، وعُمرِه والمِهنة التي يُزاوِلُها ومُلكاتِه الجسدية والعقلية، وكذلك تبعاً لإمكاناتِه المِهنية، ويكون ذلك على أساس جدول دليل نسب العجز الذي يُصدِرُه مجلِس الإدارة ويقوم بمُراجعتِه كُلما دعت الحاجة إلى ذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/37/1",
@@ -684,10 +642,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/37/2",
@@ -699,10 +657,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/38/1",
@@ -714,10 +672,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/38/2",
@@ -729,10 +687,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/38/3",
@@ -744,10 +702,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/38/4",
@@ -759,10 +717,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/38/5",
@@ -774,10 +732,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/38/6",
@@ -789,10 +747,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/39/1",
@@ -804,10 +762,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/41/1",
@@ -819,10 +777,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/41/2",
@@ -849,10 +807,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/43/1",
@@ -864,10 +822,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/43/2",
@@ -877,12 +835,9 @@
     "sentence": "2 - يجوز بقرار مِن الوزير بناءً على اقتِراح مجلِس إدارة المؤسسة إضافة فئات أعلى لشرائح الدخل إلى الجدول رقم (1) المُرفق، تبعاً لما قد يتقرَّر من زيادة الحد الأقصى لأجر الاشتِراك لسائر المُشترِكين من العُمال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/43/3",
@@ -894,10 +849,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/47/1",
@@ -909,10 +864,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/49/1",
@@ -924,10 +879,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/51/1",
@@ -939,10 +894,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/53/1",
@@ -954,10 +909,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/58-مكرر/1",
@@ -967,12 +922,9 @@
     "sentence": "يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/58-مكرر/2",
@@ -982,12 +934,9 @@
     "sentence": "\" يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/58/1",
@@ -997,12 +946,9 @@
     "sentence": "\" يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/62/1",
@@ -1014,10 +960,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
+      "law": "reg-uqn-social-insurance-1445-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/68/1",
@@ -1027,12 +973,9 @@
     "sentence": "1- يُصدِر الوزير بناءً على موافقة مجلِس الإدارة، خِلال سنة من تاريخ نشر هذا النِظام، القرارات واللوائح اللازِمة لتنفيذِه وتُنشر في الجريدة الرسمية .",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/68/2",
@@ -1042,12 +985,9 @@
     "sentence": "3 - إلى أنَّ يصدُر جدول الأمراض المِهنية المنصوص عليه في الفقرة الثالثة من المادة السابعة والعشرين، يستمِر العمل بالجدول الصادِر بقرار مجلس الوزراء ذي الرقم 165 والتاريخ 17 / 10 / 1420 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/68/3",
@@ -1057,12 +997,9 @@
     "sentence": "4 - إلى أنَّ يصدُر جدول دليل نِسب العجز المنصوص عليه في الفقرة الأولى من المادة الرابعة والثلاثين يستمِر العمل بالجدول الصادِر بقرار مجلس الوزراء ذي الرقم 191 والتاريخ 11 / 11 / 1418 هـ.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   },
   {
     "id": "social-insurance-law-1421/69/1",
@@ -1072,11 +1009,8 @@
     "sentence": "2 - يُحدِّد الوزير بقرار مِنه بناءً على موافقة مجلِس الإدارة ما يُطبَّق مِن أحكام هذا النِظام على المُشترِكين الذين انتهت مُدة اشتِراكِهم قبل العمل بهذا النِظام وأفراد عائلاتِهم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-insurance-law-1421-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-social-insurance-1445-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
   }
 ]

@@ -397,12 +397,9 @@
     "sentence": "يُصدر الوزير -بقرار منه- جدول تصنيف للمخالفات -عدا المخالفات الواردة في المادة (التاسعة والعشرين) من النظام- وتحديداً للعقوبات ضمن حدها المنصوص عليه في هذه المادة، يراعى فيه طبيعة كل مخالفة وجسامتها، والظروف المشددة والمخففة لها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-mwan-waste-management-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-mwan-waste-management-law-er, reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/33/1",
@@ -412,12 +409,9 @@
     "sentence": "لجنة (أو أكثر) تشكل بقرار من الوزير لمدة (ثلاث) سنوات قابلة للتجديد، وتتكون من أعضاء لا يقل عددهم عن (ثلاثة) أعضاء، ويحدد قرار تشكيلها من يتولى رئاستها؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-mwan-waste-management-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-mwan-waste-management-law-er, reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/33/2",
@@ -427,12 +421,9 @@
     "sentence": "على أن يكون من المختصين في الشريعة أو الأنظمة، وتصدر قراراتها بالأغلبية، وتكون مسببة، ويعتمدها الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-mwan-waste-management-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-mwan-waste-management-law-er, reg-ncar-waste-management-law-er, decision-uqn-old-cd80b89731"
   },
   {
     "id": "waste-management-law/33/3",

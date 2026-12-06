@@ -67,12 +67,9 @@
     "sentence": "يحظر البيع أو العرض أو الحيازة بقصد البيع للأصناف المطلية بالمعادن الثمينة، أو التي تقل عن الحد الأدنى للعيارات النظامية إلا وفقًا للتعليمات التي يصدر بها قرار من وزير التجارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-precious-metals-and-gemstones-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-998a886883"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-precious-metals-and-gemstones-law-er, decision-mc-998a886883"
   },
   {
     "id": "precious-metals-and-gemstones-law/10/1",
@@ -127,12 +124,9 @@
     "sentence": "\"1- يتولى موظفون -يصدر بتحديدهم قرار من وزير التجارة بالاتفاق مع وزير الصناعة والثروة المعدنية- مجتمعين أو منفردين ضبط مخالفات أحكام هذا النظام واللوائح، والتحقيق فيها وإثباتها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-precious-metals-and-gemstones-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-998a886883"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-precious-metals-and-gemstones-law-er, decision-mc-998a886883"
   },
   {
     "id": "precious-metals-and-gemstones-law/13/3",
@@ -172,12 +166,9 @@
     "sentence": "يتم الفصل في مخالفات هذا النظام ولوائحه من قبل لجنة تشكل بقرار من وزير التجارة من ثلاثة أعضاء يكون من بينهم مستشار شرعي أو نظامي ويجوز التظلم من قرارات اللجنة أمام ديوان المظالم خلال مدة لا تتجاوز ستين يومًا من إبلاغ المحكوم عليه بقرار العقوبة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-precious-metals-and-gemstones-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-998a886883"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-precious-metals-and-gemstones-law-er, decision-mc-998a886883"
   },
   {
     "id": "precious-metals-and-gemstones-law/20/2",
@@ -187,12 +178,9 @@
     "sentence": "3- يتولى النظر في المخالفات الأخرى لأحكام هذا النظام ولوائحه، وإيقاع العقوبة المنصوص عليها في المادة (السابعة عشرة) من هذا النظام، لجنة (أو أكثر) تكون بقرار من وزير التجارة بالاتفاق مع وزير الصناعة والثروة المعدنية لمدة (ثلاث) سنوات قابلة للتجديد.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-precious-metals-and-gemstones-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-998a886883"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-precious-metals-and-gemstones-law-er, decision-mc-998a886883"
   },
   {
     "id": "precious-metals-and-gemstones-law/20/3",
@@ -232,11 +220,8 @@
     "sentence": "\"يصدر وزير التجارة بالاتفاق مع وزير الصناعة والثروة المعدنية اللوائح والقرارات اللازمة لتنفيذ أحكام هذا النظام\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-precious-metals-and-gemstones-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-998a886883"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-precious-metals-and-gemstones-law-er, decision-mc-998a886883"
   }
 ]

@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/1/2",
@@ -24,10 +24,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/2/1",
@@ -39,10 +39,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/1",
@@ -54,10 +54,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/2",
@@ -69,10 +69,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/3",
@@ -84,10 +84,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/4",
@@ -99,10 +99,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/5",
@@ -114,10 +114,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/3/6",
@@ -127,12 +127,9 @@
     "sentence": "وفقاً لما يحدده مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-zatca-real-estate-transaction-tax-law-er, reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/4/1",
@@ -144,10 +141,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/5/1",
@@ -159,10 +156,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/7/1",
@@ -174,10 +171,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/8/1",
@@ -189,10 +186,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/8/2",
@@ -204,10 +201,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/9/1",
@@ -219,10 +216,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/11/1",
@@ -234,10 +231,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/12/1",
@@ -249,10 +246,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/13/1",
@@ -262,12 +259,9 @@
     "sentence": "تُصدر الهيئة ما يلزم من أدلة إرشادية ونشرات ضريبية؛",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-zatca-real-estate-transaction-tax-law-er, reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/13/2",
@@ -279,10 +273,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/16/1",
@@ -292,12 +286,9 @@
     "sentence": "تتولى الهيئة إيقاع العقوبات المنصوص عليها في النظام وفقاً لتصنيف يضعه المجلس للمخالفات وما يقابلها من عقوبات، ويُراعى فيه التناسب بين المخالفة والعقوبة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-zatca-real-estate-transaction-tax-law-er, reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/16/2",
@@ -307,12 +298,9 @@
     "sentence": "توقع العقوبة بقرار من المحافظ أو من يفوضه المجلس بذلك.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-zatca-real-estate-transaction-tax-law-er, reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/17/1",
@@ -324,10 +312,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/17/2",
@@ -339,10 +327,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/17/3",
@@ -354,10 +342,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/18/1",
@@ -369,10 +357,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/18/2",
@@ -384,10 +372,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/20/1",
@@ -399,10 +387,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   },
   {
     "id": "real-estate-transaction-tax-law/20/2",
@@ -414,9 +402,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-ncar-real-estate-transaction-tax-law-er",
+      "law": "reg-zatca-real-estate-transaction-tax-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-zatca-real-estate-transaction-tax-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-transaction-tax-law-er"
   }
 ]

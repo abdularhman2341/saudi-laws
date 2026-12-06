@@ -7,12 +7,9 @@
     "sentence": "الحصول على ترخيص من المؤسسة يصدر بقرار من المجلس.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-flour-mills-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-flour-mills-law-er"
   },
   {
     "id": "flour-mills-law/4/1",
@@ -22,12 +19,9 @@
     "sentence": "يصدر المجلس الترخيص بإنشاء المطاحن أو تشغيلها بعد موافقة مجلس الوزراء.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-flour-mills-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-flour-mills-law-er"
   },
   {
     "id": "flour-mills-law/5/1",
@@ -37,12 +31,9 @@
     "sentence": "تفرض المؤسسة مقابلاً ماليًّا على إصدار أي ترخيص أو تجديده أو تعديله، ويحدد المجلس مقدار المقابل المالي، وتبين اللوائح تصنيف التراخيص، وأنواعها ومددها، وتحدد كذلك شروط إصدار التراخيص وتجديدها وتعديلها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-flour-mills-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-flour-mills-law-er"
   },
   {
     "id": "flour-mills-law/5/2",
@@ -142,12 +133,9 @@
     "sentence": "يتولى مفتشون ـ يصدر بتسميتهم قرار من المحافظ ـ أعمال الرقابة والتفتيش وضبط المخالفات وتكون لهم صفة رجال الضبط.",
     "delegate": "governor",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-flour-mills-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-flour-mills-law-er"
   },
   {
     "id": "flour-mills-law/22/1",
@@ -187,12 +175,9 @@
     "sentence": "1- تُكوّن في المؤسسة -بقرار من المجلس- لجنة للنظر في مخالفات أحكام النظام أو اللوائح من ثلاثة أعضاء على الأقل من ذوي الاختصاص من منسوبي المؤسسة أو من غيرهم، على أن يكون من بينهم مستشار قانوني على الأقل.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-flour-mills-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-flour-mills-law-er"
   },
   {
     "id": "flour-mills-law/27/2",
@@ -217,11 +202,8 @@
     "sentence": "يصدر المجلس اللوائح خلال مدة لا تتجاوز مائة وثمانين يوماً من تاريخ نشر النظام.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-flour-mills-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-flour-mills-law-er"
   }
 ]

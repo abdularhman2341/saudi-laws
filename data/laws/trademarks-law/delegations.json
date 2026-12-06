@@ -37,12 +37,9 @@
     "sentence": "لصاحب الشأن التظلم لوزير التجارة من القرار الصادر برفض طلبه خلال ستين يوما من تاريخ إبلاغه به، وإذا صدر قرار الوزير برفض التظلم كان لصاحب الشأن حق الطعن فيه أمام ديوان المظالم خلال ثلاثين يوما من تاريخ إبلاغه به.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-trademarks-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-trademarks-law-er"
   },
   {
     "id": "trademarks-law/14/1",

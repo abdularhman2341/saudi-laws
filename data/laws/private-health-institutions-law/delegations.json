@@ -9,10 +9,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/1/2",
@@ -22,12 +22,9 @@
     "sentence": "د - المراكز المساندة التي يصدر قرار من وزير الصحة باعتمادها من الخدمات الصحية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/1",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/2",
@@ -54,10 +51,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/3",
@@ -69,10 +66,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/4",
@@ -84,10 +81,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/5",
@@ -99,10 +96,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/6",
@@ -114,10 +111,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/7",
@@ -129,10 +126,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/8",
@@ -144,10 +141,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/2/9",
@@ -159,10 +156,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/3/1",
@@ -174,10 +171,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/6/1",
@@ -189,10 +186,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/7/1",
@@ -202,12 +199,9 @@
     "sentence": "ويصدر بتكوين اللجنة قرار من الوزير بعد ترشيح المندوبين من جهاتهم المعنية، ولا تعد اجتماعاتها نظامية إلا بحضور ثلثي أعضائها، وتصدر توصياتها بأغلبية أعضائها الحاضرين، وتعد توصياتها نافذة بعد اعتمادها من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/7/2",
@@ -217,12 +211,9 @@
     "sentence": "\"على كل مؤسسة صحية خاصة تحديد أسعار الخدمات التي تقدمها، ومن ثم تعتمدها الوزارة بعد مراجعتها والتأكد من مناسبتها وفقاً للمعايير التي تضعها، ولا يجوز تعديل هذه الأسعار إلا بعد موافقة الوزارة، وتلتزم المؤسسة بما يأتي:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/10/1",
@@ -234,10 +225,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/11/1",
@@ -249,10 +240,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/12/1",
@@ -264,10 +255,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/13/1",
@@ -279,10 +270,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/14/1",
@@ -292,12 +283,9 @@
     "sentence": "يشترط للترخيص لأي من المجمع الطبي العام والمجمع الطبي المتخصص أن يتوافر فيه- على الأقل- استشاري في كل من التخصصات الرئيسة المرخص بها، وأن يخصص ممرض أو ممرضة على الأقل لكل عيادة، واستثناء من ذلك يجوز في المناطق النائية التي تحددها الوزارة تخفيض عدد الاستشاريين إلى واحد أو الاكتفاء بالأخصائيين.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/15/1",
@@ -309,10 +297,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/16/1",
@@ -324,10 +312,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/17/1",
@@ -339,10 +327,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/17/2",
@@ -354,10 +342,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/19/1",
@@ -367,12 +355,9 @@
     "sentence": "2 - مضي ستة أشهر من وفاة صاحب المؤسسة الصحية الخاصة، ويجوز إبقاء الرخصة لمصلحة الورثة طوال المدة التي تحددها الوزارة وفقًا لظروف كل حالة، على أن يتقدم الورثة بطلب خلال ستة أشهر من تاريخ الوفاة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/25/1",
@@ -382,12 +367,9 @@
     "sentence": "1- تكون بقرار من الوزير لجان في مديريات الشؤون الصحية ، وتتكون كل منها من ثلاثة أعضاء على الأقل، على أن يكون أحدهم استشاريًّا في المهن الطبية ويكون الثاني مستشارًا نظاميًّا ؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/25/2",
@@ -399,10 +381,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/27/1",
@@ -412,12 +394,9 @@
     "sentence": "تلتزم المؤسسة الصحية الخاصة بتمكين الممارسين الصحيين من حضور برامج التعليم الطبي المستمر في مجال تخصصهم، سواء داخل المملكة أو خارجها، وفقًا لما تحدده الهيئة السعودية للتخصصات الصحية .",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-private-health-institutions-law-er, reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/31/1",
@@ -429,10 +408,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   },
   {
     "id": "private-health-institutions-law/32/1",
@@ -444,9 +423,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-private-health-institutions-law-er",
+      "law": "reg-ncar-private-health-institutions-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-q1, reg-ncar-private-health-institutions-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-private-health-institutions-law-er, reg-moh-private-health-institutions-law-q1"
   }
 ]

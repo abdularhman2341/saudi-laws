@@ -7,12 +7,9 @@
     "sentence": "تكون بقرار من الوزير لجنة أو أكثر من الجهات الآتية:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-breast-milk-substitutes-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-breast-milk-substitutes-law-er, reg-moh-breast-milk-substitutes-law-er, reg-moh-breast-milk-substitutes-law-q1"
   },
   {
     "id": "breast-milk-substitutes-law/19/2",
@@ -24,10 +21,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "law": "reg-ncar-breast-milk-substitutes-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-er, reg-moh-breast-milk-substitutes-law-q1"
   },
   {
     "id": "breast-milk-substitutes-law/19/3",
@@ -39,10 +36,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "law": "reg-ncar-breast-milk-substitutes-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-er, reg-moh-breast-milk-substitutes-law-q1"
   },
   {
     "id": "breast-milk-substitutes-law/19/4",
@@ -54,10 +51,10 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "law": "reg-ncar-breast-milk-substitutes-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-er, reg-moh-breast-milk-substitutes-law-q1"
   },
   {
     "id": "breast-milk-substitutes-law/26/1",
@@ -69,9 +66,9 @@
     "instrument": "executive_regulation",
     "status": "linked",
     "target": {
-      "law": "reg-moh-breast-milk-substitutes-law-er",
+      "law": "reg-ncar-breast-milk-substitutes-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-q1, reg-ncar-breast-milk-substitutes-law-er"
+    "note": "auto: the law's regulation (candidate); other candidates: reg-moh-breast-milk-substitutes-law-er, reg-moh-breast-milk-substitutes-law-q1"
   }
 ]

@@ -247,12 +247,9 @@
     "sentence": "يعين مجلس الإدارة في شركة المساهمة رئيسًا تنفيذيًّا من أعضائه أو من غيرهم، ويحدد المجلس صلاحياته وأجره إذا لم يتضمن نظام الشركة الأساس أحكامًا في هذا الشأن.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/78/2",
@@ -262,12 +259,9 @@
     "sentence": "يعين مجلس الإدارة في شركة المساهمة أمين سر من أعضائه أو من غيرهم، ويحدد المجلس اختصاصاته وأجره إذا لم يتضمن نظام الشركة الأساس أحكامًا في هذا الشأن.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/80/1",
@@ -277,12 +271,9 @@
     "sentence": "يحدد مجلس الإدارة مكان عقد اجتماعاته، ويجوز عقدها باستخدام وسائل التقنية الحديثة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/91/1",
@@ -382,12 +373,9 @@
     "sentence": "ويصدر مجلس الإدارة -دون حاجة إلى موافقة جديدة من هذه الجمعية- أسهمًا جديدة مقابل تلك الأدوات أو الصكوك التي يطلب حاملوها تحويلها فور انتهاء مدة طلب التحويل المحددة لحملة تلك الأدوات أو الصكوك، أو عند تحقق شروط تحويلها تلقائيًّا إلى أسهم أو بمضي المدة المحددة لهذا التحويل، ويتخذ المجلس ما يلزم لتعديل نظام الشركة الأساس فيما يتعلق بعدد الأسهم المصدرة ورأس المال.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/121/1",
@@ -397,12 +385,9 @@
     "sentence": "ويضع المجلس هذه الوثائق تحت تصرف مراجع الحسابات إن وجد، قبل الموعد المحدد لانعقاد الجمعية العامة العادية السنوية (بخمسة وأربعين) يومًا على الأقل.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/122/1",
@@ -442,12 +427,9 @@
     "sentence": "للمساهم مالك السهم -وقت صدور قرار الجمعية العامة غير العادية بالموافقة على زيادة رأس المال المصدر أو قرار مجلس الإدارة بالموافقة على زيادته في حدود رأس المال المصرح به- الأولوية في الاكتتاب بالأسهم الجديدة التي تصدر مقابل حصص نقدية، ويبلغ بأولويته -إن وجدت- بخطاب مسجل على عنوانه الوارد في سجل المساهمين، أو من خلال وسائل التقنية الحديثة، وبقرار زيادة رأس المال وشروط الاكتتاب وكيفيته وتاريخ بدايته وانتهائه، وذلك بالمراعاة لنوع وفئة السهم الذي يملكه.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/130/1",
@@ -577,12 +559,9 @@
     "sentence": "وتحدد الوزارة بالتنسيق مع المركز الوطني لتنمية القطاع غير الربحي تلك المصارف والمجالات.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/194/1",
@@ -907,12 +886,9 @@
     "sentence": "يصدر الوزير ومجلس الهيئة اللوائح، كل فيما يخصه، خلال مدة أقصاها (مائة وثمانون) يومًا من تاريخ نشر النظام، وتبين اللوائح القواعد والمدد والإجراءات، وتحدد الوثائق أو البيانات اللازمة لتنفيذ أحكام النظام، وتبين ضوابط استعمال التقنية الحديثة في الإبلاغ والدعوة إلى حضور اجتماعات الشركاء أو المساهمين أو جمعيات المساهمين العامة والخاصة، وتبين ضوابط اشتراك الشريك أو المساهم في المداولات والتصويت على القرارات، وضوابط استحقاق حضور اجتماعات الشركاء أو المساهمين أو جمعيات المساهمين والتصويت فيها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/277/2",
@@ -937,12 +913,9 @@
     "sentence": "وتصدر بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-companies-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-mc-b7c06b1cef"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-companies-law-er, decision-mc-b7c06b1cef"
   },
   {
     "id": "companies-law/279/1",

@@ -142,11 +142,8 @@
     "sentence": "للمتبرعين، أو لورثة المتوفى حين الموافقة على التبرع، وذلك بعد إجراء عملية التبرع، ويصدر الدليل بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-uqn-human-organ-donation-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-uqn-human-organ-donation-law-q1, reg-uqn-human-organ-donation-law-er-approval, reg-uqn-human-organ-donation-law-q2"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-uqn-human-organ-donation-law-er, reg-uqn-human-organ-donation-law-q1, reg-uqn-human-organ-donation-law-er-approval, reg-uqn-human-organ-donation-law-q2"
   }
 ]

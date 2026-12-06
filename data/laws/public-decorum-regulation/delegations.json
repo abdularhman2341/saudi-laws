@@ -37,11 +37,8 @@
     "sentence": "تتولى وزارة الداخلية –بالاشتراك مع الهيئة العامة للسياحة والتراث الوطني والجهات الأخرى ذات العلاقة- تصنيف المخالفات، وتحديد الغرامات المالية المقابلة لكل منها، وفق جدول تعده لهذا الغرض ويصدر بقرار من وزير الداخلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-dec-95-1441",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-dec-95-1441"
   }
 ]

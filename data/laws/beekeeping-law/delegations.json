@@ -52,12 +52,9 @@
     "sentence": "على النحال - عند إبلاغ الوزارة له بمواعيد الرش - أن يتخذ جميع الاحتياطات اللازمة لحماية النحل من التسمم بالمبيدات، وعليه كذلك الاتصال بأقرب فرع للوزارة لمعرفة برنامج الرش بالمبيدات الذي تحدده الوزارة والجهات ذات العلاقة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-beekeeping-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-beekeeping-law-er"
   },
   {
     "id": "beekeeping-law/9/1",
@@ -112,12 +109,9 @@
     "sentence": "مع عدم الإخلال بما يقضي به نظام الهيئة العامة للغذاء والدواء ، تتولى الوزارة ما يأتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-beekeeping-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-beekeeping-law-er"
   },
   {
     "id": "beekeeping-law/14/1",
@@ -127,12 +121,9 @@
     "sentence": "للنظر في مخالفات أحكام هذا النظام وتقرير العقوبات المناسبة، ويعتمد الوزير قرارات اللجنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-beekeeping-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-beekeeping-law-er"
   },
   {
     "id": "beekeeping-law/15/1",

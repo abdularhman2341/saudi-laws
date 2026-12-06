@@ -82,12 +82,9 @@
     "sentence": "يجوز بقرار من مجلس الوزراء - بناءً على اقتراح من الوزير - منح حوافز ضريبية للاستثمار في الأوراق المالية العقارية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-sama-real-estate-finance-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-real-estate-finance-law-er"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-sama-real-estate-finance-law-q1, reg-ncar-real-estate-finance-law-er"
   },
   {
     "id": "real-estate-finance-law/14/1",

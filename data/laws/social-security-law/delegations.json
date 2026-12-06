@@ -12,7 +12,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/4/1",
@@ -27,7 +27,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/6/1",
@@ -42,7 +42,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/8/1",
@@ -57,7 +57,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/9/1",
@@ -117,7 +117,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/11/1",
@@ -132,7 +132,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/12/1",
@@ -147,7 +147,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/12/2",
@@ -162,7 +162,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/13/1",
@@ -177,7 +177,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/14/1",
@@ -192,7 +192,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/15/1",
@@ -202,12 +202,9 @@
     "sentence": "يحدد الحد الأدنى الأساسي لاحتساب المعاش بقرار من مجلس الوزراء، بناءً على اقتراح من الوزارة بالاتفاق مع وزارة المالية، ووزارة الاقتصاد والتخطيط؛",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-ncar-social-security-law-er",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-ncar-social-security-law-er, decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/17/1",
@@ -222,7 +219,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/18/1",
@@ -237,7 +234,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/19/1",
@@ -252,7 +249,7 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   },
   {
     "id": "social-security-law/22/1",
@@ -297,6 +294,6 @@
       "law": "reg-ncar-social-security-law-er",
       "article": null
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-26b3f917dc, decision-hrsd-e2db39ed6e, decision-hrsd-f133274173"
+    "note": "auto: the law's regulation (candidate); other candidates: decision-hrsd-f133274173, decision-hrsd-e2db39ed6e, decision-hrsd-26b3f917dc"
   }
 ]

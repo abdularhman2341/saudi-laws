@@ -7,12 +7,9 @@
     "sentence": "تقوم المُديرية العامة للشؤون الصحية بتنفيذ الخطط والبرامِج التي تضعُها الوزارة في المنطقة، وتُناط بِها على وجه الخصوص المسؤوليات الآتية :",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/8/2",
@@ -22,12 +19,9 @@
     "sentence": "3 - الترخيص للمرافِق الصحية الخاصة والعاملين بِها طِبقًا للمُتطلبات والاشتِراطات التي تضعُها الوزارة، ومُراقبة الجودة النوعية في هذه المرافِق.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/9/1",
@@ -52,12 +46,9 @@
     "sentence": "وتحدَّد بقرار من مجلس الوزراء بناء على اقتِراح من الوزير الأُسُّس والمعايير التي يتم بموجبِها اختيار طُرق تمويل الخدمات التي تُقدِّمُها المرافِق الصحية المُختلِفة وتنظيم حق الانتِفاع بِها.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/11/1",
@@ -67,12 +58,9 @@
     "sentence": "يجوز بقرار من مجلِس الوزراء بناءً على اقتِراح الوزير تحويل ملكية بعض مُستشفيات الوزارة إلى القِطاع الخاص.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/12/1",
@@ -82,12 +70,9 @@
     "sentence": "وتحدد الهيئة السعودية للتخصصات الصحية المعايير المطلوبة للتعليم والتدريب.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/14/1",
@@ -112,12 +97,9 @@
     "sentence": "ب‌- يتم تعيين أعضاء المجلس بقرار من مجلس الوزراء لمدة ثلاث سنوات قابلة للتجديد مرتين فقط، ولا تقل مرتبة أعضاء المجلس الممثلين للجهات الحكومية عن الثانية عشر.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/16/2",
@@ -127,12 +109,9 @@
     "sentence": "د- لا يعد اجتماع المجلس نظامياً إلا بحضور ثلثي الأعضاء على الأقل، وتصدر قرارات المجلس بأغلبية الحاضرين، وعند التساوي يرجح الجانب الذي صوت معه الرئيس، وتعد قراراته ملزمة للقطاعات الصحية بعد اعتمادها من رئيس مجلس الوزراء.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/16/3",
@@ -157,12 +136,9 @@
     "sentence": "و- يحدد بقرار مجلس الوزراء بناء على اقتراح الوزير مقدار مكافأة الرئيس وأعضاء المجلس ومصدر هذه المكافأة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/16/5",
@@ -187,12 +163,9 @@
     "sentence": "\"د - لا يعد اجتماع المجلس نظاميًّا إلا بحضور ثلثي الأعضاء على الأقل، وتصدر قرارات المجلس بأغلبية أصوات الحاضرين وعند التساوي يرجح الجانب الذي صوت معه الرئيس، وتعد قراراته ملزمة للقطاعات الصحية بعد أن يعتمدها رئيس مجلس الوزراء، وتبلغ بها تلك القطاعات لإنفاذها والعمل بموجبها\".",
     "delegate": "board",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/16/7",
@@ -202,12 +175,9 @@
     "sentence": "\"د - لا يعد اجتماع المجلس نظاميًّا إلا بحضور ثلثي الأعضاء على الأقل، وتصدر قرارات المجلس بأغلبية أصوات الحاضرين وعند التساوي يرجح الجانب الذي صوت معه الرئيس، وتعد قراراته ملزمة للقطاعات الصحية بعد أن يعتمدها رئيس مجلس الوزراء، وتبلغ بها تلك القطاعات لإنفاذها والعمل بموجبها\".",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "linked",
-    "target": {
-      "law": "reg-moh-health-law-q1",
-      "article": null
-    },
-    "note": "auto: the law's regulation (candidate)"
+    "status": "detected",
+    "target": null,
+    "note": "candidates (not linked): reg-moh-health-law-q1"
   },
   {
     "id": "health-law/16/8",
