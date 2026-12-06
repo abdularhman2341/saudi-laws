@@ -14,8 +14,7 @@
  },
  "documents_by_text_kind": {
   "pdf text layer": 103,
-  "ocr_pending": 373,
-  "ocr": 83,
+  "ocr": 456,
   "html": 77,
   "doc": 1
  },
@@ -52,9 +51,9 @@
  },
  "delegations": 5013,
  "delegations_by_status": {
-  "filled_by_regulation_candidate": 2816,
+  "filled_by_regulation_candidate": 3024,
   "linked": 477,
-  "pending": 1704,
+  "pending": 1496,
   "named_not_held": 16
  }
 }
