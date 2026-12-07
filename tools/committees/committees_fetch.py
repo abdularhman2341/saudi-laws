@@ -335,28 +335,92 @@ def nf(s):
     return "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in s.split("\n") if l.strip())
 
 
+TEXT_VERSION = 2  # 1 = pdfminer layout text (wrong for Word-made Arabic PDFs: digits and word order reversed)
+LTR = re.compile(r"[0-9A-Za-z\u0660-\u0669\u06F0-\u06F9]")
+NEUTRAL = re.compile(r"[\s/\\\-.:,%+_#&*'\"=]")
+ARABIC_LETTER = re.compile(r"[\u0621-\u064A]")
+
+
+def fix_ltr_runs(line):
+    """Glyphs were read right to left; numbers and Latin are laid out left to right, so their runs come out
+    reversed. Reverse each maximal run that starts and ends with an LTR character and holds no Arabic letter."""
+    out, i, n = [], 0, len(line)
+    while i < n:
+        if not LTR.match(line[i]):
+            out.append(line[i]); i += 1; continue
+        j, last = i, i
+        while j < n and (LTR.match(line[j]) or NEUTRAL.match(line[j])):
+            if LTR.match(line[j]):
+                last = j
+            j += 1
+        run = line[i:last + 1]
+        if re.search(r"[A-Za-z]", run):  # Latin joins the whole run into one left-to-right unit
+            out.append(run[::-1])
+        else:  # in Arabic text, numbers separated by spaces stay separate units in reading order
+            out.append(re.sub(r"\S+", lambda m: m.group(0)[::-1], run))
+        i = last + 1
+    return "".join(out)
+
+
+def fix_kashida(t):
+    # Word maps the kashida (tatweel) glyph to «ت»: «الاستتتتئنافية», «هتتتت»
+    t = re.sub(r"هت{2,}(?![\u0621-\u064A])", "هـ", t)
+    return re.sub(r"ت{3,}", "ت", t)
+
+
+def page_lines(chars):
+    """chars: (x0, x1, y_center, size, text). Group into lines by baseline, each line read right to left."""
+    lines = []
+    for c in sorted(chars, key=lambda c: -c[2]):
+        if lines and abs(lines[-1]["y"] - c[2]) <= 0.45 * max(lines[-1]["size"], c[3]):
+            lines[-1]["chars"].append(c)
+        else:
+            lines.append({"y": c[2], "size": c[3], "chars": [c]})
+    out = []
+    for ln in lines:
+        cs = sorted(ln["chars"], key=lambda c: -(c[0] + c[1]) / 2)
+        buf, prev = [], None
+        for c in cs:
+            if prev is not None and prev[0] - c[1] > 0.25 * max(prev[3], c[3]) and buf and not buf[-1].isspace() and not c[4].isspace():
+                buf.append(" ")
+            buf.append(c[4]); prev = c
+        t = re.sub(r"[ \t\u00a0]+", " ", "".join(buf)).strip()
+        if t:
+            out.append(fix_kashida(fix_ltr_runs(t)))
+    return out
+
+
 def pdf_text(path):
-    """Text layer via pdfminer (pages joined by form feed). Tries the line order as printed and reversed;
-    keeps the one that reads as Arabic. Returns (text, method, quality, pages)."""
+    """Text layer via pdfminer, read glyph by glyph: lines by baseline, right to left, LTR runs restored
+    (pages joined by form feed). Returns (text, method, quality, pages)."""
     try:
-        from pdfminer.high_level import extract_text
-        from pdfminer.layout import LAParams
+        from pdfminer.high_level import extract_pages
+        from pdfminer.layout import LTChar, LTContainer
     except ImportError:
         return None, "none", None, None
+
+    def walk(o, acc):
+        if isinstance(o, LTChar):
+            t = unicodedata.normalize("NFKC", o.get_text())
+            if t:
+                acc.append((o.x0, o.x1, (o.y0 + o.y1) / 2, o.size or (o.y1 - o.y0), t))
+        elif isinstance(o, LTContainer):
+            for x in o:
+                walk(x, acc)
+
+    pages = []
     try:
-        raw = extract_text(path, laparams=LAParams(char_margin=50, line_margin=0.3, boxes_flow=None))
+        for page in extract_pages(path, laparams=None):
+            acc = []
+            walk(page, acc)
+            pages.append("\n".join(page_lines(acc)))
     except Exception as e:
         log("pdfminer failed:", type(e).__name__, str(e)[:100])
         return None, "none", None, None
-    pages = [nf(pg) for pg in raw.split("\f")]
     while pages and not pages[-1]:
         pages.pop()
     text = "\f".join(pages)
-    rev = "\f".join("\n".join(l[::-1] for l in pg.split("\n")) for pg in pages)
-    a, b = ar_score(text), ar_score(rev)
-    if b > a:
-        text, a = rev, b
-    return text, "pdfminer", a, len(pages)
+    return text, "pdfminer_glyphs", ar_score(text), len(pages)
 
 
 def html_text(raw):
@@ -390,6 +454,47 @@ def load_index(d):
     return done
 
 
+def file_path(d, it):
+    h = sha1(it["url"])
+    return os.path.join(d, "html", h + ".html") if it.get("format") == "html" else os.path.join(d, "pdf", h + ".pdf")
+
+
+def make_text(d, it):
+    """Take the text of a saved file and write <d>/text/<sha1>.json (also used to redo old extractions)."""
+    f = file_path(d, it)
+    if it.get("format") == "html":
+        t = {"text": html_text(open(f, "rb").read()), "text_method": "html", "text_quality": None, "pages": None}
+    else:
+        text, method, q, pages = pdf_text(f)
+        t = {"text": text, "text_method": method, "text_quality": q, "pages": pages}
+    t["needs_ocr"] = t["text_method"] == "none" or not t["text"] or (
+        t["text_method"].startswith("pdfminer") and (len(re.sub(r"\s", "", t["text"])) < 200 or (t["text_quality"] or 0) < 0.03))
+    t["text_version"] = TEXT_VERSION
+    json.dump(t, open(os.path.join(d, "text", sha1(it["url"]) + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
+    return t
+
+
+def retext_old(d, items, done):
+    """Redo the text of files saved by an older version of this script (no download needed)."""
+    old = []
+    for it in items:
+        if it["id"] in done:
+            try:
+                v = json.load(open(os.path.join(d, "text", sha1(it["url"]) + ".json"), encoding="utf-8")).get("text_version", 1)
+            except (OSError, ValueError):
+                v = 0
+            if v < TEXT_VERSION and os.path.exists(file_path(d, it)):
+                old.append(it)
+    if not old:
+        return 0
+    log(f"{items[0]['source']}: redoing the text of {len(old)} saved files (no download)")
+    for k, it in enumerate(old, 1):
+        done[it["id"]]["needs_ocr"] = make_text(d, it)["needs_ocr"]
+        if k % 500 == 0:
+            log(f"  text redone {k}/{len(old)}")
+    return len(old)
+
+
 def fetch_files(p, d, items, done, after_each, limit_left):
     for sub in ("pdf", "text", "html"):
         os.makedirs(os.path.join(d, sub), exist_ok=True)
@@ -398,7 +503,6 @@ def fetch_files(p, d, items, done, after_each, limit_left):
     for k, it in enumerate(todo, 1):
         if limit_left is not None and limit_left[0] <= 0:
             raise KeyboardInterrupt
-        h = sha1(it["url"])
         is_html = it.get("format") == "html"
         code, raw = p.get(it["url"])
         rec = {"id": it["id"], "url": it["url"], "status": code, "fetched_at": now()}
@@ -408,16 +512,9 @@ def fetch_files(p, d, items, done, after_each, limit_left):
         elif code == 200:
             rec["sha256"] = hashlib.sha256(raw).hexdigest()
             rec["bytes"] = len(raw)
-            f = os.path.join(d, "html" if is_html else "pdf", h + (".html" if is_html else ".pdf"))
+            f = file_path(d, it)
             open(f + ".tmp", "wb").write(raw); os.replace(f + ".tmp", f)
-            if is_html:
-                t = {"text": html_text(raw), "text_method": "html", "text_quality": None, "pages": None}
-            else:
-                text, method, q, pages = pdf_text(f)
-                t = {"text": text, "text_method": method, "text_quality": q, "pages": pages}
-            t["needs_ocr"] = t["text_method"] == "none" or not t["text"] or (
-                t["text_method"] == "pdfminer" and (len(re.sub(r"\s", "", t["text"])) < 200 or (t["text_quality"] or 0) < 0.03))
-            json.dump(t, open(os.path.join(d, "text", h + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
+            t = make_text(d, it)
             rec["needs_ocr"] = t["needs_ocr"]
         with open(os.path.join(d, "index.jsonl"), "a", encoding="utf-8", newline="\n") as fh:
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
@@ -443,7 +540,9 @@ def git(repo, *args, check=True):
     return r
 
 
-APPEAL_OF = re.compile(r"(?:القرار|قرار)\s+(?:الابتدائي\s+)?(?:رقم\s*)?\(?\s*([0-9]{1,6}(?:\s*/\s*[0-9]{2,4})?)\s*\)?[^\n]{0,40}?(?:الصادر|الصادرة)\s+(?:من|عن)\s+(?:لجنة الفصل|الدائرة|اللجنة الابتدائية|الدائرة الأولى|الدائرة الابتدائية)")
+# «ضد القرار الابتدائي رقم (1270/3) لعام 1443هـ، الصادر عن اللجنة…», «قرار رقم (VJ-2021-123) الصادر من الدائرة…»
+APPEAL_OF = re.compile(r"(?:القرار|قرار)\s+(?:الابتدائي\s+)?(?:رقم\s*)?[(:]?\s*([A-Za-z]{0,4}-?[0-9]{1,7}(?:\s*[/-]\s*[0-9A-Za-z]{1,6}){0,3})\s*\)?"
+                       r"[^\n]{0,40}?(?:الصادر|الصادرة)\s+(?:من|عن)")
 GREG = re.compile(r"\b(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(20\d\d|19\d\d)\s*م")
 
 
@@ -459,7 +558,8 @@ def record(it, rec, d):
     out.update({"pdf_sha256": rec.get("sha256") if it.get("format") != "html" else None,
                 "html_sha256": rec.get("sha256") if it.get("format") == "html" else None,
                 "pages": t.get("pages"), "text": text, "text_method": t.get("text_method"),
-                "text_quality": t.get("text_quality"), "needs_ocr": t.get("needs_ocr"), "fetched_at": rec.get("fetched_at")})
+                "text_quality": t.get("text_quality"), "needs_ocr": t.get("needs_ocr"),
+                "text_version": t.get("text_version", 1), "fetched_at": rec.get("fetched_at")})
     return out
 
 
@@ -474,8 +574,9 @@ def package(src, d, repo, shard, items, done, final):
         chunk = order[s * shard:(s + 1) * shard]
         if os.path.exists(f) and s < full:
             with gzip.open(f, "rt", encoding="utf-8") as g:
-                if sum(1 for _ in g) == len(chunk):
-                    continue
+                lines = g.readlines()
+            if len(lines) == len(chunk) and json.loads(lines[0]).get("text_version") == TEXT_VERSION:
+                continue
         with gzip.open(f + ".tmp", "wt", encoding="utf-8", newline="\n", compresslevel=9) as g:
             for it in chunk:
                 g.write(json.dumps(record(it, done[it["id"]], d), ensure_ascii=False) + "\n")
@@ -556,6 +657,9 @@ def main():
                 save_items(d, items)
                 log(f"{src}: {len(items)} documents listed")
             done = load_index(d)
+            if not a.list_only and retext_old(d, items, done) and not a.no_push and not a.push_only:
+                f, t = package(src, d, a.repo, a.shard, items, done, final=False)
+                push(a.repo, a.branch, f"Committee decisions ({src}): text redone (v{TEXT_VERSION}) for {f} of {t}")
             if a.push_only or a.list_only:
                 if a.push_only and items:
                     summary.append((src,) + package(src, d, a.repo, a.shard, items, done, final=True))

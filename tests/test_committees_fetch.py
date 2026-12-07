@@ -135,4 +135,69 @@ def test_pdf_text_on_real_pdf(tmp_path):
     c = canvas.Canvas(str(f)); c.drawString(72, 720, "Decision 6652 of the Committee"); c.showPage()
     c.drawString(72, 720, "Second page"); c.save()
     text, method, q, pages = cf.pdf_text(str(f))
-    assert method == "pdfminer" and pages == 2 and "6652" in text and "\f" in text
+    assert method == "pdfminer_glyphs" and pages == 2 and "\f" in text
+    assert text.split("\f")[0] == "Decision 6652 of the Committee"
+
+
+def _word_like_pdf(path, lines):
+    """Mimic Word's Arabic PDFs: one glyph per character placed at its visual x (left to right), words drawn
+    in a scrambled order, lam-alef as one ligature glyph. lines: list of visual strings (left to right)."""
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.pdfgen import canvas as cv
+    pdfmetrics.registerFont(TTFont("DV", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+    c = cv.Canvas(str(path))
+    y = 760
+    for vis in lines:
+        xs, x = [], 60
+        for ch in vis:
+            xs.append((x, ch)); x += pdfmetrics.stringWidth(ch, "DV", 12) + (14 if ch == "|" else 0)
+        for x, ch in reversed(xs):  # drawing order must not matter
+            if ch != "|":
+                c.setFont("DV", 12); c.drawString(x, y, ch)
+        y -= 20
+    c.save()
+
+
+def test_pdf_text_reads_word_style_arabic(tmp_path):
+    import pytest
+    pytest.importorskip("reportlab"); pytest.importorskip("pdfminer")
+    f = tmp_path / "w.pdf"
+    # logical: «اللجنة الاستئنافية برقم CP-2022-142440 في 15/06/2023م» ; «المادتين 3 و 12»
+    lam_alef = "ﻻ"
+    word = lambda w: w[::-1]
+    line1 = " ".join(["م15/06/2023", word("في"), "|", "CP-2022-142440", word("برقم"),
+                      word("ا" + lam_alef + "ستئنافية"), "|", word("اللجنة")])
+    line2 = " ".join(["12", word("و"), "3", word("المادتين")])
+    _word_like_pdf(f, [line1, line2])
+    text, method, q, pages = cf.pdf_text(str(f))
+    lines = text.split("\n")
+    assert method == "pdfminer_glyphs" and pages == 1
+    assert lines[0] == "اللجنة الاستئنافية برقم CP-2022-142440 في 15/06/2023م", lines[0]
+    assert lines[1] == "المادتين 3 و 12", lines[1]
+
+
+def test_old_text_is_redone_and_shards_rewritten(tmp_path):
+    import pytest
+    pytest.importorskip("reportlab"); pytest.importorskip("pdfminer")
+    from reportlab.pdfgen import canvas
+    d, repo = tmp_path / "out" / "gstc", tmp_path / "repo"
+    for sub in ("pdf", "text"):
+        (d / sub).mkdir(parents=True)
+    items, done = [], {}
+    for n in range(2):
+        it = {"id": f"gstc-{n}", "source": "gstc", "kind": "appeal_decision", "number": str(n), "date_hijri": None,
+              "body": "x", "city": None, "collection": "c", "title": None, "url": f"https://gstc.gov.sa/{n}.pdf"}
+        items.append(it)
+        c = canvas.Canvas(str(cf.file_path(str(d), it))); c.drawString(72, 720, f"Decision {n} of 2023"); c.save()
+        json.dump({"text": "OLD", "text_method": "pdfminer", "text_quality": 0.1, "pages": 1, "needs_ocr": False},
+                  open(d / "text" / (cf.sha1(it["url"]) + ".json"), "w", encoding="utf-8"))
+        done[it["id"]] = {"id": it["id"], "status": 200, "sha256": "ab", "fetched_at": "t"}
+    cf.package("gstc", str(d), str(repo), 2, items, done, final=True)
+    shard = repo / "raw/committees/gstc/shards/docs-0000.jsonl.gz"
+    assert json.loads(gzip.open(shard, "rt", encoding="utf-8").readline())["text"] == "OLD"
+    assert cf.retext_old(str(d), items, done) == 2
+    assert cf.retext_old(str(d), items, done) == 0  # done once
+    cf.package("gstc", str(d), str(repo), 2, items, done, final=True)
+    rec = json.loads(gzip.open(shard, "rt", encoding="utf-8").readline())
+    assert rec["text"] == "Decision 0 of 2023" and rec["text_version"] == cf.TEXT_VERSION
