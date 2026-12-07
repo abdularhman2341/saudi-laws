@@ -127,7 +127,8 @@ def test_package_writes_shards(tmp_path):
     assert prog["fetched"] == 4 and prog["listed_by_kind"] == {"appeal_decision": 5}
 
 
-def test_pdf_text_on_real_pdf(tmp_path):
+def test_pdf_text_on_real_pdf(tmp_path, monkeypatch):
+    monkeypatch.setattr(cf, "PDFTOTEXT", None)
     import pytest
     canvas = pytest.importorskip("reportlab.pdfgen.canvas")
     pytest.importorskip("pdfminer")
@@ -159,7 +160,7 @@ def _word_like_pdf(path, lines):
     c.save()
 
 
-def test_pdf_text_reads_word_style_arabic(tmp_path):
+def test_pdf_text_reads_word_style_arabic(tmp_path, monkeypatch):
     import pytest
     pytest.importorskip("reportlab"); pytest.importorskip("pdfminer")
     f = tmp_path / "w.pdf"
@@ -170,6 +171,7 @@ def test_pdf_text_reads_word_style_arabic(tmp_path):
                       word("ا" + lam_alef + "ستئنافية"), "|", word("اللجنة")])
     line2 = " ".join(["12", word("و"), "3", word("المادتين")])
     _word_like_pdf(f, [line1, line2])
+    monkeypatch.setattr(cf, "PDFTOTEXT", None)  # the pdfminer fallback (pdftotext may be missing)
     text, method, q, pages = cf.pdf_text(str(f))
     lines = text.split("\n")
     assert method == "pdfminer_glyphs" and pages == 1
@@ -177,7 +179,8 @@ def test_pdf_text_reads_word_style_arabic(tmp_path):
     assert lines[1] == "المادتين 3 و 12", lines[1]
 
 
-def test_old_text_is_redone_and_shards_rewritten(tmp_path):
+def test_old_text_is_redone_and_shards_rewritten(tmp_path, monkeypatch):
+    monkeypatch.setattr(cf, "PDFTOTEXT", None)
     import pytest
     pytest.importorskip("reportlab"); pytest.importorskip("pdfminer")
     from reportlab.pdfgen import canvas
@@ -201,3 +204,35 @@ def test_old_text_is_redone_and_shards_rewritten(tmp_path):
     cf.package("gstc", str(d), str(repo), 2, items, done, final=True)
     rec = json.loads(gzip.open(shard, "rt", encoding="utf-8").readline())
     assert rec["text"] == "Decision 0 of 2023" and rec["text_version"] == cf.TEXT_VERSION
+
+
+def test_read_jsonl_skips_a_cut_line(tmp_path):
+    f = tmp_path / "index.jsonl"
+    f.write_bytes(b'{"id": "a", "status": 200}\n{"id": "b", "status": 200}\n{"id": "c", "sta')
+    assert [r["id"] for r in cf.read_jsonl(str(f))] == ["a", "b"]
+    assert f.read_bytes().endswith(b"\n")  # the next append starts on its own line
+
+
+def test_shards_follow_fetch_order(tmp_path):
+    """A document fetched late (second pass) goes to the end; earlier complete shards keep their content."""
+    d, repo = tmp_path / "out", tmp_path / "repo"
+    (d / "text").mkdir(parents=True)
+    items = [{"id": f"x{i}", "source": "gstc", "kind": "decision", "url": f"https://e/{i}.pdf"} for i in range(5)]
+    for it in items:
+        (d / "text" / (cf.sha1(it["url"]) + ".json")).write_text(json.dumps({"text": "نص"}), encoding="utf-8")
+    fetched = ["x0", "x2", "x3", "x4", "x1"]  # x1 came back empty first, fetched in the second pass
+    (d / "index.jsonl").write_text("".join(json.dumps({"id": i, "status": 200}) + "\n" for i in fetched), encoding="utf-8")
+    done = cf.load_index(str(d))
+    cf.package("gstc", str(d), str(repo), 2, items, done, final=True)
+    shard = lambda n: [json.loads(l)["id"] for l in gzip.open(repo / "raw/committees/gstc/shards" / f"docs-{n:04d}.jsonl.gz", "rt", encoding="utf-8")]
+    assert [shard(0), shard(1), shard(2)] == [["x0", "x2"], ["x3", "x4"], ["x1"]]
+
+
+def test_gregorian_date_both_orders():
+    it = {"id": "a", "source": "gstc", "kind": "appeal_decision", "url": "https://e/a.pdf"}
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "text"))
+        for txt, want in [("إنه في يوم الاربعاء 2023/11/08م، اجتمعت", "2023-11-08"), ("في يوم 8/11/2023م", "2023-11-08")]:
+            json.dump({"text": txt}, open(os.path.join(d, "text", cf.sha1(it["url"]) + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
+            assert cf.record(it, {}, d)["date_gregorian"] == want

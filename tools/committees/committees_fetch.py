@@ -19,7 +19,7 @@ stops a source after repeated refusals (403 or the WAF "Access Error" page).
 
 Phases, per source:
   1. list    : list pages are cached under <out>/<source>/lists/ ; the item list is <out>/<source>/items.jsonl
-  2. files   : each PDF is saved to <out>/<source>/pdf/<sha1(url)>.pdf, its text (pdfminer, if installed)
+  2. files   : each PDF is saved to <out>/<source>/pdf/<sha1(url)>.pdf, its text (pdftotext, else pdfminer)
                to <out>/<source>/text/<sha1(url)>.json ; one line per attempt in <out>/<source>/index.jsonl
   3. push    : completed shards of --shard documents go gzipped to
                <repo>/raw/committees/<source>/shards/docs-NNNN.jsonl.gz with list.jsonl.gz and progress.json,
@@ -390,9 +390,47 @@ def page_lines(chars):
     return out
 
 
+BIDI = re.compile("[\u200e\u200f\u202a-\u202e\u2066-\u2069]")
+
+
+def find_pdftotext():
+    """poppler's pdftotext: on PATH, or the copy that ships with Git for Windows."""
+    import shutil
+    for c in (shutil.which("pdftotext"), r"C:\Program Files\Git\mingw64\bin\pdftotext.exe",
+              r"C:\Program Files\Git\usr\bin\pdftotext.exe"):
+        if c and os.path.exists(c):
+            return c
+    return None
+
+
+PDFTOTEXT = find_pdftotext()
+
+
+def pdf_text_poppler(path):
+    """pdftotext applies the bidi algorithm: Arabic words, lam-alef, numbers and dates come out in reading
+    order (checked on a real GSTC PDF). Bidi control marks are removed."""
+    if not PDFTOTEXT:
+        return None
+    try:
+        r = subprocess.run([PDFTOTEXT, "-q", "-enc", "UTF-8", path, "-"], capture_output=True, timeout=180)
+    except Exception as e:
+        log("pdftotext failed:", type(e).__name__, str(e)[:100])
+        return None
+    if r.returncode != 0:
+        return None
+    pages = [nf(BIDI.sub("", pg)) for pg in r.stdout.decode("utf-8", "replace").split("\f")]
+    while pages and not pages[-1]:
+        pages.pop()
+    return pages
+
+
 def pdf_text(path):
-    """Text layer via pdfminer, read glyph by glyph: lines by baseline, right to left, LTR runs restored
-    (pages joined by form feed). Returns (text, method, quality, pages)."""
+    """Text layer of a PDF (pages joined by form feed): pdftotext when installed, else pdfminer read glyph by
+    glyph (lines by baseline, right to left, LTR runs restored). Returns (text, method, quality, pages)."""
+    pages = pdf_text_poppler(path)
+    if pages and len(re.sub(r"\s", "", "".join(pages))) >= 200:
+        text = fix_kashida("\f".join(pages))
+        return text, "pdftotext", ar_score(text), len(pages)
     try:
         from pdfminer.high_level import extract_pages
         from pdfminer.layout import LTChar, LTContainer
@@ -430,9 +468,28 @@ def html_text(raw):
 
 
 # ----------------------------------------------------------------------------------------------- fetch
+def read_jsonl(f):
+    """Records of a JSONL file. A line cut off by a crash or power loss is skipped (and the file is ended
+    with a newline so the next append starts on its own line)."""
+    if not os.path.exists(f):
+        return []
+    with open(f, "rb") as fh:
+        data = fh.read()
+    if data and not data.endswith(b"\n"):
+        with open(f, "ab") as fh:
+            fh.write(b"\n")
+    out = []
+    for line in data.decode("utf-8", "replace").splitlines():
+        if line.strip():
+            try:
+                out.append(json.loads(line))
+            except ValueError:
+                log("skipping a broken line in", os.path.basename(f))
+    return out
+
+
 def load_items(d):
-    f = os.path.join(d, "items.jsonl")
-    return [json.loads(l) for l in open(f, encoding="utf-8") if l.strip()] if os.path.exists(f) else []
+    return read_jsonl(os.path.join(d, "items.jsonl"))
 
 
 def save_items(d, items):
@@ -444,13 +501,11 @@ def save_items(d, items):
 
 
 def load_index(d):
-    done, f = {}, os.path.join(d, "index.jsonl")
-    if os.path.exists(f):
-        for line in open(f, encoding="utf-8"):
-            if line.strip():
-                r = json.loads(line)
-                if r.get("status") == 200:
-                    done[r["id"]] = r
+    """Saved documents, in the order they were fetched (that order fixes the shards)."""
+    done = {}
+    for r in read_jsonl(os.path.join(d, "index.jsonl")):
+        if r.get("status") == 200 and r["id"] not in done:
+            done[r["id"]] = r
     return done
 
 
@@ -468,9 +523,12 @@ def make_text(d, it):
         text, method, q, pages = pdf_text(f)
         t = {"text": text, "text_method": method, "text_quality": q, "pages": pages}
     t["needs_ocr"] = t["text_method"] == "none" or not t["text"] or (
-        t["text_method"].startswith("pdfminer") and (len(re.sub(r"\s", "", t["text"])) < 200 or (t["text_quality"] or 0) < 0.03))
+        t["text_method"] not in ("html", "none") and (len(re.sub(r"\s", "", t["text"])) < 200 or (t["text_quality"] or 0) < 0.03))
     t["text_version"] = TEXT_VERSION
-    json.dump(t, open(os.path.join(d, "text", sha1(it["url"]) + ".json"), "w", encoding="utf-8"), ensure_ascii=False)
+    tf = os.path.join(d, "text", sha1(it["url"]) + ".json")
+    with open(tf + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(t, fh, ensure_ascii=False)
+    os.replace(tf + ".tmp", tf)
     return t
 
 
@@ -544,6 +602,7 @@ def git(repo, *args, check=True):
 APPEAL_OF = re.compile(r"(?:القرار|قرار)\s+(?:الابتدائي\s+)?(?:رقم\s*)?[(:]?\s*([A-Za-z]{0,4}-?[0-9]{1,7}(?:\s*[/-]\s*[0-9A-Za-z]{1,6}){0,3})\s*\)?"
                        r"[^\n]{0,40}?(?:الصادر|الصادرة)\s+(?:من|عن)")
 GREG = re.compile(r"\b(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(20\d\d|19\d\d)\s*م")
+GREG_YMD = re.compile(r"\b(20\d\d|19\d\d)\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})\s*م")  # GSTC: 2023/11/08م
 
 
 def record(it, rec, d):
@@ -551,8 +610,13 @@ def record(it, rec, d):
     text = t.get("text") or ""
     head = text[:4000].translate(AR_DIGITS)
     out = {k: it.get(k) for k in ("id", "source", "kind", "number", "date_hijri", "listed_date_hijri", "body", "city", "collection", "title", "url")}
-    g = GREG.search(head) if it["kind"] in ("decision", "appeal_decision") else None
-    out["date_gregorian"] = f"{g.group(3)}-{int(g.group(2)):02d}-{int(g.group(1)):02d}" if g else None
+    out["date_gregorian"] = None
+    if it["kind"] in ("decision", "appeal_decision"):
+        g, y = GREG.search(head), GREG_YMD.search(head)
+        if g and (not y or g.start() < y.start()):
+            out["date_gregorian"] = f"{g.group(3)}-{int(g.group(2)):02d}-{int(g.group(1)):02d}"
+        elif y:
+            out["date_gregorian"] = f"{y.group(1)}-{int(y.group(2)):02d}-{int(y.group(3)):02d}"
     a = APPEAL_OF.search(head) if it["kind"] == "appeal_decision" else None
     out["appeal_of"] = re.sub(r"\s", "", a.group(1)) if a else None
     out.update({"pdf_sha256": rec.get("sha256") if it.get("format") != "html" else None,
@@ -566,7 +630,10 @@ def record(it, rec, d):
 def package(src, d, repo, shard, items, done, final):
     dest = os.path.join(repo, "raw", "committees", src)
     os.makedirs(os.path.join(dest, "shards"), exist_ok=True)
-    order = [it for it in items if it["id"] in done]
+    # Fetch order, not list order: a document fetched late (second pass, or a later --refresh-lists)
+    # goes to the end instead of shifting every later shard. Complete shards never change.
+    by_id = {it["id"]: it for it in items}
+    order = [by_id[i] for i in done if i in by_id]
     full = len(order) // shard
     last = full + (1 if final and len(order) % shard else 0)
     for s in range(last):
@@ -638,7 +705,9 @@ def main():
     try:
         import pdfminer  # noqa: F401
     except ImportError:
-        log("pdfminer.six is not installed: PDFs are saved but no text is taken. Run: python -m pip install pdfminer.six")
+        if not PDFTOTEXT:
+            log("Neither pdftotext nor pdfminer.six found: PDFs are saved but no text is taken. Run: python -m pip install pdfminer.six")
+    log("text reader:", PDFTOTEXT or "pdfminer (pdftotext not found; Git for Windows ships it)")
     p = Polite(a.delay)
     limit_left = [a.limit] if a.limit else None
     summary = []
