@@ -119,16 +119,32 @@ def all_items(out):
     return items
 
 
+def read_jsonl(f):
+    """Records of a JSONL file. A line cut off by a crash or power loss is skipped (and the file is ended
+    with a newline so the next append starts on its own line)."""
+    if not os.path.exists(f):
+        return []
+    with open(f, "rb") as fh:
+        data = fh.read()
+    if data and not data.endswith(b"\n"):
+        with open(f, "ab") as fh:
+            fh.write(b"\n")
+    out = []
+    for line in data.decode("utf-8", "replace").splitlines():
+        if line.strip():
+            try:
+                out.append(json.loads(line))
+            except ValueError:
+                log("skipping a broken line in", os.path.basename(f))
+    return out
+
+
 def load_index(out):
+    """Saved judgments, in the order they were fetched (that order fixes the shards)."""
     done = {}
-    f = os.path.join(out, "index.jsonl")
-    if os.path.exists(f):
-        for line in open(f, encoding="utf-8"):
-            line = line.strip()
-            if line:
-                r = json.loads(line)
-                if r.get("status") == 200:
-                    done[r["id"]] = r
+    for r in read_jsonl(os.path.join(out, "index.jsonl")):
+        if r.get("status") == 200 and r["id"] not in done:
+            done[r["id"]] = r
     return done
 
 
@@ -186,7 +202,10 @@ def package_and_push(out, repo, branch, shard, items, done, final):
     """Write completed shards (and the tail if final) into the data repo, commit only our paths, push."""
     dest = os.path.join(repo, "raw", "judgments", "moj")
     os.makedirs(os.path.join(dest, "shards"), exist_ok=True)
-    order = [it for it in items if it["id"] in done]  # stable order -> complete shards never change
+    # Fetch order, not list order: a judgment fetched late (an empty answer retried in the second pass)
+    # goes to the end instead of shifting every later shard. Complete shards never change.
+    by_id = {it["id"]: it for it in items}
+    order = [by_id[i] for i in done if i in by_id]
     full = len(order) // shard
     last = full + (1 if final and len(order) % shard else 0)
     wrote = 0
