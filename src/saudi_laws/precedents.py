@@ -212,6 +212,10 @@ def import_committees(src: Path, data: Path) -> dict:
             for line in f:
                 rec = json.loads(line)
                 c["docs"] += 1
+                if (rec.get("text_version") or 1) < 2:
+                    # v1 text extraction reversed digits, lam-alef and word order: skip until re-extracted
+                    c["skipped_v1"] = c.get("skipped_v1", 0) + 1
+                    continue
                 c["needs_ocr"] += bool(rec.get("needs_ocr"))
                 p = committee_to_precedent(rec, idx)
                 if p:

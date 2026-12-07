@@ -91,7 +91,7 @@ def test_committee_decision_cites(tmp_path):
     title = json.loads((data / "laws/demo-law/law.json").read_text(encoding="utf-8"))["title"]
     src = tmp_path / "committees/gstc/shards"; src.mkdir(parents=True)
     rec = {"id": "x1", "source": "gstc", "kind": "decision", "number": "IR-1", "url": "about:test",
-           "text": f"في يوم 1441/3/5 ... واستناداً إلى المادة (2) من {title}"}
+           "text_version": 2, "text": f"في يوم 1441/3/5 ... واستناداً إلى المادة (2) من {title}"}
     with gzip.open(src / "docs-0000.jsonl.gz", "wt", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
     c = precedents.import_committees(tmp_path / "committees", data)
