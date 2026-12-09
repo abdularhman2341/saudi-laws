@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}حكم {{ p.court }} {{ p.date_hijri|hijri }} · الأنظمة السعودية{% endblock %}
+{% block reportq %}?page={{ request.url.path|url }}{% endblock %}
+{% block body %}
+<div class="wrap">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">حكم منشور</li></ol></nav>
+  <div class="lawhead"><h1 class="lawname-big">{{ p.court }}</h1>
+    <p class="lawmeta">{% if p.date_hijri %}صدر {{ p.date_hijri|hijri }}{% endif %}{% if p.judgment_no %}، رقم الحكم {{ p.judgment_no|ar }}{% endif %}{% if p.case_no and p.case_no != p.judgment_no %}، رقم القضية {{ p.case_no|ar }}{% endif %}</p>
+  </div>
+</div>
+<main id="main" class="wrap" style="padding-bottom:40px">
+  <p class="state plain">نعرض من الحكم المواضع التي يستشهد فيها بمواد الأنظمة. النص الكامل في مصدره الرسمي.</p>
+  {% if p.principle %}<section class="block" style="margin-top:12px"><h2>المبدأ</h2><div class="text">{{ p.principle|paras }}</div></section>{% endif %}
+  <section class="block" aria-labelledby="h-c" style="margin-top:12px">
+    <h2 id="h-c">المواد التي استشهد بها ({{ p.cites|length|ar }})</h2>
+    <p class="lawmeta">الربط آلي من نص الحكم ولم يراجعه أحد بعد.</p>
+    <ol class="deleg">{% for c in p.cites %}<li><a class="declink" href="/law/{{ c.law|url }}{% if c.num %}/{{ c.num|url }}{% endif %}">{{ c.label or '' }}{% if c.label %} من {% endif %}{{ c.law_title }}</a>{% if c.quote %}<p class="quote">…{{ c.quote }}…</p>{% endif %}</li>{% endfor %}</ol>
+  </section>
+  <section class="block source">
+    <h2>المصدر</h2>
+    <dl><dt>الجهة</dt><dd>{{ p.publication or 'وزارة العدل' }}</dd>
+    {% if p.source_url %}<dt>الحكم</dt><dd><a href="{{ p.source_url }}" rel="noopener nofollow" target="_blank">الحكم في مصدره</a></dd>{% endif %}</dl>
+    <p class="lawmeta">للاطلاع وليس استشارة قانونية.</p>
+    <p><a class="btn ghost" href="/report?page={{ request.url.path|url }}">بلّغ عن خطأ في هذا الحكم</a></p>
+  </section>
+</main>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية','decision':'القرارات'}[kind] }} · الأنظمة السعودية{% endblock %}
+{% block body %}
+<div class="wrap">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ {'law':'الأنظمة','executive_regulation':'اللوائح','decision':'القرارات'}[kind] }}</li></ol></nav>
+</div>
+<main id="main" class="wrap" style="padding-bottom:40px">
+  <div class="results-head"><h1>{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم'}[kind] }}</h1><p>{{ rows|length|ar }}</p></div>
+  <nav class="filters" aria-label="النوع">
+    <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة</a>
+    <a href="/laws?kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح</a>
+    <a href="/laws?kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات</a>
+  </nav>
+  <form role="search" class="lawsearch" action="/search">
+    <label for="lq" class="sr">ابحث</label>
+    <input id="lq" name="q" type="search" placeholder="ابحث باسم النظام أو بكلمة">
+    <button class="btn ghost" type="submit">ابحث</button>
+  </form>
+  <ul class="list lawlist">
+  {% for t in rows %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status }}</span>{% endif %}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}
+  </ul>
+</main>
+{% endblock %}

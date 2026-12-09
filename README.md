@@ -1,10 +1,10 @@
 # Saudi Laws · الأنظمة السعودية (saudi-laws)
 
-الأنظمة السعودية مفتوحة المصدر: كل مادة بنصها ومصدرها، مربوطة بالقرارات واللوائح اللي تحيل إليها، وبالسوابق القضائية اللي طبّقتها. وتشتغل كخادم MCP تربطه بأي نموذج.
+الأنظمة السعودية، مجانية ومتاحة للجميع: كل مادة بنصها ومصدرها، مربوطة بالقرارات واللوائح اللي تحيل إليها، وبالسوابق القضائية اللي طبّقتها. وتشتغل كخادم MCP تربطه بأي نموذج.
 
 Open Saudi statutes: every article with its source, linked to the regulations and decisions it delegates to and to the published judgments that apply it, served over MCP.
 
-الخطة ونموذج البيانات: [docs/PLAN.md](docs/PLAN.md)
+الخطة ونموذج البيانات: [docs/PLAN.md](docs/PLAN.md) · الموقع العام وخادم MCP المستضاف: [docs/WEB-SPEC.md](docs/WEB-SPEC.md) · النشر: [deploy/README.md](deploy/README.md)
 
 ## التشغيل
 

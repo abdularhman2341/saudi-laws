@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}اربطها بنموذجك · الأنظمة السعودية{% endblock %}
+{% block body %}
+<main id="main" class="wrap prose" style="padding-top:24px;padding-bottom:48px">
+  <h1 class="lawname-big">اربط الأنظمة السعودية بنموذج الذكاء الاصطناعي</h1>
+  <p>المنصة تعمل خادمَ MCP عامًّا ومجانيًا. إذا ربطته بنموذجك، يقرأ المادة من هنا ويستشهد بها ومصدرها، بدل أن يكتبها من ذاكرته.</p>
+  <h2>العنوان</h2>
+  <p class="codeline"><code id="mcpurl">{{ (site_url or (request.base_url|string).rstrip('/')) }}/mcp</code> <button class="btn ghost" type="button" id="copyurl">انسخ</button><span class="copied" id="copied" role="status" aria-live="polite"></span></p>
+  <p class="lawmeta">بلا تسجيل ولا مفتاح. لكل جهاز حد معقول من الطلبات في الدقيقة.</p>
+  <h2>في Claude</h2>
+  <ol><li>افتح الإعدادات ثم «Connectors» (الموصلات).</li><li>اختر «Add custom connector» والصق العنوان أعلاه.</li><li>اسأل مثلًا: «ما مدة الإجازة السنوية في نظام العمل؟ استشهد بالمادة».</li></ol>
+  <h2>في ChatGPT</h2>
+  <ol><li>من الإعدادات فعّل وضع المطوّر في «Connectors»، ثم أنشئ موصلًا جديدًا.</li><li>الصق العنوان أعلاه، بلا مصادقة.</li></ol>
+  <h2>في Claude Code أو أي عميل MCP</h2>
+  <pre dir="ltr"><code>claude mcp add --transport http saudi-laws {{ (site_url or (request.base_url|string).rstrip('/')) }}/mcp</code></pre>
+  <h2>الأدوات المتاحة</h2>
+  <dl class="facts"><dt dir="ltr">search_articles</dt><dd>بحث في نصوص المواد</dd><dt dir="ltr">get_article</dt><dd>المادة بنصها وتعديلاتها وإحالاتها وأحكامها</dd><dt dir="ltr">get_law</dt><dd>النظام وفهرسه وما صدر تحته</dd><dt dir="ltr">list_laws</dt><dd>قائمة الأنظمة واللوائح والقرارات</dd><dt dir="ltr">find_delegations</dt><dd>الإحالات إلى لوائح وقرارات</dd><dt dir="ltr">find_precedents</dt><dd>الأحكام المنشورة التي تستشهد بمادة</dd><dt dir="ltr">get_precedent</dt><dd>حكم واحد والمواد التي طبّقها</dd></dl>
+  <p class="state warn">ما يكتبه النموذج مسؤوليته وليس نصًا رسميًا. راجع المادة ومصدرها قبل الاعتماد عليها.</p>
+</main>
+{% endblock %}
+{% block scripts %}<script>document.getElementById('copyurl').addEventListener('click',function(){var t=document.getElementById('mcpurl').innerText,s=document.getElementById('copied');function ok(){s.textContent='نُسخ.';setTimeout(function(){s.textContent=''},2000)}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok);else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}});</script>{% endblock %}
