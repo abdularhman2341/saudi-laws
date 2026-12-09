@@ -15,6 +15,10 @@
   <p class="examples"><span>جرّب:</span><a href="/search?q=نظام العمل 77">نظام العمل ٧٧</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a><a href="/search?q=جدول المحامين">جدول المحامين</a></p>
 </div></section>
 <div class="page">
+  <section class="recent" id="recent" aria-labelledby="h-rec" hidden><div class="sechead"><h2 id="h-rec">تابع من حيث وقفت</h2><button type="button" class="linkbtn" id="recclear">امسح السجل</button></div>
+    <ul class="reclist" id="reclist"></ul>
+    <p class="recnote">يُحفظ هذا السجل في جهازك فقط، ولا يُرسل إلينا. لا حساب ولا تسجيل.</p>
+  </section>
   <ul class="kinds" aria-label="أقسام المنصة">
     <li><a href="/laws"><b>{{ counts.law|ar }}</b><strong>الأنظمة</strong><span>بنصها ومصدرها الرسمي، والتعديلات عليها.</span></a></li>
     <li><a href="/laws?kind=executive_regulation"><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><strong>اللوائح والقواعد</strong><span>مربوطة بالنظام الذي صدرت تنفيذًا له.</span></a></li>
