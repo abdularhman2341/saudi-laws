@@ -17,7 +17,7 @@
     <p class="lnhead">المواد <span>{{ seqs|length|ar }}</span></p>
     <label for="lnq" class="sr">صفّ المواد</label>
     <input id="lnq" class="lnfilter" type="search" placeholder="رقم المادة أو كلمة" data-filter="artindex" autocomplete="off">
-    <ol id="artindex" class="lnlist">{% for s in seqs %}<li><a href="/law/{{ law.slug|url }}/{{ s.num|url }}"{% if a and s.num == a.num %} aria-current="true"{% endif %}><span>{{ s|lab }}</span>{% if s.status == 'repealed' %}<i class="mk rep" title="ملغاة"></i>{% elif s.changed %}<i class="mk" title="معدّلة"></i>{% endif %} <span class="sr">{{ s.num }}</span></a></li>{% endfor %}</ol>
+    <ol id="artindex" class="lnlist">{% for s in seqs %}<li><a href="{% if a %}/law/{{ law.slug|url }}/{{ s.num|url }}{% else %}#a-{{ s.num }}{% endif %}"{% if a and s.num == a.num %} aria-current="true"{% endif %}><span>{{ s|lab }}</span>{% if s.status == 'repealed' %}<i class="mk rep" title="ملغاة"></i>{% elif s.changed %}<i class="mk" title="معدّلة"></i>{% endif %} <span class="sr">{{ s.num }}</span></a></li>{% endfor %}</ol>
     <p class="lnkey"><i class="mk"></i> معدّلة <i class="mk rep"></i> ملغاة</p>
     {% endif %}
   </div>

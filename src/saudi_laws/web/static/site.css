@@ -71,7 +71,7 @@ a, button, summary, input { transition: background-color .15s ease, color .15s e
 
 /* ── صفحات عامة ── */
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-.page { max-width: 1200px; margin: 0 auto; padding: 0 24px 64px; }
+.page { max-width: 1280px; margin: 0 auto; padding: 0 24px 64px; }
 .crumbs { font-size: 14px; color: var(--ink-3); margin: 0 0 14px; }
 .crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 8px; }
 .crumbs a { color: var(--ink-2); }
@@ -168,7 +168,22 @@ a, button, summary, input { transition: background-color .15s ease, color .15s e
 .mcp p { margin: 0; color: var(--ink-2); max-width: 46em; }
 
 /* ── صفحات النظام والمادة: فهرس ثابت ونص ── */
-.shell { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: 300px minmax(0, 1fr); }
+.shell { max-width: 1600px; margin: 0 auto; display: grid; grid-template-columns: 290px minmax(0, 1fr) 300px; }
+.rail { padding: 36px 24px 48px 28px; padding-inline: 28px 24px; }
+.railwrap { position: sticky; top: calc(var(--top) + 24px); }
+.railbox { padding: 0 0 18px; margin: 0 0 18px; border-bottom: 1px solid var(--line-2); }
+.railbox:last-child { border-bottom: 0; }
+.railh { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--ink-3); }
+.toc { list-style: none; margin: 0; padding: 0; border-inline-start: 1px solid var(--line); }
+.toc a { display: block; padding: 5px 14px; margin-inline-start: -1px; border-inline-start: 2px solid transparent; color: var(--ink-2); font-size: 15px; line-height: 1.55; }
+.toc a:hover { color: var(--blue); border-inline-start-color: var(--blue); text-decoration: none; }
+.mini { display: grid; grid-template-columns: max-content 1fr; gap: 8px 14px; margin: 0; font-size: 15px; align-items: center; }
+.mini dt { color: var(--ink-3); }
+.mini dd { margin: 0; }
+.mini .pill { margin: 0; }
+.acts { display: grid; gap: 8px; }
+.acts .btn { white-space: normal; text-align: center; font-size: 15px; }
+@media (min-width: 1281px) { .doc .source { display: none; } }
 .lawnav { border-inline-end: 1px solid var(--line); background: var(--bar); }
 .lnbar { display: none; }
 .lnpanel { position: sticky; top: var(--top); height: calc(100vh - var(--top)); display: flex; flex-direction: column; padding: 20px 16px 16px; }
@@ -193,7 +208,7 @@ a, button, summary, input { transition: background-color .15s ease, color .15s e
 .lnkey .mk { margin-inline-start: 8px; }
 .lnkey .mk:first-child { margin-inline-start: 0; }
 
-.doc { min-width: 0; width: 100%; max-width: 880px; margin: 0 auto; padding: 36px 48px 72px; }
+.doc { min-width: 0; width: 100%; max-width: 860px; margin: 0 auto; padding: 36px 48px 72px; }
 .doctitle { font-size: 40px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; }
 .lead { font-size: 18px; color: var(--ink-2); margin: 0 0 20px; }
 .stats { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; padding: 0; }
@@ -278,6 +293,10 @@ pre { background: var(--panel); padding: 14px 16px; overflow-x: auto; border-rad
 .flinks a { display: inline-flex; align-items: center; min-height: 40px; color: var(--ink-2); }
 
 /* ── الشاشات المتوسطة والصغيرة ── */
+@media (max-width: 1280px) {
+  .shell { grid-template-columns: 280px minmax(0, 1fr); }
+  .rail { display: none; }
+}
 @media (max-width: 1100px) {
   .shell { grid-template-columns: 260px minmax(0, 1fr); }
   .doc { padding: 32px 36px 64px; }
@@ -331,3 +350,17 @@ pre { background: var(--panel); padding: 14px 16px; overflow-x: auto; border-rad
   .endpager { margin-top: 40px; }
   .endpager a { padding: 12px 14px; font-size: 15px; }
 }
+
+/* صفحة النظام: النص كاملًا */
+.fulltext { list-style: none; margin: 0; padding: 0; }
+.fulltext .art { padding: 22px 0 10px; border-top: 1px solid var(--line-2); scroll-margin-top: calc(var(--top) + 16px); }
+.fulltext .art:first-child { border-top: 0; padding-top: 4px; }
+.fulltext h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 19px; font-weight: 700; }
+.fulltext h3 a { color: var(--ink); }
+.fulltext h3 a:hover { color: var(--blue); }
+.fulltext h3 .pill { margin: 0; }
+.fulltext .text { font-size: 20px; line-height: 2; }
+.fulltext .art.rep .text { color: var(--ink-3); }
+.artnote { margin: 0 0 8px; font-size: 14px; color: var(--ink-3); }
+.fulltext .art:target h3 a { color: var(--blue); }
+@media (max-width: 860px) { .fulltext .text { font-size: 19px; } }

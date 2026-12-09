@@ -77,7 +77,7 @@
         {% endif %}
       </section>
 
-      <section class="block source" aria-labelledby="h-src">
+      <section class="block source" id="src" aria-labelledby="h-src">
         <h2 id="h-src">المصدر</h2>
         <dl>
           <dt>الجهة</dt><dd>{{ law.source_url|source_name }}</dd>
@@ -87,6 +87,22 @@
       </section>
       <nav class="endpager" aria-label="المادة السابقة والتالية">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev"><small>→ السابقة</small>{{ prev_a|lab }}</a>{% else %}<span></span>{% endif %}{% if next_a %}<a class="nx" href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next"><small>التالية ←</small>{{ next_a|lab }}</a>{% endif %}</nav>
     </main>
+    <aside class="rail" aria-label="عن هذه المادة"><div class="railwrap">
+      <div class="railbox"><p class="railh">في هذه الصفحة</p>
+        <ul class="toc"><li><a href="#main">نص المادة</a></li>{% if history %}<li><a href="#h-hist">سجل التعديلات</a></li>{% endif %}{% if a.implementing_articles %}<li><a href="#h-impl">ما يقابلها في اللائحة</a></li>{% endif %}{% if linked or pending %}<li><a href="#h-deleg">تحيل إلى</a></li>{% endif %}<li><a href="#h-courts">طبّقتها المحاكم</a></li><li><a href="#h-src">المصدر</a></li></ul>
+      </div>
+      <div class="railbox"><p class="railh">عن المادة</p>
+        <dl class="mini">
+          <dt>الحالة</dt><dd>{% if a.status == 'repealed' %}<span class="pill rep">ملغاة</span>{% elif history %}<span class="pill am">معدّلة</span>{% else %}<span class="pill">سارية</span>{% endif %}</dd>
+          {% if cur_year %}<dt>آخر تعديل</dt><dd>{{ cur_year }} هـ</dd>{% endif %}
+          {% if history %}<dt>التعديلات</dt><dd>{{ history|length|ar }}</dd>{% endif %}
+          <dt>الأحكام</dt><dd>{% if a.precedents_total %}<a href="#h-courts">{{ a.precedents_total|ar }}</a>{% else %}لم نجد بعد{% endif %}</dd>
+          <dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd>
+          {% if law.fetched_at %}<dt>جُلب في</dt><dd>{{ law.fetched_at|gdate }}</dd>{% endif %}
+        </dl>
+      </div>
+      <div class="railbox acts"><a class="btn ghost" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a><a class="btn ghost" href="/contribute">عندك حكم طبّقها؟ ساهم به</a></div>
+    </div></aside>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=3" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=4" defer></script>{% endblock %}

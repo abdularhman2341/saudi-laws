@@ -307,7 +307,10 @@ async def law_page(request: Request):
         return not_found(request, "النظام")
     if law["withheld"]:
         return render(request, "withheld.html", law=law, reason=quality.REASONS[law["withheld"]])
-    arts = fix_labels(SITE.rows("""SELECT num, label, changed, status, consolidation, substr(coalesce(current_text, text), 1, 140) AS head
+    arts = fix_labels(SITE.rows("""SELECT num, label, changed, status, consolidation, amendments != '[]' AS has_am,
+                        CASE WHEN consolidation IN ('auto_whole', 'qadha_edition') AND current_text IS NOT NULL
+                             THEN current_text ELSE text END AS body,
+                        substr(coalesce(current_text, text), 1, 140) AS head
                         FROM articles WHERE law=? ORDER BY seq""", (slug,)))
     under = SITE.rows("""SELECT slug, title, kind, (SELECT count(*) FROM articles a WHERE a.law=l.slug) AS n
                          FROM laws l WHERE parent=?

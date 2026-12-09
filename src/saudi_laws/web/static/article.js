@@ -5,6 +5,28 @@
     tg.setAttribute('aria-expanded', open ? 'true' : 'false');
     tg.textContent = open ? 'إغلاق' : 'الفهرس';
   });
+  // صفحة النظام: الفهرس يتبع المادة المقروءة، والضغط على مادة يغلق الفهرس في الجوال
+  var arts = document.querySelectorAll('.fulltext .art');
+  if (nav && arts.length && 'IntersectionObserver' in window) {
+    var links = {}; nav.querySelectorAll('#artindex a[href^="#a-"]').forEach(function (l) { links[l.getAttribute('href').slice(1)] = l; });
+    var list = document.getElementById('artindex'), on = null;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var l = links[e.target.id]; if (!l || l === on) return;
+        if (on) on.removeAttribute('aria-current');
+        l.setAttribute('aria-current', 'true'); on = l;
+        if (list && list.scrollHeight > list.clientHeight) {
+          var y = l.offsetTop - list.clientHeight / 3;
+          if (Math.abs(list.scrollTop - y) > list.clientHeight / 3) list.scrollTop = y;
+        }
+      });
+    }, { rootMargin: '-15% 0px -75% 0px' });
+    arts.forEach(function (a) { io.observe(a); });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a[href^="#a-"]') && nav.classList.contains('open')) tg.click();
+    });
+  }
   var cur = 'cur';
   var st = document.getElementById('state');
   document.querySelectorAll('.vswitch .v').forEach(function (b) {
