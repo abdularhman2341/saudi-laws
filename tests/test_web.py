@@ -35,6 +35,18 @@ def client(tmp_path_factory):
     for a in arts:
         db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)", a)
         db.execute("INSERT INTO articles_fts VALUES (?,?,?)", (a[0], a[1], index_key(a[4] + " " + (a[8] or ""))))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("labor-law", "7", 4, "المادة السابعة", "يصدر الوزير لائحة للعمالة المنزلية. وتضع الوزارة قواعد الوساطة.", 0,
+                "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+               ("labor-law/7/1", "labor-law", "7", "يصدر الوزير", "يصدر الوزير لائحة للعمالة المنزلية.", "minister",
+                "executive_regulation", "linked", "labor-law-er", None, None))
+    db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+               ("labor-law/7/2", "labor-law", "7", "تضع الوزارة", "وتضع الوزارة قواعد الوساطة.", "ministry",
+                "rules", "detected", None, None, None))
+    db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+               ("labor-law/7/3", "labor-law", "7", "تضع الوزارة", "وتضع الوزارة نصًا لم يعد في المادة.", "ministry",
+                "rules", "detected", None, None, None))
     db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
                ("moj-1", "المحكمة العمالية - الرياض", "1", "1", "1445-01-01", "وزارة العدل", None, None, "https://moj.gov.sa/x"))
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-1", "labor-law", "77", "cites", "استنادا إلى المادة 77"))
@@ -67,13 +79,13 @@ def test_every_page_has_disclaimer_source_and_qarina(client):
 
 def test_amended_article_shows_current_text_flagged(client):
     html = client.get("/law/labor-law/77").text
-    assert "لسبب غير مشروع" in html and "دُمج آليًا" in html and "النص الأصلي" in html
+    assert "لسبب غير مشروع" in html and "طبّقناها آليًا" in html and "النص الأصلي" in html
     assert "يُستكمل" in html and "المحكمة العمالية" in html
 
 
 def test_unconsolidated_amendment_is_not_shown_as_current(client):
     html = client.get("/law/labor-law/109").text
-    assert "لم ندمج التعديل" in html
+    assert "لم نستطع دمج التعديل" in html
     assert "مدفوعة الأجر" in html  # the amendment wording is on the page
 
 
@@ -119,3 +131,12 @@ def test_mcp_query_tool_is_read_only_and_bounded():
     assert "error" in m.query("select * from pragma_table_info('laws')")
     assert m.query("with recursive c(x) as (select 1 union all select x+1 from c) select count(*) from c")["error"] == "interrupted"
     assert len(m.query("select slug from laws", 500)["rows"]) <= 200
+
+
+def test_issued_instrument_is_shown_right_under_the_text(client):
+    html = client.get("/law/labor-law/7").text
+    box = html.index("ما صدر تنفيذًا لهذه المادة")
+    assert html.index("يصدر الوزير لائحة للعمالة المنزلية. وتضع") < box < html.index("طبّقتها المحاكم")
+    assert "اللائحة التنفيذية لنظام العمل" in html[box:box + 3000] and "تطبق هذه اللائحة على المنشآت." in html[box:]
+    assert "لم نجد بعد القرار أو اللائحة الصادرة بها" in html  # the unlinked clause says so plainly
+    assert "نصًا لم يعد في المادة" not in html  # a clause of a superseded wording is not listed

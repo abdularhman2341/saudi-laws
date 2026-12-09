@@ -77,7 +77,7 @@ def test_precedents_from_judgment_text(tmp_path):
 def test_consolidate_whole_and_partial():
     from saudi_laws.consolidate import consolidate
     whole = {"text": "النص الأصلي", "amendments": ['عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/1) وتاريخ 1440/1/1هـ، لتكون بالنص الآتي: "يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس."']}
-    assert consolidate(whole) == ("يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس.", "auto_whole")
+    assert consolidate(whole) == ("يكون للهيئة رئيس تنفيذي يعين بقرار من المجلس.", "auto_ops")
     part = {"text": "x", "amendments": ['عُدلت الفقرة (ب) من هذه المادة لتكون بالنص الآتي: "ب- شيء آخر طويل بما يكفي للاختبار"']}
     assert consolidate(part) == (None, "needs_review")
     assert consolidate({"text": "y", "amendments": []}) == ("y", "original")
@@ -98,3 +98,25 @@ def test_committee_decision_cites(tmp_path):
     assert c["gstc"]["with_cites"] == 1
     p = json.loads((data / "precedents/gstc-0000.jsonl").read_text(encoding="utf-8"))
     assert p["date_hijri"] == "1441-03-05" and p["cites"][0]["article"] == "2"
+
+
+def test_apply_notes_partial_amendments():
+    """BOE notes applied in order: each operation must land exactly, or nothing is built."""
+    from saudi_laws.amend_ops import NotApplied, REPEALED, apply_notes
+    orig = "ينتهي عقد العمل في الأحوال الآتية:\n1 - إذا اتفق الطرفان.\n2 - بلوغ العامل ستين سنة.\n3 - القوة القاهرة."
+    notes = ['- عُدلت الفقرة (2) من هذه المادة لتكون بالنص الآتي: "بلوغ العامل سن التقاعد"',
+             '- وعدلت هذه المادة وذلك بإضافة فقرتين على النحو الآتي:\n\n"1 (مكرر)- الاستقالة"\n\n"4- إغلاق المنشأة نهائيًا"']
+    assert apply_notes(orig, notes, "74") == ("ينتهي عقد العمل في الأحوال الآتية:\n1 - إذا اتفق الطرفان.\n1 (مكرر)- الاستقالة"
+                                             "\n2 - بلوغ العامل سن التقاعد\n3 - القوة القاهرة.\n4- إغلاق المنشأة نهائيًا")
+    t = "توفر وحدة التوظيف خدماتها، وترتبط وحدات التوظيف بالوزارة."
+    assert apply_notes(t, ['وعدلت هذه المادة وذلك بإحلال كلمة "قنوات" محل كلمتي "وحدة" و "وحدات" أينما وردت في المادة'], "23") == \
+        "توفر قنوات التوظيف خدماتها، وترتبط قنوات التوظيف بالوزارة."
+    assert apply_notes("يصدر الوزير القرار.", ['وعدلت هذه المادة وذلك بإضافة عبارة "أو من ينيبه" بعد كلمة "الوزير".'], "x") == \
+        "يصدر الوزير أو من ينيبه القرار."
+    assert apply_notes("نص", ["- حُذفت هذه المادة وذلك بموجب المرسوم الملكي رقم (م / 5) وتاريخ 7 / 1 / 1442هـ."], "x") is REPEALED
+    with pytest.raises(NotApplied):  # the paragraph the note names is not in the text: never guess
+        apply_notes("1 - أ.\n2 - ب.", ['عدلت الفقرة (5) من هذه المادة لتكون بالنص الآتي: "جديد"'], "x")
+    with pytest.raises(NotApplied):  # the note quotes the new wording only in part
+        apply_notes("نص قديم طويل", ['عُدل صدر هذه المادة لتصبح بالنص الآتي: "يكون للهيئة رئيس..."'], "x")
+    with pytest.raises(NotApplied):  # the note names the amending decree but not the wording
+        apply_notes("نص", ["- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/9) وتاريخ 1397/3/24هـ."], "x")

@@ -28,6 +28,7 @@ from starlette.responses import HTMLResponse, PlainTextResponse, RedirectRespons
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
+from ..consolidate import CURRENT
 from .. import quality
 from ..normalize import normalize, normalize_with_map, search_key
 from ..store import Store, article_num
@@ -119,7 +120,7 @@ def changed_paras(current: str | None, original: str | None) -> set:
 
 env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html", "xml"]),
                   trim_blocks=True, lstrip_blocks=True)
-env.globals.update(changed_paras=changed_paras)
+env.globals.update(changed_paras=changed_paras, CURRENT=CURRENT)
 env.filters.update(chunks=lambda xs, n: [xs[i:i + n] for i in range(0, len(xs), n)], gdate=gdate, issued=issued, ar=ar, hijri=hijri, paras=paras, kind=lambda k: KIND_LABEL.get(k, k), the=lambda k: KIND_DEF.get(k, k), url=lambda s: quote(str(s)))
 
 
@@ -308,7 +309,7 @@ async def law_page(request: Request):
     if law["withheld"]:
         return render(request, "withheld.html", law=law, reason=quality.REASONS[law["withheld"]])
     arts = fix_labels(SITE.rows("""SELECT num, label, changed, status, consolidation, amendments != '[]' AS has_am,
-                        CASE WHEN consolidation IN ('auto_whole', 'qadha_edition') AND current_text IS NOT NULL
+                        CASE WHEN consolidation IN ('auto_ops', 'auto_whole', 'qadha_edition', 'added') AND current_text IS NOT NULL
                              THEN current_text ELSE text END AS body,
                         substr(coalesce(current_text, text), 1, 140) AS head
                         FROM articles WHERE law=? ORDER BY seq""", (slug,)))
@@ -361,6 +362,46 @@ def _clean_what(s: str) -> str:
     return s.strip(" :؛;\n").rstrip(".") + "."
 
 
+def _k(s: str) -> str:
+    return re.sub(r"[^\w]", "", normalize(s or ""))
+
+
+def issued_under(a: dict, linked: list[dict], pending: list[dict]) -> tuple[list[dict], list[dict]]:
+    """What was issued under this article, to show right under its text: one card per linked regulation or
+    decision (several delegation clauses can point at the same one), with its opening words; and the
+    delegation clauses of the wording in force that we have not linked yet."""
+    shown = a.get("current_text") if a.get("consolidation") in CURRENT else a.get("text")
+    shown_k = _k(shown or "")
+    cards: dict[str, dict] = {}
+    for d in linked:
+        c = cards.get(d["target_law"])
+        if not c:
+            meta = SITE.rows("""SELECT l.slug, l.title, l.kind, l.issued_hijri,
+                                       (SELECT count(*) FROM articles x WHERE x.law=l.slug) AS n
+                                FROM laws l WHERE l.slug=?""", (d["target_law"],))
+            if not meta or SITE.withheld.get(d["target_law"]):
+                continue
+            c = cards[d["target_law"]] = dict(meta[0], article=None, excerpt="", sentence=d["sentence"])
+            row = SITE.rows("SELECT num, label, text FROM articles WHERE law=? AND (? IS NULL OR num=?) ORDER BY seq LIMIT 1",
+                            (d["target_law"], d["target_article"], d["target_article"]))
+            if row:
+                c["excerpt"] = row[0]["text"]
+                if d["target_article"]:
+                    c["article"] = row[0]
+        if shown_k and _k(d["sentence"])[:60] in shown_k and _k(c["sentence"])[:60] not in shown_k:
+            c["sentence"] = d["sentence"]  # quote the clause of the wording in force
+    seen, todo = set(), []
+    if a.get("status") == "repealed" or a.get("consolidation") in ("repealed", "merged"):
+        pending = []  # an article no longer in force delegates nothing now
+    for d in pending:
+        k = _k(d["sentence"])[:60]
+        if k in seen or (shown_k and k not in shown_k):
+            continue  # a clause of a superseded wording, or a repeat
+        seen.add(k)
+        todo.append(d)
+    return list(cards.values()), todo
+
+
 async def article_page(request: Request):
     slug, num = request.path_params["slug"], request.path_params["num"]
     if SITE.withheld.get(slug):
@@ -403,9 +444,10 @@ async def article_page(request: Request):
     under_n = SITE.rows("SELECT count(*) n FROM laws WHERE parent=?", (slug,))[0]["n"]
     linked = [d for d in a["delegations"] if d["target_law"]]
     pending = [d for d in a["delegations"] if not d["target_law"]]
+    issued, pending_now = issued_under(a, linked, pending)
     jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
     return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a, jn=jn,
-                  history=history, linked=linked, pending=pending, under_n=under_n,
+                  history=history, linked=linked, pending=pending, under_n=under_n, issued=issued, pending_now=pending_now,
                   amend_note=amend_note, cur_year=cur_year, orig_year=orig_year)
 
 

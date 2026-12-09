@@ -69,17 +69,30 @@
   if (idx && lst && lst.scrollHeight > lst.clientHeight) lst.scrollTop = idx.offsetTop - lst.clientHeight / 3;
   var btn = document.getElementById('copy');
   if (!btn) return;
+  // نسخ للمذكرات: المادة ونصها بين قوسين ومصدر قصير، بلا روابط ولا علامات اتجاه خفية ولا حواشي الصفحة
+  function clean(x) {
+    return x.replace(/[​-‏‪-‮⁦-⁩﻿]/g, '').replace(/[ \t ]+/g, ' ').trim();
+  }
   btn.addEventListener('click', function () {
     var el = document.getElementById(cur === 'cur' ? 'art-cur' : 'art-orig');
-    var body = [].map.call(el.querySelectorAll('p'), function (p) { return p.innerText.trim(); }).join('\n');
-    var label = cur === 'cur' ? '' : ' (النص الأصلي قبل التعديل)';
-    var t = btn.dataset.law + '، ' + btn.dataset.label + label + '\n\n' + body +
-      '\n\nالمصدر: ' + btn.dataset.srcname + (btn.dataset.src ? '\n' + btn.dataset.src : '') +
-      '\nمن منصة الأنظمة السعودية: ' + location.href + '\nللاطلاع وليس استشارة قانونية.';
+    var ps = [].map.call(el.querySelectorAll('p'), function (p) {
+      var c = p.cloneNode(true); c.querySelectorAll('.am').forEach(function (n) { n.remove(); });
+      return clean(c.textContent);
+    }).filter(Boolean);
+    var head = btn.dataset.label + ' من ' + btn.dataset.law + (cur === 'cur' ? '' : ' (النص الأصلي قبل التعديل)') + ':';
+    var src = 'المصدر: ' + btn.dataset.srcname + (cur === 'cur' && btn.dataset.year ? '، النص بعد تعديل ' + btn.dataset.year + ' هـ' : '') + '.';
+    var t = head + '\n«' + ps.join('\n') + '»\n(' + src + ')';
+    var esc = function (x) { return x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+    var html = '<div dir="rtl" style="direction:rtl;text-align:justify">' + '<p dir="rtl"><b>' + esc(head) + '</b></p>' +
+      ps.map(function (x, i) { return '<p dir="rtl">' + (i === 0 ? '«' : '') + esc(x) + (i === ps.length - 1 ? '»' : '') + '</p>'; }).join('') +
+      '<p dir="rtl">(' + esc(src) + ')</p></div>';
     var s = document.getElementById('copied');
     function ok() { s.textContent = 'نُسخ النص مع مصدره.'; setTimeout(function () { s.textContent = ''; }, 2500); }
     function fail() { s.textContent = 'تعذّر النسخ. حدّد النص وانسخه يدويًا.'; }
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(ok, fail);
+    if (navigator.clipboard && window.isSecureContext && window.ClipboardItem) {
+      navigator.clipboard.write([new ClipboardItem({ 'text/plain': new Blob([t], { type: 'text/plain' }), 'text/html': new Blob([html], { type: 'text/html' }) })])
+        .then(ok, function () { navigator.clipboard.writeText(t).then(ok, fail); });
+    } else if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(ok, fail);
     else { var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (e) { fail(); } ta.remove(); }
   });
 })();

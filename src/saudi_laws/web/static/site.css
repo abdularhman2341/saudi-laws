@@ -258,6 +258,12 @@ section.block { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(-
 .deleg .flag { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 6px; background: var(--warn-bg); color: var(--warn); font-size: 13px; font-weight: 500; }
 .deleg .to { font-weight: 500; }
 .declink { display: inline-flex; align-items: center; min-height: 40px; font-weight: 500; }
+.inplace { margin: 22px 0 6px; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line-2); border-radius: var(--r); }
+.inplace h2 { font-size: 16px; font-weight: 700; margin: 0 0 10px; }
+.inplace .deleg li { padding: 12px 0; }
+.inplace .imeta { font-size: 14px; color: var(--ink-3); margin: 4px 0 0; }
+.inplace .imeta q { quotes: "«" "»"; }
+.inplace .quote { font-size: 16px; }
 .quote { font-family: var(--text); font-size: 17px; line-height: 1.9; color: var(--ink-2); margin: 4px 0 0; }
 details summary { cursor: pointer; color: var(--blue); min-height: 40px; display: flex; align-items: center; font-size: 15px; }
 .source dl, .facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 0; font-size: 16px; }
