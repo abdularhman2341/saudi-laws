@@ -96,9 +96,12 @@ def split_paras(text: str | None) -> list[str]:
 
 def paras(text: str | None, changed: set | None = None, note: str = "") -> Markup:
     html = []
-    for ptext in split_paras(text):
+    ps = split_paras(text)
+    if changed is not None and ps and all(_pkey(x) in changed for x in ps):
+        note = ""  # whole article amended: the state line above says it once
+    for ptext in ps:
         if changed is not None and _pkey(ptext) in changed:
-            html.append(f'<p class="amended">{escape(ptext)} <span class="am">{note}</span></p>')
+            html.append(f'<p class="amended">{escape(ptext)}{f' <span class="am">{note}</span>' if note else ''}</p>')
         else:
             html.append(f"<p>{escape(ptext)}</p>")
     return Markup("".join(html))
