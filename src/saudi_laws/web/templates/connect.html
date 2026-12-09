@@ -14,7 +14,7 @@
   <h2>في Claude Code أو أي عميل MCP</h2>
   <pre dir="ltr"><code>claude mcp add --transport http saudi-laws {{ (site_url or (request.base_url|string).rstrip('/')) }}/mcp</code></pre>
   <h2>الأدوات المتاحة</h2>
-  <dl class="facts"><dt dir="ltr">search_articles</dt><dd>بحث في نصوص المواد</dd><dt dir="ltr">get_article</dt><dd>المادة بنصها وتعديلاتها وإحالاتها وأحكامها</dd><dt dir="ltr">get_law</dt><dd>النظام وفهرسه وما صدر تحته</dd><dt dir="ltr">list_laws</dt><dd>قائمة الأنظمة واللوائح والقرارات</dd><dt dir="ltr">find_delegations</dt><dd>الإحالات إلى لوائح وقرارات</dd><dt dir="ltr">find_precedents</dt><dd>الأحكام المنشورة التي تستشهد بمادة</dd><dt dir="ltr">get_precedent</dt><dd>حكم واحد والمواد التي طبّقها</dd></dl>
+  <dl class="facts"><dt dir="ltr">search_articles</dt><dd>بحث في نصوص المواد</dd><dt dir="ltr">get_article</dt><dd>المادة بنصها وتعديلاتها وإحالاتها وأحكامها</dd><dt dir="ltr">get_law</dt><dd>النظام وفهرسه واللوائح والقرارات المرتبطة به</dd><dt dir="ltr">list_laws</dt><dd>قائمة الأنظمة واللوائح والقرارات</dd><dt dir="ltr">find_delegations</dt><dd>الإحالات إلى لوائح وقرارات</dd><dt dir="ltr">find_precedents</dt><dd>الأحكام المنشورة التي تستشهد بمادة</dd><dt dir="ltr">get_precedent</dt><dd>حكم واحد والمواد التي طبّقها</dd></dl>
   <p class="state warn">ما يكتبه النموذج مسؤوليته وليس نصًا رسميًا. راجع المادة ومصدرها قبل الاعتماد عليها.</p>
 </main>
 {% endblock %}

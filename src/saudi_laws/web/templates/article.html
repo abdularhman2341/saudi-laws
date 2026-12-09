@@ -7,7 +7,7 @@
 {% block body %}
 {% include "_lawhead.html" %}
 <nav class="tabs" aria-label="أقسام النظام"><div class="wrap">
-  <ul><li><a href="/law/{{ law.slug|url }}">فهرس {{ law.kind|the }}</a></li>{% if under_n %}<li><a href="/law/{{ law.slug|url }}#h-under">ما صدر تحته</a></li>{% endif %}</ul>
+  <ul><li><a href="/law/{{ law.slug|url }}">فهرس {{ law.kind|the }}</a></li>{% if under_n %}<li><a href="/law/{{ law.slug|url }}#h-under">اللوائح والقرارات</a></li>{% endif %}</ul>
   <div class="pager">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev">→ {{ (prev_a|lab)|truncate(28, True, '…') }}</a>{% endif %}{% if next_a %}<a href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next">{{ (next_a|lab)|truncate(28, True, '…') }} ←</a>{% endif %}</div>
 </div></nav>
 <div class="wrap">
