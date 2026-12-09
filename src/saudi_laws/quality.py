@@ -12,8 +12,11 @@ until the text is re-extracted and checked by a person.
 
 from __future__ import annotations
 
+import json
+import os
 import re
 import sqlite3
+import sys
 from functools import lru_cache
 
 _AR = "ء-ي"
@@ -52,8 +55,28 @@ def scan(db: sqlite3.Connection) -> dict[str, str]:
     return out
 
 
+def _cache_path(db_path: str) -> str:
+    return db_path + ".quality.json"
+
+
+def _cached(db_path: str) -> dict | None:
+    """The scan takes seconds on a small server, so the image computes it once at build time
+    (`python -m saudi_laws.quality <db>`) and the site starts without it. Ignored if older than the db."""
+    p = _cache_path(db_path)
+    try:
+        if os.path.getmtime(p) >= os.path.getmtime(db_path):
+            with open(p, encoding="utf-8") as f:
+                return json.load(f)
+    except (OSError, ValueError):
+        pass
+    return None
+
+
 @lru_cache(maxsize=4)
 def withheld_for(db_path: str) -> dict[str, str]:
+    c = _cached(db_path)
+    if c is not None:
+        return dict(c["withheld"])
     db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
     try:
         return scan(db)
@@ -70,6 +93,9 @@ def display_title(title: str) -> str:
 def ocr_for(db_path: str) -> frozenset[str]:
     """Records whose text came from OCR of a scanned PDF: the OCR leaves bidi marks (U+200E/U+200F) behind.
     Their text stays visible but carries a warning, since OCR can swap letters."""
+    c = _cached(db_path)
+    if c is not None:
+        return frozenset(c["ocr"])
     db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
     try:
         marks: dict[str, int] = {}
@@ -80,3 +106,16 @@ def ocr_for(db_path: str) -> frozenset[str]:
         return frozenset(k for k, m in marks.items() if m * 1000 > size[k] * 1)
     finally:
         db.close()
+
+
+def precompute(db_path: str) -> str:
+    withheld_for.cache_clear(); ocr_for.cache_clear()
+    data = {"withheld": withheld_for(db_path), "ocr": sorted(ocr_for(db_path))}
+    out = _cache_path(db_path)
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    return out
+
+
+if __name__ == "__main__":
+    print(precompute(sys.argv[1]))
