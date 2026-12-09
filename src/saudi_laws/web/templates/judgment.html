@@ -14,7 +14,7 @@
   <section class="block" aria-labelledby="h-c" style="margin-top:12px">
     <h2 id="h-c">المواد التي استشهد بها ({{ p.cites|length|ar }})</h2>
     <p class="lawmeta">الربط آلي من نص الحكم ولم يراجعه أحد بعد.</p>
-    <ol class="deleg">{% for c in p.cites %}<li><a class="declink" href="/law/{{ c.law|url }}{% if c.num %}/{{ c.num|url }}{% endif %}">{{ c.label or '' }}{% if c.label %} من {% endif %}{{ c.law_title }}</a>{% if c.quote %}<p class="quote">…{{ c.quote }}…</p>{% endif %}</li>{% endfor %}</ol>
+    <ol class="deleg">{% for c in p.cites %}<li><a class="declink" href="/law/{{ c.law|url }}{% if c.num %}/{{ c.num|url }}{% endif %}">{% if c.num %}{{ c|lab }} من {% endif %}{{ c.law_title }}</a>{% if c.quote %}<p class="quote">…{{ c.quote }}…</p>{% endif %}</li>{% endfor %}</ol>
   </section>
   <section class="block source">
     <h2>المصدر</h2>

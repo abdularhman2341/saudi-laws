@@ -12,7 +12,7 @@
       <label class="opt"><input type="radio" name="type" value="{{ v }}"{% if (form.get('type') or 'text') == v %} checked{% endif %}> {{ t }}</label>
       {% endfor %}
     </fieldset>
-    <label for="details">وش الخطأ؟</label>
+    <label for="details">ما الخطأ؟ صِفه باختصار</label>
     <textarea id="details" name="details" rows="6" required placeholder="مثال: الفقرة (ب) عُدّلت بالمرسوم م/٦٦ والنص هنا هو القديم.">{{ form.get('details','') }}</textarea>
     <label for="email">بريدك (اختياري، لنرد عليك)</label>
     <input id="email" name="email" type="email" dir="ltr" value="{{ form.get('email','') }}">

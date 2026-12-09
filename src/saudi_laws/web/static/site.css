@@ -365,3 +365,4 @@ footer .flinks .from { margin: 0 auto 0 0; display: inline-flex; align-items: ce
   .text { font-size: 22px; }
   .home-search h1 { font-size: 34px; }
 }
+.text p { margin: 0 0 .6em; }

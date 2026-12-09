@@ -125,6 +125,7 @@ class Site:
         self.store = Store(db_path)
         self.db = self.store.db
         self.withheld = quality.withheld_for(str(db_path))
+        self.ocr = quality.ocr_for(str(db_path))
 
     def rows(self, sql, args=()):
         return [dict(r) for r in self.db.execute(sql, args)]
@@ -155,6 +156,7 @@ class Site:
         law = r[0]
         law["title"] = quality.display_title(law["title"])
         law["withheld"] = self.withheld.get(slug)
+        law["ocr"] = slug in self.ocr
         if law["withheld"] == "placeholder":
             law["title"] = "وثيقة عنوانها قيد المراجعة"
         law["instruments"] = json.loads(law["instruments"] or "null") or []
@@ -179,6 +181,40 @@ def source_name(url: str | None) -> str:
 
 
 env.filters["source_name"] = source_name
+
+
+_HEAD = re.compile(r"(الفصل|الباب|الفرع|القسم|تمهيد|أحكام عامة|التعريفات)")
+
+
+def article_label(row) -> str:
+    """One way to name an article everywhere: «المادة السابعة» or «المادة ٤٧»."""
+    lab = (row.get("label") or "").strip()
+    num = str(row.get("num") or row.get("article") or "")
+    if lab and "ماد" in lab:
+        lab = re.sub(r"\s*[:：]\s*[\d٠-٩]*\s*$", "", lab)   # «المادة العاشرة بعد المائة: ٥٠» (page number leak)
+        return ar(lab)
+    if lab and not _HEAD.search(lab) and lab.startswith("ال"):
+        return "المادة " + lab          # «التاسعة عشرة» → «المادة التاسعة عشرة»
+    if num.isdigit() and int(num) < len(_ORD):
+        return "المادة " + _ORD[int(num)]
+    return "المادة " + ar(num.replace("-", " "))
+
+
+def count_noun(n: int, one: str, two: str, few: str, many: str) -> str:
+    """Arabic number agreement: ١ مادة، مادتان، ٣ مواد، ١١ مادة."""
+    if n == 1:
+        return one
+    if n == 2:
+        return two
+    if 3 <= n % 100 <= 10:
+        return f"{ar(n)} {few}"
+    return f"{ar(n)} {many}"
+
+
+STATUS_LABEL = {"جاري العمل على النظام": "قيد التحديث في المصدر", "لاغي": "ملغى", "مشروع": "مشروع لم يصدر"}
+env.filters["st"] = lambda v: STATUS_LABEL.get(v, v)
+env.filters["lab"] = article_label
+env.filters["mawad"] = lambda n: count_noun(int(n or 0), "مادة واحدة", "مادتان", "مواد", "مادة")
 
 
 def render(request: Request, name: str, status: int = 200, cache: int = 600, **ctx) -> HTMLResponse:
@@ -315,7 +351,8 @@ def _split_amend(note: str) -> tuple[str, str]:
 
 def _clean_what(s: str) -> str:
     s = re.sub(r"[؛;,،]?\s*(?:لت?كون|ليكون|لتصبح|ليصبح)\s+(?:بالنص|كالآتي|كالتالي|على النحو).*$", "", s.strip(), flags=re.S)
-    return s.strip(" :؛;\n") + "."
+    s = re.sub(r"^[\s\-–—•*]+", "", s.strip())
+    return s.strip(" :؛;\n").rstrip(".") + "."
 
 
 async def article_page(request: Request):
@@ -510,12 +547,13 @@ async def search(request: Request):
     groups: dict[str, dict] = {}
     for r in rows:
         g = groups.setdefault(r["law"], {"law": r["law"], "title": r["law_title"], "kind": r["kind"],
-                                         "status": r["law_status"], "hits": [], "n": 0})
+                                         "status": r["law_status"], "hits": [], "n": 0, "first": len(groups)})
         g["n"] += 1
         if len(g["hits"]) < 4:
             g["hits"].append(r)
     groups_list = list(groups.values())
-    groups_list.sort(key=lambda g: (g["kind"] != "law", -g["n"]))
+    # laws before regulations and decisions; in force first; then the best-matching text, not the most hits
+    groups_list.sort(key=lambda g: (g["kind"] != "law", g["status"] != "ساري", g["first"]))
     if not rows and not named:
         inbox.log_miss(q)
     return render(request, "results.html", q=q, kind=kind, groups=groups_list[:25], kcounts=counts,

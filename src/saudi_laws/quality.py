@@ -64,3 +64,19 @@ def withheld_for(db_path: str) -> dict[str, str]:
 def display_title(title: str) -> str:
     """Drop fetcher suffixes such as « |HRSD»."""
     return re.sub(r"\s*\|\s*[A-Z]{2,}\s*$", "", title).strip()
+
+
+@lru_cache(maxsize=4)
+def ocr_for(db_path: str) -> frozenset[str]:
+    """Records whose text came from OCR of a scanned PDF: the OCR leaves bidi marks (U+200E/U+200F) behind.
+    Their text stays visible but carries a warning, since OCR can swap letters."""
+    db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+    try:
+        marks: dict[str, int] = {}
+        size: dict[str, int] = {}
+        for law, text in db.execute("SELECT law, coalesce(text, '') FROM articles"):
+            marks[law] = marks.get(law, 0) + text.count("\u200e") + text.count("\u200f")
+            size[law] = size.get(law, 0) + len(text)
+        return frozenset(k for k, m in marks.items() if m * 1000 > size[k] * 1)
+    finally:
+        db.close()

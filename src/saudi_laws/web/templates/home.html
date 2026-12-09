@@ -22,10 +22,10 @@
 </div>
 <div class="wrap cols">
   <section aria-labelledby="h-br"><h2 id="h-br">تصفّح الأنظمة</h2>
-    <ul class="list">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}<li><a href="/laws"><span>كل الأنظمة</span><span class="meta">←</span></a></li></ul>
+    <ul class="list">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}<li><a href="/laws"><span>كل الأنظمة</span><span class="meta">←</span></a></li></ul>
   </section>
   <section aria-labelledby="h-j"><h2 id="h-j">أحدث الأحكام المنشورة</h2>
-    <ul class="list jlist">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><span><b>{{ p.court }}</b><small>{{ p.date_hijri|hijri }}{% if p.law_title %} · طبّق {{ p.label or ('المادة ' ~ p.num) }} من {{ p.law_title }}{% endif %}</small></span></a></li>{% endfor %}<li><a href="/judgments"><span>كل الأحكام</span><span class="meta">←</span></a></li></ul>
+    <ul class="list jlist">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><span><b>{{ p.court }}</b><small>{{ p.date_hijri|hijri }}{% if p.law_title %} · طبّق {{ p|lab }} من {{ p.law_title }}{% endif %}</small></span></a></li>{% endfor %}<li><a href="/judgments"><span>كل الأحكام</span><span class="meta">←</span></a></li></ul>
   </section>
 </div>
 <div class="wrap" style="padding-bottom:40px">
