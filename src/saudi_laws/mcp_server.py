@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import argparse
 import os
+import sqlite3
+import threading
 from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
@@ -91,6 +93,72 @@ def find_precedents(law: str, article: str | None = None, court: str | None = No
 def get_precedent(precedent_id: str) -> dict:
     """A published judgment: court, date, publication, principle, and the articles it applies."""
     return store().get_precedent(precedent_id) or {"error": f"no precedent '{precedent_id}'"}
+
+
+SCHEMA = """laws(slug, title, kind law|executive_regulation|rules|decision, issuer, status, issued_hijri, parent, source_url)
+articles(law→laws.slug, num, seq, label, text, current_text, status, amendments JSON)
+delegations(id, law, num, phrase, sentence, delegate, instrument, status detected|linked|verified|not_issued, target_law, target_article)
+links(from_law, from_num, to_law, to_num, relation implements|related, status linked|verified)
+precedents(id, court, case_no, judgment_no, date_hijri, publication, principle, summary, source_url)
+precedent_cites(precedent→precedents.id, law, num, relation, quote)
+amendment_refs(law, num, note, kind rd|cm, number, date, target)
+articles_fts(law, num, key)  -- FTS5 over normalised text: WHERE articles_fts MATCH '"كلمة"*'"""
+
+_READ_ONLY = {sqlite3.SQLITE_SELECT, sqlite3.SQLITE_READ, sqlite3.SQLITE_FUNCTION, sqlite3.SQLITE_RECURSIVE}
+_qdb: sqlite3.Connection | None = None
+_qlock = threading.Lock()   # one query at a time: the step budget belongs to one connection
+
+
+def _query_db() -> sqlite3.Connection:
+    global _qdb
+    if _qdb is None:
+        path = os.environ.get("SAUDI_LAWS_DB", "build/saudi-laws.db")
+        _qdb = sqlite3.connect(f"file:{path}?mode=ro", uri=True, check_same_thread=False)
+        _qdb.execute("PRAGMA query_only=1")
+        _qdb.set_authorizer(lambda action, *_: sqlite3.SQLITE_OK if action in _READ_ONLY else sqlite3.SQLITE_DENY)
+    return _qdb
+
+
+@mcp.tool()
+def query(sql: str, limit: int = 100) -> dict:
+    """Read-only SQL (SQLite) over the whole dataset, for questions the other tools do not cover:
+    counts, joins, «which laws delegate to the minister without a linked decision», and so on.
+    One SELECT statement; at most 200 rows; long cells are cut at 1,500 characters; heavy queries are stopped.
+    Tables:
+    """ + SCHEMA
+    sql = sql.strip().rstrip(";")
+    if not sql.lower().startswith(("select", "with")) or ";" in sql:
+        return {"error": "one SELECT (or WITH … SELECT) statement only"}
+    limit = max(1, min(int(limit), 200))
+    with _qlock:
+        return _run(_query_db(), sql, limit)
+
+
+def _run(db: sqlite3.Connection, sql: str, limit: int) -> dict:
+    steps = [0]
+
+    def budget() -> int:
+        steps[0] += 1
+        return 1 if steps[0] > 4000 else 0     # × 1,000 VM steps ≈ a few seconds
+
+    db.set_progress_handler(budget, 1000)
+    try:
+        cur = db.execute(sql)
+        cols = [c[0] for c in cur.description or []]
+        rows = cur.fetchmany(limit + 1)
+    except sqlite3.Error as e:
+        return {"error": str(e)}
+    finally:
+        db.set_progress_handler(None, 0)
+    withheld = _withheld()
+    keyed = [i for i, c in enumerate(cols) if c in ("law", "slug", "target_law", "from_law", "to_law")]
+    out = []
+    for r in rows[:limit]:
+        if any(r[i] in withheld for i in keyed):
+            continue                            # garbled source text stays hidden here too
+        out.append({c: (v[:1500] + "…" if isinstance(v, str) and len(v) > 1500 else v) for c, v in zip(cols, r)})
+    return {"columns": cols, "rows": out, "truncated": len(rows) > limit,
+            "note": "Links and citations are matched automatically unless status is 'verified'."}
 
 
 def main() -> None:

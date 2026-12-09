@@ -109,3 +109,13 @@ def test_garbled_pdf_text_is_withheld():
     assert not garbled(["المادة الأولى: يسمى هذا النظام نظام العمل، والمراجعة والمحاسبة"])
     assert placeholder("SOCPA file f48a (to verify)") and not placeholder("نظام العمل")
     assert display_title("ضوابط الإعلان |HRSD") == "ضوابط الإعلان"
+
+
+def test_mcp_query_tool_is_read_only_and_bounded():
+    from saudi_laws import mcp_server as m
+    assert m.query("select count(*) n from laws")["rows"][0]["n"] > 0
+    assert "error" in m.query("delete from laws")
+    assert "error" in m.query("select 1; drop table laws")
+    assert "error" in m.query("select * from pragma_table_info('laws')")
+    assert m.query("with recursive c(x) as (select 1 union all select x+1 from c) select count(*) from c")["error"] == "interrupted"
+    assert len(m.query("select slug from laws", 500)["rows"]) <= 200
