@@ -9,4 +9,5 @@ RUN pip install --no-cache-dir .
 COPY data ./data
 RUN saudi-laws build && rm -rf data
 EXPOSE 8000
-CMD ["saudi-laws-web", "--port", "8000"]
+# Render tells the service which port to use in $PORT (10000 by default) and scans for it at start; 8000 is the local fallback.
+CMD ["sh", "-c", "exec saudi-laws-web --port ${PORT:-8000}"]
