@@ -11,11 +11,11 @@
       <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li aria-current="page">{{ title }}</li></ol></nav>
       <article class="article" id="article">
         <h1 class="doctitle">{{ title }}</h1>
+        <div class="tsize tsize-inline" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div>
         {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
         {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
         {% if a.status == 'repealed' %}
-          <p class="state warn">هذه المادة ملغاة. نعرض نصها كما كان للاطلاع فقط.</p>
-          <div class="text" id="art-cur">{{ a.text|paras }}</div>
+          <p class="state warn">هذه المادة ملغاة. نعرض نصها كما كان للاطلاع فقط.</p><div class="text" id="art-cur">{{ a.text|paras }}</div>
         {% elif has_cur %}
           {% set last = history[-1] if history else none %}
           <p class="state warn" id="state" data-cur="{% if a.consolidation == 'qadha_edition' %}النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.{% else %}نص ساري بعد آخر تعديل، دُمج آليًا من نص التعديل في المصدر ولم يراجعه أحد بعد.{% endif %}" data-orig="النص الأصلي كما صدر، قبل التعديل. ليس النص الساري.">{% if a.consolidation == 'qadha_edition' %}النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.{% else %}نص ساري بعد آخر تعديل، دُمج آليًا من نص التعديل في المصدر ولم يراجعه أحد بعد.{% endif %}</p>
@@ -88,6 +88,7 @@
       <nav class="endpager" aria-label="المادة السابقة والتالية">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev"><small>→ السابقة</small>{{ prev_a|lab }}</a>{% else %}<span></span>{% endif %}{% if next_a %}<a class="nx" href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next"><small>التالية ←</small>{{ next_a|lab }}</a>{% endif %}</nav>
     </main>
     <aside class="rail" aria-label="عن هذه المادة"><div class="railwrap">
+  <div class="railbox"><div class="tsize" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div></div>
       <div class="railbox"><p class="railh">في هذه الصفحة</p>
         <ul class="toc"><li><a href="#main">نص المادة</a></li>{% if history %}<li><a href="#h-hist">سجل التعديلات</a></li>{% endif %}{% if a.implementing_articles %}<li><a href="#h-impl">ما يقابلها في اللائحة</a></li>{% endif %}{% if linked or pending %}<li><a href="#h-deleg">تحيل إلى</a></li>{% endif %}<li><a href="#h-courts">طبّقتها المحاكم</a></li><li><a href="#h-src">المصدر</a></li></ul>
       </div>
@@ -105,4 +106,5 @@
     </div></aside>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=4" defer></script>{% endblock %}
+{% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}/{{ a.num|url }}" data-sub="{{ title }}"></span>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=6" defer></script>{% endblock %}

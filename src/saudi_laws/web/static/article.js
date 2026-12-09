@@ -1,4 +1,29 @@
 (function () {
+  // حجم الخط
+  var steps = [0.85, 1, 1.15, 1.3, 1.5], root = document.documentElement;
+  var tsCur = parseFloat(getComputedStyle(root).getPropertyValue('--ts')) || 1;
+  var ar = function (n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+  function paint() {
+    var i = steps.indexOf(tsCur);
+    document.querySelectorAll('.tsize').forEach(function (g) {
+      g.querySelector('.tsval').textContent = ar(Math.round(tsCur * 100)) + '٪';
+      g.querySelector('[data-ts="-1"]').disabled = i <= 0;
+      g.querySelector('[data-ts="1"]').disabled = i >= steps.length - 1;
+    });
+  }
+  if (steps.indexOf(tsCur) < 0) tsCur = 1;
+  document.querySelectorAll('.tsb').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var i = steps.indexOf(tsCur) + parseInt(b.getAttribute('data-ts'), 10);
+      if (i < 0 || i >= steps.length) return;
+      tsCur = steps[i]; root.style.setProperty('--ts', tsCur);
+      try { localStorage.setItem('ts', tsCur); } catch (e) {}
+      paint();
+  document.addEventListener('prefs-cleared', function () { tsCur = 1; paint(); });
+    });
+  });
+  paint();
+
   var tg = document.querySelector('.lntoggle'), nav = document.querySelector('.lawnav');
   if (tg && nav) tg.addEventListener('click', function () {
     var open = nav.classList.toggle('open');

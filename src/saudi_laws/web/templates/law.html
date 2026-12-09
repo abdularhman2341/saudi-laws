@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ law.title }} · الأنظمة السعودية{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=4" defer></script>{% endblock %}
+{% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}"></span>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=6" defer></script>{% endblock %}
 {% block desc %}{{ law.title }} بنصه ومصدره الرسمي{% if law.n %}، {{ law.n|mawad }}{% endif %}، مع اللوائح والقرارات المرتبطة به.{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&page={{ request.url.path|url }}{% endblock %}
 {% block body %}
@@ -25,10 +26,12 @@
   <section class="sec" aria-labelledby="h-idx">
   {% if as_text %}
     <h2 id="h-idx">النص</h2>
+    <div class="tsize tsize-inline" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div>
     <div class="text dectext">{% for f in full %}{% if full|length > 1 and f.label %}<h3 class="sub">{{ f.label }}</h3>{% endif %}{{ f.text|paras }}{% endfor %}</div>
     <div class="toolbar"><a class="btn ghost" href="/report?law={{ law.slug|url }}&page={{ request.url.path|url }}">بلّغ عن خطأ في هذا النص</a></div>
   {% else %}
     <h2 id="h-idx">المواد</h2>
+    <div class="tsize tsize-inline" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div>
     <form role="search" class="lawsearch" action="/law/{{ law.slug|url }}#h-idx">
       <label for="lq" class="sr">كلمة أو رقم مادة في {{ law.title }}</label>
       <input id="lq" name="q" type="search" value="{{ q }}" placeholder="صفّ المواد بكلمة أو رقم، وEnter للبحث" data-filter="idx">
@@ -69,6 +72,7 @@
   </section>
 </main>
 <aside class="rail" aria-label="عن {{ law.title }}"><div class="railwrap">
+  <div class="railbox"><div class="tsize" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div></div>
   <div class="railbox"><p class="railh">في هذه الصفحة</p>
     <ul class="toc"><li><a href="#h-idx">{% if as_text %}النص{% else %}المواد{% endif %}</a></li>{% if under %}<li><a href="#h-under">اللوائح والقرارات</a></li>{% endif %}<li><a href="#h-src">المصدر</a></li>{% if jn %}<li><a href="/judgments?law={{ law.slug|url }}">الأحكام التي طبّقته</a></li>{% endif %}</ul>
   </div>
