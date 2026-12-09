@@ -14,7 +14,7 @@
   {% if law_title %}<p class="state plain">الأحكام التي طبّقت {{ law_title }}. <a href="/judgments{% if court %}?court={{ court|url }}{% endif %}">كل الأنظمة</a></p>
   {% else %}<p class="chips"><span>الأكثر تطبيقًا:</span>{% for t in top_laws %}<a href="/judgments?law={{ t.law|url }}">{{ t.title }} <small>{{ t.n|ar }}</small></a>{% endfor %}</p>{% endif %}
   {% if rows %}
-  <ul class="list jlist">{% for p in rows %}<li><a href="/judgment/{{ p.id|url }}"><span><b>{{ p.court }}</b><small>{{ p.date_hijri|hijri }}{% if p.law_title %} · طبّق {{ p|lab }} من {{ p.law_title }}{% endif %}</small>{% if p.quote %}<em>…{{ p.quote|truncate(180, True, '…') }}</em>{% endif %}</span></a></li>{% endfor %}</ul>
+  <ul class="list jlist">{% for p in rows %}<li><a href="/judgment/{{ p.id|url }}"><span><b>{{ p.court }}</b><small>{{ p.date_hijri|hijri }}{% if p.law_title %}، طبّق {{ p|lab }} من {{ p.law_title }}{% endif %}</small>{% if p.quote %}<em>…{{ p.quote|truncate(180, True, '…') }}</em>{% endif %}</span></a></li>{% endfor %}</ul>
   {% else %}<p class="empty" style="font-size:18px">لم نجد أحكامًا بهذا البحث{% if court %} في المحكمة {{ court }}{% endif %}. جرّب كلمة أخرى أو <a href="/judgments">كل الأحكام</a>.</p>{% endif %}
   {% set base = '?court=' ~ (court|url) ~ '&law=' ~ (law|url) ~ '&q=' ~ (q|url) %}
   <nav class="endpager">{% if page > 1 %}<a href="/judgments{{ base }}&page={{ page-1 }}" rel="prev">→ السابق</a>{% else %}<span></span>{% endif %}{% if rows|length == 30 %}<a href="/judgments{{ base }}&page={{ page+1 }}" rel="next">التالي ←</a>{% endif %}</nav>

@@ -1,4 +1,10 @@
 (function () {
+  var tg = document.querySelector('.lntoggle'), nav = document.querySelector('.lawnav');
+  if (tg && nav) tg.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    tg.setAttribute('aria-expanded', open ? 'true' : 'false');
+    tg.textContent = open ? 'إغلاق' : 'الفهرس';
+  });
   var cur = 'cur';
   var st = document.getElementById('state');
   document.querySelectorAll('.vswitch .v').forEach(function (b) {
@@ -12,7 +18,8 @@
     });
   });
   var idx = document.querySelector('#artindex [aria-current="true"]');
-  if (idx && idx.scrollIntoView) { var ol = document.getElementById('artindex'); ol.scrollTop = idx.offsetTop - ol.offsetTop - 120; }
+  var lst = document.getElementById('artindex');
+  if (idx && lst && lst.scrollHeight > lst.clientHeight) lst.scrollTop = idx.offsetTop - lst.clientHeight / 3;
   var btn = document.getElementById('copy');
   if (!btn) return;
   btn.addEventListener('click', function () {

@@ -98,7 +98,7 @@ def paras(text: str | None, changed: set | None = None, note: str = "") -> Marku
     html = []
     ps = split_paras(text)
     if changed is not None and ps and all(_pkey(x) in changed for x in ps):
-        note = ""  # whole article amended: the state line above says it once
+        changed = None  # whole article amended: the state line above says it once, no per-paragraph marks
     for ptext in ps:
         if changed is not None and _pkey(ptext) in changed:
             html.append(f'<p class="amended">{escape(ptext)}{f' <span class="am">{note}</span>' if note else ''}</p>')
@@ -120,7 +120,7 @@ def changed_paras(current: str | None, original: str | None) -> set:
 env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html", "xml"]),
                   trim_blocks=True, lstrip_blocks=True)
 env.globals.update(changed_paras=changed_paras)
-env.filters.update(gdate=gdate, issued=issued, ar=ar, hijri=hijri, paras=paras, kind=lambda k: KIND_LABEL.get(k, k), the=lambda k: KIND_DEF.get(k, k), url=lambda s: quote(str(s)))
+env.filters.update(chunks=lambda xs, n: [xs[i:i + n] for i in range(0, len(xs), n)], gdate=gdate, issued=issued, ar=ar, hijri=hijri, paras=paras, kind=lambda k: KIND_LABEL.get(k, k), the=lambda k: KIND_DEF.get(k, k), url=lambda s: quote(str(s)))
 
 
 class Site:
@@ -326,7 +326,7 @@ async def law_page(request: Request):
     as_text = law["kind"] != "law" and len(arts) <= 3
     full = SITE.rows("SELECT num, label, text FROM articles WHERE law=? ORDER BY seq", (slug,)) if as_text else []
     jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
-    return render(request, "law.html", law=law, arts=arts, under=under, amends=amends, linked=linked, jn=jn,
+    return render(request, "law.html", law=law, arts=arts, seqs=arts, under=under, under_n=len(under), amends=amends, linked=linked, jn=jn,
                   q=q, hits=hits, as_text=as_text, full=full,
                   amended=sum(1 for a in arts if a["changed"]), repealed=sum(1 for a in arts if a["status"] == "repealed"))
 
@@ -400,7 +400,8 @@ async def article_page(request: Request):
     under_n = SITE.rows("SELECT count(*) n FROM laws WHERE parent=?", (slug,))[0]["n"]
     linked = [d for d in a["delegations"] if d["target_law"]]
     pending = [d for d in a["delegations"] if not d["target_law"]]
-    return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a,
+    jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
+    return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a, jn=jn,
                   history=history, linked=linked, pending=pending, under_n=under_n,
                   amend_note=amend_note, cur_year=cur_year, orig_year=orig_year)
 

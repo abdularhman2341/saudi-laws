@@ -5,22 +5,12 @@
 {% block desc %}{{ title }} من {{ law.title }}: {{ (a.current_text or a.text)|truncate(140, True, '…') }}{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&num={{ a.num|url }}{% endblock %}
 {% block body %}
-{% include "_lawhead.html" %}
-<nav class="tabs" aria-label="أقسام النظام"><div class="wrap">
-  <ul><li><a href="/law/{{ law.slug|url }}">فهرس {{ law.kind|the }}</a></li>{% if under_n %}<li><a href="/law/{{ law.slug|url }}#h-under">اللوائح والقرارات</a></li>{% endif %}</ul>
-  <div class="pager">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev">→ {{ (prev_a|lab)|truncate(28, True, '…') }}</a>{% endif %}{% if next_a %}<a href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next">{{ (next_a|lab)|truncate(28, True, '…') }} ←</a>{% endif %}</div>
-</div></nav>
-<div class="wrap">
-  <div class="layout">
-    <aside class="side" aria-label="فهرس المواد">
-      <nav class="index" aria-label="مواد {{ law.title }}">
-        <h2>مواد {{ law.kind|the }}</h2>
-        <ol id="artindex">{% for s in seqs %}<li><a href="/law/{{ law.slug|url }}/{{ s.num|url }}"{% if s.num == a.num %} aria-current="true"{% endif %}>{{ s|lab }}</a></li>{% endfor %}</ol>
-      </nav>
-    </aside>
-    <main class="main" id="main">
+<div class="shell">
+{% include "_lawnav.html" %}
+    <main class="doc" id="main">
+      <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li aria-current="page">{{ title }}</li></ol></nav>
       <article class="article" id="article">
-        <h1 class="num">{{ title }}</h1>
+        <h1 class="doctitle">{{ title }}</h1>
         {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
         {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
         {% if a.status == 'repealed' %}
@@ -43,7 +33,7 @@
           <p class="state ok">{% if law.source_url and 'boe.gov.sa' in law.source_url %}نص ساري. لا يذكر المصدر تعديلًا على هذه المادة.{% else %}النص كما نشره المصدر.{% endif %}</p>
           <div class="text" id="art-cur">{{ a.text|paras }}</div>
         {% endif %}
-        <button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}">انسخ النص مع مصدره</button><span class="copied" id="copied" role="status" aria-live="polite"></span>
+        <div class="toolbar"><button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}">انسخ النص مع مصدره</button><a class="btn ghost" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a><span class="copied" id="copied" role="status" aria-live="polite"></span></div>
       </article>
 
       {% if history %}
@@ -94,11 +84,9 @@
           {% if law.fetched_at %}<dt>تاريخ الجلب</dt><dd>{{ law.fetched_at|gdate }}</dd>{% endif %}
           {% if law.source_url %}<dt>الصفحة</dt><dd><a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.title|truncate(40, True, '…') }} في موقع {{ law.source_url|source_name }}</a></dd>{% endif %}
         </dl>
-        <p><a class="btn ghost" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ في هذه المادة</a></p>
       </section>
-      <nav class="endpager" aria-label="المادة السابقة والتالية">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev">→ {{ (prev_a|lab)|truncate(24, True, '…') }}</a>{% else %}<span></span>{% endif %}{% if next_a %}<a href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next">{{ (next_a|lab)|truncate(24, True, '…') }} ←</a>{% endif %}</nav>
+      <nav class="endpager" aria-label="المادة السابقة والتالية">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev"><small>→ السابقة</small>{{ prev_a|lab }}</a>{% else %}<span></span>{% endif %}{% if next_a %}<a class="nx" href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next"><small>التالية ←</small>{{ next_a|lab }}</a>{% endif %}</nav>
     </main>
-  </div>
 </div>
 {% endblock %}
-{% block scripts %}<script src="/static/article.js?v=2" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=3" defer></script>{% endblock %}
