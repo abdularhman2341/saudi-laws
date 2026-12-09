@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% block title %}أحكام {{ a.label }} · {{ law.title }} · الأنظمة السعودية{% endblock %}
+{% block title %}أحكام {{ a|lab }} · {{ law.title }} · الأنظمة السعودية{% endblock %}
 {% block body %}
 <div class="wrap">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li><a href="/law/{{ law.slug|url }}/{{ a.num|url }}">{{ a.label }}</a></li><li aria-current="page">الأحكام</li></ol></nav>
-  <div class="lawhead"><h1 class="lawname-big">أحكام طبّقت {{ a.label }} من {{ law.title }}</h1><p class="lawmeta">{{ total|ar }} حكمًا منشورًا حتى الآن (يُستكمل). الربط آلي من نص الحكم ولم يُراجع.</p></div>
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li><a href="/law/{{ law.slug|url }}/{{ a.num|url }}">{{ a|lab }}</a></li><li aria-current="page">الأحكام</li></ol></nav>
+  <div class="lawhead"><h1 class="lawname-big">أحكام طبّقت {{ a|lab }} من {{ law.title }}</h1><p class="lawmeta">{{ total|ar }} حكمًا منشورًا حتى الآن (يُستكمل). الربط آلي من نص الحكم ولم يُراجع.</p></div>
 </div>
 <main id="main" class="wrap" style="padding-bottom:40px">
   <ol class="deleg">{% for p in rows %}<li><a class="declink" href="/judgment/{{ p.id|url }}">{{ p.court }}، {{ p.date_hijri|hijri }}</a>{% if p.quote %}<p class="quote">…{{ p.quote|truncate(300, True, '…') }}</p>{% endif %}</li>{% endfor %}</ol>

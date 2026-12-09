@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ law.title }} · الأنظمة السعودية{% endblock %}
+{% block body %}
+{% include "_lawhead.html" %}
+<main id="main" class="wrap prose" style="padding-top:12px;padding-bottom:48px">
+  <p class="state warn">{{ reason }}</p>
+  {% if law.source_url %}<p><a class="btn" href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">اقرأ النص في مصدره ({{ law.source_url|source_name }})</a></p>{% endif %}
+  {% if law.parent_law %}<p>صدرت تنفيذًا لـ<a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a>.</p>{% endif %}
+</main>
+{% endblock %}

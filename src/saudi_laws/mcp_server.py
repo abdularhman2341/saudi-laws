@@ -13,6 +13,7 @@ from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
 
+from . import quality
 from .store import Store
 
 INSTRUCTIONS = """Saudi statutes (الأنظمة السعودية), the regulations and decisions they delegate to,
@@ -22,6 +23,18 @@ Delegation links have a status: only 'verified' links were checked by a person."
 
 mcp = MCPServer("saudi-laws", instructions=INSTRUCTIONS)
 _store: Store | None = None
+
+
+def _withheld() -> dict[str, str]:
+    return quality.withheld_for(os.environ.get("SAUDI_LAWS_DB", "build/saudi-laws.db"))
+
+
+def _withheld_reply(slug: str) -> dict | None:
+    why = _withheld().get(slug)
+    if not why:
+        return None
+    src = store().db.execute("SELECT source_url FROM laws WHERE slug=?", (slug,)).fetchone()
+    return {"withheld": True, "law": slug, "reason": quality.REASONS[why], "source_url": src[0] if src else None}
 
 
 def store() -> Store:
@@ -41,7 +54,7 @@ def list_laws(query: str | None = None, kind: str | None = None) -> list[dict]:
 @mcp.tool()
 def get_law(slug: str) -> dict:
     """A law's metadata, source, article list, and the regulations/decisions issued under it."""
-    return store().get_law(slug) or {"error": f"no law '{slug}'"}
+    return _withheld_reply(slug) or store().get_law(slug) or {"error": f"no law '{slug}'"}
 
 
 @mcp.tool()
@@ -49,13 +62,14 @@ def get_article(law: str, article: str) -> dict:
     """One article. article: "26", "21 مكرر" or the heading «المادة السادسة والعشرون». Returns its text, amendment notes, the delegations it makes
     (and which decision/regulation fills each one), what delegates to it, and the 10 latest judgments citing it
     (precedents_total gives the count; use find_precedents for more)."""
-    return store().get_article(law, article) or {"error": f"no article {article} in '{law}'"}
+    return _withheld_reply(law) or store().get_article(law, article) or {"error": f"no article {article} in '{law}'"}
 
 
 @mcp.tool()
 def search_articles(query: str, law: str | None = None, limit: int = 10) -> list[dict]:
     """Full-text search over article texts (Arabic; diacritics and hamza forms ignored)."""
-    return store().search(query, law, limit)
+    w = _withheld()
+    return [r for r in store().search(query, law, limit + 10) if r["law"] not in w][:limit]
 
 
 @mcp.tool()
