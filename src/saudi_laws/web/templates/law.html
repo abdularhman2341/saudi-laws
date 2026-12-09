@@ -1,56 +1,89 @@
 {% extends "base.html" %}
 {% block title %}{{ law.title }} · الأنظمة السعودية{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=1" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=4" defer></script>{% endblock %}
 {% block desc %}{{ law.title }} بنصه ومصدره الرسمي{% if law.n %}، {{ law.n|mawad }}{% endif %}، مع اللوائح والقرارات المرتبطة به.{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&page={{ request.url.path|url }}{% endblock %}
 {% block body %}
-{% include "_lawhead.html" %}
-{% if not as_text %}
-<nav class="tabs" aria-label="أقسام النظام"><div class="wrap">
-  <ul><li><a href="#h-idx" aria-current="page">فهرس {{ law.kind|the }}</a></li>{% if under %}<li><a href="#h-under">اللوائح والقرارات</a></li>{% endif %}{% if jn %}<li><a href="/judgments?law={{ law.slug|url }}">الأحكام ({{ jn|ar }})</a></li>{% endif %}</ul>
-</div></nav>
-{% endif %}
-<main id="main" class="wrap" style="padding-top:22px;padding-bottom:40px">
+<div class="shell">
+{% include "_lawnav.html" %}
+<main id="main" class="doc">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/laws{% if law.kind=='decision' %}?kind=decision{% elif law.kind!='law' %}?kind=executive_regulation{% endif %}">{{ {'law':'الأنظمة','decision':'القرارات'}.get(law.kind, 'اللوائح') }}</a></li>{% if law.parent_law %}<li><a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a></li>{% endif %}</ol></nav>
+  <h1 class="doctitle">{{ law.title }}</h1>
+  <p class="lead"><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span>{% if law.instruments %}صدر {{ law.instruments[0]|issued }}{% elif law.issued_hijri %}صدر <span style="white-space:nowrap">بتاريخ {{ law.issued_hijri|hijri }}</span>{% endif %}{% if law.n %}{% if law.instruments or law.issued_hijri %}، و{% endif %}عدد مواده {{ law.n|ar }}{% endif %}.</p>
   {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
   {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.kind|the }} في مصدره: {{ law.status|st }}. راجع المصدر قبل الاعتماد على نصه.</p>{% endif %}
-  <div class="cols lawcols" style="padding-top:0">
-    <section aria-labelledby="h-idx">
-    {% if as_text %}
-      <h2 id="h-idx">النص</h2>
-      <div class="text dectext">{% for f in full %}{% if full|length > 1 and f.label %}<h3 class="sub">{{ f.label }}</h3>{% endif %}{{ f.text|paras }}{% endfor %}</div>
-      <p><a class="btn ghost" href="/report?law={{ law.slug|url }}&page={{ request.url.path|url }}">بلّغ عن خطأ في هذا النص</a></p>
+  {% if not as_text and arts|length > 1 %}
+  <ul class="stats">
+    <li><b>{{ arts|length|ar }}</b><span>مادة</span></li>
+    {% if amended %}<li><b>{{ amended|ar }}</b><span>معدّلة</span></li>{% endif %}
+    {% if repealed %}<li><b>{{ repealed|ar }}</b><span>ملغاة</span></li>{% endif %}
+    {% if under %}<li><a href="#h-under"><b>{{ under|length|ar }}</b><span>لائحة وقرار</span></a></li>{% endif %}
+    {% if jn %}<li><a href="/judgments?law={{ law.slug|url }}"><b>{{ jn|ar }}</b><span>حكمًا طبّقه</span></a></li>{% endif %}
+  </ul>
+  {% endif %}
+
+  <section class="sec" aria-labelledby="h-idx">
+  {% if as_text %}
+    <h2 id="h-idx">النص</h2>
+    <div class="text dectext">{% for f in full %}{% if full|length > 1 and f.label %}<h3 class="sub">{{ f.label }}</h3>{% endif %}{{ f.text|paras }}{% endfor %}</div>
+    <div class="toolbar"><a class="btn ghost" href="/report?law={{ law.slug|url }}&page={{ request.url.path|url }}">بلّغ عن خطأ في هذا النص</a></div>
+  {% else %}
+    <h2 id="h-idx">المواد</h2>
+    <form role="search" class="lawsearch" action="/law/{{ law.slug|url }}#h-idx">
+      <label for="lq" class="sr">كلمة أو رقم مادة في {{ law.title }}</label>
+      <input id="lq" name="q" type="search" value="{{ q }}" placeholder="صفّ المواد بكلمة أو رقم، وEnter للبحث" data-filter="idx">
+      <button class="btn" type="submit">ابحث</button>
+    </form>
+    {% if hits is not none %}
+      <p class="lawmeta">{% if hits %}{{ hits|length|mawad }} فيها «{{ q }}». <a href="/law/{{ law.slug|url }}">اعرض كل المواد</a>{% else %}لم نجد «{{ q }}» في {{ law.kind|the }}. <a href="/law/{{ law.slug|url }}">اعرض كل المواد</a>{% endif %}</p>
+      <ul class="rows">{% for r in hits %}<li class="hit"><a href="/law/{{ law.slug|url }}/{{ r.num|url }}"><b>{{ r|lab }}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
     {% else %}
-      <h2 id="h-idx">المواد</h2>
-      <p class="lawmeta" style="margin:-4px 0 12px">{{ arts|length|mawad }}{% if amended %}، منها {{ amended|ar }} معدّلة{% endif %}{% if repealed %}، و{{ repealed|ar }} ملغاة{% endif %}.</p>
-      <form role="search" class="lawsearch" action="/law/{{ law.slug|url }}#h-idx">
-        <label for="lq" class="sr">كلمة أو رقم مادة في {{ law.title }}</label>
-        <input id="lq" name="q" type="search" value="{{ q }}" placeholder="كلمة أو رقم مادة في {{ law.kind|the }}" data-filter="idx">
-      </form>
-      {% if hits is not none %}
-        <p class="lawmeta">{% if hits %}{{ hits|length|mawad }} فيها «{{ q }}». <a href="/law/{{ law.slug|url }}">اعرض كل المواد</a>{% else %}لم نجد «{{ q }}» في {{ law.kind|the }}. <a href="/law/{{ law.slug|url }}">اعرض كل المواد</a>{% endif %}</p>
-        <ul class="list" style="border-top:0">{% for r in hits %}<li class="hit"><a href="/law/{{ law.slug|url }}/{{ r.num|url }}"><b>{{ r|lab }}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
-      {% else %}
-      <ol class="idx" id="idx">{% for x in arts %}<li><a href="/law/{{ law.slug|url }}/{{ x.num|url }}"><span class="il"><b>{{ x|lab }}</b><small>{{ x.head|truncate(70, True, '…') }}</small></span>{% if x.status == 'repealed' %}<span class="tag rep">ملغاة</span>{% elif x.changed %}<span class="tag">معدّلة</span>{% endif %}</a></li>{% endfor %}</ol>
-      {% endif %}
+    <ol id="idx" class="fulltext">{% for x in arts %}
+      <li id="a-{{ x.num }}" class="art{% if x.status == 'repealed' %} rep{% endif %}">
+        <h3><a href="/law/{{ law.slug|url }}/{{ x.num|url }}">{{ x|lab }}</a>{% if x.status == 'repealed' %}<span class="pill rep">ملغاة</span>{% elif x.consolidation in ('auto_whole', 'qadha_edition') %}<span class="pill am">معدّلة</span>{% elif x.has_am %}<span class="pill am">معدّلة</span>{% endif %} <span class="sr">{{ x.num }}</span></h3>
+        <div class="text">{{ x.body|paras }}</div>
+        {% if x.status != 'repealed' and x.has_am and x.consolidation not in ('auto_whole', 'qadha_edition') %}<p class="artnote">عُدّلت هذه المادة ولم ندمج التعديل في نصها بعد. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">اقرأ نص التعديل</a></p>
+        {% elif x.consolidation in ('auto_whole', 'qadha_edition') %}<p class="artnote">النص بعد آخر تعديل، دُمج آليًا ولم يراجعه أحد بعد. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">النص الأصلي وسجل التعديلات</a></p>{% endif %}
+      </li>{% endfor %}
+    </ol>
     {% endif %}
-    </section>
-    <aside>
-      {% if under %}<section aria-labelledby="h-under"><h2 id="h-under">اللوائح والقرارات المرتبطة به</h2>
-        {% set regs = under|rejectattr('kind', 'equalto', 'decision')|list %}{% set decs = under|selectattr('kind', 'equalto', 'decision')|list %}
-        <ul class="list">{% for u in regs %}<li><a href="/law/{{ u.slug|url }}"><span>{{ u.title }}</span><span class="meta">{{ u.n|mawad }}</span></a></li>{% endfor %}</ul>
-        {% if decs %}<details class="decs"{% if not regs %} open{% endif %}><summary>قرارات وتعاميم ذات صلة ({{ decs|length|ar }})</summary><ul class="list">{% for u in decs %}<li><a href="/law/{{ u.slug|url }}"><span>{{ u.title }}</span><span class="meta">قرار</span></a></li>{% endfor %}</ul></details>{% endif %}
-        <p class="lawmeta">الربط بين {{ law.kind|the }} واللوائح والقرارات المرتبطة به آلي، ولم يراجعه أحد بعد.</p>
-      </section>{% endif %}
-      {% if law.parent_law %}<section><h2>صدرت تنفيذًا لـ</h2><ul class="list"><li><a href="/law/{{ law.parent_law.slug|url }}"><span>{{ law.parent_law.title }}</span><span class="meta">←</span></a></li></ul></section>{% endif %}
-      {% for am in amends %}<section><h2>ما عدّله في {{ am.title }} ({{ am.articles|length|ar }})</h2><ol class="idx" id="idx">{% for x in am.articles %}<li><a href="/law/{{ am.law|url }}/{{ x.num|url }}"><span class="il"><b>{{ x|lab }}</b></span></a></li>{% endfor %}</ol></section>{% endfor %}
-      <h2 style="margin-top:26px">المصدر</h2>
-      <dl class="facts">
-        <dt>الجهة</dt><dd>{{ law.source_url|source_name }}</dd>
-        {% if law.fetched_at %}<dt>تاريخ الجلب</dt><dd>{{ law.fetched_at|gdate }}</dd>{% endif %}
-        {% for i in law.instruments[:3] %}<dt>{% if loop.first %}أداة الإصدار{% endif %}</dt><dd>{{ i }}</dd>{% endfor %}
-        {% if law.source_url %}<dt>الصفحة</dt><dd><a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.title|truncate(40, True, '…') }} في موقع {{ law.source_url|source_name }}</a></dd>{% endif %}
-      </dl>
-    </aside>
-  </div>
+  {% endif %}
+  </section>
+
+  {% if under %}<section class="sec" aria-labelledby="h-under"><h2 id="h-under">اللوائح والقرارات المرتبطة به</h2>
+    <p class="lawmeta">الربط بين {{ law.kind|the }} واللوائح والقرارات المرتبطة به آلي، ولم يراجعه أحد بعد.</p>
+    {% set regs = under|rejectattr('kind', 'equalto', 'decision')|list %}{% set decs = under|selectattr('kind', 'equalto', 'decision')|list %}
+    {% if regs %}<ul class="rows cards">{% for u in regs %}<li><a href="/law/{{ u.slug|url }}"><span class="rt"><b>{{ u.title }}</b><small>{{ u.kind|kind }}، {{ u.n|mawad }}</small></span></a></li>{% endfor %}</ul>{% endif %}
+    {% if decs %}<details class="chunk"{% if not regs %} open{% endif %}><summary>قرارات وتعاميم ذات صلة<span>{{ decs|length|ar }}</span></summary><ul class="rows">{% for u in decs %}<li><a href="/law/{{ u.slug|url }}"><span class="rt"><b>{{ u.title }}</b></span></a></li>{% endfor %}</ul></details>{% endif %}
+  </section>{% endif %}
+  {% for am in amends %}<section class="sec"><h2>ما عدّله في {{ am.title }} ({{ am.articles|length|ar }})</h2><ul class="rows">{% for x in am.articles %}<li><a href="/law/{{ am.law|url }}/{{ x.num|url }}"><span class="rt"><b>{{ x|lab }}</b></span></a></li>{% endfor %}</ul></section>{% endfor %}
+
+  <section class="sec source" aria-labelledby="h-src">
+    <h2 id="h-src">المصدر</h2>
+    <dl class="facts">
+      <dt>الجهة</dt><dd>{{ law.source_url|source_name }}</dd>
+      {% if law.fetched_at %}<dt>تاريخ الجلب</dt><dd>{{ law.fetched_at|gdate }}</dd>{% endif %}
+      {% for i in law.instruments[:3] %}<dt>{% if loop.first %}أداة الإصدار{% endif %}</dt><dd>{{ i }}</dd>{% endfor %}
+      {% if law.source_url %}<dt>الصفحة</dt><dd><a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.title|truncate(40, True, '…') }} في موقع {{ law.source_url|source_name }}</a></dd>{% endif %}
+    </dl>
+  </section>
 </main>
+<aside class="rail" aria-label="عن {{ law.title }}"><div class="railwrap">
+  <div class="railbox"><p class="railh">في هذه الصفحة</p>
+    <ul class="toc"><li><a href="#h-idx">{% if as_text %}النص{% else %}المواد{% endif %}</a></li>{% if under %}<li><a href="#h-under">اللوائح والقرارات</a></li>{% endif %}<li><a href="#h-src">المصدر</a></li>{% if jn %}<li><a href="/judgments?law={{ law.slug|url }}">الأحكام التي طبّقته</a></li>{% endif %}</ul>
+  </div>
+  <div class="railbox"><p class="railh">عن {{ law.kind|the }}</p>
+    <dl class="mini">
+      <dt>الحالة</dt><dd><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd>
+      {% if law.issued_hijri %}<dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd>{% endif %}
+      {% if law.n %}<dt>المواد</dt><dd>{{ law.n|ar }}</dd>{% endif %}
+      <dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd>
+      {% if law.fetched_at %}<dt>جُلب في</dt><dd>{{ law.fetched_at|gdate }}</dd>{% endif %}
+    </dl>
+  </div>
+  {% set regs = under|rejectattr('kind', 'equalto', 'decision')|list %}
+  {% if regs %}<div class="railbox"><p class="railh">لوائحه</p><ul class="toc">{% for u in regs[:4] %}<li><a href="/law/{{ u.slug|url }}">{{ u.title }}</a></li>{% endfor %}</ul></div>{% endif %}
+  <div class="railbox acts"><a class="btn ghost" href="/report?law={{ law.slug|url }}&page={{ request.url.path|url }}">بلّغ عن خطأ</a></div>
+</div></aside>
+</div>
 {% endblock %}
