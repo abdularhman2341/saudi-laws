@@ -1,10 +1,11 @@
-# Render blueprint: one always-on web service (Starter, 512 MB) built from the Dockerfile.
+# Render blueprint: one always-on web service (0.5c-512mb, $7/mo) built from the Dockerfile.
 # Reports and contributions are kept on a 1 GB disk so they survive deploys.
 services:
   - type: web
     name: saudi-laws
     runtime: docker
-    plan: starter
+    dockerfilePath: ./Dockerfile
+    plan: 0.5c-512mb  # 0.5 CPU, 512 MB ($7/mo; the old "starter" name)
     region: frankfurt
     branch: main
     autoDeploy: true
