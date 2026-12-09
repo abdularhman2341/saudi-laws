@@ -2,25 +2,34 @@
 {% block searchbar %}{% endblock %}
 {% block body %}
 <main id="main">
-<div class="wrap hero">
-  <h1>ابحث في الأنظمة السعودية</h1>
-  <p>كل مادة بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها.</p>
-</div>
 <div class="home-search"><div class="wrap">
+  <h1>الأنظمة السعودية في مكان واحد</h1>
+  <p class="lede">كل مادة بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها.</p>
   <form role="search" action="/search">
-    <label for="hq" class="sr">ابحث في الأنظمة</label>
+    <label for="hq" class="sr">اسم النظام ورقم المادة، أو كلمة</label>
     <input id="hq" name="q" type="search" placeholder="اسم النظام ورقم المادة، أو كلمة" autocomplete="off" enterkeyhint="search">
     <button type="submit">ابحث</button>
   </form>
   <p class="examples">مثال: <a href="/search?q=المحاماة 2">المحاماة ٢</a><a href="/search?q=جدول المحامين">جدول المحامين</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a></p>
 </div></div>
+<div class="wrap">
+  <ul class="tiles" aria-label="أقسام المنصة">
+    <li><a href="/laws"><b>{{ counts.law|ar }}</b><span>نظامًا</span></a></li>
+    <li><a href="/laws?kind=executive_regulation"><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><span>لائحة وقواعد</span></a></li>
+    <li><a href="/laws?kind=decision"><b>{{ counts.get('decision',0)|ar }}</b><span>قرارًا ومرسومًا</span></a></li>
+    <li><a href="/judgments"><b>{{ counts.precedents|ar }}</b><span>حكمًا منشورًا</span></a></li>
+  </ul>
+</div>
 <div class="wrap cols">
   <section aria-labelledby="h-br"><h2 id="h-br">تصفّح الأنظمة</h2>
-    <ul class="list">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}<li><a href="/laws"><span>كل الأنظمة واللوائح والقرارات</span><span class="meta">←</span></a></li></ul>
+    <ul class="list">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}<li><a href="/laws"><span>كل الأنظمة</span><span class="meta">←</span></a></li></ul>
   </section>
-  <section aria-labelledby="h-mcp"><h2 id="h-mcp">اربطها بنموذجك</h2>
-    <div class="mcp"><p>تعمل المنصة خادمَ MCP، فيقرأ منها أي نموذج ذكاء اصطناعي يدعم MCP، مثل Claude وChatGPT، ويستشهد بالمادة ومصدرها بدل أن يكتبها من ذاكرته.</p><a class="more" href="/connect">طريقة الربط</a></div>
+  <section aria-labelledby="h-j"><h2 id="h-j">أحدث الأحكام المنشورة</h2>
+    <ul class="list jlist">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><span><b>{{ p.court }}</b><small>{{ p.date_hijri|hijri }}{% if p.law_title %} · طبّق {{ p.label or ('المادة ' ~ p.num) }} من {{ p.law_title }}{% endif %}</small></span></a></li>{% endfor %}<li><a href="/judgments"><span>كل الأحكام</span><span class="meta">←</span></a></li></ul>
   </section>
+</div>
+<div class="wrap" style="padding-bottom:40px">
+  <section aria-labelledby="h-mcp" class="mcp wide"><h2 id="h-mcp">اربطها بنموذجك</h2><p>تعمل المنصة خادمَ MCP، فيقرأ منها أي نموذج ذكاء اصطناعي يدعم MCP، مثل Claude وChatGPT، ويستشهد بالمادة ومصدرها بدل أن يكتبها من ذاكرته.</p><a class="more" href="/connect">طريقة الربط</a></section>
 </div>
 </main>
 {% endblock %}

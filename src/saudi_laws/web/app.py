@@ -37,7 +37,8 @@ from .ratelimit import RateLimitMiddleware
 HERE = Path(__file__).parent
 KIND_LABEL = {"law": "نظام", "executive_regulation": "لائحة تنفيذية", "rules": "قواعد", "decision": "قرار"}
 KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "rules": "القواعد", "decision": "القرار"}
-FEATURED = ["labor-law", "lawyers-law", "civil-transactions-law", "commercial-courts-law", "personal-status-law"]
+FEATURED = ["labor-law", "lawyers-law", "civil-transactions-law", "commercial-courts-law", "personal-status-law",
+            "evidence-law", "sharia-procedure-law", "companies-law"]
 
 _AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
@@ -196,7 +197,53 @@ def not_found(request: Request, what: str = "الصفحة") -> HTMLResponse:
 
 async def home(request: Request):
     featured = [t for slug in FEATURED for t in SITE.titles() if t["slug"] == slug]
-    return render(request, "home.html", featured=featured)
+    return render(request, "home.html", featured=featured, recent=recent_judgments(6))
+
+
+def recent_judgments(n: int, court: str = "", law: str = "", q: str = "", offset: int = 0) -> list[dict]:
+    """Newest judgments, each with the first article it cites."""
+    sql = """SELECT p.id, p.court, p.date_hijri, c.law, c.num, c.quote, l.title AS law_title, a.label
+             FROM precedents p
+             LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
+             LEFT JOIN laws l ON l.slug=c.law LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
+             WHERE 1=1"""
+    args: list = []
+    lawf = ""
+    if law:
+        lawf = " AND law=?"
+        args.append(law)
+        sql += " AND c.law IS NOT NULL"
+    sql = sql.replace("{lawf}", lawf)
+    if court:
+        sql += " AND p.court LIKE ?"
+        args.append(f"%{court}%")
+    if q:
+        sql += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?)"
+        args.append(f"%{q}%")
+    sql += " ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"
+    args += [n, offset]
+    rows = SITE.rows(sql, args)
+    for r in rows:
+        if r.get("law_title"):
+            r["law_title"] = quality.display_title(r["law_title"])
+    return rows
+
+
+COURT_TYPES = [("", "كل المحاكم"), ("التجارية", "التجارية"), ("العامة", "العامة"), ("العمالية", "العمالية"),
+               ("الأحوال الشخصية", "الأحوال الشخصية"), ("الجزائية", "الجزائية")]
+
+
+async def judgments_index(request: Request):
+    court = request.query_params.get("court", "")
+    law = request.query_params.get("law", "")
+    q = request.query_params.get("q", "").strip()[:100]
+    page = max(1, int(request.query_params.get("page", "1") or 1))
+    rows = recent_judgments(30, court, law, q, (page - 1) * 30)
+    top_laws = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
+                            GROUP BY c.law ORDER BY n DESC LIMIT 8""")
+    law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
+    return render(request, "judgments_index.html", rows=rows, court=court, law=law, law_title=law_title, q=q,
+                  page=page, top_laws=top_laws, courts=COURT_TYPES, nav="judgments")
 
 
 async def laws_index(request: Request):
@@ -211,7 +258,7 @@ async def laws_index(request: Request):
         k = k[5:] if k.startswith("نظام ") else k
         k = k[2:] if k.startswith("ال") else k
         letters.setdefault((k[:1] or "؟"), []).append(t)
-    return render(request, "laws.html", kind=kind, rows=rows)
+    return render(request, "laws.html", kind=kind, rows=rows, nav="laws")
 
 
 async def law_page(request: Request):
@@ -221,8 +268,8 @@ async def law_page(request: Request):
         return not_found(request, "النظام")
     if law["withheld"]:
         return render(request, "withheld.html", law=law, reason=quality.REASONS[law["withheld"]])
-    arts = SITE.rows("""SELECT num, label, changed, status, consolidation, substr(coalesce(current_text, text), 1, 140) AS head
-                        FROM articles WHERE law=? ORDER BY seq""", (slug,))
+    arts = fix_labels(SITE.rows("""SELECT num, label, changed, status, consolidation, substr(coalesce(current_text, text), 1, 140) AS head
+                        FROM articles WHERE law=? ORDER BY seq""", (slug,)))
     under = SITE.rows("""SELECT slug, title, kind, (SELECT count(*) FROM articles a WHERE a.law=l.slug) AS n
                          FROM laws l WHERE parent=?
                          ORDER BY CASE kind WHEN 'executive_regulation' THEN 0 WHEN 'rules' THEN 1 ELSE 2 END, title""", (slug,))
@@ -239,9 +286,23 @@ async def law_page(request: Request):
     # a short instrument (a decree, a decision) reads better as one text
     as_text = law["kind"] != "law" and len(arts) <= 3
     full = SITE.rows("SELECT num, label, text FROM articles WHERE law=? ORDER BY seq", (slug,)) if as_text else []
-    return render(request, "law.html", law=law, arts=arts, under=under, amends=amends, linked=linked,
+    jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
+    return render(request, "law.html", law=law, arts=arts, under=under, amends=amends, linked=linked, jn=jn,
                   q=q, hits=hits, as_text=as_text, full=full,
                   amended=sum(1 for a in arts if a["changed"]), repealed=sum(1 for a in arts if a["status"] == "repealed"))
+
+
+def fix_labels(rows: list[dict]) -> list[dict]:
+    """A chapter heading stored as an article label («الفصل الأول : التعريفات») reads as «المادة ١»."""
+    for r in rows:
+        lab = r.get("label") or ""
+        if not lab or ("ماد" not in lab and re.fullmatch(r"\d+(-مكرر)?", r["num"] or "")):
+            n = r["num"]
+            r["label"] = "المادة " + (_ORD[int(n)] if n.isdigit() and int(n) < len(_ORD) else ar(n.replace("-", " ")))
+    return rows
+
+
+_ORD = ["", "الأولى", "الثانية", "الثالثة", "الرابعة", "الخامسة", "السادسة", "السابعة", "الثامنة", "التاسعة", "العاشرة"]
 
 
 def _split_amend(note: str) -> tuple[str, str]:
@@ -267,7 +328,8 @@ async def article_page(request: Request):
     if a["num"] != num:
         return RedirectResponse(f"/law/{quote(slug)}/{quote(a['num'])}", 301)
     law = SITE.law_meta(slug)
-    seqs = SITE.rows("SELECT num, label, changed, status FROM articles WHERE law=? ORDER BY seq", (slug,))
+    seqs = fix_labels(SITE.rows("SELECT num, label, changed, status FROM articles WHERE law=? ORDER BY seq", (slug,)))
+    a["label"] = next((x["label"] for x in seqs if x["num"] == a["num"]), a["label"])
     i = next((k for k, s in enumerate(seqs) if s["num"] == a["num"]), 0)
     prev_a = seqs[i - 1] if i > 0 else None
     next_a = seqs[i + 1] if i + 1 < len(seqs) else None
@@ -463,7 +525,7 @@ async def search(request: Request):
 # ---------- static pages ----------
 
 async def connect_page(request: Request):
-    return render(request, "connect.html", cache=3600)
+    return render(request, "connect.html", cache=3600, nav="connect")
 
 
 async def about_page(request: Request):
@@ -549,7 +611,7 @@ def web_routes() -> list:
         Route("/", home), Route("/laws", laws_index), Route("/search", search),
         Route("/law/{slug}", law_page), Route("/law/{slug}/{num}", article_page),
         Route("/law/{slug}/{num}/judgments", article_judgments),
-        Route("/judgment/{pid}", judgment_page),
+        Route("/judgment/{pid}", judgment_page), Route("/judgments", judgments_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
         Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),

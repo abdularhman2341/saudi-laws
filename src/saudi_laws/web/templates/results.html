@@ -17,6 +17,7 @@
     {% if kcounts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>أنظمة&nbsp;{{ kcounts.law|ar }}</a>{% endif %}
     {% if kcounts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>لوائح&nbsp;{{ kcounts.executive_regulation|ar }}</a>{% endif %}
     {% if kcounts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>قرارات&nbsp;{{ kcounts.decision|ar }}</a>{% endif %}
+    <a href="/judgments?q={{ q|url }}">الأحكام</a>
   </nav>
   {% endif %}
   {% for g in groups %}

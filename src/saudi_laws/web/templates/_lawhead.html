@@ -1,7 +1,7 @@
 <div class="wrap">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/laws{% if law.kind=='decision' %}?kind=decision{% elif law.kind!='law' %}?kind=executive_regulation{% endif %}">{{ {'law':'الأنظمة','decision':'القرارات'}.get(law.kind, 'اللوائح') }}</a></li>{% if law.parent_law %}<li><a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a></li>{% endif %}{% if a %}<li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li aria-current="page">{{ a.label or ('المادة ' ~ a.num) }}</li>{% else %}<li aria-current="page">{{ law.title }}</li>{% endif %}</ol></nav>
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/laws{% if law.kind=='decision' %}?kind=decision{% elif law.kind!='law' %}?kind=executive_regulation{% endif %}">{{ {'law':'الأنظمة','decision':'القرارات'}.get(law.kind, 'اللوائح') }}</a></li>{% if law.parent_law %}<li><a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a></li>{% endif %}{% if a %}<li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li>{% endif %}</ol></nav>
   <div class="lawhead">
-    {% if a %}<p class="lawname"><a href="/law/{{ law.slug|url }}" class="plain">{{ law.title }}</a></p>{% else %}<h1 class="lawname-big">{{ law.title }}</h1>{% endif %}
+    {% if not a %}<h1 class="lawname-big">{{ law.title }}</h1>{% endif %}
     <p class="lawmeta"><span class="status{% if law.status != 'ساري' %} off{% endif %}">{{ law.status or 'ساري' }}</span>{% if law.instruments %}صدر {{ law.instruments[0]|issued }}{% elif law.issued_hijri %}صدر <span style="white-space:nowrap">بتاريخ {{ law.issued_hijri|hijri }}</span>{% endif %}{% if law.n and not law.withheld %}{% if law.instruments or law.issued_hijri %}، و{% endif %}عدد مواده {{ law.n|ar }}{% endif %}</p>
   </div>
 </div>
