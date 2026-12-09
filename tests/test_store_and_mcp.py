@@ -47,7 +47,7 @@ def test_mcp_tools_end_to_end(db, monkeypatch):
 
     async def run():
         tools = {t.name for t in await mcp_server.mcp.list_tools()}
-        assert tools == {"list_laws", "get_law", "get_article", "search_articles", "find_delegations", "find_precedents", "get_precedent"}
+        assert tools == {"list_laws", "get_law", "get_article", "search_articles", "find_delegations", "find_precedents", "get_precedent", "query"}
         return await mcp_server.mcp.call_tool("get_article", {"law": "demo-law", "article": "2"})
 
     result = asyncio.run(run())
