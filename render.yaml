@@ -1,0 +1,28 @@
+# Render blueprint: one always-on web service (Starter, 512 MB) built from the Dockerfile.
+# Reports and contributions are kept on a 1 GB disk so they survive deploys.
+services:
+  - type: web
+    name: saudi-laws
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    branch: main
+    autoDeploy: true
+    healthCheckPath: /healthz
+    disk:
+      name: inbox
+      mountPath: /var/inbox
+      sizeGB: 1
+    envVars:
+      - key: SITE_URL
+        sync: false
+      - key: CF_BEACON_TOKEN
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: REPORT_TO
+        sync: false

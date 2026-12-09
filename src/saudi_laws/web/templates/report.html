@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}بلّغ عن خطأ · الأنظمة السعودية{% endblock %}
+{% block body %}
+<main id="main" class="wrap prose" style="padding-top:24px;padding-bottom:48px">
+  <h1 class="lawname-big">بلّغ عن خطأ</h1>
+  {% if label %}<p class="state plain">عن: {{ label }} من {{ law_title }}</p>{% elif law_title %}<p class="state plain">عن: {{ law_title }}</p>{% endif %}
+  {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
+  <form method="post" action="/report" class="form">
+    <input type="hidden" name="law" value="{{ law }}"><input type="hidden" name="num" value="{{ num }}"><input type="hidden" name="page" value="{{ page }}">
+    <fieldset><legend>نوع الخطأ</legend>
+      {% for v, t in [('text','النص يختلف عن المصدر الرسمي'),('current','النص ليس الساري بعد التعديل'),('link','رابط لائحة أو قرار خاطئ'),('judgment','حكم مربوط خطأ'),('other','غير ذلك')] %}
+      <label class="opt"><input type="radio" name="type" value="{{ v }}"{% if (form.get('type') or 'text') == v %} checked{% endif %}> {{ t }}</label>
+      {% endfor %}
+    </fieldset>
+    <label for="details">وش الخطأ؟</label>
+    <textarea id="details" name="details" rows="6" required placeholder="مثال: الفقرة (ب) عُدّلت بالمرسوم م/٦٦ والنص هنا هو القديم.">{{ form.get('details','') }}</textarea>
+    <label for="email">بريدك (اختياري، لنرد عليك)</label>
+    <input id="email" name="email" type="email" dir="ltr" value="{{ form.get('email','') }}">
+    <div class="hp" aria-hidden="true"><label>اترك هذا فارغًا <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="lawmeta">نحجب آليًا أرقام الهوية والجوال والحسابات البنكية من النص قبل حفظه.</p>
+    <button class="btn" type="submit">أرسل البلاغ</button>
+  </form>
+</main>
+{% endblock %}

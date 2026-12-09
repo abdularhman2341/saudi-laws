@@ -1,0 +1,530 @@
+"""The public site «الأنظمة السعودية» and the public MCP endpoint, in one process.
+
+Run:  saudi-laws-web --port 8000
+Env:  SAUDI_LAWS_DB      path to saudi-laws.db (read only; default build/saudi-laws.db)
+      SAUDI_LAWS_INBOX   folder for reports and contributions (default ./inbox)
+      SITE_URL           public base URL, for canonical links and the sitemap
+      CF_BEACON_TOKEN    Cloudflare Web Analytics token (cookieless); empty = no analytics
+      SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, REPORT_TO, REPORT_FROM   optional mail on each report
+
+Pages are rendered on the server from the SQLite store, so every page is a plain link
+that search engines read and that works without JavaScript.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+from functools import lru_cache
+from pathlib import Path
+from urllib.parse import quote
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
+from starlette.requests import Request
+from starlette.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
+from starlette.routing import Mount, Route
+from starlette.staticfiles import StaticFiles
+
+from ..normalize import normalize, normalize_with_map, search_key
+from ..store import Store, article_num
+from . import inbox
+from .ratelimit import RateLimitMiddleware
+
+HERE = Path(__file__).parent
+KIND_LABEL = {"law": "نظام", "executive_regulation": "لائحة تنفيذية", "rules": "قواعد", "decision": "قرار"}
+KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "rules": "القواعد", "decision": "القرار"}
+FEATURED = ["labor-law", "civil-transactions-law", "lawyers-law", "evidence-law", "sharia-procedure-law",
+            "commercial-courts-law", "personal-status-law", "companies-law", "criminal-procedure-law",
+            "personal-data-protection-law"]
+
+_AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+
+
+def ar(value) -> str:
+    """Arabic-Indic digits for interface numbers (not for statute text, which stays as the source wrote it)."""
+    if isinstance(value, int):
+        value = f"{value:,}".replace(",", "٬")
+    return str(value).translate(_AR)
+
+
+def hijri(value: str | None) -> str:
+    if not value:
+        return ""
+    v = re.sub(r"\s*هـ\s*$", "", str(value)).replace("-", "/")
+    return ar(v) + " هـ"
+
+
+def issued(inst: str) -> str:
+    s = re.sub(r"^(مرسوم ملكي|المرسوم الملكي)", "بالمرسوم الملكي", inst.strip())
+    s = re.sub(r"^(قرار مجلس الوزراء)", "بقرار مجلس الوزراء", s)
+    s = re.sub(r"(\d+)\s*/\s*(\d+)\s*/\s*(\d{4})", r"\3/\2/\1", s)  # d/m/y → y/m/d as in the approved screens
+    s = re.sub(r"(\d{4})/(\d)(?=/)", r"\1/0\2", s)
+    s = re.sub(r"(\d{4}/\d\d)/(\d)\b", r"\1/0\2", s)
+    return ar(s) + (" هـ" if re.search(r"\d{4}", s) and "هـ" not in s else "")
+
+
+_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+
+
+def gdate(value: str | None) -> str:
+    m = re.match(r"(\d{4})-(\d\d)-(\d\d)", value or "")
+    if not m:
+        return ar(value or "")
+    return ar(f"{int(m.group(3))} {_MONTHS[int(m.group(2)) - 1]} {m.group(1)}")
+
+
+def paras(text: str | None) -> Markup:
+    if not text:
+        return Markup("")
+    parts = [p.strip() for p in re.split(r"\n+", text) if p.strip()]
+    return Markup("".join(f"<p>{escape(p)}</p>" for p in parts))
+
+
+env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html", "xml"]),
+                  trim_blocks=True, lstrip_blocks=True)
+env.filters.update(gdate=gdate, issued=issued, ar=ar, hijri=hijri, paras=paras, kind=lambda k: KIND_LABEL.get(k, k), the=lambda k: KIND_DEF.get(k, k), url=lambda s: quote(str(s)))
+
+
+class Site:
+    def __init__(self, db_path: Path):
+        self.store = Store(db_path)
+        self.db = self.store.db
+
+    def rows(self, sql, args=()):
+        return [dict(r) for r in self.db.execute(sql, args)]
+
+    @lru_cache(maxsize=1)
+    def counts(self) -> dict:
+        c = {r["kind"]: r["n"] for r in self.rows("SELECT kind, count(*) n FROM laws GROUP BY kind")}
+        c["articles"] = self.rows("SELECT count(*) n FROM articles")[0]["n"]
+        c["precedents"] = self.rows("SELECT count(*) n FROM precedents")[0]["n"]
+        return c
+
+    @lru_cache(maxsize=1)
+    def titles(self) -> list[dict]:
+        rows = self.rows("""SELECT slug, title, kind, status, parent,
+                            (SELECT count(*) FROM articles a WHERE a.law=slug) AS n FROM laws""")
+        for r in rows:
+            r["key"] = search_key(r["title"])
+        return rows
+
+    def law_meta(self, slug: str) -> dict | None:
+        r = self.rows("SELECT * FROM laws WHERE slug=?", (slug,))
+        if not r:
+            return None
+        law = r[0]
+        law["instruments"] = json.loads(law["instruments"] or "null") or []
+        law["n"] = self.rows("SELECT count(*) n FROM articles WHERE law=?", (slug,))[0]["n"]
+        if law["parent"]:
+            p = self.rows("SELECT slug, title FROM laws WHERE slug=?", (law["parent"],))
+            law["parent_law"] = p[0] if p else None
+        return law
+
+
+def source_name(url: str | None) -> str:
+    u = url or ""
+    for host, name in (("boe.gov.sa", "هيئة الخبراء بمجلس الوزراء"), ("uqn.gov.sa", "جريدة أم القرى"),
+                       ("ncar.gov.sa", "المركز الوطني للوثائق والمحفوظات"), ("hrsd.gov.sa", "وزارة الموارد البشرية"),
+                       ("mc.gov.sa", "وزارة التجارة"), ("qadha.org.sa", "مركز قضاء"), ("moj.gov.sa", "وزارة العدل"),
+                       ("momah.gov.sa", "وزارة البلديات والإسكان"), ("moh.gov.sa", "وزارة الصحة"),
+                       ("sama.gov.sa", "البنك المركزي السعودي"), ("saso.gov.sa", "هيئة المواصفات والمقاييس")):
+        if host in u:
+            return name
+    m = re.match(r"https?://(?:www\.)?([^/]+)", u)
+    return m.group(1) if m else "المصدر"
+
+
+env.filters["source_name"] = source_name
+
+
+def render(request: Request, name: str, status: int = 200, cache: int = 600, **ctx) -> HTMLResponse:
+    ctx.update(request=request, site_url=os.environ.get("SITE_URL", "").rstrip("/"),
+               beacon=os.environ.get("CF_BEACON_TOKEN", ""), counts=SITE.counts())
+    html = env.get_template(name).render(**ctx)
+    headers = {"Cache-Control": f"public, max-age={cache}" if cache else "no-store"}
+    return HTMLResponse(html, status_code=status, headers=headers)
+
+
+def not_found(request: Request, what: str = "الصفحة") -> HTMLResponse:
+    return render(request, "notfound.html", status=404, what=what, cache=60)
+
+
+# ---------- pages ----------
+
+async def home(request: Request):
+    featured = [t for slug in FEATURED for t in SITE.titles() if t["slug"] == slug]
+    return render(request, "home.html", featured=featured)
+
+
+async def laws_index(request: Request):
+    kind = request.query_params.get("kind", "law")
+    if kind not in KIND_LABEL:
+        kind = "law"
+    rows = [t for t in SITE.titles() if t["kind"] == kind or (kind == "executive_regulation" and t["kind"] == "rules")]
+    rows.sort(key=lambda t: (t["status"] != "ساري", t["key"]))
+    letters: dict[str, list] = {}
+    for t in rows:
+        k = t["key"]
+        k = k[5:] if k.startswith("نظام ") else k
+        k = k[2:] if k.startswith("ال") else k
+        letters.setdefault((k[:1] or "؟"), []).append(t)
+    return render(request, "laws.html", kind=kind, rows=rows)
+
+
+async def law_page(request: Request):
+    slug = request.path_params["slug"]
+    law = SITE.law_meta(slug)
+    if not law:
+        return not_found(request, "النظام")
+    arts = SITE.rows("""SELECT num, label, changed, status, consolidation, substr(coalesce(current_text, text), 1, 140) AS head
+                        FROM articles WHERE law=? ORDER BY seq""", (slug,))
+    under = SITE.rows("""SELECT slug, title, kind, (SELECT count(*) FROM articles a WHERE a.law=l.slug) AS n
+                         FROM laws l WHERE parent=? ORDER BY kind DESC, title""", (slug,))
+    amends = SITE.rows("""SELECT r.law, l.title, group_concat(DISTINCT r.num) AS nums FROM amendment_refs r
+                          JOIN laws l ON l.slug=r.law WHERE r.target=? GROUP BY r.law""", (slug,))
+    for a in amends:
+        nums = a["nums"].split(",")
+        a["articles"] = SITE.rows(
+            f"SELECT num, label FROM articles WHERE law=? AND num IN ({','.join('?' * len(nums))}) ORDER BY seq",
+            (a["law"], *nums))
+    linked = SITE.rows("""SELECT count(*) n FROM delegations WHERE target_law=?""", (slug,))[0]["n"]
+    q = request.query_params.get("q", "").strip()
+    hits = search_rows(q, law=slug, limit=50) if q else None
+    # a short instrument (a decree, a decision) reads better as one text
+    as_text = law["kind"] != "law" and len(arts) <= 3
+    full = SITE.rows("SELECT num, label, text FROM articles WHERE law=? ORDER BY seq", (slug,)) if as_text else []
+    return render(request, "law.html", law=law, arts=arts, under=under, amends=amends, linked=linked,
+                  q=q, hits=hits, as_text=as_text, full=full,
+                  amended=sum(1 for a in arts if a["changed"]), repealed=sum(1 for a in arts if a["status"] == "repealed"))
+
+
+def _split_amend(note: str) -> tuple[str, str]:
+    """Amendment note → (what happened, quoted new wording if any)."""
+    m = re.search(r"[\"“«](.+)[\"”»]", note, re.S)
+    if m and len(m.group(1)) > 20:
+        return _clean_what(note[:m.start()]), m.group(1).strip()
+    return _clean_what(note), ""
+
+
+def _clean_what(s: str) -> str:
+    s = re.sub(r"[؛;,،]?\s*(?:لت?كون|ليكون|لتصبح|ليصبح)\s+(?:بالنص|كالآتي|كالتالي|على النحو).*$", "", s.strip(), flags=re.S)
+    return s.strip(" :؛;\n") + "."
+
+
+async def article_page(request: Request):
+    slug, num = request.path_params["slug"], request.path_params["num"]
+    a = SITE.store.get_article(slug, num)
+    if not a:
+        return not_found(request, "المادة")
+    if a["num"] != num:
+        return RedirectResponse(f"/law/{quote(slug)}/{quote(a['num'])}", 301)
+    law = SITE.law_meta(slug)
+    seqs = SITE.rows("SELECT num, label, changed, status FROM articles WHERE law=? ORDER BY seq", (slug,))
+    i = next((k for k, s in enumerate(seqs) if s["num"] == a["num"]), 0)
+    prev_a = seqs[i - 1] if i > 0 else None
+    next_a = seqs[i + 1] if i + 1 < len(seqs) else None
+    refs = {r["note"]: r for r in a.get("amendment_refs", [])}
+    history = []
+    for k, note in enumerate(a["amendments"]):
+        what, wording = _split_amend(note)
+        r = refs.get(k)
+        target = None
+        if r and r.get("target"):
+            t = SITE.rows("SELECT slug, title FROM laws WHERE slug=?", (r["target"],))
+            target = t[0] if t else None
+        history.append({"what": what, "wording": wording, "ref": r, "target": target})
+    linked = [d for d in a["delegations"] if d["target_law"]]
+    pending = [d for d in a["delegations"] if not d["target_law"]]
+    return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a,
+                  history=history, linked=linked, pending=pending)
+
+
+async def judgment_page(request: Request):
+    p = SITE.store.get_precedent(request.path_params["pid"])
+    if not p:
+        return not_found(request, "الحكم")
+    for c in p["cites"]:
+        t = SITE.rows("SELECT title FROM laws WHERE slug=?", (c["law"],))
+        c["law_title"] = t[0]["title"] if t else c["law"]
+        if c["num"]:
+            lab = SITE.rows("SELECT label FROM articles WHERE law=? AND num=?", (c["law"], c["num"]))
+            c["label"] = lab[0]["label"] if lab else f"المادة {c['num']}"
+    return render(request, "judgment.html", p=p)
+
+
+async def article_judgments(request: Request):
+    slug, num = request.path_params["slug"], request.path_params["num"]
+    a = SITE.rows("SELECT num, label FROM articles WHERE law=? AND num=?", (slug, num))
+    law = SITE.law_meta(slug)
+    if not a or not law:
+        return not_found(request, "المادة")
+    page = max(1, int(request.query_params.get("page", "1") or 1))
+    rows = SITE.store.find_precedents(slug, num, limit=30, offset=(page - 1) * 30)
+    total = SITE.rows("SELECT count(*) n FROM precedent_cites WHERE law=? AND num=?", (slug, num))[0]["n"]
+    return render(request, "judgments.html", a=a[0], law=law, rows=rows, total=total, page=page)
+
+
+# ---------- search ----------
+
+_NUM = re.compile(r"(\d+)\s*(مكرر[اه]?)?")
+_STOP = {"الماده", "ماده", "م", "من", "في", "رقم"}
+
+
+def law_candidates(words: str) -> list[dict]:
+    key = search_key(words)
+    if not key:
+        return []
+    k2 = " ".join(w for w in key.split() if w not in _STOP)
+    out = []
+    for t in SITE.titles():
+        if k2 and (k2 in t["key"] or t["key"] in k2):
+            out.append(t)
+    out.sort(key=lambda t: (t["kind"] != "law", t["status"] != "ساري", len(t["key"])))
+    return out
+
+
+def direct_target(q: str) -> str | None:
+    """«المحاماة ٢»، «نظام العمل 77»، «المادة 77 من نظام العمل» → the article itself."""
+    n = normalize(q)
+    m = _NUM.search(n)
+    if not m:
+        return None
+    rest = (n[:m.start()] + " " + n[m.end():]).strip()
+    if not rest:
+        return None
+    cands = law_candidates(rest)
+    if not cands:
+        return None
+    num = article_num(m.group(0))
+    for c in cands[:3]:
+        if SITE.rows("SELECT 1 FROM articles WHERE law=? AND num=?", (c["slug"], num)):
+            return f"/law/{quote(c['slug'])}/{quote(num)}"
+    return None
+
+
+def snippet(text: str, terms: list[str], width: int = 90) -> Markup:
+    norm, idx = normalize_with_map(text)
+    pos = -1
+    hit_len = 0
+    for t in terms:
+        p = norm.find(t)
+        if p >= 0:
+            pos, hit_len = p, len(t)
+            break
+    if pos < 0:
+        cut = text[: width * 2]
+        return Markup(escape(cut) + ("…" if len(text) > len(cut) else ""))
+    s, e = idx[pos], idx[min(pos + hit_len, len(idx)) - 1] + 1
+    a, b = max(0, s - width), min(len(text), e + width)
+    out = ("…" if a else "") + str(escape(text[a:s])) + "<mark>" + str(escape(text[s:e])) + "</mark>" + str(escape(text[e:b])) + ("…" if b < len(text) else "")
+    return Markup(out)
+
+
+def search_rows(q: str, law: str | None = None, limit: int = 400) -> list[dict]:
+    terms = [t for t in search_key(q).split() if t]
+    if not terms:
+        return []
+    match = " AND ".join(f'"{t}"*' for t in terms)
+    sql = """SELECT f.law, f.num, l.title AS law_title, l.kind, l.status AS law_status, a.label, a.status,
+                    coalesce(a.current_text, a.text) AS text, a.seq
+             FROM articles_fts f JOIN articles a ON a.law=f.law AND a.num=f.num JOIN laws l ON l.slug=f.law
+             WHERE articles_fts MATCH ?"""
+    args: list = [match]
+    if law:
+        sql += " AND f.law=?"
+        args.append(law)
+    sql += " ORDER BY rank LIMIT ?"
+    args.append(limit)
+    try:
+        rows = SITE.rows(sql, args)
+    except Exception:
+        return []
+    for r in rows:
+        r["snip"] = snippet(r["text"], terms)
+    return rows
+
+
+async def search(request: Request):
+    q = request.query_params.get("q", "").strip()[:200]
+    kind = request.query_params.get("kind", "")
+    if not q:
+        return RedirectResponse("/", 302)
+    target = direct_target(q)
+    if target and not kind:
+        return RedirectResponse(target, 302)
+    rows = search_rows(q)
+    named = law_candidates(q)[:6] if len(search_key(q)) >= 3 else []
+    groups_kind = lambda k: "executive_regulation" if k == "rules" else k
+    counts = {"": len(rows)}
+    for r in rows:
+        counts[groups_kind(r["kind"])] = counts.get(groups_kind(r["kind"]), 0) + 1
+    if kind:
+        rows = [r for r in rows if groups_kind(r["kind"]) == kind]
+    groups: dict[str, dict] = {}
+    for r in rows:
+        g = groups.setdefault(r["law"], {"law": r["law"], "title": r["law_title"], "kind": r["kind"],
+                                         "status": r["law_status"], "hits": [], "n": 0})
+        g["n"] += 1
+        if len(g["hits"]) < 4:
+            g["hits"].append(r)
+    groups_list = list(groups.values())
+    groups_list.sort(key=lambda g: (g["kind"] != "law", -g["n"]))
+    if not rows and not named:
+        inbox.log_miss(q)
+    return render(request, "results.html", q=q, kind=kind, groups=groups_list[:25], counts=counts,
+                  total=len(rows), capped=len(rows) >= 400 and not kind, named=named, cache=300)
+
+
+# ---------- static pages ----------
+
+async def connect_page(request: Request):
+    return render(request, "connect.html", cache=3600)
+
+
+async def about_page(request: Request):
+    return render(request, "about.html", cache=3600)
+
+
+# ---------- reports and contributions ----------
+
+async def report(request: Request):
+    law, num = request.query_params.get("law", ""), request.query_params.get("num", "")
+    a = SITE.rows("SELECT label FROM articles WHERE law=? AND num=?", (law, num)) if law and num else []
+    t = SITE.rows("SELECT title FROM laws WHERE slug=?", (law,)) if law else []
+    ctx = dict(law=law, num=num, label=a[0]["label"] if a else "", law_title=t[0]["title"] if t else "",
+               page=request.query_params.get("page", ""))
+    if request.method == "POST":
+        form = await request.form()
+        if form.get("website"):  # honeypot
+            return render(request, "thanks.html", kind="report", cache=0)
+        details = str(form.get("details", "")).strip()
+        if len(details) < 3:
+            return render(request, "report.html", error="اكتب لنا وش الخطأ باختصار.", form=form, cache=0, **ctx)
+        inbox.save("report", {
+            "law": str(form.get("law", ""))[:120], "num": str(form.get("num", ""))[:40], "page": str(form.get("page", ""))[:300],
+            "type": str(form.get("type", ""))[:40], "details": details[:5000], "email": str(form.get("email", ""))[:200],
+        })
+        return render(request, "thanks.html", kind="report", cache=0)
+    return render(request, "report.html", form={}, cache=0, **ctx)
+
+
+async def contribute(request: Request):
+    if request.method == "POST":
+        form = await request.form()
+        if form.get("website"):
+            return render(request, "thanks.html", kind="contribute", cache=0)
+        text = str(form.get("text", "")).strip()
+        upload = form.get("file")
+        has_file = bool(upload and getattr(upload, "filename", ""))
+        if len(text) < 3 and not has_file:
+            return render(request, "contribute.html", error="أرفق ملفًا أو اكتب نصًا أو رابطًا.", form=form, cache=0)
+        file_info = None
+        if has_file:
+            data = await upload.read(inbox.MAX_FILE + 1)
+            if len(data) > inbox.MAX_FILE:
+                return render(request, "contribute.html", error="الملف أكبر من ١٠ ميغابايت.", form=form, cache=0)
+            file_info = inbox.save_file(upload.filename, data)
+        inbox.save("contribute", {
+            "type": str(form.get("type", ""))[:40], "text": text[:20000], "source": str(form.get("source", ""))[:500],
+            "name": str(form.get("name", ""))[:120], "credit": form.get("credit") == "yes",
+            "email": str(form.get("email", ""))[:200], "file": file_info,
+        })
+        return render(request, "thanks.html", kind="contribute", cache=0)
+    return render(request, "contribute.html", form={}, cache=0)
+
+
+# ---------- machine files ----------
+
+async def robots(request: Request):
+    base = os.environ.get("SITE_URL", "").rstrip("/")
+    body = "User-agent: *\nAllow: /\nDisallow: /report\nDisallow: /search\n"
+    if base:
+        body += f"Sitemap: {base}/sitemap.xml\n"
+    return PlainTextResponse(body, headers={"Cache-Control": "public, max-age=86400"})
+
+
+async def sitemap(request: Request):
+    base = os.environ.get("SITE_URL", "").rstrip("/") or str(request.base_url).rstrip("/")
+    urls = [f"{base}/", f"{base}/laws", f"{base}/connect", f"{base}/about"]
+    urls += [f"{base}/law/{quote(t['slug'])}" for t in SITE.titles()]
+    body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    body += "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
+    return Response(body, media_type="application/xml", headers={"Cache-Control": "public, max-age=86400"})
+
+
+async def health(request: Request):
+    return PlainTextResponse("ok", headers={"Cache-Control": "no-store"})
+
+
+SITE: Site = None  # type: ignore[assignment]
+
+
+def web_routes() -> list:
+    return [
+        Route("/", home), Route("/laws", laws_index), Route("/search", search),
+        Route("/law/{slug}", law_page), Route("/law/{slug}/{num}", article_page),
+        Route("/law/{slug}/{num}/judgments", article_judgments),
+        Route("/judgment/{pid}", judgment_page),
+        Route("/connect", connect_page), Route("/about", about_page),
+        Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
+        Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),
+        Mount("/static", StaticFiles(directory=HERE / "static"), name="static"),
+    ]
+
+
+def create_app():
+    """The site and the MCP endpoint (/mcp) in one Starlette app."""
+    global SITE
+    from mcp.server.transport_security import TransportSecuritySettings
+
+    from .. import mcp_server
+
+    db = Path(os.environ.get("SAUDI_LAWS_DB", "build/saudi-laws.db"))
+    SITE = Site(db)
+    mcp_server._store = SITE.store
+    app = mcp_server.mcp.streamable_http_app(
+        stateless_http=True, json_response=True, host="0.0.0.0",
+        transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False))
+    app.router.routes.extend(web_routes())
+
+    async def _404(request, exc):
+        if request.url.path.startswith("/mcp"):
+            return PlainTextResponse("not found", status_code=404)
+        return not_found(request)
+    app.add_exception_handler(404, _404)
+    app.add_middleware(SecurityHeaders)
+    app.add_middleware(RateLimitMiddleware)
+    return app
+
+
+class SecurityHeaders:
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            return await self.app(scope, receive, send)
+
+        async def _send(msg):
+            if msg["type"] == "http.response.start":
+                h = msg.setdefault("headers", [])
+                h += [(b"x-content-type-options", b"nosniff"), (b"referrer-policy", b"strict-origin-when-cross-origin"),
+                      (b"x-frame-options", b"SAMEORIGIN")]
+            await send(msg)
+        await self.app(scope, receive, _send)
+
+
+def main() -> None:
+    import uvicorn
+    ap = argparse.ArgumentParser(prog="saudi-laws-web")
+    ap.add_argument("--host", default="0.0.0.0")
+    ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8000")))
+    args = ap.parse_args()
+    uvicorn.run(create_app(), host=args.host, port=args.port, proxy_headers=True, forwarded_allow_ips="*")
+
+
+if __name__ == "__main__":
+    main()

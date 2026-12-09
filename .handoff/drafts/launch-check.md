@@ -1,0 +1,313 @@
+# تقرير بوابة الإطلاق
+
+## الإجماليات
+- الأنظمة السارية: 457
+- المواد: 15700
+- اللوائح التنفيذية: 290
+- القرارات: 3902
+- الأحكام/السوابق: 7260
+
+## البوابة 1: النص بعد آخر تعديل
+**ناقص: 760 مادة بحاجة مراجعة في 174 نظامًا، و0 نظامًا بلا مواد**
+- مواد needs_review: 760 في 174 نظامًا
+  - نظام خدمة الضباط (officers-service-law): 59
+  - نظام العمل (labor-law): 40
+  - نظام المرور (traffic-law): 36
+  - نظام الرهن التجاري (commercial-pledge-law): 30
+  - نظام السوق المالية (capital-market-law): 25
+  - نظام المرافعات الشرعية (sharia-procedure-law): 21
+  - نظام الأحوال المدنية (civil-status-law): 19
+  - نظام المقيمين المعتمدين (accredited-valuers-law): 17
+  - نظام توزيع الغاز الجاف وغاز البترول السائل للأغراض السكنية والتجارية (dry-gas-and-lpg-distribution-law): 16
+  - نظام الاستــثمار التعديني. (mining-investment-law): 14
+  - نظام ديوان المراقبة العامة (general-audit-bureau-law): 12
+  - نظام الطيران المدني (civil-aviation-law): 11
+  - تنظيم هيئة المدن الاقتصادية ( هيئة المدن والمناطق الاقتصادية الخاصة) (economic-cities-and-special-zones-authority-organization): 11
+  - نظام التقاعد العسكري (military-retirement-law): 11
+  - نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة ) (public-prosecution-law): 9
+  - نظام المناطق (regions-law): 9
+  - نظام البنك السعودي للتسليف والادخار ( بنك التنمية الاجتماعية ) (social-development-bank-law): 9
+  - نظام نقابة السيارات (automobile-syndicate-law): 8
+  - تنظيم الدعم السكني (housing-support-organization): 8
+  - تنظيم الهيئة الملكية للجبيل وينبع (royal-commission-for-jubail-and-yanbu-organization): 8
+  - قواعد تنظيم لوحات الدعاية والإعلان (advertising-billboards-rules): 7
+  - نظام الدفاع المدني (civil-defense-law): 7
+  - نظام ضريبة الدخل (income-tax-law): 7
+  - تنظيم نفقات المرضى السعوديين ومرافقيهم المحولين للعلاج خارج مناطق إقامتهم (patients-referred-for-treatment-expenses-organization): 7
+  - تنظيم بنك التصدير والاستيراد السعودي (saudi-export-import-bank-organization): 7
+  - تنظيم الهيئة العامة للعقار (general-real-estate-authority-organization): 6
+  - نظام الإقامة المميزة (premium-residency-law): 6
+  - نظام المطبوعات والنشر (press-and-publications-law): 6
+  - تنظيم هيئة تنمية الصادرات السعودية (saudi-export-development-authority-organization): 6
+  - نظام الصندوق السعودي للتنمية (saudi-fund-for-development-law): 6
+  - التنظيم الخاص بهيئة المساحة الجيولوجية السعودية (saudi-geological-survey-organization): 6
+  - نظام المؤسسة العامة للخطوط الجوية العربية السعودية (saudia-airlines-corporation-law): 6
+  - نظام المشاركة بالوقت فى الوحدات العقارية السياحية (tourist-timeshare-law): 6
+  - تنظيم هيئة النقل العام ( الهيئة العامة للنقل ) (transport-general-authority-organization): 6
+  - نظام مقدمي خدمة حجاج الخارج (foreign-pilgrims-service-providers-law): 5
+  - تنظيم الهيئة العامة للمنافسة (general-authority-for-competition-organization): 5
+  - نظام دارة الملك عبد العزيز (king-abdulaziz-foundation-law): 5
+  - نظام المؤسسات الصحفية (press-establishments-law): 5
+  - تنظيم المؤسسة العامة للتقاعد (public-pension-agency-organization): 5
+  - نظام الطرق والمباني (roads-and-buildings-law): 5
+  - تنظيم الهيئة السعودية للمحامين (saudi-bar-association-organization): 5
+  - نظام الجنسية العربية السعودية (saudi-nationality-law): 5
+  - تنظيم هيئة الهلال الأحمر السعودي (saudi-red-crescent-authority-organization): 5
+  - نظام مجلس الشورى (shura-council-law): 5
+  - نظام الآثار والمتاحف والتراث العمراني (antiquities-museums-and-urban-heritage-law): 4
+  - نظام الجمعيات والمؤسسات الأهلية (civil-associations-and-foundations-law): 4
+  - نظام الأوراق التجارية (commercial-papers-law): 4
+  - نظام مراقبة شركات التأمين التعاوني (cooperative-insurance-companies-control-law): 4
+  - تنظيم مجلس شؤون الأسرة (family-affairs-council-organization): 4
+  - النظام الصحي (health-law): 4
+  - نظام براءات الاختراع والتصميمات التخطيطية للدارات المتكاملة والأصناف النباتية والنماذج الصناعية (patents-designs-law): 4
+  - نظام حماية المرافق العامة (public-utilities-protection-law): 4
+  - نظام تطبيق كود البناء السعودي (saudi-building-code-law): 4
+  - نظام البنك المركزي السعودي (saudi-central-bank-law): 4
+  - تنظيم الهيئة السعودية للمقاولين (saudi-contractors-authority-organization): 4
+  - تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية (saudi-industrial-cities-and-technology-zones-authority-organization): 4
+  - نظام صندوق التنمية الصناعية السعودي (saudi-industrial-development-fund-law): 4
+  - نظام وثائق السفر (travel-documents-law): 4
+  - الترتيب التنظيمي لمصانع المياه (water-factories-arrangement): 4
+  - نظام التحكيم (arbitration-law): 3
+  - نظام حماية الطفل (child-protection-law): 3
+  - النظام التجاري ( نظام المحكمة التجارية) (commercial-court-code): 3
+  - تنظيم هيئة الاتصالات والفضاء والتقنية (communications-space-and-technology-commission-organization): 3
+  - تنظيم جمعية حماية المستهلك (consumer-protection-association-organization): 3
+  - نظام خدمة حجاج الداخل (domestic-pilgrims-service-law): 3
+  - تنظيم الهيئة العامة للإحصاء (general-authority-for-statistics-organization): 3
+  - تنظيم معاملة القادمين للمملكة بتأشيرات دخول للحج أو العمرة وغيرها (hajj-and-umrah-arrivals-organization): 3
+  - نظام معهد الإدارة العامة (institute-of-public-administration-law): 3
+  - تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين (martyrs-injured-prisoners-missing-fund-organization): 3
+  - نظام الكليات العسكرية (military-colleges-law): 3
+  - نظام مجلس الخدمة العسكرية (military-service-council-law): 3
+  - نظام نقل الحجاج إلى المملكة وإعادتهم إلى بلادهم (pilgrims-transport-law): 3
+  - نظام المختبرات الخاصة (private-laboratories-law): 3
+  - لائحة إنشاء الطرق من قبل الأهالي والشركات (private-road-construction-regulation): 3
+  - نظام الحماية من الإيذاء (protection-from-abuse-law): 3
+  - نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية (retirement-and-social-insurance-benefits-exchange-law): 3
+  - تنظيم الجمعية السعودية للمراجعين الداخليين (saudi-internal-auditors-association-organization): 3
+  - نظام تركيز مسؤوليات القضاء الشرعي (sharia-judiciary-responsibilities-law): 3
+  - تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة (small-and-medium-enterprises-authority-organization): 3
+  - تنظيم خدمات المعتمرين وزوار المسجد النبوي الشريف القادمين من خارج المملكة (umrah-and-prophets-mosque-visitors-services-organization): 3
+  - تنظيم هيئة تنظيم المياه والكهرباء ( الهيئة السعودية لتنظيم الكهرباء ) (water-and-electricity-regulatory-authority-organization): 3
+  - نظام أمن الحدود (border-security-law): 2
+  - نظام استيراد المواد الكيميائية وإدارتها ( نظام إدارة المواد الكيميائية ) (chemicals-import-and-management-law): 2
+  - نظام التقاعد المدني (civil-retirement-law): 2
+  - نظام مجلس الخدمة المدنية (civil-service-council-law): 2
+  - نظام الوكالات التجارية (commercial-agencies-law): 2
+  - نظام الضمان الصحي التعاوني (cooperative-health-insurance-law): 2
+  - تنظيم هيئة تقويم التعليم والتدريب (education-and-training-evaluation-commission-organization): 2
+  - نظام (قانون) الحجر الزراعي لدول مجلس التعاون لدول الخليج العربية (gcc-agricultural-quarantine-law): 2
+  - نظام (قانون) الجمارك الموحد لدول مجلس التعاون لدول الخليج العربية (gcc-common-customs-law): 2
+  - نظام الهيئة العامة للأوقاف (general-authority-for-awqaf-law): 2
+  - تنظيم الهيئة العامة للمساحة والمعلومات الجيومكانية (general-authority-for-survey-and-geospatial-information-organization): 2
+  - تنظيم صندوق تنمية الموارد البشرية (human-resources-development-fund-organization): 2
+  - تنظيم هيئة حقوق الإنسان (human-rights-commission-organization): 2
+  - تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية (king-abdulaziz-complex-for-endowment-libraries-organization): 2
+  - نظام الملابس والتجهيزات العسكرية الفردية (military-uniform-and-equipment-law): 2
+  - نظام الوزراء ونواب الوزراء وموظفي المرتبة الممتازة (ministers-and-excellent-rank-officials-law): 2
+  - تنظيم وزارة الرياضة (ministry-of-sport-organization): 2
+  - نظام البلديات والقرى (municipalities-and-villages-law): 2
+  - نظام المركز الوطني للوثائق والمحفوظات (national-centre-for-documents-and-archives-law): 2
+  - نظام تملك غير السعوديين للعقار واستثماره (non-saudi-real-estate-ownership-and-investment-law): 2
+  - نظام البريد (postal-law): 2
+  - نظام السجن والتوقيف (prison-and-detention-law): 2
+  - تنظيم هيئة تقويم التعليم العام (public-education-evaluation-commission-organization): 2
+  - تنظيم المركز السعودي للتحكيم التجاري (saudi-centre-for-commercial-arbitration-organization): 2
+  - نظام الهيئة السعودية للمهندسين (saudi-council-of-engineers-law): 2
+  - نظام الأوسمة السعودية (saudi-decorations-law): 2
+  - تنظيم الهيئة السعودية للمراجعين والمحاسبين (saudi-organization-for-chartered-and-professional-accountants-organization): 2
+  - نظام المؤسسة العامة لخطوط حديد حكومة المملكة العربية السعودية (saudi-railways-organization-law): 2
+  - تنظيم المجلس الاقتصادي الأعلى (supreme-economic-council-organization): 2
+  - نظام مهنة المحاسبة والمراجعة (accounting-and-auditing-profession-law): 1
+  - نظام مكافحة جرائم المعلوماتية (anti-cybercrime-law): 1
+  - نظام مكافحة جريمة التحرش (anti-harassment-law): 1
+  - نظام مراقبة البنوك (banking-control-law): 1
+  - النظام الأساسي للحكم (basic-law-of-governance): 1
+  - نظام ديوان المظالم (board-of-grievances-law): 1
+  - نظام الخدمة المدنية (civil-service-law): 1
+  - نظام المحاكم التجارية (commercial-courts-law): 1
+  - نظام البيانات التجارية (commercial-data-law): 1
+  - نظام مكافحة جرائم الإرهاب وتمويله (counter-terrorism-and-financing-law): 1
+  - نظام الإجراءات الجزائية (criminal-procedure-law): 1
+  - نظام جوازات السفر السياسية والخاصة (diplomatic-and-special-passports-law): 1
+  - نظام التنفيذ 1433هـ (enforcement-law-1433): 1
+  - نظام مزاولة المهن الهندسية (engineering-professions-practice-law): 1
+  - نظام البيئة (environment-law): 1
+  - نظام توزيع الأراضي البور (fallow-land-distribution-law): 1
+  - نظام مراقبة شركات التمويل (finance-companies-control-law): 1
+  - نظام الهيئة العامة للغذاء والدواء (food-and-drug-authority-law): 1
+  - لائحة المدارس الأجنبية (foreign-schools-regulation): 1
+  - النظام الأساسي لهيئة المحاسبة والمراجعة لدول مجلس التعاون (gcc-accounting-and-auditing-organization-statute): 1
+  - قانون (نظام) العلامات التجارية لدول مجلس التعاون لدول الخليج العربية (gcc-trademarks-law): 1
+  - تنظيم الهيئة العامة للصناعات العسكرية (general-authority-for-military-industries-organization): 1
+  - تنظيم الهيئة العامة للترفيه (general-entertainment-authority-organization): 1
+  - نظام تعداد السكان العام (general-population-census-law): 1
+  - تنظيم الهيئة العليا للأمن الصناعي (high-commission-for-industrial-security-organization): 1
+  - نظام الأئمة والمؤذنين وخدم المساجد (imams-muezzins-and-mosque-servants-law): 1
+  - نظام معهد الدراسات الدبلوماسية (institute-of-diplomatic-studies-law): 1
+  - آلية العمل التنفيذية لنظام القضاء ونظام ديوان المظالم (judiciary-and-grievances-executive-mechanism): 1
+  - نظام القضاء (judiciary-law): 1
+  - تنظيم مركز الملك عبدالعزيز للخيل العربية الأصيلة (king-abdulaziz-arabian-horse-centre-organization): 1
+  - تنظيم دارة الملك عبدالعزيز (king-abdulaziz-foundation-organization): 1
+  - النظام الأساس لمستشفى الملك فيصل التخصصي ومركز الأبحاث (مؤسسة مستقلة ذات طبيعة خاصة وغير هادفة للربح) (king-faisal-specialist-hospital-statute): 1
+  - تنظيم المؤسسة العامة للصناعات العسكرية (military-industries-corporation-organization): 1
+  - نظام ضمان الحقوق بالأموال المنقولة (movable-assets-security-rights-law): 1
+  - تنظيم المركز الوطني لتعزيز الصحة النفسية (national-centre-for-mental-health-promotion-organization): 1
+  - تنظيم المركز الوطني لقياس أداء الأجهزة العامة (national-centre-for-performance-measurement-organization): 1
+  - تنظيم اللجنة الوطنية لمتابعة مبادرة خادم الحرمين الشريفين الملك عبدالله بن عبدالعزيز آل سعود للحوار بين أتباع الأديان والثقافات (national-committee-for-interfaith-dialogue-initiative-organization): 1
+  - تنظيم صندوق التنمية الوطني (national-development-fund-organization): 1
+  - نظام العلم للمملكة العربية السعودية (national-flag-law): 1
+  - نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة (nuisance-and-hazardous-activities-law): 1
+  - تنظيم مشاركة الوفود الرسمية في الاجتماعات (official-delegations-participation-organization): 1
+  - نظام الحراسة الأمنية المدنية الخاصة (private-civil-security-guard-law): 1
+  - نظام المؤسسات الصحية الخاصة (private-health-institutions-law): 1
+  - لائحة المحافظة على الذوق العام (public-decorum-regulation): 1
+  - نظام وظائف مباشرة الأموال العامة (public-funds-officers-law): 1
+  - نظام صندوق الاستثمارات العامة (public-investment-fund-law-1440): 1
+  - تنظيم هيئة الإذاعة والتلفزيون (radio-and-television-authority-organization): 1
+  - تنظيم هيئات تطوير المناطق والمدن واللائحة المالية لهيئات تطوير المناطق والمدن واللائحة الإدارية لهيئات تطوير المناطق والمدن (regions-and-cities-development-authorities-organization): 1
+  - نظام أخلاقيات البحث على المخلوقات الحية (research-ethics-on-living-creatures-law): 1
+  - تنظيم المركز السعودي للاعتماد (saudi-accreditation-centre-organization): 1
+  - نظام النقد العربى السعودى (saudi-arabian-monetary-agency-law): 1
+  - تنظيم الهيئة السعودية للملكية الفكرية (saudi-authority-for-intellectual-property-organization): 1
+  - تنظيم المركز السعودي للشراكات الاستراتيجية الدولية (saudi-centre-for-international-strategic-partnerships-organization): 1
+  - تنظيم المركز السعودي لكفاءة الطاقة (saudi-energy-efficiency-centre-organization): 1
+  - نظام الأنواط العسكرية السعودية ولائحته التنظيمية (saudi-military-decorations-law): 1
+  - تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة (saudi-standards-metrology-and-quality-organization): 1
+  - تنظيم الجمعية السعودية للمرشدين السياحيين (saudi-tour-guides-association-organization): 1
+  - تنظيم الجمعية السعودية لمرافق الإيواء السياحي (saudi-tourism-accommodation-association-organization): 1
+  - تنظيم الجمعية السعودية للسفر والسياحة (saudi-travel-and-tourism-association-organization): 1
+  - ضوابط إيقاف الخدمات (service-suspension-controls): 1
+  - تنظيم مركز الإسناد والتصفية (support-and-liquidation-centre-organization): 1
+  - تنظيم المؤسسة العامة للتدريب التقني والمهني (technical-and-vocational-training-corporation-organization): 1
+  - نظام الجامعات (universities-law): 1
+  - نظام المياه (water-law): 1
+- أنظمة سارية بلا مواد: 0
+
+## البوابة 2: اللوائح التنفيذية
+**ناقص: 106 نظامًا له تفويض للائحة تنفيذية بلا لائحة مرتبطة**
+- تفويضات للائحة: غير مرتبطة (detected) 2660، مرتبطة آليًا (linked) 2252
+  - نظام المنافسات و المشتريات الحكومية (government-tenders-procurement-law): 57 تفويض
+  - نظام الطيران المدني (civil-aviation-law): 48 تفويض
+  - نظام حماية المستهلك (decision-uqn-48c16187a9): 40 تفويض
+  - نظام براءات الاختراع ونماذج المنفعة (decision-uqn-dfcea30ffd): 34 تفويض
+  - نظام التعاونيات (decision-uqn-1e7c7b5cab): 29 تفويض
+  - نظام الأصناف النباتية الجديدة (decision-uqn-345459b702): 26 تفويض
+  - نظام النقل البري على الطرق (decision-uqn-old-c1fa8878f5): 22 تفويض
+  - نظام التصاميم (decision-uqn-8d6ee0bde7): 21 تفويض
+  - القانون (النظام) الموحد للتعدين لدول مجلس التعاون (gcc-unified-mining-law): 20 تفويض
+  - النظام البحري التجاري (maritime-commercial-law): 20 تفويض
+  - نظام السجن والتوقيف (prison-and-detention-law): 20 تفويض
+  - نظام الخدمة المدنية (civil-service-law): 19 تفويض
+  - نظام حقوق المؤلف (decision-uqn-6414ec0752): 19 تفويض
+  - نظام التصميمات التخطيطية للدارات المتكاملة (decision-uqn-e8434e18e4): 19 تفويض
+  - نظام الكليات العسكرية (military-colleges-law): 13 تفويض
+  - نظام المطبوعات والنشر (press-and-publications-law): 9 تفويض
+  - نظام معالجة المنشآت المالية المهمة (significant-financial-institutions-resolution-law): 9 تفويض
+  - نظام الأنشطة الترفيهية والأنشطة المساندة لها (decision-uqn-2e842d8806): 7 تفويض
+  - نظام حقوق كبير السن ورعايته (elderly-rights-and-care-law): 7 تفويض
+  - نظام المواد الهيدروكربونية (hydrocarbon-materials-law): 7 تفويض
+  - نظام الوثائق والمحفوظات (documents-and-archives-law): 6 تفويض
+  - نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة (nuisance-and-hazardous-activities-law): 6 تفويض
+  - نظام السوق المالية (capital-market-law): 5 تفويض
+  - نظام مزاولة نقل النقود والمعادن الثمينة والمستندات ذات القيمة (cash-and-valuables-transport-law): 5 تفويض
+  - نظام نقل الحجاج إلى المملكة وإعادتهم إلى بلادهم (pilgrims-transport-law): 5 تفويض
+  - تنظيم الهيئة السعودية للمقاولين (saudi-contractors-authority-organization): 5 تفويض
+  - نظام مجلس الشورى (shura-council-law): 5 تفويض
+  - نظام المشاركة بالوقت فى الوحدات العقارية السياحية (tourist-timeshare-law): 5 تفويض
+  - تنظيم صندوق النفقة (alimony-fund-organization): 4 تفويض
+  - نظام الضمان الصحي التعاوني (cooperative-health-insurance-law): 4 تفويض
+  - تنظيم هيئات تطوير المناطق والمدن واللائحة المالية لهيئات تطوير المناطق والمدن واللائحة الإدارية لهيئات تطوير المناطق والمدن (regions-and-cities-development-authorities-organization): 4 تفويض
+  - تنظيم الجمعية السعودية للجودة (saudi-quality-society-organization): 4 تفويض
+  - نظام المؤسسة العامة للخطوط الجوية العربية السعودية (saudia-airlines-corporation-law): 4 تفويض
+  - نظام المراقبة الصحية في منافذ الدخول (health-surveillance-at-points-of-entry-law): 3 تفويض
+  - نظام الملابس والتجهيزات العسكرية الفردية (military-uniform-and-equipment-law): 3 تفويض
+  - نظام المسؤولية المدنية عن الأضرار النووية (nuclear-damage-civil-liability-law): 3 تفويض
+  - تنظيم المؤسسة العامة للتقاعد (public-pension-agency-organization): 3 تفويض
+  - تنظيم المؤسسة العامة للمحافظة على الشعب المرجانية والسلاحف في البحر الأحمر (red-sea-coral-reefs-and-turtles-corporation-organization): 3 تفويض
+  - الترتيبات التنظيمية للهيئة الملكية لمدينة مكة المكرمة والمشاعر المقدسة (royal-commission-for-makkah-and-holy-sites-arrangements): 3 تفويض
+  - تنظيم المركز السعودي للاعتماد (saudi-accreditation-centre-organization): 3 تفويض
+  - تنظيم الهيئة السعودية للمحامين (saudi-bar-association-organization): 3 تفويض
+  - تنظيم الرئاسة العامة لهيئة الأمر بالمعروف والنهي عن المنكر (commission-for-promotion-of-virtue-and-prevention-of-vice-organization): 2 تفويض
+  - نظام التعليم العام (decision-uqn-64010f5d7a): 2 تفويض
+  - تنظيم هيئة الحكومة الرقمية (digital-government-authority-organization): 2 تفويض
+  - هيئة كفاءة الإنفاق والمشروعات الحكومية (expenditure-efficiency-and-government-projects-authority-organization): 2 تفويض
+  - النظام الأساسي لهيئة المحاسبة والمراجعة لدول مجلس التعاون (gcc-accounting-and-auditing-organization-statute): 2 تفويض
+  - تنظيم الهيئة العامة للصناعات العسكرية (general-authority-for-military-industries-organization): 2 تفويض
+  - تنظيم مركز الإقامة المميزة (premium-residency-centre-organization): 2 تفويض
+  - تنظيم الجمعية السعودية للزراعة العضوية (saudi-organic-farming-association-organization): 2 تفويض
+  - النظام الأساس لجمعية الكشافة العربية السعودية (saudi-scouts-association-statute): 2 تفويض
+  - تنظيم المجلس الاقتصادي الأعلى (supreme-economic-council-organization): 2 تفويض
+  - نظام تعليم الكبار ومحو الأمية في المملكة العربية السعودية (adult-education-and-literacy-law): 1 تفويض
+  - لائحة حقوق وواجبات من يستعان بهم في أعمال الدفاع المدني وعلاقتهم بجهاتهم (civil-defense-volunteers-rights-regulation): 1 تفويض
+  - تنظيم هيئة الاتصالات والفضاء والتقنية (communications-space-and-technology-commission-organization): 1 تفويض
+  - تنظيم جمعية حماية المستهلك (consumer-protection-association-organization): 1 تفويض
+  - تنظيم هيئة تطوير بوابة الدرعية (diriyah-gate-development-authority-organization): 1 تفويض
+  - تنظيم هيئة المدن الاقتصادية ( هيئة المدن والمناطق الاقتصادية الخاصة) (economic-cities-and-special-zones-authority-organization): 1 تفويض
+  - تنظيم مجلس شؤون الأسرة (family-affairs-council-organization): 1 تفويض
+  - لائحة المدارس الأجنبية (foreign-schools-regulation): 1 تفويض
+  - تنظيم الهيئة العامة للإحصاء (general-authority-for-statistics-organization): 1 تفويض
+  - تنظيم الهيئة العامة للطيران المدني (general-authority-of-civil-aviation-organization): 1 تفويض
+  - تنظيم الهيئة العامة للإسكان (general-housing-authority-organization): 1 تفويض
+  - تنظيم الهيئة العامة للعقار (general-real-estate-authority-organization): 1 تفويض
+  - تنظيم الهيئة العليا للأمن الصناعي (high-commission-for-industrial-security-organization): 1 تفويض
+  - نظام معهد الدراسات الدبلوماسية (institute-of-diplomatic-studies-law): 1 تفويض
+  - نظام معهد الإدارة العامة (institute-of-public-administration-law): 1 تفويض
+  - النظام الأساسي للمجلس الدولي للتمور (international-dates-council-statute): 1 تفويض
+  - نظام دارة الملك عبد العزيز (king-abdulaziz-foundation-law): 1 تفويض
+  - تنظيم دارة الملك عبدالعزيز (king-abdulaziz-foundation-organization): 1 تفويض
+  - الترتيبات التنظيمية لجائزة الملك عبد العزيز للجودة (king-abdulaziz-quality-award-arrangements): 1 تفويض
+  - النظام الأساس لمستشفى الملك فيصل التخصصي ومركز الأبحاث (مؤسسة مستقلة ذات طبيعة خاصة وغير هادفة للربح) (king-faisal-specialist-hospital-statute): 1 تفويض
+  - النظام الأساس لمستشفى الملك خالد التخصصي للعيون ومركز الأبحاث (مؤسسة مستقلة ذات طبيعة خاصة وغير هادفة للربح) (king-khaled-eye-specialist-hospital-statute): 1 تفويض
+  - تنظيم مؤسسة حديقة الملك سلمان (king-salman-park-foundation-organization): 1 تفويض
+  - النظام الأساس لجامعة الملك سعود (مؤسسة أكاديمية مستقلة غير هادفة للربح) (king-saud-university-statute): 1 تفويض
+  - نظام الإيداع (legal-deposit-law): 1 تفويض
+  - نظام حماية التراث المخطوط في المملكة العربية السعودية (manuscript-heritage-protection-law): 1 تفويض
+  - تنظيم المؤسسة العامة للصناعات العسكرية (military-industries-corporation-organization): 1 تفويض
+  - نظام الوزراء ونواب الوزراء وموظفي المرتبة الممتازة (ministers-and-excellent-rank-officials-law): 1 تفويض
+  - نظام البلديات والقرى (municipalities-and-villages-law): 1 تفويض
+  - تنظيم المركز الوطني للطب البديل والتكميلي (national-centre-for-complementary-and-alternative-medicine-organization): 1 تفويض
+  - تنظيم المركز الوطني لتعزيز الصحة النفسية (national-centre-for-mental-health-promotion-organization): 1 تفويض
+  - تنظيم المركز الوطني للدراسات والبحوث الاجتماعية (national-centre-for-social-studies-and-research-organization): 1 تفويض
+  - تنظيم المركز الوطني لسلامة النقل (national-transport-safety-centre-organization): 1 تفويض
+  - نظام خدمة الضباط (officers-service-law): 1 تفويض
+  - التنظيم الخاص بمركز الدراسات والبحوث البترولية (petroleum-studies-and-research-centre-organization): 1 تفويض
+  - الترتيبات التنظيمية لهيئة تنمية البحث والتطوير والابتكار (research-development-and-innovation-authority-arrangements): 1 تفويض
+  - الترتيبات التنظيمية للهيئة العامة للطرق (roads-general-authority-arrangements): 1 تفويض
+  - تنظيم الهيئة الملكية لمحافظة العلا (royal-commission-for-alula-organization): 1 تفويض
+  - الترتيبات التنظيمية للمعهد الملكي للفنون التقليدية (royal-institute-of-traditional-arts-arrangements): 1 تفويض
+  - تنظيم المعهد الملكي للفنون التقليدية (royal-institute-of-traditional-arts-organization): 1 تفويض
+  - تنظيم الهيئة السعودية للملكية الفكرية (saudi-authority-for-intellectual-property-organization): 1 تفويض
+  - الترتيبات التنظيمية للمركز السعودي لكود البناء (saudi-building-code-centre-arrangements): 1 تفويض
+  - تنظيم المركز السعودي لاعتماد المنشآت الصحية (saudi-central-board-for-accreditation-of-healthcare-institutions-organization): 1 تفويض
+  - الترتيبات التنظيمية للهيئة السعودية للألعاب والرياضات الإلكترونية (saudi-esports-federation-authority-arrangements): 1 تفويض
+  - تنظيم هيئة تنمية الصادرات السعودية (saudi-export-development-authority-organization): 1 تفويض
+  - التنظيم الخاص بهيئة المساحة الجيولوجية السعودية (saudi-geological-survey-organization): 1 تفويض
+  - تنظيم الهيئة العامة للموانئ (saudi-ports-general-authority-organization): 1 تفويض
+  - نظام جمعية الكشافة العربية السعودية (saudi-scouts-association-law): 1 تفويض
+  - تنظيم وكالة الفضاء السعودية (saudi-space-agency-organization): 1 تفويض
+  - تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة (saudi-standards-metrology-and-quality-organization): 1 تفويض
+  - تنظيم الجمعية السعودية للمرشدين السياحيين (saudi-tour-guides-association-organization): 1 تفويض
+  - تنظيم الجمعية السعودية لمرافق الإيواء السياحي (saudi-tourism-accommodation-association-organization): 1 تفويض
+  - تنظيم الجمعية السعودية للسفر والسياحة (saudi-travel-and-tourism-association-organization): 1 تفويض
+  - تنظيم مؤسسة المسار الرياضي (sports-track-foundation-organization): 1 تفويض
+  - نظام الجامعات (universities-law): 1 تفويض
+  - تنظيم هيئة تنظيم المياه والكهرباء ( الهيئة السعودية لتنظيم الكهرباء ) (water-and-electricity-regulatory-authority-organization): 1 تفويض
+
+## البوابة 3: الأحكام (يُستكمل)
+**جاهز**
+- الأحكام المحمّلة: 7260 (جزئية، تُعرض بوسم «يُستكمل»)
+- مواد مستشهد بها (مميزة): 691
+- أكثر الأنظمة استشهادًا:
+  - commercial-courts-law: 7832
+  - evidence-law: 4079
+  - sharia-procedure-law: 1977
+  - bankruptcy-law: 566
+  - civil-transactions-law: 508
+  - companies-law: 443
+  - lawyers-law: 169
+  - arbitration-law: 59
+  - trade-names-law: 44
+  - trademarks-law: 43

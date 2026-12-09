@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}«{{ q }}» · بحث · الأنظمة السعودية{% endblock %}
+{% block body %}
+<div class="wrap">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">نتائج البحث</li></ol></nav>
+</div>
+<main id="main" class="wrap" style="padding-bottom:40px">
+  <div class="results-head"><h1>«{{ q }}»</h1><p>{% if total %}{{ total|ar }}{% if capped %}+{% endif %} مادة في {{ groups|length|ar }}{% if groups|length >= 25 %}+{% endif %} {{ 'نظام ولائحة' }}{% endif %}</p></div>
+  {% if named %}
+  <section class="group"><h2>أنظمة ولوائح بهذا الاسم</h2>
+    <ul class="list">{% for t in named %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status }}</span>{% endif %}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% if counts[''] %}
+  <nav class="filters" aria-label="نوع النتائج">
+    <a href="/search?q={{ q|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل&nbsp;{{ counts['']|ar }}</a>
+    {% if counts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>أنظمة&nbsp;{{ counts.law|ar }}</a>{% endif %}
+    {% if counts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>لوائح&nbsp;{{ counts.executive_regulation|ar }}</a>{% endif %}
+    {% if counts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>قرارات&nbsp;{{ counts.decision|ar }}</a>{% endif %}
+  </nav>
+  {% endif %}
+  {% for g in groups %}
+  <section class="group"><h2><a class="glink" href="/law/{{ g.law|url }}">{{ g.title }}</a>{% if g.kind == 'law' and g.status == 'ساري' %}<span class="k ok">ساري</span>{% elif g.kind != 'law' %}<span class="k">{{ g.kind|kind }}</span>{% else %}<span class="k">{{ g.status }}</span>{% endif %}</h2>
+    <ul class="list" style="border-top:0">{% for r in g.hits %}<li class="hit"><a href="/law/{{ r.law|url }}/{{ r.num|url }}"><b>{{ r.label or ('المادة ' ~ r.num) }}{% if r.status == 'repealed' %} <span class="tag rep">ملغاة</span>{% endif %}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
+    {% if g.n > g.hits|length %}<a class="more" href="/law/{{ g.law|url }}?q={{ q|url }}#h-idx">كل النتائج في {{ g.title }} ({{ g.n|ar }})</a>{% endif %}
+  </section>
+  {% endfor %}
+  {% if not groups and not named %}
+    <p class="empty" style="font-size:18px">لم نجد «{{ q }}» في نصوص الأنظمة.</p>
+    <ul class="tips"><li>جرّب كلمة واحدة أو كلمتين، مثل «الإجازة» بدل «كم يوم إجازتي السنوية».</li><li>للوصول لمادة بعينها اكتب اسم النظام ورقمها، مثل «نظام العمل ٧٧».</li><li>أو <a href="/laws">تصفّح كل الأنظمة</a>.</li></ul>
+  {% else %}
+  <p class="state plain">البحث يتجاهل التشكيل والهمزات، فـ«المحامين» و«المحامِين» سواء. للوصول لمادة بعينها اكتب اسم النظام ورقمها، مثل «نظام العمل ٧٧».</p>
+  {% endif %}
+</main>
+{% endblock %}

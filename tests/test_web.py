@@ -1,0 +1,103 @@
+"""The site and the MCP endpoint over a tiny store built from the test fixtures."""
+import json
+import sqlite3
+
+import pytest
+from starlette.testclient import TestClient
+
+from saudi_laws.store import SCHEMA
+
+
+@pytest.fixture(scope="module")
+def client(tmp_path_factory):
+    d = tmp_path_factory.mktemp("web")
+    db_path = d / "t.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("labor-law", "نظام العمل", "law", None, "ساري", "1426/08/23 هـ", None,
+                json.dumps(["مرسوم ملكي رقم م/51 بتاريخ 23 / 8 / 1426"], ensure_ascii=False), None,
+                "https://laws.boe.gov.sa/x", None, "2026-12-04", None))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("labor-law-er", "اللائحة التنفيذية لنظام العمل", "executive_regulation", None, "ساري", None, None,
+                "[]", "labor-law", "https://hrsd.gov.sa/x", None, "2026-12-04", None))
+    arts = [
+        ("labor-law", "1", 1, "المادة الأولى", "يسمى هذا النظام نظام العمل.", 0, "in_force", "[]", None, "original"),
+        ("labor-law", "77", 2, "المادة السابعة والسبعون", "ما لم يتضمن العقد تعويضا محددا مقابل إنهائه.", 1, "in_force",
+         json.dumps(['عدلت بموجب المرسوم الملكي رقم (م/46) وتاريخ 5 / 6 / 1436 هـ ؛ لتكون بالنص الآتي: "ما لم يتضمن العقد تعويضًا محددًا مقابل إنهائه من أحد الطرفين لسبب غير مشروع"'], ensure_ascii=False),
+         "ما لم يتضمن العقد تعويضًا محددًا مقابل إنهائه من أحد الطرفين لسبب غير مشروع", "auto_whole"),
+        ("labor-law", "109", 3, "المادة التاسعة بعد المائة", "يستحق العامل إجازة سنوية لا تقل عن واحد وعشرين يوما.", 1, "in_force",
+         json.dumps(["عدلت الفقرة (1) بموجب المرسوم الملكي رقم (م/44) لتكون: \"يستحق العامل عن كل عام إجازة سنوية مدفوعة الأجر\""], ensure_ascii=False),
+         None, "needs_review"),
+        ("labor-law-er", "1", 1, "المادة الأولى", "تطبق هذه اللائحة على المنشآت.", 0, "in_force", "[]", None, "original"),
+    ]
+    from saudi_laws.normalize import index_key
+    for a in arts:
+        db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)", a)
+        db.execute("INSERT INTO articles_fts VALUES (?,?,?)", (a[0], a[1], index_key(a[4] + " " + (a[8] or ""))))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
+               ("moj-1", "المحكمة العمالية - الرياض", "1", "1", "1445-01-01", "وزارة العدل", None, None, "https://moj.gov.sa/x"))
+    db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-1", "labor-law", "77", "cites", "استنادا إلى المادة 77"))
+    db.commit()
+    db.close()
+    import os
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    os.environ["SAUDI_LAWS_INBOX"] = str(d / "inbox")
+    from saudi_laws.web.app import create_app
+    with TestClient(create_app()) as c:
+        yield c
+
+
+def test_pages(client):
+    for path in ["/", "/laws", "/law/labor-law", "/law/labor-law/1", "/connect", "/about", "/report", "/contribute",
+                 "/judgment/moj-1", "/law/labor-law/77/judgments", "/sitemap.xml", "/robots.txt"]:
+        r = client.get(path)
+        assert r.status_code == 200, path
+    assert client.get("/law/nope").status_code == 404
+    assert client.get("/law/labor-law/999").status_code == 404
+
+
+def test_every_page_has_disclaimer_source_and_qarina(client):
+    html = client.get("/law/labor-law/1").text
+    assert "للاطلاع وليس استشارة قانونية" in html
+    assert "https://laws.boe.gov.sa/x" in html
+    assert "من قرينة" in html
+    assert "مفتوحة المصدر" not in html
+
+
+def test_amended_article_shows_current_text_flagged(client):
+    html = client.get("/law/labor-law/77").text
+    assert "لسبب غير مشروع" in html and "دُمج آليًا" in html and "النص الأصلي" in html
+    assert "يُستكمل" in html and "المحكمة العمالية" in html
+
+
+def test_unconsolidated_amendment_is_not_shown_as_current(client):
+    html = client.get("/law/labor-law/109").text
+    assert "لم ندمج التعديل" in html
+    assert "مدفوعة الأجر" in html  # the amendment wording is on the page
+
+
+def test_search_goes_straight_to_article(client):
+    r = client.get("/search", params={"q": "نظام العمل ٧٧"}, follow_redirects=False)
+    assert r.status_code == 302 and r.headers["location"] == "/law/labor-law/77"
+    r = client.get("/search", params={"q": "إجازة سنوية"})
+    assert r.status_code == 200 and "<mark>" in r.text
+
+
+def test_report_is_redacted_and_saved(client, tmp_path):
+    r = client.post("/report", data={"law": "labor-law", "num": "77", "type": "text",
+                                      "details": "النص خطأ، جوالي 0551234567", "email": ""})
+    assert r.status_code == 200 and "وصلنا" in r.text
+    from saudi_laws.web import inbox
+    listing = inbox.weekly_list()
+    assert "0551234567" not in listing and "[جوال محجوب]" in listing
+
+
+def test_mcp_endpoint(client):
+    h = {"accept": "application/json, text/event-stream", "content-type": "application/json"}
+    r = client.post("/mcp", headers=h, json={"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {
+        "protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "t", "version": "1"}}})
+    assert r.status_code == 200 and "saudi" in r.text.lower()
+    r = client.post("/mcp", headers={**h, "mcp-protocol-version": "2025-06-18"}, json={
+        "jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {"name": "get_article", "arguments": {"law": "labor-law", "article": "77"}}})
+    assert "غير مشروع" in r.json()["result"]["content"][0]["text"]
