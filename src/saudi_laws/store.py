@@ -70,6 +70,8 @@ CREATE INDEX links_to ON links(to_law, to_num);
 CREATE INDEX deleg_law ON delegations(law, num);
 CREATE INDEX deleg_target ON delegations(target_law);
 CREATE INDEX cites_law ON precedent_cites(law, num);
+CREATE INDEX cites_precedent ON precedent_cites(precedent);
+CREATE INDEX precedents_date ON precedents(date_hijri);
 """
 
 
