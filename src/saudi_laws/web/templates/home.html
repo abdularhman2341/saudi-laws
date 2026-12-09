@@ -7,33 +7,20 @@
   <p>كل مادة بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها.</p>
 </div>
 <div class="home-search"><div class="wrap">
-  <label for="hq">ابحث باسم النظام ورقم المادة، أو بكلمة</label>
   <form role="search" action="/search">
-    <input id="hq" name="q" type="search" placeholder="مثل: نظام العمل ٧٧، أو الإجازة السنوية" autocomplete="off" enterkeyhint="search">
+    <label for="hq" class="sr">ابحث في الأنظمة</label>
+    <input id="hq" name="q" type="search" placeholder="اسم النظام ورقم المادة، أو كلمة" autocomplete="off" enterkeyhint="search">
     <button type="submit">ابحث</button>
   </form>
-  <p class="examples">جرّب: <a href="/search?q=نظام العمل 77">نظام العمل ٧٧</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a><a href="/search?q=المحاماة 3">المحاماة ٣</a></p>
+  <p class="examples">مثال: <a href="/search?q=المحاماة 2">المحاماة ٢</a><a href="/search?q=جدول المحامين">جدول المحامين</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a></p>
 </div></div>
 <div class="wrap cols">
-  <section aria-labelledby="h-br"><h2 id="h-br">أكثر الأنظمة تصفّحًا</h2>
-    <ul class="list">
-      {% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}
-      <li><a href="/laws"><span>كل الأنظمة واللوائح والقرارات</span><span class="meta">{{ (counts.law + counts.get('executive_regulation',0) + counts.get('rules',0) + counts.get('decision',0))|ar }}&nbsp;←</span></a></li>
-    </ul>
+  <section aria-labelledby="h-br"><h2 id="h-br">تصفّح الأنظمة</h2>
+    <ul class="list">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}<li><a href="/laws"><span>كل الأنظمة واللوائح والقرارات</span><span class="meta">←</span></a></li></ul>
   </section>
-  <div>
-  <section aria-labelledby="h-what"><h2 id="h-what">ماذا تجد هنا</h2>
-    <dl class="facts big">
-      <dt>{{ counts.law|ar }}</dt><dd>نظامًا، بنصها بعد آخر تعديل حيث أمكن</dd>
-      <dt>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</dt><dd>لائحة تنفيذية وقواعد</dd>
-      <dt>{{ counts.get('decision',0)|ar }}</dt><dd>قرارًا ومرسومًا</dd>
-      <dt>{{ counts.precedents|ar }}</dt><dd>حكمًا منشورًا مربوطًا بالمواد (يُستكمل)</dd>
-    </dl>
-  </section>
-  <section aria-labelledby="h-mcp" style="margin-top:28px"><h2 id="h-mcp">اربطها بنموذجك</h2>
+  <section aria-labelledby="h-mcp"><h2 id="h-mcp">اربطها بنموذجك</h2>
     <div class="mcp"><p>تعمل المنصة خادمَ MCP، فيقرأ منها أي نموذج ذكاء اصطناعي يدعم MCP، مثل Claude وChatGPT، ويستشهد بالمادة ومصدرها بدل أن يكتبها من ذاكرته.</p><a class="more" href="/connect">طريقة الربط</a></div>
   </section>
-  </div>
 </div>
 </main>
 {% endblock %}

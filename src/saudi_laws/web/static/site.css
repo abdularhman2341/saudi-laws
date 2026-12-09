@@ -306,3 +306,5 @@ footer .flinks a { display: inline-flex; align-items: center; min-height: 44px; 
 footer .from { margin-top: 8px; font-weight: 500; color: var(--ink); }
 .layout .index ol { max-height: 70vh; }
 @media (max-width: 767px) { .pager a { font-size: 13px; padding: 0 10px; } }
+details.decs { border-bottom: 1px solid var(--line); }
+details.decs summary { padding: 0 4px; min-height: 52px; }

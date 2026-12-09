@@ -6,7 +6,7 @@
 {% include "_lawhead.html" %}
 {% if not as_text %}
 <nav class="tabs" aria-label="أقسام النظام"><div class="wrap">
-  <ul><li><a href="#h-idx" aria-current="page">فهرس {{ law.kind|the }}</a></li>{% if under %}<li><a href="#h-under">ما صدر تحته ({{ under|length|ar }})</a></li>{% endif %}</ul>
+  <ul><li><a href="#h-idx" aria-current="page">فهرس {{ law.kind|the }}</a></li>{% if under %}<li><a href="#h-under">ما صدر تحته</a></li>{% endif %}</ul>
 </div></nav>
 {% endif %}
 <main id="main" class="wrap" style="padding-top:22px;padding-bottom:40px">
@@ -35,7 +35,9 @@
     </section>
     <aside>
       {% if under %}<section aria-labelledby="h-under"><h2 id="h-under">ما صدر تحته</h2>
-        <ul class="list">{% for u in under %}<li><a href="/law/{{ u.slug|url }}"><span>{{ u.title }}</span><span class="meta">{% if u.kind != 'decision' %}{{ u.n|ar }}&nbsp;مادة{% else %}قرار{% endif %}</span></a></li>{% endfor %}</ul>
+        {% set regs = under|rejectattr('kind', 'equalto', 'decision')|list %}{% set decs = under|selectattr('kind', 'equalto', 'decision')|list %}
+        <ul class="list">{% for u in regs %}<li><a href="/law/{{ u.slug|url }}"><span>{{ u.title }}</span><span class="meta">{{ u.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}</ul>
+        {% if decs %}<details class="decs"{% if not regs %} open{% endif %}><summary>قرارات وتعاميم ذات صلة ({{ decs|length|ar }})</summary><ul class="list">{% for u in decs %}<li><a href="/law/{{ u.slug|url }}"><span>{{ u.title }}</span><span class="meta">قرار</span></a></li>{% endfor %}</ul></details>{% endif %}
         <p class="lawmeta">الربط بين {{ law.kind|the }} وما صدر تحته آلي، ولم يراجعه أحد بعد.</p>
       </section>{% endif %}
       {% if law.parent_law %}<section><h2>صدر تحت</h2><ul class="list"><li><a href="/law/{{ law.parent_law.slug|url }}"><span>{{ law.parent_law.title }}</span><span class="meta">←</span></a></li></ul></section>{% endif %}

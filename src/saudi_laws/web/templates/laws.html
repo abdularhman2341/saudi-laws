@@ -17,7 +17,7 @@
     <button class="btn ghost" type="submit">ابحث</button>
   </form>
   <ul class="list lawlist">
-  {% for t in rows %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status }}</span>{% endif %}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}
+  {% for t in rows %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status }}</span>{% endif %}{% if t.withheld %} <span class="tag">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}
   </ul>
 </main>
 {% endblock %}

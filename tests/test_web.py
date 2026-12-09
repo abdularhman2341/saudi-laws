@@ -101,3 +101,11 @@ def test_mcp_endpoint(client):
     r = client.post("/mcp", headers={**h, "mcp-protocol-version": "2025-06-18"}, json={
         "jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {"name": "get_article", "arguments": {"law": "labor-law", "article": "77"}}})
     assert "غير مشروع" in r.json()["result"]["content"][0]["text"]
+
+
+def test_garbled_pdf_text_is_withheld():
+    from saudi_laws.quality import display_title, garbled, placeholder
+    assert garbled(["مهنة احملاسبة واملراجعة: املادة األولى، املادة الثانية، واملحاسب املرخص له، واملراجعة"])
+    assert not garbled(["المادة الأولى: يسمى هذا النظام نظام العمل، والمراجعة والمحاسبة"])
+    assert placeholder("SOCPA file f48a (to verify)") and not placeholder("نظام العمل")
+    assert display_title("ضوابط الإعلان |HRSD") == "ضوابط الإعلان"

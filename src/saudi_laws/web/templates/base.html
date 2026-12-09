@@ -16,9 +16,9 @@
 <header>
   <div class="brand"><div class="wrap">
     <a class="name" href="/">الأنظمة السعودية</a>
-    <nav aria-label="الموقع"><a href="/laws">الأنظمة</a><a href="/connect">اربطها بنموذجك</a><a href="/contribute">ساهم معنا</a><a href="/about">عن المنصة</a></nav>
+    <nav aria-label="الموقع"><a href="/laws">الأنظمة</a><a href="/connect">اربطها بنموذجك</a><a href="/about">عن المنصة</a></nav>
   </div></div>
-  <nav class="mnav" aria-label="الموقع على الجوال"><a href="/laws">الأنظمة</a><a href="/connect">اربطها بنموذجك</a><a href="/contribute">ساهم معنا</a><a href="/about">عن المنصة</a></nav>
+  <nav class="mnav" aria-label="الموقع على الجوال"><a href="/laws">الأنظمة</a><a href="/connect">اربطها بنموذجك</a><a href="/about">عن المنصة</a></nav>
   {% block searchbar %}
   <div class="searchbar"><div class="wrap">
     <form role="search" action="/search">
@@ -31,10 +31,9 @@
 </header>
 {% block body %}{% endblock %}
 <footer><div class="wrap">
-  <p><strong class="disc">للاطلاع وليس استشارة قانونية.</strong> النص كما ينشره مصدره الرسمي وقت الجلب، والمرجع هو المصدر المذكور في كل صفحة.</p>
-  <p>مجانية ومتاحة للجميع، وغير تابعة لأي جهة حكومية أو قضائية.</p>
-  <p class="flinks"><a href="/report{% block reportq %}?page={{ request.url.path|url }}{% endblock %}">بلّغ عن خطأ</a><a href="/contribute">ساهم معنا</a><a href="/connect">اربطها بنموذجك</a><a href="/about">عن المنصة</a></p>
-  <p class="from">من قرينة</p>
+  <p>النص كما ينشره مصدره الرسمي وقت الجلب، والمرجع هو المصدر. للاطلاع وليس استشارة قانونية.</p>
+  <p>منصة مستقلة مجانية ومتاحة للجميع، غير تابعة لأي جهة حكومية أو قضائية. من قرينة.</p>
+  <p class="flinks"><a href="/report{% block reportq %}?page={{ request.url.path|url }}{% endblock %}">بلّغ عن خطأ</a><a href="/contribute">ساهم معنا</a></p>
 </div></footer>
 {% block scripts %}{% endblock %}
 {% if beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ beacon }}"}'></script>{% endif %}

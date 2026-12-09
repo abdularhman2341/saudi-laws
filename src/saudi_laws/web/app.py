@@ -28,6 +28,7 @@ from starlette.responses import HTMLResponse, PlainTextResponse, RedirectRespons
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
+from .. import quality
 from ..normalize import normalize, normalize_with_map, search_key
 from ..store import Store, article_num
 from . import inbox
@@ -36,9 +37,7 @@ from .ratelimit import RateLimitMiddleware
 HERE = Path(__file__).parent
 KIND_LABEL = {"law": "نظام", "executive_regulation": "لائحة تنفيذية", "rules": "قواعد", "decision": "قرار"}
 KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "rules": "القواعد", "decision": "القرار"}
-FEATURED = ["labor-law", "civil-transactions-law", "lawyers-law", "evidence-law", "sharia-procedure-law",
-            "commercial-courts-law", "personal-status-law", "companies-law", "criminal-procedure-law",
-            "personal-data-protection-law"]
+FEATURED = ["labor-law", "lawyers-law", "civil-transactions-law", "commercial-courts-law", "personal-status-law"]
 
 _AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
@@ -76,15 +75,47 @@ def gdate(value: str | None) -> str:
     return ar(f"{int(m.group(3))} {_MONTHS[int(m.group(2)) - 1]} {m.group(1)}")
 
 
-def paras(text: str | None) -> Markup:
-    if not text:
-        return Markup("")
-    parts = [p.strip() for p in re.split(r"\n+", text) if p.strip()]
-    return Markup("".join(f"<p>{escape(p)}</p>" for p in parts))
+_MARK = re.compile(r"^\s*(?:[0-9\u0660-\u0669]+\s*[-\u2013/).]|\(?[\u0621-\u064A]{1,2}\s*[-\u2013)]|\([0-9\u0660-\u0669\u0621-\u064A]{1,3}\)|(?:أولا|ثانيا|ثالثا|رابعا|خامسا|سادسا|سابعا|ثامنا|تاسعا|عاشرا)[ًٌ]?\s*[:\-\u2013]?)")
+
+
+def split_paras(text: str | None) -> list[str]:
+    """Paragraphs of a text. Lines broken mid-sentence by a PDF (hard wraps) are joined back;
+    a new paragraph starts after . : ؛ or at a clause marker («1-»، «أ-»، «(ب)»، «ثانيًا:»)."""
+    out: list[str] = []
+    for line in (text or "").split("\n"):
+        line = line.strip()
+        if not line:
+            continue
+        if out and len(out[-1]) > 40 and not re.search(r"[.:؛!؟。]\s*$", out[-1]) and not _MARK.match(line):
+            out[-1] += " " + line
+        else:
+            out.append(line)
+    return out
+
+
+def paras(text: str | None, changed: set | None = None, note: str = "") -> Markup:
+    html = []
+    for ptext in split_paras(text):
+        if changed is not None and _pkey(ptext) in changed:
+            html.append(f'<p class="amended">{escape(ptext)} <span class="am">{note}</span></p>')
+        else:
+            html.append(f"<p>{escape(ptext)}</p>")
+    return Markup("".join(html))
+
+
+def _pkey(p: str) -> str:
+    return search_key(p)
+
+
+def changed_paras(current: str | None, original: str | None) -> set:
+    """Paragraphs of the current wording that are not in the original wording."""
+    orig = {_pkey(p) for p in split_paras(original)}
+    return {_pkey(p) for p in split_paras(current) if _pkey(p) not in orig}
 
 
 env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html", "xml"]),
                   trim_blocks=True, lstrip_blocks=True)
+env.globals.update(changed_paras=changed_paras)
 env.filters.update(gdate=gdate, issued=issued, ar=ar, hijri=hijri, paras=paras, kind=lambda k: KIND_LABEL.get(k, k), the=lambda k: KIND_DEF.get(k, k), url=lambda s: quote(str(s)))
 
 
@@ -92,6 +123,7 @@ class Site:
     def __init__(self, db_path: Path):
         self.store = Store(db_path)
         self.db = self.store.db
+        self.withheld = quality.withheld_for(str(db_path))
 
     def rows(self, sql, args=()):
         return [dict(r) for r in self.db.execute(sql, args)]
@@ -108,7 +140,11 @@ class Site:
         rows = self.rows("""SELECT slug, title, kind, status, parent,
                             (SELECT count(*) FROM articles a WHERE a.law=slug) AS n FROM laws""")
         for r in rows:
+            r["title"] = quality.display_title(r["title"])
             r["key"] = search_key(r["title"])
+            r["withheld"] = self.withheld.get(r["slug"])
+            if r["withheld"] == "placeholder":
+                r["title"] = "وثيقة عنوانها قيد المراجعة"
         return rows
 
     def law_meta(self, slug: str) -> dict | None:
@@ -116,6 +152,10 @@ class Site:
         if not r:
             return None
         law = r[0]
+        law["title"] = quality.display_title(law["title"])
+        law["withheld"] = self.withheld.get(slug)
+        if law["withheld"] == "placeholder":
+            law["title"] = "وثيقة عنوانها قيد المراجعة"
         law["instruments"] = json.loads(law["instruments"] or "null") or []
         law["n"] = self.rows("SELECT count(*) n FROM articles WHERE law=?", (slug,))[0]["n"]
         if law["parent"]:
@@ -179,10 +219,13 @@ async def law_page(request: Request):
     law = SITE.law_meta(slug)
     if not law:
         return not_found(request, "النظام")
+    if law["withheld"]:
+        return render(request, "withheld.html", law=law, reason=quality.REASONS[law["withheld"]])
     arts = SITE.rows("""SELECT num, label, changed, status, consolidation, substr(coalesce(current_text, text), 1, 140) AS head
                         FROM articles WHERE law=? ORDER BY seq""", (slug,))
     under = SITE.rows("""SELECT slug, title, kind, (SELECT count(*) FROM articles a WHERE a.law=l.slug) AS n
-                         FROM laws l WHERE parent=? ORDER BY kind DESC, title""", (slug,))
+                         FROM laws l WHERE parent=?
+                         ORDER BY CASE kind WHEN 'executive_regulation' THEN 0 WHEN 'rules' THEN 1 ELSE 2 END, title""", (slug,))
     amends = SITE.rows("""SELECT r.law, l.title, group_concat(DISTINCT r.num) AS nums FROM amendment_refs r
                           JOIN laws l ON l.slug=r.law WHERE r.target=? GROUP BY r.law""", (slug,))
     for a in amends:
@@ -216,6 +259,8 @@ def _clean_what(s: str) -> str:
 
 async def article_page(request: Request):
     slug, num = request.path_params["slug"], request.path_params["num"]
+    if SITE.withheld.get(slug):
+        return RedirectResponse(f"/law/{quote(slug)}", 302)
     a = SITE.store.get_article(slug, num)
     if not a:
         return not_found(request, "المادة")
@@ -236,10 +281,26 @@ async def article_page(request: Request):
             t = SITE.rows("SELECT slug, title FROM laws WHERE slug=?", (r["target"],))
             target = t[0] if t else None
         history.append({"what": what, "wording": wording, "ref": r, "target": target})
+    last = next((h for h in reversed(history) if h["ref"]), None)
+    amend_note, cur_year = Markup(""), ""
+    if last:
+        r = last["ref"]
+        what = ("بالمرسوم الملكي م/" if r["kind"] == "rd" else "بقرار مجلس الوزراء رقم ") + ar(r["number"])
+        when = f" في {hijri(r['date'])}" if r.get("date") else ""
+        link = f'<a href="/law/{quote(last["target"]["slug"])}">{what}</a>' if last["target"] else what
+        amend_note = Markup(f"عُدّلت {link}{escape(when)}")
+        y = re.search(r"1[34]\d\d", r.get("date") or "")
+        cur_year = ar(y.group(0)) if y else ""
+    orig_year = ""
+    if law and law.get("issued_hijri"):
+        y = re.search(r"1[34]\d\d", law["issued_hijri"])
+        orig_year = ar(y.group(0)) if y else ""
+    under_n = SITE.rows("SELECT count(*) n FROM laws WHERE parent=?", (slug,))[0]["n"]
     linked = [d for d in a["delegations"] if d["target_law"]]
     pending = [d for d in a["delegations"] if not d["target_law"]]
     return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a,
-                  history=history, linked=linked, pending=pending)
+                  history=history, linked=linked, pending=pending, under_n=under_n,
+                  amend_note=amend_note, cur_year=cur_year, orig_year=orig_year)
 
 
 async def judgment_page(request: Request):
@@ -306,21 +367,40 @@ def direct_target(q: str) -> str | None:
 
 
 def snippet(text: str, terms: list[str], width: int = 90) -> Markup:
+    """Cut around the first hit and mark every query word in the cut (the whole phrase when it occurs)."""
     norm, idx = normalize_with_map(text)
-    pos = -1
-    hit_len = 0
-    for t in terms:
-        p = norm.find(t)
-        if p >= 0:
-            pos, hit_len = p, len(t)
-            break
-    if pos < 0:
+    spans = []
+    phrase = " ".join(terms)
+    for t in ([phrase] if phrase in norm else []) + terms:
+        for m in re.finditer(re.escape(t), norm):
+            a, b = m.start(), m.end()
+            while a > 0 and norm[a - 1].isalpha():  # mark whole words, never half a word
+                a -= 1
+            while b < len(norm) and norm[b].isalpha():
+                b += 1
+            spans.append((a, b))
+    if not spans:
         cut = text[: width * 2]
         return Markup(escape(cut) + ("…" if len(text) > len(cut) else ""))
-    s, e = idx[pos], idx[min(pos + hit_len, len(idx)) - 1] + 1
-    a, b = max(0, s - width), min(len(text), e + width)
-    out = ("…" if a else "") + str(escape(text[a:s])) + "<mark>" + str(escape(text[s:e])) + "</mark>" + str(escape(text[e:b])) + ("…" if b < len(text) else "")
-    return Markup(out)
+    spans.sort()
+    merged = []
+    for a, b in spans:
+        if merged and a <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], b))
+        else:
+            merged.append((a, b))
+    first = merged[0]
+    s0 = idx[first[0]]
+    a, b = max(0, s0 - width), min(len(text), s0 + width * 2)
+    out, pos = [], a
+    for ns, ne in merged:
+        s1, e1 = idx[ns], idx[ne - 1] + 1
+        if s1 < a or e1 > b:
+            continue
+        out.append(str(escape(text[pos:s1])) + "<mark>" + str(escape(text[s1:e1])) + "</mark>")
+        pos = e1
+    out.append(str(escape(text[pos:b])))
+    return Markup(("…" if a else "") + "".join(out) + ("…" if b < len(text) else ""))
 
 
 def search_rows(q: str, law: str | None = None, limit: int = 400) -> list[dict]:
@@ -342,7 +422,9 @@ def search_rows(q: str, law: str | None = None, limit: int = 400) -> list[dict]:
         rows = SITE.rows(sql, args)
     except Exception:
         return []
+    rows = [r for r in rows if r["law"] not in SITE.withheld]
     for r in rows:
+        r["law_title"] = quality.display_title(r["law_title"])
         r["snip"] = snippet(r["text"], terms)
     return rows
 
@@ -374,7 +456,7 @@ async def search(request: Request):
     groups_list.sort(key=lambda g: (g["kind"] != "law", -g["n"]))
     if not rows and not named:
         inbox.log_miss(q)
-    return render(request, "results.html", q=q, kind=kind, groups=groups_list[:25], counts=counts,
+    return render(request, "results.html", q=q, kind=kind, groups=groups_list[:25], kcounts=counts,
                   total=len(rows), capped=len(rows) >= 400 and not kind, named=named, cache=300)
 
 

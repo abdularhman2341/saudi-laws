@@ -11,12 +11,12 @@
     <ul class="list">{% for t in named %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status }}</span>{% endif %}</span><span class="meta">{{ t.n|ar }}&nbsp;مادة</span></a></li>{% endfor %}</ul>
   </section>
   {% endif %}
-  {% if counts[''] %}
+  {% if kcounts[''] %}
   <nav class="filters" aria-label="نوع النتائج">
-    <a href="/search?q={{ q|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل&nbsp;{{ counts['']|ar }}</a>
-    {% if counts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>أنظمة&nbsp;{{ counts.law|ar }}</a>{% endif %}
-    {% if counts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>لوائح&nbsp;{{ counts.executive_regulation|ar }}</a>{% endif %}
-    {% if counts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>قرارات&nbsp;{{ counts.decision|ar }}</a>{% endif %}
+    <a href="/search?q={{ q|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل&nbsp;{{ kcounts['']|ar }}</a>
+    {% if kcounts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>أنظمة&nbsp;{{ kcounts.law|ar }}</a>{% endif %}
+    {% if kcounts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>لوائح&nbsp;{{ kcounts.executive_regulation|ar }}</a>{% endif %}
+    {% if kcounts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>قرارات&nbsp;{{ kcounts.decision|ar }}</a>{% endif %}
   </nav>
   {% endif %}
   {% for g in groups %}

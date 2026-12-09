@@ -7,8 +7,8 @@
 {% block body %}
 {% include "_lawhead.html" %}
 <nav class="tabs" aria-label="أقسام النظام"><div class="wrap">
-  <ul><li><a href="#article" aria-current="page">المادة</a></li><li><a href="/law/{{ law.slug|url }}">فهرس {{ law.kind|the }}</a></li></ul>
-  <div class="pager">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev">→ {{ prev_a.label|truncate(24, True, '…') }}</a>{% endif %}{% if next_a %}<a href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next">{{ next_a.label|truncate(24, True, '…') }} ←</a>{% endif %}</div>
+  <ul><li><a href="#article" aria-current="page">المادة</a></li><li><a href="/law/{{ law.slug|url }}">فهرس {{ law.kind|the }}</a></li>{% if under_n %}<li><a href="/law/{{ law.slug|url }}#h-under">ما صدر تحته</a></li>{% endif %}</ul>
+  <div class="pager">{% if prev_a %}<a href="/law/{{ law.slug|url }}/{{ prev_a.num|url }}" rel="prev">→ {{ prev_a.label|truncate(28, True, '…') }}</a>{% endif %}{% if next_a %}<a href="/law/{{ law.slug|url }}/{{ next_a.num|url }}" rel="next">{{ next_a.label|truncate(28, True, '…') }} ←</a>{% endif %}</div>
 </div></nav>
 <div class="wrap">
   <div class="layout">
@@ -29,10 +29,10 @@
           {% set last = history[-1] if history else none %}
           <p class="state warn" id="state" data-cur="{% if a.consolidation == 'qadha_edition' %}النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.{% else %}نص ساري بعد آخر تعديل، دُمج آليًا من نص التعديل في المصدر ولم يراجعه أحد بعد.{% endif %}" data-orig="النص الأصلي كما صدر، قبل التعديل. ليس النص الساري.">{% if a.consolidation == 'qadha_edition' %}النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.{% else %}نص ساري بعد آخر تعديل، دُمج آليًا من نص التعديل في المصدر ولم يراجعه أحد بعد.{% endif %}</p>
           <div class="vswitch" role="group" aria-label="نسخة النص">
-            <button type="button" class="v" data-v="cur" aria-pressed="true">النص الساري</button>
-            <button type="button" class="v" data-v="orig" aria-pressed="false">النص الأصلي</button>
+            <button type="button" class="v" data-v="cur" aria-pressed="true">الساري{% if cur_year %} (بعد تعديل {{ cur_year }} هـ){% endif %}</button>
+            <button type="button" class="v" data-v="orig" aria-pressed="false">النص الأصلي{% if orig_year %} ({{ orig_year }} هـ){% endif %}</button>
           </div>
-          <div class="text" id="art-cur">{{ a.current_text|paras }}</div>
+          <div class="text" id="art-cur">{{ a.current_text|paras(changed_paras(a.current_text, a.text), amend_note) }}</div>
           <div class="text" id="art-orig" hidden>{{ a.text|paras }}</div>
         {% elif a.amendments %}
           <p class="state warn">هذه المادة معدّلة، ولم ندمج التعديل في نصها بعد. تحت النص الأصلي تجد نص التعديل كما في المصدر، وهو المعتبر.</p>
