@@ -334,7 +334,7 @@ async def law_page(request: Request):
     if law["withheld"]:
         return render(request, "withheld.html", law=law, reason=quality.REASONS[law["withheld"]])
     arts = fix_labels(SITE.rows("""SELECT num, label, changed, status, consolidation, amendments != '[]' AS has_am,
-                        CASE WHEN consolidation IN ('auto_ops', 'auto_whole', 'qadha_edition', 'added') AND current_text IS NOT NULL
+                        CASE WHEN consolidation IN ('auto_ops', 'auto_whole', 'decree_ops', 'qadha_edition', 'added') AND current_text IS NOT NULL
                              THEN current_text ELSE text END AS body,
                         substr(coalesce(current_text, text), 1, 140) AS head
                         FROM articles WHERE law=? ORDER BY seq""", (slug,)))
@@ -349,15 +349,23 @@ async def law_page(request: Request):
             f"SELECT num, label FROM articles WHERE law=? AND num IN ({','.join('?' * len(nums))}) ORDER BY seq",
             (a["law"], *nums))
     linked = SITE.rows("""SELECT count(*) n FROM delegations WHERE target_law=?""", (slug,))[0]["n"]
+    # a law whose articles delegate to a regulation or decision we have not found: say so, and say when it is new
+    refers = SITE.rows("SELECT count(DISTINCT num) n FROM delegations WHERE law=? AND status != 'rejected'", (slug,))[0]["n"] \
+        if law["kind"] == "law" and not under else 0
+    m = re.search(r"(1[34]\d\d)", law.get("issued_hijri") or "")
+    recent = bool(m) and int(m.group(1)) >= RECENT_HIJRI
     q = request.query_params.get("q", "").strip()
     hits = search_rows(q, law=slug, limit=50) if q else None
     # a short instrument (a decree, a decision) reads better as one text
     as_text = law["kind"] != "law" and len(arts) <= 3
     full = SITE.rows("SELECT num, label, text FROM articles WHERE law=? ORDER BY seq", (slug,)) if as_text else []
     jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
-    return render(request, "law.html", law=law, arts=arts, seqs=arts, under=under, under_n=len(under), amends=amends, linked=linked, jn=jn,
+    return render(request, "law.html", law=law, arts=arts, seqs=arts, under=under, under_n=len(under), amends=amends, refers=refers, recent=recent, linked=linked, jn=jn,
                   q=q, hits=hits, as_text=as_text, full=full,
                   amended=sum(1 for a in arts if a["changed"]), repealed=sum(1 for a in arts if a["status"] == "repealed"))
+
+
+RECENT_HIJRI = 1446  # a law issued this year or later may not have its regulations yet
 
 
 def fix_labels(rows: list[dict]) -> list[dict]:

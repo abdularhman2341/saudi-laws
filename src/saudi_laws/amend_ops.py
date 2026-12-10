@@ -50,7 +50,7 @@ _WHOLE_LEAD = re.compile(
     r"(?:تعديل|عدلت|عُدلت|عٌدلت|عُدّلت|يعدل|تعدل|إلغاء\s+نص|تم\s+تعديل)\s+(?:نص\s+)?(?:هذه\s+)?المادة"
     r"|^\s*(?:عدلت|تعديل)\s+(?:هذه\s+)?المادة"
     r"|وإحلال\s+النص\s+الآتي\s+محله|(?:تعديل|عدلت)\s+نص\s+المادة")
-_INTRO = re.compile(r"(?:بالنص|بالصيغة|على\s+النحو|على|كالآتي|كالآتى|كالتالي|كالتالى|كما\s+يلي|كما\s+يلى|نصها|النص\s+الآتي|وفقاً?\s+للآتي)"
+_INTRO = re.compile(r"(?:بالنصوص|بالنص|بالصيغة|على\s+النحو|على|كالآتي|كالآتى|كالتالي|كالتالى|كما\s+يلي|كما\s+يلى|نصها|النص\s+الآتي|وفقاً?\s+للآتي)"
                     r"\s*(?:الآتي|الآتى|الآتية|التالي|التالى|التالية)?\s*(?:محله|مكانه)?\s*[:：]?\s*$")
 
 
@@ -78,6 +78,12 @@ def _split_ops(body: str) -> list[str]:
     return [c.strip() for c in chunks if c.strip()]
 
 
+# what may follow the quoted wording without being part of it: «وذلك بموجب المرسوم الملكي رقم (م/9) وتاريخ …»,
+# «( الجدول الملحق مدرج في صيغة الPDF )»
+_CITE_TAIL = re.compile(r"[،,]?\s*(?:و?ذلك\s+)?(?:بموجب|استنادا|استناداً)\s+(?:ال)?(?:مرسوم|أمر|امر|قرار)[^\"“«”»]{0,160}"
+                        r"|\(\s*(?:الجدول|الملحق|الجداول)[^()]{0,80}\)", re.S)
+
+
 def _quoted_after(s: str) -> str | None:
     """The quoted text that s opens with (after optional spaces)."""
     s = s.lstrip()
@@ -88,7 +94,7 @@ def _quoted_after(s: str) -> str | None:
     if end <= 0:
         return None
     tail = body[end + 1:].strip(" .\n")
-    if tail and len(tail) > 3:
+    if tail and len(tail) > 3 and not _CITE_TAIL.fullmatch(tail):
         return None  # more text after the quote: not a simple "replace with this"
     return body[:end].strip()
 
@@ -99,7 +105,7 @@ def _all_quoted(s: str) -> str:
     return "\n".join(p.strip() for p in parts if p.strip())
 
 
-_INTRO_ANY = re.compile(r"(?:بالنص|بالصيغة|على\s+النحو|كالآتي|كالآتى|كالتالي|كالتالى|كما\s+يلي|كما\s+يلى|يصبح\s+نصها|ليصبح\s+نصها|النص\s+الآتي)"
+_INTRO_ANY = re.compile(r"(?:بالنصوص|بالنص|بالصيغة|على\s+النحو|كالآتي|كالآتى|كالتالي|كالتالى|كما\s+يلي|كما\s+يلى|يصبح\s+نصها|ليصبح\s+نصها|النص\s+الآتي)"
                         r"\s*(?:الآتي|الآتى|الآتية|التالي|التالى|التالية)?\s*[:：]")
 
 
@@ -111,6 +117,9 @@ def _intro_quote(chunk: str) -> tuple[str, str] | None:
         q = _quoted_after(chunk[m.start():])
         if q:
             return chunk[:m.start()], q
+        rest = chunk[m.start() + 1:]
+        if len(rest) > 20 and not re.search(r"[\"“«”»]", rest):
+            return chunk[:m.start()], rest.strip()  # BOE opened the quote and never closed it
     m = _INTRO_ANY.search(chunk)
     if m and len(chunk[:m.start()]) < 400:
         rest = chunk[m.end():].strip()
@@ -282,8 +291,8 @@ def _plain_head(c: str) -> str:
 
 def _drop_heading(t: str, num: str) -> str:
     """«المادة التاسعة والثلاثون:» opening the quoted wording is this article's own heading."""
-    m = re.match(r"^\s*(المادة\s[^\n:：]{2,80}?)\s*[:：]\s*\n", t)
-    if m and article_key(m.group(1)) == num:
+    m = re.match(r"^\s*(المادة\s[^\n:：]{2,80}?)\s*[:：]\s*\n", t) or re.match(r"^\s*(المادة\s[^\n:：]{2,40}?)\s*[:：]\s*", t)
+    if m and (article_key(m.group(1)) == num or (not num and article_key(m.group(1)))):
         return t[m.end():].strip()
     return t
 
@@ -326,18 +335,25 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
     m = re.search(r"(?:إحلال|تحل|يحل)\s+" + _KW + r"\s*" + _QP + r"\s*\.?\s*محل\s+" + _KW + r"\s*(.*)$", c, re.S)
     if m:
         new = m.group(1).strip()
-        rest = re.split(r"(?:أينما|حيثما)\s+(?:وردت|ورد)|\n|،\s*وذلك|وذلك\s+بموجب|بموجب", m.group(2))[0]
+        rest = re.split(r"(?:أينما|حيثما)\s+(?:وردت|ورد)|\n|،\s*وذلك|وذلك\s+بموجب|بموجب|[،,]?\s*و?(?:إحلال|تحل|يحل)\s", m.group(2))[0]
         olds = [o.strip() for o in re.findall(_Q, rest) if o.strip()] or \
             [o.strip() for o in re.findall(_QP, rest) if o.strip() and not re.fullmatch(r"[\d\s،,/]+", o.strip())]
         if not olds:
             raise NotApplied("replacement without the old words")
         if re.search(r"في\s+النظام|في\s+هذا\s+النظام", m.group(2)[:120]) and "المادة" not in m.group(2)[:120]:
             pass  # «أينما وردت في النظام»: applies to this article too
-        para, letter = _parse_target(c[:m.start()] + " " + m.group(2)[:200])
-        return _scope(text, para, letter, lambda t: _replace_words(t, new, olds))
+        nxt = re.search(r"[،,]?\s*و?((?:إحلال|تحل|يحل)\s.*)$", m.group(2), re.S)
+        first_part = m.group(2)[:nxt.start()] if nxt else m.group(2)
+        para, letter = _parse_target(c[:m.start()] + " " + first_part[:200])
+        if nxt and not para and not letter:
+            para, letter = _parse_target(nxt.group(1)[-200:])  # «… ، وإحلال … الواردة في الفقرة (2)»: shared place
+        out = _scope(text, para, letter, lambda t: _replace_words(t, new, olds))
+        if nxt:
+            out = _apply_op(out, nxt.group(1), num, label)  # «إحلال X محل Y، وإحلال Z محل W»: each in turn
+        return out
 
     # «عُدلت عبارة (X) … لتكون (Y)» / «تعديل عبارة "X" … لتصبح "Y"»
-    m = re.search(r"(?:عدلت|عُدلت|عُّدلت|تعديل)\s+(?:عبارة|كلمة)\s*" + _QP + r"(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*[:：]?\s*" + _QP, c, re.S)
+    m = re.search(r"(?:عدلت|عُدلت|عُّدلت|تعديل)\s+(?:عبارة|كلمة)\s*" + _QP + r"(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*(?:بالنص\s+الآتي|كالآتي|كما\s+يلي)?\s*[:：]?\s*" + _QP, c, re.S)
     if m:
         old, new = m.group(1).strip(), m.group(3).strip()
         para, letter = _parse_target(m.group(2))
@@ -362,7 +378,9 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
         return _scope(text, para, letter, ins)
 
     # deletion of a phrase «حذف عبارة "X"»
-    m = re.search(r"(?:حذف|بحذف)\s+(?:عبارة|كلمة)\s*" + _QP, c)
+    m = re.search(r"(?:حذف|بحذف|حذفت|تحذف|يحذف)\s+(?:عبارة|كلمة)\s*" + _QP, c)
+    if m and re.search(r"وكذلك\s+(?:عبارة|كلمة)|[،,]\s*و(?:عبارة|كلمة)\s*[\"“«(]", c):
+        return _delete_many(text, c)
     if m:
         gone = m.group(1).strip()
         para, letter = _parse_target(c[:m.start()] + " " + c[m.end():m.end() + 120])
@@ -427,6 +445,21 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
                 groups.append([ln])
             else:
                 groups[-1].append(ln)
+        stated = re.search(r"(?:الرقم|برقم|رقم|ترتيبها|جديدة)\s*\(\s*(\d+)\s*(?:\(?\s*(مكرر)\s*\)?)?\s*\)", lead)
+        if len(groups) == 1 and not _num_of(groups[0][0]) and not _LET_LINE.match(groups[0][0]) and stated:
+            n = stated.group(1) + ("-مكرر" if stated.group(2) else "")
+            groups[0][0] = f"{stated.group(1)}{' (مكرر)' if stated.group(2) else ''}- " + groups[0][0].strip()
+        if groups and all(_LET_LINE.match(g[0]) and not _num_of(g[0]) for g in groups):
+            have = [m.group(1).rstrip("ـ") for ln in lines if (m := _LET_LINE.match(ln))]
+            if not have or have[-1] not in _LETTERS:
+                raise NotApplied("added lettered paragraph: article has no lettered paragraphs")
+            k = _LETTERS.index(have[-1])
+            for g in groups:
+                k += 1
+                if k >= len(_LETTERS) or _LET_LINE.match(g[0]).group(1).rstrip("ـ") != _LETTERS[k]:
+                    raise NotApplied("added lettered paragraph does not continue the lettering")
+                lines = lines + g
+            return _join(lines)
         for g in groups:
             n = _num_of(g[0])
             if not n:
@@ -445,8 +478,14 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
         return _join(lines)
 
     # paragraph replacement «عدلت الفقرة (n) … بالنص الآتي: "…"»
-    if head_q and re.search(_PARA, head_q[0]):
+    if head_q and re.search(_PARA + r"|الفقرات|الفقرتين|البندين|البنود", head_q[0]):
         stmt = head_q[0]
+        if re.search(r"الفقرتين|الفقرات|البندين|البنود|الفقرة\s*\(\s*\d+\s*\)\s*و\s*الفقرة\s*\(\s*\d+", stmt) \
+                and not re.search(r"وتعديل|وإضافة|ويسمى|الفرعية", stmt):
+            try:
+                return _replace_paras(text, stmt, head_q[1])
+            except NotApplied:
+                return _replace_paras(text, stmt, _all_quoted(c))
         if re.search(r"الفقرتين|الفقرات|البنود|وتعديل|وإضافة|و\s*الفقرة|ويسمى", stmt):
             raise NotApplied("several paragraphs in one statement")
         para, letter = _parse_target(stmt)
@@ -462,12 +501,17 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
     if head_q and _WHOLE_LEAD.search(head_q[0]) and not _PARTIAL_WORDS.search(head_q[0]):
         return _drop_heading(head_q[1], num)
 
+    more = _more_ops(text, c, lead, head_q)
+    if more is not None:
+        return more
+
     if not head_q and re.search(r"(?:عدلت|عُدلت|عُّدلت|عُدِّلت|تعديل|صدر\s+بشأن)\s+(?:نص\s+)?(?:هذه\s+)?المادة", c) and len(c) < 260:
         raise NotApplied("the note names the amending instrument but not the new wording")
     raise NotApplied("operation not recognised")
 
 
-_RESULT = re.compile(r"(?:وبهذا|وبذلك)\s+(?:يصبح|تصبح|أصبح)\s+نص\s+(?:هذه\s+)?المادة\s*(?:كالتالي|كالتالى|كالآتي|كما\s+يلي|كما\s+يلى|على\s+النحو\s+الآتي)?\s*[:：]?")
+_RESULT = re.compile(r"(?:[،,]|^)\s*(?:لتصبح|ليصبح|لتكون|ليكون)\s+(?:نص\s+)?(?:هذه\s+)?المادة\s*(?:كالتالي|كالتالى|كالآتي|كما\s+يلي|كما\s+يلى|بالنص\s+الآتي|على\s+النحو\s+الآتي)\s*[:：]"
+                     r"|(?:وبهذا|وبذلك)\s+(?:يصبح|تصبح|أصبح)\s+نص\s*(?:هذه\s+)?المادة\s*(?:كالتالي|كالتالى|كالآتي|كما\s+يلي|كما\s+يلى|على\s+النحو\s+الآتي)?\s*[:：]?", re.M)
 
 
 def _note_result(note: str) -> str | None:
@@ -476,6 +520,18 @@ def _note_result(note: str) -> str | None:
     if not m:
         return None
     rest = note[m.end():].strip()
+    if not m.group(0).lstrip().startswith(("وبهذا", "وبذلك")):
+        # «…، لتكون المادة بالنص الآتي: "…"»: the first quoted block, and nothing after it but a citation
+        if rest[:1] not in Q_OPEN:
+            return None
+        k = re.search(r'["”»](?=\s*\.?\s*(?:\n|$))', rest[1:])
+        if not k:
+            return None
+        after = rest[1 + k.end():].strip(" .\n")
+        if after and not _CITE_TAIL.fullmatch(after):
+            return None
+        body = rest[1:1 + k.start()].strip()
+        return body if len(body) > 10 else None
     if rest[:1] in Q_OPEN + "(":
         body = rest[1:]
         end = max(body.rfind('"'), body.rfind("»"), body.rfind("”"), body.rfind(")"))
@@ -512,7 +568,7 @@ def apply_notes(text: str, notes: list[str], num: str, label: str = "") -> objec
             raise NotApplied("a note after the article was merged")
         res = _note_result(note)
         if res:
-            cur = res
+            cur = _drop_heading(res, num)
             continue
         body = _strip_header(note)
         body = re.sub(r"^\s*و?(?:عدلت|عُدلت|عُدّلت)\s+هذه\s+المادة\s+(?:على\s+النحو\s+(?:الآتي|التالي)|وفقاً?\s+للآتي)\s*[:：]\s*$", "", body, flags=re.M).strip()
@@ -569,3 +625,138 @@ def added_articles(articles: list[dict]) -> list[dict]:
             out.append({"num": k, "label": f"المادة ({m.group(1).strip()})", "text": q[1], "changed": True,
                         "status": "in_force", "amendments": [], "added_by_note": note})
     return out
+
+
+# ---------- more operations (2026-12-10) ----------
+
+_NO_CHANGE = re.compile(r"^\s*(?:(?:تم\s+)?(?:إضافة|اضافة)\s+هذه\s+المادة|أضيفت\s+هذه\s+المادة|الموافقة\s+على\s+إعمال\s+أحكام|يبدأ\s+(?:العمل|سريان)|تم\s+تغيير\s+ترتيب\s+هذه\s+المادة"
+                        r"|(?:تم\s+)?(?:تعديل|تغيير)\s+(?:رقم|ترتيب)\s+هذه\s+المادة)")
+
+
+def _def_line(lines: list[str], term: str) -> int:
+    hits = [i for i, ln in enumerate(lines) if re.match(r"^\s*(?:[-–•]\s*|[أ-ي]\s*[-–)]\s*|\d+\s*[-–)]\s*)?"
+                                                      + re.escape(term) + r"\s*[:：]", ln)]
+    if len(hits) != 1:
+        raise NotApplied(f"definition {term!r} found {len(hits)} times")
+    return hits[0]
+
+
+def _def_prefix(line: str) -> str:
+    m = re.match(r"^\s*(?:[-–•]\s*|[أ-ي]\s*[-–)]\s*|\d+\s*[-–)]\s*)?", line)
+    return line[:m.end()] if m else ""
+
+
+def _replace_paras(text: str, stmt: str, new: str) -> str:
+    """«تعديل الفقرات (2) و (3) و (4) … لتصبح بالنصوص الآتية: "2- … 3- … 4- …"»: each numbered paragraph replaced."""
+    stated = re.findall(r"\(\s*(\d+)\s*\)", stmt)
+    groups: list[list[str]] = []
+    for ln in _lines(new):
+        if _num_of(ln) or not groups:
+            groups.append([ln])
+        else:
+            groups[-1].append(ln)
+    got = [_num_of(g[0]) for g in groups]
+    if not stated or sorted(got, key=str) != sorted(stated, key=str):
+        raise NotApplied(f"paragraphs {stated} vs quoted {got}")
+    lines = _lines(text)
+    for g in sorted(groups, key=lambda g: -int(_num_of(g[0]).split("-")[0])):
+        i, j = _para_span(lines, _num_of(g[0]))
+        g = [_prefix(lines[i], _NUM_LINE) + _strip_marker(g[0], _NUM_LINE).lstrip()] + g[1:]
+        lines = lines[:i] + g + lines[j:]
+    return _join(lines)
+
+
+def _keep_stop(old: str, new: str) -> str:
+    return new + "." if old.rstrip().endswith(".") and not new.rstrip().endswith((".", ":", "؛")) else new
+
+
+def _delete_many(text: str, c: str) -> str:
+    """«حذفت عبارة "X" من الفقرة (1)… وكذلك عبارة "Y"، وعبارة "Z" من الفقرة (2)»: every phrase once in the article."""
+    phrases = [p.strip() for p in re.findall(r'(?:عبارة|كلمة)\s*["“«]([^"“«”»]+)["”»]', c) if p.strip()]
+    if len(phrases) < 2:
+        raise NotApplied("several deleted phrases expected")
+    for gone in phrases:
+        k = _once(text, gone)
+        a, b = k, k + len(gone)
+        if a > 0 and text[a - 1] == "و" and (a == 1 or not text[a - 2].isalpha()):
+            a -= 1
+        text = text[:a] + text[b:]
+    text = re.sub(r"\s*،\s*،", "،", text)
+    text = re.sub(r"[ \t]+([،.؛])", r"\1", text)
+    return re.sub(r"[ \t]{2,}", " ", text)
+
+
+def _more_ops(text: str, c: str, lead: str, head_q) -> str | None:
+    """Operations added after the first pass; None when none applies."""
+    # the note changes when the article applies or its number, not its wording
+    if _NO_CHANGE.search(lead) and not head_q and not re.search(r"[\"“«]", c):
+        return text
+
+    # «حل اسم (X) محل (Y)» / «تعديل اسم (Y) إلى (X)»
+    m = re.search(r"(?:حل|يحل|إحلال)\s+(?:اسم|مسمى)\s*" + _QP + r"\s*محل\s*(?:اسم|مسمى)?\s*" + _QP, c)
+    if m:
+        return _replace_words(text, m.group(1).strip(), [m.group(2).strip()])
+    m = re.search(r"(?:تعديل|تغيير|عدل)\s+(?:اسم|مسمى)\s*" + _QP + r"\s*(?:إلى|الى|ليصبح|ليكون|لتكون)\s*" + _QP, c)
+    if m:
+        return _replace_words(text, m.group(2).strip(), [m.group(1).strip()])
+
+    # definitions: «إحلال تعريف "X: …" محل تعريف "Y"», «حذف تعريف "Y"», «عدل تعريف (Y) ليكون: "X: …"»
+    m = re.search(r"(?:إحلال|يحل|تحل)\s+تعريف\s*[\"“«]([^\"“«”»]+)[\"”»]\s*محل\s+تعريف\s*[\"“«(]\s*([^\"“«”»():]+?)\s*(?:[:：][^\"”»)]*)?[\"”»)]", c)
+    if m:
+        lines = _lines(text)
+        i = _def_line(lines, m.group(2).strip())
+        lines[i] = _keep_stop(lines[i], _def_prefix(lines[i]) + m.group(1).strip())
+        return _join(lines)
+    m = re.search(r"(?:حذف|حذفت|إلغاء|ألغي)\s+تعريف\s*[\"“«(]\s*([^\"“«”»()]+?)\s*[\"”»)]", c)
+    if m and not head_q:
+        lines = _lines(text)
+        i = _def_line(lines, m.group(1).strip())
+        return _join(lines[:i] + lines[i + 1:])
+    m = re.search(r"تعريف\s*[(\"“«]\s*([^\"“«”»()\n]{2,40}?)\s*[)\"”»]", head_q[0]) if head_q else None
+    if m and not re.search(r"إضافة|تعريفين|تعريفات|التعريفات", head_q[0]) and re.match(r"^[^:：\n]{2,40}[:：]", head_q[1]):
+        lines = _lines(text)
+        i = _def_line(lines, m.group(1).strip())
+        lines[i] = _keep_stop(lines[i], _def_prefix(lines[i]) + head_q[1].strip())
+        return _join(lines)
+
+    # several numbered paragraphs deleted «حذف الفقرتين (2) و (3)», «حذفت الفقرات (2) و(3) و(4)»
+    m = re.search(r"(?:حذف|حذفت|إلغاء|ألغيت)\s+(?:الفقرتين|الفقرات|البندين|البنود)\s*((?:\(\s*\d+\s*\)\s*(?:و|،|,)?\s*)+)", lead)
+    if m and not head_q:
+        nums = re.findall(r"\d+", m.group(1))
+        lines = _lines(text)
+        spans = sorted((_para_span(lines, n) for n in nums), reverse=True)
+        for i, j in spans:
+            lines = lines[:i] + lines[j:]
+        if re.search(r"إعادة\s+ترتيب|ترقيم", c):
+            start = min(i for i, _ in spans)
+            for _ in nums:
+                lines = _renumber_after(lines, start, _NUM_LINE)
+        return _join(lines)
+
+    # appended wording «إضافة النص الآتي إلى نهايتها: "…"», «إضافة عبارة "X" إلى عجز الفقرة (5)»
+    m = re.search(r"(?:إضافة|بإضافة|أضيفت|تضاف|يضاف)\s+(?:(?:النص|نص|عبارة|كلمة|جملة)\s*(?:الآتي|التالي)?\s*)?(?:[\"“«]([^\"“«”»]*)[\"”»]\s*)?(?:إلى|الى|في)\s+(?:نهاية|نهايتها|آخر|عجز|ختام)", c[:1200], re.S)
+    if m:
+        para, letter = _parse_target(c[m.start():m.end() + 80])
+        if head_q and not para and not letter and m.group(1) \
+                and re.search(r"(?:لتصبح|لتكون|ليصبح|ليكون)\s*(?:المادة\s*)?(?:بالنص|كما|$)", head_q[0].strip()):
+            return _drop_heading(head_q[1], "")  # the note also gives the whole new wording: take it
+        new = m.group(1) or (head_q[1] if head_q else None)
+        if not new:
+            qs = re.findall(r'["“«]([^"“«”»]{2,})["”»]', c)
+            if len(qs) != 1:
+                raise NotApplied("appended wording not found")
+            new = qs[0]
+        new = new.strip()
+        if not para and not letter:
+            if re.search(r"(?:عبارة|كلمة)", c[:m.end()]):
+                t = text.rstrip()
+                end = "." if t.endswith(".") else ""
+                return t[: len(t) - len(end)].rstrip() + " " + new.rstrip(".") + end
+            return text.rstrip() + "\n" + new
+
+        def tail(t: str) -> str:
+            t = t.rstrip()
+            end = "." if t.endswith(".") else ""
+            return t[: len(t) - len(end)].rstrip() + " " + new.rstrip(".") + end
+        return _scope(text, para, letter, tail)
+    return None
