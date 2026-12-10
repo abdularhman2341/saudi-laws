@@ -7,7 +7,9 @@ of that law (or of its executive regulation). Links are automatic (relation "cit
 nothing is verified by a person.
 
 Output: data/precedents/moj-<shard>.jsonl, one judgment per line, only judgments with at least
-one matched citation. The judgment text stays in raw/; the record keeps the citing sentence.
+one matched citation. The record keeps the citing sentence.
+The full text of each kept judgment (and its appeal) goes to data/precedent-texts/moj-<shard>.jsonl.gz,
+paragraph by paragraph as the portal published it, so the site can show, copy and download it.
 """
 
 from __future__ import annotations
@@ -21,6 +23,7 @@ from pathlib import Path
 from .normalize import normalize
 from .ordinals import article_key
 
+PORTAL = "https://laws.moj.gov.sa/ar/JudicialDecisionsList/"   # + <courtType>/<id>: the portal's page for one judgment
 API = "https://laws-gateway.moj.gov.sa/apis/legislations/v1/Judgements/get-details?id="
 _TAG = re.compile(r"<[^>]+>")
 _DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
@@ -32,6 +35,31 @@ _CITE = re.compile(
 
 def _plain(h: str | None) -> str:
     return html.unescape(_TAG.sub(" ", h or "")).translate(_DIGITS)
+
+
+_BREAK = re.compile(r"(?i)<\s*(?:br\s*/?|/p|/div|/li|/h\d)\s*>")
+
+
+def paragraphs(h: str | None) -> str:
+    """Published HTML → plain paragraphs, one per line, digits and wording exactly as published."""
+    t = html.unescape(_TAG.sub(" ", _BREAK.sub("\n", h or "")))
+    lines = (re.sub(r"[ \t\u00a0]+", " ", x).strip() for x in t.split("\n"))
+    return "\n".join(x for x in lines if x)
+
+
+def text_record(rec: dict, pid: str) -> dict:
+    d = rec.get("detail") or {}
+    lst = rec.get("list") or {}
+    return {"id": pid, "court_type": str(lst.get("courtType") or ""), "portal_id": rec["id"],
+            "judgment": paragraphs(d.get("judgmentTextofRulling")),
+            "appeal": paragraphs(d.get("appealTextofRulling"))}
+
+
+def write_texts(path: Path, rows: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    body = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows).encode("utf-8")
+    with open(path, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0, filename="") as f:
+        f.write(body)
 
 
 def _nums(s: str) -> list[str]:
@@ -140,20 +168,23 @@ def import_shards(src: Path, data: Path) -> dict:
     counts = {"judgments": 0, "with_cites": 0, "cites": 0}
     ids: set[str] = set()
     for shard in sorted(src.glob("judgments-*.jsonl.gz")):
-        rows = []
+        rows, texts = [], []
         with gzip.open(shard, "rt", encoding="utf-8") as f:
             for line in f:
                 counts["judgments"] += 1
-                p = to_precedent(json.loads(line), idx)
+                rec = json.loads(line)
+                p = to_precedent(rec, idx)
                 if p:
                     if p["id"] in ids:
                         p["id"] += "-" + re.sub(r"[^A-Za-z0-9]", "", p["source_url"].rsplit("=", 1)[-1])[:8]
                     ids.add(p["id"])
                     rows.append(p)
+                    texts.append(text_record(rec, p["id"]))
                     counts["cites"] += len(p["cites"])
         counts["with_cites"] += len(rows)
         name = "moj-" + shard.name.removeprefix("judgments-").removesuffix(".jsonl.gz") + ".jsonl"
         (out_dir / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+        write_texts(data / "precedent-texts" / (name + ".gz"), texts)
     return counts
 
 
@@ -223,4 +254,29 @@ def import_committees(src: Path, data: Path) -> dict:
         c["with_cites"] += len(rows)
         name = f"{source}-" + shard.name.removeprefix("docs-").removesuffix(".jsonl.gz") + ".jsonl"
         (out_dir / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    return counts
+
+
+def import_texts(src: Path, data: Path) -> dict:
+    """Full texts for the judgments already in data/precedents/moj-*.jsonl (matched by portal id), without
+    re-running the citation matcher: shard N of src feeds data/precedent-texts/moj-N.jsonl.gz."""
+    counts = {"shards": 0, "texts": 0}
+    for pf in sorted((data / "precedents").glob("moj-*.jsonl")):
+        want = {}
+        for line in pf.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                p = json.loads(line)
+                want[p["source_url"].rsplit("=", 1)[-1]] = p["id"]
+        shard = src / ("judgments-" + pf.name.removeprefix("moj-").removesuffix(".jsonl") + ".jsonl.gz")
+        if not shard.exists():
+            continue
+        texts = []
+        with gzip.open(shard, "rt", encoding="utf-8") as f:
+            for line in f:
+                rec = json.loads(line)
+                if rec["id"] in want:
+                    texts.append(text_record(rec, want.pop(rec["id"])))
+        write_texts(data / "precedent-texts" / (pf.name + ".gz"), texts)
+        counts["shards"] += 1
+        counts["texts"] += len(texts)
     return counts

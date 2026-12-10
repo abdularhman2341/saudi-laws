@@ -1,7 +1,6 @@
-<div class="wrap">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/laws{% if law.kind in ('decision', 'agreement') %}?kind={{ law.kind }}{% elif law.kind!='law' %}?kind=executive_regulation{% endif %}">{{ KIND_PLURAL.get(law.kind, 'اللوائح') }}</a></li>{% if law.parent_law %}<li><a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a></li>{% endif %}{% if a %}<li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li>{% endif %}</ol></nav>
-  <div class="lawhead">
-    {% if not a %}<h1 class="lawname-big">{{ law.title }}</h1>{% endif %}
-    <p class="lawmeta"><span class="status{% if law.status != 'ساري' %} off{% endif %}">{{ law.status or 'ساري' }}</span>{% if law.instruments %}صدر {{ law.instruments[0]|issued }}{% elif law.issued_hijri %}صدر <span style="white-space:nowrap">بتاريخ {{ law.issued_hijri|hijri }}</span>{% endif %}{% if law.n and not law.withheld %}{% if law.instruments or law.issued_hijri %}، و{% endif %}عدد مواده {{ law.n|ar }}{% endif %}</p>
-  </div>
-</div>
+{% set back = '/laws' ~ ('?kind=' ~ law.kind if law.kind in ('decision', 'agreement') else ('?kind=executive_regulation' if law.kind != 'law' else '')) %}
+<div class="pagehead" style="padding-bottom:28px"><div class="container">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="{{ back }}">{{ KIND_PLURAL.get(law.kind, 'اللوائح') }}</a></li>{% if law.parent_law %}<li><a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a></li>{% endif %}</ol></nav>
+  <h1>{{ law.title }}</h1>
+  <p class="sub"><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span> {% if law.instruments %}صدر {{ law.instruments[0]|issued }}{% elif law.issued_hijri %}صدر بتاريخ {{ law.issued_hijri|hijri }}{% endif %}</p>
+</div></div>

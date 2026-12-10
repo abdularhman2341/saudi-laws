@@ -1,37 +1,42 @@
 {% extends "base.html" %}
 {% block title %}«{{ q }}» · بحث · الأنظمة السعودية{% endblock %}
 {% block body %}
-<div class="wrap">
+<div class="pagehead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">نتائج البحث</li></ol></nav>
-</div>
-<main id="main" class="wrap" style="padding-bottom:40px">
-  <div class="results-head"><h1>«{{ q }}»</h1><p>{% if total %}{{ total|mawad }}{% if capped %}+{% endif %} في {{ groups|length|ar }}{% if groups|length >= 25 %}+{% endif %} من الأنظمة واللوائح{% endif %}</p></div>
+  <h1>«{{ q }}»</h1>
+  <p class="sub">{% if total %}{{ total|mawad }}{% if capped %}+{% endif %} في {{ groups|length|ar }}{% if groups|length >= 25 %}+{% endif %} من الأنظمة واللوائح.{% elif named %}{{ named|length|ar }} بهذا الاسم.{% else %}لم نجد نتائج.{% endif %} البحث يتجاهل التشكيل والهمزات.</p>
+  {% if kcounts[''] %}
+  <nav class="tabs" aria-label="نوع النتائج">
+    <a href="/search?q={{ q|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل <span>{{ kcounts['']|ar }}</span></a>
+    {% if kcounts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ kcounts.law|ar }}</span></a>{% endif %}
+    {% if kcounts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح <span>{{ kcounts.executive_regulation|ar }}</span></a>{% endif %}
+    {% if kcounts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات <span>{{ kcounts.decision|ar }}</span></a>{% endif %}
+    {% if kcounts.get('agreement') %}<a href="/search?q={{ q|url }}&kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات <span>{{ kcounts.agreement|ar }}</span></a>{% endif %}
+    <a href="/judgments?q={{ q|url }}">في الأحكام</a>
+  </nav>
+  {% else %}<div style="height:28px"></div>{% endif %}
+</div></div>
+<div class="container listpage">
+<main id="main">
   {% if named %}
-  <section class="group"><h2>أنظمة ولوائح بهذا الاسم</h2>
-    <ul class="list">{% for t in named %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status|st }}</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}</ul>
+  <section class="rgroup"><h2>أنظمة ولوائح بهذا الاسم</h2>
+    <ul class="rowlist" style="border-top:0">{% for t in named %}<li><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}</ul>
   </section>
   {% endif %}
-  {% if kcounts[''] %}
-  <nav class="filters" aria-label="نوع النتائج">
-    <a href="/search?q={{ q|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل&nbsp;{{ kcounts['']|ar }}</a>
-    {% if kcounts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>أنظمة&nbsp;{{ kcounts.law|ar }}</a>{% endif %}
-    {% if kcounts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>لوائح&nbsp;{{ kcounts.executive_regulation|ar }}</a>{% endif %}
-    {% if kcounts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>قرارات&nbsp;{{ kcounts.decision|ar }}</a>{% endif %}
-    {% if kcounts.get('agreement') %}<a href="/search?q={{ q|url }}&kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>اتفاقيات دولية&nbsp;{{ kcounts.agreement|ar }}</a>{% endif %}
-    <a href="/judgments?q={{ q|url }}">الأحكام</a>
-  </nav>
-  {% endif %}
   {% for g in groups %}
-  <section class="group"><h2><a class="glink" href="/law/{{ g.law|url }}">{{ g.title }}</a>{% if g.kind == 'law' and g.status == 'ساري' %}<span class="k ok">ساري</span>{% elif g.kind != 'law' %}<span class="k">{{ g.kind|kind }}</span>{% else %}<span class="k">{{ g.status|st }}</span>{% endif %}</h2>
-    <ul class="list" style="border-top:0">{% for r in g.hits %}<li class="hit"><a href="/law/{{ r.law|url }}/{{ r.num|url }}"><b>{{ r|lab }}{% if r.status == 'repealed' %} <span class="tag rep">ملغاة</span>{% endif %}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
+  <section class="rgroup"><h2><a href="/law/{{ g.law|url }}">{{ g.title }}</a>{% if g.kind == 'law' and g.status == 'ساري' %}<span class="pill">ساري</span>{% elif g.kind != 'law' %}<span class="pill k">{{ g.kind|kind }}</span>{% else %}<span class="pill rep">{{ g.status|st }}</span>{% endif %}</h2>
+    <ul class="hits">{% for r in g.hits %}<li><a href="/law/{{ r.law|url }}/{{ r.num|url }}"><b>{{ r|lab }}{% if r.status == 'repealed' %} <span class="pill rep">ملغاة</span>{% endif %}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
     {% if g.n > g.hits|length %}<a class="more" href="/law/{{ g.law|url }}?q={{ q|url }}#h-idx">كل النتائج في {{ g.title }} ({{ g.n|ar }})</a>{% endif %}
   </section>
   {% endfor %}
   {% if not groups and not named %}
-    <p class="empty" style="font-size:18px">لم نجد «{{ q }}» في نصوص الأنظمة.</p>
-    <ul class="tips"><li>جرّب كلمة واحدة أو كلمتين، مثل «الإجازة» بدل «كم يوم إجازتي السنوية».</li><li>للوصول لمادة بعينها اكتب اسم النظام ورقمها، مثل «نظام العمل ٧٧».</li><li>أو <a href="/laws">تصفّح كل الأنظمة</a>.</li></ul>
-  {% else %}
-  <p class="state plain">البحث يتجاهل التشكيل والهمزات، فـ«المحامين» و«المحامِين» سواء. للوصول لمادة بعينها اكتب اسم النظام ورقمها، مثل «نظام العمل ٧٧».</p>
+    <h2 style="font-size:22px">لم نجد «{{ q }}» في نصوص الأنظمة</h2>
+    <ul class="tips" style="margin-top:12px"><li>جرّب كلمة واحدة أو كلمتين، مثل «الإجازة» بدل «كم يوم إجازتي السنوية».</li><li>للوصول لمادة بعينها اكتب اسم النظام ورقمها، مثل «نظام العمل ٧٧».</li><li>ابحث عنها <a href="/judgments?q={{ q|url }}">في نصوص الأحكام</a>، أو <a href="/laws">تصفّح كل الأنظمة</a>.</li></ul>
   {% endif %}
 </main>
+<aside class="aside" aria-label="مساعدة البحث">
+  <div class="asidebox"><h2>أسرع طريق لمادة بعينها</h2><p>اكتب اسم النظام ورقم المادة، مثل «نظام العمل ٧٧» أو «المحاماة ٢»، فتفتح المادة مباشرة.</p></div>
+  <div class="asidebox"><h2>لم تجد ما تبحث عنه؟</h2><p>بعض اللوائح والقرارات لم تصلنا بعد. <a href="/contribute">أرسلها لنا</a> أو <a href="/report?page={{ request.url.path|url }}">بلّغ عن نقص</a>.</p></div>
+</aside>
+</div>
 {% endblock %}

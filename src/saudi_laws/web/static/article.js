@@ -34,7 +34,7 @@
   var arts = document.querySelectorAll('.fulltext .art');
   if (nav && arts.length && 'IntersectionObserver' in window) {
     var links = {}; nav.querySelectorAll('#artindex a[href^="#a-"]').forEach(function (l) { links[l.getAttribute('href').slice(1)] = l; });
-    var list = document.getElementById('artindex'), on = null;
+    var list = document.querySelector('.lnpanel'), on = null;
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
@@ -65,8 +65,8 @@
     });
   });
   var idx = document.querySelector('#artindex [aria-current="true"]');
-  var lst = document.getElementById('artindex');
-  if (idx && lst && lst.scrollHeight > lst.clientHeight) lst.scrollTop = idx.offsetTop - lst.clientHeight / 3;
+  var lst = document.querySelector('.lnpanel');
+  if (idx && lst && lst.scrollHeight > lst.clientHeight) lst.scrollTop = idx.offsetTop - lst.offsetTop - lst.clientHeight / 3;
   var btn = document.getElementById('copy');
   if (!btn) return;
   // نسخ للمذكرات: المادة ونصها بين قوسين ومصدر قصير، بلا روابط ولا علامات اتجاه خفية ولا حواشي الصفحة

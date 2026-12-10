@@ -7,28 +7,30 @@
 <meta name="description" content="{% block desc %}الأنظمة السعودية بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها. مجانية ومتاحة للجميع.{% endblock %}">
 {% if site_url %}<link rel="canonical" href="{{ site_url }}{{ request.url.path }}">{% endif %}
 <link rel="preload" href="/static/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/site.css?v=16">
+<link rel="stylesheet" href="/static/site.css?v=18">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#fbfbfd">
+<meta name="theme-color" content="#0e2a47">
 <script>var d=document.documentElement;d.className='js';try{var t=parseFloat(localStorage.getItem('ts'));if(t)d.style.setProperty('--ts',t)}catch(e){}</script>
 </head>
 <body class="{% block bodyclass %}{% endblock %}">
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
-<header class="top"><div class="topin">
-  <a class="name" href="/"><img src="/static/favicon.svg" alt="" width="28" height="28">الأنظمة السعودية</a>
+<header class="top"><div class="container topin">
+  <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="30" height="30">الأنظمة السعودية</a>
   <nav class="topnav" aria-label="الموقع"><a href="/laws"{% if nav=='laws' %} aria-current="page"{% endif %}>الأنظمة</a><a href="/judgments"{% if nav=='judgments' %} aria-current="page"{% endif %}>الأحكام</a><a href="/connect"{% if nav=='connect' %} aria-current="page"{% endif %}><span class="long">اربطها بنموذجك</span><span class="short">الربط</span></a></nav>
   {% block searchbar %}
   <form role="search" class="topsearch" action="/search">
     <label for="q" class="sr">ابحث في الأنظمة</label>
-    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-    <input id="q" name="q" type="search" value="{{ q or '' }}" placeholder="ابحث: نظام العمل ٧٧، أو كلمة" autocomplete="off" enterkeyhint="search">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <input id="q" name="q" type="search" value="{{ q or '' }}" placeholder="نظام العمل ٧٧، أو كلمة" autocomplete="off" enterkeyhint="search">
   </form>
   {% endblock %}
 </div></header>
 {% block body %}{% endblock %}
-<footer class="foot"><div class="footin">
-  <p class="fname"><img src="/static/favicon.svg" alt="" width="22" height="22">الأنظمة السعودية <span>من قرينة</span></p>
-  <p>للاطلاع وليس استشارة قانونية، والمرجع هو المصدر الرسمي المذكور في كل صفحة. منصة مستقلة مجانية ومتاحة للجميع، غير تابعة لأي جهة حكومية أو قضائية.</p>
+<footer class="foot"><div class="container footin">
+  <div>
+    <p class="fname"><img src="/static/favicon.svg" alt="" width="26" height="26">الأنظمة السعودية <span>من قرينة</span></p>
+    <p>للاطلاع وليس استشارة قانونية، والمرجع هو المصدر الرسمي المذكور في كل صفحة. منصة مستقلة مجانية ومتاحة للجميع، غير تابعة لأي جهة حكومية أو قضائية.</p>
+  </div>
   <p class="flinks"><a href="/report{% block reportq %}?page={{ request.url.path|url }}{% endblock %}">بلّغ عن خطأ</a><a href="/contribute">ساهم معنا</a><a href="/connect">اربطها بنموذجك</a><a href="/about">عن المنصة</a><button type="button" class="linkbtn" id="forget" hidden>امسح ما يحفظه هذا الجهاز</button><span class="forgot" role="status" aria-live="polite"></span></p>
 </div></footer>
 {% block visit %}{% endblock %}<script src="/static/prefs.js?v=1" defer></script>

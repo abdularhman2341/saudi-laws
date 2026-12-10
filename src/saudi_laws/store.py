@@ -10,9 +10,11 @@ data/precedents/<id>.json          a published judgment and the articles it appl
 
 from __future__ import annotations
 
+import gzip
 import json
 import re
 import sqlite3
+import zlib
 from pathlib import Path
 
 from .amend_ops import added_articles
@@ -51,6 +53,10 @@ CREATE TABLE delegations (
 CREATE TABLE precedents (
   id TEXT PRIMARY KEY, court TEXT, case_no TEXT, judgment_no TEXT, date_hijri TEXT,
   publication TEXT, principle TEXT, summary TEXT, source_url TEXT
+);
+CREATE TABLE precedent_texts (
+  id TEXT PRIMARY KEY, court_type TEXT, portal_id TEXT,
+  judgment BLOB, appeal BLOB           -- zlib-compressed UTF-8, paragraphs separated by newlines
 );
 CREATE TABLE precedent_cites (
   precedent TEXT NOT NULL REFERENCES precedents(id), law TEXT NOT NULL, num TEXT,
@@ -139,6 +145,16 @@ def build(data_dir: Path, db_path: Path) -> dict:
                        (p["id"], c["law"], None if c.get("article") is None else str(c["article"]),
                         c.get("relation"), c.get("quote")))
         counts["precedents"] += 1
+    for t_file in sorted((data_dir / "precedent-texts").glob("*.jsonl.gz")):
+        with gzip.open(t_file, "rt", encoding="utf-8") as f:
+            for line in f:
+                t = json.loads(line)
+                if t["id"] in seen_ids:
+                    db.execute("INSERT OR REPLACE INTO precedent_texts VALUES (?,?,?,?,?)",
+                               (t["id"], t.get("court_type"), t.get("portal_id"),
+                                zlib.compress(t.get("judgment", "").encode("utf-8"), 9),
+                                zlib.compress(t.get("appeal", "").encode("utf-8"), 9)))
+                    counts["texts"] = counts.get("texts", 0) + 1
     _amendment_refs(db)
     db.commit()
     db.close()
@@ -286,6 +302,10 @@ class Store:
             return None
         p = rows[0]
         p["cites"] = self._rows("SELECT law, num, relation, quote FROM precedent_cites WHERE precedent=?", (pid,))
+        t = self.db.execute("SELECT court_type, portal_id, judgment, appeal FROM precedent_texts WHERE id=?", (pid,)).fetchone()
+        p["court_type"], p["portal_id"] = (t[0], t[1]) if t else (None, None)
+        p["judgment_text"] = zlib.decompress(t[2]).decode("utf-8") if t and t[2] else ""
+        p["appeal_text"] = zlib.decompress(t[3]).decode("utf-8") if t and t[3] else ""
         return p
 
 

@@ -1,24 +1,29 @@
 {% extends "base.html" %}
-{% block title %}{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية','decision':'القرارات','agreement':'الاتفاقيات الدولية'}[kind] }} · الأنظمة السعودية{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=1" defer></script>{% endblock %}
+{% set names = {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية'} %}
+{% set subs = {'law':'الأنظمة السعودية بنصها ومصدرها الرسمي في هيئة الخبراء بمجلس الوزراء، والسارية أولًا.','executive_regulation':'كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.','decision':'قرارات ومراسيم تملأ إحالات الأنظمة، من جريدة أم القرى ومواقع الجهات.','agreement':'الاتفاقيات ومذكرات التفاهم التي المملكة طرف فيها، ومراسيم الموافقة عليها.'} %}
+{% block title %}{{ names[kind] }} · الأنظمة السعودية{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script>{% endblock %}
 {% block body %}
-<div class="wrap">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ {'law':'الأنظمة','executive_regulation':'اللوائح','decision':'القرارات','agreement':'الاتفاقيات الدولية'}[kind] }}</li></ol></nav>
-</div>
-<main id="main" class="wrap" style="padding-bottom:40px">
-  <div class="results-head"><h1>{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية التي المملكة طرف فيها'}[kind] }}</h1><p>{{ rows|length|ar }}</p></div>
-  <nav class="filters" aria-label="النوع">
-    <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة</a>
-    <a href="/laws?kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح</a>
-    <a href="/laws?kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات</a>
-    <a href="/laws?kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات الدولية</a>
+<div class="pagehead"><div class="container">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ names[kind] }}</li></ol></nav>
+  <h1>{{ names[kind] }}</h1>
+  <p class="sub">{{ subs[kind] }}</p>
+  <nav class="tabs" aria-label="النوع">
+    <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ counts.law|ar }}</span></a>
+    <a href="/laws?kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح <span>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</span></a>
+    <a href="/laws?kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات <span>{{ counts.get('decision',0)|ar }}</span></a>
+    <a href="/laws?kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات الدولية <span>{{ counts.get('agreement',0)|ar }}</span></a>
   </nav>
-  <form role="search" class="lawsearch" action="/search">
-    <label for="lq" class="sr">جزء من الاسم</label>
-    <input id="lq" name="q" type="search" placeholder="اكتب جزءًا من الاسم" data-filter="lawlist">
+</div></div>
+<main id="main" class="container" style="padding-block:28px 64px">
+  <form role="search" class="filterbox" action="/search">
+    <label for="lq" class="sr">صفّ القائمة بجزء من الاسم</label>
+    <input id="lq" class="field" name="q" type="search" placeholder="صفّ {{ rows|length|ar }} {% if kind=='agreement' %}اتفاقية{% elif kind=='decision' %}قرارًا{% elif kind=='law' %}نظامًا{% else %}لائحة{% endif %} بجزء من الاسم" data-filter="lawlist" autocomplete="off">
+    <input type="hidden" name="kind" value="{{ kind }}">
+    <button class="btn" type="submit">ابحث في النصوص</button>
   </form>
-  <ul class="list lawlist" id="lawlist">
-  {% for t in rows %}<li><a href="/law/{{ t.slug|url }}"><span>{{ t.title }}{% if t.status != 'ساري' %} <span class="tag rep">{{ t.status|st }}</span>{% endif %}{% if t.withheld %} <span class="tag">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}
+  <ul class="rowlist{% if kind in ('law', 'executive_regulation') %} cols2{% endif %}" id="lawlist">
+  {% for t in rows %}<li><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}
   </ul>
 </main>
 {% endblock %}
