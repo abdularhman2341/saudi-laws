@@ -54,7 +54,7 @@ def split_articles(text):
     hits = []
     for m in ART_RE.finditer(text):
         lab = m.group(1).strip()
-        if not ORD_WORDS.match(lab) or re.search(r"(من|في|هذه|النظام|اللائحة)", lab):
+        if not ORD_WORDS.match(lab) or re.search(r"(?:^|\s)(من|في|هذه|النظام|اللائحة)(?:\s|$)", lab):  # whole words: «الثامنة» contains «من»
             continue
         num = None
         if ORD:
