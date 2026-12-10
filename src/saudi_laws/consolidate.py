@@ -3,8 +3,12 @@
 BOE pages show an amended article's ORIGINAL wording; the amendments are notes under it.
 consolidate() returns (current_text, method):
   "original"         no amendment: the text is current
+  "auto_ops"         every note applied in order to the original wording by amend_ops.apply_notes (whole
+                     replacements, paragraph and phrase changes); each step must land exactly or nothing is built
   "auto_whole"       the latest note replaces the whole article with a quoted text, taken from the note
+  "added"            an article BOE prints as the note that added it: its wording is the note's quoted text
   "repealed"         the latest note repeals the whole article
+  "merged"           a note rewrote several articles into fewer: this one no longer stands on its own
   "qadha_edition"    partial amendment; wording taken from a Qadha consolidated edition that includes the
                      latest amendment (editions carry typos: check against the amendment notes)
   "needs_review"     partial amendment (a paragraph, a phrase, a definition): no automatic consolidation;
@@ -36,12 +40,30 @@ def _quoted(s: str) -> str | None:
     return None
 
 
+CURRENT = ("auto_ops", "auto_whole", "qadha_edition", "added")  # methods that give a current wording to show
+
+
 def consolidate(article: dict) -> tuple[str | None, str]:
+    from .amend_ops import MERGED, REPEALED, NotApplied, added_article_text, apply_notes
+
     notes = article.get("amendments") or []
     if article.get("status") == "repealed":
         return None, "repealed"
     if not notes:
+        added = added_article_text(article.get("text") or "")
+        if added:
+            return added, "added"
         return article.get("text") or "", "original"
+    try:
+        cur = apply_notes(article.get("text") or "", notes, article.get("num") or "", article.get("label") or "")
+        if cur is REPEALED:
+            return None, "repealed"
+        if cur is MERGED:
+            return None, "merged"
+        if isinstance(cur, str) and cur.strip():
+            return cur.strip(), "auto_ops"
+    except NotApplied:
+        pass
     last = notes[-1]
     m = _WHOLE.search(last)
     if m and not _PARTIAL.search(last[: m.start()]):

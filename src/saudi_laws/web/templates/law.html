@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ law.title }} · الأنظمة السعودية{% endblock %}
 {% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}"></span>{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=6" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=7" defer></script>{% endblock %}
 {% block desc %}{{ law.title }} بنصه ومصدره الرسمي{% if law.n %}، {{ law.n|mawad }}{% endif %}، مع اللوائح والقرارات المرتبطة به.{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&page={{ request.url.path|url }}{% endblock %}
 {% block body %}
@@ -42,11 +42,12 @@
       <ul class="rows">{% for r in hits %}<li class="hit"><a href="/law/{{ law.slug|url }}/{{ r.num|url }}"><b>{{ r|lab }}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
     {% else %}
     <ol id="idx" class="fulltext">{% for x in arts %}
-      <li id="a-{{ x.num }}" class="art{% if x.status == 'repealed' %} rep{% endif %}">
-        <h3><a href="/law/{{ law.slug|url }}/{{ x.num|url }}">{{ x|lab }}</a>{% if x.status == 'repealed' %}<span class="pill rep">ملغاة</span>{% elif x.consolidation in ('auto_whole', 'qadha_edition') %}<span class="pill am">معدّلة</span>{% elif x.has_am %}<span class="pill am">معدّلة</span>{% endif %} <span class="sr">{{ x.num }}</span></h3>
+      <li id="a-{{ x.num }}" class="art{% if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') %} rep{% endif %}">
+        <h3><a href="/law/{{ law.slug|url }}/{{ x.num|url }}">{{ x|lab }}</a>{% if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') %}<span class="pill rep">ملغاة</span>{% elif x.consolidation == 'added' %}<span class="pill am">مضافة</span>{% elif x.has_am %}<span class="pill am">معدّلة</span>{% endif %} <span class="sr">{{ x.num }}</span></h3>
         <div class="text">{{ x.body|paras }}</div>
-        {% if x.status != 'repealed' and x.has_am and x.consolidation not in ('auto_whole', 'qadha_edition') %}<p class="artnote">عُدّلت هذه المادة ولم ندمج التعديل في نصها بعد. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">اقرأ نص التعديل</a></p>
-        {% elif x.consolidation in ('auto_whole', 'qadha_edition') %}<p class="artnote">النص بعد آخر تعديل، دُمج آليًا ولم يراجعه أحد بعد. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">النص الأصلي وسجل التعديلات</a></p>{% endif %}
+        {% if x.consolidation in ('repealed', 'merged') and x.status != 'repealed' %}<p class="artnote">{% if x.consolidation == 'merged' %}أُعيدت صياغتها مع مواد أخرى بتعديل لاحق، فلم تعد قائمة بنصها هذا.{% else %}أُلغيت هذه المادة بتعديل لاحق.{% endif %} <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">سجل التعديلات</a></p>
+        {% elif x.status != 'repealed' and x.has_am and x.consolidation not in CURRENT %}<p class="artnote">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">اقرأ نص التعديل</a></p>
+        {% elif x.has_am and x.consolidation in CURRENT %}<p class="artnote">النص بعد آخر تعديل، دُمج آليًا ولم يراجعه أحد بعد. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">النص الأصلي وسجل التعديلات</a></p>{% endif %}
       </li>{% endfor %}
     </ol>
     {% endif %}

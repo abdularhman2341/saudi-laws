@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set title = a|lab %}
-{% set has_cur = a.current_text and a.consolidation in ('auto_whole', 'qadha_edition') %}
+{% set has_cur = a.current_text and a.consolidation in CURRENT and a.consolidation != 'added' %}
 {% block title %}{{ title }} · {{ law.title }} · الأنظمة السعودية{% endblock %}
 {% block desc %}{{ title }} من {{ law.title }}: {{ (a.current_text or a.text)|truncate(140, True, '…') }}{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&num={{ a.num|url }}{% endblock %}
@@ -14,11 +14,14 @@
         <div class="tsize tsize-inline" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div>
         {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
         {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
-        {% if a.status == 'repealed' %}
-          <p class="state warn">هذه المادة ملغاة. نعرض نصها كما كان للاطلاع فقط.</p><div class="text" id="art-cur">{{ a.text|paras }}</div>
+        {% if a.status == 'repealed' or a.consolidation in ('repealed', 'merged') %}
+          <p class="state warn">{% if a.status == 'repealed' %}هذه المادة ملغاة.{% elif a.consolidation == 'merged' %}أُعيدت صياغة هذه المادة مع مواد أخرى في عدد أقل من المواد بتعديل لاحق، فلم تعد قائمة بنصها هذا (انظر سجل التعديلات).{% else %}أُلغيت هذه المادة بتعديل لاحق (انظر سجل التعديلات).{% endif %} نعرض نصها كما كان للاطلاع فقط.</p><div class="text" id="art-cur">{{ a.text|paras }}</div>
+        {% elif a.consolidation == 'added' %}
+          <p class="state ok">مادة أُضيفت بتعديل لاحق. نصها كما ورد في نص الإضافة في المصدر.</p>
+          <div class="text" id="art-cur">{{ a.current_text|paras }}</div>
         {% elif has_cur %}
-          {% set last = history[-1] if history else none %}
-          <p class="state warn" id="state" data-cur="{% if a.consolidation == 'qadha_edition' %}النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.{% else %}نص ساري بعد آخر تعديل، دُمج آليًا من نص التعديل في المصدر ولم يراجعه أحد بعد.{% endif %}" data-orig="النص الأصلي كما صدر، قبل التعديل. ليس النص الساري.">{% if a.consolidation == 'qadha_edition' %}النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.{% else %}نص ساري بعد آخر تعديل، دُمج آليًا من نص التعديل في المصدر ولم يراجعه أحد بعد.{% endif %}</p>
+          {% set note_cur = 'النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.' if a.consolidation == 'qadha_edition' else 'النص الساري بعد التعديلات، طبّقناها آليًا من نصوص التعديل في المصدر ولم يراجعه أحد بعد.' %}
+          <p class="state warn" id="state" data-cur="{{ note_cur }}" data-orig="النص الأصلي كما صدر، قبل التعديل. ليس النص الساري.">{{ note_cur }}</p>
           <div class="vswitch" role="group" aria-label="نسخة النص">
             <button type="button" class="v" data-v="cur" aria-pressed="true">الساري{% if cur_year %} (بعد تعديل {{ cur_year }} هـ){% endif %}</button>
             <button type="button" class="v" data-v="orig" aria-pressed="false">النص الأصلي{% if orig_year %} ({{ orig_year }} هـ){% endif %}</button>
@@ -26,14 +29,26 @@
           <div class="text" id="art-cur">{{ a.current_text|paras(changed_paras(a.current_text, a.text), amend_note) }}</div>
           <div class="text" id="art-orig" hidden>{{ a.text|paras }}</div>
         {% elif a.amendments %}
-          <p class="state warn">عُدّلت هذه المادة ولم ندمج التعديل في نصها بعد. نص التعديل تحت النص الأصلي، وهو المعتبر.</p>
+          <p class="state warn">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا. نص التعديل تحت النص الأصلي، وهو المعتبر.</p>
           <div class="text" id="art-cur">{{ a.text|paras }}</div>
           <div class="amendbox">{% for h in history %}<h2>{{ h.what }}</h2>{% if h.wording %}<div class="text">{{ h.wording|paras }}</div>{% endif %}{% endfor %}</div>
         {% else %}
           <p class="state ok">{% if law.source_url and 'boe.gov.sa' in law.source_url %}نص ساري. لا يذكر المصدر تعديلًا على هذه المادة.{% else %}النص كما نشره المصدر.{% endif %}</p>
           <div class="text" id="art-cur">{{ a.text|paras }}</div>
         {% endif %}
-        <div class="toolbar"><button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}">انسخ النص مع مصدره</button><a class="btn ghost" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a><span class="copied" id="copied" role="status" aria-live="polite"></span></div>
+        {% if a.implementing_articles or issued or pending_now %}
+        <section class="inplace" id="issued" aria-labelledby="h-issued">
+          <h2 id="h-issued">ما صدر تنفيذًا لهذه المادة</h2>
+          <ol class="deleg">
+            {% for k in a.implementing_articles %}<li><div class="tgt"><a class="to" href="/law/{{ k.law|url }}/{{ k.article|url }}">{{ k|lab }} من {{ k.law_title }}</a>{% if k.status != 'verified' %}<span class="flag">ربط آلي غير مراجع</span>{% endif %}</div>{% if k.text %}<p class="quote">{{ k.text|truncate(320, True, '…') }}</p>{% endif %}</li>{% endfor %}
+            {% for c in issued %}<li><div class="tgt"><a class="to" href="/law/{{ c.slug|url }}{% if c.article %}/{{ c.article.num|url }}{% endif %}">{% if c.article %}{{ c.article|lab }} من {% endif %}{{ c.title }}</a><span class="flag">ربط آلي غير مراجع</span></div>
+              <p class="imeta">{{ c.kind|kind }}{% if c.issued_hijri %}، {{ c.issued_hijri|hijri }}{% endif %}{% if c.n > 1 %}، {{ c.n|mawad }}{% endif %}. صدر بناءً على: <q>{{ c.sentence|truncate(140, True, '…') }}</q></p>
+              {% if c.excerpt %}<p class="quote">{{ c.excerpt|truncate(180, True, '…') }}</p>{% endif %}</li>{% endfor %}
+            {% for d in pending_now %}<li class="miss"><q>{{ d.sentence|truncate(220, True, '…') }}</q><div class="tgt"><span class="flag">لم نجد بعد القرار أو اللائحة الصادرة بها</span></div></li>{% endfor %}
+          </ol>
+        </section>
+        {% endif %}
+        <div class="toolbar"><button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}" data-year="{{ cur_year if has_cur else '' }}">انسخ النص مع مصدره</button><a class="btn ghost" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a><span class="copied" id="copied" role="status" aria-live="polite"></span></div>
       </article>
 
       {% if history %}
@@ -43,26 +58,10 @@
       </section>
       {% endif %}
 
-      {% if a.implementing_articles %}
-      <section class="block" aria-labelledby="h-impl">
-        <h2 id="h-impl">ما يقابلها في اللائحة ({{ a.implementing_articles|length|ar }})</h2>
-        <ol class="deleg">{% for k in a.implementing_articles %}<li><div class="tgt">{% if k.status != 'verified' %}<span class="flag">ربط آلي غير مراجع</span>{% endif %}<a href="/law/{{ k.law|url }}/{{ k.article|url }}">{{ k|lab }} من {{ k.law_title }}</a></div>{% if k.text %}<p class="quote">{{ k.text|truncate(180, True, '…') }}</p>{% endif %}</li>{% endfor %}</ol>
-      </section>
-      {% endif %}
       {% if a.implements %}
       <section class="block" aria-labelledby="h-implof">
         <h2 id="h-implof">صدرت تنفيذًا لـ</h2>
         <ol class="deleg">{% for k in a.implements %}<li><div class="tgt">{% if k.status != 'verified' %}<span class="flag">ربط آلي غير مراجع</span>{% endif %}<a href="/law/{{ k.law|url }}/{{ k.article|url }}">{{ k|lab }} من {{ k.law_title }}</a></div></li>{% endfor %}</ol>
-      </section>
-      {% endif %}
-
-      {% if linked or pending %}
-      <section class="block" aria-labelledby="h-deleg">
-        <h2 id="h-deleg">تحيل إلى ({{ (linked|length + pending|length)|ar }})</h2>
-        <ol class="deleg">
-          {% for d in linked %}<li><q>{{ d.sentence|truncate(220, True, '…') }}</q><div class="tgt"><span class="flag">ربط آلي غير مراجع</span><a class="to" href="/law/{{ d.target_law|url }}{% if d.target_article %}/{{ d.target_article|url }}{% endif %}">{{ d.target_title }}</a></div></li>{% endfor %}
-          {% for d in pending %}<li><q>{{ d.sentence|truncate(220, True, '…') }}</q><div class="tgt"><span class="flag">لم نجد بعد القرار أو اللائحة التي تملؤها</span></div></li>{% endfor %}
-        </ol>
       </section>
       {% endif %}
 
@@ -90,7 +89,7 @@
     <aside class="rail" aria-label="عن هذه المادة"><div class="railwrap">
   <div class="railbox"><div class="tsize" role="group" aria-label="حجم خط النص"><span class="tslab">حجم الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div></div>
       <div class="railbox"><p class="railh">في هذه الصفحة</p>
-        <ul class="toc"><li><a href="#main">نص المادة</a></li>{% if history %}<li><a href="#h-hist">سجل التعديلات</a></li>{% endif %}{% if a.implementing_articles %}<li><a href="#h-impl">ما يقابلها في اللائحة</a></li>{% endif %}{% if linked or pending %}<li><a href="#h-deleg">تحيل إلى</a></li>{% endif %}<li><a href="#h-courts">طبّقتها المحاكم</a></li><li><a href="#h-src">المصدر</a></li></ul>
+        <ul class="toc"><li><a href="#main">نص المادة</a></li>{% if a.implementing_articles or issued or pending_now %}<li><a href="#h-issued">ما صدر تنفيذًا لها</a></li>{% endif %}{% if history %}<li><a href="#h-hist">سجل التعديلات</a></li>{% endif %}<li><a href="#h-courts">طبّقتها المحاكم</a></li><li><a href="#h-src">المصدر</a></li></ul>
       </div>
       <div class="railbox"><p class="railh">عن المادة</p>
         <dl class="mini">
@@ -107,4 +106,4 @@
 </div>
 {% endblock %}
 {% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}/{{ a.num|url }}" data-sub="{{ title }}"></span>{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=6" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=7" defer></script>{% endblock %}
