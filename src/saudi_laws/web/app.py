@@ -388,13 +388,13 @@ def issued_under(a: dict, linked: list[dict], pending: list[dict]) -> tuple[list
                 c["excerpt"] = row[0]["text"]
                 if d["target_article"]:
                     c["article"] = row[0]
-        if shown_k and _k(d["sentence"])[:60] in shown_k and _k(c["sentence"])[:60] not in shown_k:
+        if shown_k and _k(d["sentence"]) in shown_k and _k(c["sentence"]) not in shown_k:
             c["sentence"] = d["sentence"]  # quote the clause of the wording in force
     seen, todo = set(), []
     if a.get("status") == "repealed" or a.get("consolidation") in ("repealed", "merged"):
         pending = []  # an article no longer in force delegates nothing now
     for d in pending:
-        k = _k(d["sentence"])[:60]
+        k = _k(d["sentence"])
         if k in seen or (shown_k and k not in shown_k):
             continue  # a clause of a superseded wording, or a repeat
         seen.add(k)

@@ -45,7 +45,7 @@ def client(tmp_path_factory):
                ("labor-law/7/2", "labor-law", "7", "تضع الوزارة", "وتضع الوزارة قواعد الوساطة.", "ministry",
                 "rules", "detected", None, None, None))
     db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-               ("labor-law/7/3", "labor-law", "7", "تضع الوزارة", "وتضع الوزارة نصًا لم يعد في المادة.", "ministry",
+               ("labor-law/7/3", "labor-law", "7", "تضع الوزارة", "وتضع الوزارة قواعد الوساطة وقواعد أخرى لم تعد في المادة.", "ministry",
                 "rules", "detected", None, None, None))
     db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
                ("moj-1", "المحكمة العمالية - الرياض", "1", "1", "1445-01-01", "وزارة العدل", None, None, "https://moj.gov.sa/x"))
@@ -139,4 +139,4 @@ def test_issued_instrument_is_shown_right_under_the_text(client):
     assert html.index("يصدر الوزير لائحة للعمالة المنزلية. وتضع") < box < html.index("طبّقتها المحاكم")
     assert "اللائحة التنفيذية لنظام العمل" in html[box:box + 3000] and "تطبق هذه اللائحة على المنشآت." in html[box:]
     assert "لم نجد بعد القرار أو اللائحة الصادرة بها" in html  # the unlinked clause says so plainly
-    assert "نصًا لم يعد في المادة" not in html  # a clause of a superseded wording is not listed
+    assert "لم تعد في المادة" not in html  # a clause of a superseded wording is not listed
