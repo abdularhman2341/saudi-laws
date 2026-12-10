@@ -91,7 +91,8 @@ def find_precedents(law: str, article: str | None = None, court: str | None = No
 
 @mcp.tool()
 def get_precedent(precedent_id: str) -> dict:
-    """A published judgment: court, date, publication, principle, and the articles it applies."""
+    """A published judgment: court, date, the articles it cites, its full text (judgment_text, and appeal_text
+    when the appeal ruling was published) and source_url / portal_id for the judgment on its official source."""
     return store().get_precedent(precedent_id) or {"error": f"no precedent '{precedent_id}'"}
 
 

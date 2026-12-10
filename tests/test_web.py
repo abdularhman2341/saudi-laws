@@ -64,6 +64,14 @@ def client(tmp_path_factory):
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-2", "labor-law", "77", "cites", line[at - 120: at + 180]))
     db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
                ("moj-2", "3", "AbC-1", zlib.compress(body.encode()), zlib.compress(b"")))
+    body3 = ("الحمد لله وحده، أما بعد:\nالمدعي:\nشركة (...)\nالمدعى عليه:\n(...)\n"
+             "الوقائع: تتلخص وقائع هذه الدعوى في أن المدعي طلب التعويض عن إنهاء العقد وفق\nالمادة السابعة والسبعين من نظام العمل.\n"
+             "الأسباب:\nاستنادا إلى ذلك تنتهي الدائرة إلى الحكم.\nنص الحكم:\nحكمت الدائرة بإلزام المدعى عليها بالتعويض.")
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
+               ("moj-3", "المحكمة العمالية - الرياض", "3", "3", "1445-01-01", "منصة الأحكام القضائية، وزارة العدل", None, None, None))
+    db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-3", "labor-law", "77", "cites", "وفق المادة السابعة والسبعين من نظام العمل"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("moj-3", "1", "XyZ", zlib.compress(body3.encode()), zlib.compress("قررت الدائرة تأييد الحكم.".encode())))
     db.commit()
     db.close()
     import os
@@ -179,3 +187,33 @@ def test_judgment_full_text_copy_download_and_cited_article_link(client):
 def test_home_has_my_laws_and_law_page_has_pin(client):
     home = client.get("/").text
     assert "أنظمتي" in home and "الأكثر رجوعًا" not in home and "مادةً مادة" not in home
+
+
+def test_judgment_sections_parties_and_soft_breaks(client):
+    html = client.get("/judgment/moj-3").text
+    for h in ("الوقائع", "الأسباب", "نص الحكم"):
+        assert f"<h3>{h}</h3>" in html                                   # heads, also when the text follows on the same line
+    assert "<h3>الوقائع</h3><p>تتلخص وقائع" in html
+    assert '<b class="jlab">المدعي:</b> شركة (...)' in html             # party label and name on one line
+    assert '<b class="jlab">المدعى عليه:</b> (...)' in html
+    assert "عن إنهاء العقد وفق المادة السابعة والسبعين" in html.replace('<a class="cite" href="/law/labor-law/77">', "").replace("</a>", "")
+    assert "قررت الدائرة تأييد الحكم." in html
+    assert 'href="/judgment/moj-3/word"' in html
+
+
+def test_judgment_word_file(client):
+    import io
+    import docx
+    r = client.get("/judgment/moj-3/word")
+    assert r.status_code == 200
+    assert r.headers["content-type"].startswith("application/vnd.openxmlformats-officedocument.wordprocessingml")
+    assert "attachment" in r.headers["content-disposition"]
+    d = docx.Document(io.BytesIO(r.content))
+    text = [p.text for p in d.paragraphs]
+    assert text[0] == "حكم المحكمة العمالية في الرياض، رقم ٣، بتاريخ ١٤٤٥/٠١/٠١ هـ"
+    assert {"الحكم الابتدائي", "الوقائع", "حكم الاستئناف", "المدعي: شركة (...)"} <= set(text)
+    assert "المادة السابعة والسبعون من نظام العمل" in text
+    assert "الحكم في مصدره: https://laws.moj.gov.sa/ar/JudicialDecisionsList/1/XyZ" in text
+    w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    assert d.paragraphs[0]._p.pPr.find(w + "bidi") is not None             # right-to-left paragraphs
+    assert client.get("/judgment/moj-1/word").status_code == 404           # no stored text, no file
