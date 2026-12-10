@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 {% block title %}ساهم معنا · الأنظمة السعودية{% endblock %}
 {% block body %}
-<main id="main" class="wrap prose" style="padding-top:24px;padding-bottom:48px">
-  <h1 class="lawname-big">ساهم معنا</h1>
+<main id="main" class="container prose">
+  <h1>ساهم معنا</h1>
   <p>عندك حكم منشور، أو لائحة أو قرار ناقص، أو تصحيح؟ أرسله هنا. نراجع كل ما يصلنا، ولا يُنشر شيء قبل مراجعته.</p>
   {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
   <form method="post" action="/contribute" enctype="multipart/form-data" class="form">

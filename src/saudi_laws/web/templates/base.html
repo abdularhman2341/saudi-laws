@@ -7,31 +7,41 @@
 <meta name="description" content="{% block desc %}الأنظمة السعودية بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها. مجانية ومتاحة للجميع.{% endblock %}">
 {% if site_url %}<link rel="canonical" href="{{ site_url }}{{ request.url.path }}">{% endif %}
 <link rel="preload" href="/static/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/site.css?v=16">
+<link rel="stylesheet" href="/static/site.css?v=23">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#fbfbfd">
-<script>var d=document.documentElement;d.className='js';try{var t=parseFloat(localStorage.getItem('ts'));if(t)d.style.setProperty('--ts',t)}catch(e){}</script>
+<meta name="theme-color" content="#0f3b2e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1411" media="(prefers-color-scheme: dark)">
+<script>var d=document.documentElement;d.className='js';try{var th=localStorage.getItem('theme');if(th)d.setAttribute('data-theme',th)}catch(e){}try{var t=parseFloat(localStorage.getItem('ts'));if(t)d.style.setProperty('--ts',t)}catch(e){}</script>
 </head>
 <body class="{% block bodyclass %}{% endblock %}">
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
-<header class="top"><div class="topin">
-  <a class="name" href="/"><img src="/static/favicon.svg" alt="" width="28" height="28">الأنظمة السعودية</a>
-  <nav class="topnav" aria-label="الموقع"><a href="/laws"{% if nav=='laws' %} aria-current="page"{% endif %}>الأنظمة</a><a href="/judgments"{% if nav=='judgments' %} aria-current="page"{% endif %}>الأحكام</a><a href="/connect"{% if nav=='connect' %} aria-current="page"{% endif %}><span class="long">اربطها بنموذجك</span><span class="short">الربط</span></a></nav>
+<header class="top"><div class="container topin">
+  <a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="30" height="30">الأنظمة السعودية</a>
   {% block searchbar %}
   <form role="search" class="topsearch" action="/search">
     <label for="q" class="sr">ابحث في الأنظمة</label>
-    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-    <input id="q" name="q" type="search" value="{{ q or '' }}" placeholder="ابحث: نظام العمل ٧٧، أو كلمة" autocomplete="off" enterkeyhint="search">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <input id="q" name="q" type="search" value="{{ q or '' }}" placeholder="نظام العمل ٧٧، أو كلمة" autocomplete="off" enterkeyhint="search">
   </form>
   {% endblock %}
+  <nav class="topnav" aria-label="الموقع"><a href="/laws"{% if nav=='laws' %} aria-current="page"{% endif %}>الأنظمة</a><a href="/judgments"{% if nav=='judgments' %} aria-current="page"{% endif %}>الأحكام</a><a href="/connect"{% if nav=='connect' %} aria-current="page"{% endif %}><span class="long">اربطها بنموذجك</span><span class="short">الربط</span></a></nav>
+  <button type="button" class="themebtn" id="themebtn" aria-label="الوضع الليلي" aria-pressed="false" title="الوضع الليلي"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </div></header>
 {% block body %}{% endblock %}
-<footer class="foot"><div class="footin">
-  <p class="fname"><img src="/static/favicon.svg" alt="" width="22" height="22">الأنظمة السعودية <span>من قرينة</span></p>
-  <p>للاطلاع وليس استشارة قانونية، والمرجع هو المصدر الرسمي المذكور في كل صفحة. منصة مستقلة مجانية ومتاحة للجميع، غير تابعة لأي جهة حكومية أو قضائية.</p>
-  <p class="flinks"><a href="/report{% block reportq %}?page={{ request.url.path|url }}{% endblock %}">بلّغ عن خطأ</a><a href="/contribute">ساهم معنا</a><a href="/connect">اربطها بنموذجك</a><a href="/about">عن المنصة</a><button type="button" class="linkbtn" id="forget" hidden>امسح ما يحفظه هذا الجهاز</button><span class="forgot" role="status" aria-live="polite"></span></p>
+<footer class="foot"><div class="container">
+  <div class="footin">
+    <div class="fabout">
+      <p class="fname"><img src="/static/favicon.svg" alt="" width="26" height="26">الأنظمة السعودية</p>
+      <p>للاطلاع وليس استشارة قانونية، والمرجع هو المصدر الرسمي المذكور في كل صفحة. منصة مستقلة غير تابعة لأي جهة حكومية أو قضائية.</p>
+    </div>
+    <nav class="fcol" aria-labelledby="f-br"><h2 id="f-br">تصفّح</h2><ul>
+      <li><a href="/laws">الأنظمة</a></li><li><a href="/laws?kind=executive_regulation">اللوائح والقواعد</a></li><li><a href="/laws?kind=decision">القرارات والمراسيم</a></li><li><a href="/laws?kind=agreement">الاتفاقيات الدولية</a></li><li><a href="/judgments">الأحكام</a></li></ul></nav>
+    <nav class="fcol" aria-labelledby="f-pl"><h2 id="f-pl">المنصة</h2><ul>
+      <li><a href="/about">عن المنصة</a></li><li><a href="/connect">اربطها بنموذجك</a></li><li><a href="/contribute">ساهم معنا</a></li><li><a href="/report{% block reportq %}?page={{ request.url.path|url }}{% endblock %}">بلّغ عن خطأ</a></li></ul></nav>
+  </div>
+  <div class="fbar"><p>مجانية ومتاحة للجميع، من قرينة.</p><p><button type="button" class="linkbtn" id="forget" hidden>امسح ما يحفظه هذا الجهاز</button><span class="forgot" role="status" aria-live="polite"></span></p></div>
 </div></footer>
-{% block visit %}{% endblock %}<script src="/static/prefs.js?v=1" defer></script>
+{% block visit %}{% endblock %}<script src="/static/prefs.js?v=3" defer></script>
 {% block scripts %}{% endblock %}
 {% if beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ beacon }}"}'></script>{% endif %}
 </body>

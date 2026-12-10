@@ -3,38 +3,56 @@
 {% block bodyclass %}home{% endblock %}
 {% block body %}
 <main id="main">
-<section class="hero"><div class="heroin">
-  <h1>الأنظمة السعودية في مكان واحد</h1>
-  <p class="lede">كل مادة بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها.</p>
-  <form role="search" class="bigsearch" action="/search">
-    <label for="hq" class="sr">اسم النظام ورقم المادة، أو كلمة</label>
-    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-    <input id="hq" name="q" type="search" placeholder="اسم النظام ورقم المادة، أو كلمة" autocomplete="off" enterkeyhint="search">
-    <button class="btn" type="submit">ابحث</button>
-  </form>
-  <p class="examples"><span>جرّب:</span><a href="/search?q=نظام العمل 77">نظام العمل ٧٧</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a><a href="/search?q=جدول المحامين">جدول المحامين</a></p>
+<section class="hero"><div class="container">
+  <div class="herogrid">
+    <div>
+      <h1>الأنظمة السعودية ولوائحها، والأحكام التي طبّقتها</h1>
+      <p class="lede">ابحث باسم النظام ورقم المادة أو بكلمة من نصها. تقرأ النص الساري، وما صدر تنفيذًا له من لوائح وقرارات، والأحكام التي طبّقته.</p>
+    </div>
+    <ul class="herofacts" aria-label="ما في المنصة">
+      <li><a href="/laws"><b>{{ counts.law|ar }}</b><strong>نظامًا</strong></a></li>
+      <li><a href="/laws?kind=executive_regulation"><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><strong>لائحة وقواعد</strong></a></li>
+      <li><a href="/laws?kind=decision"><b>{{ counts.get('decision',0)|ar }}</b><strong>قرارًا ومرسومًا</strong></a></li>
+      <li><a href="/judgments"><b>{{ counts.precedents|ar }}</b><strong>حكمًا منشورًا</strong></a></li>
+    </ul>
+  </div>
+  <div class="bigsearch-wrap">
+    <form role="search" class="bigsearch" action="/search">
+      <label for="hq" class="sr">اسم النظام ورقم المادة، أو كلمة</label>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input id="hq" name="q" type="search" placeholder="نظام العمل ٧٧، أو: الإجازة السنوية" autocomplete="off" enterkeyhint="search">
+      <button class="btn" type="submit">ابحث</button>
+    </form>
+    <p class="examples"><span>جرّب:</span><a href="/search?q=نظام العمل 77">نظام العمل ٧٧</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a><a href="/search?q=جدول المحامين">جدول المحامين</a><a href="/search?q=نظام الإثبات 22">نظام الإثبات ٢٢</a></p>
+
+  </div>
 </div></section>
-<div class="page">
-  <section class="recent" id="recent" aria-labelledby="h-rec" hidden><div class="sechead"><h2 id="h-rec">تابع من حيث وقفت</h2><button type="button" class="linkbtn" id="recclear">امسح السجل</button></div>
+<div class="container">
+  <section class="recent" id="recent" aria-labelledby="h-rec" hidden>
+    <h2 id="h-rec">تابع من حيث وقفت</h2>
     <ul class="reclist" id="reclist"></ul>
-    <p class="recnote">يُحفظ هذا السجل في جهازك فقط، ولا يُرسل إلينا. لا حساب ولا تسجيل.</p>
+    <button type="button" class="linkbtn" id="recclear" title="يُحفظ هذا السجل في جهازك فقط">امسح السجل</button>
   </section>
-  <ul class="kinds" aria-label="أقسام المنصة">
-    <li><a href="/laws"><b>{{ counts.law|ar }}</b><strong>الأنظمة</strong><span>بنصها ومصدرها الرسمي، والتعديلات عليها.</span></a></li>
-    <li><a href="/laws?kind=executive_regulation"><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><strong>اللوائح والقواعد</strong><span>مربوطة بالنظام الذي صدرت تنفيذًا له.</span></a></li>
-    <li><a href="/laws?kind=decision"><b>{{ counts.get('decision',0)|ar }}</b><strong>القرارات والمراسيم</strong><span>ما يملأ إحالات «يصدر الوزير» و«تحدد اللائحة».</span></a></li>
-    <li><a href="/laws?kind=agreement"><b>{{ counts.get('agreement',0)|ar }}</b><strong>الاتفاقيات الدولية</strong><span>اتفاقيات ومذكرات تفاهم المملكة طرف فيها، ومراسيم الموافقة عليها.</span></a></li>
-    <li><a href="/judgments"><b>{{ counts.precedents|ar }}</b><strong>الأحكام المنشورة</strong><span>كل حكم مربوط بالمواد التي طبّقها.</span></a></li>
-  </ul>
-  <div class="two">
-    <section aria-labelledby="h-br"><div class="sechead"><h2 id="h-br">أنظمة مختارة</h2><a href="/laws">كل الأنظمة ←</a></div>
-      <ul class="rows">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><span class="rt"><b>{{ t.title }}</b></span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}</ul>
-    </section>
-    <section aria-labelledby="h-j"><div class="sechead"><h2 id="h-j">أحدث الأحكام المنشورة</h2><a href="/judgments">كل الأحكام ←</a></div>
-      <ul class="rows">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><span class="rt"><b>{{ p.court }}</b><small>{{ p.date_hijri|hijri }}{% if p.law_title %}، طبّق {{ p|lab }} من {{ p.law_title }}{% endif %}</small></span></a></li>{% endfor %}</ul>
+  <div class="homegrid">
+    <div>
+      <section class="mine" id="mine" aria-labelledby="h-mine"><div class="sechead"><h2 id="h-mine">أنظمتي</h2><a href="/laws">كل الأنظمة ({{ counts.law|ar }})</a></div>
+        <ol class="minelist" id="minelist" hidden></ol>
+        <p class="empty" id="mineempty">اختر الأنظمة التي ترجع إليها لتظهر هنا. افتح أي نظام من <a href="/laws">قائمة الأنظمة</a> واضغط «أضف إلى أنظمتي». يُحفظ اختيارك في جهازك فقط.</p>
+      </section>
+      <section class="kinds" aria-labelledby="h-k"><div class="sechead"><h2 id="h-k">تصفّح المكتبة</h2></div>
+        <ul class="libl">
+          <li><a href="/laws?kind=executive_regulation"><strong>اللوائح والقواعد</strong><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><span>كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.</span></a></li>
+          <li><a href="/laws?kind=decision"><strong>القرارات والمراسيم</strong><b>{{ counts.get('decision',0)|ar }}</b><span>ما يملأ إحالات «يصدر الوزير» و«تحدد اللائحة».</span></a></li>
+          <li><a href="/laws?kind=agreement"><strong>الاتفاقيات الدولية</strong><b>{{ counts.get('agreement',0)|ar }}</b><span>اتفاقيات ومذكرات تفاهم المملكة طرف فيها، ومراسيم الموافقة عليها.</span></a></li>
+          <li><a href="/judgments"><strong>الأحكام المنشورة</strong><b>{{ counts.precedents|ar }}</b><span>نص الحكم كاملًا، مربوطًا بالمواد التي استشهد بها.</span></a></li>
+        </ul>
+      </section>
+    </div>
+    <section aria-labelledby="h-j"><div class="sechead"><h2 id="h-j">أحدث الأحكام</h2><a href="/judgments">كل الأحكام</a></div>
+      <ul class="jfeed">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><b>{{ p.court }}</b><span class="jd">صدر {{ p.date_hijri|hijri }}</span>{% if p.law_title %}<span class="jl">استشهد بـ{{ p|lab }} من {{ p.law_title }}</span>{% endif %}</a></li>{% endfor %}</ul>
     </section>
   </div>
-  <section class="mcp" aria-labelledby="h-mcp"><div><h2 id="h-mcp">اربطها بنموذجك</h2><p>تعمل المنصة خادمَ MCP، فيقرأ منها أي نموذج ذكاء اصطناعي يدعم MCP، مثل Claude وChatGPT، ويستشهد بالمادة ومصدرها بدل أن يكتبها من ذاكرته.</p></div><a class="btn ghost" href="/connect">طريقة الربط</a></section>
+  <section class="mcp" aria-labelledby="h-mcp" style="margin-top:0;margin-bottom:64px"><div><h2 id="h-mcp">اربطها بنموذج الذكاء الاصطناعي</h2><p>المنصة خادم MCP مجاني. يقرأ منها Claude وChatGPT وغيرهما المادة ومصدرها، بدل أن يكتبها من ذاكرته.</p></div><a class="btn sec" href="/connect">طريقة الربط</a></section>
 </div>
 </main>
 {% endblock %}

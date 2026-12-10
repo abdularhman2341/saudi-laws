@@ -53,6 +53,17 @@ def client(tmp_path_factory):
     db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
                ("moj-1", "المحكمة العمالية - الرياض", "1", "1", "1445-01-01", "وزارة العدل", None, None, "https://moj.gov.sa/x"))
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-1", "labor-law", "77", "cites", "استنادا إلى المادة 77"))
+    import zlib
+    body = ("الوقائع:\nتتلخص الوقائع في أن المدعي يطلب التعويض عن إنهاء عقده دون سبب مشروع، وقد قدم ما يثبت ذلك أمام الدائرة. "
+            "وحيث إن العقد غير محدد المدة، واستنادًا إلى المادة السابعة والسبعين من نظام العمل فإن للعامل تعويضًا عن كل سنة من خدمته. "
+            "ولذلك حكمت الدائرة بإلزام المدعى عليها.")
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
+               ("moj-2", "المحكمة العمالية - جدة", "2", "2", "1446-02-02", "وزارة العدل", None, None, "https://moj.gov.sa/y"))
+    line = body.split("\n")[1]
+    at = line.index("المادة السابعة")
+    db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-2", "labor-law", "77", "cites", line[at - 120: at + 180]))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("moj-2", "3", "AbC-1", zlib.compress(body.encode()), zlib.compress(b"")))
     db.commit()
     db.close()
     import os
@@ -150,3 +161,21 @@ def test_agreements_have_their_own_section(client):
     assert "الاتفاقيات الدولية" in html and "وغانا" in html
     assert "وغانا" not in client.get("/laws?kind=decision").text
     assert "/laws?kind=agreement" in client.get("/").text
+
+
+def test_judgment_full_text_copy_download_and_cited_article_link(client):
+    html = client.get("/judgment/moj-2").text
+    assert "<h3>الوقائع</h3>" in html and "حكمت الدائرة" in html
+    assert 'class="cite" href="/law/labor-law/77"' in html          # the cited article is a link inside the text
+    assert "https://laws.moj.gov.sa/ar/JudicialDecisionsList/3/AbC-1" in html   # the portal page, not the API
+    assert 'id="jcopy"' in html and "رقم الحكم: 2" in html           # copy carries the judgment's data and source
+    r = client.get("/judgment/moj-2/download")
+    assert r.status_code == 200 and "attachment" in r.headers["content-disposition"]
+    assert r.text.startswith("حكم المحكمة العمالية - جدة") and "حكمت الدائرة" in r.text
+    old = client.get("/judgment/moj-1").text                          # no stored text: says so and shows the citing passages
+    assert "لم نحفظ نص هذا الحكم بعد" in old and client.get("/judgment/moj-1/download").status_code == 404
+
+
+def test_home_has_my_laws_and_law_page_has_pin(client):
+    home = client.get("/").text
+    assert "أنظمتي" in home and "الأكثر رجوعًا" not in home and "مادةً مادة" not in home

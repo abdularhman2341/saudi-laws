@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 {% block title %}بلّغ عن خطأ · الأنظمة السعودية{% endblock %}
 {% block body %}
-<main id="main" class="wrap prose" style="padding-top:24px;padding-bottom:48px">
-  <h1 class="lawname-big">بلّغ عن خطأ</h1>
+<main id="main" class="container prose">
+  <h1>بلّغ عن خطأ</h1>
   {% if label %}<p class="state plain">عن: {{ label }} من {{ law_title }}</p>{% elif law_title %}<p class="state plain">عن: {{ law_title }}</p>{% endif %}
   {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
   <form method="post" action="/report" class="form">

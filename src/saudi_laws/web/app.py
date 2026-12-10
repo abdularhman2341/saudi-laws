@@ -42,8 +42,6 @@ KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "ru
             "agreement": "الاتفاقية"}
 KIND_PLURAL = {"law": "الأنظمة", "executive_regulation": "اللوائح", "rules": "اللوائح", "decision": "القرارات",
                "agreement": "الاتفاقيات الدولية"}
-FEATURED = ["labor-law", "lawyers-law", "civil-transactions-law", "commercial-courts-law", "personal-status-law",
-            "evidence-law", "sharia-procedure-law", "companies-law"]
 
 _AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
@@ -240,8 +238,7 @@ def not_found(request: Request, what: str = "الصفحة") -> HTMLResponse:
 # ---------- pages ----------
 
 async def home(request: Request):
-    featured = [t for slug in FEATURED for t in SITE.titles() if t["slug"] == slug]
-    return render(request, "home.html", featured=featured, recent=recent_judgments(6))
+    return render(request, "home.html", recent=recent_judgments(6))
 
 
 def recent_judgments(n: int, court: str = "", law: str = "", q: str = "", offset: int = 0) -> list[dict]:
@@ -455,8 +452,96 @@ async def article_page(request: Request):
                   amend_note=amend_note, cur_year=cur_year, orig_year=orig_year)
 
 
+_JHEAD = re.compile(r"^[^.،؛:]{2,40}:$")
+
+
+_CITE_AT = re.compile(r"(?:ال|لل|بال|وال|وبال|فال)?(?:مادة|مواد)\s")
+
+
+def _cite_spans(line: str, cites: list[dict]) -> list[tuple[int, int, dict]]:
+    """Where in this paragraph each cited article is mentioned: the stored quote is the text around the mention
+    (120 characters before it), so the mention starts at the first «المادة» after that point."""
+    spans = []
+    for c in cites:
+        q = c.get("quote") or ""
+        if len(q) < 160:
+            continue
+        probe = q[100:160]
+        i = line.find(probe)
+        if i < 0:
+            continue
+        m = _CITE_AT.search(line, i + 10)
+        if not m or m.start() > i + 60:
+            continue
+        end = line.find(c.get("law_title") or "\x00", m.start())
+        end = end + len(c["law_title"]) if 0 <= end < m.start() + 160 else min(len(line), m.start() + 40)
+        if not any(a < end and m.start() < b for a, b, _ in spans):
+            spans.append((m.start(), end, c))
+    return sorted(spans, key=lambda x: x[0])
+
+
+def jblocks(text: str | None, cites: list[dict] | None = None) -> Markup:
+    """Judgment text → paragraphs; a short line that ends with a colon («الوقائع:»، «الأسباب:») is a heading.
+    Mentions of the articles the judgment cites become links to those articles."""
+    out = []
+    for line in (text or "").split("\n"):
+        line = line.strip()
+        if not line:
+            continue
+        if _JHEAD.match(line):
+            out.append(f"<h3>{escape(line[:-1].strip())}</h3>")
+            continue
+        html, pos = [], 0
+        for a, b, c in _cite_spans(line, cites or []):
+            href = f"/law/{quote(c['law'])}" + (f"/{quote(str(c['num']))}" if c.get("num") else "")
+            html.append(str(escape(line[pos:a])) + f'<a class="cite" href="{href}">{escape(line[a:b])}</a>')
+            pos = b
+        html.append(str(escape(line[pos:])))
+        out.append("<p>" + "".join(html) + "</p>")
+    return Markup("".join(out))
+
+
+env.filters["jblocks"] = jblocks
+PORTAL = "https://laws.moj.gov.sa/ar/JudicialDecisionsList/"
+
+
+def _precedent(pid: str) -> dict | None:
+    p = SITE.store.get_precedent(pid)
+    if not p:
+        return None
+    p["portal_url"] = f"{PORTAL}{p['court_type']}/{p['portal_id']}" if p.get("court_type") and p.get("portal_id") else None
+    return p
+
+
+def judgment_header(p: dict) -> list[str]:
+    lines = [f"حكم {p['court']}"]
+    if p.get("date_hijri"):
+        lines.append(f"تاريخ الحكم: {hijri(p['date_hijri'])}")
+    if p.get("judgment_no"):
+        lines.append(f"رقم الحكم: {p['judgment_no']}")
+    if p.get("case_no") and p["case_no"] != p.get("judgment_no"):
+        lines.append(f"رقم القضية: {p['case_no']}")
+    lines.append(f"المصدر: {p.get('publication') or 'منصة الأحكام القضائية، وزارة العدل'}")
+    if p.get("portal_url") or p.get("source_url"):
+        lines.append(p.get("portal_url") or p["source_url"])
+    return lines
+
+
+async def judgment_download(request: Request):
+    p = _precedent(request.path_params["pid"])
+    if not p or not p.get("judgment_text"):
+        return not_found(request, "الحكم")
+    body = "\n".join(judgment_header(p)) + "\n\n" + p["judgment_text"]
+    if p.get("appeal_text"):
+        body += "\n\nحكم الاستئناف\n\n" + p["appeal_text"]
+    body += "\n\n(نُشر هذا الحكم في منصة الأحكام القضائية بوزارة العدل. نُقل عن الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
+    name = f"judgment-{p.get('judgment_no') or 'moj'}.txt"
+    return Response(body.encode("utf-8"), media_type="text/plain; charset=utf-8",
+                    headers={"Content-Disposition": f'attachment; filename="{name}"', "Cache-Control": "public, max-age=600"})
+
+
 async def judgment_page(request: Request):
-    p = SITE.store.get_precedent(request.path_params["pid"])
+    p = _precedent(request.path_params["pid"])
     if not p:
         return not_found(request, "الحكم")
     for c in p["cites"]:
@@ -465,7 +550,7 @@ async def judgment_page(request: Request):
         if c["num"]:
             lab = SITE.rows("SELECT label FROM articles WHERE law=? AND num=?", (c["law"], c["num"]))
             c["label"] = lab[0]["label"] if lab else f"المادة {c['num']}"
-    return render(request, "judgment.html", p=p)
+    return render(request, "judgment.html", p=p, copy_head="\n".join(judgment_header(p)), nav="judgments")
 
 
 async def article_judgments(request: Request):
@@ -702,7 +787,7 @@ def web_routes() -> list:
         Route("/", home), Route("/laws", laws_index), Route("/search", search),
         Route("/law/{slug}", law_page), Route("/law/{slug}/{num}", article_page),
         Route("/law/{slug}/{num}/judgments", article_judgments),
-        Route("/judgment/{pid}", judgment_page), Route("/judgments", judgments_index),
+        Route("/judgment/{pid}", judgment_page), Route("/judgment/{pid}/download", judgment_download), Route("/judgments", judgments_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
         Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),
