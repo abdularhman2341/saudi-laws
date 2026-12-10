@@ -40,7 +40,7 @@ CREATE TABLE articles (
   status TEXT NOT NULL DEFAULT 'in_force',   -- in_force | repealed
   amendments TEXT NOT NULL DEFAULT '[]',     -- the source's amendment notes, which carry the amended wording
   current_text TEXT,                   -- wording after the latest amendment, when it could be built (see consolidate.py)
-  consolidation TEXT,                  -- original | added | auto_ops | auto_whole | repealed | qadha_edition | needs_review
+  consolidation TEXT,                  -- original | added | auto_ops | auto_whole | decree_ops | repealed | qadha_edition | needs_review
   PRIMARY KEY (law, num)
 );
 CREATE VIRTUAL TABLE articles_fts USING fts5(law UNINDEXED, num UNINDEXED, key);
@@ -169,6 +169,10 @@ def build(data_dir: Path, db_path: Path) -> dict:
             if new in seen_ids and old not in seen_ids:
                 db.execute("INSERT OR REPLACE INTO precedent_aliases VALUES (?,?)", (old, new))
     _amendment_refs(db)
+    from .decree_ops import improve
+    n = improve(db)
+    if n:
+        counts["decree_ops"] = n
     db.commit()
     db.close()
     return counts
@@ -176,7 +180,8 @@ def build(data_dir: Path, db_path: Path) -> dict:
 
 AMENDED_NOTE = ("text is the wording the source shows; for an amended article this is usually the original. "
                 "The amendments carry the amended wording, latest last. current_text is the wording after the latest "
-                "amendment when it was built automatically from the notes (consolidation auto_ops or auto_whole; added = an "
+                "amendment when it was built automatically from the notes (consolidation auto_ops or auto_whole; decree_ops = from "
+                "the amending decree's own text when the note only names it; added = an "
                 "article added by a later note; not reviewed by a person); merged / repealed = the article no longer "
                 "stands; when consolidation is needs_review, read the notes to apply a partial amendment.")
 

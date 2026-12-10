@@ -40,7 +40,7 @@ def _quoted(s: str) -> str | None:
     return None
 
 
-CURRENT = ("auto_ops", "auto_whole", "qadha_edition", "added")  # methods that give a current wording to show
+CURRENT = ("auto_ops", "auto_whole", "decree_ops", "qadha_edition", "added")  # methods that give a current wording to show
 
 
 def consolidate(article: dict) -> tuple[str | None, str]:

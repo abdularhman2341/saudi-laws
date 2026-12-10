@@ -335,18 +335,25 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
     m = re.search(r"(?:إحلال|تحل|يحل)\s+" + _KW + r"\s*" + _QP + r"\s*\.?\s*محل\s+" + _KW + r"\s*(.*)$", c, re.S)
     if m:
         new = m.group(1).strip()
-        rest = re.split(r"(?:أينما|حيثما)\s+(?:وردت|ورد)|\n|،\s*وذلك|وذلك\s+بموجب|بموجب", m.group(2))[0]
+        rest = re.split(r"(?:أينما|حيثما)\s+(?:وردت|ورد)|\n|،\s*وذلك|وذلك\s+بموجب|بموجب|[،,]?\s*و?(?:إحلال|تحل|يحل)\s", m.group(2))[0]
         olds = [o.strip() for o in re.findall(_Q, rest) if o.strip()] or \
             [o.strip() for o in re.findall(_QP, rest) if o.strip() and not re.fullmatch(r"[\d\s،,/]+", o.strip())]
         if not olds:
             raise NotApplied("replacement without the old words")
         if re.search(r"في\s+النظام|في\s+هذا\s+النظام", m.group(2)[:120]) and "المادة" not in m.group(2)[:120]:
             pass  # «أينما وردت في النظام»: applies to this article too
-        para, letter = _parse_target(c[:m.start()] + " " + m.group(2)[:200])
-        return _scope(text, para, letter, lambda t: _replace_words(t, new, olds))
+        nxt = re.search(r"[،,]?\s*و?((?:إحلال|تحل|يحل)\s.*)$", m.group(2), re.S)
+        first_part = m.group(2)[:nxt.start()] if nxt else m.group(2)
+        para, letter = _parse_target(c[:m.start()] + " " + first_part[:200])
+        if nxt and not para and not letter:
+            para, letter = _parse_target(nxt.group(1)[-200:])  # «… ، وإحلال … الواردة في الفقرة (2)»: shared place
+        out = _scope(text, para, letter, lambda t: _replace_words(t, new, olds))
+        if nxt:
+            out = _apply_op(out, nxt.group(1), num, label)  # «إحلال X محل Y، وإحلال Z محل W»: each in turn
+        return out
 
     # «عُدلت عبارة (X) … لتكون (Y)» / «تعديل عبارة "X" … لتصبح "Y"»
-    m = re.search(r"(?:عدلت|عُدلت|عُّدلت|تعديل)\s+(?:عبارة|كلمة)\s*" + _QP + r"(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*[:：]?\s*" + _QP, c, re.S)
+    m = re.search(r"(?:عدلت|عُدلت|عُّدلت|تعديل)\s+(?:عبارة|كلمة)\s*" + _QP + r"(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*(?:بالنص\s+الآتي|كالآتي|كما\s+يلي)?\s*[:：]?\s*" + _QP, c, re.S)
     if m:
         old, new = m.group(1).strip(), m.group(3).strip()
         para, letter = _parse_target(m.group(2))
