@@ -44,7 +44,7 @@ REPEALED = object()
 
 _HEADER = re.compile(r"^\s*[-–]?\s*صدر\s+(?:المرسوم|قرار|الأمر).*$", re.M)
 _ADD_ARTICLE = re.compile(r"(?:إضافة|أضيفت|أُضيفت|اُضيفت|تم\s+إضافة)\s+(?:مادة|مادتين|مواد)")
-_REPEAL_ART = re.compile(r"(?:(?:تم\s+)?(?:إلغاء|ألغيت|أُلغيت|حذف|حُذفت|حذفت)\s+(?:نص\s+)?(?:هذه\s+)?المادة|تلغى\s+(?:هذه\s+)?المادة)")
+_REPEAL_ART = re.compile(r"(?:(?:تم\s+)?(?:إلغاء|الغاء|ألغيت|أُلغيت|حذف|حُذفت|حذفت)\s+(?:نص\s+)?(?:هذه\s+)?المادة|تلغى\s+(?:هذه\s+)?المادة)")
 _PARTIAL_WORDS = re.compile(r"الفقرة|الفقرات|فقرة(?!\s+واحدة)|فقرتين|البند|عبارة|كلمة|كلمتي|تعريف|عجز|صدر\s+(?:هذه\s+)?المادة")
 _WHOLE_LEAD = re.compile(
     r"(?:تعديل|عدلت|عُدلت|عٌدلت|عُدّلت|يعدل|تعدل|إلغاء\s+نص|تم\s+تعديل)\s+(?:نص\s+)?(?:هذه\s+)?المادة"
@@ -264,6 +264,13 @@ def _once(text: str, phrase: str) -> int:
 # ---------- one operation ----------
 
 _QP = r'["“«(]\s*([^"“«”»()]*?)\s*\.?\s*["”»)]'
+_QQ = r'["“«]\s*([^"“«”»]*?)\s*\.?\s*["”»]'  # real quotes only: the words may hold «(2)» or «(الثالثة عشرة)»
+
+
+def _search_q(pattern: str, s: str, flags: int = 0):
+    """pattern with {Q} for each quoted phrase: tried with real quotes first (parentheses kept inside the
+    words), then with quotes or parentheses."""
+    return re.search(pattern.replace("{Q}", _QQ), s, flags) or re.search(pattern.replace("{Q}", _QP), s, flags)
 _KW = r"(?:كلمة|عبارة|كلمتي|عبارتي|الرقم|رقم|لفظ|كلمه)?"
 
 
@@ -300,9 +307,23 @@ def _drop_heading(t: str, num: str) -> str:
 MERGED = object()
 
 
+def _delete_phrase(t: str, gone: str) -> str:
+    k = _once(t, gone)
+    a, b = k, k + len(gone)
+    if a > 0 and t[a - 1] == "و" and (a == 1 or not t[a - 2].isalpha()):
+        a -= 1  # the conjunction attached to the deleted words goes with them
+    out = t[:a] + t[b:]
+    out = re.sub(r"\s*،\s*،", "،", out)
+    out = re.sub(r"\s+([،.؛])", r"\1", out)
+    return re.sub(r"[ \t]{2,}", " ", out)
+
+
 def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
     c = _plain_head(chunk.strip().lstrip("-–•‌ ").strip())
     c = re.sub(r"^[أ-ي]\u200c?\s*[-–]\s*", "", c)  # «أ- تعديل …» list markers inside a note
+    hm = re.search(r"(?:الآتي|الآتى|التالي|يلي)\s*[:：]?\s*\n?\s*(المادة\s*\(\s*[^()]{1,40}?\s*\))\s*[:：]\s*(?=[\"“«])", c)
+    if hm and article_key(hm.group(1)) == num:
+        c = c[:hm.start(1)] + c[hm.end():]  # «لتصبح على النحو الآتي: المادة (72): "…"»: the heading is this article's own
     head_q = _intro_quote(c)
     if head_q and re.search(r"^\s*(?:\.\.|…)|(?:\.\.|…)\s*\.?\s*$", head_q[1]):
         raise NotApplied("the note quotes the new wording only in part («…»)")
@@ -332,31 +353,37 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
         return REPEALED
 
     # phrase replacement «إحلال كلمة "X" محل كلمة "Y"» / «بحيث تحل عبارة (X) محل عبارة (Y)»
-    m = re.search(r"(?:إحلال|تحل|يحل)\s+" + _KW + r"\s*" + _QP + r"\s*\.?\s*محل\s+" + _KW + r"\s*(.*)$", c, re.S)
+    m = _search_q(r"(?:إحلال|تحل|يحل|حلت|حلّت)\s+" + _KW + r"\s*{Q}\s*\.?\s*محل\s+" + _KW + r"\s*(.*)$", c, re.S)
     if m:
         new = m.group(1).strip()
-        rest = re.split(r"(?:أينما|حيثما)\s+(?:وردت|ورد)|\n|،\s*وذلك|وذلك\s+بموجب|بموجب|[،,]?\s*و?(?:إحلال|تحل|يحل)\s", m.group(2))[0]
+        rest = re.split(r"(?:أينما|حيثما)\s+(?:وردت|ورد)|\n|،\s*وذلك|وذلك\s+بموجب|بموجب|[،,]?\s*و?(?:إحلال|تحل|يحل)\s|[،,]\s*و(?:عبارة|كلمة)\s*[\"“«(]", m.group(2).lstrip())[0]
         olds = [o.strip() for o in re.findall(_Q, rest) if o.strip()] or \
             [o.strip() for o in re.findall(_QP, rest) if o.strip() and not re.fullmatch(r"[\d\s،,/]+", o.strip())]
         if not olds:
             raise NotApplied("replacement without the old words")
         if re.search(r"في\s+النظام|في\s+هذا\s+النظام", m.group(2)[:120]) and "المادة" not in m.group(2)[:120]:
             pass  # «أينما وردت في النظام»: applies to this article too
-        nxt = re.search(r"[،,]?\s*و?((?:إحلال|تحل|يحل)\s.*)$", m.group(2), re.S)
+        nxt = re.search(r"[،,]?\s*و?((?:إحلال|تحل|يحل)\s.*)$", m.group(2), re.S) or \
+            re.search(r"[،,]\s*(و(?:عبارة|كلمة)\s*[\"“«(][^\"“«”»()]+[\"”»)]\s*محل\s.*)$", m.group(2), re.S)
         first_part = m.group(2)[:nxt.start()] if nxt else m.group(2)
         para, letter = _parse_target(c[:m.start()] + " " + first_part[:200])
         if nxt and not para and not letter:
             para, letter = _parse_target(nxt.group(1)[-200:])  # «… ، وإحلال … الواردة في الفقرة (2)»: shared place
         out = _scope(text, para, letter, lambda t: _replace_words(t, new, olds))
         if nxt:
-            out = _apply_op(out, nxt.group(1), num, label)  # «إحلال X محل Y، وإحلال Z محل W»: each in turn
+            more = nxt.group(1)
+            if more.startswith("و") and not re.match(r"و?(?:إحلال|تحل|يحل)", more):
+                more = "إحلال " + more[1:]  # «… محل عبارة (Y)، وعبارة (Z) محل عبارة (W)»
+            out = _apply_op(out, more, num, label)  # «إحلال X محل Y، وإحلال Z محل W»: each in turn
         return out
 
     # «عُدلت عبارة (X) … لتكون (Y)» / «تعديل عبارة "X" … لتصبح "Y"»
-    m = re.search(r"(?:عدلت|عُدلت|عُّدلت|تعديل)\s+(?:عبارة|كلمة)\s*" + _QP + r"(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*(?:بالنص\s+الآتي|كالآتي|كما\s+يلي)?\s*[:：]?\s*" + _QP, c, re.S)
+    m = _search_q(r"(?:عدلت|عُدلت|عُّدلت|تعديل|بتعديل)\s+(?:عبارة|كلمة)\s*{Q}(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*(?:بالنص\s+الآتي|كالآتي|كما\s+يلي)?\s*[:：]?\s*{Q}", c, re.S)
     if m:
         old, new = m.group(1).strip(), m.group(3).strip()
         para, letter = _parse_target(m.group(2))
+        if not para and not letter:
+            para, letter = _parse_target(c[:m.start()])
 
         def rep1(t: str) -> str:
             k = _once(t, old)
@@ -364,7 +391,7 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
         return _scope(text, para, letter, rep1)
 
     # insertion «إضافة عبارة "X" بعد كلمة "Y"»
-    m = re.search(r"(?:إضافة|بإضافة)\s+" + _KW + r"\s*" + _QP + r"\s*(بعد|قبل)\s+" + _KW + r"\s*" + _QP, c, re.S)
+    m = _search_q(r"(?:إضافة|بإضافة)\s+" + _KW + r"\s*{Q}\s*(بعد|قبل)\s+" + _KW + r"\s*{Q}", c, re.S)
     if m:
         add, where, anchor = m.group(1).strip(), m.group(2), m.group(3).strip()
         para, letter = _parse_target(c[:m.start()] + " " + c[m.end():m.end() + 120])
@@ -377,24 +404,24 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
             return t[:k] + add + " " + t[k:]
         return _scope(text, para, letter, ins)
 
+    # deletion of quoted words «تم إلغاء العبارة الواردة في الفقرة (د) … والتي جاء فيها "...X"» / «حذف ما يأتي: "X" من الفقرة (2)»
+    m = _search_q(r"(?:إلغاء|حذف|بحذف|حذفت|حُذفت|حّذفت)\s+(?:العبارة\s+الواردة|الجملة\s+الواردة|ما\s+يأتي|ما\s+يلي)(.{0,200}?)(?:والتي\s+جاء\s+فيها|ونصها|[:：])\s*{Q}", c, re.S)
+    if m:
+        gone = re.sub(r"^[.…\s]+|[.…\s]+$", "", m.group(2))
+        if len(gone) < 4:
+            raise NotApplied("deleted words not identified")
+        para, letter = _parse_target(m.group(1) + " " + c[m.end():m.end() + 120])
+        return _scope(text, para, letter, lambda t: _delete_phrase(t, gone))
+
     # deletion of a phrase «حذف عبارة "X"»
-    m = re.search(r"(?:حذف|بحذف|حذفت|تحذف|يحذف)\s+(?:عبارة|كلمة)\s*" + _QP, c)
+    m = _search_q(r"(?:حذف|بحذف|حذفت|حُذفت|حّذفت|تحذف|يحذف)\s+(?:عبارة|كلمة)\s*{Q}", c)
     if m and re.search(r"وكذلك\s+(?:عبارة|كلمة)|[،,]\s*و(?:عبارة|كلمة)\s*[\"“«(]", c):
         return _delete_many(text, c)
     if m:
         gone = m.group(1).strip()
         para, letter = _parse_target(c[:m.start()] + " " + c[m.end():m.end() + 120])
 
-        def dele(t: str) -> str:
-            k = _once(t, gone)
-            a, b = k, k + len(gone)
-            if a > 0 and t[a - 1] == "و" and (a == 1 or not t[a - 2].isalpha()):
-                a -= 1  # the conjunction attached to the deleted words goes with them
-            out = t[:a] + t[b:]
-            out = re.sub(r"\s*،\s*،", "،", out)
-            out = re.sub(r"\s+([،.؛])", r"\1", out)
-            return re.sub(r"[ \t]{2,}", " ", out)
-        return _scope(text, para, letter, dele)
+        return _scope(text, para, letter, lambda t: _delete_phrase(t, gone))
 
     # deletion of a paragraph «حذف الفقرة (6) … وإعادة ترتيب الفقرات» / «إلغاء الفقرة (ب)»
     m = re.search(r"(?:حذف|إلغاء|ألغيت|حُذفت|حذفت)\s+" + _PARA, lead)
