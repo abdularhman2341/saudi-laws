@@ -24,6 +24,14 @@ def client(tmp_path_factory):
     db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                ("decision-uqn-x", "اتفاقية بين حكومتي المملكة وغانا في مجال خدمات النقل الجوي", "agreement", None, None, None,
                 None, "[]", None, "https://www.uqn.gov.sa/x", None, "2026-12-04", None))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("new-law", "نظام جديد", "law", None, "ساري", "1448/06/17", None, "[]", None,
+                "https://laws.boe.gov.sa/y", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("new-law", "3", 1, "المادة الثالثة", "تصدر اللائحة التنفيذية لهذا النظام.", 0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+               ("new-law/3/1", "new-law", "3", "تصدر اللائحة", "تصدر اللائحة التنفيذية لهذا النظام.", "board",
+                "executive_regulation", "detected", None, None, None))
     arts = [
         ("labor-law", "1", 1, "المادة الأولى", "يسمى هذا النظام نظام العمل.", 0, "in_force", "[]", None, "original"),
         ("labor-law", "77", 2, "المادة السابعة والسبعون", "ما لم يتضمن العقد تعويضا محددا مقابل إنهائه.", 1, "in_force",
@@ -240,3 +248,9 @@ def test_judgments_by_case_type(client):
     # an address dropped as a duplicate redirects to the copy kept
     r = client.get("/judgment/moj-3-old", follow_redirects=False)
     assert r.status_code == 301 and r.headers["location"] == "/judgment/moj-3"
+
+
+def test_law_without_its_regulations_says_so(client):
+    r = client.get("/law/new-law")
+    assert "صدر هذا النظام حديثًا" in r.text and "مادة واحدة" in r.text
+    assert "لم نجدها بعد" not in client.get("/law/labor-law").text  # it has its regulation

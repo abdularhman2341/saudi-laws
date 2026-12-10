@@ -23,6 +23,7 @@
   </dl>
   <div class="notes">
   {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
+  {% if refers %}<p class="state">{% if recent %}صدر هذا النظام حديثًا، وتحيل {{ refers|mawad }} منه إلى لوائح أو قرارات لم نجدها بعد، وقد لا تكون صدرت حتى الآن. سنضيفها حين تُنشر.{% else %}تحيل {{ refers|mawad }} من هذا النظام إلى لوائح أو قرارات لم نجدها بعد في مصادرنا، ونعمل على إضافتها.{% endif %}</p>{% endif %}
   {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.kind|the }} في مصدره: {{ law.status|st }}. راجع المصدر قبل الاعتماد على نصه.</p>{% endif %}
   </div>
 
