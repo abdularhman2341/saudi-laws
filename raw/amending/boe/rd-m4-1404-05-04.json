@@ -1,0 +1,49 @@
+{
+ "title": "المرسوم الملكي رقم (م/4) وتاريخ 1404/5/4هـ",
+ "kind": "decision",
+ "instrument_kind": "royal_decree",
+ "issuer": "الملك (مرسوم ملكي)",
+ "number": "م/4",
+ "date": "1404/5/4",
+ "parent": "officers-service-law",
+ "amends": [
+  {
+   "slug": "officers-service-law",
+   "title": "نظام خدمة الضباط",
+   "articles": [
+    "83"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/1103e85e-2461-4151-ada1-ac5b00adbded",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+ "found_via": {
+  "article": "المادة 83",
+  "note": "- استثناء من هذه المادة يعامل الضابط الموفد للتدريب خارج المملكة منتدباً عن الثلاثين يومً الأولى وتطبق نصوص النظام الخاصة بالابتعاث فيما زاد عن ذلك. وذلك بموجب المرسوم الملكي رقم (م/4) وتاريخ 1404/5/4هـ.",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/rd-m4-1404-05-04.pdf",
+  "bytes": 68914,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "0f38327fb27396a218621abb6772897a38a0f2ae061d8f86a8d5473f130b50a3"
+  ],
+  "viewer_page": "raw/rd-m4-1404-05-04.viewer.html",
+  "viewer_page_sha256": "0bef5d218e700d1b742d2a5c36734a842c5637d8afa51f4ed68a07ed99cfb227"
+ },
+ "sha256": "7e9dfe9e73e82eaae70efdb2ca17104cbcfbd291bd29eda33c14e15bb226c74d",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "بسم الله الرحمن الرحسسم\r\n\r\nامرض 0/1\r\n\r\nالتارئ - مرا ره\r\n\r\nبعبين الله سالسى\r\nنحن فيبدبن عبد العزيز آل ا سود\r\nساك السلكة العيبية الس تتتوديية\r\nبعد الاطلاع على المادة العشرين مر تلام مجلس الوزراء الصادر بالمرسوم المللسي\r\nرقمزرج) تاريخ ‎٠١/7‏ الالااه.\r\nمعد الا طلاع على قرار مجلس الوزراء رقم( ه) تاريخ 6)027/6)0/162تت)١ه.‏\r\nرسمنا بما مسسوآت :\r\nأولا : استثناء من المادةري) من نظام خدنة الضباط الصادر بالمرسوم الملكي رقسدسم\r\n(م/2) تاريخ 33/2/28 ١ه‏ والمهدل بالمرسوم الملكي رقم( م /4) وتاريسح\r\n3247/2/6٠هيعامل‏ الضابط الموفد للتدريب خارح المملكة منتدبا عن الثلاشسبر\r\n\r\nيوما الا ولى وتطبق نصوس النظام الخاصة بالابتعاث فيما زاد عن ذلك .\r\n\r\nكانيا: على سمو ناثت رئيس مجلس الوزرا» والوزرا كل يما بخص تنقيت ترسوينا هذا ل",
+ "fetched_at": "2026-12-10T23:24:31+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   0.5
+  ],
+  "number_in_text": true,
+  "verdict": "doubtful"
+ }
+}

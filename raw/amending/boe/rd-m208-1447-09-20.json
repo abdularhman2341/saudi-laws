@@ -1,0 +1,49 @@
+{
+ "title": "المرسوم الملكي رقم (م/208) وتاريخ 1447/9/20هـ",
+ "kind": "decision",
+ "instrument_kind": "royal_decree",
+ "issuer": "الملك (مرسوم ملكي)",
+ "number": "م/208",
+ "date": "1447/9/20",
+ "parent": "retirement-and-social-insurance-benefits-exchange-law",
+ "amends": [
+  {
+   "slug": "retirement-and-social-insurance-benefits-exchange-law",
+   "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+   "articles": [
+    "6"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/ab7028ad-d49c-4f65-b3a3-b43200ad34ae",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1",
+ "found_via": {
+  "article": "المادة السادسة: أحكام عامة :",
+  "note": "- حذف الفقرة ( 5 ) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/208) وتاريخ 1447/9/20هــ",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/rd-m208-1447-09-20.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "0ef7d095719a596ed1b5217e7b4bbbcb1fc7084dc6857f448a5f0292938ed68b"
+  ],
+  "viewer_page": "raw/rd-m208-1447-09-20.viewer.html",
+  "viewer_page_sha256": "1ede5df190c18c4fec58389cff489037a8979f02191faac9e41ef6ab2015e90d"
+ },
+ "sha256": "2daea12500d76b2c701410e1bd60dbcc5f8519f4e0a1658442a15d930769a9e5",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "التاريخ: + 61/4/17 1ه\r\nبعون الله تعالسى\r\n\r\nنحن سلمان بن عبدالعزيز آل سعود\r\nملك الممتكة العربيمةالسعوبية\r\nبناء على المادة (السبعين) من النظام الاساسي للحكم؛ الصادر بالامر الملكي رقم 40/0\r\nبتاريخ ‎1/١7‏ اه.\r\nوبناء على المادة (العشرين) من نظام مجلس الوزراء؛ الصادر بالامر الملكي رقم 17/0)\r\nبتاريخ 516/7/7١ه.‏\r\nوبناء على المادة (الثامئة عشرة) من نظام مجلس الشورى؛ الصادر بالأمر الملكعي رقم 41/0)\r\nبتاريخ اه\r\nوبعد الاطلاع على قرار مجلس الشودى رقم ‎)١4/178(‏ بتاريخ 1//17/7 4 1ه.\r\nويعد الاطلاع على قرار مجلس الوزراء رقم (/1481) بتاريخ 41/4/16 1ه\r\nرسمنا بما هو آت:\r\nأولا : حذف الفقرة (9) من المادة (السادسة) من نظام تبادل المنافع بين نظامي التقاعد المدني\r\nوالعسكري؛ ونظام التامينات الاجتماعية» الصادر بالمرسوم الملكي رقم (م/87) بتاريخ\r\n171/17/77 1ه\r\n\r\nالمستقلة - كل فيما يحم - تنفيذ مرسومنا هذاء\r\n\r\nسلمان بن عبدالعزيز آل سعود",
+ "fetched_at": "2026-12-10T23:27:22+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

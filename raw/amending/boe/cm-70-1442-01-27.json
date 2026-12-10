@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (70) وتاريخ 1442/1/27هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "70",
+ "date": "27/1/1442",
+ "parent": "saudi-red-crescent-authority-organization",
+ "amends": [
+  {
+   "slug": "saudi-red-crescent-authority-organization",
+   "title": "تنظيم هيئة الهلال الأحمر السعودي",
+   "articles": [
+    "14"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/49ab78f2-a4ad-42f8-97ce-a9a700f28035/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/bc0cb372-58e3-4657-a0b4-ac3e00c0caa8",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/49ab78f2-a4ad-42f8-97ce-a9a700f28035/1",
+ "found_via": {
+  "article": "المادة الرابعة عشرة :",
+  "note": "- عُّدل صدر هذه المادة بموجب قرار مجلس الوزراء رقم (70) وتاريخ 27 / 1 / 1442هـ ، لتصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من مجلس إدارة الهيئة بعد موافقة رئيس مجلس الوزراء، ويحدد أجره ومزاياه المالية...\".",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-70-1442-01-27.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "877bea0881870bb0e86f804f74ab8b89839d0851b258c23dae786734e65e927b"
+  ],
+  "viewer_page": "raw/cm-70-1442-01-27.viewer.html",
+  "viewer_page_sha256": "d533105f718264fa5f3181d62db98b831e5d5286c8dbac28877b0fcd87d14ed3"
+ },
+ "sha256": "1c13efefdb228a7c407f3d7e3be0348bd8750bfcf8bd41d08b40168546432ccd",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "قرار رقم : (70)\r\nوتاريخ : 1641/1/17١ه‏\r\n\r\nإن مجلس الوزراء\r\n\r\nبعد الاطلاع على المعاملة الواردة بالامر السامي رقم ‎)١١*(‏ وتاريخ ‎١٠47/1/١‏\r\n‏المتضمن إكمال الإجراءات النظامية لتعديل المادة (الرابعة عشرة) من تنظيم هيثة الهلال\r\nالاحمر السعودي؛ ليصبح تعيين رئيس الهيثة بقرار من مجلس إدارة الهيئة بعد موافقة رئيس\r\nمجلس الوزراء على ذلك؛ ويحدد القرار أجره ومزاياه المالية.\r\n\r\nوبعد الاطلاع على تنظيم هيئة الهلال الأحمر السعودي؛ الصادر بقرار مجلس الوذراء\r\nرقم 19 وتاريخ 1771/7/1 1ه.\r\n\r\nوبعد الاطلاع على قرار مجلس الوزداء رقم (/111) وتاريخ 74/4/11 ١ه‏\r\n\r\nوبعد الاطلاع على المذكرة رقم ‎)١١١(‏ وتاريخ 47/1/77 ١ه؛‏ المعدة في هيئة\r\n\r\nوبعد الاطلاع على توصصية اللجنة العامة لمجلس الوزراء رقم (17\r\nوتاريخ 47/1/77 ١ه.‏\r\n\r\nيقرر\r\n\r\nتعديل صدر المادة (الرابعة عشرة) من تنظيم هيئة الهلال الأحمر السعودي» الصادر\r\nبقرار مجلس الوزداء رقم (٠؟)‏ وتاريخ ١11077/7/1ه؛‏ لتصبح بالنص الآتي:\r\n\"يكون للهيئة رئيس يعين بقرار من مجلس إدارة الهيشة بعد موافقة رشيس مجلس\r\n\r\nالوزراء؛ ويحدد القرار أجره ومزاياه المالية...\".",
+ "fetched_at": "2026-12-10T23:30:41+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": true,
+  "verdict": "matches"
+ }
+}

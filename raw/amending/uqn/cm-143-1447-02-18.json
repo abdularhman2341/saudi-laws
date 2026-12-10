@@ -1,0 +1,38 @@
+{
+ "title": "قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "143",
+ "date": "1447/2/18",
+ "parent": "saudi-bar-association-organization",
+ "amends": [
+  {
+   "slug": "saudi-bar-association-organization",
+   "title": "تنظيم الهيئة السعودية للمحامين",
+   "articles": [
+    "9",
+    "15"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/197be463-0b2b-4b67-9cd2-a9a700f2733b/1"
+  }
+ ],
+ "source": "uqn",
+ "source_url": "https://www.uqn.gov.sa/details?p=27367",
+ "gazette_title": "تعديل تنظيم الهيئة السعودية للمحامين",
+ "raw": {
+  "file": "raw/cm-143-1447-02-18.html",
+  "bytes": 807880
+ },
+ "sha256": "cdc48dbee2fae9bc85ca1a51c1c655975276be049500c78631392c4d39d39f98",
+ "text_kind": "html",
+ "text": "قرار رقم (143) وتاريخ 18 /02/ 1447هـ",
+ "fetched_at": "2026-12-10T23:10:38+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   0.0
+  ],
+  "number_in_text": true,
+  "verdict": "doubtful"
+ }
+}

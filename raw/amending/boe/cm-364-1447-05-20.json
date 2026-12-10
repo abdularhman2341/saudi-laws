@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (364) وتاريخ 1447/5/20هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "364",
+ "date": "1447/5/20",
+ "parent": "support-and-liquidation-centre-organization",
+ "amends": [
+  {
+   "slug": "support-and-liquidation-centre-organization",
+   "title": "تنظيم مركز الإسناد والتصفية",
+   "articles": [
+    "4"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8847a132-156b-49e8-add9-aa52010570f2/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/73e0afb5-bbb6-43bb-af91-b39800c4587b",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8847a132-156b-49e8-add9-aa52010570f2/1",
+ "found_via": {
+  "article": "المادة الرابعة",
+  "note": "- تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (364) وتاريخ 1447/5/20هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب (و) بالنص الآتي: \n\"\nو- ممثل لهيئة السوق المالية\n\"، \nوإعادة ترتيب الفقرات الفرعية للفقرة (1) تبعاً لذلك.",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-364-1447-05-20.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "4970bcccd9a4e9af81be19432427250b3f41e2a5af9b4c893f24d357255e0dff"
+  ],
+  "viewer_page": "raw/cm-364-1447-05-20.viewer.html",
+  "viewer_page_sha256": "469fa1bffb1e24a44ede3f0fca0ad4fe9912286e1fe9a5fdf8979e9ee5349bad"
+ },
+ "sha256": "3a0a2ba07be4d6088f608f3232b4d50b017a83c18835d5c4d7db41b538a198f4",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "8 قرار رقم : (4©)\r\nوتاريخ : 6147/0/70 1ه\r\n\r\nبعد الاطلاع على المعاملة الواردة من الديوان الملكي برقم 1774 وتاريخ\r\n717 ٠ه‏ المشتملة على خطاب معالي رئيس مجلس هيشة السوق المالية رقم\r\n9 1؟ وتاريغ ‎25/7/1١‏ ٠ه‏ في شأن طلب هيثة السوق المالية الموافقة على إضافة\r\nممثل من الهيثئة إلى عضوية مجلس إدارة مركز الإسناد والتصفية.\r\n\r\nوبعد الاطلاع على تنظيم مركز الإسناد والتصفية؛ الصادر بقرار مجلس الوزراء\r\nرقم (419) وتاريخ 440/17/15 1ه\r\n\r\nوبعد الاطلاع على المذكرة رقم (39/88) وتاريخ ‎47/11/1١‏ ١ه‏ المعدة في هيشة\r\n\r\nويعد الاطلاع على التوصية المعدة في مجلس الشؤون الاقتصادية والتنمية\r\nرقم ‎417/1-1١(‏ /د) وتاريخ 441/7/6 ١ه‏\r\n\r\nوبعد الاطلاع على توصية اللجنة العامة لمجلس الوزراء رقم (441748)\r\nوتاريخ 41/4/18 ١ه‏\r\n\r\nيقرر\r\n\r\nتعديل الفقرة (1) من المادة (الرابعة) من تنظيم مركز الإسناد والتصفية؛ الصادر بقرار\r\nمجلس الوزداء رقم (416) وتاريخ 40/7/15 64١1ه؛‏ وذلك بإضافة فقرة فرعية تحمل\r\nالترتيب (و) بالنص الآتي: \"و- ممثل لهيثة السوق المالية\"؛ وإعادة ترتيب الفقرات الفرعية\r\nللفقرة ‎)١(‏ تبعاً لذلك.",
+ "fetched_at": "2026-12-10T23:32:53+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

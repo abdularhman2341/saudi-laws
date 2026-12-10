@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (170) وتاريخ 1419/8/18هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "170",
+ "date": "18/8/1419",
+ "parent": "military-colleges-law",
+ "amends": [
+  {
+   "slug": "military-colleges-law",
+   "title": "نظام الكليات العسكرية",
+   "articles": [
+    "1"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/69ab7229-632a-4076-9e53-839f1a839b4b",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1",
+ "found_via": {
+  "article": "المادة (1):",
+  "note": "تم تطبيق نظام الكليات العسكرية على (كلية قوات الدفاع الجوي) ، وذلك بموجب قرار مجلس الوزراء رقم (170) وتاريخ 18 / 8 / 1419 هـ.",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-170-1419-08-18.pdf",
+  "bytes": 134897,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "046962bb7ad0a0b0abbf0db8f56d64570de4867bdc4328bd95468f3479a0c1ca"
+  ],
+  "viewer_page": "raw/cm-170-1419-08-18.viewer.html",
+  "viewer_page_sha256": "16c5e24e93a8b406d5a9a14bf1708d65537da26a24ba8eb65bbfcca85ae4895e"
+ },
+ "sha256": "4052f29ff7c2268497913a900b896439f5d1cbc0eac2ed0620de544b25dc2383",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "المعاملة الواردة من ديوان رئاسة مجلس الوزراء برقم\r\n‎٠١٠١/١‏ /ر وتاريخ 4189/7/16 ١ه‏ المشتملة على خطاب صاحب السمو\r\nالملكي النائب الثاني لرئيس مجلس الوزراء ووزير الدفاع والطيران والمفتش العام رقم\r\n1/1/1477 وتاريخ 4184/1/77 1ه المتضمن طلب موه إضافة فقرة إلى قرار\r\nمجلس الوزراء رقم (88) وتاريخ 4149/8/7 ١ه‏ - الصادر بالموافقة على إنشاء\r\nكلية لقوات الدفاع الجوي - تقضي بتطبيق نظام الكليات العسكرية الصادر\r\nبالمرسوم الملكي رقم (م/ » ©) وتاريخ 7/ 97/97 ١ه‏ على هذه الكلية.\r\nوبعاد الاطلاع على نظام الكليات العسكرية الصادر بالملرسوم الملكي رقم\r\n(م/ » 8) وتاريخ 9//97/17 17ه .\r\nوبعد الاطلاع على قرار مجلس الوزراء رقم (358) وتاريخ 14/5/71 اه.\r\nوبعد الاطلاع على توصية اللجنة العامة مجلس الوزراء رقم (475) وتاريخ\r\n‎١‏ /لا/حق لاه\r\n\r\nيادرر\r\nتطبيق نظام الكليات العسكرية الصادر بالمرسوم الملكي رقم (م/ ‎١‏ 9) وتاريخ\r\n\r\n97/7 1ه على كلية قوات الدفاع الجري.",
+ "fetched_at": "2026-12-10T23:20:11+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

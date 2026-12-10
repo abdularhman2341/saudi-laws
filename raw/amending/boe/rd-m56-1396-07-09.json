@@ -1,0 +1,49 @@
+{
+ "title": "المرسوم الملكي رقم (م/56) وتاريخ 1396/7/9هـ",
+ "kind": "decision",
+ "instrument_kind": "royal_decree",
+ "issuer": "الملك (مرسوم ملكي)",
+ "number": "م/56",
+ "date": "9/7/1396",
+ "parent": "military-retirement-law",
+ "amends": [
+  {
+   "slug": "military-retirement-law",
+   "title": "نظام التقاعد العسكري",
+   "articles": [
+    "8"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/6cbb5ae9-16c6-474f-8c7d-558b87bc6c96",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+ "found_via": {
+  "article": "المادة (8):",
+  "note": "عدلت هذه المادة بموجب المرسوم الملكي رقم (م/56) وتاريخ 9 / 7 / 1396 هـ ، \nليصبح نصها كمايلى :\n\" يسوى المعاش على أساس جزء من خمسة وثلاثين جزءًا من الراتب الأساسي الأخير على أن لا يتجاوز المعاش مقدار هذا الراتب\".",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/rd-m56-1396-07-09.pdf",
+  "bytes": 68914,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "c5fc7224d7b1472e30b3b2fa93f083fe2f5f4c7920f2ab4a88aec07e4cffca6b"
+  ],
+  "viewer_page": "raw/rd-m56-1396-07-09.viewer.html",
+  "viewer_page_sha256": "c42b43b22ff3c3633cd4768af743350e8254575bf21758bd7065184ad406a6a9"
+ },
+ "sha256": "084001d01f004318b4d3f7fd23f44a974c155c831ff8023a0ca2586bb0e9d72f",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "بسم الله الرحمن الرحم\r\n\r\nالسر :سم / 1 *\r\nالتايخغ؛ ‏ 311/17/11\r\n\r\nبون اللسه تعالي +\r\nنحن خالد بنعبد المسؤزآل سوه\r\nلما الطكة العيية المميدية\r\nبعد الاطلاعلى العادثين ( 19) و ( *؟) من نظام مجلس الززاء + الصادربالمرسن الللكسي\r\nرثم ( 4؟) رارغ 11/١11707/1ه‏\r\nوعد الاطلاعلى نظام التقاعد المسكرى + الصادربالعرس العلكي رن (14) وريغ\r\n‎١1/7‏ يه\r\nوعد الاطلاعلى فرار مجلس الونرا* رثم ( 1118) تريغ 171171711 ه\r\nرسنابسا هوآت؛\r\nاولا ‎١‏ تعدل العادة النائة من نظام التقاعد المسكرى + الصادر بالعرسي اللكسي رتم (م/84)\r\nوتاريخ *17/ 1718 ه + بحيث يصبع نسها كالثالي +\r\nيسوى المما ثرعلى اساس جز من خمسة وثلاثين جز من الراتب الاساسي الاخير\r\nعلى ان لا يتجازز المماش مقدار هذا الراتب*\r\n\r\nانا ‎١‏ على كلمن نالبارئيس مجلس الا لكل فيا يخم تفي سينا هذا تطلس",
+ "fetched_at": "2026-12-10T23:20:59+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   0.5
+  ],
+  "number_in_text": false,
+  "verdict": "doubtful"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (653) وتاريخ 1442/11/5هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "653",
+ "date": "1442/11/5",
+ "parent": "general-authority-for-competition-organization",
+ "amends": [
+  {
+   "slug": "general-authority-for-competition-organization",
+   "title": "تنظيم الهيئة العامة للمنافسة",
+   "articles": [
+    "4"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/c18225df-24c1-495b-8574-adab00d524c9",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1",
+ "found_via": {
+  "article": "المادة الرابعة",
+  "note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (653) وتاريخ 1442/11/5هـ، وذلك بإضافة ممثل من وزارة الطاقة إلى عضوية مجلس إدارة الهيئة.",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-653-1442-11-05.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "16d5666ecfa8ca1f4aa78980c1304d8be7297fe2bb20abedead4a93fc75c5b16"
+  ],
+  "viewer_page": "raw/cm-653-1442-11-05.viewer.html",
+  "viewer_page_sha256": "11150c584d5e2a11e6df3f3c0876ff10dd10582650f3107a18a0b6745f365597"
+ },
+ "sha256": "3ac87c19eedbf0c391d513a9eeb1a3ef7c8caa5664d119afe2711f3129fdb174",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "قرار رقم : (40)\r\n\r\nوتاريخ : 1147/11/5ه\r\n\r\n| بعد الاطلاع على المعاملة الواردة من الديوان الملكي برقم 6767\r\n‎١‏ وتاريخ 47/7/17 1ه ؛ المشتملة على برقية صاحب السمو الملكي وزير الطاقة رقم\r\n‎١‏ 1*-40 247-40 وتاريخ 447/13/70 ١اه؛‏ في شأن طلب سموه الموافقة على\r\n‎٠‏ إضافة ممشل من الوذارة إلى عضوية مجلس إدارة الهيشة العامة للمنافسة؛ وتعديل\r\nالمادة (الرابعة) من تنظيم الهيئة وفقاً لذلك.\r\n\r\nوبعد الاطلاع على تنظيم الهيشة العامة للمنافسة الصادر بقرار مجلس الوذداء\r\nرقم (90) وتاريخ +174/1/7١ه.‏\r\n\r\nويعد الاطلاع على المذكرة رقم ‎)١947(‏ وتاريخ 447/49/17 1ه المعدة في\r\n\r\nويعد الاطلاع على التوصية المعدة في مجلس الشؤون الاقتصادية والتدمية\r\nرقم ( 70-0 له وتاريخ 4 )هه\r\n\r\nوبعد الاطلاع على توصية اللجنة العامة لمجلس الوزراء رقم 770\r\nوتاريخ 27/1/71 1ه\r\n\r\nيقرر\r\nتعديل المادة (الرابعة) من تنظيم الهيثة العامة للمنافسة - الصادر بقرار مجلس الونداء\r\nرقم (00) وتاريخ *2749/1/7١ه-‏ وذلك بإضافة ممثل من وزارة الطاقة إلى عضوية\r\n\r\nرئيس مجلس الوزداء",
+ "fetched_at": "2026-12-10T23:15:20+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

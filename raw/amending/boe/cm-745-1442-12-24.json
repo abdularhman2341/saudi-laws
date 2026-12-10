@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (745) وتاريخ 1442/12/24هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "745",
+ "date": "1442/12/24",
+ "parent": "technical-and-vocational-training-corporation-organization",
+ "amends": [
+  {
+   "slug": "technical-and-vocational-training-corporation-organization",
+   "title": "تنظيم المؤسسة العامة للتدريب التقني والمهني",
+   "articles": [
+    "4"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/4e4e0fe8-8aec-40d6-b209-ad8200c4bbb3",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1",
+ "found_via": {
+  "article": "المادة الرابعة:",
+  "note": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (745) وتاريخ 1442/12/24هـ، وذلك بإضافة ممثل من الهيئة السعودية للمدن الصناعية ومناطق التقنية إلى عضوية مجلس إدارة المؤسسة.",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-745-1442-12-24.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "4d764a17c0c5692c2649531a47354cbfd6c5a39e74b9c21606bb8e0b94cc2bbf"
+  ],
+  "viewer_page": "raw/cm-745-1442-12-24.viewer.html",
+  "viewer_page_sha256": "a72dbceb41a0292159c5f5f5fc943d68fe07b1f3c6bd23226a8f16beac44d571"
+ },
+ "sha256": "a1123fc8ecd78cf613331e483944f7253962aa978db505cc5002eba6c5eea780",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "قرار رقم : (745)\r\nوتاريخ : 1147/17/14ه\r\n\r\nإن مجلس الوزراء ‎١‏\r\n\r\nبعد الاطلاع على المعاملة الواردة من الديوان الملكي برقم 27*77\r\nوتاريخ 41/11/14 14ه؛ المشتملة على خطاب معالي وزير الصناعة والشروة المعدنية |\r\nرئيس مجلس إدارة الهيئة السعودية للمدن الصناعية ومناطق التقنية رقم 27/41 +9\r\nوتاريخ ١441/11/1١ه؛‏ في شأن إضافة ممشل من الهيشة إلى عضوية مجلس إدارة\r\n\r\nوبعد الاطلاع على تنظيم المؤسسة العامة للتدريب التقني والمهني؛ الصادر بقرار\r\nمجلس الوزراء رقم (1764) وتاريخ 74/48/16 ١ه‏\r\n\r\nوبعد الاطلاع على المحضر رقم (0) وتاريخ 8/77/؟ 4ه المعد في\r\nهيئة الخبراء بمجلس الوزراء.\r\n\r\nوبعد الاطلاع على التوصية المعدة في مجلس الشؤون الاقتصادية والتنمية |\r\nرقم (7/771-17 اد) وتاريخ ‎6617/4/١‏ ١ه‏\r\n\r\nوبيعد الاطلاع على توصصية اللجنة العامة لمجلس الوزراء رقم (7+7\r\nوتاريخ ‎47/1/1١‏ 1ه.\r\n\r\nيغرر\r\nالموافقة على تعديل الفقرة (1) من المادة (الرابعة) من تنظيم المؤسسة العامة |\r\n| للتتدريب التقني والمهني؛ الصادر بقرار مجلس الوزراء رقم (134) وتاريخ |\r\n684 اه وذلك بإضافة ممثل من الهيئة السعودية للمدن الصناعية ومناطق التقنية\r\n\r\nلاليو يلي يميه حب\r\n\r\nزر رئيس مجلس الوزداء",
+ "fetched_at": "2026-12-10T23:33:09+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": true,
+  "verdict": "matches"
+ }
+}

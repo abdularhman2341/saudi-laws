@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (312) وتاريخ 1442/6/6هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "312",
+ "date": "1442/6/6",
+ "parent": "small-and-medium-enterprises-authority-organization",
+ "amends": [
+  {
+   "slug": "small-and-medium-enterprises-authority-organization",
+   "title": "تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة",
+   "articles": [
+    "4"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5bfc2bb-5ad0-493f-b10c-a9a700f1f2e1/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/68140383-453c-4ee9-b078-acbc00c8df3a",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5bfc2bb-5ad0-493f-b10c-a9a700f1f2e1/1",
+ "found_via": {
+  "article": "المادة الرابعة:",
+  "note": "- عٌدلت هذه المادة وذلك بإضافة ممثل من وزارة البيئة والمياه والزراعة إلى عضوية مجلس إدارة الهيئة . وذلك بموجب قرار مجلس الوزراء رقم (312) وتاريخ 1442/6/6هـ.",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-312-1442-06-06.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "2253e4e39a8fd3eaf5ceb129a04d79709fe77ea03b1c75182b253dcb6dd49b79"
+  ],
+  "viewer_page": "raw/cm-312-1442-06-06.viewer.html",
+  "viewer_page_sha256": "641814dcb90deb4327d5c345e7dfdc871ef8b23a781859d9522a75301a126321"
+ },
+ "sha256": "e97cd02104e4ed7a3630c11823ce78e8ed12d6c290bbc91a7cb7bcdf49848759",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "قرار رقم : (17*)\r\nوتاريخغ :1441/1/6ه\r\n\r\nإن مجلس الوزداء\r\n\r\nبعد الاطلاع على المعاملة الواردة من الديوان الملكي برقم 584004\r\nوتاريخ ‎61/٠179‏ )إلى المشتملة على برقية معالي وزير التجارة رشيس مجلس إدارة\r\nالهيئة العامة للمنشآت الصغيرة والمتوسطة رقم 18*77 وتاريخ 41/1/77 ١ه‏\r\nفي شأن طلب الهيشة الموافقة على إضافة ممشل من وزارة البيشة والمياه والزراعة\r\nإلى مجلس إدارتها.\r\n\r\nويعد الاطلاع على تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة؛ الصادز بقرار\r\nمجلس الوزراء رقم ‎١(‏ * 3) وتاريخ ‎271/17/1١‏ ١1ه؛‏ وتعديلاته.\r\n\r\nوبعد الاطلاع على المحضر رقم ‎)١74(‏ وتاريخ 67/7/17 15ه؛ المعد في\r\nهيئة الخبراء بمجلس الوزراء.\r\n\r\nوبعد الاطلاع على التوصية المعدة في مجلس الشؤون الاقتصادية والتنمية\r\nرقم (41/1-77 /د) وتاريخ 7/1/6 1ه\r\n\r\nويعد الاطلاع على توصية اللجنة العامة لمجلس الوذداء رقم (3178)\r\nوتاريخ 6617/0/16 ١ه‏\r\n\r\nيقرر\r\nتعديل المادة (الرابعة) من تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة؛ الصادر\r\nبقرار مجلس الوزراء رقم (1* ؟) وتاريخ 71/1/11 1ه؛ وذلك بإضافة ممثل من ونارة\r\nالبيئة والمياء والزراعة إلى عضوية مجلس إدارة الهيئة.",
+ "fetched_at": "2026-12-10T23:32:38+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

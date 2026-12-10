@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (251) وتاريخ 1442/4/23هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "251",
+ "date": "1442/4/23",
+ "parent": "commercial-papers-law",
+ "amends": [
+  {
+   "slug": "commercial-papers-law",
+   "title": "نظام الأوراق التجارية",
+   "articles": [
+    "38"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4763eb94-047b-46f1-9697-a9a700f1b7ed/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/cb47361a-dbaa-4ea1-a37f-ac9200bd7798",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4763eb94-047b-46f1-9697-a9a700f1b7ed/1",
+ "found_via": {
+  "article": "المادة (38):",
+  "note": "- صدر قرار مجلس الوزراء رقم (251) وتاريخ 1442/4/23هـ، المتضمن تفسير المادة بشأن عبارة \"لدى الاطلاع\" انها تشمل العبارتين الآتيتين \"عند الطلب\" و \"عند التقديم\".",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-251-1442-04-23.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "7b96060607990058d0f24939e4ae6e4e0406b886f1a182fdc6c790226b839d3f"
+  ],
+  "viewer_page": "raw/cm-251-1442-04-23.viewer.html",
+  "viewer_page_sha256": "b1a591280edbc74cb6713e8da68a01e471aba2af9f3760ba8c90766976a5fa76"
+ },
+ "sha256": "07271c8a9b13f49bead3d900bd90e838eae065ee5bb266e44e32195c556246b8",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "قرار رقم : (361)\r\n\r\nوتاريخ : 1441/1/13ه\r\n\r\nإن مجلس الوزراء\r\n\r\nبعد الاطلاع على المعاملة الواردة من الديوان الملاكي برقم ‎١7664‏\r\n‏وتاريخ ‎٠‏ ٠١ه؛‏ المشتملة على برقية معالي وزير التجارة رقم 17\r\nوتاريخ 41/1/17 ١ه»‏ في شأن طلب تفسير المادة (38) من نظام الاوراق التجارية.\r\nٍْ وبعد الاطلاع على نظام الأوراق التجارية؛ الصادر بالمرسوم الملكي رقم 310\r\nوتاريخ 1١1787/1ه.‏\r\n\r\nوبعد الاطلاع على المحضر رقم (؟) وتاريخ 7/1/6 ؟١ه؛‏ المعد في هيئة الخبراء\r\n\r\nوبعد الاطلاع على التوصية المعدة في مجلس الشؤون الاقتصادية والتنمية\r\nرقم (41/4-74 /د) وتاريخ 67/1/77 ١ه‏\r\n\r\nويعد النظر في قرار مجلس الشورى رقم (17/714) وتاريخ 147/7/17ه.\r\n\r\nويعد الاطلاع على توصسية اللجنة العامة لمجلس الوزراء رقم (11\r\nوتاريخ 157/4/7ه.\r\n\r\nيقرر\r\nأن عبارة “لدى الاطلاع\" الواردة في المادة (74) من نظام الأوراق التجارية\r\n-الصادر بالمرسوم الملكي رقم (77) وتاريخ ١1747/1/1ه-‏ تشمل العبارتين\r\nالآتيتين: \"عند الطلب\"؛ و\"عند التقديم\"؛ ونحوهما من العبارات الدالة على وجوب\r\nالوفاء بالكمبيالة أو السند لامر وقت تقديمهما.",
+ "fetched_at": "2026-12-10T23:13:35+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

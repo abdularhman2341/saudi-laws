@@ -1,0 +1,49 @@
+{
+ "title": "المرسوم الملكي رقم (م/46) وتاريخ 1402/7/4هـ",
+ "kind": "decision",
+ "instrument_kind": "royal_decree",
+ "issuer": "الملك (مرسوم ملكي)",
+ "number": "م/46",
+ "date": "4/7/1402",
+ "parent": "military-colleges-law",
+ "amends": [
+  {
+   "slug": "military-colleges-law",
+   "title": "نظام الكليات العسكرية",
+   "articles": [
+    "2"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/42cbe407-6443-473d-afde-bbb894849d5e",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1",
+ "found_via": {
+  "article": "المادة (2):",
+  "note": "تم تعديل نص الفقرة ( أ ) من هذه المادة بموجب المرسوم الملكي رقم ( م/46 ) وتاريخ 4 / 7 / 1402 هـ ، \nبحيث يضاف إليها :\n(ورئيس الحرس الوطني فيما يختص بكلية الملك خالد العسكرية ) .",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/rd-m46-1402-07-04.pdf",
+  "bytes": 69487,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "0614fd84c526c9d4f752185ad06d40c4bed562ffd53261f1b07d3ba674e8d826"
+  ],
+  "viewer_page": "raw/rd-m46-1402-07-04.viewer.html",
+  "viewer_page_sha256": "bc52b3642a9f89a0b6a0d7829f2f186eefe422a06cd72d24883543a8d2dbb0d6"
+ },
+ "sha256": "07600439be46772ac0f28d04bc178f85701a43d55d85af5ac2cc9a07d2ff6e72",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "يسم الذه الرحمن ا لرجهيسسم\r\n\r\nالرقم -م/1 )\r\n\r\nالتاريخ- 6777/62 )1ه\r\n\r\nيعون الله تعالى\r\n\r\nنحن خالد بن عبد المزيز ال سود\r\n\r\nملك الملك_ة الم يي ةالسدهوديه\r\n\r\nبعد الا طلاع على الماد تين التاسعة عشرة والعدرين من نظام مجلس الوزرا* ؛ الصاد ر بالمريسسوم\r\nالملكي رقم ”يخ وتاريخ 3777/1:771١ه.‏\r\n\r\nمعد الا طلاع على نظام الكليات العسكرية الصاب و بالمرسوم الملكي رقم (م/7.ه)وتاريع\r\n77/77 73١ه.‏\r\n\r\nينيد الا طادععلى قرار مجلس الوزرا؛ رقم (حم) وتارست ‎7/1/٠‏ ت)اه.\r\n\r\nسما بسا هوات\r\nالا - يعدل نص الفقرة زآ ) من اناده الثانية من نظام الثليات المسارية العداد ر بالترد.وم اللكسي\r\nرمم وغرءه ) وتاريغ 7/173 نوه بحيث تضاف اليههبا .:-\r\n\r\n( ورئيس الحرس الوطني فيا يختص بكلهة الاك غعالد المسكرية )\r\n\r\nثانها - على نائب رئيس مجلس الوزرا * والوزرا كل يما يخصة تتقوف عرسومًا هذا . اسن",
+ "fetched_at": "2026-12-10T23:20:17+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}

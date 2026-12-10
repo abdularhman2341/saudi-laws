@@ -1,0 +1,5027 @@
+{
+ "generated": "2026-12-11",
+ "task": "data/_pending/AMENDING-INSTRUMENTS.md",
+ "note": "Per instrument: found (repo-relative json path per source) and where we looked. boe = the scan BOE attaches to the amended article (OCR text); uqn = Umm Al-Qura gazette page (HTML text); ncar = NCAR original (OCR). checks: does the text name the amended law and carry the number (OCR misreads digits, so \"likely\" is the common BOE verdict; \"doubtful\" means the law title words were not read and needs a look).",
+ "totals": {
+  "instruments": 219,
+  "found": 219,
+  "by_source": {
+   "boe": 216,
+   "uqn": 52,
+   "ncar": 3
+  }
+ },
+ "instruments": {
+  "rd-m115-1439-12-05": {
+   "instrument": "المرسوم الملكي رقم (م/115) وتاريخ 1439/12/5هـ",
+   "number": "م/115",
+   "date": "1439/12/5",
+   "kind": "royal_decree",
+   "laws": [
+    "traffic-law"
+   ],
+   "articles_waiting": 33,
+   "found": {
+    "boe": "raw/amending/boe/rd-m115-1439-12-05.json",
+    "uqn": "raw/amending/uqn/rd-m115-1439-12-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1: 35 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/115) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (م/115) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المرور (6 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "rd-m16-1441-01-19": {
+   "instrument": "المرسوم الملكي رقم (م/16) وتاريخ 1441/1/19هـ",
+   "number": "م/16",
+   "date": "19/1/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "capital-market-law"
+   ],
+   "articles_waiting": 22,
+   "found": {
+    "boe": "raw/amending/boe/rd-m16-1441-01-19.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/50924f95-f74e-430e-820c-a9a700f1abfa/1: 28 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/16) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (م/16) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام السوق المالية (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (16) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-685-1443-11-29": {
+   "instrument": "قرار مجلس الوزراء رقم (685) وتاريخ 1443/11/29هـ",
+   "number": "685",
+   "date": "1443/11/29",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "support-and-liquidation-centre-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-685-1443-11-29.json",
+    "uqn": "raw/amending/uqn/cm-685-1443-11-29.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8847a132-156b-49e8-add9-aa52010570f2/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (685) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-685-1441-11-02": {
+   "instrument": "قرار مجلس الوزراء رقم (685) وتاريخ 1441/11/2هـ",
+   "number": "685",
+   "date": "1441/11/2",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "water-factories-arrangement"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-685-1441-11-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3f29ae83-240d-4626-8cb1-a9a700f25425/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (685) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل الترتيب التنظيمي لمصانع المياه (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m9-1397-03-24": {
+   "instrument": "المرسوم الملكي رقم (م/9) وتاريخ 1397/3/24هـ",
+   "number": "م/9",
+   "date": "1397/3/24",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 19,
+   "found": {
+    "boe": "raw/amending/boe/rd-m9-1397-03-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 21 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/9) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (9) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m94-1441-08-15": {
+   "instrument": "المرسوم الملكي رقم (م/94) وتاريخ 1441/8/15هـ",
+   "number": "م/94",
+   "date": "1441/8/15",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-pledge-law"
+   ],
+   "articles_waiting": 12,
+   "found": {
+    "boe": "raw/amending/boe/rd-m94-1441-08-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e7bd6fcc-c29c-4696-8032-aae9009b113a/1: 32 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/94) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (94) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الرهن التجاري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-693-1441-11-02": {
+   "instrument": "قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ",
+   "number": "693",
+   "date": "1441/11/2",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "antiquities-museums-and-urban-heritage-law",
+    "education-and-training-evaluation-commission-organization",
+    "food-and-drug-authority-law",
+    "general-real-estate-authority-organization",
+    "nuisance-and-hazardous-activities-law",
+    "saudi-energy-efficiency-centre-organization",
+    "saudi-geological-survey-organization",
+    "saudi-standards-metrology-and-quality-organization",
+    "technical-and-vocational-training-corporation-organization"
+   ],
+   "articles_waiting": 11,
+   "found": {
+    "boe": "raw/amending/boe/cm-693-1441-11-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a7d4493b-7c03-4c2d-b3c6-a9a700f275cd/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c7a054a8-6dbc-4323-9405-aa3f00bd5985/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/dd7a7d7d-a92d-431b-9ec3-a9a700f28a46/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9cff56dc-09be-45e1-a736-a9a700f218db/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/95b320eb-06f8-4e5c-95d1-aa3a0106ede6/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2734fa93-a1a6-4c38-8e0d-a9a700f1e46f/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1: 11 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (693) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الآثار والمتاحف والتراث العمراني (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة تقويم التعليم والتدريب (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-182-1441-03-01": {
+   "instrument": "قرار مجلس الوزراء رقم (182) وتاريخ 1441/3/1هـ",
+   "number": "182",
+   "date": "1/3/1441",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-fund-for-development-law",
+    "social-development-bank-law"
+   ],
+   "articles_waiting": 9,
+   "found": {
+    "boe": "raw/amending/boe/cm-182-1441-03-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/90b81287-baab-4f66-a9c1-a9a700f2ce78/1: 9 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (182) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام البنك السعودي للتسليف والادخار ( بنك التنمية الاجتماعية ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-586-1444-08-22": {
+   "instrument": "قرار مجلس الوزراء رقم (586) وتاريخ 1444/8/22هـ",
+   "number": "586",
+   "date": "1444/8/22",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "advertising-billboards-rules",
+    "private-road-construction-regulation",
+    "public-utilities-protection-law",
+    "traffic-law",
+    "transport-general-authority-organization"
+   ],
+   "articles_waiting": 8,
+   "found": {
+    "boe": "raw/amending/boe/cm-586-1444-08-22.json",
+    "uqn": "raw/amending/uqn/cm-586-1444-08-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/16c49913-599f-406b-b016-a9a700f172c9/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b359badb-2ea0-4cbc-bbfb-a9a700f2f11b/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/70405759-cf34-4260-a81e-a9a700f21241/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1: 12 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (586) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-539-1443-09-18": {
+   "instrument": "قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ",
+   "number": "539",
+   "date": "1443/9/18",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-export-development-authority-organization"
+   ],
+   "articles_waiting": 6,
+   "found": {
+    "boe": "raw/amending/boe/cm-539-1443-09-18.json",
+    "uqn": "raw/amending/uqn/cm-539-1443-09-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1: 7 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (539) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-508-1443-09-04": {
+   "instrument": "قرار مجلس الوزراء رقم (508) وتاريخ 1443/9/4هـ",
+   "number": "508",
+   "date": "1443/9/4",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-export-import-bank-organization"
+   ],
+   "articles_waiting": 6,
+   "found": {
+    "boe": "raw/amending/boe/cm-508-1443-09-04.json",
+    "uqn": "raw/amending/uqn/cm-508-1443-09-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/017d722d-4f95-4acd-be8c-ab6c00eb3f90/1: 7 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (508) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-618-1442-10-20": {
+   "instrument": "قرار مجلس الوزراء رقم (618) وتاريخ 1442/10/20هـ",
+   "number": "618",
+   "date": "1442/10/20",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "civil-associations-and-foundations-law",
+    "general-authority-for-awqaf-law"
+   ],
+   "articles_waiting": 5,
+   "found": {
+    "boe": "raw/amending/boe/cm-618-1442-10-20.json",
+    "uqn": "raw/amending/uqn/cm-618-1442-10-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/37e0768f-8e3c-493a-b951-a9a700f2bbb1/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (618) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m18-1442-01-15": {
+   "instrument": "المرسوم الملكي رقم (م/18) وتاريخ 1442/1/15هـ",
+   "number": "م/18",
+   "date": "1442/1/15",
+   "kind": "royal_decree",
+   "laws": [
+    "criminal-procedure-law",
+    "sharia-procedure-law"
+   ],
+   "articles_waiting": 5,
+   "found": {
+    "boe": "raw/amending/boe/rd-m18-1442-01-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f1b7079-a5f0-425d-b5e0-a9a700f26b2d/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f0eaae46-9f84-40ee-815e-a9a700f268b3/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/18) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (18) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الإجراءات الجزائية (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المرافعات الشرعية (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m25-1406-11-09": {
+   "instrument": "المرسوم الملكي رقم (م/25) وتاريخ 1406/11/9هـ",
+   "number": "م/25",
+   "date": "1406/11/9",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 5,
+   "found": {
+    "boe": "raw/amending/boe/rd-m25-1406-11-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 11 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/25) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (25) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m19-1424-04-11": {
+   "instrument": "المرسوم الملكي رقم (م/19) وتاريخ 1424/4/11هـ",
+   "number": "م/19",
+   "date": "1424/4/11",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 5,
+   "found": {
+    "boe": "raw/amending/boe/rd-m19-1424-04-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 7 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/19) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (19) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m32-1434-06-05": {
+   "instrument": "المرسوم الملكي رقم (م/32) وتاريخ 1434/6/5هـ",
+   "number": "م/32",
+   "date": "1434/6/5",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 4,
+   "found": {
+    "boe": "raw/amending/boe/rd-m32-1434-06-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/32) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (32) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-594-1442-10-13": {
+   "instrument": "قرار مجلس الوزراء رقم (594) وتاريخ 1442/10/13هـ",
+   "number": "594",
+   "date": "1442/10/13",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "premium-residency-law",
+    "press-and-publications-law",
+    "saudi-export-development-authority-organization",
+    "water-factories-arrangement"
+   ],
+   "articles_waiting": 4,
+   "found": {
+    "boe": "raw/amending/boe/cm-594-1442-10-13.json",
+    "uqn": "raw/amending/uqn/cm-594-1442-10-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5e9762df-2b15-4e66-8cdc-aa5200f62042/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ecaaec43-8ff9-46b8-b269-a9a700f16e66/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3f29ae83-240d-4626-8cb1-a9a700f25425/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (594) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-96-1442-02-05": {
+   "instrument": "قرار مجلس الوزراء رقم (96) وتاريخ 1442/2/5هـ",
+   "number": "96",
+   "date": "1442/2/5",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-tour-guides-association-organization",
+    "saudi-tourism-accommodation-association-organization",
+    "saudi-travel-and-tourism-association-organization",
+    "tourist-timeshare-law"
+   ],
+   "articles_waiting": 4,
+   "found": {
+    "boe": "raw/amending/boe/cm-96-1442-02-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/fc7adddb-03cc-49b8-bbbb-a9a700f27a38/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9b96a85d-7a9e-4adb-9379-a9a700f27a9c/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4a35dbe-fa16-4cd3-b539-a9a700f27af5/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3ab82e3c-de46-4463-a939-a9a700f1b2af/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (96) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الجمعية السعودية للمرشدين السياحيين (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الجمعية السعودية لمرافق الإيواء السياحي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m70-1437-11-06": {
+   "instrument": "المرسوم الملكي رقم (م/70) وتاريخ 1437/11/6هـ",
+   "number": "م/70",
+   "date": "1437/11/6",
+   "kind": "royal_decree",
+   "laws": [
+    "traffic-law"
+   ],
+   "articles_waiting": 4,
+   "found": {
+    "boe": "raw/amending/boe/rd-m70-1437-11-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1: 11 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/70) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (70) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المرور (6 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-57-1442-01-20": {
+   "instrument": "قرار مجلس الوزراء رقم (57) وتاريخ 1442/1/20هـ",
+   "number": "57",
+   "date": "20/1/1442",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "accredited-valuers-law",
+    "saudi-internal-auditors-association-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-57-1442-01-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cad66e4d-38d3-4baa-8049-a9a700f1e7a8/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5203b65e-bf51-4e81-8701-a9a700f2d4b7/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (57) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المقيمين المعتمدين (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الجمعية السعودية للمراجعين الداخليين (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-123-1443-02-21": {
+   "instrument": "قرار مجلس الوزراء رقم (123) وتاريخ 1443/2/21هـ",
+   "number": "123",
+   "date": "1443/2/21",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "accredited-valuers-law",
+    "general-authority-for-survey-and-geospatial-information-organization",
+    "saudi-geological-survey-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-123-1443-02-21.json",
+    "uqn": "raw/amending/uqn/cm-123-1443-02-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cad66e4d-38d3-4baa-8049-a9a700f1e7a8/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/796a6587-8da2-4583-8603-ac4500d5b8bc/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (123) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-590-1441-09-12": {
+   "instrument": "قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ",
+   "number": "590",
+   "date": "1441/9/12",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "advertising-billboards-rules"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-590-1441-09-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/16c49913-599f-406b-b016-a9a700f172c9/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (590) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل قواعد تنظيم لوحات الدعاية والإعلان (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m25-1422-06-01": {
+   "instrument": "المرسوم الملكي رقم (م/25) وتاريخ 1422/6/1هـ",
+   "number": "م/25",
+   "date": "1/6/1422",
+   "kind": "royal_decree",
+   "laws": [
+    "civil-status-law"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/rd-m25-1422-06-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7e2b99b1-0e84-4dd1-90c7-a9a700f18cdf/1: 14 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/25) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (25) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأحوال المدنية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-246-1425-09-04": {
+   "instrument": "قرار مجلس الوزراء رقم (246) وتاريخ 1425/9/4هـ",
+   "number": "246",
+   "date": "4/9/1425",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "cooperative-health-insurance-law",
+    "human-resources-development-fund-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-246-1425-09-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87c1482d-fa95-41ea-98b6-a9a700f2a529/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (246) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الضمان الصحي التعاوني (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم صندوق تنمية الموارد البشرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-443-1443-08-12": {
+   "instrument": "قرار مجلس الوزراء رقم (443) وتاريخ 1443/8/12هـ",
+   "number": "443",
+   "date": "1443/8/12",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "family-affairs-council-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-443-1443-08-12.json",
+    "uqn": "raw/amending/uqn/cm-443-1443-08-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1c026125-b0b2-4ea7-b374-a9a700f2c0ee/1: 6 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (443) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-234-1443-04-18": {
+   "instrument": "قرار مجلس الوزراء رقم (234) وتاريخ 1443/4/18هـ",
+   "number": "234",
+   "date": "1443/4/18",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-competition-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-234-1443-04-18.json",
+    "uqn": "raw/amending/uqn/cm-234-1443-04-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (234) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-790-1441-12-28": {
+   "instrument": "قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ",
+   "number": "790",
+   "date": "1441/12/28",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "human-resources-development-fund-organization",
+    "saudi-fund-for-development-law",
+    "social-development-bank-law"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-790-1441-12-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1, https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/90b81287-baab-4f66-a9c1-a9a700f2ce78/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (790) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم صندوق تنمية الموارد البشرية (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-461-1436-11-02": {
+   "instrument": "قرار مجلس الوزراء رقم (461) وتاريخ 1436/11/2هـ",
+   "number": "461",
+   "date": "2/11/1436",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "public-pension-agency-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-461-1436-11-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5160cfca-da74-4008-97e2-a9a700f23b92/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (461) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المؤسسة العامة للتقاعد (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m31-1436-04-13": {
+   "instrument": "المرسوم الملكي رقم (م/31) وتاريخ 1436/4/13هـ",
+   "number": "م/31",
+   "date": "13/4/1436",
+   "kind": "royal_decree",
+   "laws": [
+    "public-prosecution-law"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/rd-m31-1436-04-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ac892eff-4aa4-4b26-b312-a9a700f2663d/1: 11 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/31) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (31) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m125-1441-09-14": {
+   "instrument": "المرسوم الملكي رقم (م/125) وتاريخ 1441/9/14هـ",
+   "number": "م/125",
+   "date": "1441/9/14",
+   "kind": "royal_decree",
+   "laws": [
+    "public-prosecution-law"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/rd-m125-1441-09-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ac892eff-4aa4-4b26-b312-a9a700f2663d/1: 12 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/125) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (125) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m23-1442-02-21": {
+   "instrument": "المرسوم الملكي رقم (م/23) وتاريخ 1442/2/21هـ",
+   "number": "م/23",
+   "date": "1442/2/21",
+   "kind": "royal_decree",
+   "laws": [
+    "royal-commission-for-jubail-and-yanbu-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/rd-m23-1442-02-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0ad8fc8e-73f8-48b6-9c5b-a9a700f2974b/1: 8 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/23) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (23) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة الملكية للجبيل وينبع (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-412-1443-07-28": {
+   "instrument": "قرار مجلس الوزراء رقم (412) وتاريخ 1443/7/28هـ",
+   "number": "412",
+   "date": "1443/7/28",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-central-bank-law"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-412-1443-07-28.json",
+    "uqn": "raw/amending/uqn/cm-412-1443-07-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a292ec7e-85fb-4ceb-9ad0-ac9200ced829/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (412) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-631-1440-11-06": {
+   "instrument": "قرار مجلس الوزراء رقم (631) وتاريخ 1440/11/6هـ",
+   "number": "631",
+   "date": "1440/11/6",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "transport-general-authority-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-631-1440-11-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (631) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة النقل العام ( الهيئة العامة للنقل ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-918-1445-10-28": {
+   "instrument": "قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ",
+   "number": "918",
+   "date": "1445/10/28",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "water-and-electricity-regulatory-authority-organization"
+   ],
+   "articles_waiting": 3,
+   "found": {
+    "boe": "raw/amending/boe/cm-918-1445-10-28.json",
+    "uqn": "raw/amending/uqn/cm-918-1445-10-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/36ccdf4a-396d-48aa-8231-acb0009c3cbd/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (918) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m109-1441-08-22": {
+   "instrument": "المرسوم الملكي رقم (م/109) وتاريخ 1441/8/22هـ",
+   "number": "م/109",
+   "date": "1441/8/22",
+   "kind": "royal_decree",
+   "laws": [
+    "accredited-valuers-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m109-1441-08-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cad66e4d-38d3-4baa-8049-a9a700f1e7a8/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/109) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (109) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المقيمين المعتمدين (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m1-1435-01-22": {
+   "instrument": "المرسوم الملكي رقم (م/1) وتاريخ 1435/1/22هـ",
+   "number": "م/1",
+   "date": "22/1/1435",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-court-code"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m1-1435-01-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c58ba10c-4e89-4c06-98d7-a9a700f1c706/1: 206 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/1) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (1) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل النظام التجاري ( نظام المحكمة التجارية) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m45-1409-09-12": {
+   "instrument": "المرسوم الملكي رقم (م/45) وتاريخ 1409/9/12هـ",
+   "number": "م/45",
+   "date": "12/9/1409",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-papers-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m45-1409-09-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4763eb94-047b-46f1-9697-a9a700f1b7ed/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/45) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (45) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأوراق التجارية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m19-1441-02-09": {
+   "instrument": "المرسوم الملكي رقم (م/19) وتاريخ 1441/2/9هـ",
+   "number": "م/19",
+   "date": "9/2/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-pledge-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m19-1441-02-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e7bd6fcc-c29c-4696-8032-aae9009b113a/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/19) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (19) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الرهن التجاري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-426-1443-08-05": {
+   "instrument": "قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ",
+   "number": "426",
+   "date": "1443/8/5",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-real-estate-authority-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-426-1443-08-05.json",
+    "uqn": "raw/amending/uqn/cm-426-1443-08-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1: 7 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (426) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-69-1443-01-23": {
+   "instrument": "قرار مجلس الوزراء رقم (69) وتاريخ 1443/1/23هـ",
+   "number": "69",
+   "date": "1443/1/23",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-real-estate-authority-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-69-1443-01-23.json",
+    "uqn": "raw/amending/uqn/cm-69-1443-01-23.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (69) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للعقار (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-850-1446-11-29": {
+   "instrument": "قرار مجلس الوزراء رقم (850) وتاريخ 1446/11/29هـ",
+   "number": "850",
+   "date": "1446/11/29",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "housing-support-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-850-1446-11-29.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1e29de81-aa5e-4d27-9b90-a9a700f21aed/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (850) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الدعم السكني (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-620-1444-09-06": {
+   "instrument": "قرار مجلس الوزراء رقم (620) وتاريخ 1444/9/6هـ",
+   "number": "620",
+   "date": "1444/9/6",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "human-rights-commission-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-620-1444-09-06.json",
+    "uqn": "raw/amending/uqn/cm-620-1444-09-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/836460dd-2750-40a8-b8b1-a9a700f26ede/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (620) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m70-1439-07-11": {
+   "instrument": "المرسوم الملكي رقم (م/70) وتاريخ 1439/7/11هـ",
+   "number": "م/70",
+   "date": "1439/7/11",
+   "kind": "royal_decree",
+   "laws": [
+    "income-tax-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m70-1439-07-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/23576008-1ce4-4685-ac3e-a9a700f2cb02/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/70) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (70) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام ضريبة الدخل (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-391-1443-07-14": {
+   "instrument": "قرار مجلس الوزراء رقم (391) وتاريخ 1443/7/14هـ",
+   "number": "391",
+   "date": "1443/7/14",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "king-abdulaziz-complex-for-endowment-libraries-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-391-1443-07-14.json",
+    "uqn": "raw/amending/uqn/cm-391-1443-07-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f0b8e8e-a856-4567-9396-a9a700f20b4d/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (391) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m48-1403-08-12": {
+   "instrument": "المرسوم الملكي رقم (م/48) وتاريخ 1403/8/12هـ",
+   "number": "م/48",
+   "date": "12/8/1403",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m48-1403-08-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/48) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (48) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-313-1443-06-08": {
+   "instrument": "قرار مجلس الوزراء رقم (313) وتاريخ 1443/6/8هـ",
+   "number": "313",
+   "date": "1443/6/8",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "ministry-of-sport-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-313-1443-06-08.json",
+    "uqn": "raw/amending/uqn/cm-313-1443-06-08.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f34db566-b4d4-48fc-a64b-ac4500e680b6/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (313) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m81-1438-07-28": {
+   "instrument": "المرسوم الملكي رقم (م/81) وتاريخ 1438/7/28هـ",
+   "number": "م/81",
+   "date": "1438/7/28",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m81-1438-07-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 6 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/81) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (81) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m56-1397-09-20": {
+   "instrument": "المرسوم الملكي رقم (م/56) وتاريخ 1397/9/20هـ",
+   "number": "م/56",
+   "date": "1397/9/20",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m56-1397-09-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/56) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (56) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m64-1429-09-23": {
+   "instrument": "المرسوم الملكي رقم (م/64) وتاريخ 1429/9/23هـ",
+   "number": "م/64",
+   "date": "23/9/1429",
+   "kind": "royal_decree",
+   "laws": [
+    "retirement-and-social-insurance-benefits-exchange-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m64-1429-09-23.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/64) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (64) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-56-1393-01-22": {
+   "instrument": "قرار مجلس الوزراء رقم (56) وتاريخ 1393/1/22هـ",
+   "number": "56",
+   "date": "22/1/1393",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "roads-and-buildings-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-56-1393-01-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ece2f7dc-db78-4ba4-a9e4-a9a700f20da3/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (56) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الطرق والمباني (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-1270-1392-11-12": {
+   "instrument": "قرار مجلس الوزراء رقم (1270) وتاريخ 1392/11/12هـ",
+   "number": "1270",
+   "date": "12/11/1392",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "roads-and-buildings-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-1270-1392-11-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ece2f7dc-db78-4ba4-a9e4-a9a700f20da3/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (1270) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الطرق والمباني (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-143-1447-02-18": {
+   "instrument": "قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ",
+   "number": "143",
+   "date": "1447/2/18",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-bar-association-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-143-1447-02-18.json",
+    "uqn": "raw/amending/uqn/cm-143-1447-02-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/197be463-0b2b-4b67-9cd2-a9a700f2733b/1: 6 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (143) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "doubtful"
+   }
+  },
+  "rd-m15-1441-01-19": {
+   "instrument": "المرسوم الملكي رقم (م/15) وتاريخ 1441/1/19هـ",
+   "number": "م/15",
+   "date": "19/1/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-building-code-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m15-1441-01-19.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cfc97985-4a9f-4012-832b-a9a700f21ed2/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/15) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (15) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تطبيق كود البناء السعودي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m2-1420-01-05": {
+   "instrument": "المرسوم الملكي رقم (م/2) وتاريخ 1420/1/5هـ",
+   "number": "م/2",
+   "date": "5/1/1420",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-fund-for-development-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m2-1420-01-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/2) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (2) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m59-1436-08-16": {
+   "instrument": "المرسوم الملكي رقم (م/59) وتاريخ 1436/8/16هـ",
+   "number": "م/59",
+   "date": "16/8/1436",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-fund-for-development-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/rd-m59-1436-08-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/59) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (59) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-241-1440-05-09": {
+   "instrument": "قرار مجلس الوزراء رقم (241) وتاريخ 1440/5/9هـ",
+   "number": "241",
+   "date": "9/5/1440",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-geological-survey-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-241-1440-05-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (241) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل التنظيم الخاص بهيئة المساحة الجيولوجية السعودية (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-403-1442-07-18": {
+   "instrument": "قرار مجلس الوزراء رقم (403) وتاريخ 1442/7/18هـ",
+   "number": "403",
+   "date": "1442/7/18",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-industrial-cities-and-technology-zones-authority-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-403-1442-07-18.json",
+    "uqn": "raw/amending/uqn/cm-403-1442-07-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f9bd197e-980e-4e9f-948c-a9a700f2994e/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (403) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-141-1445-02-13": {
+   "instrument": "قرار مجلس الوزراء رقم (141) وتاريخ 1445/2/13هـ",
+   "number": "141",
+   "date": "1445/2/13",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-internal-auditors-association-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-141-1445-02-13.json",
+    "uqn": "raw/amending/uqn/cm-141-1445-02-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5203b65e-bf51-4e81-8701-a9a700f2d4b7/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (141) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-28-1433-02-15": {
+   "instrument": "قرار مجلس الوزراء رقم (28) وتاريخ 1433/2/15هـ",
+   "number": "28",
+   "date": "15/2/1433",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudia-airlines-corporation-law"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-28-1433-02-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/21bbfc47-571d-4916-82b6-a9a700f2e06c/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (28) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المؤسسة العامة للخطوط الجوية العربية السعودية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-248-1437-06-12": {
+   "instrument": "قرار مجلس الوزراء رقم (248) وتاريخ 1437/6/12هـ",
+   "number": "248",
+   "date": "12/6/1437",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "transport-general-authority-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-248-1437-06-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (248) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة النقل العام ( الهيئة العامة للنقل ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-707-1438-11-30": {
+   "instrument": "قرار مجلس الوزراء رقم (707) وتاريخ 1438/11/30هـ",
+   "number": "707",
+   "date": "1438/11/30",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "transport-general-authority-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-707-1438-11-30.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (707) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة النقل العام ( الهيئة العامة للنقل ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-439-1435-11-20": {
+   "instrument": "قرار مجلس الوزراء رقم (439) وتاريخ 1435/11/20هـ",
+   "number": "439",
+   "date": "20/11/1435",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "umrah-and-prophets-mosque-visitors-services-organization"
+   ],
+   "articles_waiting": 2,
+   "found": {
+    "boe": "raw/amending/boe/cm-439-1435-11-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/812ac6e0-430d-4c9d-b6cb-a9a700f2080c/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (439) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم خدمات المعتمرين وزوار المسجد النبوي الشريف القادمين من خارج المملكة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m2-1391-01-06": {
+   "instrument": "المرسوم الملكي رقم (م/2) وتاريخ 1391/1/6هـ",
+   "number": "م/2",
+   "date": "6/1/1391",
+   "kind": "royal_decree",
+   "laws": [
+    "banking-control-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m2-1391-01-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f70dc63-dd9a-4734-9216-a9a700f2c78c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/2) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (2) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام مراقبة البنوك (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m52-1433-08-13": {
+   "instrument": "المرسوم الملكي رقم (م/52) وتاريخ 1433/8/13هـ",
+   "number": "م/52",
+   "date": "13/8/1433",
+   "kind": "royal_decree",
+   "laws": [
+    "capital-market-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m52-1433-08-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/50924f95-f74e-430e-820c-a9a700f1abfa/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/52) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (52) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام السوق المالية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m86-1439-08-08": {
+   "instrument": "المرسوم الملكي رقم (م/86) وتاريخ 1439/8/8هـ",
+   "number": "م/86",
+   "date": "1439/8/8",
+   "kind": "royal_decree",
+   "laws": [
+    "capital-market-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m86-1439-08-08.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/50924f95-f74e-430e-820c-a9a700f1abfa/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/86) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (86) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام السوق المالية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-228-1442-04-09": {
+   "instrument": "قرار مجلس الوزراء رقم (228) وتاريخ 1442/4/9هـ",
+   "number": "228",
+   "date": "1442/4/9",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "civil-aviation-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-228-1442-04-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/33ef05e2-f53e-4340-b5cb-a9a700f2ead1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (228) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الطيران المدني (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m53-1402-11-16": {
+   "instrument": "المرسوم الملكي رقم (م/53) وتاريخ 1402/11/16هـ",
+   "number": "م/53",
+   "date": "16/11/1402",
+   "kind": "royal_decree",
+   "laws": [
+    "civil-service-council-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m53-1402-11-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1fe7fe77-d349-4fae-a561-a9a700f23a89/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/53) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (53) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام مجلس الخدمة المدنية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m5-1389-06-11": {
+   "instrument": "المرسوم الملكي رقم (م/5) وتاريخ 1389/6/11هـ",
+   "number": "م/5",
+   "date": "11/6/1389",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-agencies-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m5-1389-06-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b19a8aa6-7b50-43f0-ab8c-a9a700f1a446/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/5) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (5) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الوكالات التجارية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m32-1400-08-10": {
+   "instrument": "المرسوم الملكي رقم (م/32) وتاريخ 1400/8/10هـ",
+   "number": "م/32",
+   "date": "10/8/1400",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-agencies-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m32-1400-08-10.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b19a8aa6-7b50-43f0-ab8c-a9a700f1a446/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/32) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (32) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الوكالات التجارية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-251-1442-04-23": {
+   "instrument": "قرار مجلس الوزراء رقم (251) وتاريخ 1442/4/23هـ",
+   "number": "251",
+   "date": "1442/4/23",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "commercial-papers-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-251-1442-04-23.json",
+    "uqn": "raw/amending/uqn/cm-251-1442-04-23.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4763eb94-047b-46f1-9697-a9a700f1b7ed/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (251) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m19-1411-02-09": {
+   "instrument": "المرسوم الملكي رقم (م/19) وتاريخ 1411/2/9هـ",
+   "number": "م/19",
+   "date": "9/2/1411",
+   "kind": "royal_decree",
+   "laws": [
+    "commercial-pledge-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m19-1411-02-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e7bd6fcc-c29c-4696-8032-aae9009b113a/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/19) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (19) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الرهن التجاري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-472-1440-08-18": {
+   "instrument": "قرار مجلس الوزراء رقم (472) وتاريخ 1440/8/18هـ",
+   "number": "472",
+   "date": "18/8/1440",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "cooperative-health-insurance-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-472-1440-08-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87c1482d-fa95-41ea-98b6-a9a700f2a529/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (472) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الضمان الصحي التعاوني (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-261-1398-02-21": {
+   "instrument": "قرار مجلس الوزراء رقم (261) وتاريخ 1398/2/21هـ",
+   "number": "261",
+   "date": "21/2/1398",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "diplomatic-and-special-passports-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-261-1398-02-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f5b4288e-5625-4cf3-8ce8-a9a700f17bf9/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (261) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام جوازات السفر السياسية والخاصة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-250-1444-04-07": {
+   "instrument": "قرار مجلس الوزراء رقم (250) وتاريخ 1444/4/7هـ",
+   "number": "250",
+   "date": "1444/4/7",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "engineering-professions-practice-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-250-1444-04-07.json",
+    "uqn": "raw/amending/uqn/cm-250-1444-04-07.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ebb751a1-6f0b-4595-9736-a9a700f1f47b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (250) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "cm-406-1445-05-14": {
+   "instrument": "قرار مجلس الوزراء رقم (406) وتاريخ 1445/5/14هـ",
+   "number": "406",
+   "date": "1445/5/14",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "environment-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-406-1445-05-14.json",
+    "uqn": "raw/amending/uqn/cm-406-1445-05-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/63831ff6-63d9-4212-8b54-abf800e146bd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (406) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-63-1422-02-20": {
+   "instrument": "قرار مجلس الوزراء رقم (63) وتاريخ 1422/2/20هـ",
+   "number": "63",
+   "date": "20/2/1422",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "gcc-accounting-and-auditing-organization-statute"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-63-1422-02-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/109578cc-5c5c-42a9-9bae-a9a700f1c2a8/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (63) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل النظام الأساسي لهيئة المحاسبة والمراجعة لدول مجلس التعاون (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m58-1437-09-16": {
+   "instrument": "المرسوم الملكي رقم (م/58) وتاريخ 1437/9/16هـ",
+   "number": "م/58",
+   "date": "16/9/1437",
+   "kind": "royal_decree",
+   "laws": [
+    "gcc-agricultural-quarantine-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m58-1437-09-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c46966ec-0e03-41a3-96fa-a9a700f250b1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/58) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (58) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام (قانون) الحجر الزراعي لدول مجلس التعاون لدول الخليج العربية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m49-1442-06-01": {
+   "instrument": "المرسوم الملكي رقم (م/49) وتاريخ 1442/6/1هـ",
+   "number": "م/49",
+   "date": "1442/6/1",
+   "kind": "royal_decree",
+   "laws": [
+    "gcc-trademarks-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m49-1442-06-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b2d0decd-a691-45b9-9af0-a9a700f1e86f/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/49) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (49) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل قانون (نظام) العلامات التجارية لدول مجلس التعاون لدول الخليج العربية (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m178-1441-12-02": {
+   "instrument": "المرسوم الملكي رقم (م/178) وتاريخ 1441/12/2هـ",
+   "number": "م/178",
+   "date": "2/12/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "general-audit-bureau-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m178-1441-12-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5dc538d4-5bbd-4995-8f0c-a9a700f2c88c/1: 13 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/178) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (178) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام ديوان المراقبة العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-262-1438-05-02": {
+   "instrument": "قرار مجلس الوزراء رقم (262) وتاريخ 1438/5/2هـ",
+   "number": "262",
+   "date": "2/5/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-awqaf-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-262-1438-05-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (262) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الهيئة العامة للأوقاف (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-638-1442-10-27": {
+   "instrument": "قرار مجلس الوزراء رقم (638) وتاريخ 1442/10/27هـ",
+   "number": "638",
+   "date": "1442/10/27",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-awqaf-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-638-1442-10-27.json",
+    "uqn": "raw/amending/uqn/cm-638-1442-10-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (638) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-651-1443-11-22": {
+   "instrument": "قرار مجلس الوزراء رقم (651) وتاريخ 1443/11/22هـ",
+   "number": "651",
+   "date": "1443/11/22",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-awqaf-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-651-1443-11-22.json",
+    "uqn": "raw/amending/uqn/cm-651-1443-11-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (651) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "cm-653-1442-11-05": {
+   "instrument": "قرار مجلس الوزراء رقم (653) وتاريخ 1442/11/5هـ",
+   "number": "653",
+   "date": "1442/11/5",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-competition-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-653-1442-11-05.json",
+    "uqn": "raw/amending/uqn/cm-653-1442-11-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (653) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-97-1441-02-02": {
+   "instrument": "قرار مجلس الوزراء رقم (97) وتاريخ 1441/2/2هـ",
+   "number": "97",
+   "date": "1441/2/2",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-competition-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-97-1441-02-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (97) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للمنافسة (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-179-1441-03-01": {
+   "instrument": "قرار مجلس الوزراء رقم (179) وتاريخ 1441/3/1هـ",
+   "number": "179",
+   "date": "1/3/1441",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-military-industries-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-179-1441-03-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (179) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للصناعات العسكرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-42-1442-01-13": {
+   "instrument": "قرار مجلس الوزراء رقم (42) وتاريخ 1442/1/13هـ",
+   "number": "42",
+   "date": "13/1/1442",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-military-industries-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-42-1442-01-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (42) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للصناعات العسكرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-195-1444-03-15": {
+   "instrument": "قرار مجلس الوزراء رقم (195) وتاريخ 1444/3/15هـ",
+   "number": "195",
+   "date": "1444/3/15",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-military-industries-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-195-1444-03-15.json",
+    "uqn": "raw/amending/uqn/cm-195-1444-03-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (195) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-691-1447-09-14": {
+   "instrument": "قرار مجلس الوزراء رقم (691) وتاريخ 1447/9/14هـ",
+   "number": "691",
+   "date": "1447/9/14",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-military-industries-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-691-1447-09-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (691) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للصناعات العسكرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-212-1441-03-15": {
+   "instrument": "قرار مجلس الوزراء رقم (212) وتاريخ 1441/3/15هـ",
+   "number": "212",
+   "date": "15/3/1441",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-statistics-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-212-1441-03-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a7119cfe-7668-488f-853f-a9a700f1ea6c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (212) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للإحصاء (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-745-1441-11-23": {
+   "instrument": "قرار مجلس الوزراء رقم (745) وتاريخ 1441/11/23هـ",
+   "number": "745",
+   "date": "23/11/1441",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-statistics-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-745-1441-11-23.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a7119cfe-7668-488f-853f-a9a700f1ea6c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (745) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للإحصاء (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-677-1443-11-29": {
+   "instrument": "قرار مجلس الوزراء رقم (677) وتاريخ 1443/11/29هـ",
+   "number": "677",
+   "date": "1443/11/29",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-survey-and-geospatial-information-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-677-1443-11-29.json",
+    "uqn": "raw/amending/uqn/cm-677-1443-11-29.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/796a6587-8da2-4583-8603-ac4500d5b8bc/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (677) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-445-1442-08-10": {
+   "instrument": "قرار مجلس الوزراء رقم (445) وتاريخ 1442/8/10هـ",
+   "number": "445",
+   "date": "1442/8/10",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-authority-for-survey-and-geospatial-information-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-445-1442-08-10.json",
+    "uqn": "raw/amending/uqn/cm-445-1442-08-10.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/796a6587-8da2-4583-8603-ac4500d5b8bc/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (445) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "cm-16-1447-01-06": {
+   "instrument": "قرار مجلس الوزراء رقم (16) وتاريخ 1447/1/6هـ",
+   "number": "16",
+   "date": "1447/1/6",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-real-estate-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-16-1447-01-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (16) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للعقار (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-63-1447-01-20": {
+   "instrument": "قرار مجلس الوزراء رقم (63) وتاريخ 1447/1/20هـ",
+   "number": "63",
+   "date": "1447/1/20",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "general-real-estate-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-63-1447-01-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (63) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للعقار (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m9-1420-05-01": {
+   "instrument": "المرسوم الملكي رقم (م/9) وتاريخ 1420/5/1هـ",
+   "number": "م/9",
+   "date": "1/5/1420",
+   "kind": "royal_decree",
+   "laws": [
+    "hajj-and-umrah-arrivals-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m9-1420-05-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87e36287-f62c-4006-b677-a9a700f20677/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/9) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (9) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم معاملة القادمين للمملكة بتأشيرات دخول للحج أو العمرة وغيرها (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m131-1440-11-14": {
+   "instrument": "المرسوم الملكي رقم (م/131) وتاريخ 1440/11/14هـ",
+   "number": "م/131",
+   "date": "1440/11/14",
+   "kind": "royal_decree",
+   "laws": [
+    "hajj-and-umrah-arrivals-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m131-1440-11-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87e36287-f62c-4006-b677-a9a700f20677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/131) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (131) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم معاملة القادمين للمملكة بتأشيرات دخول للحج أو العمرة وغيرها (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m52-1437-08-04": {
+   "instrument": "المرسوم الملكي رقم (م/52) وتاريخ 1437/8/4هـ",
+   "number": "م/52",
+   "date": "4/8/1437",
+   "kind": "royal_decree",
+   "laws": [
+    "health-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m52-1437-08-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/52) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (52) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل النظام الصحي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-418-1435-10-29": {
+   "instrument": "قرار مجلس الوزراء رقم (418) وتاريخ 1435/10/29هـ",
+   "number": "418",
+   "date": "29/10/1435",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "health-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-418-1435-10-29.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (418) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل النظام الصحي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-185-1443-03-27": {
+   "instrument": "قرار مجلس الوزراء رقم (185) وتاريخ 1443/3/27هـ",
+   "number": "185",
+   "date": "1443/3/27",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "health-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-185-1443-03-27.json",
+    "uqn": "raw/amending/uqn/cm-185-1443-03-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (185) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-151-1444-02-24": {
+   "instrument": "قرار مجلس الوزراء رقم (151) وتاريخ 1444/2/24هـ",
+   "number": "151",
+   "date": "1444/2/24",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "health-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-151-1444-02-24.json",
+    "uqn": "raw/amending/uqn/cm-151-1444-02-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (151) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "cm-297-1444-04-21": {
+   "instrument": "قرار مجلس الوزراء رقم (297) وتاريخ 1444/4/21هـ",
+   "number": "297",
+   "date": "1444/4/21",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "human-resources-development-fund-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-297-1444-04-21.json",
+    "uqn": "raw/amending/uqn/cm-297-1444-04-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (297) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-123-1442-02-19": {
+   "instrument": "قرار مجلس الوزراء رقم (123) وتاريخ 1442/2/19هـ",
+   "number": "123",
+   "date": "1442/2/19",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "human-resources-development-fund-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-123-1442-02-19.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (123) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم صندوق تنمية الموارد البشرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m52-1441-07-28": {
+   "instrument": "المرسوم الملكي رقم (م/52) وتاريخ 1441/7/28هـ",
+   "number": "م/52",
+   "date": "28/7/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "income-tax-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m52-1441-07-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/23576008-1ce4-4685-ac3e-a9a700f2cb02/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/52) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (52) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام ضريبة الدخل (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m113-1438-11-02": {
+   "instrument": "المرسوم الملكي رقم (م/113) وتاريخ 1438/11/2هـ",
+   "number": "م/113",
+   "date": "2/11/1438",
+   "kind": "royal_decree",
+   "laws": [
+    "income-tax-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m113-1438-11-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/23576008-1ce4-4685-ac3e-a9a700f2cb02/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/113) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (113) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام ضريبة الدخل (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-543-1439-10-19": {
+   "instrument": "قرار مجلس الوزراء رقم (543) وتاريخ 1439/10/19هـ",
+   "number": "543",
+   "date": "1439/10/19",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "institute-of-public-administration-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-543-1439-10-19.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7797548e-f8c5-4042-a383-a9a700f1fe68/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (543) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام معهد الإدارة العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m6-1442-01-02": {
+   "instrument": "المرسوم الملكي رقم (م/6) وتاريخ 1442/1/2هـ",
+   "number": "م/6",
+   "date": "1442/1/2",
+   "kind": "royal_decree",
+   "laws": [
+    "judiciary-and-grievances-executive-mechanism"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m6-1442-01-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8b59b6e9-94ff-4d7c-90df-acc60000e5ee/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/6) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (6) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل آلية العمل التنفيذية لنظام القضاء ونظام ديوان المظالم (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m51-1426-08-23": {
+   "instrument": "المرسوم الملكي رقم (م/51) وتاريخ 1426/8/23هـ",
+   "number": "م/51",
+   "date": "1426/8/23",
+   "kind": "royal_decree",
+   "laws": [
+    "judiciary-and-grievances-executive-mechanism"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m51-1426-08-23.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8b59b6e9-94ff-4d7c-90df-acc60000e5ee/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/51) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (51) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل آلية العمل التنفيذية لنظام القضاء ونظام ديوان المظالم (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-666-1447-09-07": {
+   "instrument": "قرار مجلس الوزراء رقم (666) وتاريخ 1447/9/7هـ",
+   "number": "666",
+   "date": "1447/9/7",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "king-abdulaziz-complex-for-endowment-libraries-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-666-1447-09-07.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f0b8e8e-a856-4567-9396-a9a700f20b4d/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (666) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m39-1399-07-25": {
+   "instrument": "المرسوم الملكي رقم (م/39) وتاريخ 1399/7/25هـ",
+   "number": "م/39",
+   "date": "25/7/1399",
+   "kind": "royal_decree",
+   "laws": [
+    "king-abdulaziz-foundation-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m39-1399-07-25.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0057fd8d-8ad4-48f9-b02f-a9a700f16a48/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/39) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (39) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام دارة الملك عبد العزيز (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m51-1403-10-20": {
+   "instrument": "المرسوم الملكي رقم (م/51) وتاريخ 1403/10/20هـ",
+   "number": "م/51",
+   "date": "20/10/1403",
+   "kind": "royal_decree",
+   "laws": [
+    "king-abdulaziz-foundation-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m51-1403-10-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0057fd8d-8ad4-48f9-b02f-a9a700f16a48/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/51) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (51) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام دارة الملك عبد العزيز (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-206-1417-12-28": {
+   "instrument": "قرار مجلس الوزراء رقم (206) وتاريخ 1417/12/28هـ",
+   "number": "206",
+   "date": "28/12/1417",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "king-abdulaziz-foundation-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-206-1417-12-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0057fd8d-8ad4-48f9-b02f-a9a700f16a48/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (206) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام دارة الملك عبد العزيز (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m134-1440-11-27": {
+   "instrument": "المرسوم الملكي رقم (م/134) وتاريخ 1440/11/27هـ",
+   "number": "م/134",
+   "date": "1440/11/27",
+   "kind": "royal_decree",
+   "laws": [
+    "labor-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m134-1440-11-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/08381293-6388-48e2-8ad2-a9a700f2aa94/1: 5 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/134) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (134) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام العمل (4 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m46-1436-06-05": {
+   "instrument": "المرسوم الملكي رقم (م/46) وتاريخ 1436/6/5هـ",
+   "number": "م/46",
+   "date": "5/6/1436",
+   "kind": "royal_decree",
+   "laws": [
+    "labor-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m46-1436-06-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/08381293-6388-48e2-8ad2-a9a700f2aa94/1: 53 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/46) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (46) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام العمل (4 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-707-1440-12-26": {
+   "instrument": "قرار مجلس الوزراء رقم (707) وتاريخ 1440/12/26هـ",
+   "number": "707",
+   "date": "26/12/1440",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "martyrs-injured-prisoners-missing-fund-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-707-1440-12-26.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/62d14b10-5bee-46e9-870a-a9a700f19762/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (707) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-170-1419-08-18": {
+   "instrument": "قرار مجلس الوزراء رقم (170) وتاريخ 1419/8/18هـ",
+   "number": "170",
+   "date": "18/8/1419",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "military-colleges-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-170-1419-08-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (170) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الكليات العسكرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m46-1402-07-04": {
+   "instrument": "المرسوم الملكي رقم (م/46) وتاريخ 1402/7/4هـ",
+   "number": "م/46",
+   "date": "4/7/1402",
+   "kind": "royal_decree",
+   "laws": [
+    "military-colleges-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m46-1402-07-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/46) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (46) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الكليات العسكرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m11-1441-01-12": {
+   "instrument": "المرسوم الملكي رقم (م/11) وتاريخ 1441/1/12هـ",
+   "number": "م/11",
+   "date": "12/1/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "military-colleges-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m11-1441-01-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/11) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (11) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الكليات العسكرية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-449-1447-07-03": {
+   "instrument": "قرار مجلس الوزراء رقم (449) وتاريخ 1447/7/3هـ",
+   "number": "449",
+   "date": "1447/7/3",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "military-industries-corporation-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-449-1447-07-03.json",
+    "uqn": "raw/amending/uqn/cm-449-1447-07-03.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/88e6a3d3-5a45-452b-8d0b-a9a700f1961d/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (449) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-440-1437-10-20": {
+   "instrument": "قرار مجلس الوزراء رقم (440) وتاريخ 1437/10/20هـ",
+   "number": "440",
+   "date": "20/10/1437",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-440-1437-10-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (440) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m49-1429-08-04": {
+   "instrument": "المرسوم الملكي رقم (م/49) وتاريخ 1429/8/4هـ",
+   "number": "م/49",
+   "date": "4/8/1429",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m49-1429-08-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/49) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (49) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m24-1398-05-13": {
+   "instrument": "المرسوم الملكي رقم (م/24) وتاريخ 1398/5/13هـ",
+   "number": "م/24",
+   "date": "13/5/1398",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m24-1398-05-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/24) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (24) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m79-1428-09-21": {
+   "instrument": "المرسوم الملكي رقم (م/79) وتاريخ 1428/9/21هـ",
+   "number": "م/79",
+   "date": "21/9/1428",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m79-1428-09-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/79) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (79) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m56-1396-07-09": {
+   "instrument": "المرسوم الملكي رقم (م/56) وتاريخ 1396/7/9هـ",
+   "number": "م/56",
+   "date": "9/7/1396",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m56-1396-07-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/56) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (56) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m35-1423-09-26": {
+   "instrument": "المرسوم الملكي رقم (م/35) وتاريخ 1423/9/26هـ",
+   "number": "م/35",
+   "date": "26/9/1423",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m35-1423-09-26.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/35) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (35) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m50-1407-10-19": {
+   "instrument": "المرسوم الملكي رقم (م/50) وتاريخ 1407/10/19هـ",
+   "number": "م/50",
+   "date": "19/10/1407",
+   "kind": "royal_decree",
+   "laws": [
+    "military-retirement-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m50-1407-10-19.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/50) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (50) (5 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام التقاعد العسكري (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-47-1441-01-18": {
+   "instrument": "قرار مجلس الوزراء رقم (47) وتاريخ 1441/1/18هـ",
+   "number": "47",
+   "date": "18/1/1441",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "military-uniform-and-equipment-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-47-1441-01-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/985cf9ba-02ec-4eb1-9e36-a9a700f23514/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (47) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الملابس والتجهيزات العسكرية الفردية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-255-1446-03-21": {
+   "instrument": "قرار مجلس الوزراء رقم (255) وتاريخ 1446/3/21هـ",
+   "number": "255",
+   "date": "1446/3/21",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "ministry-of-sport-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-255-1446-03-21.json",
+    "uqn": "raw/amending/uqn/cm-255-1446-03-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f34db566-b4d4-48fc-a64b-ac4500e680b6/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (255) (4 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m61-1435-10-04": {
+   "instrument": "المرسوم الملكي رقم (م/61) وتاريخ 1435/10/4هـ",
+   "number": "م/61",
+   "date": "4/10/1435",
+   "kind": "royal_decree",
+   "laws": [
+    "municipalities-and-villages-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "ncar": "raw/amending/ncar/rd-m61-1435-10-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5f63d07-7de5-4a4d-a02f-a9a700f21187/1: 0 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/61) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (61) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام البلديات والقرى (0 results)",
+    "NCAR catalogue (number+date): نظام المجالس البلدية لعام 1435هــ"
+   ],
+   "status": "found",
+   "checks": {
+    "ncar": "likely (law named; number not read)"
+   }
+  },
+  "cm-329-1435-08-11": {
+   "instrument": "قرار مجلس الوزراء رقم (329) وتاريخ 1435/8/11هـ",
+   "number": "329",
+   "date": "11/8/1435",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-centre-for-documents-and-archives-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-329-1435-08-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/bdf15375-52e6-4c94-9153-a9a700f16cc3/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (329) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المركز الوطني للوثائق والمحفوظات (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-338-1443-06-15": {
+   "instrument": "قرار مجلس الوزراء رقم (338) وتاريخ 1443/6/15هـ",
+   "number": "338",
+   "date": "1443/6/15",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-centre-for-mental-health-promotion-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-338-1443-06-15.json",
+    "uqn": "raw/amending/uqn/cm-338-1443-06-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/acf735b8-a606-424e-8c0e-aaab016118b6/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (338) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-213-1438-04-11": {
+   "instrument": "قرار مجلس الوزراء رقم (213) وتاريخ 1438/4/11هـ",
+   "number": "213",
+   "date": "11/4/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-centre-for-performance-measurement-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-213-1438-04-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (213) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المركز الوطني لقياس أداء الأجهزة العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-390-1438-06-21": {
+   "instrument": "قرار مجلس الوزراء رقم (390) وتاريخ 1438/6/21هـ",
+   "number": "390",
+   "date": "21/6/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-centre-for-performance-measurement-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-390-1438-06-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (390) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المركز الوطني لقياس أداء الأجهزة العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-241-1441-03-29": {
+   "instrument": "قرار مجلس الوزراء رقم (241) وتاريخ 1441/3/29هـ",
+   "number": "241",
+   "date": "1441/3/29",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-centre-for-performance-measurement-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-241-1441-03-29.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (241) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المركز الوطني لقياس أداء الأجهزة العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-388-1439-08-17": {
+   "instrument": "قرار مجلس الوزراء رقم (388) وتاريخ 1439/8/17هـ",
+   "number": "388",
+   "date": "1439/8/17",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-centre-for-performance-measurement-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-388-1439-08-17.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (388) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المركز الوطني لقياس أداء الأجهزة العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-298-1442-05-28": {
+   "instrument": "قرار مجلس الوزراء رقم (298) وتاريخ 1442/5/28هـ",
+   "number": "298",
+   "date": "1442/5/28",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "national-committee-for-interfaith-dialogue-initiative-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-298-1442-05-28.json",
+    "uqn": "raw/amending/uqn/cm-298-1442-05-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2c8fa0b0-32d4-4fec-9dce-a9a700f1767a/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (298) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m62-1427-09-25": {
+   "instrument": "المرسوم الملكي رقم (م/62) وتاريخ 1427/9/25هـ",
+   "number": "م/62",
+   "date": "25/9/1427",
+   "kind": "royal_decree",
+   "laws": [
+    "non-saudi-real-estate-ownership-and-investment-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m62-1427-09-25.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/753d7ffc-5e18-4f36-818d-a9a700f213a1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/62) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (62) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تملك غير السعوديين للعقار واستثماره (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m15-1421-04-17": {
+   "instrument": "المرسوم الملكي رقم (م/15) وتاريخ 1421/4/17هـ",
+   "number": "م/15",
+   "date": "17/4/1421",
+   "kind": "royal_decree",
+   "laws": [
+    "non-saudi-real-estate-ownership-and-investment-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m15-1421-04-17.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/753d7ffc-5e18-4f36-818d-a9a700f213a1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/15) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (15) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تملك غير السعوديين للعقار واستثماره (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m94-1439-09-15": {
+   "instrument": "المرسوم الملكي رقم (م/94) وتاريخ 1439/9/15هـ",
+   "number": "م/94",
+   "date": "1439/9/15",
+   "kind": "royal_decree",
+   "laws": [
+    "non-saudi-real-estate-ownership-and-investment-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m94-1439-09-15.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/753d7ffc-5e18-4f36-818d-a9a700f213a1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/94) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (94) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تملك غير السعوديين للعقار واستثماره (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m6-1403-03-21": {
+   "instrument": "المرسوم الملكي رقم (م/6) وتاريخ 1403/3/21هـ",
+   "number": "م/6",
+   "date": "1403/3/21",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m6-1403-03-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/6) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (6) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m8-1434-03-28": {
+   "instrument": "المرسوم الملكي رقم (م/8) وتاريخ 1434/3/28هـ",
+   "number": "م/8",
+   "date": "1434/3/28",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m8-1434-03-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/8) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (8) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m15-1405-05-24": {
+   "instrument": "المرسوم الملكي رقم (م/15) وتاريخ 1405/5/24هـ",
+   "number": "م/15",
+   "date": "1405/5/24",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m15-1405-05-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/15) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (15) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m54-1429-08-26": {
+   "instrument": "المرسوم الملكي رقم (م/54) وتاريخ 1429/8/26هـ",
+   "number": "م/54",
+   "date": "1429/8/26",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m54-1429-08-26.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/54) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (54) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m8-1405-04-17": {
+   "instrument": "المرسوم الملكي رقم (م/8) وتاريخ 1405/4/17هـ",
+   "number": "م/8",
+   "date": "1405/4/17",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m8-1405-04-17.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/8) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (8) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m13-1421-04-16": {
+   "instrument": "المرسوم الملكي رقم (م/13) وتاريخ 1421/4/16هـ",
+   "number": "م/13",
+   "date": "1421/4/16",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m13-1421-04-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/13) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (13) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m30-1425-06-01": {
+   "instrument": "المرسوم الملكي رقم (م/30) وتاريخ 1425/6/1هـ",
+   "number": "م/30",
+   "date": "1425/6/1",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m30-1425-06-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/30) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (30) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m22-1435-04-11": {
+   "instrument": "المرسوم الملكي رقم (م/22) وتاريخ 1435/4/11هـ",
+   "number": "م/22",
+   "date": "1435/4/11",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m22-1435-04-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/22) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (22) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m57-1405-11-04": {
+   "instrument": "المرسوم الملكي رقم (م/57) وتاريخ 1405/11/4هـ",
+   "number": "م/57",
+   "date": "1405/11/4",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m57-1405-11-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/57) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (57) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m4-1404-05-04": {
+   "instrument": "المرسوم الملكي رقم (م/4) وتاريخ 1404/5/4هـ",
+   "number": "م/4",
+   "date": "1404/5/4",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m4-1404-05-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/4) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (4) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m45-1395-06-12": {
+   "instrument": "المرسوم الملكي رقم (م/45) وتاريخ 1395/6/12هـ",
+   "number": "م/45",
+   "date": "1395/6/12",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m45-1395-06-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/45) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (45) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m11-1406-05-01": {
+   "instrument": "المرسوم الملكي رقم (م/11) وتاريخ 1406/5/1هـ",
+   "number": "م/11",
+   "date": "1406/5/1",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m11-1406-05-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/11) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (11) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m6-1417-07-09": {
+   "instrument": "المرسوم الملكي رقم (م/6) وتاريخ 1417/7/9هـ",
+   "number": "م/6",
+   "date": "1417/7/9",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m6-1417-07-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/6) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (6) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m32-1427-05-28": {
+   "instrument": "المرسوم الملكي رقم (م/32) وتاريخ 1427/5/28هـ",
+   "number": "م/32",
+   "date": "1427/5/28",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m32-1427-05-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/32) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (32) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m2-1421-01-28": {
+   "instrument": "المرسوم الملكي رقم (م/2) وتاريخ 1421/1/28هـ",
+   "number": "م/2",
+   "date": "1421/1/28",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m2-1421-01-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/2) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (2) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m45-1407-08-13": {
+   "instrument": "المرسوم الملكي رقم (م/45) وتاريخ 1407/8/13هـ",
+   "number": "م/45",
+   "date": "1407/8/13",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m45-1407-08-13.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/45) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (45) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m14-1418-04-24": {
+   "instrument": "المرسوم الملكي رقم (م/14) وتاريخ 1418/4/24هـ",
+   "number": "م/14",
+   "date": "1418/4/24",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m14-1418-04-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m37-1428-04-28": {
+   "instrument": "المرسوم الملكي رقم (م/37) وتاريخ 1428/4/28هـ",
+   "number": "م/37",
+   "date": "1428/4/28",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m37-1428-04-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/37) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (37) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m14-1419-06-06": {
+   "instrument": "المرسوم الملكي رقم (م/14) وتاريخ 1419/6/6هـ",
+   "number": "م/14",
+   "date": "1419/6/6",
+   "kind": "royal_decree",
+   "laws": [
+    "officers-service-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m14-1419-06-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام خدمة الضباط (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-705-1443-12-27": {
+   "instrument": "قرار مجلس الوزراء رقم (705) وتاريخ 1443/12/27هـ",
+   "number": "705",
+   "date": "1443/12/27",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "postal-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-705-1443-12-27.json",
+    "uqn": "raw/amending/uqn/cm-705-1443-12-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8ca91427-5be7-4807-80ae-adc700a97f0d/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (705) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m71-1441-05-27": {
+   "instrument": "المرسوم الملكي رقم (م/71) وتاريخ 1441/5/27هـ",
+   "number": "م/71",
+   "date": "27/5/1441",
+   "kind": "royal_decree",
+   "laws": [
+    "premium-residency-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m71-1441-05-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5e9762df-2b15-4e66-8cdc-aa5200f62042/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/71) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (71) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الإقامة المميزة (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m18-1441-12-02": {
+   "instrument": "المرسوم الملكي رقم (م/18) وتاريخ 1441/12/2هـ",
+   "number": "م/18",
+   "date": "1441/12/2",
+   "kind": "royal_decree",
+   "laws": [
+    "press-and-publications-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m18-1441-12-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ecaaec43-8ff9-46b8-b269-a9a700f16e66/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/18) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (18) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المطبوعات والنشر (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m45-1430-09-11": {
+   "instrument": "المرسوم الملكي رقم (م/45) وتاريخ 1430/9/11هـ",
+   "number": "م/45",
+   "date": "11/9/1430",
+   "kind": "royal_decree",
+   "laws": [
+    "prison-and-detention-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m45-1430-09-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/19945fe2-e690-4b24-9ab0-a9a700f17d03/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/45) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (45) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام السجن والتوقيف (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-95-1441-02-02": {
+   "instrument": "قرار مجلس الوزراء رقم (95) وتاريخ 1441/2/2هـ",
+   "number": "95",
+   "date": "2/2/1441",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "public-decorum-regulation"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-95-1441-02-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3b96a591-47c8-4469-9abb-aa4700f1aa52/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (95) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل لائحة المحافظة على الذوق العام (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m25-1442-02-28": {
+   "instrument": "المرسوم الملكي رقم (م/25) وتاريخ 1442/2/28هـ",
+   "number": "م/25",
+   "date": "1442/2/28",
+   "kind": "royal_decree",
+   "laws": [
+    "public-investment-fund-law-1440"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m25-1442-02-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/52da052e-9de3-4ead-abbf-aa3f00ef5083/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/25) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (25) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام صندوق الاستثمارات العامة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-190-1438-03-20": {
+   "instrument": "قرار مجلس الوزراء رقم (190) وتاريخ 1438/3/20هـ",
+   "number": "190",
+   "date": "20/3/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "public-pension-agency-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-190-1438-03-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5160cfca-da74-4008-97e2-a9a700f23b92/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (190) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المؤسسة العامة للتقاعد (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m180-1446-08-17": {
+   "instrument": "المرسوم الملكي رقم (م/180) وتاريخ 1446/8/17هـ",
+   "number": "م/180",
+   "date": "1446/8/17",
+   "kind": "royal_decree",
+   "laws": [
+    "public-prosecution-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m180-1446-08-17.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ac892eff-4aa4-4b26-b312-a9a700f2663d/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/180) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (180) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة ) (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-741-1442-12-24": {
+   "instrument": "قرار مجلس الوزراء رقم (741) وتاريخ 1442/12/24هـ",
+   "number": "741",
+   "date": "1442/12/24",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "radio-and-television-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-741-1442-12-24.json",
+    "uqn": "raw/amending/uqn/cm-741-1442-12-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c18a4f9b-cd0a-45fd-9038-a9a700f17508/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (741) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-375-1443-07-07": {
+   "instrument": "قرار مجلس الوزراء رقم (375) وتاريخ 1443/7/7هـ",
+   "number": "375",
+   "date": "1443/7/7",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "regions-and-cities-development-authorities-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-375-1443-07-07.json",
+    "uqn": "raw/amending/uqn/cm-375-1443-07-07.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2ae2b616-e5c9-4b81-b55e-ae3d00acbf1a/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (375) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful",
+    "uqn": "doubtful"
+   }
+  },
+  "rd-m7-1431-02-11": {
+   "instrument": "المرسوم الملكي رقم (م/7) وتاريخ 1431/2/11هـ",
+   "number": "م/7",
+   "date": "11/2/1431",
+   "kind": "royal_decree",
+   "laws": [
+    "retirement-and-social-insurance-benefits-exchange-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m7-1431-02-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/7) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (7) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "rd-m60-1437-09-24": {
+   "instrument": "المرسوم الملكي رقم (م/60) وتاريخ 1437/9/24هـ",
+   "number": "م/60",
+   "date": "24/9/1437",
+   "kind": "royal_decree",
+   "laws": [
+    "retirement-and-social-insurance-benefits-exchange-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m60-1437-09-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/60) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (60) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-419-1442-07-25": {
+   "instrument": "قرار مجلس الوزراء رقم (419) وتاريخ 1442/7/25هـ",
+   "number": "419",
+   "date": "1442/7/25",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "retirement-and-social-insurance-benefits-exchange-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-419-1442-07-25.json",
+    "uqn": "raw/amending/uqn/cm-419-1442-07-25.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (419) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m208-1447-09-20": {
+   "instrument": "المرسوم الملكي رقم (م/208) وتاريخ 1447/9/20هـ",
+   "number": "م/208",
+   "date": "1447/9/20",
+   "kind": "royal_decree",
+   "laws": [
+    "retirement-and-social-insurance-benefits-exchange-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m208-1447-09-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/208) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (208) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-492-1444-07-16": {
+   "instrument": "قرار مجلس الوزراء رقم (492) وتاريخ 1444/7/16هـ",
+   "number": "492",
+   "date": "1444/7/16",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-accreditation-centre-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-492-1444-07-16.json",
+    "uqn": "raw/amending/uqn/cm-492-1444-07-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/39f72c5b-1156-43fc-8b56-aa8000aebae2/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (492) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m204-1446-09-12": {
+   "instrument": "المرسوم الملكي رقم (م/204) وتاريخ 1446/9/12هـ",
+   "number": "م/204",
+   "date": "1446/9/12",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-building-code-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m204-1446-09-12.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cfc97985-4a9f-4012-832b-a9a700f21ed2/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/204) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (204) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تطبيق كود البناء السعودي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-68-1445-01-21": {
+   "instrument": "قرار مجلس الوزراء رقم (68) وتاريخ 1445/1/21هـ",
+   "number": "68",
+   "date": "1445/1/21",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-centre-for-commercial-arbitration-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-68-1445-01-21.json",
+    "uqn": "raw/amending/uqn/cm-68-1445-01-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/54ff827d-8488-49aa-b593-aa4400c961fd/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (68) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المركز السعودي للتحكيم التجاري (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-300-1442-05-28": {
+   "instrument": "قرار مجلس الوزراء رقم (300) وتاريخ 1442/5/28هـ",
+   "number": "300",
+   "date": "1442/5/28",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-contractors-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-300-1442-05-28.json",
+    "uqn": "raw/amending/uqn/cm-300-1442-05-28.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0f1168b3-b5f0-46bd-ad62-a9a700f1ea17/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (300) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "cm-388-1443-07-14": {
+   "instrument": "قرار مجلس الوزراء رقم (388) وتاريخ 1443/7/14هـ",
+   "number": "388",
+   "date": "1443/7/14",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-council-of-engineers-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-388-1443-07-14.json",
+    "uqn": "raw/amending/uqn/cm-388-1443-07-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3e1de77d-3cd1-44d8-b174-a9a700f1ab06/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (388) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-105-1440-02-14": {
+   "instrument": "قرار مجلس الوزراء رقم (105) وتاريخ 1440/2/14هـ",
+   "number": "105",
+   "date": "14/2/1440",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-export-development-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-105-1440-02-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (105) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة تنمية الصادرات السعودية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-259-1428-08-07": {
+   "instrument": "قرار مجلس الوزراء رقم (259) وتاريخ 1428/8/7هـ",
+   "number": "259",
+   "date": "7/8/1428",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-export-development-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-259-1428-08-07.json",
+    "uqn": "raw/amending/uqn/cm-259-1428-08-07.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (259) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة تنمية الصادرات السعودية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-150-1401-08-27": {
+   "instrument": "قرار مجلس الوزراء رقم (150) وتاريخ 1401/8/27هـ",
+   "number": "150",
+   "date": "27/8/1401",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-fund-for-development-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-150-1401-08-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (150) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-474-1437-11-05": {
+   "instrument": "قرار مجلس الوزراء رقم (474) وتاريخ 1437/11/5هـ",
+   "number": "474",
+   "date": "1437/11/5",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-fund-for-development-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-474-1437-11-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (474) (3 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-164-1438-03-06": {
+   "instrument": "قرار مجلس الوزراء رقم (164) وتاريخ 1438/3/6هـ",
+   "number": "164",
+   "date": "1438/3/6",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-fund-for-development-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-164-1438-03-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (164) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الصندوق السعودي للتنمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-282-1443-05-24": {
+   "instrument": "قرار مجلس الوزراء رقم (282) وتاريخ 1443/5/24هـ",
+   "number": "282",
+   "date": "1443/5/24",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-fund-for-development-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-282-1443-05-24.json",
+    "uqn": "raw/amending/uqn/cm-282-1443-05-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (282) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-532-1442-09-08": {
+   "instrument": "قرار مجلس الوزراء رقم (532) وتاريخ 1442/9/8هـ",
+   "number": "532",
+   "date": "1442/9/8",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-geological-survey-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-532-1442-09-08.json",
+    "uqn": "raw/amending/uqn/cm-532-1442-09-08.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1: 4 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (532) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-136-1424-05-21": {
+   "instrument": "قرار مجلس الوزراء رقم (136) وتاريخ 1424/5/21هـ",
+   "number": "136",
+   "date": "21/5/1424",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-industrial-cities-and-technology-zones-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-136-1424-05-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f9bd197e-980e-4e9f-948c-a9a700f2994e/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (136) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-17-1444-01-04": {
+   "instrument": "قرار مجلس الوزراء رقم (17) وتاريخ 1444/1/4هـ",
+   "number": "17",
+   "date": "1444/1/4",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-industrial-cities-and-technology-zones-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-17-1444-01-04.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f9bd197e-980e-4e9f-948c-a9a700f2994e/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (17) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-132-1439-03-03": {
+   "instrument": "قرار مجلس الوزراء رقم (132) وتاريخ 1439/3/3هـ",
+   "number": "132",
+   "date": "1439/3/3",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-industrial-development-fund-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-132-1439-03-03.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (132) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام صندوق التنمية الصناعية السعودي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m71-1394-12-14": {
+   "instrument": "المرسوم الملكي رقم (م/71) وتاريخ 1394/12/14هـ",
+   "number": "م/71",
+   "date": "14/12/1394",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-industrial-development-fund-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m71-1394-12-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/71) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (71) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام صندوق التنمية الصناعية السعودي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m59-1432-10-16": {
+   "instrument": "المرسوم الملكي رقم (م/59) وتاريخ 1432/10/16هـ",
+   "number": "م/59",
+   "date": "16/10/1432",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-industrial-development-fund-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m59-1432-10-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/59) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (59) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام صندوق التنمية الصناعية السعودي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m81-1395-11-20": {
+   "instrument": "المرسوم الملكي رقم (م/81) وتاريخ 1395/11/20هـ",
+   "number": "م/81",
+   "date": "20/11/1395",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-industrial-development-fund-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m81-1395-11-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/81) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (81) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام صندوق التنمية الصناعية السعودي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-120-1422-04-18": {
+   "instrument": "قرار مجلس الوزراء رقم (120) وتاريخ 1422/4/18هـ",
+   "number": "120",
+   "date": "18/4/1422",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-military-decorations-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-120-1422-04-18.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (120) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأنواط العسكرية السعودية ولائحته التنظيمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-240-1431-07-09": {
+   "instrument": "قرار مجلس الوزراء رقم (240) وتاريخ 1431/7/9هـ",
+   "number": "240",
+   "date": "9/7/1431",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-military-decorations-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-240-1431-07-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (240) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأنواط العسكرية السعودية ولائحته التنظيمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m7-1420-03-14": {
+   "instrument": "المرسوم الملكي رقم (م/7) وتاريخ 1420/3/14هـ",
+   "number": "م/7",
+   "date": "14/3/1420",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-military-decorations-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m7-1420-03-14.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/7) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (7) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأنواط العسكرية السعودية ولائحته التنظيمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-135-1411-09-16": {
+   "instrument": "قرار مجلس الوزراء رقم (135) وتاريخ 1411/9/16هـ",
+   "number": "135",
+   "date": "16/9/1411",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-military-decorations-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-135-1411-09-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (135) (1 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأنواط العسكرية السعودية ولائحته التنظيمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-140-1422-05-09": {
+   "instrument": "قرار مجلس الوزراء رقم (140) وتاريخ 1422/5/9هـ",
+   "number": "140",
+   "date": "9/5/1422",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-military-decorations-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-140-1422-05-09.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (140) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأنواط العسكرية السعودية ولائحته التنظيمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-54-1431-03-01": {
+   "instrument": "قرار مجلس الوزراء رقم (54) وتاريخ 1431/3/1هـ",
+   "number": "54",
+   "date": "1/3/1431",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-military-decorations-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-54-1431-03-01.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (54) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الأنواط العسكرية السعودية ولائحته التنظيمية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "rd-m14-1405-05-24": {
+   "instrument": "المرسوم الملكي رقم (م/14) وتاريخ 1405/5/24هـ",
+   "number": "م/14",
+   "date": "1405/5/24",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-nationality-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m14-1405-05-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/d9f183b6-3afc-4405-834f-a9a700f18571/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الجنسية العربية السعودية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m54-1425-10-29": {
+   "instrument": "المرسوم الملكي رقم (م/54) وتاريخ 1425/10/29هـ",
+   "number": "م/54",
+   "date": "29/10/1425",
+   "kind": "royal_decree",
+   "laws": [
+    "saudi-nationality-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m54-1425-10-29.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/d9f183b6-3afc-4405-834f-a9a700f18571/1: 7 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/54) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (54) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الجنسية العربية السعودية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-283-1447-04-22": {
+   "instrument": "قرار مجلس الوزراء رقم (283) وتاريخ 1447/4/22هـ",
+   "number": "283",
+   "date": "1447/4/22",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-organization-for-chartered-and-professional-accountants-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-283-1447-04-22.json",
+    "uqn": "raw/amending/uqn/cm-283-1447-04-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3fd2d5d4-e39f-4543-a69f-ad0100b32c4d/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (283) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-93-1409-05-24": {
+   "instrument": "قرار مجلس الوزراء رقم (93) وتاريخ 1409/5/24هـ",
+   "number": "93",
+   "date": "24/5/1409",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-railways-organization-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-93-1409-05-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4eb4bd77-cb8e-461d-b5bd-a9a700f2ee03/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (93) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المؤسسة العامة لخطوط حديد حكومة المملكة العربية السعودية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-217-1438-04-11": {
+   "instrument": "قرار مجلس الوزراء رقم (217) وتاريخ 1438/4/11هـ",
+   "number": "217",
+   "date": "11/4/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-red-crescent-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-217-1438-04-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/49ab78f2-a4ad-42f8-97ce-a9a700f28035/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (217) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة الهلال الأحمر السعودي (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-70-1442-01-27": {
+   "instrument": "قرار مجلس الوزراء رقم (70) وتاريخ 1442/1/27هـ",
+   "number": "70",
+   "date": "27/1/1442",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-red-crescent-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-70-1442-01-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/49ab78f2-a4ad-42f8-97ce-a9a700f28035/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (70) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم هيئة الهلال الأحمر السعودي (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-72-1434-03-16": {
+   "instrument": "قرار مجلس الوزراء رقم (72) وتاريخ 1434/3/16هـ",
+   "number": "72",
+   "date": "16/3/1434",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudi-standards-metrology-and-quality-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "ncar": "raw/amending/ncar/cm-72-1434-03-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2734fa93-a1a6-4c38-8e0d-a9a700f1e46f/1: 0 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (72) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة (0 results)",
+    "NCAR catalogue (number+date): تعديل المادة الثامنة من تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة لعام 1431هـ"
+   ],
+   "status": "found",
+   "checks": {
+    "ncar": "likely (law named; number not read)"
+   }
+  },
+  "rd-m2-1400-03-05": {
+   "instrument": "المرسوم الملكي رقم (م/2) وتاريخ 1400/3/5هـ",
+   "number": "م/2",
+   "date": "5/3/1400",
+   "kind": "royal_decree",
+   "laws": [
+    "saudia-airlines-corporation-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m2-1400-03-05.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/21bbfc47-571d-4916-82b6-a9a700f2e06c/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/2) (6 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (2) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المؤسسة العامة للخطوط الجوية العربية السعودية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-266-1435-06-21": {
+   "instrument": "قرار مجلس الوزراء رقم (266) وتاريخ 1435/6/21هـ",
+   "number": "266",
+   "date": "21/6/1435",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "saudia-airlines-corporation-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-266-1435-06-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/21bbfc47-571d-4916-82b6-a9a700f2e06c/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (266) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المؤسسة العامة للخطوط الجوية العربية السعودية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-307-1445-04-16": {
+   "instrument": "قرار مجلس الوزراء رقم (307) وتاريخ 1445/4/16هـ",
+   "number": "307",
+   "date": "1445/4/16",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "service-suspension-controls"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-307-1445-04-16.json",
+    "uqn": "raw/amending/uqn/cm-307-1445-04-16.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/caca1b4d-f344-444b-a1f3-afce00d6840b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (307) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m22-1423-06-11": {
+   "instrument": "المرسوم الملكي رقم (م/22) وتاريخ 1423/6/11هـ",
+   "number": "م/22",
+   "date": "11/6/1423",
+   "kind": "royal_decree",
+   "laws": [
+    "sharia-judiciary-responsibilities-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m22-1423-06-11.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2072c9ff-5a70-444e-91cc-a9a700f26346/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/22) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (22) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تركيز مسؤوليات القضاء الشرعي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m21-1421-05-20": {
+   "instrument": "المرسوم الملكي رقم (م/21) وتاريخ 1421/5/20هـ",
+   "number": "م/21",
+   "date": "20/5/1421",
+   "kind": "royal_decree",
+   "laws": [
+    "sharia-judiciary-responsibilities-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "ncar": "raw/amending/ncar/rd-m21-1421-05-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2072c9ff-5a70-444e-91cc-a9a700f26346/1: 0 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/21) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (21) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تركيز مسؤوليات القضاء الشرعي (0 results)",
+    "NCAR catalogue (number+date): نظام المرافعات الشرعية لعام 1421هـ"
+   ],
+   "status": "found",
+   "checks": {
+    "ncar": "matches"
+   }
+  },
+  "rd-m14-1440-02-22": {
+   "instrument": "المرسوم الملكي رقم (م/14) وتاريخ 1440/2/22هـ",
+   "number": "م/14",
+   "date": "1440/2/22",
+   "kind": "royal_decree",
+   "laws": [
+    "sharia-procedure-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m14-1440-02-22.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f0eaae46-9f84-40ee-815e-a9a700f268b3/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (14) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المرافعات الشرعية (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  },
+  "cm-312-1442-06-06": {
+   "instrument": "قرار مجلس الوزراء رقم (312) وتاريخ 1442/6/6هـ",
+   "number": "312",
+   "date": "1442/6/6",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "small-and-medium-enterprises-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-312-1442-06-06.json",
+    "uqn": "raw/amending/uqn/cm-312-1442-06-06.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5bfc2bb-5ad0-493f-b10c-a9a700f1f2e1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (312) (2 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "cm-552-1438-09-03": {
+   "instrument": "قرار مجلس الوزراء رقم (552) وتاريخ 1438/9/3هـ",
+   "number": "552",
+   "date": "3/9/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "small-and-medium-enterprises-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-552-1438-09-03.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5bfc2bb-5ad0-493f-b10c-a9a700f1f2e1/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (552) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-364-1447-05-20": {
+   "instrument": "قرار مجلس الوزراء رقم (364) وتاريخ 1447/5/20هـ",
+   "number": "364",
+   "date": "1447/5/20",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "support-and-liquidation-centre-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-364-1447-05-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8847a132-156b-49e8-add9-aa52010570f2/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (364) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم مركز الإسناد والتصفية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-469-1438-07-20": {
+   "instrument": "قرار مجلس الوزراء رقم (469) وتاريخ 1438/7/20هـ",
+   "number": "469",
+   "date": "20/7/1438",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "technical-and-vocational-training-corporation-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-469-1438-07-20.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (469) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل تنظيم المؤسسة العامة للتدريب التقني والمهني (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-745-1442-12-24": {
+   "instrument": "قرار مجلس الوزراء رقم (745) وتاريخ 1442/12/24هـ",
+   "number": "745",
+   "date": "1442/12/24",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "technical-and-vocational-training-corporation-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-745-1442-12-24.json",
+    "uqn": "raw/amending/uqn/cm-745-1442-12-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (745) (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches",
+    "uqn": "matches"
+   }
+  },
+  "rd-m75-1435-12-02": {
+   "instrument": "المرسوم الملكي رقم (م/75) وتاريخ 1435/12/2هـ",
+   "number": "م/75",
+   "date": "2/12/1435",
+   "kind": "royal_decree",
+   "laws": [
+    "tourist-timeshare-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m75-1435-12-02.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3ab82e3c-de46-4463-a939-a9a700f1b2af/1: 3 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/75) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (75) (4 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المشاركة بالوقت فى الوحدات العقارية السياحية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "rd-m17-1439-01-21": {
+   "instrument": "المرسوم الملكي رقم (م/17) وتاريخ 1439/1/21هـ",
+   "number": "م/17",
+   "date": "1439/1/21",
+   "kind": "royal_decree",
+   "laws": [
+    "tourist-timeshare-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m17-1439-01-21.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3ab82e3c-de46-4463-a939-a9a700f1b2af/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/17) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (17) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام المشاركة بالوقت فى الوحدات العقارية السياحية (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "matches"
+   }
+  },
+  "cm-382-1446-05-17": {
+   "instrument": "قرار مجلس الوزراء رقم (382) وتاريخ 1446/5/17هـ",
+   "number": "382",
+   "date": "1446/5/17",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "transport-general-authority-organization"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-382-1446-05-17.json",
+    "uqn": "raw/amending/uqn/cm-382-1446-05-17.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (382) (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)",
+    "uqn": "matches"
+   }
+  },
+  "rd-m48-1437-06-27": {
+   "instrument": "المرسوم الملكي رقم (م/48) وتاريخ 1437/6/27هـ",
+   "number": "م/48",
+   "date": "27/6/1437",
+   "kind": "royal_decree",
+   "laws": [
+    "travel-documents-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/rd-m48-1437-06-27.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e29f08fa-d53e-4944-b22b-a9a700f17fd9/1: 2 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=مرسوم ملكي رقم (م/48) (0 results)",
+    "https://www.uqn.gov.sa/search?query=رقم (48) (6 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام وثائق السفر (3 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-514-1447-07-24": {
+   "instrument": "قرار مجلس الوزراء رقم (514) وتاريخ 1447/7/24هـ",
+   "number": "514",
+   "date": "1447/7/24",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "universities-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-514-1447-07-24.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8ee74282-7f0d-49ff-b6ee-aafc00a3d801/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (514) (2 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام الجامعات (1 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "likely (law named; number not read)"
+   }
+  },
+  "cm-1424-1388-09-07": {
+   "instrument": "قرار مجلس الوزراء رقم (1424) وتاريخ 7-8/9/1388هـ",
+   "number": "1424",
+   "date": "7-8/9/1388",
+   "kind": "council_of_ministers_decision",
+   "laws": [
+    "sharia-judiciary-responsibilities-law"
+   ],
+   "articles_waiting": 1,
+   "found": {
+    "boe": "raw/amending/boe/cm-1424-1388-09-07.json"
+   },
+   "looked": [
+    "BOE law page(s) https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2072c9ff-5a70-444e-91cc-a9a700f26346/1: 1 amendment popup(s) citing it with an attachment",
+    "https://www.uqn.gov.sa/search?query=قرار رقم (1424) (0 results)",
+    "https://www.uqn.gov.sa/search?query=تعديل نظام تركيز مسؤوليات القضاء الشرعي (0 results)"
+   ],
+   "status": "found",
+   "checks": {
+    "boe": "doubtful"
+   }
+  }
+ }
+}

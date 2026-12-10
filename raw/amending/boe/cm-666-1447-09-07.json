@@ -1,0 +1,49 @@
+{
+ "title": "قرار مجلس الوزراء رقم (666) وتاريخ 1447/9/7هـ",
+ "kind": "decision",
+ "instrument_kind": "council_of_ministers_decision",
+ "issuer": "مجلس الوزراء",
+ "number": "666",
+ "date": "1447/9/7",
+ "parent": "king-abdulaziz-complex-for-endowment-libraries-organization",
+ "amends": [
+  {
+   "slug": "king-abdulaziz-complex-for-endowment-libraries-organization",
+   "title": "تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية",
+   "articles": [
+    "5"
+   ],
+   "boe_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f0b8e8e-a856-4567-9396-a9a700f20b4d/1"
+  }
+ ],
+ "source": "boe",
+ "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/cb9b2a10-e2b2-4d15-86e5-b43200bbbb6a",
+ "source_page": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f0b8e8e-a856-4567-9396-a9a700f20b4d/1",
+ "found_via": {
+  "article": "المادة الخامسة:",
+  "note": "- إضافة فقرة فرعية إلى الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (666) وتاريخ 1447/9/7هـ، لتكون بالنص الآتي:\n\" -\n أمين منطقة المدينة المنورة عضواً\n\".",
+  "only_this_instrument_in_note": true
+ },
+ "raw": {
+  "file": "raw/cm-666-1447-09-07.pdf",
+  "bytes": 134324,
+  "pages": 1,
+  "made_from": "the viewer's page images (JPEG), one per PDF page, unchanged",
+  "page_images_sha256": [
+   "adad8b9c84685d77ed75d53b672b20acda42b46546858d1340a55f9a807bedbc"
+  ],
+  "viewer_page": "raw/cm-666-1447-09-07.viewer.html",
+  "viewer_page_sha256": "b1aa2ca9f5a7a815c1ef058245a1286286d44785c72a0c4d0aeeaa5c491c4697"
+ },
+ "sha256": "86bc2ce79a1b4678000ffa26169461f1a9369d747752a65746ee629314e13031",
+ "text_kind": "ocr (tesseract 5.4 ara, page images at 2.5x)",
+ "text": "8 قرار رقم : (117)\r\nوتاريخ : 1147/5/17 ١ه‏\r\n\r\nَ\r\n\r\nبعد الاطلاع على المعاملة الواردة من الديوان الملكي برقم 76771\r\nوتاريخ 49/16/17 14ه؛ المشتملة على خطاب صاحب السمو الملكي أمير منطقة المدينة\r\nالمنودة رشيس مجلس أمناء مجمع الملك عبدالعزيز للمكتبات الوقفية رقم 4471\r\nوتاريخ 41/1/48 14ه؛ في شأن طلب سموه إضافة أمين منطقة المدينة المنورة إلى عضوية\r\nمجلس أمناء مجمع الملك عبدالعزيز للمكتبات الوقفية.\r\n\r\nويعد الاطلاع على تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية»؛ الصادر بقرار\r\nمجلس الوذداء رقم (384) وتاريخ 1671//4/16ه.\r\n\r\nوبعد الاطلاع على قرار مجلس الوزراء رقم (741) وتاريخ 1447/1/14ه.\r\n\r\nوبعد الاطلاع على المذكرتين رقم (4 ‎)١6‏ وتاريخ 4417/1/19 ١ه‏ ورقم 3*3100)\r\nوتاريخ 41/5/14 4 ١ه؛‏ المعدتين في هيئة الخبراء بمجلس الونداء.\r\nرقم (41/177 /م) وتاريخ 1611//4/17ه.\r\n\r\nوبعد الاطلاع على توصسية اللجنة العامة لمجلس الونداء رقم (7187)\r\nوتاريخ 41/1/4١ه.‏\r\n\r\nيقرر\r\nتعديل تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية؛ الصادر بقرار مجلس الونداء\r\nرقم (344) وتاريخ 1471/4/16ه؛ بإضافة فقرة فرعية إلى الفقرة (1) من المادة\r\n\"- أمين منطقة المدينة المنورة ضواً\".",
+ "fetched_at": "2026-12-10T23:18:37+00:00",
+ "check": {
+  "law_title_words_in_text": [
+   1.0
+  ],
+  "number_in_text": false,
+  "verdict": "likely (law named; number not read)"
+ }
+}
