@@ -1,0 +1,399 @@
+{
+ "sharia-judiciary-responsibilities-law": {
+  "title": "نظام تركيز مسؤوليات القضاء الشرعي",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/sharia-judiciary-responsibilities-law-marriage-officiants-rules.json",
+    "title": "لائحة مأذوني عقود الأنكحة لعام 1434هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6Imc3V0JwVUY1QzkxUjd6ZFlrY2dLV0E9PSIsInZhbHVlIjoieThjQll4QXl6RHEvMFFINnB2OGZDdz09IiwibWFjIjoiZDBjY2E0ZDkyMjBiMmFhNDBmYTZjZTUxMjZmNDc1ZDIyMzJhNDUwMDk0YjhkNDAxMWIwYWM4MmIyNjA4Yzk2NCIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 29,
+    "chars": 4658,
+    "note": "PDF text layer garbled (broken Arabic glyph mapping, doubled lines); marked ocr_pending for OCR. | Rules the Minister of Justice sets for marriage-contract officiants (art 69/a). NCAR title says 1434H but approve_date is 1424/01/09."
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 69(c)",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 69(c): minister's decision forming the officiants' penalties committee not published separately; generic power; no specific instrument named (the officiants rules of art 69(a) were found and saved)"
+   }
+  ]
+ },
+ "ports-harbours-and-lighthouses-law": {
+  "title": "نظام الموانئ والمرافئ والمنائر البحرية",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/ports-harbours-and-lighthouses-law-er.json",
+    "title": "اللائحة التنفيذية لنظام الموانئ والمرافئ والمنائر البحرية لعام 1395هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6ImlQbXV4NUNXSE5Dc3hid1JLUHErL1E9PSIsInZhbHVlIjoicjZzMXhJWmZNOHRNQ2hBdXZleFdJUT09IiwibWFjIjoiMzY4YTBjZmI2NzUxYzc0MDk5ODQwZjBlZGU4Zjc0NjQzZDIyZGFhYTE0MTkyZmRhYTdiMGFhOTczYWExZjE5ZCIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 2,
+    "chars": 56348,
+    "note": "Executive regulation of 1395H (Ministry of Communications decision 181); NCAR marks it not in force; the law itself is repealed per BOE."
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/ports-harbours-and-lighthouses-law-fees.json",
+    "title": "نظام رسوم وأجور خدمات الموانئ لعام 1405هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6IndUektJWlI2SG96Tm5VMzZObVNlNGc9PSIsInZhbHVlIjoiT1d6aGJ0bi8vb2NTaFJ5RC9XYW5wUT09IiwibWFjIjoiODQ5YzIyY2VhODE3NDJiYjBiMWU0YTY3NDQ4MmEwYzRlNzJjMGI3ODg0NjAwMzdhNTY1Nzk4YTU0NmM3ODg0NCIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 14147,
+    "note": "Probable fulfilment of art 7 (new port fees list); issued as a نظام by royal decree م/42 of 1405H, not by a bare CoM decision - match is likely but not certain."
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/ports-harbours-and-lighthouses-law-rules-amend-1411.json",
+    "title": "تعديل على القواعد التنظيمية لنظام الموانئ والمرافئ والمنائر البحرية لعام 1394هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6ImpRSXhldVBHMUkzM0tCcWdZeUJVdXc9PSIsInZhbHVlIjoiQk9ldU1KYnhscHArNlU3ZURRdDZrUT09IiwibWFjIjoiODMzMGFiMDcxN2Y5N2Q5MjVjMGZiMWI1OWE5OWVkNGFiMTdmNTkzN2EyMGFhNjU3ZDhhNzEwOTMyYzA5Mzg4NiIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 810,
+    "note": "Amendment (CoM decision 77 of 1411H) to the regulatory rules under art 6."
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/ports-harbours-and-lighthouses-law-rules.json",
+    "title": "القواعد التنظيمية لنظام الموانئ والمرافئ والمنائر البحرية لعام 1394هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6Ild2aFlkWDJ1REZPbFZlN1VKVkc3bXc9PSIsInZhbHVlIjoieDc2cG9aWlRTbCtrbzhCZktXcHI0dz09IiwibWFjIjoiZTc3ZjUyYWQ5M2IzNzViODZmM2RlNTRlMDlmOWQ4ZGJiYjA0MGNiN2FjYTM3ZTAzYzJkZGFjMDQ4MjdkY2JlOCIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 7477,
+    "note": "Regulatory rules under art 6 (Council of Ministers decision 934 of 1394H)."
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 1",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "uqn.gov.sa site search"
+    ],
+    "reason": "art 1: per-port boundary decisions of the ministers of interior and communications; none located online"
+   }
+  ]
+ },
+ "civil-service-council-law": {
+  "title": "نظام مجلس الخدمة المدنية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 8",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "web search (النظام الداخلي لمجلس الخدمة المدنية)"
+    ],
+    "reason": "art 8: the council's internal system and the internal system of the civil service bureau not published online; art 9(d): generic power; no specific instrument named"
+   }
+  ]
+ },
+ "commercial-court-code": {
+  "title": "النظام التجاري ( نظام المحكمة التجارية)",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 122, 286",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "arts 122, 286: case-level decisions of the court council; generic power; no specific instrument named"
+   }
+  ]
+ },
+ "saudi-scouts-association-law": {
+  "title": "نظام جمعية الكشافة العربية السعودية",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/saudi-scouts-association-law-internal-financial-rules.json",
+    "title": "اللائحة الداخلية والمالية لجمعية الكشافة العربية السعودية لعام 1409هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6InlCeXB3QXIwVDJqOXBaNW1qelF2aHc9PSIsInZhbHVlIjoiMlFWU055UmxPNmcxYzdpTHFUSmd0UT09IiwibWFjIjoiMTk1MDMzNDYzNDEwZWRhMjE5MTc3MWQxOTNjMzExM2IzYTdhYzJkOTRlYzNjY2QwMzIwNjJiNTA0MzNmMTAwZiIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 9,
+    "chars": 12867,
+    "note": "Internal and financial regulation the board issues under art 14 (administrative decision 299ك of 1409H). Note: the 1407H law was replaced by the 1439H statute (النظام الأساس) per NCAR."
+   }
+  ],
+  "not_found": []
+ },
+ "petroleum-studies-and-research-centre-organization": {
+  "title": "التنظيم الخاص بمركز الدراسات والبحوث البترولية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 2",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 2: generic power (move of seat); no specific instrument named"
+   },
+   {
+    "kind": "executive_regulation",
+    "what": "art 8(4)",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 8(4): refers to 'the regulations' in general; generic; no specific instrument named"
+   }
+  ]
+ },
+ "trial-of-ministers-law": {
+  "title": "نظام محاكمة الوزراء",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 11, 14",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "arts 11, 14: case-level decisions of the Prime Minister; generic power; no specific instrument named"
+   }
+  ]
+ },
+ "saudi-arabian-monetary-agency-law": {
+  "title": "نظام النقد العربى السعودى",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 4",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 4: generic power of the Council of Ministers; no specific instrument named"
+   }
+  ]
+ },
+ "legal-deposit-law": {
+  "title": "نظام الإيداع",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "executive_regulation",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "uqn.gov.sa site search",
+     "kfnl.gov.sa (sitemap, deposit and systems pages)",
+     "web search"
+    ],
+    "reason": "not published online"
+   }
+  ]
+ },
+ "railway-lines-protection-law": {
+  "title": "نظام حماية خطوط السكك الحديدية",
+  "found": [
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/railway-lines-protection-law-decision-1388.json",
+    "title": "إنقاص حرم السكة الحديد في المناطق التي توجد فيها أراضي مملوكة للغير قبل تاريخ صدور نظام حماية خطوط السكك الحديدية لعام 1388هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6IlozUzNlaG16U2JoMDFxeU9TWWZPL3c9PSIsInZhbHVlIjoiY0hNUUhJa2I2aVcrb2RnYVdVQmFKdz09IiwibWFjIjoiYjM5NzdlMGJlNGEyZTI5ZDNkZGM4ZmQwM2Y1OTBlZWYxMzgwNzVkYzBmYzJiMjRhMDgyNzFlZTE3YjlhZmQ3ZCIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 1337,
+    "note": "CoM decision 27 of 1388H reducing the railway reserve under art 1(b). The law itself was repealed by royal decree م/35 of 1442H per NCAR."
+   }
+  ],
+  "not_found": []
+ },
+ "military-service-council-law": {
+  "title": "نظام مجلس الخدمة العسكرية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 10(d)",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 10(d): generic power; no specific instrument named"
+   }
+  ]
+ },
+ "bottled-water-export-controls": {
+  "title": "ضوابط تصدير مياه الشرب المعبأة",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 1(a)",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "mewa.gov.sa (web search site:mewa.gov.sa)"
+    ],
+    "reason": "art 1(a): the minister's export-cap determination is not published online (only press reports seen)"
+   }
+  ]
+ },
+ "disability-care-law": {
+  "title": "نظام رعاية المعوقين",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 3",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "web search"
+    ],
+    "reason": "art 3: the supreme council's engineering/architectural specifications not found online; law repealed (BOE: لاغي)"
+   }
+  ]
+ },
+ "real-estate-units-ownership-and-subdivision-law": {
+  "title": "نظام ملكية الوحدات العقارية وفرزها",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/real-estate-units-ownership-and-subdivision-law-er.json",
+    "title": "اللائحة التنفيذية لنظام ملكية الوحدات العقارية وفرزها لعام 1424هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6Im1OWEhMdTBGNmZJeTdYQjhLSDFtTHc9PSIsInZhbHVlIjoib0RYam53RTlVdk5TSjBQNEJxWXVGdz09IiwibWFjIjoiYzlhMDk1YjI5ZmI4MGNhMjIzY2Q1ZDdkMTFiYjAyYzYzNTA4Yjg4YjFiNTEzZTZjYjNlZTRlMDUwNzNhMGJkYiIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 10544,
+    "note": "Executive regulation of the 1423H law (ministerial decision 11985 of 1424H); not in force: the 1423H law was replaced by the 1441H law (م/85) whose own executive regulation (NCAR, decision 168 of 1441H) belongs to the newer law and was not saved here."
+   }
+  ],
+  "not_found": []
+ },
+ "manuscript-heritage-protection-law": {
+  "title": "نظام حماية التراث المخطوط في المملكة العربية السعودية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "executive_regulation",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "uqn.gov.sa site search",
+     "kfnl.gov.sa (sitemap; ManuscriptHeritage.pdf holds only the law)",
+     "web search"
+    ],
+    "reason": "not published online"
+   }
+  ]
+ },
+ "fine-to-imprisonment-substitution-law": {
+  "title": "نظام استبدال الغرامة بالحبس",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 3",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 3: case-level decisions of the Minister of Interior; generic power; no specific instrument named"
+   }
+  ]
+ },
+ "roads-and-buildings-law": {
+  "title": "نظام الطرق والمباني",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/roads-and-buildings-law-rules-art21-23-amend-1445.json",
+    "title": "تعديل الفقرة (هـ) من البند (أولاً) من قواعد تنفيذ المادتين (21، 23) من نظام الطرق والمباني لعام 1360هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6Ikw4TWFaeklxNjlhVjNYSVNjQ0hORFE9PSIsInZhbHVlIjoiSnJVZWp1MlZiSzJRTmM0ZE1wVlFPUT09IiwibWFjIjoiNDllMjBjZGJjMWZlNzA4YjNhMmEyZDdhY2EyOGI4NDg3MmU2ZjgwYzQ1NGIwYjJkZWExYjYzYjZjODk4NTY2NyIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 3012,
+    "note": "Amendment of para (هـ) of item (أولاً) of the rules for arts 21 and 23 (decision 113 of 1445H)."
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/roads-and-buildings-law-rules-art21-23.json",
+    "title": "قواعد تنفيذ المادتين (21، 23) من نظام الطرق والمباني لعام 1360هـ",
+    "source_url": "https://ncar.gov.sa/document-details/eyJpdiI6IkRyL3FpcW5iMiswK3pydVd5eERwL3c9PSIsInZhbHVlIjoiRUs3NW5IcENIVXVQandobm9uMVFTZz09IiwibWFjIjoiNmJhYmM0NDE4OTBiOTAyYjEzODEwMzcyZWYxYzAwN2JkNGY5ODBlZmFkZmExMGMyOTA2Njk3NWRlZjBkZmM3NyIsInRhZyI6IiJ9",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "chars": 4264,
+    "note": "Rules for implementing arts 21 and 23 (CoM decision 1270 of 1392H)."
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 38(d)",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 38(d): per-applicant decision of the examining body; generic power; no specific instrument named"
+   }
+  ]
+ },
+ "king-fahd-national-library-law": {
+  "title": "نظام مكتبة الملك فهد الوطنية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "art 5",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search",
+     "uqn.gov.sa site search",
+     "kfnl.gov.sa sitemap"
+    ],
+    "reason": "art 5: the council's internal regulation not published online"
+   }
+  ]
+ },
+ "king-abdulaziz-public-library-law": {
+  "title": "نظام مكتبة الملك عبد العزيز العامة",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 8",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 8: board meeting/decision procedure; generic power; no specific instrument named"
+   }
+  ]
+ },
+ "impersonating-public-authority-penalties-law": {
+  "title": "نظام عقوبات انتحال صفة رجل السلطة العامة",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 5",
+    "searched": [
+     "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+     "NCAR catalogue (ncar-catalog.json) title search"
+    ],
+    "reason": "art 5: generic power; no specific instrument named"
+   }
+  ]
+ }
+}

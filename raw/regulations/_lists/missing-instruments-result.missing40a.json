@@ -1,0 +1,605 @@
+{
+ "maritime-commercial-law": {
+  "title": "النظام البحري التجاري",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/maritime-commercial-law-er.json",
+    "title": "لائحة تسجيل السفن وقيد الوحدات البحرية لعام 1441هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IktiNEgwSGlyT0VmaG82MEQraytpK2c9PSIsInZhbHVlIjoicHNJUXBkcjRpcmN5dE8zZ0EyOC93QT09IiwibWFjIjoiN2EwNTBmYjkzZTQzMzkxMDlhNjJiZTJlNzFkNjY1MDhlYjAwODgzZTcxYmIwOTVjODA2ZGUwMWZiM2E5YzJkMCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 42
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/uqn/maritime-commercial-law-classification-societies.json",
+    "title": "لائحة شروط تفويض هيئات التصنيف في المملكة العربية السعودية",
+    "source_url": "https://www.uqn.gov.sa/details?p=24357",
+    "text_kind": "html",
+    "articles": 12
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/maritime-commercial-law-classification-societies.json",
+    "title": "لائحة شروط تفويض هيئات التصنيف للسفن في المملكة العربية السعودية لعام 1445هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImRUeVdFNUJLZjlhNUNHUmR2SHJoRkE9PSIsInZhbHVlIjoiTW5ibStLMmY4MWxSZWdoejR4VSt6QT09IiwibWFjIjoiYjkzOGE0OWE1YzQwNDUzM2I5Yjg2OTRlMzIxODk1NWE2OTM0ZDRmNjg5OWE4YTI3ZjYxYTA0MTkxMjVhNDE0OSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 12
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/maritime-commercial-law-qualifications.json",
+    "title": "لائحة الشهادات التأهيلية البحرية لعام 1443هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Im91NHFXRjVMSHFJa2pmd1lUSHlITVE9PSIsInZhbHVlIjoiODdGNjVZYndkNUFwZVl4dGpvQUxvQT09IiwibWFjIjoiMmFlZDM4OWI4YTIyN2RlNzk2Yzc5ZDNmNDQ3MmFhZjc1MGQ1OTA1YmUwNzAwMzE2YjAwZWJiMWE1NzQ0MzY1NyIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "pdf text layer",
+    "articles": 7
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "arts 54, 87, 110, 229, 243, 294, 360, 361 (notice/auction procedures, logbook, passengers, bunkering records, pollution plan)",
+    "searched": [
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search",
+     "tga.gov.sa not checked (prior group: none)"
+    ],
+    "reason": "no specific regulation found for these articles; art 29 offshore platforms licensing regulation not found"
+   }
+  ]
+ },
+ "prison-and-detention-law": {
+  "title": "نظام السجن والتوقيف",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/prison-and-detention-law-medical-services.json",
+    "title": "لائحة الخدمات الطبية في السجون لعام 1398هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkxrM3MvNkVsNGZPMFpHWVgzQ3Qvd0E9PSIsInZhbHVlIjoiT3dsdjB5KytJZEJZRUFZWjh6SjhQdz09IiwibWFjIjoiMWE5MGRlNzk1ZjYxM2M4ZWM1ZDQ0ODZkNGQ5ZTNiZThhZDM3ODVlMDViZDg1YWY4NjNiOWExNTdiMjBhZjMxZiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 8628
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/prison-and-detention-law-staff-duties.json",
+    "title": "لائحة الواجبات العامة للعاملين العسكريين بالسجون والأعمال المحظورة لعام 1398هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Ilp6VEJyc0ZKMzdwQnNmd0ZxektlYnc9PSIsInZhbHVlIjoiUXdrZGExY0FqOUZKYVBGNzBMYmdQQT09IiwibWFjIjoiZmEwOWExODFkZTVmYjdjZDIwZTkzMzkyNmNiNTlhYTM4YzQ0MzQxMDk0ZGQzNzdmY2M1MTlmYTUyZTA3MjliMiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 31632
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/prison-and-detention-law-er-art12-decision.json",
+    "title": "استمرار تنفيذ المادة 12 من اللائحة التنفيذية لنظام السجن والتوقيف والخاصة بحق المحكوم عليه بالخلوة الشرعية مرة واحدة بالشهر",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Imx1akExZG5YRkNlNTJlNnhCaTJudkE9PSIsInZhbHVlIjoiUXdrNTc4UG5BSW50enNrNjN3VG9XQT09IiwibWFjIjoiM2JiMTMzMDI3NTdlMWJmNzJmNmExNDdkYzY4NWVlZTIxYTU1MjAyZDRlNjMxYmJkMWMzZGRhODc3MmZmZDRhOCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 763
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "اللائحة التنفيذية لنظام السجن والتوقيف (main ER, Minister of Interior, art 30)",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search",
+     "web search (official sites)"
+    ],
+    "reason": "not online on an official site; NCAR holds only a 1406 decision about its art 12 and two side regulations (saved)"
+   }
+  ]
+ },
+ "nuclear-and-radiological-regulatory-commission-organization": {
+  "title": "تـنظيم هيـئـة الرقابة النوويـة والإشعـاعـية",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/nrrc/nuclear-and-radiological-control-law-er.json",
+    "title": "اللائحة التنفيذية لنظام الرقابة على الاستخدامات النووية والإشعاعية",
+    "source_url": "https://nrrc.gov.sa/media/uxdc1qek/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9.pdf",
+    "text_kind": "pdf text layer",
+    "articles": 0,
+    "text_chars": 29245,
+    "note": "existing (held before); art 1 definition names the ER of the Nuclear and Radiological Control Law"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 1, 5, 6(10), 8, 13: classification decisions, board appointments, rewards, fees, CEO appointment, auditor",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "fallow-land-distribution-law": {
+  "title": "نظام توزيع الأراضي البور",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/fallow-land-distribution-law-er.json",
+    "title": "اللائحة التنفيذية لنظام توزيع الأراضي البور لعام 1388هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6InlibVhEZFh2cWQybkZrV3FTcGNOWkE9PSIsInZhbHVlIjoicXVmdWhzQkVabHowWFNxWEpGZ3VGdz09IiwibWFjIjoiNTQxZTVkNGNiZGU1OTc3ZmY2MGYwYzllZGEzMWQwMzQ4Y2ZiNDY4MDRiYTk2YTdmYzA0NWFmYzJlNWU5M2ZlZiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 31733
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/fallow-land-distribution-law-er-amend-1400.json",
+    "title": "تعديل بعض مواد اللائحة التنفيذية لنظام توزيع الأراضي البور لعام 1388هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkFrOUVoMTdGbktEQWVyVE12cGpWU1E9PSIsInZhbHVlIjoiZ2RBdVU2MVRpWDRCdmZjOGI2V3EzZz09IiwibWFjIjoiNTU1NGM1N2E0OGFkNjQwY2FmYmNkMjA5MGQ4YzBhNjQxNDZmNzNkZmY1MmMyZjU2MWI2YWM1YTQ4Y2JmYTVhNCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 2031
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 2, 3, 5, 8, 9, 10: distribution, exemption, committee, cancellation, ownership and ruling decisions",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named (individual case decisions)"
+   }
+  ]
+ },
+ "nuisance-and-hazardous-activities-law": {
+  "title": "نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/nuisance-and-hazardous-activities-law-er.json",
+    "title": "اللائحة التنفيذية الأساسية لنظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة لعام 1425هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImFBaTh1bmlKY1RSWWR2Tko2aGIwbXc9PSIsInZhbHVlIjoiUDAvZzZhSzcwZUZaMkFQQU1BOTFNUT09IiwibWFjIjoiZTc4NzY0MzE5OWViMGQwMzQxMTE2MDVkN2ZlNWM5ZTYxNWRiNmFmNTVlMTFhZDFhMDcwNTZjMGZhZDZkYzI0MyIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 4
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/dec-693-1441-12.json",
+    "title": "تعديل المادة الثامنة من نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة لعام 1423هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjUxWXZIL0ZsKzRNeUg5ZnlKNHMxT3c9PSIsInZhbHVlIjoiSW4zdWl5MGFwQkdQV2lqQXZGNFZuUT09IiwibWFjIjoiMzMyYzliMjgzMzhmZWZiMzgwNTFlZjc1NDA1NGE5NWJkMThmYTg3Y2M5ODk5M2E5OWJiM2YyZDVjYzQxMDRiMiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 12213,
+    "note": "existing (held before); art 8 amendment CoM 693/1441"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 7: referral to prosecution by Interior Minister decision",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "tourist-timeshare-law": {
+  "title": "نظام المشاركة بالوقت فى الوحدات العقارية السياحية",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/tourist-timeshare-law-er.json",
+    "title": "اللائحة التنفيذية المعدلة لنظام المشاركة بالوقت في الوحدات العقارية السياحية لعام 1436هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Im5VcTZLZHhIOHk3dGdwa0ZpVXFlZGc9PSIsInZhbHVlIjoiT0h0YnhtbmdiQlpPaUNBaEpwZ3dyUT09IiwibWFjIjoiZmEzZGIyY2I0MGMxYTgxMjc5MmM2ZTA2ZDU0MGU5NTNjMjYyMTAyMjlkZmYxODQ3N2NlMzhiNzUwZmE0YTNjOCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 35
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/dec-96-1442-4.json",
+    "title": "تعديل المادة الأولى من نظام المشاركة بالوقت في الوحدات العقارية السياحية لعام 1424هـ، وإحلال كلمة (الوزارة) محل كلمة (الهيئة) أينما وردت في النظام",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkJtV2tTdzRreE5wdC9BSmxGRFBacGc9PSIsInZhbHVlIjoiOElnWnRvSkhhT0pkWkJiaHZOU3lRdz09IiwibWFjIjoiN2Y0MzRiOWNlMDljMWYyODg1MGEyN2JiNjZjOTlkNWEzZDc2ZTEwYTVjY2YxMTIzNmQ5NGNkN2M4ZTVjMmNkZSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 3094,
+    "note": "existing (held before); art 1 amendment CoM 96/1442"
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/tourist-timeshare-law-fees-decision.json",
+    "title": "المقابل المالي للخدمات التي تقدمها وزارة السياحة",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkdLTGx1citaQkF5UC9FMzJITnNQcVE9PSIsInZhbHVlIjoiNXR5eXJNNXdqWElFRklmeU1tVTRFdz09IiwibWFjIjoiN2E3MTZmMjc0OThhMGY3ODBmZDVjMGM5MDczNDBiMTMwNTJkZGRjYmM4ZTYzNmEzZWRlYmZiOTI0MDlmMzAwOCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 8059,
+    "note": "doubtful match for art 12(4); غير سارية"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 9: appointment of inspectors by the secretary-general",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "cash-and-valuables-transport-law": {
+  "title": "نظام مزاولة نقل النقود والمعادن الثمينة والمستندات ذات القيمة",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/cash-and-valuables-transport-law-er.json",
+    "title": "اللائحة التنفيذية لنظام نقل النقود والمعادن الثمينة والمستندات ذات القيمة لعام 1433هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6InQ3NlVKdVY3VHBmYXB6M0I0TjE4d0E9PSIsInZhbHVlIjoieWlJK0NDbkUyQWdsd2FQTTNaNCtJQT09IiwibWFjIjoiMWIwZTk2YWRjMjFjOTAxMGJhYjE5YmM2MDA1NzQ4NDg2OTBkYWU5MzMzOTdkNDUwNjUxY2YzNzViMmQ5NjNjZCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 22
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 4 licence approvals; art 11 weapons as set by Interior Minister",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "general-audit-bureau-law": {
+  "title": "نظام ديوان المراقبة العامة",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/boe-all/boe-general-court-of-audit-oversight-regulation.json",
+    "title": null,
+    "source_url": null,
+    "text_kind": null,
+    "articles": 9,
+    "note": "existing (held before, BOE); art 9(4) special oversight rules"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 9(5), art 18, art 29 (assignments, waiver of violations, full-time allowance) and the unnumbered amendment notes",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named; no CoM decision on بدل تفرغ found in NCAR (only بدل طبيعة عمل decisions, a different allowance)"
+   }
+  ]
+ },
+ "expenditure-efficiency-and-government-projects-authority-organization": {
+  "title": "هيئة كفاءة الإنفاق والمشروعات الحكومية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "art 8 'اللوائح' for staff and experts",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search"
+    ],
+    "reason": "organizational instrument; internal regulations not published"
+   },
+   {
+    "kind": "decision",
+    "what": "arts 7, 8, 13 board decisions",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "health-surveillance-at-points-of-entry-law": {
+  "title": "نظام المراقبة الصحية في منافذ الدخول",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "اللائحة التنفيذية لنظام المراقبة الصحية في منافذ الدخول (MOH, art 27)",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search",
+     "moh.gov.sa rules page",
+     "web search (official sites)"
+    ],
+    "reason": "not online on an official site (NCAR lists only the law)"
+   }
+  ]
+ },
+ "decision-mc-39d479e590": {
+  "title": "نظام المعاملات التجارية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "لائحة السجلات المحاسبية (art 271) and committee under art 47",
+    "searched": [
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search",
+     "mc.gov.sa decisions already held (law only)"
+    ],
+    "reason": "not yet issued: law issued by م/132 on 1448/05/21; regulation due within 180 days of publication"
+   },
+   {
+    "kind": "decision",
+    "what": "art 47 committee rules; arts 176, 212 Minister of Justice deposit/protest procedures",
+    "searched": [
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search"
+    ],
+    "reason": "not yet issued (law published 1448)"
+   }
+  ]
+ },
+ "institute-of-diplomatic-studies-law": {
+  "title": "نظام معهد الدراسات الدبلوماسية",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/institute-of-diplomatic-studies-law-er.json",
+    "title": "لائحة الصلاحيات بالمعهد الدبلوماسي لعام 1404هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkVOVklkZVpvdEgxMWtHSlc1QjBnN3c9PSIsInZhbHVlIjoialp5SGhxNTE4WVRZVUhLdllIN0VZZz09IiwibWFjIjoiYTc5MTJhNzA1YWNlMzIxYTI0Zjg2MmY0OWE3MzM0YTNjZjYwNTJhODBmNzE3NThhMjgwZmQ5YzVhZjhmZDhiYSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 9444
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 4 amending CoM decisions 197/1417 and 19/1419",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan) (searched by number and date)"
+    ],
+    "reason": "amending instruments; amended text already in the BOE law text; not in NCAR catalogue"
+   },
+   {
+    "kind": "decision",
+    "what": "arts 6, 8 council decisions",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "anti-concealment-law-1425": {
+  "title": "نظام مكافحة التستر1425هـ",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/anti-concealment-law-1425-er.json",
+    "title": "اللائحة التنفيذية لنظام مكافحة التستر لعام 1426هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkhJL2JyMlIzMFZqUTBNT05JSVJQc1E9PSIsInZhbHVlIjoiKzArM2xJTDArQVhrNGVpbERWMmgwZz09IiwibWFjIjoiNTA1MTM3NTcwYmUyNTA2NDVjNGJlZjBhNGM2MDAyMjY2YjZiY2Y0MDgwNDk1MWIzMmM4OGMyMjFhOTUzZGMxYSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 16,
+    "note": "غير سارية, like the law"
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/anti-concealment-law-1425-staff-rewards.json",
+    "title": "صرف مكافأة سنوية لأعضاء الضبط العاملين على تطبيق أحكام نظام مكافحة التستر بالشروط الواردة في القرار",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImxYdnNvSUFSdXJ5enVCeVRxSDNPQ2c9PSIsInZhbHVlIjoiZGF2aStIcnJRYlB2bXdZZlExKy9mdz09IiwibWFjIjoiMjY3NzM0M2E2MTI5NDJjOWEwNmJmZTY3ZDdiOTRmODAxYzU3NzJlODFiNGM0M2RmZDkzZDZjMTYyOGIwN2IzMiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 1725
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 9 informant rewards by minister decision",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named (case-by-case awards)"
+   }
+  ]
+ },
+ "adult-education-and-literacy-law": {
+  "title": "نظام تعليم الكبار ومحو الأمية في المملكة العربية السعودية",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/moe/adult-education-and-literacy-law-er.json",
+    "title": "اللائحة التنفيذية لنظام تعليم الكبار ومحو الأمية في المملكة العربية السعودية",
+    "source_url": "https://moe.gov.sa/media/uploads/fb/fb2035770f623149957b3d5e38e74cd5bec3c5760d73ae3e54a399567582528f.pdf",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 51
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 5, 14 CoM decisions (extra resources, extension)",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named"
+   }
+  ]
+ },
+ "national-industries-protection-law": {
+  "title": "نظام حماية وتشجيع الصناعات الوطنية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 4, 5, 8, 11 minister / CoM decisions",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named; NCAR marks the law غير سارية (repealed by the GCC Unified Industrial Regulation, NCAR decision 9994/1435)"
+   }
+  ]
+ },
+ "imams-muezzins-and-mosque-servants-law": {
+  "title": "نظام الأئمة والمؤذنين وخدم المساجد",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/imams-muezzins-and-mosque-servants-law-supplementary.json",
+    "title": "الأحكام المتممة لنظام الأئمة والمؤذنين وخدم المساجد لعام 1392هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjdCWWNBQmdXTHlSdTQ0N2RsYjlDa2c9PSIsInZhbHVlIjoiTy9pd2FUaExMeWN2aXpUaWJGb1pmZz09IiwibWFjIjoiYjg5Y2JjODgwNGFlZDNiNDExNThiMDYxZjk0NDc0MTFiNjBlMmMzMmNhZWQ4MTZkY2FjMmQ2NzlhYTQ0NjQxNSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 4255
+   },
+   {
+    "kind": "decision",
+    "path": "raw/regulations/ncar/imams-muezzins-and-mosque-servants-law-rewards-1432.json",
+    "title": "مكافأة الأئمة والمؤذنين وخدم المساجد لعام 1432هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImtIc3k4OTJKQlMySmtHYjc4NWYxdmc9PSIsInZhbHVlIjoieWQ1Vm5yRGtGZjV6bkZvR0hRdk9yQT09IiwibWFjIjoiMDQ3ZTdiYzcwZDc3NDkwOWY3NDhlYjcyN2FkMWRlOWUwNTgzYTcyN2NiMmE5ZDg0YjQzMDkzMThmZmE3ZWUyMCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 382
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 27 التعليمات of the Minister of Hajj and Awqaf; arts 10, 19 appointment and penalty decisions",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search",
+     "web search (official sites)"
+    ],
+    "reason": "instructions not found online; arts 10, 19 are generic powers"
+   }
+  ]
+ },
+ "non-profit-training-units-rules": {
+  "title": "القواعد التنظيمية الخاصة بإنشاء وحدات التدريب غير الربحية في مجال التدريب التقني والمهني",
+  "found": [
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/dec-107-1410.json",
+    "title": "لائحة الجمعيات والمؤسسات الخيرية لعام 1410هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImlKbER5MDRrUkwxSTJnN3BYVDArMVE9PSIsInZhbHVlIjoicGlqUjBRVWU5V2Fxbm43R0lRV1MvUT09IiwibWFjIjoiZjMyZGM1Y2IxMGRmN2Q4NzI0YjhkNmFhYzE1NTQwMzA0NzE4YmZmNmFjMzI5MTZiNmE1OTBlODc2MGRhOTEwYyIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 22,
+    "note": "existing (held before); لائحة الجمعيات والمؤسسات الخيرية 1410 named in art 13"
+   },
+   {
+    "kind": "rules",
+    "path": "raw/regulations/ncar/non-profit-training-units-rules-charities-exec-rules.json",
+    "title": "القواعد التنفيذية للائحة الجمعيات والمؤسسات الخيرية لعام 1433هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6InNtelhKQVVaRmJpM1hKT2pGcjQ3MXc9PSIsInZhbHVlIjoiZXl6ME1NdXRyMGFHMVFPTlRDdllpUT09IiwibWFjIjoiMjE3ZWMzNjg2N2U3ZDQ4ZjIxZmQ2Y2M0MjE2ZTk4MmE4NjE1MTFlZDIzYTMzNTBjOTFjZTI5YTAzOTc4MDRlMCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 69,
+    "note": "غير سارية"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 7, 11 governor/minister decisions (licensing, liquidation)",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named (individual decisions)"
+   }
+  ]
+ },
+ "nuclear-damage-civil-liability-law": {
+  "title": "نظام المسؤولية المدنية عن الأضرار النووية",
+  "found": [],
+  "not_found": [
+   {
+    "kind": "executive_regulation",
+    "what": "اللائحة (NRRC, art 29)",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)",
+     "uqn.gov.sa search",
+     "nrrc.gov.sa legal framework and technical regulations pages",
+     "web search (official sites)"
+    ],
+    "reason": "not published: NRRC lists only the law"
+   }
+  ]
+ },
+ "water-resources-conservation-law": {
+  "title": "نظام المحافظة على مصادر المياه",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/water-resources-conservation-law-er.json",
+    "title": "اللائحة التنفيذية لنظام المحافظة على مصادر المياه لعام 1409هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkpjM0dlcExjdktmSWpza3lDVWRPU3c9PSIsInZhbHVlIjoiQWlKRGpNSGUrOHBBMUVBZUUveDE5dz09IiwibWFjIjoiYzdhZTBmNjNhMDA1NWI3ZDE3ZmNkYjYwNjU1NDIyMTQwZTM0ZDg2ZWQ1YzJhYjkxZjJmNTAyMTQ4YTg4MDVhZCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 8,
+    "note": "غير سارية, like the law"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "art 3 priorities; art 11 penalties and Interior/Agriculture procedures",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "generic power; no specific instrument named; no separate procedures instrument found; law is لاغي (replaced by the Water Law 1441)"
+   },
+   {
+    "kind": "decision",
+    "what": "amendments of the 1409 ER (NCAR 489/2, 738/2, 498/1, 152/1)",
+    "searched": [
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "found in NCAR but not saved (all غير سارية); listed in the ER note"
+   }
+  ]
+ },
+ "commercial-pledge-law-1424": {
+  "title": "نظام الرهن التجاري",
+  "found": [
+   {
+    "kind": "executive_regulation",
+    "path": "raw/regulations/ncar/commercial-pledge-law-1424-er.json",
+    "title": "اللائحة التنفيذية لنظام الرهن التجاري المعدلة لعام 1431هـ",
+    "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Im5WdzUxMFE3cEluOUZUaE03bmY1UkE9PSIsInZhbHVlIjoic3pLcHBnbnR5Qmt4QkJMYnpwaENzQT09IiwibWFjIjoiYzY4MDJjYjllNDAwZGIxOWMwYWJiMWQ2NTA0N2ZhNDUzZjUyOGRmOTA3MGNkYTdmZjg2ZjYwYzA2OTA3NDlhNiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+    "text_kind": "ocr (tesseract 5.4 ara, tessdata_best, 300 dpi)",
+    "articles": 0,
+    "text_chars": 8534,
+    "note": "غير سارية, like the law"
+   }
+  ],
+  "not_found": [
+   {
+    "kind": "decision",
+    "what": "arts 2, 15 amending CoM decision 358/1432",
+    "searched": [
+     "laws.boe.gov.sa law page (no regulation linked)",
+     "NCAR catalogue (ncar-catalog.json title scan)"
+    ],
+    "reason": "amending instrument; text in BOE law text; law is لاغي"
+   }
+  ]
+ }
+}

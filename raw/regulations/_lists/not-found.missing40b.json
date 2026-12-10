@@ -1,0 +1,194 @@
+[
+ {
+  "parent": "sharia-judiciary-responsibilities-law",
+  "title": "نظام تركيز مسؤوليات القضاء الشرعي",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 69(c): minister's decision forming the officiants' penalties committee not published separately; generic power; no specific instrument named (the officiants rules of art 69(a) were found and saved)"
+ },
+ {
+  "parent": "ports-harbours-and-lighthouses-law",
+  "title": "نظام الموانئ والمرافئ والمنائر البحرية",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "uqn.gov.sa site search"
+  ],
+  "reason": "art 1: per-port boundary decisions of the ministers of interior and communications; none located online"
+ },
+ {
+  "parent": "civil-service-council-law",
+  "title": "نظام مجلس الخدمة المدنية",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "web search (النظام الداخلي لمجلس الخدمة المدنية)"
+  ],
+  "reason": "art 8: the council's internal system and the internal system of the civil service bureau not published online; art 9(d): generic power; no specific instrument named"
+ },
+ {
+  "parent": "commercial-court-code",
+  "title": "النظام التجاري ( نظام المحكمة التجارية)",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "arts 122, 286: case-level decisions of the court council; generic power; no specific instrument named"
+ },
+ {
+  "parent": "petroleum-studies-and-research-centre-organization",
+  "title": "التنظيم الخاص بمركز الدراسات والبحوث البترولية",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 2: generic power (move of seat); no specific instrument named"
+ },
+ {
+  "parent": "petroleum-studies-and-research-centre-organization",
+  "title": "التنظيم الخاص بمركز الدراسات والبحوث البترولية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 8(4): refers to 'the regulations' in general; generic; no specific instrument named"
+ },
+ {
+  "parent": "trial-of-ministers-law",
+  "title": "نظام محاكمة الوزراء",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "arts 11, 14: case-level decisions of the Prime Minister; generic power; no specific instrument named"
+ },
+ {
+  "parent": "saudi-arabian-monetary-agency-law",
+  "title": "نظام النقد العربى السعودى",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 4: generic power of the Council of Ministers; no specific instrument named"
+ },
+ {
+  "parent": "legal-deposit-law",
+  "title": "نظام الإيداع",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "uqn.gov.sa site search",
+   "kfnl.gov.sa (sitemap, deposit and systems pages)",
+   "web search"
+  ],
+  "reason": "not published online"
+ },
+ {
+  "parent": "military-service-council-law",
+  "title": "نظام مجلس الخدمة العسكرية",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 10(d): generic power; no specific instrument named"
+ },
+ {
+  "parent": "bottled-water-export-controls",
+  "title": "ضوابط تصدير مياه الشرب المعبأة",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "mewa.gov.sa (web search site:mewa.gov.sa)"
+  ],
+  "reason": "art 1(a): the minister's export-cap determination is not published online (only press reports seen)"
+ },
+ {
+  "parent": "disability-care-law",
+  "title": "نظام رعاية المعوقين",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "web search"
+  ],
+  "reason": "art 3: the supreme council's engineering/architectural specifications not found online; law repealed (BOE: لاغي)"
+ },
+ {
+  "parent": "manuscript-heritage-protection-law",
+  "title": "نظام حماية التراث المخطوط في المملكة العربية السعودية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "uqn.gov.sa site search",
+   "kfnl.gov.sa (sitemap; ManuscriptHeritage.pdf holds only the law)",
+   "web search"
+  ],
+  "reason": "not published online"
+ },
+ {
+  "parent": "fine-to-imprisonment-substitution-law",
+  "title": "نظام استبدال الغرامة بالحبس",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 3: case-level decisions of the Minister of Interior; generic power; no specific instrument named"
+ },
+ {
+  "parent": "roads-and-buildings-law",
+  "title": "نظام الطرق والمباني",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 38(d): per-applicant decision of the examining body; generic power; no specific instrument named"
+ },
+ {
+  "parent": "king-fahd-national-library-law",
+  "title": "نظام مكتبة الملك فهد الوطنية",
+  "kind": "executive_regulation",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search",
+   "uqn.gov.sa site search",
+   "kfnl.gov.sa sitemap"
+  ],
+  "reason": "art 5: the council's internal regulation not published online"
+ },
+ {
+  "parent": "king-abdulaziz-public-library-law",
+  "title": "نظام مكتبة الملك عبد العزيز العامة",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 8: board meeting/decision procedure; generic power; no specific instrument named"
+ },
+ {
+  "parent": "impersonating-public-authority-penalties-law",
+  "title": "نظام عقوبات انتحال صفة رجل السلطة العامة",
+  "kind": "decision",
+  "searched": [
+   "laws.boe.gov.sa law page (issuing instruments only) + raw/boe-all/_index.json",
+   "NCAR catalogue (ncar-catalog.json) title search"
+  ],
+  "reason": "art 5: generic power; no specific instrument named"
+ }
+]
