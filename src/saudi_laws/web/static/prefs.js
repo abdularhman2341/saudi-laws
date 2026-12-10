@@ -1,6 +1,6 @@
 // تفضيلات القارئ: تُحفظ في جهازه فقط (localStorage)، ولا تُرسل إلى الخادم.
 (function () {
-  var KEYS = ['ts', 'recent', 'mine'], MAX = 8;
+  var KEYS = ['ts', 'recent', 'mine', 'theme'], MAX = 8;
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function recent() { try { return JSON.parse(get('recent')) || []; } catch (e) { return []; } }
@@ -74,6 +74,14 @@
     ml.hidden = !items.length; me.hidden = !!items.length;
   }
   renderMine();
+
+  // الوضع الليلي: يتبع الجهاز حتى يختار القارئ
+  var tb = document.getElementById('themebtn'), root = document.documentElement;
+  function isDark() { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : !!(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches); }
+  function paintTheme() { if (!tb) return; var d = isDark(); tb.setAttribute('aria-pressed', d ? 'true' : 'false'); tb.title = d ? 'الوضع النهاري' : 'الوضع الليلي'; tb.setAttribute('aria-label', tb.title); }
+  paintTheme();
+  if (tb) tb.addEventListener('click', function () { var t = isDark() ? 'light' : 'dark'; root.setAttribute('data-theme', t); set('theme', t); paintTheme(); paintForget(); });
+  document.addEventListener('prefs-cleared', function () { root.removeAttribute('data-theme'); paintTheme(); });
 
   // التذييل: امسح كل ما يحفظه هذا الجهاز
   var fg = document.getElementById('forget'), msg = document.querySelector('.forgot');
