@@ -492,7 +492,7 @@ details.chunk summary span { color: var(--ink-3); font-weight: 400; font-size: 1
 @media (max-width: 960px) {
   .jlayout { grid-template-columns: 1fr; gap: 28px; padding-top: 20px; }
   .jside { position: static; order: -1; }
-  .jacts { grid-template-columns: repeat(3, 1fr); }
+  .jacts { grid-template-columns: repeat(4, 1fr); }
   .jacts .btn { flex-direction: column; gap: 2px; justify-content: center; padding: 8px 6px; font-size: 14px; min-height: 60px; }
   .jacts .btn .lg { display: none; }
   .jacts .btn.wide { grid-column: 1 / -1; flex-direction: row; font-size: 16px; min-height: 48px; }
@@ -542,3 +542,6 @@ details.chunk summary span { color: var(--ink-3); font-weight: 400; font-size: 1
 @media (max-width: 900px) { .themebtn { order: 2; width: 40px; } .topin { gap: 4px 8px; } }
 @media (max-width: 480px) { .topnav a[href="/connect"] { display: none; } }
 .recent[hidden], .minelist[hidden], .empty[hidden] { display: none; }
+
+/* نص الحكم: صفة الطرف بجانب اسمه */
+.jtext .jlab { font-family: var(--sans); font-weight: 600; font-size: .88em; color: var(--ink-2); }

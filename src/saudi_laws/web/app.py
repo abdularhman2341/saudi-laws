@@ -33,6 +33,7 @@ from .. import quality
 from ..normalize import normalize, normalize_with_map, search_key
 from ..store import Store, article_num
 from . import inbox
+from . import judgment as jud
 from .ratelimit import RateLimitMiddleware
 
 HERE = Path(__file__).parent
@@ -452,7 +453,6 @@ async def article_page(request: Request):
                   amend_note=amend_note, cur_year=cur_year, orig_year=orig_year)
 
 
-_JHEAD = re.compile(r"^[^.،؛:]{2,40}:$")
 
 
 _CITE_AT = re.compile(r"(?:ال|لل|بال|وال|وبال|فال)?(?:مادة|مواد)\s")
@@ -480,24 +480,28 @@ def _cite_spans(line: str, cites: list[dict]) -> list[tuple[int, int, dict]]:
     return sorted(spans, key=lambda x: x[0])
 
 
+def _linked(line: str, cites: list[dict]) -> str:
+    html, pos = [], 0
+    for a, b, c in _cite_spans(line, cites):
+        href = f"/law/{quote(c['law'])}" + (f"/{quote(str(c['num']))}" if c.get("num") else "")
+        html.append(str(escape(line[pos:a])) + f'<a class="cite" href="{href}">{escape(line[a:b])}</a>')
+        pos = b
+    html.append(str(escape(line[pos:])))
+    return "".join(html)
+
+
 def jblocks(text: str | None, cites: list[dict] | None = None) -> Markup:
-    """Judgment text → paragraphs; a short line that ends with a colon («الوقائع:»، «الأسباب:») is a heading.
+    """Judgment text → paragraphs (see judgment.blocks): «الوقائع»، «الأسباب»، «نص الحكم» and other short lines
+    ending with a colon are headings, a party label stays on one line with the name.
     Mentions of the articles the judgment cites become links to those articles."""
     out = []
-    for line in (text or "").split("\n"):
-        line = line.strip()
-        if not line:
-            continue
-        if _JHEAD.match(line):
-            out.append(f"<h3>{escape(line[:-1].strip())}</h3>")
-            continue
-        html, pos = [], 0
-        for a, b, c in _cite_spans(line, cites or []):
-            href = f"/law/{quote(c['law'])}" + (f"/{quote(str(c['num']))}" if c.get("num") else "")
-            html.append(str(escape(line[pos:a])) + f'<a class="cite" href="{href}">{escape(line[a:b])}</a>')
-            pos = b
-        html.append(str(escape(line[pos:])))
-        out.append("<p>" + "".join(html) + "</p>")
+    for kind, label, body in jud.blocks(text):
+        if kind == "head" or (kind == "label" and not body and not jud.PARTY.match(label)):
+            out.append(f"<h3>{escape(label)}</h3>")
+        elif kind == "label":
+            out.append(f'<p><b class="jlab">{escape(label)}:</b>{" " + _linked(body, cites or []) if body else ""}</p>')
+        else:
+            out.append("<p>" + _linked(body, cites or []) + "</p>")
     return Markup("".join(out))
 
 
@@ -538,6 +542,26 @@ async def judgment_download(request: Request):
     name = f"judgment-{p.get('judgment_no') or 'moj'}.txt"
     return Response(body.encode("utf-8"), media_type="text/plain; charset=utf-8",
                     headers={"Content-Disposition": f'attachment; filename="{name}"', "Cache-Control": "public, max-age=600"})
+
+
+async def judgment_word(request: Request):
+    p = _precedent(request.path_params["pid"])
+    if not p or not p.get("judgment_text"):
+        return not_found(request, "الحكم")
+    for c in p["cites"]:
+        t = SITE.rows("SELECT title FROM laws WHERE slug=?", (c["law"],))
+        c["law_title"] = quality.display_title(t[0]["title"]) if t else c["law"]
+        if c.get("num"):
+            lab = SITE.rows("SELECT label FROM articles WHERE law=? AND num=?", (c["law"], c["num"]))
+            c["label"] = article_label({"label": lab[0]["label"] if lab else "", "num": c["num"]})
+    page = str(request.url).rsplit("/word", 1)[0]
+    if request.url.hostname not in ("localhost", "127.0.0.1", "testserver"):
+        page = page.replace("http://", "https://", 1)
+    name = "حكم " + (p.get("judgment_no") or p["id"]) + ".docx"
+    return Response(jud.word(p, hijri, page, ar),
+                    media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    headers={"Content-Disposition": f"attachment; filename=\"judgment-{quote(p['id'])}.docx\"; filename*=UTF-8''{quote(name)}",
+                             "Cache-Control": "public, max-age=600"})
 
 
 async def judgment_page(request: Request):
@@ -787,7 +811,7 @@ def web_routes() -> list:
         Route("/", home), Route("/laws", laws_index), Route("/search", search),
         Route("/law/{slug}", law_page), Route("/law/{slug}/{num}", article_page),
         Route("/law/{slug}/{num}/judgments", article_judgments),
-        Route("/judgment/{pid}", judgment_page), Route("/judgment/{pid}/download", judgment_download), Route("/judgments", judgments_index),
+        Route("/judgment/{pid}", judgment_page), Route("/judgment/{pid}/download", judgment_download), Route("/judgment/{pid}/word", judgment_word), Route("/judgments", judgments_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
         Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),
