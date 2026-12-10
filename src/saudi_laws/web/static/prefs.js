@@ -96,3 +96,5 @@
     if (msg) msg.textContent = 'مُسح. لم يعد هذا الجهاز يحفظ حجم الخط ولا ما قرأته ولا أنظمتك.';
   });
 })();
+// زر «اطبع أو احفظ PDF» في صفحات المادة والنظام
+document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-print]')) window.print(); });

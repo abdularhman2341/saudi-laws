@@ -84,7 +84,8 @@ def find_delegations(law: str | None = None, status: str | None = None, delegate
 @mcp.tool()
 def find_precedents(law: str, article: str | None = None, court: str | None = None, limit: int = 20, offset: int = 0) -> list[dict]:
     """Published judgments (MoJ judgments portal) citing a law, or one article of it, newest first.
-    court: part of the court name, e.g. «التجارية». Each row has the citing passage (quote). Citations are matched
+    court: part of the court name, e.g. «التجارية», or a case type (case_type: تجارية، عمالية، أحوال شخصية، جزائية،
+    عامة، إدارية، تحكيم), read from the judgment's own text because the portal's court name is sometimes wrong. Each row has the citing passage (quote). Citations are matched
     automatically from the judgment text and not reviewed by a person."""
     return store().find_precedents(law, article, court, limit, offset)
 
@@ -100,7 +101,7 @@ SCHEMA = """laws(slug, title, kind law|executive_regulation|rules|decision|agree
 articles(law→laws.slug, num, seq, label, text, current_text, status, amendments JSON)
 delegations(id, law, num, phrase, sentence, delegate, instrument, status detected|linked|verified|not_issued, target_law, target_article)
 links(from_law, from_num, to_law, to_num, relation implements|related, status linked|verified)
-precedents(id, court, case_no, judgment_no, date_hijri, publication, principle, summary, source_url)
+precedents(id, court, case_no, judgment_no, date_hijri, publication, principle, summary, source_url, case_type, listed_as, level)
 precedent_cites(precedent→precedents.id, law, num, relation, quote)
 amendment_refs(law, num, note, kind rd|cm, number, date, target)
 articles_fts(law, num, key)  -- FTS5 over normalised text: WHERE articles_fts MATCH '"كلمة"*'"""

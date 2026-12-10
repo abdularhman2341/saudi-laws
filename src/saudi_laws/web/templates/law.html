@@ -17,8 +17,8 @@
     <div><dt>الحالة</dt><dd><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd></div>
     {% if law.instruments %}<div><dt>صدر</dt><dd>{{ law.instruments[0]|issued }}</dd></div>{% elif law.issued_hijri %}<div><dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd></div>{% endif %}
     {% if not as_text and arts|length > 1 %}<div><dt>المواد</dt><dd>{{ arts|length|ar }}{% if amended %}، منها {{ amended|ar }} معدّلة{% endif %}{% if repealed %} و{{ repealed|ar }} ملغاة{% endif %}</dd></div>{% endif %}
-    {% if under %}<div><dt>ما صدر تحته</dt><dd><a href="#h-under">{{ under|length|ar }} لائحة وقرارًا</a></dd></div>{% endif %}
-    {% if jn %}<div><dt>طبّقته المحاكم</dt><dd><a href="/judgments?law={{ law.slug|url }}">{{ jn|ar }} حكمًا</a></dd></div>{% endif %}
+    {% if under %}<div><dt>ما صدر تحته</dt><dd><a href="#h-under">{{ under|length|lawaeh }}</a></dd></div>{% endif %}
+    {% if jn %}<div><dt>طبّقته المحاكم</dt><dd><a href="/judgments?law={{ law.slug|url }}">{{ jn|ahkam }}</a></dd></div>{% endif %}
     <div><dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd></div>
   </dl>
   <div class="notes">
@@ -32,7 +32,7 @@
     <h2 id="h-idx">النص</h2>
     <div class="sheet">
       <div class="text">{% for f in full %}{% if full|length > 1 and f.label %}<h3 class="sub">{{ f.label }}</h3>{% endif %}{{ f.text|paras }}{% endfor %}</div>
-      <div class="sheetbar"><a class="btn sec" href="/report?law={{ law.slug|url }}&page={{ request.url.path|url }}">بلّغ عن خطأ في هذا النص</a>
+      <div class="sheetbar"><a class="btn sec" href="/report?law={{ law.slug|url }}&page={{ request.url.path|url }}">بلّغ عن خطأ في هذا النص</a><button class="btn sec" type="button" data-print><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>اطبع أو احفظ بصيغة PDF</button>
         <div class="tsize" role="group" aria-label="حجم خط النص"><span class="tslab">الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div></div>
     </div>
   {% else %}

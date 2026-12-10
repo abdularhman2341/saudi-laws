@@ -222,6 +222,8 @@ STATUS_LABEL = {"جاري العمل على النظام": "قيد التحدي�
 env.filters["st"] = lambda v: STATUS_LABEL.get(v, v)
 env.filters["lab"] = article_label
 env.filters["mawad"] = lambda n: count_noun(int(n or 0), "مادة واحدة", "مادتان", "مواد", "مادة")
+env.filters["ahkam"] = lambda n: count_noun(int(n or 0), "حكم واحد", "حكمان", "أحكام", "حكمًا")
+env.filters["lawaeh"] = lambda n: count_noun(int(n or 0), "لائحة أو قرار واحد", "لائحتان أو قراران", "لوائح وقرارات", "لائحةً وقرارًا")
 
 
 def render(request: Request, name: str, status: int = 200, cache: int = 600, **ctx) -> HTMLResponse:
@@ -242,9 +244,10 @@ async def home(request: Request):
     return render(request, "home.html", recent=recent_judgments(6))
 
 
-def recent_judgments(n: int, court: str = "", law: str = "", q: str = "", offset: int = 0) -> list[dict]:
-    """Newest judgments, each with the first article it cites."""
-    sql = """SELECT p.id, p.court, p.date_hijri, c.law, c.num, c.quote, l.title AS law_title, a.label
+def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset: int = 0) -> list[dict]:
+    """Newest judgments, each with the first article it cites (if any) and the opening of its facts."""
+    sql = """SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri, c.law, c.num, c.quote,
+                    l.title AS law_title, a.label
              FROM precedents p
              LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
              LEFT JOIN laws l ON l.slug=c.law LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
@@ -256,12 +259,12 @@ def recent_judgments(n: int, court: str = "", law: str = "", q: str = "", offset
         args.append(law)
         sql += " AND c.law IS NOT NULL"
     sql = sql.replace("{lawf}", lawf)
-    if court:
-        sql += " AND p.court LIKE ?"
-        args.append(f"%{court}%")
+    if kind:
+        sql += " AND p.case_type=?"
+        args.append(kind)
     if q:
-        sql += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?)"
-        args.append(f"%{q}%")
+        sql += " AND (p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
+        args += [f"%{q}%", f"%{q}%"]
     sql += " ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"
     args += [n, offset]
     rows = SITE.rows(sql, args)
@@ -271,21 +274,41 @@ def recent_judgments(n: int, court: str = "", law: str = "", q: str = "", offset
     return rows
 
 
-COURT_TYPES = [("", "كل المحاكم"), ("التجارية", "التجارية"), ("العامة", "العامة"), ("العمالية", "العمالية"),
-               ("الأحوال الشخصية", "الأحوال الشخصية"), ("الجزائية", "الجزائية")]
+# Case types in the order the tabs show them. The type is read from the judgment's own text (classify.py),
+# because the MoJ portal files some commercial judgments under labor, personal status or criminal courts.
+CASE_TYPES = ["تجارية", "عامة", "عمالية", "أحوال شخصية", "جزائية", "إدارية", "تحكيم"]
+_OLD_COURT = {"التجارية": "تجارية", "العامة": "عامة", "العمالية": "عمالية", "الأحوال الشخصية": "أحوال شخصية",
+              "الجزائية": "جزائية", "الإدارية": "إدارية"}
+_type_counts: dict | None = None
+
+
+def case_type_counts() -> dict[str, int]:
+    global _type_counts
+    if _type_counts is None:
+        _type_counts = {r["case_type"]: r["n"] for r in SITE.rows(
+            "SELECT case_type, count(*) n FROM precedents WHERE case_type IS NOT NULL GROUP BY case_type")}
+        _type_counts[""] = SITE.rows("SELECT count(*) n FROM precedents")[0]["n"]
+    return _type_counts
 
 
 async def judgments_index(request: Request):
-    court = request.query_params.get("court", "")
+    kind = request.query_params.get("type", "")
+    old = request.query_params.get("court", "")
+    if old and not kind:
+        kind = _OLD_COURT.get(old, old if old in CASE_TYPES else "")
+    if kind not in CASE_TYPES:
+        kind = ""
     law = request.query_params.get("law", "")
     q = request.query_params.get("q", "").strip()[:100]
     page = max(1, int(request.query_params.get("page", "1") or 1))
-    rows = recent_judgments(30, court, law, q, (page - 1) * 30)
+    rows = recent_judgments(30, kind, law, q, (page - 1) * 30)
     top_laws = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
                             GROUP BY c.law ORDER BY n DESC LIMIT 8""")
     law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
-    return render(request, "judgments_index.html", rows=rows, court=court, law=law, law_title=law_title, q=q,
-                  page=page, top_laws=top_laws, courts=COURT_TYPES, nav="judgments")
+    counts = case_type_counts()
+    tabs = [("", "كل الأحكام", counts.get("", 0))] + [(t, t, counts[t]) for t in CASE_TYPES if counts.get(t)]
+    return render(request, "judgments_index.html", rows=rows, kind=kind, law=law, law_title=law_title, q=q,
+                  page=page, top_laws=top_laws, tabs=tabs, nav="judgments")
 
 
 async def laws_index(request: Request):
@@ -519,6 +542,8 @@ def _precedent(pid: str) -> dict | None:
 
 def judgment_header(p: dict) -> list[str]:
     lines = [f"حكم {p['court']}"]
+    if p.get("case_type"):
+        lines.append(f"نوع القضية: {p['case_type']}")
     if p.get("date_hijri"):
         lines.append(f"تاريخ الحكم: {hijri(p['date_hijri'])}")
     if p.get("judgment_no"):
@@ -568,6 +593,8 @@ async def judgment_page(request: Request):
     p = _precedent(request.path_params["pid"])
     if not p:
         return not_found(request, "الحكم")
+    if p["id"] != request.path_params["pid"]:     # a duplicate dropped on reload: send to the copy kept
+        return RedirectResponse(f"/judgment/{quote(p['id'])}", status_code=301)
     for c in p["cites"]:
         t = SITE.rows("SELECT title FROM laws WHERE slug=?", (c["law"],))
         c["law_title"] = t[0]["title"] if t else c["law"]
@@ -746,7 +773,7 @@ async def report(request: Request):
             return render(request, "thanks.html", kind="report", cache=0)
         details = str(form.get("details", "")).strip()
         if len(details) < 3:
-            return render(request, "report.html", error="اكتب لنا وش الخطأ باختصار.", form=form, cache=0, **ctx)
+            return render(request, "report.html", error="اكتب لنا ما الخطأ باختصار.", form=form, cache=0, **ctx)
         inbox.save("report", {
             "law": str(form.get("law", ""))[:120], "num": str(form.get("num", ""))[:40], "page": str(form.get("page", ""))[:300],
             "type": str(form.get("type", ""))[:40], "details": details[:5000], "email": str(form.get("email", ""))[:200],

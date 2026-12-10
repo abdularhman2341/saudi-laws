@@ -523,14 +523,41 @@ details.chunk summary span { color: var(--ink-3); font-weight: 400; font-size: 1
 .form .btn { justify-self: start; margin-top: 12px; }
 .hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
+/* الطباعة والحفظ PDF: الصفحة كاملة بألوان الورق مهما كان وضع الجهاز، دون شريط الموقع والأزرار.
+   كل حاوية تصير كتلة عادية بلا تمرير ولا تثبيت، حتى لا يقطع سفاري أو كروم أي جزء من النص. */
+@page { size: A4; margin: 16mm 14mm 18mm; }
+.printsrc { display: none; }
 @media print {
-  .top, .foot, .lawnav, .sheetbar, .jside .jacts, .skip, .endpager, .tsize, .vswitch, .pager { display: none !important; }
-  .docshell, .jlayout { display: block; }
-  .sheet { box-shadow: none; padding: 0; }
+  :root, :root[data-theme="dark"], :root:not([data-theme="light"]) {
+    --navy: #0f3b2e; --navy-2: #0f3b2e; --paper: #fff; --canvas: #fff; --canvas-2: #f3f5f4; --line: #cfd6d3; --line-2: #e3e8e6;
+    --ink: #000; --ink-2: #222; --ink-3: #444; --blue: #0d6b4d; --blue-tint: #eef5f1; --brand-ink: #0f3b2e;
+    --amber: #5a3a00; --amber-bg: #fff8e6; --amber-line: #e5c77a; --mark: #fff1a8; --ts: 1;
+    color-scheme: light;
+  }
+  html, body { height: auto !important; overflow: visible !important; background: #fff !important; color: #000; }
+  body { font-size: 11.5pt; }
+  .top, .foot, .skip, .themebtn, .lawnav, .lnpanel, .lntoggle, .sheetbar, .jacts, .tsize, .vswitch, .pager, .endpager, .tabs,
+  button, .lawsearch, .filterbox, .copied, a[href^="/report"], a[href^="/contribute"], .aside, .rail, form { display: none !important; }
+  .docshell, .docmain, .docin, .jlayout, .listpage, .jside, .container, main, section, .sheet, .fulltext, .art {
+    display: block !important; position: static !important; overflow: visible !important; max-height: none !important;
+    height: auto !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important;
+    box-shadow: none !important; transform: none !important;
+  }
+  .jhead, .pagehead, .lawhead { background: none !important; padding: 0 0 8pt !important; border: 0 !important; }
+  .sheet { padding: 0 !important; border: 0 !important; background: none !important; }
   .sheet::before { display: none; }
-  body { font-size: 12pt; }
-  .text { font-size: 13pt; line-height: 1.9; }
-  a { color: inherit; }
+  .text { font-size: 13pt !important; line-height: 1.85; }
+  .jside { margin-top: 14pt; }
+  .asidebox { border: 1px solid var(--line); background: none !important; break-inside: avoid; }
+  details > *:not(summary) { display: block !important; }
+  h1, h2, h3, .jpart { break-after: avoid; page-break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .art, .facts, .amendbox, .timeline li { break-inside: avoid-page; }
+  .art { break-inside: auto; }
+  a { color: inherit !important; text-decoration: none; }
+  .printsrc { display: block !important; margin-top: 18pt; padding-top: 8pt; border-top: 1px solid var(--line); font-size: 9.5pt; color: #444; direction: rtl; }
+  .printsrc span { direction: ltr; unicode-bidi: isolate; }
+}
 }
 
 /* زر الوضع الليلي */
@@ -545,3 +572,7 @@ details.chunk summary span { color: var(--ink-3); font-weight: 400; font-size: 1
 
 /* نص الحكم: صفة الطرف بجانب اسمه */
 .jtext .jlab { font-family: var(--sans); font-weight: 600; font-size: .88em; color: var(--ink-2); }
+
+/* نوع القضية في قوائم الأحكام وصفحة الحكم */
+.jtype { display: inline-block; margin-inline-end: 10px; padding: 1px 10px; border-radius: 999px; background: var(--canvas-2); color: var(--ink-2); font-size: 13px; font-weight: 500; }
+.jlisted { margin-top: 12px; max-width: 72ch; }

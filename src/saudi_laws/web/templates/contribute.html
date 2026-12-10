@@ -6,7 +6,7 @@
   <p>عندك حكم منشور، أو لائحة أو قرار ناقص، أو تصحيح؟ أرسله هنا. نراجع كل ما يصلنا، ولا يُنشر شيء قبل مراجعته.</p>
   {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
   <form method="post" action="/contribute" enctype="multipart/form-data" class="form">
-    <fieldset><legend>وش تبغى ترسل؟</legend>
+    <fieldset><legend>ماذا تريد أن ترسل؟</legend>
       {% for v, t in [('judgment','حكم قضائي'),('regulation','لائحة أو قرار ناقص'),('correction','تصحيح'),('idea','فكرة أو ملاحظة')] %}
       <label class="opt"><input type="radio" name="type" value="{{ v }}"{% if (form.get('type') or 'judgment') == v %} checked{% endif %}> {{ t }}</label>
       {% endfor %}

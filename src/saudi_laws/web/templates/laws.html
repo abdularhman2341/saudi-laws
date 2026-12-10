@@ -17,8 +17,8 @@
 </div></div>
 <main id="main" class="container" style="padding-block:28px 64px">
   <form role="search" class="filterbox" action="/search">
-    <label for="lq" class="sr">صفّ القائمة بجزء من الاسم</label>
-    <input id="lq" class="field" name="q" type="search" placeholder="صفّ {{ rows|length|ar }} {% if kind=='agreement' %}اتفاقية{% elif kind=='decision' %}قرارًا{% elif kind=='law' %}نظامًا{% else %}لائحة{% endif %} بجزء من الاسم" data-filter="lawlist" autocomplete="off">
+    <label for="lq" class="sr">ابحث في القائمة بجزء من الاسم</label>
+    <input id="lq" class="field" name="q" type="search" placeholder="ابحث في {{ rows|length|ar }} {% if kind=='agreement' %}اتفاقية{% elif kind=='decision' %}قرارًا{% elif kind=='law' %}نظامًا{% else %}لائحة{% endif %} بجزء من الاسم" data-filter="lawlist" autocomplete="off">
     <input type="hidden" name="kind" value="{{ kind }}">
     <button class="btn" type="submit">ابحث في النصوص</button>
   </form>
