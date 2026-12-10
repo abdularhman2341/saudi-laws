@@ -144,6 +144,7 @@ def main() -> None:
     pc.add_argument("dir")
     qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
     qd.add_argument("dir")
+    sub.add_parser("link-articles", help="point delegations at the regulation article that implements them (في تنفيذ أحكام، 3/1، Qadha editions)")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
     a = ap.parse_args()
@@ -160,6 +161,9 @@ def main() -> None:
         cmd_import_dir(Path(a.dir), a.fetched_at)
     elif a.cmd == "detect":
         cmd_detect(a.slug)
+    elif a.cmd == "link-articles":
+        from .reglinks import link
+        print(link(DATA))
     elif a.cmd == "link-regulations":
         cmd_link_regulations()
     elif a.cmd == "import-qadha":

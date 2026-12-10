@@ -7,9 +7,12 @@
     "sentence": "8 - أي مصدر آخر يصدر به قرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-rev-860-1432, reg-ncar-rev-901-1439"
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": "1/2"
+    },
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/2 under article 2"
   },
   {
     "id": "state-revenues-law/5/1",
@@ -22,9 +25,9 @@
     "status": "linked",
     "target": {
       "law": "state-revenues-law-implementing-regulations",
-      "article": null
+      "article": "1/5"
     },
-    "note": null
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/5 under article 5"
   },
   {
     "id": "state-revenues-law/6/1",
@@ -37,9 +40,9 @@
     "status": "linked",
     "target": {
       "law": "state-revenues-law-implementing-regulations",
-      "article": null
+      "article": "1/6"
     },
-    "note": null
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/6 under article 6"
   },
   {
     "id": "state-revenues-law/7/1",
@@ -49,9 +52,12 @@
     "sentence": "تضع الوزارة ـ مع الجهة ذات العلاقة ـ الإجراءات الكفيلة بتحصيل الإيرادات بما يضمن المحافظة والرقابة عليها، ولها أن تستعين في ذلك بالقطاع الخاص .",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-rev-860-1432, reg-ncar-rev-901-1439"
+    "status": "linked",
+    "target": {
+      "law": "state-revenues-law-implementing-regulations",
+      "article": "1/7"
+    },
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/7 under article 7"
   },
   {
     "id": "state-revenues-law/8/1",
@@ -64,9 +70,9 @@
     "status": "linked",
     "target": {
       "law": "state-revenues-law-implementing-regulations",
-      "article": null
+      "article": "1/8"
     },
-    "note": null
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/8 under article 8"
   },
   {
     "id": "state-revenues-law/9/1",
@@ -79,9 +85,9 @@
     "status": "linked",
     "target": {
       "law": "state-revenues-law-implementing-regulations",
-      "article": null
+      "article": "1/9"
     },
-    "note": null
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/9 under article 9"
   },
   {
     "id": "state-revenues-law/29/1",
@@ -94,8 +100,8 @@
     "status": "linked",
     "target": {
       "law": "state-revenues-law-implementing-regulations",
-      "article": null
+      "article": "1/29"
     },
-    "note": null
+    "note": "auto: Qadha edition prints state-revenues-law-implementing-regulations article 1/29 under article 29"
   }
 ]

@@ -10,9 +10,9 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "2"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 2 under article 4"
   },
   {
     "id": "anti-concealment-law/5/1",
@@ -46,9 +46,12 @@
     "sentence": "يتولى ضبط الجرائم والمخالفات المنصوص عليها في النظام موظفون من: الوزارة، ووزارة الشؤون البلدية والقروية، ووزارة الموارد البشرية والتنمية الاجتماعية، ووزارة البيئة والمياه والزراعة، والهيئة العامة للزكاة والدخل، والجهات المختصة الأخرى، يصدر بتسميتهم قرار من الوزير -بعد موافقة جهاتهم- وتكون لهم صفة الضبط الجنائي.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-mc-8e385018af, decision-uqn-old-07c13ad3bc, decision-mc-73458086e8, decision-uqn-old-c459046b93"
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": "3"
+    },
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 3 under article 6"
   },
   {
     "id": "anti-concealment-law/6/2",
@@ -61,9 +64,9 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "3"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 3 under article 6"
   },
   {
     "id": "anti-concealment-law/6/3",
@@ -76,9 +79,9 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "3"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 3 under article 6"
   },
   {
     "id": "anti-concealment-law/6/4",
@@ -88,9 +91,12 @@
     "sentence": "تصدر بقرار من مجلس الوزراء -بناءً على اقتراح من الوزير- قواعد منح مكافآت مالية للعاملين على كشف الجرائم والمخالفات المنصوص عليها في النظام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-mc-8e385018af, decision-uqn-old-07c13ad3bc, decision-mc-73458086e8, decision-uqn-old-c459046b93"
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": "3"
+    },
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 3 under article 6"
   },
   {
     "id": "anti-concealment-law/8/1",
@@ -103,9 +109,9 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "8"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 8 under article 8"
   },
   {
     "id": "anti-concealment-law/11/1",
@@ -145,9 +151,9 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "11"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 11 under article 14"
   },
   {
     "id": "anti-concealment-law/18/1",
@@ -157,9 +163,12 @@
     "sentence": "تمنح بقرار من الوزير مكافأة مالية لا تزيد على (30%) من الغرامة المحصلة عن أي جريمة أو مخالفة منصوص عليها في النظام لمن يبلغ عنها -من غير المختصين بتطبيق أحكام النظام- إذا قدم معلومات يصلح الاستناد إليها في البدء في التحقيق، وصدر حكم نهائي بثبوت الجريمة أو أصبح القرار نهائيًّا بثبوت المخالفة، ولم يكن ذاك المبلغ مدانًا فيها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-mc-8e385018af, decision-uqn-old-07c13ad3bc, decision-mc-73458086e8, decision-uqn-old-c459046b93"
+    "status": "linked",
+    "target": {
+      "law": "anti-concealment-law-implementing-regulations",
+      "article": "12"
+    },
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 12 under article 18"
   },
   {
     "id": "anti-concealment-law/18/2",
@@ -172,9 +181,9 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "12"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 12 under article 18"
   },
   {
     "id": "anti-concealment-law/19/1",
@@ -187,8 +196,8 @@
     "status": "linked",
     "target": {
       "law": "anti-concealment-law-implementing-regulations",
-      "article": null
+      "article": "18"
     },
-    "note": null
+    "note": "auto: Qadha edition prints anti-concealment-law-implementing-regulations article 18 under article 19"
   }
 ]

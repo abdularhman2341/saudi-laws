@@ -10,9 +10,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/1"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/1 under article 1"
   },
   {
     "id": "investment-law/4/1",
@@ -25,9 +25,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/4"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/4 under article 4"
   },
   {
     "id": "investment-law/6/1",
@@ -40,9 +40,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "8"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 8 under article 6"
   },
   {
     "id": "investment-law/7/1",
@@ -55,9 +55,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/7"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/7 under article 7"
   },
   {
     "id": "investment-law/7/2",
@@ -70,9 +70,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/7"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/7 under article 7"
   },
   {
     "id": "investment-law/9/1",
@@ -85,9 +85,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/9"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/9 under article 9"
   },
   {
     "id": "investment-law/11/1",
@@ -100,9 +100,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/11"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/11 under article 11"
   },
   {
     "id": "investment-law/11/2",
@@ -115,9 +115,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/11"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/11 under article 11"
   },
   {
     "id": "investment-law/11/3",
@@ -127,9 +127,12 @@
     "sentence": "تكوّن بقرار من الوزير لجنة -أو أكثر- لا يقل عدد أعضائها عن (ثلاثة)؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-0d341ffa4e, decision-uqn-old-238e57f00b"
+    "status": "linked",
+    "target": {
+      "law": "investment-law-implementing-regulations",
+      "article": "1/11"
+    },
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/11 under article 11"
   },
   {
     "id": "investment-law/11/4",
@@ -142,9 +145,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/11"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/11 under article 11"
   },
   {
     "id": "investment-law/11/5",
@@ -157,9 +160,9 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "1/11"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 1/11 under article 11"
   },
   {
     "id": "investment-law/12/1",
@@ -184,8 +187,8 @@
     "status": "linked",
     "target": {
       "law": "investment-law-implementing-regulations",
-      "article": null
+      "article": "37"
     },
-    "note": null
+    "note": "auto: Qadha edition prints investment-law-implementing-regulations article 37 under article 15"
   }
 ]
