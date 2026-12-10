@@ -49,7 +49,7 @@ def store() -> Store:
 @mcp.tool()
 def list_laws(query: str | None = None, kind: str | None = None) -> list[dict]:
     """List laws and instruments. query filters by title (Arabic, normalised).
-    kind: law | executive_regulation | decision."""
+    kind: law | executive_regulation | decision | agreement (international agreement the Kingdom is party to)."""
     return store().list_laws(query, kind)
 
 
@@ -95,7 +95,7 @@ def get_precedent(precedent_id: str) -> dict:
     return store().get_precedent(precedent_id) or {"error": f"no precedent '{precedent_id}'"}
 
 
-SCHEMA = """laws(slug, title, kind law|executive_regulation|rules|decision, issuer, status, issued_hijri, parent, source_url)
+SCHEMA = """laws(slug, title, kind law|executive_regulation|rules|decision|agreement, issuer, status, issued_hijri, parent, source_url)
 articles(law→laws.slug, num, seq, label, text, current_text, status, amendments JSON)
 delegations(id, law, num, phrase, sentence, delegate, instrument, status detected|linked|verified|not_issued, target_law, target_article)
 links(from_law, from_num, to_law, to_num, relation implements|related, status linked|verified)

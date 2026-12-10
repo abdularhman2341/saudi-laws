@@ -5,7 +5,7 @@
     <button type="button" class="lntoggle" aria-expanded="false" aria-controls="lnpanel">الفهرس</button>
   </div>
   <div class="lnpanel" id="lnpanel">
-    <a class="lnback" href="/laws{% if law.kind=='decision' %}?kind=decision{% elif law.kind!='law' %}?kind=executive_regulation{% endif %}">→ كل {{ {'law':'الأنظمة','decision':'القرارات'}.get(law.kind, 'اللوائح') }}</a>
+    <a class="lnback" href="/laws{% if law.kind in ('decision', 'agreement') %}?kind={{ law.kind }}{% elif law.kind!='law' %}?kind=executive_regulation{% endif %}">→ كل {{ KIND_PLURAL.get(law.kind, 'اللوائح') }}</a>
     {% if law.parent_law %}<a class="lnparent" href="/law/{{ law.parent_law.slug|url }}">تنفيذًا لـ{{ law.parent_law.title }}</a>{% endif %}
     <a class="lnname" href="/law/{{ law.slug|url }}">{{ law.title }}</a>
     <ul class="lnsec">

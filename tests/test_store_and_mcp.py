@@ -120,3 +120,15 @@ def test_apply_notes_partial_amendments():
         apply_notes("نص قديم طويل", ['عُدل صدر هذه المادة لتصبح بالنص الآتي: "يكون للهيئة رئيس..."'], "x")
     with pytest.raises(NotApplied):  # the note names the amending decree but not the wording
         apply_notes("نص", ["- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/9) وتاريخ 1397/3/24هـ."], "x")
+
+
+def test_international_agreements_get_their_own_kind():
+    from saudi_laws.kinds import is_international_agreement as agr, kind_of
+    assert agr("اتفاقية عامة للتعاون بين حكومتي المملكة وسلوفينيا")
+    assert agr("الموافقة على انضمام المملكة إلى اتفاقية الأمم المتحدة بشأن عقود البيع الدولي للبضائع")
+    assert agr("مذكرة تفاهم في مجال إدارة المياه")
+    assert not agr("الميثاق الاسترشادي للشركات العائلية السعودية")  # domestic
+    assert not agr("اللائحة التنفيذية للاتفاقية الدولية لمنع التلوث من السفن")  # a domestic regulation
+    assert not agr("نموذج اتفاقية مشارطة التحكيم العام")
+    assert kind_of({"kind": "decision", "title": "اتفاقية بين حكومتي المملكة وغانا في مجال خدمات النقل الجوي"}) == "agreement"
+    assert kind_of({"kind": "law", "title": "نظام العمل"}) == "law"
