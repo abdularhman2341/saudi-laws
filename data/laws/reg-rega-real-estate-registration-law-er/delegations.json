@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-rega-real-estate-registration-law-er/9/1",
+    "num": "9",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "أ -رقم وتاريخ قرار الهيئة بتحديد المنطقة العقارية.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-rega-real-estate-registration-law-er/32/1",
+    "num": "32",
+    "found_in": "text",
+    "phrase": "وتصدر الهيئة",
+    "sentence": "العقاري ،وتصدر الهيئة صك تسجيل الملكية بناء على ذلك.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-rega-real-estate-registration-law-er/45/1",
+    "num": "45",
+    "found_in": "text",
+    "phrase": "قرار الهيئة",
+    "sentence": "ب -رقم قرار الهيئة بإعلان المنطقة العقارية وتاريخه.",
+    "delegate": "authority",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

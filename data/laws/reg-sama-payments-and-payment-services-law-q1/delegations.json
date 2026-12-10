@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-sama-payments-and-payment-services-law-q1/122/1",
+    "num": "122",
+    "found_in": "text",
+    "phrase": "قرار من المحافظ",
+    "sentence": "( )1يتولى المفتشون – الذين يصدر بتعيينهم قرار من المحافظ بموجب الفقرة الأولى من المادة (الخامسة عشرة) من النظام –",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-sama-payments-and-payment-services-law-q1/126/1",
+    "num": "126",
+    "found_in": "text",
+    "phrase": "قرار من المحافظ",
+    "sentence": "يشترط في المفتش – الذي يصدر بتعيينه قرار من المحافظ بموجب الفقرة الأولى من المادة (الخامسة عشرة) من النظام – ما يلي:",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-sama-payments-and-payment-services-law-q1/128/1",
+    "num": "128",
+    "found_in": "text",
+    "phrase": "قرار من المحافظ",
+    "sentence": "لا يجوز للمفتشين – الذي يصدر بتعيينهم قرار من المحافظ بموجب الفقرة الأولى من المادة (الخامسة عشرة) من النظام –",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

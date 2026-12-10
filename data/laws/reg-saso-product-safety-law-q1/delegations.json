@@ -1,12 +1,36 @@
 [
   {
-    "id": "reg-saso-product-safety-law-q1/1/1",
-    "num": "1",
+    "id": "reg-saso-product-safety-law-q1/27/1",
+    "num": "27",
     "found_in": "text",
     "phrase": "تحدده اللوائح",
-    "sentence": "وفق  ا ملا تحدده اللوائح",
+    "sentence": "يجب أن يرسل المستو ِرد سجله الداخلي إلى الصانع لإيداعه في السجل الداخلي لديه وفقا لما تحدده اللوائح",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q1/49/1",
+    "num": "49",
+    "found_in": "text",
+    "phrase": "تحدد اللوائح",
+    "sentence": "تحدد اللوائح ذات الصلة أو اللوائح الفنية إجراءات تقويم المطابقة السارية لتقويم المطابقة لدى المش ِغل",
+    "delegate": "executive_regulation",
+    "instrument": "executive_regulation",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-saso-product-safety-law-q1/75/1",
+    "num": "75",
+    "found_in": "text",
+    "phrase": "تشكل من الهيئة",
+    "sentence": "فنية متخصصة تشكل من الهيئة لهذا الغرض.",
+    "delegate": "authority",
+    "instrument": "decision",
     "status": "detected",
     "target": null,
     "note": null
