@@ -15,11 +15,13 @@ paragraph by paragraph as the portal published it, so the site can show, copy an
 from __future__ import annotations
 
 import gzip
+import hashlib
 import html
 import json
 import re
 from pathlib import Path
 
+from .classify import case_type, from_court_name
 from .normalize import normalize
 from .ordinals import article_key
 
@@ -136,24 +138,49 @@ def cites_in(text: str, idx: LawIndex) -> list[dict]:
     return uniq
 
 
-def to_precedent(rec: dict, idx: LawIndex) -> dict | None:
+CIRCUIT_NAME = {"تجارية": "الدائرة التجارية", "عمالية": "الدائرة العمالية", "أحوال شخصية": "دائرة الأحوال الشخصية",
+                "جزائية": "الدائرة الجزائية", "عامة": "الدائرة العامة", "إدارية": "الدائرة الإدارية", "تحكيم": "دائرة التحكيم"}
+COURT_LEVEL = {"1": "ابتدائي", "2": "استئناف", "3": "المحكمة العليا"}
+
+
+def clean_court(name: str | None) -> str:
+    """«المحكمة العليا -  الهيئة الدائمة » → «المحكمة العليا - الهيئة الدائمة»; «التجاري - القديم» → «المحكمة التجارية»."""
+    n = re.sub(r"\s+", " ", name or "").strip()
+    return "المحكمة التجارية" if n.startswith("التجاري") else n
+
+
+def to_precedent(rec: dict, idx: LawIndex, keep_uncited: bool = True) -> dict | None:
+    """One portal record → one precedent. Judgments that cite no article we hold are kept too (the site lists
+    every published judgment); keep_uncited=False restores the old behaviour."""
     d = rec.get("detail") or {}
     lst = rec.get("list") or {}
-    text = _plain(d.get("judgmentTextofRulling")) + "\n" + _plain(d.get("appealTextofRulling"))
-    cites = cites_in(text, idx)
-    if not cites:
+    judgment, appeal_text = _plain(d.get("judgmentTextofRulling")), _plain(d.get("appealTextofRulling"))
+    if not (judgment.strip() or appeal_text.strip()):
+        return None
+    cites = cites_in(judgment + "\n" + appeal_text, idx)
+    if not cites and not keep_uncited:
         return None
     jno = d.get("judgmentNumber") or lst.get("judgementNumber")
     appeal = d.get("hasAppeal") and d.get("appealNumber")
+    court = clean_court(d.get("judgmentCourtName") or lst.get("courtName"))
+    kind = case_type(court, judgment or appeal_text)
+    listed = from_court_name(court)
+    # the portal lists it under a specialised court whose kind the judgment's own text contradicts:
+    # name the circuit the text points to, and keep the portal's court name beside it
+    listed_as = court if listed in ("عمالية", "أحوال شخصية", "جزائية", "إدارية") and kind and kind != listed else None
+    shown = CIRCUIT_NAME.get(kind, court) if listed_as else court
     return {
         "id": f"moj-{jno or rec['id'][:16]}",
-        "court": " - ".join(x for x in [d.get("judgmentCourtName") or lst.get("courtName"), d.get("judgmentCityName") or lst.get("city")] if x),
+        "court": " - ".join(x for x in [shown, (d.get("judgmentCityName") or lst.get("city") or "").strip()] if x),
+        "case_type": kind,
+        "listed_as": listed_as,
+        "level": COURT_LEVEL.get(str(lst.get("courtType") or "")),
         "case_no": lst.get("caseNumber"),
         "judgment_no": jno,
         "date_hijri": d.get("judgmentHijriiDate") or lst.get("judgementDate"),
         "publication": "منصة الأحكام القضائية، وزارة العدل" + (f"؛ حكم الاستئناف {d.get('appealNumber')} في {d.get('appealHijriiDate')}" if appeal else ""),
         "principle": None,
-        "summary": None,
+        "summary": facts_snippet(judgment or appeal_text),
         "source_url": API + rec["id"],
         "sha256": rec.get("sha256"),
         "fetched_at": rec.get("fetched_at"),
@@ -161,30 +188,83 @@ def to_precedent(rec: dict, idx: LawIndex) -> dict | None:
     }
 
 
-def import_shards(src: Path, data: Path) -> dict:
+_FACTS = re.compile(r"(?:الوقائع|الوقائـع|وقائع الدعوى|وقائع هذه)\s*[:：]?\s*")
+_OPENING = re.compile(r"^.{0,40}?(?:الحمد\s*لله|الحمدلله)[^:]{0,120}?(?:بعد|وبعد)\s*[:؛،]?\s*")
+
+
+def facts_snippet(text: str, size: int = 260) -> str | None:
+    """The opening of the facts («الوقائع: تتلخص وقائع هذه الدعوى في أن…»), for lists and search."""
+    t = re.sub(r"\s+", " ", text or "").strip()
+    m = _FACTS.search(t[:4000])
+    t = t[m.end():] if m else _OPENING.sub("", t)
+    t = re.sub(r"^(?:تتلخص|تتحصل|تتلخّص)\s+(?:وقائع|واقعات)\s+(?:هذه\s+)?(?:القضية|الدعوى|الطلب)\s+(?:[^،]{0,60}?\s)?(?:في|بأن|بما)\s+", "", t)
+    if len(t) < 40:
+        return None
+    if len(t) > size:
+        t = t[:size].rsplit(" ", 1)[0]
+    return t.strip(" ،,:-")
+
+
+def _existing_ids(data: Path) -> dict[str, str]:
+    """portal id → precedent id already published, so links people saved keep working after a reload."""
+    out = {}
+    for pf in sorted((data / "precedents").glob("moj-*.jsonl")):
+        for line in pf.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                p = json.loads(line)
+                out[p["source_url"].rsplit("=", 1)[-1]] = p["id"]
+    return out
+
+
+def import_shards(src: Path, data: Path, keep_uncited: bool = True) -> dict:
+    """Every judgment in the MoJ shards → data/precedents/moj-NNNN.jsonl + full texts in data/precedent-texts.
+    The portal lists some judgments twice (same text under two records): the second copy is dropped."""
     idx = LawIndex(data)
+    known = _existing_ids(data)
     out_dir = data / "precedents"
     out_dir.mkdir(parents=True, exist_ok=True)
-    counts = {"judgments": 0, "with_cites": 0, "cites": 0}
-    ids: set[str] = set()
+    counts = {"judgments": 0, "kept": 0, "with_cites": 0, "cites": 0, "duplicates": 0, "empty": 0, "case_types": {}}
+    ids: set[str] = set(known.values())
+    seen_text: dict[str, str] = {}
+    aliases: dict[str, str] = {}
     for shard in sorted(src.glob("judgments-*.jsonl.gz")):
         rows, texts = [], []
         with gzip.open(shard, "rt", encoding="utf-8") as f:
             for line in f:
                 counts["judgments"] += 1
                 rec = json.loads(line)
-                p = to_precedent(rec, idx)
-                if p:
-                    if p["id"] in ids:
-                        p["id"] += "-" + re.sub(r"[^A-Za-z0-9]", "", p["source_url"].rsplit("=", 1)[-1])[:8]
-                    ids.add(p["id"])
-                    rows.append(p)
-                    texts.append(text_record(rec, p["id"]))
-                    counts["cites"] += len(p["cites"])
-        counts["with_cites"] += len(rows)
+                p = to_precedent(rec, idx, keep_uncited)
+                if not p:
+                    counts["empty"] += 1
+                    continue
+                t = text_record(rec, p["id"])
+                h = hashlib.sha256((t["judgment"] + "\0" + t["appeal"]).encode("utf-8")).hexdigest()
+                if h in seen_text:
+                    counts["duplicates"] += 1
+                    if rec["id"] in known and known[rec["id"]] != seen_text[h]:
+                        aliases[known[rec["id"]]] = seen_text[h]   # an address already published now points to the copy kept
+                    continue
+                if rec["id"] in known:
+                    p["id"] = known[rec["id"]]
+                elif p["id"] in ids:
+                    p["id"] += "-" + re.sub(r"[^A-Za-z0-9]", "", rec["id"])[:8]
+                seen_text[h] = p["id"]
+                ids.add(p["id"])
+                t["id"] = p["id"]
+                rows.append(p)
+                texts.append(t)
+                counts["cites"] += len(p["cites"])
+                counts["with_cites"] += bool(p["cites"])
+                ct = counts["case_types"]
+                ct[p["case_type"] or "غير محدد"] = ct.get(p["case_type"] or "غير محدد", 0) + 1
+        counts["kept"] += len(rows)
         name = "moj-" + shard.name.removeprefix("judgments-").removesuffix(".jsonl.gz") + ".jsonl"
         (out_dir / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
         write_texts(data / "precedent-texts" / (name + ".gz"), texts)
+    old = json.loads((out_dir / "_aliases.json").read_text(encoding="utf-8")) if (out_dir / "_aliases.json").exists() else {}
+    old.update(aliases)
+    (out_dir / "_aliases.json").write_text(json.dumps(dict(sorted(old.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+    counts["aliases"] = len(old)
     return counts
 
 

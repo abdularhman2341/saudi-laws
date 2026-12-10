@@ -52,8 +52,12 @@ CREATE TABLE delegations (
 );
 CREATE TABLE precedents (
   id TEXT PRIMARY KEY, court TEXT, case_no TEXT, judgment_no TEXT, date_hijri TEXT,
-  publication TEXT, principle TEXT, summary TEXT, source_url TEXT
+  publication TEXT, principle TEXT, summary TEXT, source_url TEXT,
+  case_type TEXT,                      -- تجارية | عمالية | أحوال شخصية | جزائية | عامة | إدارية | تحكيم (classify.py)
+  listed_as TEXT,                      -- court the MoJ portal lists it under, when the judgment's own text contradicts it
+  level TEXT                           -- ابتدائي | استئناف | المحكمة العليا
 );
+CREATE TABLE precedent_aliases (old TEXT PRIMARY KEY, id TEXT NOT NULL);   -- addresses of duplicates dropped on reload
 CREATE TABLE precedent_texts (
   id TEXT PRIMARY KEY, court_type TEXT, portal_id TEXT,
   judgment BLOB, appeal BLOB           -- zlib-compressed UTF-8, paragraphs separated by newlines
@@ -80,6 +84,7 @@ CREATE INDEX deleg_target ON delegations(target_law);
 CREATE INDEX cites_law ON precedent_cites(law, num);
 CREATE INDEX cites_precedent ON precedent_cites(precedent);
 CREATE INDEX precedents_date ON precedents(date_hijri);
+CREATE INDEX precedents_type ON precedents(case_type, date_hijri);
 """
 
 
@@ -126,6 +131,8 @@ def build(data_dir: Path, db_path: Path) -> dict:
                 counts["links"] = counts.get("links", 0) + 1
     def _precedents():
         for p_file in sorted((data_dir / "precedents").glob("*.json")):
+            if p_file.name.startswith("_"):
+                continue
             yield json.loads(p_file.read_text(encoding="utf-8"))
         for p_file in sorted((data_dir / "precedents").glob("*.jsonl")):
             for line in p_file.read_text(encoding="utf-8").splitlines():
@@ -137,9 +144,10 @@ def build(data_dir: Path, db_path: Path) -> dict:
         if p["id"] in seen_ids:
             continue
         seen_ids.add(p["id"])
-        db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
+        db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                    (p["id"], p.get("court"), p.get("case_no"), p.get("judgment_no"), p.get("date_hijri"),
-                    p.get("publication"), p.get("principle"), p.get("summary"), p.get("source_url")))
+                    p.get("publication"), p.get("principle"), p.get("summary"), p.get("source_url"),
+                    p.get("case_type"), p.get("listed_as"), p.get("level")))
         for c in p.get("cites", []):
             db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)",
                        (p["id"], c["law"], None if c.get("article") is None else str(c["article"]),
@@ -155,6 +163,11 @@ def build(data_dir: Path, db_path: Path) -> dict:
                                 zlib.compress(t.get("judgment", "").encode("utf-8"), 9),
                                 zlib.compress(t.get("appeal", "").encode("utf-8"), 9)))
                     counts["texts"] = counts.get("texts", 0) + 1
+    aliases = data_dir / "precedents" / "_aliases.json"
+    if aliases.exists():
+        for old, new in json.loads(aliases.read_text(encoding="utf-8")).items():
+            if new in seen_ids and old not in seen_ids:
+                db.execute("INSERT OR REPLACE INTO precedent_aliases VALUES (?,?)", (old, new))
     _amendment_refs(db)
     db.commit()
     db.close()
@@ -284,20 +297,23 @@ class Store:
 
     def find_precedents(self, law: str, article: str | None = None, court: str | None = None,
                         limit: int = 20, offset: int = 0) -> list[dict]:
-        sql = """SELECT p.id, p.court, p.date_hijri, p.publication, c.num AS article, c.quote, p.source_url
+        sql = """SELECT p.id, p.court, p.case_type, p.date_hijri, p.publication, c.num AS article, c.quote, p.source_url
                  FROM precedent_cites c JOIN precedents p ON p.id=c.precedent WHERE c.law=?"""
         args: list = [law]
         if article:
             sql += " AND c.num=?"
             args.append(article_num(article))
         if court:
-            sql += " AND p.court LIKE ?"
-            args.append(f"%{court}%")
+            sql += " AND (p.court LIKE ? OR p.case_type=?)"
+            args += [f"%{court}%", court]
         sql += " ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"
         return self._rows(sql, tuple(args) + (min(limit, 100), offset))
 
     def get_precedent(self, pid: str) -> dict | None:
         rows = self._rows("SELECT * FROM precedents WHERE id=?", (pid,))
+        if not rows:
+            alias = self._rows("SELECT id FROM precedent_aliases WHERE old=?", (pid,))
+            rows = self._rows("SELECT * FROM precedents WHERE id=?", (alias[0]["id"],)) if alias else []
         if not rows:
             return None
         p = rows[0]

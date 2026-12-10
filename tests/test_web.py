@@ -50,15 +50,17 @@ def client(tmp_path_factory):
     db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                ("labor-law/7/3", "labor-law", "7", "تضع الوزارة", "وتضع الوزارة قواعد الوساطة وقواعد أخرى لم تعد في المادة.", "ministry",
                 "rules", "detected", None, None, None))
-    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
-               ("moj-1", "المحكمة العمالية - الرياض", "1", "1", "1445-01-01", "وزارة العدل", None, None, "https://moj.gov.sa/x"))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-1", "المحكمة العمالية - الرياض", "1", "1", "1445-01-01", "وزارة العدل", None, None, "https://moj.gov.sa/x",
+                "عمالية", None, "ابتدائي"))
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-1", "labor-law", "77", "cites", "استنادا إلى المادة 77"))
     import zlib
     body = ("الوقائع:\nتتلخص الوقائع في أن المدعي يطلب التعويض عن إنهاء عقده دون سبب مشروع، وقد قدم ما يثبت ذلك أمام الدائرة. "
             "وحيث إن العقد غير محدد المدة، واستنادًا إلى المادة السابعة والسبعين من نظام العمل فإن للعامل تعويضًا عن كل سنة من خدمته. "
             "ولذلك حكمت الدائرة بإلزام المدعى عليها.")
-    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
-               ("moj-2", "المحكمة العمالية - جدة", "2", "2", "1446-02-02", "وزارة العدل", None, None, "https://moj.gov.sa/y"))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-2", "المحكمة العمالية - جدة", "2", "2", "1446-02-02", "وزارة العدل", None, None, "https://moj.gov.sa/y",
+                "عمالية", None, "ابتدائي"))
     line = body.split("\n")[1]
     at = line.index("المادة السابعة")
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-2", "labor-law", "77", "cites", line[at - 120: at + 180]))
@@ -67,8 +69,10 @@ def client(tmp_path_factory):
     body3 = ("الحمد لله وحده، أما بعد:\nالمدعي:\nشركة (...)\nالمدعى عليه:\n(...)\n"
              "الوقائع: تتلخص وقائع هذه الدعوى في أن المدعي طلب التعويض عن إنهاء العقد وفق\nالمادة السابعة والسبعين من نظام العمل.\n"
              "الأسباب:\nاستنادا إلى ذلك تنتهي الدائرة إلى الحكم.\nنص الحكم:\nحكمت الدائرة بإلزام المدعى عليها بالتعويض.")
-    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?)",
-               ("moj-3", "المحكمة العمالية - الرياض", "3", "3", "1445-01-01", "منصة الأحكام القضائية، وزارة العدل", None, None, None))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-3", "الدائرة التجارية - الرياض", "3", "3", "1445-01-01", "منصة الأحكام القضائية، وزارة العدل", None,
+                "أن المدعي طلب التعويض عن إنهاء العقد", None, "تجارية", "محكمة الأحوال الشخصية", "ابتدائي"))
+    db.execute("INSERT INTO precedent_aliases VALUES (?,?)", ("moj-3-old", "moj-3"))
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-3", "labor-law", "77", "cites", "وفق المادة السابعة والسبعين من نظام العمل"))
     db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
                ("moj-3", "1", "XyZ", zlib.compress(body3.encode()), zlib.compress("قررت الدائرة تأييد الحكم.".encode())))
@@ -210,10 +214,29 @@ def test_judgment_word_file(client):
     assert "attachment" in r.headers["content-disposition"]
     d = docx.Document(io.BytesIO(r.content))
     text = [p.text for p in d.paragraphs]
-    assert text[0] == "حكم المحكمة العمالية في الرياض، رقم ٣، بتاريخ ١٤٤٥/٠١/٠١ هـ"
+    assert text[0] == "حكم الدائرة التجارية في الرياض، رقم ٣، بتاريخ ١٤٤٥/٠١/٠١ هـ"
     assert {"الحكم الابتدائي", "الوقائع", "حكم الاستئناف", "المدعي: شركة (...)"} <= set(text)
     assert "المادة السابعة والسبعون من نظام العمل" in text
     assert "الحكم في مصدره: https://laws.moj.gov.sa/ar/JudicialDecisionsList/1/XyZ" in text
     w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
     assert d.paragraphs[0]._p.pPr.find(w + "bidi") is not None             # right-to-left paragraphs
     assert client.get("/judgment/moj-1/word").status_code == 404           # no stored text, no file
+
+
+def test_judgments_by_case_type(client):
+    # the tab for a type lists only that type, with counts; the old ?court= links still work
+    r = client.get("/judgments?type=" + "أحوال شخصية")
+    assert r.status_code == 200 and "moj-3" not in r.text
+    r = client.get("/judgments?type=" + "تجارية")
+    assert "/judgment/moj-3" in r.text and "/judgment/moj-1" not in r.text
+    assert "تجارية <span>" in r.text
+    r = client.get("/judgments?court=" + "العمالية")
+    assert "/judgment/moj-1" in r.text and "/judgment/moj-3" not in r.text
+    # a judgment the portal lists under the wrong court says so, and is filed under its own type
+    r = client.get("/judgment/moj-3")
+    assert "نوع القضية" in r.text and "تعرضه منصة وزارة العدل تحت «محكمة الأحوال الشخصية»" in r.text
+    # facts search reaches judgments by their summary
+    assert "/judgment/moj-3" in client.get("/judgments?q=" + "إنهاء العقد").text
+    # an address dropped as a duplicate redirects to the copy kept
+    r = client.get("/judgment/moj-3-old", follow_redirects=False)
+    assert r.status_code == 301 and r.headers["location"] == "/judgment/moj-3"
