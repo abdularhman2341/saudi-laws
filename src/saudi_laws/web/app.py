@@ -36,8 +36,12 @@ from . import inbox
 from .ratelimit import RateLimitMiddleware
 
 HERE = Path(__file__).parent
-KIND_LABEL = {"law": "نظام", "executive_regulation": "لائحة تنفيذية", "rules": "قواعد", "decision": "قرار"}
-KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "rules": "القواعد", "decision": "القرار"}
+KIND_LABEL = {"law": "نظام", "executive_regulation": "لائحة تنفيذية", "rules": "قواعد", "decision": "قرار",
+              "agreement": "اتفاقية دولية"}
+KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "rules": "القواعد", "decision": "القرار",
+            "agreement": "الاتفاقية"}
+KIND_PLURAL = {"law": "الأنظمة", "executive_regulation": "اللوائح", "rules": "اللوائح", "decision": "القرارات",
+               "agreement": "الاتفاقيات الدولية"}
 FEATURED = ["labor-law", "lawyers-law", "civil-transactions-law", "commercial-courts-law", "personal-status-law",
             "evidence-law", "sharia-procedure-law", "companies-law"]
 
@@ -120,7 +124,7 @@ def changed_paras(current: str | None, original: str | None) -> set:
 
 env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html", "xml"]),
                   trim_blocks=True, lstrip_blocks=True)
-env.globals.update(changed_paras=changed_paras, CURRENT=CURRENT)
+env.globals.update(changed_paras=changed_paras, CURRENT=CURRENT, KIND_PLURAL=KIND_PLURAL)
 env.filters.update(chunks=lambda xs, n: [xs[i:i + n] for i in range(0, len(xs), n)], gdate=gdate, issued=issued, ar=ar, hijri=hijri, paras=paras, kind=lambda k: KIND_LABEL.get(k, k), the=lambda k: KIND_DEF.get(k, k), url=lambda s: quote(str(s)))
 
 

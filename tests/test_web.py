@@ -21,6 +21,9 @@ def client(tmp_path_factory):
     db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                ("labor-law-er", "اللائحة التنفيذية لنظام العمل", "executive_regulation", None, "ساري", None, None,
                 "[]", "labor-law", "https://hrsd.gov.sa/x", None, "2026-12-04", None))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("decision-uqn-x", "اتفاقية بين حكومتي المملكة وغانا في مجال خدمات النقل الجوي", "agreement", None, None, None,
+                None, "[]", None, "https://www.uqn.gov.sa/x", None, "2026-12-04", None))
     arts = [
         ("labor-law", "1", 1, "المادة الأولى", "يسمى هذا النظام نظام العمل.", 0, "in_force", "[]", None, "original"),
         ("labor-law", "77", 2, "المادة السابعة والسبعون", "ما لم يتضمن العقد تعويضا محددا مقابل إنهائه.", 1, "in_force",
@@ -140,3 +143,10 @@ def test_issued_instrument_is_shown_right_under_the_text(client):
     assert "اللائحة التنفيذية لنظام العمل" in html[box:box + 3000] and "تطبق هذه اللائحة على المنشآت." in html[box:]
     assert "لم نجد بعد القرار أو اللائحة الصادرة بها" in html  # the unlinked clause says so plainly
     assert "لم تعد في المادة" not in html  # a clause of a superseded wording is not listed
+
+
+def test_agreements_have_their_own_section(client):
+    html = client.get("/laws?kind=agreement").text
+    assert "الاتفاقيات الدولية" in html and "وغانا" in html
+    assert "وغانا" not in client.get("/laws?kind=decision").text
+    assert "/laws?kind=agreement" in client.get("/").text

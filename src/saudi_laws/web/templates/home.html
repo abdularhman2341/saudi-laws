@@ -23,6 +23,7 @@
     <li><a href="/laws"><b>{{ counts.law|ar }}</b><strong>الأنظمة</strong><span>بنصها ومصدرها الرسمي، والتعديلات عليها.</span></a></li>
     <li><a href="/laws?kind=executive_regulation"><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><strong>اللوائح والقواعد</strong><span>مربوطة بالنظام الذي صدرت تنفيذًا له.</span></a></li>
     <li><a href="/laws?kind=decision"><b>{{ counts.get('decision',0)|ar }}</b><strong>القرارات والمراسيم</strong><span>ما يملأ إحالات «يصدر الوزير» و«تحدد اللائحة».</span></a></li>
+    <li><a href="/laws?kind=agreement"><b>{{ counts.get('agreement',0)|ar }}</b><strong>الاتفاقيات الدولية</strong><span>اتفاقيات ومذكرات تفاهم المملكة طرف فيها، ومراسيم الموافقة عليها.</span></a></li>
     <li><a href="/judgments"><b>{{ counts.precedents|ar }}</b><strong>الأحكام المنشورة</strong><span>كل حكم مربوط بالمواد التي طبّقها.</span></a></li>
   </ul>
   <div class="two">

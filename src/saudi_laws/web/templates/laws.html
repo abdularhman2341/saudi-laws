@@ -1,16 +1,17 @@
 {% extends "base.html" %}
-{% block title %}{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية','decision':'القرارات'}[kind] }} · الأنظمة السعودية{% endblock %}
+{% block title %}{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية','decision':'القرارات','agreement':'الاتفاقيات الدولية'}[kind] }} · الأنظمة السعودية{% endblock %}
 {% block scripts %}<script src="/static/filter.js?v=1" defer></script>{% endblock %}
 {% block body %}
 <div class="wrap">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ {'law':'الأنظمة','executive_regulation':'اللوائح','decision':'القرارات'}[kind] }}</li></ol></nav>
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ {'law':'الأنظمة','executive_regulation':'اللوائح','decision':'القرارات','agreement':'الاتفاقيات الدولية'}[kind] }}</li></ol></nav>
 </div>
 <main id="main" class="wrap" style="padding-bottom:40px">
-  <div class="results-head"><h1>{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم'}[kind] }}</h1><p>{{ rows|length|ar }}</p></div>
+  <div class="results-head"><h1>{{ {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية التي المملكة طرف فيها'}[kind] }}</h1><p>{{ rows|length|ar }}</p></div>
   <nav class="filters" aria-label="النوع">
     <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة</a>
     <a href="/laws?kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح</a>
     <a href="/laws?kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات</a>
+    <a href="/laws?kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات الدولية</a>
   </nav>
   <form role="search" class="lawsearch" action="/search">
     <label for="lq" class="sr">جزء من الاسم</label>

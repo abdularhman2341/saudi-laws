@@ -17,6 +17,7 @@ from pathlib import Path
 
 from .amend_ops import added_articles
 from .consolidate import consolidate
+from .kinds import kind_of
 
 from .normalize import index_key, normalize, search_key
 from .ordinals import article_key
@@ -87,7 +88,7 @@ def build(data_dir: Path, db_path: Path) -> dict:
         src = law.get("source") or {}
         db.execute(
             "INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
-            (law["slug"], law["title"], law["kind"], law.get("issuer"), law.get("status"),
+            (law["slug"], law["title"], kind_of(law), law.get("issuer"), law.get("status"),
              law.get("issued_hijri"), law.get("published_hijri"), json.dumps(law.get("instruments"), ensure_ascii=False),
              law.get("parent"), src.get("url"), src.get("sha256"), src.get("fetched_at"), law.get("note")),
         )
@@ -291,7 +292,7 @@ class Store:
 def _amendment_refs(db) -> None:
     from .amendrefs import refs, title_key
     held = {}
-    for slug, title, inst in db.execute("SELECT slug, title, instruments FROM laws WHERE kind='decision'").fetchall():
+    for slug, title, inst in db.execute("SELECT slug, title, instruments FROM laws WHERE kind IN ('decision', 'agreement')").fetchall():
         k = title_key(title)
         if not k:
             # Council of Ministers decisions are titled by subject; the number is in the instruments field
