@@ -307,7 +307,7 @@ async def judgments_index(request: Request):
     law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
     counts = case_type_counts()
     tabs = [("", "كل الأحكام", counts.get("", 0))] + [(t, t, counts[t]) for t in CASE_TYPES if counts.get(t)]
-    return render(request, "judgments_index.html", rows=rows, kind=kind, law=law, law_title=law_title, q=q,
+    return render(request, "judgments_index.html", rows=rows, total=case_type_counts()[""], kind=kind, law=law, law_title=law_title, q=q,
                   page=page, top_laws=top_laws, tabs=tabs, nav="judgments")
 
 
