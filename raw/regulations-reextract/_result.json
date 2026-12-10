@@ -1,0 +1,1625 @@
+{
+ "reg-ncar-social-insurance-law-1421-er": {
+  "title": "اللائحة التنفيذية لنظام التأمينات الاجتماعية لعام 1445هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImxvUGREWFJTeWh0T3BRUEdiZ01DYmc9PSIsInZhbHVlIjoiTncwL0ZFSTh4ZFBBZC9oeDFwc055UT09IiwibWFjIjoiMDUwN2Y1NGJlZDNhYmM5M2EyZjRmZmEzMWFiMmY0Mzc0OWViOWRiODk5ZThlYTQyMjM1NDgxMGRjODFhYmEyNCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "ff63da444643578a0d206b9fbc265469ff83dfdbb468ffefde262ea6d594c278",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T18:57:25+00:00",
+  "pages": 61,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 59,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 59,
+  "chars": 74918,
+  "ok": true
+ },
+ "reg-hrdf-job-seekers-allowance-organization-er": {
+  "title": "اللائحة التنفيذية لتنظيم إعانة البحث عن عمل",
+  "source_url": "https://www.hrdf.org.sa/media/ug5h3hoe/3cca34ec-fca8-41a4-ae4d-0e3d8491f09b.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "c1fa47afd2432b2736036b31910e7af2c27c626d9cf32634daf9abe52ba8044c",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T18:59:28+00:00",
+  "pages": 14,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 9,
+    "title_words": 1.0,
+    "inserted_ba": 57
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 9,
+    "title_words": 1.0,
+    "inserted_ba": 57
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 10,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 10,
+  "chars": 25535,
+  "ok": true
+ },
+ "reg-ia-cooperative-insurance-companies-control-law-er": {
+  "title": "اللائحة التنفيذية لنظام مراقبة شركات التأمين التعاوني",
+  "source_url": "https://www.ia.gov.sa/Regulations/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9%20%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "4b90f0a74ee5b7afb415250c22f82123101c697caf8bbcb228ce626b8b250638",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:00:04+00:00",
+  "pages": 53,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 6,
+    "title_words": 0.86,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 59,
+    "title_words": 0.86,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.86,
+  "articles": 59,
+  "chars": 115648,
+  "ok": true
+ },
+ "reg-mcit-electronic-transactions-law-q1": {
+  "title": "اللائحة التنفيذية لنظام التعاملات الإلكترونية",
+  "source_url": "https://mcit.gov.sa/sites/default/files/llyh_ltnfydhy_lnzm_ltmlt_llktrwny.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "7e8719df2b4bf090310741ae2746546e30842d7bc1dd48b2670c5a97b79d0217",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:00:05+00:00",
+  "pages": 20,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 26,
+    "title_words": 1.0,
+    "inserted_ba": 3
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 19,
+    "title_words": 1.0,
+    "inserted_ba": 3
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 40,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 40,
+  "chars": 27155,
+  "ok": true
+ },
+ "reg-mewa-organic-agriculture-law-er": {
+  "title": "نظام الزراعة العضوية واللائحة التنفيذية (الطبعة السابعة 1438هـ 2017م)",
+  "source_url": "https://www.mewa.gov.sa/ar/Ministry/Agencies/AgencyofAgriculture/OrganicCompain/PublicationsDocs/%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B6%D9%88%D9%8A%D8%A9%20%D9%88%D9%84%D8%A7%D8%A6%D8%AD%D8%AA%D9%87%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "4da7820f3d3a0fee3b8ef173e2eb8cd78d12dd14ea37c8065d35d8b14e0d2ebd",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:00:41+00:00",
+  "pages": 74,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 50,
+    "title_words": 1.0,
+    "inserted_ba": 9
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 51,
+    "title_words": 1.0,
+    "inserted_ba": 9
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 23,
+    "title_words": 0.86,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.86,
+  "articles": 23,
+  "chars": 104983,
+  "ok": true
+ },
+ "reg-moenergy-petroleum-and-petrochemical-products-law-er": {
+  "title": "اللائحة التنفيذية لنظام المواد البترولية والبتروكيماوية",
+  "source_url": "https://cdn.moenergy.gov.sa/portal/host/file-management/0e77dc21-a374-4cd4-e6f8-3a20c75351d9.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "9fb9403504d87df0b03a733e400b3bb370cbfa1500924e5227ad08f46014e6a1",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:03:34+00:00",
+  "pages": 39,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 158,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 33,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 158,
+  "chars": 83004,
+  "ok": true
+ },
+ "reg-moh-fertilization-embryo-and-infertility-units-law-q2": {
+  "title": "اللائحة التنفيذية لنظام وحدات الإخصاب والأجنة وعلاج العقم (مرفق 47)",
+  "source_url": "https://www.moh.gov.sa/eServices/Licences/Documents/47.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "05347ea88a52499476f945456c264c510c41605d57f675ee9ddbe816460a893d",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:03:35+00:00",
+  "pages": 39,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 19,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 19,
+  "chars": 50994,
+  "ok": true
+ },
+ "reg-moh-fertilization-units-law-er": {
+  "title": "اللائحة التنفيذية لنظام وحدات الإخصاب والأجنة وعلاج العقم (الإصدار الثاني)",
+  "source_url": "https://www.moh.gov.sa/eServices/Licences/Documents/47.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "05347ea88a52499476f945456c264c510c41605d57f675ee9ddbe816460a893d",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:04:53+00:00",
+  "pages": 39,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 19,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 19,
+  "chars": 50994,
+  "ok": true
+ },
+ "reg-moj-commercial-courts-law-er-draft": {
+  "title": "مشروع اللائحة التنفيذية لنظام المحاكم التجارية",
+  "source_url": "https://www.moj.gov.sa/Documents/ProjectExecution.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "6967e3b0a8790db986a50d879cba99990c1f932f3a00ae6f8cc8de91f096c38b",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:06:11+00:00",
+  "pages": 62,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 368,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 124,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 368,
+  "chars": 89724,
+  "ok": true
+ },
+ "reg-moj-enforcement-law-1433-er": {
+  "title": "اللائحة التنفيذية لنظام التنفيذ",
+  "source_url": "https://adlm.moj.gov.sa/attach/11469.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "5c8ca440bf1a0786c2b23ac164371bcf66111ff11a7565dc1dc92cd21cf51625",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:06:12+00:00",
+  "pages": 80,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 5
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 5
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 0,
+  "chars": 76979,
+  "ok": true,
+  "check": [
+   "no articles split"
+  ]
+ },
+ "reg-moj-enforcement-law-1433-er-1434": {
+  "title": "اللائحة التنفيذية لنظام التنفيذ (الصيغة الأولى، قرار وزير العدل 9892 وتاريخ 1434/4/17، كما نشرتها مجلة العدل)",
+  "source_url": "https://adlm.moj.gov.sa/attach/1329.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "84268ff817f37b936dd9ef10e656b7e01941fccb0d7e56ea14ee364281f14478",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:08:07+00:00",
+  "pages": 66,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 16,
+    "title_words": 0.64,
+    "inserted_ba": 4
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 3,
+    "title_words": 0.64,
+    "inserted_ba": 4
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 5,
+    "title_words": 0.71,
+    "inserted_ba": 1
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 1,
+  "title_words_found": 0.71,
+  "articles": 5,
+  "chars": 80291,
+  "ok": true
+ },
+ "reg-moj-expropriation-for-public-interest-law-q2": {
+  "title": "اللائحة التنفيذية لنظام نزع ملكية العقارات للمنفعة العامة ووضع اليد المؤقت",
+  "source_url": "https://adlm.moj.gov.sa/attach/1447.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "5c8c07e3f5c2493b0915f89e85eea23a70f5a26fc2f81fdf907ec727930464a3",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:10:16+00:00",
+  "pages": 20,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 26,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 16,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 25,
+    "title_words": 0.91,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.91,
+  "articles": 25,
+  "chars": 25906,
+  "ok": true
+ },
+ "reg-moj-public-funds-officers-law-q1": {
+  "title": "نظام وظائف مباشرة الأموال العامة ولائحته التنفيذية (قرار وزاري 2821 في 1436/9/7)",
+  "source_url": "https://adlm.moj.gov.sa/attach/1474.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "729d1c25ccf4fadd4d028b200be0ea1162eabc31996dfcf8ca0425ec6fd2f895",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:10:48+00:00",
+  "pages": 6,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 15,
+    "title_words": 0.78,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 15,
+    "title_words": 0.78,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 14,
+    "title_words": 0.78,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.78,
+  "articles": 14,
+  "chars": 4214,
+  "ok": true
+ },
+ "reg-moj-public-prosecution-law-staff-rules": {
+  "title": "لائحة أعضاء هيئة التحقيق والادعاء العام والعاملين فيها",
+  "source_url": "https://adlm.moj.gov.sa/attach/1484.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "d479ceb5832f27dce7c12b20861d93b59d1b5327ccb3b61170d76099bdf80ce1",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:10:55+00:00",
+  "pages": 10,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 30,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 29,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 27,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 27,
+  "chars": 8077,
+  "ok": true
+ },
+ "reg-moj-sharia-procedure-law-er": {
+  "title": "نظام المرافعات الشرعية ولائحته التنفيذية (إصدار مركز البحوث)",
+  "source_url": "https://www.moj.gov.sa/Documents/Regulations/pdf/LegalPleadingsSystemAndItsExecutiveRegulations.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "155f05b2b6c35797c5773776abdc5b857d14cb72c6be803f5880b4a23c88ee1d",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:11:08+00:00",
+  "pages": 261,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 107,
+    "title_words": 1.0,
+    "inserted_ba": 2
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 2,
+  "title_words_found": 1.0,
+  "articles": 107,
+  "chars": 339979,
+  "ok": true
+ },
+ "reg-momah-cancelled-registration-vehicles-shops-law-q1": {
+  "title": "اشتراطات مراكز ومنافذ البيع للمركبات الملغى تسجيلها",
+  "source_url": "https://momah.gov.sa/sites/default/files/2025-04/ashtratat%20mrakz%20wmnafdh%20alby%60%20llmrkbat%20almlghy%20tsjylha.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "48c7cf90bb1a0f56f2ea7c4f8dc002a6a9da946688b9aa1c22228b7a9a6655f4",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:19:34+00:00",
+  "pages": 42,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 0,
+  "chars": 24767,
+  "ok": true,
+  "check": [
+   "no articles split"
+  ]
+ },
+ "reg-momah-cancelled-registration-vehicles-shops-requirements": {
+  "title": "اشتراطات مراكز ومنافذ البيع للمركبات الملغى تسجيلها",
+  "source_url": "https://momah.gov.sa/sites/default/files/2025-04/ashtratat%20mrakz%20wmnafdh%20alby%60%20llmrkbat%20almlghy%20tsjylha.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "48c7cf90bb1a0f56f2ea7c4f8dc002a6a9da946688b9aa1c22228b7a9a6655f4",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:20:51+00:00",
+  "pages": 42,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 0,
+  "chars": 24767,
+  "ok": true,
+  "check": [
+   "no articles split"
+  ]
+ },
+ "reg-momah-contractors-classification-law-q1": {
+  "title": "اللائحة التنفيذية لنظام تصنيف المقاولين",
+  "source_url": "https://momah.gov.sa/sites/default/files/2025-10/allayht%20altnfydhyt%20lnzam%20tsnyf%20almqawlyn.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "09c826712387ab1b56a7a13b3700dcc7d083071a1c8ddd699754150bd1d140c5",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:10+00:00",
+  "pages": 7,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 15,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 20,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 20,
+  "chars": 10552,
+  "ok": true
+ },
+ "reg-momah-expropriation-for-public-interest-law-q1": {
+  "title": "اللائحة التنفيذية لنظام نزع ملكية العقارات للمنفعة العامة ووضع اليد المؤقت على العقار",
+  "source_url": "https://momah.gov.sa/sites/default/files/2022-02/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D9%86%D8%B2%D8%B9%20%D9%85%D9%84%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%84%D9%84%D9%85%D9%86%D9%81%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9%20%D9%88%D9%88%D8%B6%D8%B9%20%D8%A7%D9%84%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "f05b0825ed4d3aed89249459b7b20ef0e2a35a73af287725f498cab128958d69",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:10+00:00",
+  "pages": 15,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 26,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 26,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 1,
+  "title_words_found": 1.0,
+  "articles": 26,
+  "chars": 27230,
+  "ok": true
+ },
+ "reg-momah-municipal-councils-law-er": {
+  "title": "اللائحة التنفيذية لنظام المجالس البلدية",
+  "source_url": "https://momah.gov.sa/sites/default/files/2022-02/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%D8%B3%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "18832bb214c7edd59134d1fd5f6e715fb254508730db71fe73bbf67f20d9adff",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:11+00:00",
+  "pages": 25,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 108,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 108,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 108,
+  "chars": 31014,
+  "ok": true
+ },
+ "reg-momah-municipal-councils-law-q1": {
+  "title": "اللائحة التنفيذية لنظام المجالس البلدية",
+  "source_url": "https://momah.gov.sa/sites/default/files/2022-02/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%D8%B3%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "18832bb214c7edd59134d1fd5f6e715fb254508730db71fe73bbf67f20d9adff",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:11+00:00",
+  "pages": 25,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 108,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 108,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 108,
+  "chars": 31014,
+  "ok": true
+ },
+ "reg-momah-municipal-licensing-procedures-law-er": {
+  "title": "اللائحة التنفيذية لنظام إجراءات التراخيص البلدية",
+  "source_url": "https://momah.gov.sa/sites/default/files/2025-10/allayht%20altnfydhyt%20lnzam%20ajraat%20altrakhys%20albldyt.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "1eeea7461a2dd3399270c852bee7d38b1eaa3c587735e43d3aa7aa9b251a3fd3",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:11+00:00",
+  "pages": 17,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 16,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 15,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 16,
+  "chars": 27291,
+  "ok": true
+ },
+ "reg-momah-municipal-licensing-procedures-law-q1": {
+  "title": "اللائحة التنفيذية لنظام إجراءات التراخيص البلدية",
+  "source_url": "https://momah.gov.sa/sites/default/files/2024-02/allayht-altnfydhyt-lnzam-ajraat-altrakhys-albldyt.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "38365000875142307fd97e8d5aaa91f0db12a0f00683939b6f1ef07658d334a2",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:12+00:00",
+  "pages": 32,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 32,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 39,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 39,
+  "chars": 31319,
+  "ok": true
+ },
+ "reg-momah-saudi-building-code-law-er": {
+  "title": "اللائحة التنفيذية لنظام تطبيق كود البناء السعودي",
+  "source_url": "https://momah.gov.sa/sites/default/files/2025-10/allayht%20altnfydhyt%20lnzam%20ttbyq%20kwd%20albna%20als%60wdy.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "4203f5155a4c9e82fd2a022484451ca823263a5951cb23b641c699f5532bdb24",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:13+00:00",
+  "pages": 20,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 30,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 25,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 30,
+  "chars": 26885,
+  "ok": true
+ },
+ "reg-momah-saudi-building-code-law-q1": {
+  "title": "اللائحة التنفيذية لنظام تطبيق كود البناء السعودي",
+  "source_url": "https://momah.gov.sa/sites/default/files/2025-10/allayht%20altnfydhyt%20lnzam%20ttbyq%20kwd%20albna%20als%60wdy.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "4203f5155a4c9e82fd2a022484451ca823263a5951cb23b641c699f5532bdb24",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:13+00:00",
+  "pages": 20,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 30,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 25,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 30,
+  "chars": 26885,
+  "ok": true
+ },
+ "reg-ncar-commercial-register-law-er": {
+  "title": "اللائحة التنفيذية لنظام السجل التجاري لعام 1446هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Im1Cc2RlZTZLY1FVU1hNTWhqZWJSSnc9PSIsInZhbHVlIjoiOVpJazVZWEx2dGNYUmRTOXpJM0VvUT09IiwibWFjIjoiZGRhNDIyZmI0YTExODc1YTUxOTJlM2JiMDIxOGNkMzRmOTYwN2YxMDI2OGM2MzUwNjIwMjMyMjQ5MTIxMTgzMyIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "da502ec39a386588f6999b57537150a0b31d6a1e3edb3a4b201b046c6baa3313",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:13+00:00",
+  "pages": 12,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 42,
+    "title_words": 0.83,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 11,
+    "title_words": 0.83,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.83,
+  "articles": 42,
+  "chars": 12681,
+  "ok": true
+ },
+ "reg-ncar-companies-law-er": {
+  "title": "اللائحة التنفيذية لنظام الشركات لعام 1444هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjFRamltTUx3d0toVXE1djY5NFNmSXc9PSIsInZhbHVlIjoiS0UrdGgzT2NGak5wR1RFcGw3MVRFQT09IiwibWFjIjoiNzI3NmU2ODQyOTFmZTRkOTg5NTA0NDg0NDM0NjE1ODQzOGI4ZTdlNDA0NzFjNjQ3ZjNkMmNlZTM3Mjg4ZGJjNCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "11d4951d1239fe5171c8f3b5f8d6127147dd20a093f2204ecf8c706a70e16c11",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:14+00:00",
+  "pages": 46,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 95,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 72,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 95,
+  "chars": 63300,
+  "ok": true
+ },
+ "reg-ncar-dry-gas-and-lpg-distribution-law-er": {
+  "title": "اللائحة التنفيذية لنظام توزيع الغاز الجاف وغاز البترول السائل للأغراض السكنية والتجارية لعام 1444هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkN6SWJFL2ZZV2VtbTNJUlZ5OG8ycHc9PSIsInZhbHVlIjoiN1VicElLM3VVWXBOR3kxKzlNc3h0Zz09IiwibWFjIjoiOTg1NzU0ZmJmZjI4ZTlkYThhM2MwNzU3MTA2ZGY0NmNmMzAxNjBhMDQzM2Q2ODU2ZDgzZjI2ZWRhNTRiNzUwMCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "71157ec45712ca1faba12af406e576fffc669bc08073119e79cdf98596854379",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:15+00:00",
+  "pages": 11,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 31,
+    "title_words": 0.92,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 5,
+    "title_words": 0.92,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.92,
+  "articles": 31,
+  "chars": 16854,
+  "ok": true
+ },
+ "reg-ncar-flour-mills-law-er": {
+  "title": "اللائحة التنفيذية لنظام مطاحن إنتاج الدقيق المعدلة لعام 1441هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Ik4vVlRPOU50NzdkU1gzS3ExQ3FRY3c9PSIsInZhbHVlIjoidlhyUmxZbVVIdjVNVldWcHd0dHdHdz09IiwibWFjIjoiNmM4MTk0NzMxMjk0YTkxYjhmMGQ1YmExYmZkNTc2NWYwZmExZTVhNDE0NzBjODFiNjRmZmQ1NDk3NjljMjVkYSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "171b7997bb20f000e858c88a9f2d79bea03115ef5dd64619b4c617276e94e540",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:15+00:00",
+  "pages": 45,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 118,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 59,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 118,
+  "chars": 58548,
+  "ok": true
+ },
+ "reg-ncar-gcc-industrial-organization-law-er": {
+  "title": "اللائحة التنفيذية لنظام (قانون) التنظيم الصناعي الموحد لدول مجلس التعاون لدول الخليج العربية لعام 1447هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6InpqZHVVQW92YUhxaGd4b3VpcEc3ZEE9PSIsInZhbHVlIjoiNDlmTWdHc1BENm1xeWlmRlcwYnZsZz09IiwibWFjIjoiYzVjNTM3OTllOGE5N2JkYmZmMDJiNmI0N2I2YTVmN2I4YTE1NjFhNzJjZTg4ZjBjNjJkYjM4MWNiNGY3ZDY2YiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "c96b95aea884a1970984d46065257888874bcaecb3e417d34f82bb4e54621fe3",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:16+00:00",
+  "pages": 9,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 18,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 14,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 18,
+  "chars": 10450,
+  "ok": true
+ },
+ "reg-ncar-law-4649-1423": {
+  "title": "اللوائح التنفيذية لنظام المحاماة لعام 1423هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6Ik9OSTMydW9QZVcvSkdYdmJ6RnBDS3c9PSIsInZhbHVlIjoiV1lYaDdwZjVYQ2twS2JjN0VVS2xDUT09IiwibWFjIjoiMzczYzY3MWI0MmFiNzBhMDk0MDMyYThhY2M1YTYwYmIyYjBhY2Q2NmZlNWMzN2E3N2YxNjA5MTQ0MmI2NmQ3MiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "fea752dfada8ec32b31e7598900508e9282dd41773c826f89b0b6f42ce750d24",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:22:16+00:00",
+  "pages": 61,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 0.0,
+    "inserted_ba": 4
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 0.0,
+    "inserted_ba": 4
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 42,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 42,
+  "chars": 69859,
+  "ok": true
+ },
+ "reg-ncar-metrology-and-calibration-law-er": {
+  "title": "اللائحة التنفيذية لنظام القياس والمعايرة المحدثة لعام 1442هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjFtbDk1bkZiK3JHOVRFN0IrZkVkcEE9PSIsInZhbHVlIjoiSG4rbnhqMU9RTEhtTTBHWFJQV2pTZz09IiwibWFjIjoiMThmYjZkMDJiODZkMWUxM2ZlOTQ4YTc4M2MwMjA1OTNmNTQ4YTVkZTliYTExMTZlZWRjNTgwNjAxOTdjNmExOCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "0f789a637076362945942dfe774fb78de740b9ce10d4139778e96b25d1ae7942",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:23:56+00:00",
+  "pages": 23,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 49,
+    "title_words": 0.71,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 46,
+    "title_words": 0.71,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.71,
+  "articles": 49,
+  "chars": 33635,
+  "ok": true
+ },
+ "reg-ncar-mining-investment-law-er": {
+  "title": "اللائحة التنفيذية لنظام الاستثمار التعديني المعدلة لعام 1444هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IldDYlRZd1J2cENSYm1CTldHMlN4T2c9PSIsInZhbHVlIjoiMkxjdXY0ZnJjdTQzWlVkeCtTQzBnZz09IiwibWFjIjoiNzk5YWNlNWUyNmM0ZTYyODM3Y2FhMDQ3MjVlN2ZlMDJjNWRmMjA0MzdhMmVmMmMwNDM4ODBkYzM2Mzk2Y2VlZiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "1fcc404fbb255ae4f03faffa1ab021d16da39c0ae68cc40c975cdf60568aac2f",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:23:56+00:00",
+  "pages": 132,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 339,
+    "title_words": 0.29,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 161,
+    "title_words": 0.29,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 338,
+    "title_words": 0.86,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 0.86,
+  "articles": 338,
+  "chars": 215789,
+  "ok": true
+ },
+ "reg-ncar-retirement-and-social-insurance-benefits-exchange-law-er": {
+  "title": "اللائحة التنفيذية لنظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الاجتماعية لعام 1424هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IjNSYnZXeFkzQ1lRUlFjcHdKRzhLS2c9PSIsInZhbHVlIjoiZERVZFBuZlpyOXMzU3ZybllzN0lhQT09IiwibWFjIjoiZGYyM2I5YzliMjQ5MmE1ZGUyNTI3YjY0NTExNDM4OWM5YjU2MzIzMTdlZTI5NDYzYjM3ZjU2YzI4YTgxZTYwYiIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "a0fb19cef9046d4b9ab489f9f5b4acfada27cf034174daa7c1cdd9cd9228184a",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:29:15+00:00",
+  "pages": 12,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 0.79,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 0,
+    "title_words": 0.79,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 7,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 7,
+  "chars": 15728,
+  "ok": true
+ },
+ "reg-ncar-telecommunications-and-information-technology-law-er": {
+  "title": "اللائحة التنفيذية لنظام الاتصالات وتقنية المعلومات لعام 1444هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6IkxRczBJaFZ5NU5KcU1USTlEVDR6T2c9PSIsInZhbHVlIjoiQzFRcW8zMm1EZFo3emtnK2pBTi9ZQT09IiwibWFjIjoiYjZkODUyN2Y1YzAwMDVjZTM4MTNlNzc2Mjg4NTAwMmVjZTY4Nzc5NGNhODhjODllMzQwMWI0NjZkMjU4OGE5MCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "38b12b29a39a5d96f99ea1fc9bf967692b4810ae7f3594955d4559d299e74ff7",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:30:06+00:00",
+  "pages": 39,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 108,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 105,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 108,
+  "chars": 54259,
+  "ok": true
+ },
+ "reg-ncar-trade-names-law-er": {
+  "title": "اللائحة التنفيذية لنظام الأسماء التجارية لعام 1446هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6ImMrOXJRTjBGQml5VFVaQTlSck9iWHc9PSIsInZhbHVlIjoiVlRxbW42ZUFTd2d2Nm1PbTV6Z1dsQT09IiwibWFjIjoiYmUzZjg5YWQ2MDcyZDNiMWJkNDE1YzkwNWYwNjU2ZjhkMTc1NTNkMjMzYmU3NWE4N2FiNTg0MjU0NmIwMTA3ZCIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "aa7211942e070f16cd398d3034cfacca91aeb29212aa39aaefdcd215e77c6027",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:30:07+00:00",
+  "pages": 11,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 36,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 11,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 36,
+  "chars": 10192,
+  "ok": true
+ },
+ "reg-ncar-traffic-law-er": {
+  "title": "اللائحة التنفيذية لنظام المرور لعام 1441هـ",
+  "source_url": "https://ncar.gov.sa/api/index.php/api/resource/eyJpdiI6InJ0WUt4cTMwNGhhT2JnZkQwK1JQQVE9PSIsInZhbHVlIjoiRlU1K3d0WW5hV2kxKzdzYWYvNW5wQT09IiwibWFjIjoiNmUxNjFmMGU2ZmRhMTQ4ZTA5OGNkMmVkYjVmYjE2ZjYwYmY0YjRlMGMyYzMwYzdiM2JkZGFmMGIwM2Q0YmQ3MSIsInRhZyI6IiJ9/Documents/OriginalAttachPath",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "b0825c7c1faf472cc42ed275449295190226df16673e4c6d2dd82020cf13ece1",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:30:07+00:00",
+  "pages": 28,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 52,
+    "title_words": 0.8,
+    "inserted_ba": 13
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 69,
+    "title_words": 0.8,
+    "inserted_ba": 13
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 44,
+    "title_words": 1.0,
+    "inserted_ba": 2
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 2,
+  "title_words_found": 1.0,
+  "articles": 44,
+  "chars": 142189,
+  "ok": true
+ },
+ "reg-nrrc-nuclear-and-radiological-control-law-er": {
+  "title": "اللائحة التنفيذية لنظام الرقابة على الاستخدامات النووية والإشعاعية",
+  "source_url": "https://nrrc.gov.sa/media/uxdc1qek/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "985281b760753cc39e5a945c5ee0a22c6dae6a12faa9ae6868c12dd4c310914f",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:33:21+00:00",
+  "pages": 36,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 29,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 58,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 57,
+    "title_words": 1.0,
+    "inserted_ba": 1
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 1,
+  "title_words_found": 1.0,
+  "articles": 57,
+  "chars": 27278,
+  "ok": true
+ },
+ "reg-qadha-commercial-courts-law-er": {
+  "title": "نظام المحاكم التجارية ولوائحه التنفيذية",
+  "source_url": "https://qadha.org.sa/files/3/%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%A8%D8%AD%D9%88%D8%AB%20%D9%88%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA/%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%83%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%88%D9%84%D9%88%D8%A7%D8%A6%D8%AD%D9%87%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "6663b6636c4f1cdec2ce9c5043fd5f46c7a8b06d56e73fc97eba7e4ed28b7129",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:00+00:00",
+  "pages": 94,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 350,
+    "title_words": 0.8,
+    "inserted_ba": 2
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 292,
+    "title_words": 0.8,
+    "inserted_ba": 2
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 2,
+  "title_words_found": 0.8,
+  "articles": 350,
+  "chars": 123560,
+  "ok": true
+ },
+ "reg-rega-real-estate-registration-law-er": {
+  "title": "اللائحة التنفيذية لنظام التسجيل العيني للعقار",
+  "source_url": "https://rega.gov.sa/media/au3mj2du/اللائحة-التنفيذية-لنظام-التسجيل-العيني-للعقار.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "49d9a501ac31957b2989fb5796f905adc854cb61d85e5fe93cd452abeae7009d",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:04+00:00",
+  "pages": 27,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 51,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 46,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 51,
+  "chars": 27030,
+  "ok": true
+ },
+ "reg-sama-finance-lease-law-q1": {
+  "title": "اللائحة التنفيذية لنظام الإيجار التمويلي",
+  "source_url": "https://rulebook.sama.gov.sa/sites/default/files/ar_net_file_store/SAMA_AR_123_VER1.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "09018fedc5b9ae31fc8728690e4de35694739ada2e8386ada0ccf909953d5587",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:05+00:00",
+  "pages": 11,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 32,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 31,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 32,
+  "chars": 11045,
+  "ok": true
+ },
+ "reg-sama-payments-and-payment-services-law-q1": {
+  "title": "اللائحة التنفيذية لنظام المدفوعات وخدماتها (1444/11/24)",
+  "source_url": "https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_1430_VER1.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "a8e8e87bb33342fbed1197a4b659d688ada850836d81f4894ebe18691cf76641",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:05+00:00",
+  "pages": 74,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 133,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 23,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 133,
+  "chars": 144236,
+  "ok": true
+ },
+ "reg-sama-real-estate-finance-law-q1": {
+  "title": "اللائحة التنفيذية لنظام التمويل العقاري",
+  "source_url": "https://rulebook.sama.gov.sa/sites/default/files/ar_net_file_store/SAMA_AR_190_VER1.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "5a9b1bb583f1d6a893b341b622ec805b0cf51c73f74a861feb3ad8cd1ddb8fd1",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:07+00:00",
+  "pages": 9,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 31,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 31,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 31,
+  "chars": 14667,
+  "ok": true
+ },
+ "reg-saso-product-safety-law-q1": {
+  "title": "اللائحة التنفيذية لنظام سلامة المنتجات",
+  "source_url": "https://www.saso.gov.sa/ar/Laws-And-Regulations/exeRules/Documents/Executive_Regulations_of_the_Product_Safety_System.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "0bf913f55389ff2cb9b369611baca597433ca054dba986806b7002664dcd196e",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:07+00:00",
+  "pages": 34,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 75,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 28,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 75,
+  "chars": 54556,
+  "ok": true
+ },
+ "reg-saso-standards-and-quality-law-q1": {
+  "title": "اللائحة التنفيذية لنظام المواصفات والجودة",
+  "source_url": "https://saso.gov.sa/ar/Laws-And-Regulations/exeRules/Documents/Executive_Regulations_of_the_Specifications_and_Quality_System.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "29a9ff17fd11a734e9bf9076e598c04c2d84068fb7b0a9462967271fddcdb87b",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:08+00:00",
+  "pages": 9,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 23,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 9,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 23,
+  "chars": 8458,
+  "ok": true
+ },
+ "reg-sfda-food-law-er": {
+  "title": "اللائحة التنفيذية لنظام الغذاء",
+  "source_url": "https://sfda.gov.sa/sites/default/files/2025-06/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A1.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "bba23c244dc0f87ba9c90963b2044c581fe99053c1d5b3fc32784fa36d6624d7",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:09+00:00",
+  "pages": 44,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": true,
+    "articles": 42,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": true,
+    "articles": 42,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "pdftotext -layout (xpdf 4.00)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 42,
+  "chars": 49281,
+  "ok": true
+ },
+ "reg-socpa-accounting-and-auditing-profession-law-er": {
+  "title": "اللائحة التنفيذية لنظام مهنة المحاسبة والمراجعة",
+  "source_url": "https://www.socpa.org.sa/SOCPA/files/45/459dbec2-4d34-43a8-ad1e-5c3548f0b10d.pdf",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "9c5f1288c50283eea82fccd1eeceba6c685546e53e55f54fdbcc67e14d5dfa5b",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:10+00:00",
+  "pages": 11,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 15,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 15,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 13,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 13,
+  "chars": 8336,
+  "ok": true
+ },
+ "reg-uqn-financial-control-law-er": {
+  "title": "اللائحة التنفيذية لنظام الرقابة المالية",
+  "source_url": "https://www.uqn.gov.sa/cdn/?url=uploads/pdf/2026/04/13/ummalqura_pdf-20260413-1.pdf&ts=195819",
+  "pdf_from": "local copy (sha256 matches law.json)",
+  "sha256": "b0f35b0e33a21b93eb3803694f5f1b4d079049a9fbc2f060d0fd8c50238ffae4",
+  "same_sha_as_before": true,
+  "fetched_at": "2026-12-10T19:34:27+00:00",
+  "pages": 4,
+  "candidates": {
+   "pdftotext -layout (xpdf 4.00)": {
+    "clean": false,
+    "articles": 21,
+    "title_words": 1.0,
+    "inserted_ba": 9
+   },
+   "pdftotext (xpdf 4.00)": {
+    "clean": false,
+    "articles": 9,
+    "title_words": 1.0,
+    "inserted_ba": 9
+   },
+   "ocr (tesseract 5.4 ara, 300 dpi, psm 6)": {
+    "clean": true,
+    "articles": 16,
+    "title_words": 1.0,
+    "inserted_ba": 0
+   }
+  },
+  "method": "ocr (tesseract 5.4 ara, 300 dpi, psm 6)",
+  "garbled": false,
+  "mirrored": false,
+  "inserted_ba": 0,
+  "title_words_found": 1.0,
+  "articles": 16,
+  "chars": 28752,
+  "ok": true
+ }
+}
