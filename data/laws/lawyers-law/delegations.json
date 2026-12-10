@@ -10,9 +10,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "4"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 4 under article 2"
   },
   {
     "id": "lawyers-law/2/2",
@@ -25,9 +25,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "4"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 4 under article 2"
   },
   {
     "id": "lawyers-law/3/1",
@@ -70,9 +70,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "3"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 3 under article 5"
   },
   {
     "id": "lawyers-law/7/1",
@@ -115,9 +115,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "8"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 8 under article 9"
   },
   {
     "id": "lawyers-law/30/1",
@@ -142,9 +142,12 @@
     "sentence": "يشكل وزير العدل بقرار منه، لجنة أو أكثر للنظر في توقيع العقوبات التأديبية الواردة في المادة التاسعة والعشرين من هذا النظام، وتسمى (( لجنة التأديب )).",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "71"
+    },
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 71 under article 31"
   },
   {
     "id": "lawyers-law/35/1",
@@ -181,9 +184,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "35"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 35 under article 41"
   },
   {
     "id": "lawyers-law/41/2",
@@ -196,9 +199,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "35"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 35 under article 41"
   },
   {
     "id": "lawyers-law/42/1",
@@ -226,9 +229,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "48"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 48 under article 45"
   },
   {
     "id": "lawyers-law/45/2",
@@ -241,9 +244,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "48"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 48 under article 45"
   },
   {
     "id": "lawyers-law/46/1",
@@ -256,9 +259,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "62"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 62 under article 46"
   },
   {
     "id": "lawyers-law/47/1",
@@ -271,9 +274,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "53"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 53 under article 47"
   },
   {
     "id": "lawyers-law/47/2",
@@ -283,9 +286,12 @@
     "sentence": "بقرار من وزير العدل بناءً على توصية من اللجنة المنصوص عليها في المادة (الخامسة) من هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-law-676-1446, reg-ncar-law-186-1444, decision-uqn-old-0958378a86, decision-uqn-old-d02c5c791c"
+    "status": "linked",
+    "target": {
+      "law": "lawyers-law-implementing-regulations",
+      "article": "53"
+    },
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 53 under article 47"
   },
   {
     "id": "lawyers-law/49/1",
@@ -298,9 +304,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "55"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 55 under article 49"
   },
   {
     "id": "lawyers-law/50/1",
@@ -313,9 +319,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "58"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 58 under article 50"
   },
   {
     "id": "lawyers-law/50/2",
@@ -328,9 +334,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "58"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 58 under article 50"
   },
   {
     "id": "lawyers-law/51/1",
@@ -343,9 +349,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "54"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 54 under article 51"
   },
   {
     "id": "lawyers-law/51/2",
@@ -358,9 +364,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "54"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 54 under article 51"
   },
   {
     "id": "lawyers-law/52/1",
@@ -373,9 +379,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "60"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 60 under article 52"
   },
   {
     "id": "lawyers-law/52/2",
@@ -388,9 +394,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "60"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 60 under article 52"
   },
   {
     "id": "lawyers-law/52/3",
@@ -403,9 +409,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "60"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 60 under article 52"
   },
   {
     "id": "lawyers-law/52/4",
@@ -418,9 +424,9 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "60"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 60 under article 52"
   },
   {
     "id": "lawyers-law/52/5",
@@ -433,8 +439,8 @@
     "status": "linked",
     "target": {
       "law": "lawyers-law-implementing-regulations",
-      "article": null
+      "article": "60"
     },
-    "note": null
+    "note": "auto: Qadha edition prints lawyers-law-implementing-regulations article 60 under article 52"
   }
 ]

@@ -19,9 +19,12 @@
     "sentence": "8 - العاملين بعض الوقت في حدود ما يتعلق بالسلامة والصحة المهنية وإصابات العمل وما يقرره الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "67"
+    },
+    "note": "manual 2026-12-10 (Claude, by subject, unreviewed): exec reg art 27 = rules for part-time work (law art 120)"
   },
   {
     "id": "labor-law/5/2",
@@ -31,9 +34,12 @@
     "sentence": "5 - العاملين بعض الوقت في حدود ما يتعلق بالسلامة والصحة المهنية وإصابات العمل وما يقرره الوزير\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "67"
+    },
+    "note": "manual 2026-12-10 (Claude, by subject, unreviewed): exec reg art 27 = rules for part-time work (law art 120)"
   },
   {
     "id": "labor-law/6/1",
@@ -43,9 +49,12 @@
     "sentence": "تسري على العامل العرضي والموسمي والمؤقت الأحكام الخاصة بالواجبات وقواعد التأديب، والحد الأقصى لساعات العمل، وفترات الراحة اليومية والراحة الأسبوعية، والتشغيل الإضافي، والعطلات الرسمية، وقواعد السلامة، والصحة المهنية، وإصابات العمل والتعويض عنها، وما يقرره الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "2"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 2 says it implements article 6"
   },
   {
     "id": "labor-law/7/1",
@@ -115,9 +124,12 @@
     "sentence": "2 - تضع الوزارة ضوابط وآليات اعتماد لوائح تنظيم العمل\".",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "6"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 6 says it implements article 12"
   },
   {
     "id": "labor-law/13/1",
@@ -157,9 +169,12 @@
     "sentence": "2 - تضع الوزارة ضوابط وآليات اعتماد لوائح تنظيم العمل\".",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "7"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 7 says it implements article 13"
   },
   {
     "id": "labor-law/14/1",
@@ -208,9 +223,12 @@
     "sentence": "3 /5 - غير ذلك من الأمور التي تقررها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "18"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 18 says it implements article 22"
   },
   {
     "id": "labor-law/24/1",
@@ -427,9 +445,12 @@
     "sentence": "تسري على عقد التأهيل والتدريب الأحكام الواردة في هذا النظام، الخاصة بالإجازات السنوية والعطلات الرسمية، والحد الأقصى لساعات العمل، وفترات الراحة اليومية والراحة الأسبوعية، وقواعد السلامة والصحة المهنية، وإصابات العمل وشروطها، وما يقرره الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "44"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 44 says it implements article 49"
   },
   {
     "id": "labor-law/51/1",
@@ -454,9 +475,12 @@
     "sentence": "\"1 - مع مراعاة ما ورد في المادة (السابعة والثلاثين) من هذا النظام، تضع الوزارة نموذجاً موحداً لعقد العمل، يحتوي بصورة أساسية على : اسم صاحب العمل ومكانه، واسم العامل وجنسيته، وما يلزم لإثبات شخصيته، وعنوان إقامته، والأجر المتفق عليه بما في ذلك المزايا والبدلات، ونوع العمل ومكانه، وتاريخ الالتحاق به، ومدته إن كان محدد المدة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "47"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 47 says it implements article 52"
   },
   {
     "id": "labor-law/52/2",
@@ -466,9 +490,12 @@
     "sentence": "وعدلت الفقرة (1) من هذه المادة لتكون بالنص الآتي: \"مع مراعاة ما ورد في المادة (السابعة والثلاثين) من هذا النظام، تضع الوزارة نموذجاً موحداً لكل نوع من أنواع عقد العمل، يحتوي بصورة أساسية على: اسم صاحب العمل ومكانه، واسم العامل وجنسيته، وما يلزم لإثبات شخصيته، وعنوان إقامته، والأجر المتفق عليه بما في ذلك المزايا والبدلات، ونوع العمل ومكانه، وتاريخ الالتحاق به، ومدة العقد إن كان محدد المدة، وحقوق كل طرف والتزاماته الأساسية\".",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "47"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 47 says it implements article 52"
   },
   {
     "id": "labor-law/53/1",
@@ -505,9 +532,12 @@
     "sentence": "4 - الأعياد والمواسم والمناسبات الأخرى والأعمال الموسمية التي تحدد بقرار من الوزير.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "55"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 55 says it implements article 106"
   },
   {
     "id": "labor-law/106/2",
@@ -517,9 +547,12 @@
     "sentence": "ويحدد الوزير بقرار منه الحد الأقصى لساعات العمل الإضافية التي يسمح بها في السنة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "55"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 55 says it implements article 106"
   },
   {
     "id": "labor-law/107/1",
@@ -658,9 +691,12 @@
     "sentence": "تحدد بقرار من الوزير إجراءات الإبلاغ عن إصابات العمل.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "69"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 69 says it implements article 141"
   },
   {
     "id": "labor-law/142/1",
@@ -697,9 +733,12 @@
     "sentence": "يلزم صاحب العمل وعلى نفقته بالنسبة لمن يؤدي عملًا في الأماكن البعيدة عن العمران بكل ما يأتي أو بعضه وفقًا لما يحدده الوزير:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "73"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 73 says it implements article 146"
   },
   {
     "id": "labor-law/146/2",
@@ -796,9 +835,12 @@
     "sentence": "يحظر تشغيل الأحداث أثناء فترة من الليل لا تقل عن اثنتي عشرة ساعة متتالية إلا في الحالات التي يحددها الوزير بقرار منه.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "80"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 80 says it implements article 163"
   },
   {
     "id": "labor-law/167/1",
@@ -808,9 +850,12 @@
     "sentence": "لا تسري الأحكام المنصوص عليها في هذا الباب على العمل الذي يؤديه الأطفال والأحداث في المدارس لأغراض التعليم العام أو المهني أو التقني، وفي مؤسسات التدريب الأخرى، ولا تسري على العمل الذي يؤديه في المنشآت الأشخاص الذين بلغوا سن أربع عشرة سنة على الأقل إذا كان هذا العمل ينفذ وفقًا لشروط يقررها الوزير، وكان العمل يشكل جزءًا أساسيًّا من الآتي:",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "82"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 82 says it implements article 167"
   },
   {
     "id": "labor-law/178/1",
@@ -847,9 +892,12 @@
     "sentence": "ويحدد الوزير بقرار منه الأوضاع والشروط والمدد التي يجب الالتزام بها.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-9e937f6ebc",
+      "article": null
+    },
+    "note": "manual 2026-12-10 (Claude, by subject, unreviewed): لائحة فحوصات اللياقة المهنية (1447)"
   },
   {
     "id": "labor-law/194/1",
@@ -859,9 +907,12 @@
     "sentence": "يتولى تفتيش العمل مفتشون مختصون يصدر الوزير قرارًا بتسميتهم، وتكون لهم الصلاحيات والاختصاصات المنصوص عليها في هذا النظام.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-9a3ce78616",
+      "article": null
+    },
+    "note": "manual 2026-12-10 (Claude, by subject, unreviewed): اللائحة التنفيذية لضبط أعمال تفتيش العمل وتنظيمها (1443)"
   },
   {
     "id": "labor-law/194/2",
@@ -871,9 +922,12 @@
     "sentence": "\"يتولى تفتيش العمل مفتشون من موظفي الوزارة، أو من غيرهم من السعوديين، يحددهم الوزير أو من يفوضه، وتكون لهم الصلاحيات والاختصاصات المنصوص عليها في هذا النظام\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-9a3ce78616",
+      "article": null
+    },
+    "note": "manual 2026-12-10 (Claude, by subject, unreviewed): اللائحة التنفيذية لضبط أعمال تفتيش العمل وتنظيمها (1443)"
   },
   {
     "id": "labor-law/209/1",
@@ -973,9 +1027,12 @@
     "sentence": "1 – للوزارة – بقرار من الوزير أو من ينيبه – إيقاع العقوبتين أو إحداهما المنصوص عليهما في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من المادة (التاسعة والعشرين بعد المائتين) من هذا النظام، بما لا يتجاوز نصف الحد الأعلى المقرر لأي منهما، ويجوز التظلم من القرار الصادر بالعقوبة أمام المحكمة الإدارية المختصة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "86"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 86 says it implements article 230"
   },
   {
     "id": "labor-law/230/2",
@@ -985,9 +1042,12 @@
     "sentence": "2 – يصدر – بقرار من الوزير – جدول تُحدد فيه المخالفات والعقوبات المقابلة لها التي لا تتجاوز نصف الحد الأعلى للعقوبتين الواردتين في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من المادة (التاسعة والعشرين بعد المائتين) من هذا النظام، ويراعى في ذلك التدرج في تحديد مقدارها وتناسبها مع جسامة المخالفة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "86"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 86 says it implements article 230"
   },
   {
     "id": "labor-law/230/3",
@@ -997,9 +1057,12 @@
     "sentence": "3 – يصدر – بقرار من الوزير – جدول تحدد فيه المخالفات التي تتجاوز عقوباتها نصف الحد الأعلى للعقوبتين الواردتين في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من المادة (التاسعة والعشرين بعد المائتين) من هذا النظام، وتحدد فيه كذلك المخالفات التي تكون عقوبتها العقوبة الواردة في الفقرة الفرعية (ج) من الفقرة (1) من المادة المذكورة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "86"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 86 says it implements article 230"
   },
   {
     "id": "labor-law/230/4",
@@ -1009,9 +1072,12 @@
     "sentence": "5 – يجوز الاتفاق بين الوزارة والمخالف على تسوية المخالفة، وذلك بدفع مبلغ الغرامة الذي تقدره الوزارة، على أن يصدر بهذه التسوية قرار من الوزير\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "86"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 86 says it implements article 230"
   },
   {
     "id": "labor-law/231/1",
@@ -1081,9 +1147,12 @@
     "sentence": "1 – للوزارة – بقرار من الوزير أو من ينيبه – إيقاع العقوبتين أو إحداهما المنصوص عليهما في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من المادة (التاسعة والعشرين بعد المائتين) من هذا النظام، بما لا يتجاوز نصف الحد الأعلى المقرر لأي منهما، ويجوز التظلم من القرار الصادر بالعقوبة أمام المحكمة الإدارية المختصة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "90"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 90 says it implements article 232"
   },
   {
     "id": "labor-law/232/2",
@@ -1093,9 +1162,12 @@
     "sentence": "2 – يصدر – بقرار من الوزير – جدول تُحدد فيه المخالفات والعقوبات المقابلة لها التي لا تتجاوز نصف الحد الأعلى للعقوبتين الواردتين في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من المادة (التاسعة والعشرين بعد المائتين) من هذا النظام، ويراعى في ذلك التدرج في تحديد مقدارها وتناسبها مع جسامة المخالفة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "90"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 90 says it implements article 232"
   },
   {
     "id": "labor-law/232/3",
@@ -1105,9 +1177,12 @@
     "sentence": "3 – يصدر – بقرار من الوزير – جدول تحدد فيه المخالفات التي تتجاوز عقوباتها نصف الحد الأعلى للعقوبتين الواردتين في الفقرتين الفرعيتين (أ) و(ب) من الفقرة (1) من المادة (التاسعة والعشرين بعد المائتين) من هذا النظام، وتحدد فيه كذلك المخالفات التي تكون عقوبتها العقوبة الواردة في الفقرة الفرعية (ج) من الفقرة (1) من المادة المذكورة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "90"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 90 says it implements article 232"
   },
   {
     "id": "labor-law/232/4",
@@ -1117,9 +1192,12 @@
     "sentence": "5 – يجوز الاتفاق بين الوزارة والمخالف على تسوية المخالفة، وذلك بدفع مبلغ الغرامة الذي تقدره الوزارة، على أن يصدر بهذه التسوية قرار من الوزير\".",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": "90"
+    },
+    "note": "auto: decision-hrsd-5029353bf4 article 90 says it implements article 232"
   },
   {
     "id": "labor-law/233/1",
@@ -1528,8 +1606,11 @@
     "sentence": "يصدر الوزير القرارات واللوائح اللازمة لتنفيذ أحكام هذا النظام خلال مائة وثمانين يومًا من تاريخ العمل بهذا النظام، وتنشر اللوائح التنفيذية في الجريدة الرسمية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-labor-law-er, decision-hrsd-5029353bf4, decision-uqn-old-c5e4af2df1, decision-uqn-old-1b713bac9b"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-5029353bf4",
+      "article": null
+    },
+    "note": "manual 2026-12-10 (Claude, by subject, unreviewed): اللائحة التنفيذية لنظام العمل نفسها"
   }
 ]

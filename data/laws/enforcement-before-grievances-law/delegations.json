@@ -7,9 +7,12 @@
     "sentence": "تُنشأ بقرار من المجلس محكمة أو أكثر -بحسب الحاجة- تؤلف من رئيس وعدد كافٍ من القضاة، وتختص بتنفيذ السند والفصل في منازعة تنفيذه، وتباشر اختصاصاتها من خلال دوائر تكوّن كل منها من قاضٍ واحد.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-f1be15be2e, decision-uqn-old-bf03711f2f"
+    "status": "linked",
+    "target": {
+      "law": "enforcement-before-grievances-law-implementing-regulations",
+      "article": "3/1"
+    },
+    "note": "auto: enforcement-before-grievances-law-implementing-regulations article 3/1 says it implements article 3"
   },
   {
     "id": "enforcement-before-grievances-law/4/1",
@@ -22,9 +25,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-before-grievances-law-implementing-regulations",
-      "article": null
+      "article": "4/4"
     },
-    "note": null
+    "note": "auto: enforcement-before-grievances-law-implementing-regulations article 4/4 says it implements article 4"
   },
   {
     "id": "enforcement-before-grievances-law/6/1",
@@ -37,9 +40,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-before-grievances-law-implementing-regulations",
-      "article": null
+      "article": "6/4"
     },
-    "note": null
+    "note": "auto: enforcement-before-grievances-law-implementing-regulations article 6/4 says it implements article 6"
   },
   {
     "id": "enforcement-before-grievances-law/34/1",
@@ -49,9 +52,12 @@
     "sentence": "ويصدر المجلس الضوابط اللازمة لذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-f1be15be2e, decision-uqn-old-bf03711f2f"
+    "status": "linked",
+    "target": {
+      "law": "enforcement-before-grievances-law-implementing-regulations",
+      "article": "1/34"
+    },
+    "note": "auto: Qadha edition prints enforcement-before-grievances-law-implementing-regulations article 1/34 under article 34"
   },
   {
     "id": "enforcement-before-grievances-law/35/1",
@@ -61,9 +67,12 @@
     "sentence": "ويصدر المجلس الضوابط اللازمة لذلك.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-f1be15be2e, decision-uqn-old-bf03711f2f"
+    "status": "linked",
+    "target": {
+      "law": "enforcement-before-grievances-law-implementing-regulations",
+      "article": "1/35"
+    },
+    "note": "auto: Qadha edition prints enforcement-before-grievances-law-implementing-regulations article 1/35 under article 35"
   },
   {
     "id": "enforcement-before-grievances-law/37/1",
@@ -76,8 +85,8 @@
     "status": "linked",
     "target": {
       "law": "enforcement-before-grievances-law-implementing-regulations",
-      "article": null
+      "article": "1/37"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-before-grievances-law-implementing-regulations article 1/37 under article 37"
   }
 ]

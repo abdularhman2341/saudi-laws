@@ -7,9 +7,12 @@
     "sentence": "ويجب أن يكون قرار الوزارة برفض التظلم مسبباً.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-675700dfcd"
+    "status": "linked",
+    "target": {
+      "law": "board-of-grievances-procedure-law-implementing-regulations",
+      "article": "8/21"
+    },
+    "note": "auto: board-of-grievances-procedure-law-implementing-regulations article 8/21 says it implements article 8"
   },
   {
     "id": "board-of-grievances-procedure-law/62/1",

@@ -82,9 +82,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "17"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 17 under article 8"
   },
   {
     "id": "social-insurance-law/8/2",
@@ -97,9 +97,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "17"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 17 under article 8"
   },
   {
     "id": "social-insurance-law/8/3",
@@ -109,9 +109,12 @@
     "sentence": "يجوز بقرار من مجلس الوزراء -بناءً على اقتراح مجلس الإدارة تبعاً لما يتبين من مراجعة مستويات الأجور والرواتب ونتائج الدراسات الاكتوارية- تعديل الحد الأعلى للأجر أو الراتب الخاضع للاشتراك المنصوص عليه في الفقرة (2) من هذه المادة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": "17"
+    },
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 17 under article 8"
   },
   {
     "id": "social-insurance-law/8/4",
@@ -124,9 +127,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "17"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 17 under article 8"
   },
   {
     "id": "social-insurance-law/9/1",
@@ -181,9 +184,12 @@
     "sentence": "مدد الاشتراك المؤهلة للاستحقاق هي المدد المدفوع عنها الاشتراكات المستحقة، ويوقف احتساب مدد الاشتراك في حال وصول مدد الاشتراك غير المدفوع عنها الاشتراكات المدد التي يحددها مجلس الإدارة بشرط ألا تقل عن (6) أشهر، ما لم يطرأ على المنشأة حدث يتعذر معه أداء الاشتراكات أيهما أسبق.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-fea4d8fc38",
+      "article": "23"
+    },
+    "note": "auto: decision-uqn-old-fea4d8fc38 article 23 says it implements article 9"
   },
   {
     "id": "social-insurance-law/9/5",
@@ -226,9 +232,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "12"
     },
-    "note": null
+    "note": "auto: social-insurance-law-implementing-regulations article 12 says it implements article 10"
   },
   {
     "id": "social-insurance-law/14/1",
@@ -283,9 +289,9 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-fea4d8fc38",
-      "article": null
+      "article": "32"
     },
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "note": "auto: decision-uqn-old-fea4d8fc38 article 32 says it implements article 17"
   },
   {
     "id": "social-insurance-law/17/2",
@@ -457,9 +463,12 @@
     "sentence": "يجوز بقرار من مجلس الوزراء -بناءً على اقتراح مجلس الإدارة مبنياً على دراسة اكتوارية- تعديل نسبة الاشتراكات المنصوص عليها في الفقرة (1) من هذه المادة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-fea4d8fc38",
+      "article": "20"
+    },
+    "note": "auto: decision-uqn-old-fea4d8fc38 article 20 says it implements article 29"
   },
   {
     "id": "social-insurance-law/30/1",
@@ -472,9 +481,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "69"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 69 under article 30"
   },
   {
     "id": "social-insurance-law/30/2",
@@ -484,9 +493,12 @@
     "sentence": "تحدد الأمراض المهنية بموجب جدول يصدره مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": "69"
+    },
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 69 under article 30"
   },
   {
     "id": "social-insurance-law/30/3",
@@ -499,9 +511,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "69"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 69 under article 30"
   },
   {
     "id": "social-insurance-law/31/1",
@@ -544,9 +556,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "46"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 46 under article 32"
   },
   {
     "id": "social-insurance-law/33/1",
@@ -586,9 +598,12 @@
     "sentence": "تحدد نسب العجز المهني تبعاً لطبيعة العاهة الحاصلة والحالة العامة للمصاب، وسنه والمهنة التي يزاولها وملكاته الجسدية والعقلية وإمكاناته المهنية، ويكون ذلك على أساس جدول دليل نسب العجز الذي يصدره مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "status": "linked",
+    "target": {
+      "law": "social-insurance-law-implementing-regulations",
+      "article": "52"
+    },
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 52 under article 34"
   },
   {
     "id": "social-insurance-law/36/1",
@@ -631,9 +646,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "60"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 60 under article 37"
   },
   {
     "id": "social-insurance-law/40/1",
@@ -676,9 +691,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "72"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 72 under article 42"
   },
   {
     "id": "social-insurance-law/43/1",
@@ -871,9 +886,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "95"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 95 under article 57"
   },
   {
     "id": "social-insurance-law/57/2",
@@ -886,9 +901,9 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "95"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 95 under article 57"
   },
   {
     "id": "social-insurance-law/58/1",
@@ -946,9 +961,9 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-fea4d8fc38",
-      "article": null
+      "article": "100"
     },
-    "note": "candidates (not linked): decision-uqn-old-fea4d8fc38, decision-uqn-old-d84647a4fd, decision-uqn-old-2413b5a069, decision-uqn-old-72eeda01df"
+    "note": "auto: decision-uqn-old-fea4d8fc38 article 100 says it implements article 59"
   },
   {
     "id": "social-insurance-law/59/2",
@@ -1006,8 +1021,8 @@
     "status": "linked",
     "target": {
       "law": "social-insurance-law-implementing-regulations",
-      "article": null
+      "article": "107"
     },
-    "note": null
+    "note": "auto: Qadha edition prints social-insurance-law-implementing-regulations article 107 under article 62"
   }
 ]

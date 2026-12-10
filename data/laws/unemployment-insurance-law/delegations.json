@@ -40,9 +40,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "21"
     },
-    "note": null
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 21 says it implements article 6"
   },
   {
     "id": "unemployment-insurance-law/6/2",
@@ -55,9 +55,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "21"
     },
-    "note": null
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 21 says it implements article 6"
   },
   {
     "id": "unemployment-insurance-law/7/1",
@@ -70,9 +70,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "3"
     },
-    "note": null
+    "note": "auto: Qadha edition prints unemployment-insurance-law-implementing-regulations article 3 under article 7"
   },
   {
     "id": "unemployment-insurance-law/8/1",
@@ -82,9 +82,12 @@
     "sentence": "ي - الالتزام بالتدريب الذي تحدده الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-7d8e6482a4"
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": "6"
+    },
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 6 says it implements article 8"
   },
   {
     "id": "unemployment-insurance-law/8/2",
@@ -94,9 +97,12 @@
     "sentence": "ك - التقيد بالتعليمات والتوجيهات التي تصدرها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-7d8e6482a4"
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": "6"
+    },
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 6 says it implements article 8"
   },
   {
     "id": "unemployment-insurance-law/8/3",
@@ -109,9 +115,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "6"
     },
-    "note": null
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 6 says it implements article 8"
   },
   {
     "id": "unemployment-insurance-law/15/1",
@@ -121,9 +127,12 @@
     "sentence": "ز- إذا لم يتقيد بالتعليمات والتوجيهات التي تصدرها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-7d8e6482a4"
+    "status": "linked",
+    "target": {
+      "law": "unemployment-insurance-law-implementing-regulations",
+      "article": "13"
+    },
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 13 says it implements article 15"
   },
   {
     "id": "unemployment-insurance-law/15/2",
@@ -136,9 +145,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "13"
     },
-    "note": null
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 13 says it implements article 15"
   },
   {
     "id": "unemployment-insurance-law/16/1",
@@ -151,9 +160,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "15"
     },
-    "note": null
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 15 says it implements article 16"
   },
   {
     "id": "unemployment-insurance-law/20/1",
@@ -166,9 +175,9 @@
     "status": "linked",
     "target": {
       "law": "unemployment-insurance-law-implementing-regulations",
-      "article": null
+      "article": "16"
     },
-    "note": null
+    "note": "auto: unemployment-insurance-law-implementing-regulations article 16 says it implements article 20"
   },
   {
     "id": "unemployment-insurance-law/25/1",

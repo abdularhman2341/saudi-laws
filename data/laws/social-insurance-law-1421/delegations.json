@@ -151,9 +151,12 @@
     "sentence": "يتم التطبيق الفعلي لفروع التأمينات الاجتِماعية المنصوص عليها في المادة الأولى على مراحِل تحدد بقرار من الوزير بناءً على اقتِراح مجلِس الإدارة.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-social-insurance-1445-er",
+      "article": "3"
+    },
+    "note": "auto: reg-uqn-social-insurance-1445-er article 3 says it implements article 6"
   },
   {
     "id": "social-insurance-law-1421/7/1",
@@ -166,9 +169,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "6"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 6 says it implements article 7"
   },
   {
     "id": "social-insurance-law-1421/8/1",
@@ -208,9 +211,12 @@
     "sentence": "3- للمؤسسة بقرار من مجلِس الإدارة إنشاء شركات أو الاشتِراك في تأسيسِها أو تملُّك وحدات استثمارية خاصة تكون مملوكة لها بالكامِل، وتُدار وِفقاً للأساليب التِجارية التي تُدار بِها الوحدات المماثِلة في القِطاع الخاص، ووِفق اللوائح التي يُصدِرُها مجلس إدارة المؤسسة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-social-insurance-1445-er",
+      "article": "25"
+    },
+    "note": "auto: reg-uqn-social-insurance-1445-er article 25 says it implements article 9"
   },
   {
     "id": "social-insurance-law-1421/10/1",
@@ -385,9 +391,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "37"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 37 says it implements article 18"
   },
   {
     "id": "social-insurance-law-1421/18/2",
@@ -397,9 +403,12 @@
     "sentence": "3 - يجوز تعديل نسب الاشتِراكات المنصوص عليها في الفقرتين السابقتين، وذلك بقرار من مجلس الوزراء، بناءً على اقتِراح الوزير، بعد إبداء مجلِس الإدارة رأياً مُسبَّباً ومُستنِداً على دراسة اكتوارية.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-social-insurance-1445-er",
+      "article": "37"
+    },
+    "note": "auto: reg-uqn-social-insurance-1445-er article 37 says it implements article 18"
   },
   {
     "id": "social-insurance-law-1421/19/1",
@@ -412,9 +421,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "40"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 40 says it implements article 19"
   },
   {
     "id": "social-insurance-law-1421/19/2",
@@ -427,9 +436,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "40"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 40 says it implements article 19"
   },
   {
     "id": "social-insurance-law-1421/19/3",
@@ -442,9 +451,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "40"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 40 says it implements article 19"
   },
   {
     "id": "social-insurance-law-1421/19/4",
@@ -457,9 +466,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "40"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 40 says it implements article 19"
   },
   {
     "id": "social-insurance-law-1421/19/5",
@@ -472,9 +481,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "40"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 40 says it implements article 19"
   },
   {
     "id": "social-insurance-law-1421/19/6",
@@ -487,9 +496,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "40"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 40 says it implements article 19"
   },
   {
     "id": "social-insurance-law-1421/24/1",
@@ -502,9 +511,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "85"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 85 says it implements article 24"
   },
   {
     "id": "social-insurance-law-1421/26/1",
@@ -586,9 +595,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "22"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 22 says it implements article 29"
   },
   {
     "id": "social-insurance-law-1421/30/1",
@@ -823,9 +832,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "73"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 73 says it implements article 43"
   },
   {
     "id": "social-insurance-law-1421/43/2",
@@ -835,9 +844,12 @@
     "sentence": "2 - يجوز بقرار مِن الوزير بناءً على اقتِراح مجلِس إدارة المؤسسة إضافة فئات أعلى لشرائح الدخل إلى الجدول رقم (1) المُرفق، تبعاً لما قد يتقرَّر من زيادة الحد الأقصى لأجر الاشتِراك لسائر المُشترِكين من العُمال.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-social-insurance-1445-er",
+      "article": "73"
+    },
+    "note": "auto: reg-uqn-social-insurance-1445-er article 73 says it implements article 43"
   },
   {
     "id": "social-insurance-law-1421/43/3",
@@ -850,9 +862,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "73"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 73 says it implements article 43"
   },
   {
     "id": "social-insurance-law-1421/47/1",
@@ -880,9 +892,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "79"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 79 says it implements article 49"
   },
   {
     "id": "social-insurance-law-1421/51/1",
@@ -895,9 +907,9 @@
     "status": "linked",
     "target": {
       "law": "reg-uqn-social-insurance-1445-er",
-      "article": null
+      "article": "90"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: reg-ncar-social-insurance-law-1421-er"
+    "note": "auto: reg-uqn-social-insurance-1445-er article 90 says it implements article 51"
   },
   {
     "id": "social-insurance-law-1421/53/1",
@@ -946,9 +958,12 @@
     "sentence": "\" يجوز بقرار من مجلس الوزراء - بناء على اقتراح الوزير بعد توصية مجلس الإدارة - زيادة المعاش والعائدة للمشترك وأفراد عائلته، وإستحداث تعويضات إضافية لهم، في حدود ما تسمح به حالة المركز المالي للمؤسسة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-social-insurance-1445-er, reg-ncar-social-insurance-law-1421-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-uqn-social-insurance-1445-er",
+      "article": "103"
+    },
+    "note": "auto: reg-uqn-social-insurance-1445-er article 103 says it implements article 58"
   },
   {
     "id": "social-insurance-law-1421/62/1",

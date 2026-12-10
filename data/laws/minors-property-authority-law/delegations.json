@@ -7,9 +7,12 @@
     "sentence": "9 - أي مهمة تسند إليها بموجب النظام أو قرار من مجلس الوزراء أو أمر سام.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": "11"
+    },
+    "note": "auto: Qadha edition prints minors-property-authority-law-implementing-regulations article 11 under article 2"
   },
   {
     "id": "minors-property-authority-law/2/2",
@@ -22,9 +25,9 @@
     "status": "linked",
     "target": {
       "law": "minors-property-authority-law-implementing-regulations",
-      "article": null
+      "article": "11"
     },
-    "note": null
+    "note": "auto: Qadha edition prints minors-property-authority-law-implementing-regulations article 11 under article 2"
   },
   {
     "id": "minors-property-authority-law/3/1",
@@ -112,9 +115,12 @@
     "sentence": "يكون للهيئة رئيس بالمرتبة الممتازة يعيًن بأمر ملكي كما يكون له نائب أو أكثر يعينون بقرار من مجلس الوزراء بناء على اقتراح من وزير العدل .",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": "40"
+    },
+    "note": "auto: Qadha edition prints minors-property-authority-law-implementing-regulations article 40 under article 8"
   },
   {
     "id": "minors-property-authority-law/8/2",
@@ -124,9 +130,12 @@
     "sentence": "وتتركز مسؤولياته في حدود ما ينص عليه هذا النظام وما يقرره مجلس الإدارة.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "minors-property-authority-law-implementing-regulations",
+      "article": "40"
+    },
+    "note": "auto: Qadha edition prints minors-property-authority-law-implementing-regulations article 40 under article 8"
   },
   {
     "id": "minors-property-authority-law/8/3",
@@ -139,9 +148,9 @@
     "status": "linked",
     "target": {
       "law": "minors-property-authority-law-implementing-regulations",
-      "article": null
+      "article": "40"
     },
-    "note": null
+    "note": "auto: Qadha edition prints minors-property-authority-law-implementing-regulations article 40 under article 8"
   },
   {
     "id": "minors-property-authority-law/8/4",
@@ -169,9 +178,9 @@
     "status": "linked",
     "target": {
       "law": "minors-property-authority-law-implementing-regulations",
-      "article": null
+      "article": "28"
     },
-    "note": null
+    "note": "auto: Qadha edition prints minors-property-authority-law-implementing-regulations article 28 under article 15"
   },
   {
     "id": "minors-property-authority-law/39/1",

@@ -10,9 +10,9 @@
     "status": "linked",
     "target": {
       "law": "public-service-discipline-law-implementing-regulations",
-      "article": null
+      "article": "4"
     },
-    "note": null
+    "note": "auto: Qadha edition prints public-service-discipline-law-implementing-regulations article 4 under article 4"
   },
   {
     "id": "public-service-discipline-law/9/1",
@@ -25,9 +25,9 @@
     "status": "linked",
     "target": {
       "law": "public-service-discipline-law-implementing-regulations",
-      "article": null
+      "article": "2"
     },
-    "note": null
+    "note": "auto: Qadha edition prints public-service-discipline-law-implementing-regulations article 2 under article 9"
   },
   {
     "id": "public-service-discipline-law/9/2",
@@ -40,9 +40,9 @@
     "status": "linked",
     "target": {
       "law": "public-service-discipline-law-implementing-regulations",
-      "article": null
+      "article": "2"
     },
-    "note": null
+    "note": "auto: Qadha edition prints public-service-discipline-law-implementing-regulations article 2 under article 9"
   },
   {
     "id": "public-service-discipline-law/10/1",
@@ -52,9 +52,12 @@
     "sentence": "للنظر في التوصية بجزاء الفصل ومناسبته، وتعتمد توصياتها بقرار من الوزير، وإذا لم تر اللجنة الأخذ بجزاء الفصل؛",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-hrsd-9e5c2bcdbb"
+    "status": "linked",
+    "target": {
+      "law": "public-service-discipline-law-implementing-regulations",
+      "article": "16"
+    },
+    "note": "auto: Qadha edition prints public-service-discipline-law-implementing-regulations article 16 under article 10"
   },
   {
     "id": "public-service-discipline-law/16/1",

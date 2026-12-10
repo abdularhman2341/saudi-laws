@@ -22,9 +22,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/4"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/4 under article 4"
   },
   {
     "id": "enforcement-law-new/5/1",
@@ -64,9 +64,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/7"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/7 under article 7"
   },
   {
     "id": "enforcement-law-new/7/2",
@@ -94,9 +94,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/7"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/7 under article 7"
   },
   {
     "id": "enforcement-law-new/8/1",
@@ -106,9 +106,12 @@
     "sentence": "فيجوز لصاحب الحق التقدم إلى المحكمة بطلب تنفيذ السند مرافقًا له تقرير من إحدى جهات الخبرة التي تعتمدها الوزارة، يثبت فيه تنفيذ ذلك الالتزام.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-enforcement-law-new-er, decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-69e7b0e666",
+      "article": "7"
+    },
+    "note": "auto: decision-uqn-69e7b0e666 article 7 says it implements article 8"
   },
   {
     "id": "enforcement-law-new/8/2",
@@ -136,9 +139,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "10"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 10 under article 10"
   },
   {
     "id": "enforcement-law-new/12/1",
@@ -151,9 +154,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/12"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/12 under article 12"
   },
   {
     "id": "enforcement-law-new/13/1",
@@ -181,9 +184,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/14"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/14 under article 14"
   },
   {
     "id": "enforcement-law-new/15/1",
@@ -196,9 +199,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/15"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/15 under article 15"
   },
   {
     "id": "enforcement-law-new/16/1",
@@ -211,9 +214,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "17"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 17 under article 16"
   },
   {
     "id": "enforcement-law-new/18/1",
@@ -226,9 +229,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/18"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/18 under article 18"
   },
   {
     "id": "enforcement-law-new/18/2",
@@ -241,9 +244,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/18"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/18 under article 18"
   },
   {
     "id": "enforcement-law-new/19/1",
@@ -256,9 +259,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "19"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 19 under article 19"
   },
   {
     "id": "enforcement-law-new/19/2",
@@ -271,9 +274,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "19"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 19 under article 19"
   },
   {
     "id": "enforcement-law-new/20/1",
@@ -286,9 +289,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/20"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/20 under article 20"
   },
   {
     "id": "enforcement-law-new/21/1",
@@ -301,9 +304,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "21"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 21 under article 21"
   },
   {
     "id": "enforcement-law-new/22/1",
@@ -316,9 +319,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "23"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 23 under article 22"
   },
   {
     "id": "enforcement-law-new/23/1",
@@ -331,9 +334,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/23"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/23 under article 23"
   },
   {
     "id": "enforcement-law-new/25/1",
@@ -376,9 +379,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "27"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 27 under article 26"
   },
   {
     "id": "enforcement-law-new/27/1",
@@ -391,9 +394,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "28"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 28 under article 27"
   },
   {
     "id": "enforcement-law-new/29/1",
@@ -406,9 +409,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/29"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/29 under article 29"
   },
   {
     "id": "enforcement-law-new/30/1",
@@ -421,9 +424,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "33"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 33 under article 30"
   },
   {
     "id": "enforcement-law-new/30/2",
@@ -436,9 +439,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "33"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 33 under article 30"
   },
   {
     "id": "enforcement-law-new/33/1",
@@ -481,9 +484,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/34"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/34 under article 34"
   },
   {
     "id": "enforcement-law-new/35/1",
@@ -496,9 +499,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "36"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 36 under article 35"
   },
   {
     "id": "enforcement-law-new/36/1",
@@ -511,9 +514,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/36"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/36 under article 36"
   },
   {
     "id": "enforcement-law-new/36/2",
@@ -526,9 +529,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/36"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/36 under article 36"
   },
   {
     "id": "enforcement-law-new/38/1",
@@ -541,9 +544,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/38"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/38 under article 38"
   },
   {
     "id": "enforcement-law-new/39/1",
@@ -556,9 +559,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "42"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 42 under article 39"
   },
   {
     "id": "enforcement-law-new/40/1",
@@ -571,9 +574,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "43"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 43 under article 40"
   },
   {
     "id": "enforcement-law-new/41/1",
@@ -586,9 +589,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/41"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/41 under article 41"
   },
   {
     "id": "enforcement-law-new/41/2",
@@ -601,9 +604,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/41"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/41 under article 41"
   },
   {
     "id": "enforcement-law-new/42/1",
@@ -616,9 +619,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/42"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/42 under article 42"
   },
   {
     "id": "enforcement-law-new/43/1",
@@ -631,9 +634,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "47"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 47 under article 43"
   },
   {
     "id": "enforcement-law-new/45/1",
@@ -646,9 +649,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/45"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/45 under article 45"
   },
   {
     "id": "enforcement-law-new/45/2",
@@ -658,9 +661,12 @@
     "sentence": "يحدد المجلس منازعات التنفيذ التي لا يجوز استئناف الأحكام الصادرة فيها.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-uqn-enforcement-law-new-er, decision-uqn-69e7b0e666, decision-uqn-407acef3d7"
+    "status": "linked",
+    "target": {
+      "law": "enforcement-law-new-implementing-regulations",
+      "article": "1/45"
+    },
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/45 under article 45"
   },
   {
     "id": "enforcement-law-new/46/1",
@@ -673,9 +679,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "49"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 49 under article 46"
   },
   {
     "id": "enforcement-law-new/46/2",
@@ -688,9 +694,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "49"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 49 under article 46"
   },
   {
     "id": "enforcement-law-new/46/3",
@@ -703,9 +709,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "49"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 49 under article 46"
   },
   {
     "id": "enforcement-law-new/46/4",
@@ -748,9 +754,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/49"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/49 under article 49"
   },
   {
     "id": "enforcement-law-new/57/1",
@@ -841,9 +847,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/61"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/61 under article 61"
   },
   {
     "id": "enforcement-law-new/61/2",
@@ -856,9 +862,9 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "1/61"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 1/61 under article 61"
   },
   {
     "id": "enforcement-law-new/63/1",
@@ -886,8 +892,8 @@
     "status": "linked",
     "target": {
       "law": "enforcement-law-new-implementing-regulations",
-      "article": null
+      "article": "54"
     },
-    "note": null
+    "note": "auto: Qadha edition prints enforcement-law-new-implementing-regulations article 54 under article 64"
   }
 ]
