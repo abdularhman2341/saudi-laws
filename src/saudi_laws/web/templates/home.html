@@ -6,7 +6,7 @@
 <section class="hero"><div class="container">
   <div class="herogrid">
     <div>
-      <h1>كل نظام سعودي، مادةً مادة، ومعه مصدره</h1>
+      <h1>الأنظمة السعودية ولوائحها، والأحكام التي طبّقتها</h1>
       <p class="lede">ابحث باسم النظام ورقم المادة أو بكلمة من نصها. تقرأ النص الساري، وما صدر تنفيذًا له من لوائح وقرارات، والأحكام التي طبّقته.</p>
     </div>
     <ul class="herofacts" aria-label="ما في المنصة">
@@ -33,8 +33,9 @@
   </section>
   <div class="homegrid">
     <div>
-      <section aria-labelledby="h-br"><div class="sechead"><h2 id="h-br">الأنظمة الأكثر رجوعًا إليها</h2><a href="/laws">كل الأنظمة ({{ counts.law|ar }})</a></div>
-        <ol class="lawtable">{% for t in featured %}<li><a href="/law/{{ t.slug|url }}"><b>{{ t.title }}</b><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}</ol>
+      <section class="mine" id="mine" aria-labelledby="h-mine"><div class="sechead"><h2 id="h-mine">أنظمتي</h2><a href="/laws">كل الأنظمة ({{ counts.law|ar }})</a></div>
+        <ol class="minelist" id="minelist" hidden></ol>
+        <p class="empty" id="mineempty">اختر الأنظمة التي ترجع إليها لتظهر هنا. افتح أي نظام من <a href="/laws">قائمة الأنظمة</a> واضغط «أضف إلى أنظمتي». يُحفظ اختيارك في جهازك فقط.</p>
       </section>
       <section class="kinds" aria-labelledby="h-k"><div class="sechead"><h2 id="h-k">تصفّح المكتبة</h2></div>
         <ul class="libl">

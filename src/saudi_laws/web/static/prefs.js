@@ -1,6 +1,6 @@
 // تفضيلات القارئ: تُحفظ في جهازه فقط (localStorage)، ولا تُرسل إلى الخادم.
 (function () {
-  var KEYS = ['ts', 'recent'], MAX = 8;
+  var KEYS = ['ts', 'recent', 'mine'], MAX = 8;
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function recent() { try { return JSON.parse(get('recent')) || []; } catch (e) { return []; } }
@@ -32,6 +32,49 @@
   var rc = document.getElementById('recclear');
   if (rc) rc.addEventListener('click', function () { try { localStorage.removeItem('recent'); } catch (e) {} render(); paintForget(); });
 
+  // أنظمتي: الأنظمة التي يختارها القارئ لتظهر في الرئيسية
+  function mine() { try { return JSON.parse(get('mine')) || []; } catch (e) { return []; } }
+  function digits(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+  function mawad(n) { n = +n; if (!n) return ''; if (n === 1) return 'مادة واحدة'; if (n === 2) return 'مادتان'; return digits(n) + (n <= 10 ? ' مواد' : ' مادة'); }
+  var pins = document.querySelectorAll('[data-pin]');
+  function paintPins() {
+    var have = mine().map(function (x) { return x.s; });
+    Array.prototype.forEach.call(pins, function (b) {
+      var on = have.indexOf(b.getAttribute('data-slug')) >= 0;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.querySelector('span').textContent = on ? 'في أنظمتي (اضغط للإزالة)' : 'أضف إلى أنظمتي';
+      b.hidden = false;
+    });
+  }
+  Array.prototype.forEach.call(pins, function (b) {
+    b.addEventListener('click', function () {
+      var slug = b.getAttribute('data-slug'), list = mine(), i = -1;
+      list.forEach(function (x, j) { if (x.s === slug) i = j; });
+      if (i >= 0) list.splice(i, 1);
+      else list.push({ s: slug, t: b.getAttribute('data-title'), n: b.getAttribute('data-n') || '' });
+      set('mine', JSON.stringify(list)); paintPins(); paintForget();
+    });
+  });
+  paintPins();
+  var ml = document.getElementById('minelist'), me = document.getElementById('mineempty');
+  function renderMine() {
+    if (!ml) return;
+    var items = mine();
+    ml.textContent = '';
+    items.forEach(function (x) {
+      var li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), m = document.createElement('span');
+      a.href = '/law/' + encodeURIComponent(x.s); b.textContent = x.t; m.className = 'meta'; m.textContent = mawad(x.n);
+      a.appendChild(b); a.appendChild(m);
+      var rm = document.createElement('button');
+      rm.type = 'button'; rm.className = 'unpin'; rm.setAttribute('aria-label', 'أزل ' + x.t + ' من أنظمتي');
+      rm.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+      rm.addEventListener('click', function () { set('mine', JSON.stringify(mine().filter(function (y) { return y.s !== x.s; }))); renderMine(); paintForget(); });
+      li.appendChild(a); li.appendChild(rm); ml.appendChild(li);
+    });
+    ml.hidden = !items.length; me.hidden = !!items.length;
+  }
+  renderMine();
+
   // التذييل: امسح كل ما يحفظه هذا الجهاز
   var fg = document.getElementById('forget'), msg = document.querySelector('.forgot');
   function has() { return KEYS.some(function (k) { return get(k) !== null; }); }
@@ -41,7 +84,7 @@
     KEYS.forEach(function (k) { try { localStorage.removeItem(k); } catch (e) {} });
     document.documentElement.style.removeProperty('--ts');
     document.dispatchEvent(new Event('prefs-cleared'));
-    render(); paintForget();
-    if (msg) msg.textContent = 'مُسح. لم يعد هذا الجهاز يحفظ حجم الخط ولا ما قرأته.';
+    render(); renderMine(); paintPins(); paintForget();
+    if (msg) msg.textContent = 'مُسح. لم يعد هذا الجهاز يحفظ حجم الخط ولا ما قرأته ولا أنظمتك.';
   });
 })();

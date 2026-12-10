@@ -42,8 +42,6 @@ KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "ru
             "agreement": "الاتفاقية"}
 KIND_PLURAL = {"law": "الأنظمة", "executive_regulation": "اللوائح", "rules": "اللوائح", "decision": "القرارات",
                "agreement": "الاتفاقيات الدولية"}
-FEATURED = ["labor-law", "lawyers-law", "civil-transactions-law", "commercial-courts-law", "personal-status-law",
-            "evidence-law", "sharia-procedure-law", "companies-law"]
 
 _AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
@@ -240,8 +238,7 @@ def not_found(request: Request, what: str = "الصفحة") -> HTMLResponse:
 # ---------- pages ----------
 
 async def home(request: Request):
-    featured = [t for slug in FEATURED for t in SITE.titles() if t["slug"] == slug]
-    return render(request, "home.html", featured=featured, recent=recent_judgments(6))
+    return render(request, "home.html", recent=recent_judgments(6))
 
 
 def recent_judgments(n: int, court: str = "", law: str = "", q: str = "", offset: int = 0) -> list[dict]:

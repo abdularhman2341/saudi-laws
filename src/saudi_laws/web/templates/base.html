@@ -7,9 +7,9 @@
 <meta name="description" content="{% block desc %}الأنظمة السعودية بنصها ومصدرها الرسمي، مع اللوائح والقرارات التي تحيل إليها، والأحكام التي طبّقتها. مجانية ومتاحة للجميع.{% endblock %}">
 {% if site_url %}<link rel="canonical" href="{{ site_url }}{{ request.url.path }}">{% endif %}
 <link rel="preload" href="/static/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/site.css?v=18">
+<link rel="stylesheet" href="/static/site.css?v=19">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0e2a47">
+<meta name="theme-color" content="#0f3b2e">
 <script>var d=document.documentElement;d.className='js';try{var t=parseFloat(localStorage.getItem('ts'));if(t)d.style.setProperty('--ts',t)}catch(e){}</script>
 </head>
 <body class="{% block bodyclass %}{% endblock %}">
@@ -33,7 +33,7 @@
   </div>
   <p class="flinks"><a href="/report{% block reportq %}?page={{ request.url.path|url }}{% endblock %}">بلّغ عن خطأ</a><a href="/contribute">ساهم معنا</a><a href="/connect">اربطها بنموذجك</a><a href="/about">عن المنصة</a><button type="button" class="linkbtn" id="forget" hidden>امسح ما يحفظه هذا الجهاز</button><span class="forgot" role="status" aria-live="polite"></span></p>
 </div></footer>
-{% block visit %}{% endblock %}<script src="/static/prefs.js?v=1" defer></script>
+{% block visit %}{% endblock %}<script src="/static/prefs.js?v=2" defer></script>
 {% block scripts %}{% endblock %}
 {% if beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ beacon }}"}'></script>{% endif %}
 </body>

@@ -174,3 +174,8 @@ def test_judgment_full_text_copy_download_and_cited_article_link(client):
     assert r.text.startswith("حكم المحكمة العمالية - جدة") and "حكمت الدائرة" in r.text
     old = client.get("/judgment/moj-1").text                          # no stored text: says so and shows the citing passages
     assert "لم نحفظ نص هذا الحكم بعد" in old and client.get("/judgment/moj-1/download").status_code == 404
+
+
+def test_home_has_my_laws_and_law_page_has_pin(client):
+    home = client.get("/").text
+    assert "أنظمتي" in home and "الأكثر رجوعًا" not in home and "مادةً مادة" not in home

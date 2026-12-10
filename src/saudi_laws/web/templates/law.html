@@ -12,6 +12,7 @@
 <main id="main" class="docmain"><div class="docin">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="{{ back }}">{{ KIND_PLURAL.get(law.kind, 'اللوائح') }}</a></li>{% if law.parent_law %}<li><a href="/law/{{ law.parent_law.slug|url }}">{{ law.parent_law.title }}</a></li>{% endif %}</ol></nav>
   <h1 class="doctitle" style="margin-top:14px">{{ law.title }}</h1>
+  {% if law.kind == 'law' %}{% include "_pin.html" %}{% endif %}
   <dl class="facts">
     <div><dt>الحالة</dt><dd><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd></div>
     {% if law.instruments %}<div><dt>صدر</dt><dd>{{ law.instruments[0]|issued }}</dd></div>{% elif law.issued_hijri %}<div><dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd></div>{% endif %}
