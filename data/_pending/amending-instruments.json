@@ -1,0 +1,4122 @@
+{
+ "generated": "2026-12-10",
+ "note": "Amending royal decrees and Council of Ministers decisions named in BOE amendment notes of in-force law articles that stay needs_review, and that saudi-laws does not hold. Once a decree is in the dataset, decree_ops applies its items to the article automatically; an item that doesn't land exactly leaves the article needs_review.",
+ "articles_waiting": 316,
+ "instruments": [
+  {
+   "kind": "royal_decree",
+   "number": "م/115",
+   "date_hijri": "1439/12/5",
+   "laws": [
+    {
+     "slug": "traffic-law",
+     "title": "نظام المرور",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1",
+     "articles": [
+      "1",
+      "2",
+      "7",
+      "8",
+      "14",
+      "16",
+      "17",
+      "20",
+      "21",
+      "36",
+      "38",
+      "41",
+      "47",
+      "50",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "68",
+      "72",
+      "73",
+      "75",
+      "77",
+      "79",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "96"
+     ]
+    }
+   ],
+   "example_note": "عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/115) وتاريخ 1439/12/5 هــ.",
+   "articles_waiting": 33
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/16",
+   "date_hijri": "19/1/1441",
+   "laws": [
+    {
+     "slug": "capital-market-law",
+     "title": "نظام السوق المالية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/50924f95-f74e-430e-820c-a9a700f1abfa/1",
+     "articles": [
+      "1",
+      "6",
+      "13",
+      "20",
+      "21",
+      "23",
+      "25",
+      "27",
+      "29",
+      "30",
+      "31",
+      "33",
+      "34",
+      "35",
+      "55",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64"
+     ]
+    }
+   ],
+   "example_note": "عُدلت هذه المادة بموجب المرسوم الملكي رقم (م / 16) وتاريخ 19 / 1 / 1441هـ.",
+   "articles_waiting": 22
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/9",
+   "date_hijri": "1397/3/24",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "48",
+      "54",
+      "55",
+      "56",
+      "58",
+      "59",
+      "61",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "83",
+      "107"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/9) وتاريخ 1397/3/24هـ.",
+   "articles_waiting": 19
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/94",
+   "date_hijri": "1441/8/15",
+   "laws": [
+    {
+     "slug": "commercial-pledge-law",
+     "title": "نظام الرهن التجاري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e7bd6fcc-c29c-4696-8032-aae9009b113a/1",
+     "articles": [
+      "1",
+      "9",
+      "10",
+      "14",
+      "5",
+      "24",
+      "25",
+      "33",
+      "36",
+      "39",
+      "40",
+      "45"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/94) وتاريخ 1441/8/15هـ، وذلك على النحو الآتي:\n\nأ- حُذفت التعريفات الآتية: (الوزارة، ووكيل التنفيذ، والرهن العائم، والأموال المثلية، والأموال القيمية، والسجل، ومستخرج السند التنفيذي، ومستخرج التنفيذ المباشر، والدين الاقتصادي، وريع المال المرهون، وعروض ال",
+   "articles_waiting": 12
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "693",
+   "date_hijri": "1441/11/2",
+   "laws": [
+    {
+     "slug": "antiquities-museums-and-urban-heritage-law",
+     "title": "نظام الآثار والمتاحف والتراث العمراني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a7d4493b-7c03-4c2d-b3c6-a9a700f275cd/1",
+     "articles": [
+      "12",
+      "29",
+      "54"
+     ]
+    },
+    {
+     "slug": "education-and-training-evaluation-commission-organization",
+     "title": "تنظيم هيئة تقويم التعليم والتدريب",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c7a054a8-6dbc-4323-9405-aa3f00bd5985/1",
+     "articles": [
+      "7"
+     ]
+    },
+    {
+     "slug": "food-and-drug-authority-law",
+     "title": "نظام الهيئة العامة للغذاء والدواء",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/dd7a7d7d-a92d-431b-9ec3-a9a700f28a46/1",
+     "articles": [
+      "6"
+     ]
+    },
+    {
+     "slug": "general-real-estate-authority-organization",
+     "title": "تنظيم الهيئة العامة للعقار",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1",
+     "articles": [
+      "4"
+     ]
+    },
+    {
+     "slug": "nuisance-and-hazardous-activities-law",
+     "title": "نظام الأنشطة المقلقة للراحة أو الخطرة أو المضرة بالصحة أو البيئة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9cff56dc-09be-45e1-a736-a9a700f218db/1",
+     "articles": [
+      "8"
+     ]
+    },
+    {
+     "slug": "saudi-energy-efficiency-centre-organization",
+     "title": "تنظيم المركز السعودي لكفاءة الطاقة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/95b320eb-06f8-4e5c-95d1-aa3a0106ede6/1",
+     "articles": [
+      "5"
+     ]
+    },
+    {
+     "slug": "saudi-geological-survey-organization",
+     "title": "التنظيم الخاص بهيئة المساحة الجيولوجية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1",
+     "articles": [
+      "4"
+     ]
+    },
+    {
+     "slug": "saudi-standards-metrology-and-quality-organization",
+     "title": "تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2734fa93-a1a6-4c38-8e0d-a9a700f1e46f/1",
+     "articles": [
+      "8"
+     ]
+    },
+    {
+     "slug": "technical-and-vocational-training-corporation-organization",
+     "title": "تنظيم المؤسسة العامة للتدريب التقني والمهني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "-إحلال عبارة (وزارة الصناعة والثروة المعدنية) محل عبارة (وزارة الطاقة والصناعة والثروة المعدنية) الواردة في الفقرة (2) من هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (693) وتاريخ 1441/11/2هـ.",
+   "articles_waiting": 11
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "182",
+   "date_hijri": "1/3/1441",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ]
+    },
+    {
+     "slug": "social-development-bank-law",
+     "title": "نظام البنك السعودي للتسليف والادخار ( بنك التنمية الاجتماعية )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/90b81287-baab-4f66-a9c1-a9a700f2ce78/1",
+     "articles": [
+      "1",
+      "4",
+      "9",
+      "11"
+     ]
+    }
+   ],
+   "example_note": "المادة الأولى\n\n- عٌدلت هذه المادة بموجب قرار مجلس الوزراء رقم (182) وتاريخ 1 / 3 / 1441هـ، وذلك بإضافة عبارة \"وله إنشاء فروع له داخل المملكة أو خارجها بحسب الحاجة\" بعد عبارة \"ويكون مقره مدينة الرياض\" الواردة في منتصف المادة.",
+   "articles_waiting": 9
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "586",
+   "date_hijri": "1444/8/22",
+   "laws": [
+    {
+     "slug": "advertising-billboards-rules",
+     "title": "قواعد تنظيم لوحات الدعاية والإعلان",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/16c49913-599f-406b-b016-a9a700f172c9/1",
+     "articles": [
+      "2",
+      "4",
+      "6"
+     ]
+    },
+    {
+     "slug": "private-road-construction-regulation",
+     "title": "لائحة إنشاء الطرق من قبل الأهالي والشركات",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b359badb-2ea0-4cbc-bbfb-a9a700f2f11b/1",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "slug": "public-utilities-protection-law",
+     "title": "نظام حماية المرافق العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/70405759-cf34-4260-a81e-a9a700f21241/1",
+     "articles": [
+      "12"
+     ]
+    },
+    {
+     "slug": "traffic-law",
+     "title": "نظام المرور",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1",
+     "articles": [
+      "23",
+      "27"
+     ]
+    },
+    {
+     "slug": "transport-general-authority-organization",
+     "title": "تنظيم هيئة النقل العام ( الهيئة العامة للنقل )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- إحلال عبارة \"الهيئة العامة للطرق\" محل عبارة \"وزارة النقل والخدمات اللوجستية\" الوارد في الفقرة (2)، وذلك بموجب قرار مجلس الوزراء رقم (586) وتاريخ 1444/8/22هـ.",
+   "articles_waiting": 8
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "539",
+   "date_hijri": "1443/9/18",
+   "laws": [
+    {
+     "slug": "saudi-export-development-authority-organization",
+     "title": "تنظيم هيئة تنمية الصادرات السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1",
+     "articles": [
+      "1",
+      "3",
+      "4",
+      "6",
+      "7",
+      "10"
+     ]
+    }
+   ],
+   "example_note": "- تعديل عبارة \"الأمين العام: أمين عام الهيئة\" إلى \"الرئيس التنفيذي: الرئيس التنفيذي للهيئة\"، وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ.\n\n- إحلال عبارة \"الرئيس التنفيذي\" محل عبارة \"الأمين العام\"، أينما وردت في التنظيم، وذلك بموجب قرار مجلس الوزراء رقم (539) وتاريخ 1443/9/18هـ.",
+   "articles_waiting": 6
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "508",
+   "date_hijri": "1443/9/4",
+   "laws": [
+    {
+     "slug": "saudi-export-import-bank-organization",
+     "title": "تنظيم بنك التصدير والاستيراد السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/017d722d-4f95-4acd-be8c-ab6c00eb3f90/1",
+     "articles": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (1) من هذه المادة وذلك بإحلال عبارة \"ويرتبط تنظيمياً بصندوق التنمية الوطني\" محل عبارة \"يحدد ارتباطه بأمر من رئيس مجلس الوزراء\"، لتكون بالنص الآتي: \"ينشأ بموجب التنظيم بنك يسمى بنك (التصدير والاستيراد السعودي)، ويرتبط تنظيمياً بصندوق التنمية الوطني، ويتمتع بالشخصية الاعتبارية المستقلة ",
+   "articles_waiting": 6
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "618",
+   "date_hijri": "1442/10/20",
+   "laws": [
+    {
+     "slug": "civil-associations-and-foundations-law",
+     "title": "نظام الجمعيات والمؤسسات الأهلية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/37e0768f-8e3c-493a-b951-a9a700f2bbb1/1",
+     "articles": [
+      "1",
+      "7",
+      "25",
+      "38"
+     ]
+    },
+    {
+     "slug": "general-authority-for-awqaf-law",
+     "title": "نظام الهيئة العامة للأوقاف",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- إحلال تعريف \"المركز: المركز الوطني لتنمية القطاع غير الربحي\" محل تعريف \"الوزراة\" وذلك بموجب قرار مجلس الوزراء رقم (618) وتاريخ 1442/10/20هـ.\n\n- إحلال تعريف \"المجلس: مجلس إدارة المركز\" محل تعريف \"الوزير\" . قرار مجلس الوزراء رقم (618) وتاريخ 1442/10/20هـ.",
+   "articles_waiting": 5
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/18",
+   "date_hijri": "1442/1/15",
+   "laws": [
+    {
+     "slug": "criminal-procedure-law",
+     "title": "نظام الإجراءات الجزائية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f1b7079-a5f0-425d-b5e0-a9a700f26b2d/1",
+     "articles": [
+      "218"
+     ]
+    },
+    {
+     "slug": "sharia-procedure-law",
+     "title": "نظام المرافعات الشرعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f0eaae46-9f84-40ee-815e-a9a700f268b3/1",
+     "articles": [
+      "11",
+      "12",
+      "13",
+      "16"
+     ]
+    }
+   ],
+   "example_note": "- إضافة فقرة تحمل الرقم (2) لهذه المادة وذلك بموجب المرسوم الملكي رقم (م/18) وتاريخ 1442/1/15هـ، لتصبح كالآتي:\n\n\"1- تطبق الأحكام الواردة في نظام المرافعات الشرعية فيما لم يرد فيه حكم في هذا النظام وفيما لا يتعارض مع طبيعة القضايا الجزائية.\n\n2- دون إخلال بما ورد في الفقرة (1) من هذه المادة، يجوز استع",
+   "articles_waiting": 5
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/25",
+   "date_hijri": "1406/11/9",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "2",
+      "55",
+      "108",
+      "124",
+      "127"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة ( 2 جـ ) من هذا النظام ، وذلك بموجب المرسوم الملكي رقم (م/25) وتاريخ 1406/11/9هـ، لتكون بالنص الآتي: ( القوات المسلحه: وتشتمل على جميع القوات البرية والجوية والبحرية والدفاع الجوي المرتبطة أو التي ترتبط بوزارة الدفاع والطيرا).",
+   "articles_waiting": 5
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/19",
+   "date_hijri": "1424/4/11",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "3",
+      "18",
+      "64",
+      "65",
+      "76"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/19) وتاريخ 1424/4/11هـ.",
+   "articles_waiting": 5
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/32",
+   "date_hijri": "1434/6/5",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "59",
+      "75",
+      "76",
+      "154"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة (أ) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/32) وتاريخ 1434/6/5هـ.",
+   "articles_waiting": 4
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "594",
+   "date_hijri": "1442/10/13",
+   "laws": [
+    {
+     "slug": "premium-residency-law",
+     "title": "نظام الإقامة المميزة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5e9762df-2b15-4e66-8cdc-aa5200f62042/1",
+     "articles": [
+      "2"
+     ]
+    },
+    {
+     "slug": "press-and-publications-law",
+     "title": "نظام المطبوعات والنشر",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ecaaec43-8ff9-46b8-b269-a9a700f16e66/1",
+     "articles": [
+      "5"
+     ]
+    },
+    {
+     "slug": "saudi-export-development-authority-organization",
+     "title": "تنظيم هيئة تنمية الصادرات السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1",
+     "articles": [
+      "4"
+     ]
+    },
+    {
+     "slug": "water-factories-arrangement",
+     "title": "الترتيب التنظيمي لمصانع المياه",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3f29ae83-240d-4626-8cb1-a9a700f25425/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (هـ) من هذه المادة وذلك بإحلال عبارة (ووزارة الاستثمار) محل عبارة (ووزارة التجارة والاستثمار)، وذلك بموجب قرار مجلس الوزراء رقم (594) وتاريخ 1442/10/13هـ.",
+   "articles_waiting": 4
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "96",
+   "date_hijri": "1442/2/5",
+   "laws": [
+    {
+     "slug": "saudi-tour-guides-association-organization",
+     "title": "تنظيم الجمعية السعودية للمرشدين السياحيين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/fc7adddb-03cc-49b8-bbbb-a9a700f27a38/1",
+     "articles": [
+      "1"
+     ]
+    },
+    {
+     "slug": "saudi-tourism-accommodation-association-organization",
+     "title": "تنظيم الجمعية السعودية لمرافق الإيواء السياحي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9b96a85d-7a9e-4adb-9379-a9a700f27a9c/1",
+     "articles": [
+      "1"
+     ]
+    },
+    {
+     "slug": "saudi-travel-and-tourism-association-organization",
+     "title": "تنظيم الجمعية السعودية للسفر والسياحة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4a35dbe-fa16-4cd3-b539-a9a700f27af5/1",
+     "articles": [
+      "1"
+     ]
+    },
+    {
+     "slug": "tourist-timeshare-law",
+     "title": "نظام المشاركة بالوقت فى الوحدات العقارية السياحية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3ab82e3c-de46-4463-a939-a9a700f1b2af/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "- عُّدل تعريف (الهيئة) ليكون: (الوزارة: وزارة السياحة)، وذلك بموجب قرار مجلس الوزراء رقم (96) وتاريخ 1442/2/5هـ.",
+   "articles_waiting": 4
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/70",
+   "date_hijri": "1437/11/6",
+   "laws": [
+    {
+     "slug": "traffic-law",
+     "title": "نظام المرور",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/85364e57-c01e-41ba-8def-a9a700f183e9/1",
+     "articles": [
+      "86",
+      "87",
+      "88",
+      "89"
+     ]
+    }
+   ],
+   "example_note": "- تعديل جدول المخالفات رقم (1)، وذلك بموجب المرسوم الملكي رقم (م/70) وتاريخ 1437/11/6هـ.",
+   "articles_waiting": 4
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "57",
+   "date_hijri": "20/1/1442",
+   "laws": [
+    {
+     "slug": "accredited-valuers-law",
+     "title": "نظام المقيمين المعتمدين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cad66e4d-38d3-4baa-8049-a9a700f1e7a8/1",
+     "articles": [
+      "1",
+      "4"
+     ]
+    },
+    {
+     "slug": "saudi-internal-auditors-association-organization",
+     "title": "تنظيم الجمعية السعودية للمراجعين الداخليين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5203b65e-bf51-4e81-8701-a9a700f2d4b7/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- عُّدل تعريف ( الوزارة )، ليكون بالنص الآتي: \"الجهة المشرفة: الجهة التي يصدر بتحديدها أمر من رئيس مجلس الوزراء بناءً على اقتراح من مجلس الشؤون الاقتصادية والتنمية\". وذلك بموجب قرار مجلس الوزراء رقم (57) وتاريخ 20 / 1 / 1442هـ.\n\n- عُّدل تعريف (الوزير)، ليكون بالنص الآتي: \"الرئيس: رئيس الجهة المشرفة\"",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "123",
+   "date_hijri": "1443/2/21",
+   "laws": [
+    {
+     "slug": "accredited-valuers-law",
+     "title": "نظام المقيمين المعتمدين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cad66e4d-38d3-4baa-8049-a9a700f1e7a8/1",
+     "articles": [
+      "27"
+     ]
+    },
+    {
+     "slug": "general-authority-for-survey-and-geospatial-information-organization",
+     "title": "تنظيم الهيئة العامة للمساحة والمعلومات الجيومكانية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/796a6587-8da2-4583-8603-ac4500d5b8bc/1",
+     "articles": [
+      "5"
+     ]
+    },
+    {
+     "slug": "saudi-geological-survey-organization",
+     "title": "التنظيم الخاص بهيئة المساحة الجيولوجية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (123) وتاريخ 1443/2/21هـ ، لتصبح بالنص الآتي: \"يدير الهيئة إدارة برئاسة الرئيس، وعضوية كل من:\n\nأ- ممثل من الجهة المشرفة.\nعضواً\n\nب- ممثل من وزارة العدل.\nعضواً\n\nج- ممثل من وزارة المالية.\nعضواً\n\nد- ممثل من وزارة الشؤون البلدية والقروية و",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "590",
+   "date_hijri": "1441/9/12",
+   "laws": [
+    {
+     "slug": "advertising-billboards-rules",
+     "title": "قواعد تنظيم لوحات الدعاية والإعلان",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/16c49913-599f-406b-b016-a9a700f172c9/1",
+     "articles": [
+      "2",
+      "5",
+      "6"
+     ]
+    }
+   ],
+   "example_note": "-عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (590) وتاريخ 1441/9/12هـ، لتكون بالنص الآتي: \" وزارة الشؤون البلدية والقروية ممثلة في الأمانات والبلديات للإعلانات الموضحة في الفقرات (11،4،3،2،1)\".",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/25",
+   "date_hijri": "1/6/1422",
+   "laws": [
+    {
+     "slug": "civil-status-law",
+     "title": "نظام الأحوال المدنية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7e2b99b1-0e84-4dd1-90c7-a9a700f18cdf/1",
+     "articles": [
+      "2",
+      "83",
+      "87"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بموجب المرسوم الملكي رقم (م/25) وتاريخ 1/ 6 /1422هـ ،لتكون بالنص التالى:\n\nتدل المصطلحات التالية - حيثما وردت في هذا النظام ولائحته التنفيذية - على المعاني المدونة لكل منها:\n\nأ - المديرية :\nهي المديرية العامة للأحوال المدنية المسئولة عن أعمال الأحوال المدنية.\n\nب - إدارة الأحوال المدني",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "246",
+   "date_hijri": "4/9/1425",
+   "laws": [
+    {
+     "slug": "cooperative-health-insurance-law",
+     "title": "نظام الضمان الصحي التعاوني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87c1482d-fa95-41ea-98b6-a9a700f2a529/1",
+     "articles": [
+      "4",
+      "14"
+     ]
+    },
+    {
+     "slug": "human-resources-development-fund-organization",
+     "title": "تنظيم صندوق تنمية الموارد البشرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "حل اسم (وزارة العمل) محل (وزارة العمل والشؤون الاجتِماعية) وذلك بموجب قرار مجلس الوزراء رقم (246) وتاريخ 4 / 9 / 1425 هـ، لتصبح المادة كما يلى :\n\nيُنشأ مجلِس للضمان الصحي برئاسة وزير الصحة ، وعضوية :\n\nأ - مُّمثِل على مستوى وكيل وزارة عن: وزارة الداخلية، وزارة الصحة ، وزارة العمل ، وزارة المالية والا",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "443",
+   "date_hijri": "1443/8/12",
+   "laws": [
+    {
+     "slug": "family-affairs-council-organization",
+     "title": "تنظيم مجلس شؤون الأسرة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1c026125-b0b2-4ea7-b374-a9a700f2c0ee/1",
+     "articles": [
+      "3",
+      "4",
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- عدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (443) وتاريخ 1443/8/12هـ.",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "234",
+   "date_hijri": "1443/4/18",
+   "laws": [
+    {
+     "slug": "general-authority-for-competition-organization",
+     "title": "تنظيم الهيئة العامة للمنافسة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1",
+     "articles": [
+      "4",
+      "5",
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- حذف عبارة \"ونائباً للرئيس\" من عجز الفقرة (1) من البند (أولاً)، وذلك بموجب قرار مجلس الوزراء رقم (234) وتاريخ 1443/4/18هـ.",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "790",
+   "date_hijri": "1441/12/28",
+   "laws": [
+    {
+     "slug": "human-resources-development-fund-organization",
+     "title": "تنظيم صندوق تنمية الموارد البشرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1",
+     "articles": [
+      "6"
+     ]
+    },
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "3"
+     ]
+    },
+    {
+     "slug": "social-development-bank-law",
+     "title": "نظام البنك السعودي للتسليف والادخار ( بنك التنمية الاجتماعية )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/90b81287-baab-4f66-a9c1-a9a700f2ce78/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (790) وتاريخ 1441/12/28هـ، وذلك بإضافة عبارة \" وصندوق التنمية الوطني\" إلى عجز الفقرة (2) من البند (أولاً).",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "461",
+   "date_hijri": "2/11/1436",
+   "laws": [
+    {
+     "slug": "public-pension-agency-organization",
+     "title": "تنظيم المؤسسة العامة للتقاعد",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5160cfca-da74-4008-97e2-a9a700f23b92/1",
+     "articles": [
+      "2",
+      "5",
+      "8"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (461) وتاريخ 2/ 11/ 1436هـ ، وذلك :\n\nبإحلال عبارة - بوزارة الخدمة المدنية-\n\nبدلاً من عبارة - بوزير المالية - الواردة في هذه المادة.",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/31",
+   "date_hijri": "13/4/1436",
+   "laws": [
+    {
+     "slug": "public-prosecution-law",
+     "title": "نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ac892eff-4aa4-4b26-b312-a9a700f2663d/1",
+     "articles": [
+      "3",
+      "4",
+      "9"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب المرسوم الملكي رقم ( م/31) وتاريخ 13 / 4 / 1436 هـ ، لتكون بالصيغة الآتية :\n\n\" المادة الثالثة:\n\n1 - تختص الهيئة - وفقاً للأنظمة وما تحدده اللائحة التنظيمية - بما يأتي :\n\nأ - التحقيق في الجرائم.\n\nب - التصرف في التحقق برفع الدعوى أو حفظها.\n\nج - الادعاء العام أمام الجهات القضا",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/125",
+   "date_hijri": "1441/9/14",
+   "laws": [
+    {
+     "slug": "public-prosecution-law",
+     "title": "نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ac892eff-4aa4-4b26-b312-a9a700f2663d/1",
+     "articles": [
+      "3",
+      "4",
+      "16"
+     ]
+    }
+   ],
+   "example_note": "-عُدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/125) وتاريخ 1441/9/14هـ.",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/23",
+   "date_hijri": "1442/2/21",
+   "laws": [
+    {
+     "slug": "royal-commission-for-jubail-and-yanbu-organization",
+     "title": "تنظيم الهيئة الملكية للجبيل وينبع",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0ad8fc8e-73f8-48b6-9c5b-a9a700f2974b/1",
+     "articles": [
+      "5",
+      "6",
+      "9"
+     ]
+    }
+   ],
+   "example_note": "- دمج المادتين ( الخامسة ) و ( السادسة ) من هذا التنظيم لتصبحان مادة واحدة ترتيبها (الخامسة) ونصها الآتي: \"تكون للهيئة ميزانية مستقلة تصدر ضمن الميزانية العامة للدولة، ولوزير المالية استثناؤها من أي حكم تنظيمي يرد في مرسوم الميزانية العامة للدولة أو من بعض تعليمات الميزانية\". وذلك بموجب المرسوم المل",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "412",
+   "date_hijri": "1443/7/28",
+   "laws": [
+    {
+     "slug": "saudi-central-bank-law",
+     "title": "نظام البنك المركزي السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a292ec7e-85fb-4ceb-9ad0-ac9200ced829/1",
+     "articles": [
+      "8",
+      "11",
+      "13"
+     ]
+    }
+   ],
+   "example_note": "* صدر قرار مجلس الوزراء رقم (412) وتاريخ 1443/7/28هـ، بتعديل هذه المادة وهي كالآتي:\n\n- بتعديل الفقرة الفرعية (ب) من الفقرة (1) لتكون بالنص الآتي: \"ب- نائبا المحافظ عضوين\".\n\n- وإضافة فقرة تحمل رقم (1مكرر) لهذه المادة لتكون بالنص الآتي: \"1مكرر- يكلف المحافظ أحد النائبين لرئاسة اجتماع المجلس في حال عدم",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "631",
+   "date_hijri": "1440/11/6",
+   "laws": [
+    {
+     "slug": "transport-general-authority-organization",
+     "title": "تنظيم هيئة النقل العام ( الهيئة العامة للنقل )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1",
+     "articles": [
+      "1",
+      "2",
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- إضافة تعريف \"الوزير: وزير النقل\" إلى هذه المادة ، وذلك بموجب قرار مجلس الوزراء رقم (631) وتاريخ 1440/11/6هـ.",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "918",
+   "date_hijri": "1445/10/28",
+   "laws": [
+    {
+     "slug": "water-and-electricity-regulatory-authority-organization",
+     "title": "تنظيم هيئة تنظيم المياه والكهرباء ( الهيئة السعودية لتنظيم الكهرباء )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/36ccdf4a-396d-48aa-8231-acb0009c3cbd/1",
+     "articles": [
+      "1",
+      "4",
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- حذف عبارة \"نشاط المياه\" من تعريف الخدمات، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.\n\n- حذف تعريف \"نشاط المياه\"، وذلك بموجب قرار مجلس الوزراء رقم (918) وتاريخ 1445/10/28هـ.",
+   "articles_waiting": 3
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/109",
+   "date_hijri": "1441/8/22",
+   "laws": [
+    {
+     "slug": "accredited-valuers-law",
+     "title": "نظام المقيمين المعتمدين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cad66e4d-38d3-4baa-8049-a9a700f1e7a8/1",
+     "articles": [
+      "1",
+      "27"
+     ]
+    }
+   ],
+   "example_note": "عُدلت الفقرة (6) من هذه المادة بموجب المرسوم الملكي رقم (م/109) وتاريخ 1441/8/22هــ، لتكون بالنص الآتي: \"التقييم: عملية تقدير قيمة العقارات، أو المنشآت الاقتصادية، أو الآلات والمعدات والممتلكات المنقولة على اختلاف أنواعها – فيما عدا الأوراق المالية – وفقاً لنوع محدد للقيمة ولغرض محدد\".\n\nعُدلت الفقرة",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/1",
+   "date_hijri": "22/1/1435",
+   "laws": [
+    {
+     "slug": "commercial-court-code",
+     "title": "النظام التجاري ( نظام المحكمة التجارية)",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c58ba10c-4e89-4c06-98d7-a9a700f1c706/1",
+     "articles": [
+      "2",
+      "3"
+     ]
+    }
+   ],
+   "example_note": "تم إلغاء العبارة الواردة في الفقرة ( د ) من المادة ( 2 ) بموجب المرسوم الملكي رقم ( م/1 ) وتاريخ 22 / 1 / 1435 هـ والتي جاء فيها\"......متى كان المقاول متعهداً بتوريد المؤن والأدوات اللازمة لها\".",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/45",
+   "date_hijri": "12/9/1409",
+   "laws": [
+    {
+     "slug": "commercial-papers-law",
+     "title": "نظام الأوراق التجارية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4763eb94-047b-46f1-9697-a9a700f1b7ed/1",
+     "articles": [
+      "118",
+      "120"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بموجب المرسوم الملكي رقم (م/45) وتاريخ 12 / 9 / 1409 هـ ، لتكون كما يلى :\n\nمع مراعاة ما تقتضي به الأنظمة الأخرى، يعاقب بالحبس مدة لا تزيد على ثلاث سنوات وبغرامة لا تزيد على خمسين ألف ريال أو بإحدى هاتين العقوبتين كل من أقدم بسوء نية على ارتكاب أحد الأفعال الآتية:\n\nأ - إذا سحب شيكا لا",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/19",
+   "date_hijri": "9/2/1441",
+   "laws": [
+    {
+     "slug": "commercial-pledge-law",
+     "title": "نظام الرهن التجاري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e7bd6fcc-c29c-4696-8032-aae9009b113a/1",
+     "articles": [
+      "1",
+      "33"
+     ]
+    }
+   ],
+   "example_note": "عُدل تعريف \"الدين أو الدين المضمون\" ليكون بالنص الآتي:\n\n\"الدين أو الدين المضمون: الدين، أو جزء الدين، الذي قُدم المال المرهون ضماناً له، ويشمل جميع أنواع الالتزامات، الحالية والمستقبلية، بما في ذلك الثابتة أو المعلقة على شرط، والنقدية وغير النقدية\".\n\nعٌدل تعريف \"الدين الاقتصادي\" ليكون بالنص الآتي:\n\n",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "426",
+   "date_hijri": "1443/8/5",
+   "laws": [
+    {
+     "slug": "general-real-estate-authority-organization",
+     "title": "تنظيم الهيئة العامة للعقار",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1",
+     "articles": [
+      "1",
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (426) وتاريخ 1443/8/5هـ، وهي إحلال تعرف (الرئيس التنفيذي: الرئيس التنفيذي للهيئة) محل تعريف (المحافظ: محافظ الهيئة)",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "69",
+   "date_hijri": "1443/1/23",
+   "laws": [
+    {
+     "slug": "general-real-estate-authority-organization",
+     "title": "تنظيم الهيئة العامة للعقار",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1",
+     "articles": [
+      "3",
+      "4"
+     ]
+    }
+   ],
+   "example_note": "صدر قرار مجلس الوزراء رقم (69) بتاريخ 1443/1/23هـ ويتضمن الآتي:\n\n- تعديل صدر المادة ليكون بالنص الآتي: \"الغرض الأساس للهيئة هو التسجيل العيني للعقارات في المملكة، والعمل على تنظيم النشاط العقاري غير الحكومي والإشراف عليه وتطويره، لرفع كفايته، وتشجيع الاستثمار فيه بما يتفق مع أهداف التنمية الاقتصادية",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "850",
+   "date_hijri": "1446/11/29",
+   "laws": [
+    {
+     "slug": "housing-support-organization",
+     "title": "تنظيم الدعم السكني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1e29de81-aa5e-4d27-9b90-a9a700f21aed/1",
+     "articles": [
+      "1",
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- صدر قرار مجلس الوزراء رقم (850) وتاريخ 1446/11/29هـ، بتعديل هذه المادة وذلك على النحو الآتي:\n\nأ- تعديل تعريف الوزارة، والوزير، ليكونا بالنص الآتي: \"وزارة البلديات والإسكان\" ، و \"وزير البلديات والإسكان\".\n\nب- تعديل تعريف المستفيد، ليكون بالنص الآتي: \"من حصل على دعم سكني من المتقدمين الذين توافرت فيه",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "620",
+   "date_hijri": "1444/9/6",
+   "laws": [
+    {
+     "slug": "human-rights-commission-organization",
+     "title": "تنظيم هيئة حقوق الإنسان",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/836460dd-2750-40a8-b8b1-a9a700f26ede/1",
+     "articles": [
+      "4",
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (620) وتاريخ 1444/9/6هـ وذلك بإضافة فقرة بالنص الآتي:\n\n\"ج- مساعد رئيس الهيئة. عضواً وإعادة ترتيب الفقرات تبعاً لذلك.",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/70",
+   "date_hijri": "1439/7/11",
+   "laws": [
+    {
+     "slug": "income-tax-law",
+     "title": "نظام ضريبة الدخل",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/23576008-1ce4-4685-ac3e-a9a700f2cb02/1",
+     "articles": [
+      "8",
+      "21"
+     ]
+    }
+   ],
+   "example_note": "عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/70) وتاريخ 1439/7/11هـ.",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "391",
+   "date_hijri": "1443/7/14",
+   "laws": [
+    {
+     "slug": "king-abdulaziz-complex-for-endowment-libraries-organization",
+     "title": "تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f0b8e8e-a856-4567-9396-a9a700f20b4d/1",
+     "articles": [
+      "5",
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم ( 391 ) وتاريخ 1443/7/14هـ، لتكون بالنص الآتي :\n\n\" 1- يكون للمجمع مجلس أمناء برئاسة أمير منطقة المدينة المنورة وعضوية كل من:\n\n- وزير الثقافة.\nنائباً للرئيس\n\n- محافظ الهيئة العامة للأوقاف\nعضواً\n\n- أحد أئمة المسجد النبوي، يرشحه الرئيس العام للرئاسة ا",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/48",
+   "date_hijri": "12/8/1403",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "4",
+      "7"
+     ]
+    }
+   ],
+   "example_note": "صدر بشأن هذه الفقرة قراري مجلس الوزراء رقم (1212) وتاريخ 23 / 9 / 1397 هـ ورقم (247) وتاريخ 21 / 2 / 1398 هـ ،\nكما صدر بشأنها مرسوم ملكي رقم (م/48) وتاريخ 12 / 8 / 1403 هـ .",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "313",
+   "date_hijri": "1443/6/8",
+   "laws": [
+    {
+     "slug": "ministry-of-sport-organization",
+     "title": "تنظيم وزارة الرياضة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f34db566-b4d4-48fc-a64b-ac4500e680b6/1",
+     "articles": [
+      "2",
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرتين (6) و (7) . وحذف الفقرة (9) من هذا التنظيم وذلك بموجب قرار مجلس الوزراء رقم (313) وتاريخ 1443/6/8هـ. وذلك على النحو الآتي:\n\n\" 6- الترخيص لإقامة منشآت ومرافق ممارسة الأنشطة الرياضية، وإقامة الفعاليات الرياضية ومراكز ومعاهد التدريب الرياضي.\n\n7- وضع قواعد ومعايير إنشاء المرافق والمنشآت",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/81",
+   "date_hijri": "1438/7/28",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "55",
+      "124"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة (ج) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/81) وتاريخ 1438/7/28هـ، لتكون بالنص الآتي: \"ج- يصرف لكل قائد من قادة القوات البرية والجوية والبحرية والدفاع الجوي وقوة الصواريخ الاستراتيجية بدل منصب مقداره (1000) ألف ريال شهرياً، ويصرف لنوابهم بدل منصب مقداره (900) تسعمائة ريال شهر",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/56",
+   "date_hijri": "1397/9/20",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "98",
+      "108"
+     ]
+    }
+   ],
+   "example_note": "- يضاف الى هذه المادة الفقرة التالية: إذا رأت اللجنة الطبية العسكرية ضرورة وجود مرافق للمريض فيصرف للمرافق نفقات للسفر ونفقات الإقامة بمقدار بدل الانتداب المقرر للملازم في حالة انتدابه لذلك البلد في الداخل أو الخارج. وذلك بموجب المرسوم الملكي رقم (م/56) وتاريخ 1397/9/20هـ.",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/64",
+   "date_hijri": "23/9/1429",
+   "laws": [
+    {
+     "slug": "retirement-and-social-insurance-benefits-exchange-law",
+     "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1",
+     "articles": [
+      "4",
+      "6"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه الفقرة بموجب المرسوم الملكي رقم (م/64) وتاريخ 23 / 9 / 1429 هـ، وذلك على النحو التالي :\n\nتعديل عبارة ( عن المادتين ) الواردة في الفقرة ( 2 ) من البند ( ثانياً ) من المادة ( الرابعة ) من النظام\n\nإلى عبارة ( عن المدتين ) ،\nليكون آخر الفقرة بالنص الآتي :\n\n\" .......... فإنه يحسب المعاش المس",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "56",
+   "date_hijri": "22/1/1393",
+   "laws": [
+    {
+     "slug": "roads-and-buildings-law",
+     "title": "نظام الطرق والمباني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ece2f7dc-db78-4ba4-a9e4-a9a700f20da3/1",
+     "articles": [
+      "11",
+      "12"
+     ]
+    }
+   ],
+   "example_note": "صدر بشأن هذه المادة قرار مجلس الوزراء رقم (56) وتاريخ 22 / 1 / 1393 هـ",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "1270",
+   "date_hijri": "12/11/1392",
+   "laws": [
+    {
+     "slug": "roads-and-buildings-law",
+     "title": "نظام الطرق والمباني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ece2f7dc-db78-4ba4-a9e4-a9a700f20da3/1",
+     "articles": [
+      "21",
+      "23"
+     ]
+    }
+   ],
+   "example_note": "صدر بشأن هذه المادة قرار مجلس الوزراء رقم (1270) وتاريخ 12 / 11 / 1392 هـ.",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "143",
+   "date_hijri": "1447/2/18",
+   "laws": [
+    {
+     "slug": "saudi-bar-association-organization",
+     "title": "تنظيم الهيئة السعودية للمحامين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/197be463-0b2b-4b67-9cd2-a9a700f2733b/1",
+     "articles": [
+      "9",
+      "15"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ، وذلك على النحو الآتي:\n\n1- إضافة فقرة يكون ترتيبها ( هـ مكرر ) تنص على الآتي:\n\n\"ممثل من وزارة الاستثمار عضواً\".\n\n2- تعديل الفقرة (ز) لتصبح بالنص الآتي:\n\n\"خمسة من الأعضاء الأساسيين في الهيئة، يعينون بقرار من وزير العدل أعضاء",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/15",
+   "date_hijri": "19/1/1441",
+   "laws": [
+    {
+     "slug": "saudi-building-code-law",
+     "title": "نظام تطبيق كود البناء السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cfc97985-4a9f-4012-832b-a9a700f21ed2/1",
+     "articles": [
+      "1",
+      "8"
+     ]
+    }
+   ],
+   "example_note": "•تعريف ( الجهات ذات العلاقة )\n\n-إضافة \"الهيئة السعودية للمواصفات والمقاييس والجودة\" بموجب المرسوم الملكي رقم (م / 15) وتاريخ 19 / 1 / 1441هـ.",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/2",
+   "date_hijri": "5/1/1420",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "1",
+      "4"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب المرسوم الملكي رقم (م/2) وتاريخ 5 / 1 / 1420 هـ ، لتصبح بالنص التالي :\n\n\"تنشأ بموجب هذا النظام مؤسسة عامة تسمى الصندوق السعودي للتنمية ، يكون مقره مدينة الرياض، ويتمتع بالشخصية المعنوية والذمة المالية المستقلة، ويتولي المساهمة في تمويل المشاريع الإنمائية في الدول النامية عن",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/59",
+   "date_hijri": "16/8/1436",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "1",
+      "4"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب المرسوم الملكي رقم : ( م/ 59) وتاريخ 16/ 8 /1436هـ ، لتصبح بالنص التالي :\n\n\"يتمتع الصندوق السعودي للتنمية – بوصفه مؤسسة عامة – بالشخصية المعنوية الذمة المالية المستقلة، ويكون مقره مدينة الرياض، ويتولى المساهمة في تمويل المشروعات الإنمائية في الدول النامية عن طريق منح القروض",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "241",
+   "date_hijri": "9/5/1440",
+   "laws": [
+    {
+     "slug": "saudi-geological-survey-organization",
+     "title": "التنظيم الخاص بهيئة المساحة الجيولوجية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1",
+     "articles": [
+      "4",
+      "5"
+     ]
+    }
+   ],
+   "example_note": "•المادة الرابعة\n\n-عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (241) وتاريخ 9 /5 /1440هـ",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "403",
+   "date_hijri": "1442/7/18",
+   "laws": [
+    {
+     "slug": "saudi-industrial-cities-and-technology-zones-authority-organization",
+     "title": "تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f9bd197e-980e-4e9f-948c-a9a700f2994e/1",
+     "articles": [
+      "1",
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (403) وتاريخ 1442/7/18هـ، وكان على النحو الآتي:\n\nتعديل تعريف \"المدينة الصناعية المحدةة\" ليكون \"المدينة الصناعية القائمة، أو الأرض الحكومية التي يعتمدها مجلس الوزراء مدينةً صناعية أو منطقة تقنية، أو الأرض المخصصة للاستعمال الصناعي المملوكة للقطاع ال",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "141",
+   "date_hijri": "1445/2/13",
+   "laws": [
+    {
+     "slug": "saudi-internal-auditors-association-organization",
+     "title": "تنظيم الجمعية السعودية للمراجعين الداخليين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5203b65e-bf51-4e81-8701-a9a700f2d4b7/1",
+     "articles": [
+      "8",
+      "9"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (141) وتاريخ 1445/2/13هـ، وذلك على النحو الآتي:\n\n1- إضافة فقرة فرعية إلى الفقرة (1) بالنص الآتي: (ح- الرئيس التنفيذي للجمعية).\n\n2- حذف عجز الفقرة (4) الذي نصه الآتي: ... ويحضر المدير التنفيذي جلسات مجلس الإدارة دون أن يكون له صوت في إصدار القرارات\"",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "28",
+   "date_hijri": "15/2/1433",
+   "laws": [
+    {
+     "slug": "saudia-airlines-corporation-law",
+     "title": "نظام المؤسسة العامة للخطوط الجوية العربية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/21bbfc47-571d-4916-82b6-a9a700f2e06c/1",
+     "articles": [
+      "4",
+      "7"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل تشكيل مجلس إدارة المؤسسة العامة للخطوط الجوية العربية السعودية بموجب قرار مجلس الوزراء رقم (28) وتاريخ 15 / 2 / 1433 هـ ، على النحو التالي :\n\nأ - رئيس الهيئة العامة للطيران المدني -أو من ينيبه- رئيساً\nب - مدير عام المؤسسة عضواً\nج - عدد لا يتجاوز أربعة أشخاص من ممثلي الجهات الحكومية لا تقل م",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "248",
+   "date_hijri": "12/6/1437",
+   "laws": [
+    {
+     "slug": "transport-general-authority-organization",
+     "title": "تنظيم هيئة النقل العام ( الهيئة العامة للنقل )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1",
+     "articles": [
+      "1",
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- عُدل تعريف (النقل العام) الوارد في هذه المادة بموجب قرار مجلس الوزراء رقم (248) وتاريخ 12/ 6/ 1437هـ ، ليكون بالنص الآتي:\n\n\" النقل العام : نقل الركاب والبضائع بأجر بوسائل النقل داخل مدن المملكة وبينها وإلى الدول الأخرى، ويستثنى من ذلك النقل الجوي\".",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "707",
+   "date_hijri": "1438/11/30",
+   "laws": [
+    {
+     "slug": "transport-general-authority-organization",
+     "title": "تنظيم هيئة النقل العام ( الهيئة العامة للنقل )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1",
+     "articles": [
+      "1",
+      "2"
+     ]
+    }
+   ],
+   "example_note": "- حذف تعريف (الوزير)، الوارد في المادة (الأولى). وذلك بموجب قرار مجلس الوزراء رقم (707) وتاريخ 1438/11/30هـ.",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "439",
+   "date_hijri": "20/11/1435",
+   "laws": [
+    {
+     "slug": "umrah-and-prophets-mosque-visitors-services-organization",
+     "title": "تنظيم خدمات المعتمرين وزوار المسجد النبوي الشريف القادمين من خارج المملكة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/812ac6e0-430d-4c9d-b6cb-a9a700f2080c/1",
+     "articles": [
+      "2",
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم بموجب قرار مجلس الوزراء رقم ( 439 ) وتاريخ 20 / 11 / 1435 هـ ، تعديل الفقرة (2) من المادة (الثانية) لتكون بالنص الآتي:\n\n\"أن تقدم ضمانًا بنكيًا بمبلغ لا يقل عن مليوني ريال لمصلحة وزارة الحج من أحد المصارف أو البنوك المحلية المعتمدة، ساري المفعول طيلة مدة الترخيص، ويسحب من الضمان مباشرة أي مبلغ متر",
+   "articles_waiting": 2
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/2",
+   "date_hijri": "6/1/1391",
+   "laws": [
+    {
+     "slug": "banking-control-law",
+     "title": "نظام مراقبة البنوك",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f70dc63-dd9a-4734-9216-a9a700f2c78c/1",
+     "articles": [
+      "13"
+     ]
+    }
+   ],
+   "example_note": "عدلت الفقرة الثانية من هذه المادة بموجب المرسوم الملكي رقم (م/2) وتاريخ 6 / 1 / 1391 هـ، بحيث يكون نصها كالآتى :\n\n\"يجب على كل بنك قبل الإعلان عن توزيع أية أرباح أن يرحل إلى الاحتياطي النظامي مبلغا لا يقل عن (25%) خمسة وعشرين في المائة من أرباحه السنوية الصافية إلى أن يصبح الاحتياطي المذكور مساويا عل",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/52",
+   "date_hijri": "13/8/1433",
+   "laws": [
+    {
+     "slug": "capital-market-law",
+     "title": "نظام السوق المالية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/50924f95-f74e-430e-820c-a9a700f1abfa/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم بموجب المرسوم الملكي رقم (م/52) بتاريخ 13 / 8 / 1433 هـ إضافة فقرة فرعية تحمل الترتيب (8) الى الفقرة (أ) من المادة الخامسة وذلك بالنص الآتي :\n\n\"8 - الترخيص بتأسيس منشأة ذات أغراض خاصة، وتنظيم ومراقبة أعمالها واستعمالاتها وإصدارها للأوراق المالية، وتسجيلها في السجل الخاص بها الذي تضعه الهيئة وأحكا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/86",
+   "date_hijri": "1439/8/8",
+   "laws": [
+    {
+     "slug": "capital-market-law",
+     "title": "نظام السوق المالية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/50924f95-f74e-430e-820c-a9a700f1abfa/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- أُضيفت فقرة فرعية تحمل الرقم (9) إلى الفقرة (أ) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/86) وتاريخ 1439/8/8هـ، وتكون بالنص الآتي: \"تنظيم رهن الأوراق المالية والتنفيذ عليها\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "228",
+   "date_hijri": "1442/4/9",
+   "laws": [
+    {
+     "slug": "civil-aviation-law",
+     "title": "نظام الطيران المدني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/33ef05e2-f53e-4340-b5cb-a9a700f2ead1/1",
+     "articles": [
+      "46"
+     ]
+    }
+   ],
+   "example_note": "- إحلال عبارة (اللجنة الوطنية لأمن الطيران المدني) محل عبارة (اللجنة الأمنية الإشرافية للطيران المدني) وذلك بموجب قرار مجلس الوزراء رقم (228) وتاريخ 1442/4/9هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/53",
+   "date_hijri": "16/11/1402",
+   "laws": [
+    {
+     "slug": "civil-service-council-law",
+     "title": "نظام مجلس الخدمة المدنية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1fe7fe77-d349-4fae-a561-a9a700f23a89/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بالمرسوم الملكي رقم (م / 53) وتاريخ 16 /11 /1402هـ ، لتصبح كالتالى :\n\nأ - يكون تشكيل مجلس الخدمة المدنية من:\n\n- رئيس مجلس الوزراء رئيساً\n- نائب رئيس مجلس الوزراء نائباً للرئيس\n- رئيس الديوان العام للخدمة المدنية عضواً\n\n- أربعة من الوزراء أعضاء يعينون بأمر ملكي لمدة ثلاث سنوات.\n\n- ثلا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/5",
+   "date_hijri": "11/6/1389",
+   "laws": [
+    {
+     "slug": "commercial-agencies-law",
+     "title": "نظام الوكالات التجارية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b19a8aa6-7b50-43f0-ab8c-a9a700f1a446/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "يضاف النص التالي إلى نظام (الوكالات التجارية) الصادر بالمرسوم الملكي رقم (11) لعام 1382. ونظام (المعايرة والمقاييس) الصادر بالمرسوم الملكي رقم (29) لعام 1383هـ ، بموجب المرسوم الملكي رقم م / 5 وتاريخ 11 / 6 / 1389 هـ .\n\n1 – تشكل هيئة في وزارة التجارة والصناعة بقرار من وزيرها من ثلاثة أعضاء لتطبيق ال",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/32",
+   "date_hijri": "10/8/1400",
+   "laws": [
+    {
+     "slug": "commercial-agencies-law",
+     "title": "نظام الوكالات التجارية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b19a8aa6-7b50-43f0-ab8c-a9a700f1a446/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "تضاف المواد التالية إلى نظام الوكالات التجارية بموجب المرسوم الملكي رقم (م / 32) وتاريخ 10/ 8 / 1400هـ ، ونصها كما يلي:\n\nالمادة الأولى:\n\nمع عدم الإخلال بأية أنظمة أخرى يسرى نظام الوكالات التجارية الصادر بالمرسوم الملكي رقم (11) وتاريخ 20/ 2 /1382هـ، وتعديلاته على كل من يتعاقد مع المنتج أو من يقوم مق",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "251",
+   "date_hijri": "1442/4/23",
+   "laws": [
+    {
+     "slug": "commercial-papers-law",
+     "title": "نظام الأوراق التجارية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4763eb94-047b-46f1-9697-a9a700f1b7ed/1",
+     "articles": [
+      "38"
+     ]
+    }
+   ],
+   "example_note": "- صدر قرار مجلس الوزراء رقم (251) وتاريخ 1442/4/23هـ، المتضمن تفسير المادة بشأن عبارة \"لدى الاطلاع\" انها تشمل العبارتين الآتيتين \"عند الطلب\" و \"عند التقديم\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/19",
+   "date_hijri": "9/2/1411",
+   "laws": [
+    {
+     "slug": "commercial-pledge-law",
+     "title": "نظام الرهن التجاري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e7bd6fcc-c29c-4696-8032-aae9009b113a/1",
+     "articles": [
+      "38"
+     ]
+    }
+   ],
+   "example_note": "- عٌدلت الفقرة (1) من هذه المادة لتكون بالنص الآتي:\n\n\"1- يجوز رهن جميع الأموال المنقولة المملوكة للراهن أو جزء منها أو فئة منها، ويجوز كذلك رهن أي مال منقول موصوف وصفً عاماً وكافياً لتعيينه\".\n\n- حُذفت الفقرة (4) و الفقرة (5) من هذه المادة بموجب المرسوم الملكي رقم (م/19) وتاريخ 9 / 2 / 1411هـ .",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "472",
+   "date_hijri": "18/8/1440",
+   "laws": [
+    {
+     "slug": "cooperative-health-insurance-law",
+     "title": "نظام الضمان الصحي التعاوني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87c1482d-fa95-41ea-98b6-a9a700f2a529/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "•المادة الرابعة\n\n-عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (472) وتاريخ 18 /8 /1440 هـ،",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "261",
+   "date_hijri": "21/2/1398",
+   "laws": [
+    {
+     "slug": "diplomatic-and-special-passports-law",
+     "title": "نظام جوازات السفر السياسية والخاصة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f5b4288e-5625-4cf3-8ce8-a9a700f17bf9/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "صدر بشأن هذه المادة قرار مجلس الوزراء رقم (261) وتاريخ 21 / 2 / 1398 هـ ، حيث قرر :\n\n( يرفع عن كل حالة على حده ولا حاجة الى تعديل نظام جوازات السفر السياسية والخاصة ).",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "250",
+   "date_hijri": "1444/4/7",
+   "laws": [
+    {
+     "slug": "engineering-professions-practice-law",
+     "title": "نظام مزاولة المهن الهندسية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ebb751a1-6f0b-4595-9736-a9a700f1f47b/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (250) وتاريخ 1444/4/7هـ، وذلك على النحو الآتي:\n\n- إحلال عبارة \"الوزارة: وزارة الشؤون البلدية والقروية والإسكان\" محل عبارة \"الوزارة: وزارة التجارة\".\n\n- إحلال عبارة \"الوزير: وزير الشؤون البلدية والقروية والإسكان\" محل عبارة \"الوزير: وزير التجارة\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "406",
+   "date_hijri": "1445/5/14",
+   "laws": [
+    {
+     "slug": "environment-law",
+     "title": "نظام البيئة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/63831ff6-63d9-4212-8b54-abf800e146bd/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "- صدر قرار مجلس الوزراء رقم (406) وتاريخ 1445/5/14هـ، وذلك بإضافة عبارة \"المؤسسة العامة للمحافظة على الشعب المرجانية والسلاحف في البحر الأحمر\" إلى تعريف (الجهة المختصة) ليكون بالنص الآتي:\n\n\" الجهة المختصة: الوزارة، أو أي من المراكز الوطنية لقطاع البيئة، أو المؤسسة العامة للمحافظة على الشعب المرجانية",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "63",
+   "date_hijri": "20/2/1422",
+   "laws": [
+    {
+     "slug": "gcc-accounting-and-auditing-organization-statute",
+     "title": "النظام الأساسي لهيئة المحاسبة والمراجعة لدول مجلس التعاون",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/109578cc-5c5c-42a9-9bae-a9a700f1c2a8/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "صدر بشأن تحديد مقر هيئة المحاسبة والمراجعة قرار مجلس الوزراء رقم (63) وتاريخ 20 / 2 / 1422 هـ ، يقرر مايلى :\n\nالموافقة على أن تكون المملكة مقراً لهيئة المحاسبة والمراجعة لدول مجلس التعاون لدول الخليج العربية، وتوفير المكان المناسب لذلك .",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/58",
+   "date_hijri": "16/9/1437",
+   "laws": [
+    {
+     "slug": "gcc-agricultural-quarantine-law",
+     "title": "نظام (قانون) الحجر الزراعي لدول مجلس التعاون لدول الخليج العربية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c46966ec-0e03-41a3-96fa-a9a700f250b1/1",
+     "articles": [
+      "30"
+     ]
+    }
+   ],
+   "example_note": "تم إضافة عقوبة التشهير إلى نهاية الأحكام الخاصة بالعقوبات بموجب المرسوم الملكي رقم (م / 58) وتاريخ 16/ 9/ 1437هـ ،بالنص الآتي:\n\n\" يجوز تضمين قرار العقوبة النص على نشر منطوقه على نفقة المخالف في صحيفة محلية تصدر في مقر إقامته، فإن لم تكن في مقره صحيفة ففي أقرب منطقة له، أو نشره في أي وسيلة أخرى مناسب",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/49",
+   "date_hijri": "1442/6/1",
+   "laws": [
+    {
+     "slug": "gcc-trademarks-law",
+     "title": "قانون (نظام) العلامات التجارية لدول مجلس التعاون لدول الخليج العربية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b2d0decd-a691-45b9-9af0-a9a700f1e86f/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "* صدر المرسوم الملكي رقم (م/49) وتاريخ 1442/6/1هـ. ونص على\n\n- تعديل تعريف (الجهة المختصة) ليصبح بالنص الآتي: \"الجهة المختصة: الوزارة أو الجهة المسؤولة عن تنفيذ هذا القانون (النظام) في الدولة\".\n\n- تعديل تعريف (الوزير) ليصبح بالنص الآتي: \"الوزير: الوزير أو رئيس الجهة المختصة عن تنفيذ هذا القانون (النظ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/178",
+   "date_hijri": "2/12/1441",
+   "laws": [
+    {
+     "slug": "general-audit-bureau-law",
+     "title": "نظام ديوان المراقبة العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5dc538d4-5bbd-4995-8f0c-a9a700f2c88c/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- حذف عبارة \"وتسري على موظفي الديوان جميع القواعد الموضوعة لسائر موظفي الحكومة إلا ما ورد بشأنه نص خاص في هذا النظام\" الواردة في عجز هذه المادة. وذلك بموجب المرسوم الملكي\n\nرقم (م / 178) وتاريخ 2 / 12 / 1441هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "262",
+   "date_hijri": "2/5/1438",
+   "laws": [
+    {
+     "slug": "general-authority-for-awqaf-law",
+     "title": "نظام الهيئة العامة للأوقاف",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (262) وتاريخ 2/ 5 / 1438هـ، وذلك :\n\nبإحلال عبارة \"برئاسة وزير العمل والتنمية الاجتماعية\"\n\nمحل عبارة \"يشكل من رئيس يعين بأمر من رئيس مجلس الوزراء\"، الواردة في صدر الفقرة (1) من هذه المادة .",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "638",
+   "date_hijri": "1442/10/27",
+   "laws": [
+    {
+     "slug": "general-authority-for-awqaf-law",
+     "title": "نظام الهيئة العامة للأوقاف",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- إحلال عبارة \"ممثل من هيئة التراث\" محل عبارة \"ممثل من وزارة السياحة\" الواردة في الفقرة الفرعية (ح) من الفقرة (1) من هذه المادة. وذلك بموجب قرار مجلس الوزراء رقم (638) وتاريخ 1442/10/27هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "651",
+   "date_hijri": "1443/11/22",
+   "laws": [
+    {
+     "slug": "general-authority-for-awqaf-law",
+     "title": "نظام الهيئة العامة للأوقاف",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cabff788-438d-4003-be74-a9a700f2bcde/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- إحلال عبارة \"يشكل من رئيس يعين بأمر من رئيس مجلس الوزراء\" محل عبارة \"برئاسة وزير الموارد البشرية والتنمية الاجتماعية\" الواردة في الفقرة (1) من هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (651) وتاريخ 1443/11/22هـ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "653",
+   "date_hijri": "1442/11/5",
+   "laws": [
+    {
+     "slug": "general-authority-for-competition-organization",
+     "title": "تنظيم الهيئة العامة للمنافسة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (653) وتاريخ 1442/11/5هـ، وذلك بإضافة ممثل من وزارة الطاقة إلى عضوية مجلس إدارة الهيئة.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "97",
+   "date_hijri": "1441/2/2",
+   "laws": [
+    {
+     "slug": "general-authority-for-competition-organization",
+     "title": "تنظيم الهيئة العامة للمنافسة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/216a2b6e-911e-4223-a11b-adab00c670a1/1",
+     "articles": [
+      "12"
+     ]
+    }
+   ],
+   "example_note": "- حذف الفقرتين (ج) و (د) من هذه المادة وإعادة ترتيب بقية فقرات المادة تبعاً لذلك، وذلك بموجب قرار مجلس الوزراء رقم (97) وتاريخ 1441/2/2هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "179",
+   "date_hijri": "1/3/1441",
+   "laws": [
+    {
+     "slug": "general-authority-for-military-industries-organization",
+     "title": "تنظيم الهيئة العامة للصناعات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "• المادة الرابعة\n\n- عٌدلت الفقرة الفرعية (1) من الفقرة (أ) وذلك بإحلال عبارة \"وزير الصناعة والثروة المعدنية\" محل عبارة \"وزير الطاقة والصناعة والثروة المعدنية\"، وذلك بموجب قرار مجلس الوزراء رقم (179) وتاريخ 1 / 3 / 1441هـ.\n\n- أُضيفت فقرة فرعية تحمل الترتيب (5) إلى الفقرة (أ) بالنص الآتي: \"5- نائب وزي",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "42",
+   "date_hijri": "13/1/1442",
+   "laws": [
+    {
+     "slug": "general-authority-for-military-industries-organization",
+     "title": "تنظيم الهيئة العامة للصناعات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (أ / 3) من هذه المادة وذلك بإحلال عبارة \"وزير الاستثمار\" محل عبارة \"وزيرة التجارة والاستثمار\". وذلك بموجب قرار مجلس الوزراء رقم (42) وتاريخ 13 / 1 / 1442هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "195",
+   "date_hijri": "1444/3/15",
+   "laws": [
+    {
+     "slug": "general-authority-for-military-industries-organization",
+     "title": "تنظيم الهيئة العامة للصناعات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- تعديل صدر الفقرة (أ) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (195) وتاريخ 1444/3/15هـ، لتكون بالنص الآتي:\n\n\"أ- يكون للهيئة مجلس إدارة يعين رئيسه بقرار من مجلس الوزراء، بعضوية كل من:\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "691",
+   "date_hijri": "1447/9/14",
+   "laws": [
+    {
+     "slug": "general-authority-for-military-industries-organization",
+     "title": "تنظيم الهيئة العامة للصناعات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2f06117c-62e3-406c-a61e-a9fc009c5879/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عدلت هذه المادة وذلك بموجب قرار مجلس الوزراء (691) وتاريخ 1447/9/14هـ، وذلك على النحو الآتي:\n\n- حذف الفقرة الفرعية (3) من الفقرة (أ) من هذه المادة.\n\n- إحلال عبارة \"الفقرات (5) و(6) و(7) و(8)\" محل عبارة \"الفقرات (6) و(7) و(8) و(9)\" ، الواردة في الفقرة (ب) من هذه المادة.\n\n- إحلال عبارة \"الفقرات (1) ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "212",
+   "date_hijri": "15/3/1441",
+   "laws": [
+    {
+     "slug": "general-authority-for-statistics-organization",
+     "title": "تنظيم الهيئة العامة للإحصاء",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a7119cfe-7668-488f-853f-a9a700f1ea6c/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "• المادة السابعة\n\n- عُدلت هذه المادة من التنظيم بموجب قرار مجلس الوزراء رقم (212) وتاريخ 15 / 3 / 1441هـ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "745",
+   "date_hijri": "23/11/1441",
+   "laws": [
+    {
+     "slug": "general-authority-for-statistics-organization",
+     "title": "تنظيم الهيئة العامة للإحصاء",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a7119cfe-7668-488f-853f-a9a700f1ea6c/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة الخاصة بتشكيل مجلس إدارة الهيئة. وذلك بموجب قرار مجلس الوزراء رقم (745) وتاريخ 23 / 11 / 1441هـ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "677",
+   "date_hijri": "1443/11/29",
+   "laws": [
+    {
+     "slug": "general-authority-for-survey-and-geospatial-information-organization",
+     "title": "تنظيم الهيئة العامة للمساحة والمعلومات الجيومكانية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/796a6587-8da2-4583-8603-ac4500d5b8bc/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- صدر قرار مجلس الوزراء رقم (677) وتاريخ 1443/11/29هـ، وذلك بالموافقة على تعديل البندين (أولاً) و (ثانياً) من هذه المادة لتكون بالنص الآتي:\n\n\"أولاً\": يكون للهيئة مجلس إدارة يشكل على النحو الآتي:\n\n1- وزير الدفاع\nرئيساً\n\n2- نائب وزير الدفاع\nعضواً ونائباً للرئيس\n\n3- ممثل من وزارة الدفاع\nعضواً\n\n4- ممثل ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "445",
+   "date_hijri": "1442/8/10",
+   "laws": [
+    {
+     "slug": "general-authority-for-survey-and-geospatial-information-organization",
+     "title": "تنظيم الهيئة العامة للمساحة والمعلومات الجيومكانية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/796a6587-8da2-4583-8603-ac4500d5b8bc/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- عُدل صدر هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (445) وتاريخ 1442/8/10هـ، ليصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من المجلس، بعد موافقة رئيس مجلس الوزراء، ويُحدد القرار أجره ومزاياه المالية، هو المسؤول التنفيذي عن إدارة الهيئة، وتتركز مسؤولياته في حدود ما ينص عليه التنظيم، ويمارس بوجه",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "16",
+   "date_hijri": "1447/1/6",
+   "laws": [
+    {
+     "slug": "general-real-estate-authority-organization",
+     "title": "تنظيم الهيئة العامة للعقار",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (16) وتاريخ 1447/1/6هـ، وصدر قرار مجلس الوزراء رقم (63) وتاريخ 1447/1/20هـ وذلك بإضافة فقرة فرعية جديدة، لتكون الفقرة على النحو الآتي:\n\n\" يكون للهيئة مجلس إدارة برئاسة الوزير، وعضوية كل من:\n\nأ- الرئيس التنفيذي.\n\nب- ممثل من وزارة الطاق",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "63",
+   "date_hijri": "1447/1/20",
+   "laws": [
+    {
+     "slug": "general-real-estate-authority-organization",
+     "title": "تنظيم الهيئة العامة للعقار",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a98158eb-927b-4f8c-a9ff-a9a700f21e78/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (16) وتاريخ 1447/1/6هـ، وصدر قرار مجلس الوزراء رقم (63) وتاريخ 1447/1/20هـ وذلك بإضافة فقرة فرعية جديدة، لتكون الفقرة على النحو الآتي:\n\n\" يكون للهيئة مجلس إدارة برئاسة الوزير، وعضوية كل من:\n\nأ- الرئيس التنفيذي.\n\nب- ممثل من وزارة الطاق",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/9",
+   "date_hijri": "1/5/1420",
+   "laws": [
+    {
+     "slug": "hajj-and-umrah-arrivals-organization",
+     "title": "تنظيم معاملة القادمين للمملكة بتأشيرات دخول للحج أو العمرة وغيرها",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87e36287-f62c-4006-b677-a9a700f20677/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "أضيفت فقرة جديدة تحمل الرمز (د) لهذه المادة بالمرسوم الملكي رقم (م/9) وتاريخ 1 / 5 / 1420 هـ ، بالنص الآتي :\n\n\" يحظُر على جميع وسائط النقل القيام بنقل من لا يحمل إقامة نِظامية أو انتهت تأشيرة إقامتُهم أو مجهولي الهوية بين مناطِق المملكة ومُدُنِها وقُراها بما في ذلك إيصالِهم إلى الأماكن المُقدسة للحج",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/131",
+   "date_hijri": "1440/11/14",
+   "laws": [
+    {
+     "slug": "hajj-and-umrah-arrivals-organization",
+     "title": "تنظيم معاملة القادمين للمملكة بتأشيرات دخول للحج أو العمرة وغيرها",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/87e36287-f62c-4006-b677-a9a700f20677/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (ب) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/131) وتاريخ 1440/11/14هـ، وذلك بإحلال عبارة: \"القادمين للحج\" محل عبارة \"القادمين لأداء العمرة أو الحج أو زيارة المسجد النبوي\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/52",
+   "date_hijri": "4/8/1437",
+   "laws": [
+    {
+     "slug": "health-law",
+     "title": "النظام الصحي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب المرسوم الملكي رقم (م/ 52) وتاريخ 4/ 8 / 1437هـ، وذلك على النحو الآتي:\n\nإضافة فقرة جديدة (1 مكرر) إلى المادة (الرابعة) من النظام، بالنص الآتي: \"برامج صحة المرأة\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "418",
+   "date_hijri": "29/10/1435",
+   "laws": [
+    {
+     "slug": "health-law",
+     "title": "النظام الصحي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1",
+     "articles": [
+      "16"
+     ]
+    }
+   ],
+   "example_note": "تم بموجب قرار مجلس الوزراء رقم ( 418 ) وتاريخ 29 / 10 / 1435 هـ، تعديل الفقرات (أ) و(ب) و(د) من المادة (السادسة عشرة) من النظام الصحي، لتصبح بالنصوص الآتية:\n\n\"أ - يُكوّن مجلس باسم \"المجلس الصحي السعودي\" برئاسة وزير الصحة، وعضوية كل من:\n1 - مدير عام الخدمات الطبية بالقوات المسلحة.\n\n2 - المدير العام ا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "185",
+   "date_hijri": "1443/3/27",
+   "laws": [
+    {
+     "slug": "health-law",
+     "title": "النظام الصحي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1",
+     "articles": [
+      "16"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (أ) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (185) وتاريخ 1443/3/27هـ لتصبح بالنص الآتي: \"يكون مجلس باسم \"المجلس الصحي السعودي\" برئاسة الوزير وعضوية كل من:\n\n1- مدير عام الخدمات الطبية بالقوات المسلحة.\n\n2- المدير العام التنفيذي للشؤون الصحية بوزارة الحرس الوطني.\n\n3- مدير عام الخد",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "151",
+   "date_hijri": "1444/2/24",
+   "laws": [
+    {
+     "slug": "health-law",
+     "title": "النظام الصحي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1169b2b7-4e7d-4775-86b0-a9a700f2841e/1",
+     "articles": [
+      "16"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (أ) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (151) وتاريخ 1444/2/24هـ، وذلك بإضافة (مدير الإدارة العامة للخدمات الطبية) في رئاسة أمن الدولة إلى عضوية المجلس الصحي السعودي.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "297",
+   "date_hijri": "1444/4/21",
+   "laws": [
+    {
+     "slug": "human-resources-development-fund-organization",
+     "title": "تنظيم صندوق تنمية الموارد البشرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت مدة تحمل الصندوق لمن دعمهم الصندوق مسبقاً في مدينتي ( مكة المكرمة، و المدينة المنورة ) لتكون ثلاث سنوات بدلاً من سنتين، وذلك بموجب قرار مجلس الوزراء رقم (297) وتاريخ 1444/4/21هـ، وتكون وفقاً للآتي:\n\nأولاً: أن يكون التقديم على طلب دعم الصندوق قبل نهاية 31 ديسمبر 2022م.\n\nثانياً: أن يكون مبلغ د",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "123",
+   "date_hijri": "1442/2/19",
+   "laws": [
+    {
+     "slug": "human-resources-development-fund-organization",
+     "title": "تنظيم صندوق تنمية الموارد البشرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5a16cf9b-e1b8-426f-82ab-a9a700f2a640/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- حُّذفت الفقرة (4) من البند (أولاً) من هذه المادة التي تنص على الآتي: \"4- عضو يرشحه مجلس الشؤون الاقتصادية والتنمية\". وذلك بموجب قرار مجلس الوزراء رقم (123) وتاريخ 1442/2/19هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/52",
+   "date_hijri": "28/7/1441",
+   "laws": [
+    {
+     "slug": "income-tax-law",
+     "title": "نظام ضريبة الدخل",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/23576008-1ce4-4685-ac3e-a9a700f2cb02/1",
+     "articles": [
+      "66"
+     ]
+    }
+   ],
+   "example_note": "•المادة السادسة والستين\n\n-عٌدلت الفقرة (أ) من هذه المادة بموجب المرسوم الملكي رقم (م / 52) وتاريخ 28 / 7 / 1441هـ، المعدلة بالفقرة (2) من البند (ثالثاً) من المرسوم الملكي رقم (م / 113) وتاريخ 2 / 11 / 1438هـ، التي تنص على أنه \"يجوز لمن صدر ضده قرار بالعقوبة التظلم منه أمام لجنة الفصل في المخالفات وا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/113",
+   "date_hijri": "2/11/1438",
+   "laws": [
+    {
+     "slug": "income-tax-law",
+     "title": "نظام ضريبة الدخل",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/23576008-1ce4-4685-ac3e-a9a700f2cb02/1",
+     "articles": [
+      "66"
+     ]
+    }
+   ],
+   "example_note": "•المادة السادسة والستين\n\n-عٌدلت الفقرة (أ) من هذه المادة بموجب المرسوم الملكي رقم (م / 52) وتاريخ 28 / 7 / 1441هـ، المعدلة بالفقرة (2) من البند (ثالثاً) من المرسوم الملكي رقم (م / 113) وتاريخ 2 / 11 / 1438هـ، التي تنص على أنه \"يجوز لمن صدر ضده قرار بالعقوبة التظلم منه أمام لجنة الفصل في المخالفات وا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "543",
+   "date_hijri": "1439/10/19",
+   "laws": [
+    {
+     "slug": "institute-of-public-administration-law",
+     "title": "نظام معهد الإدارة العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7797548e-f8c5-4042-a383-a9a700f1fe68/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "المادة السادسة عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (543) وتاريخ 1439/10/19هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/6",
+   "date_hijri": "1442/1/2",
+   "laws": [
+    {
+     "slug": "judiciary-and-grievances-executive-mechanism",
+     "title": "آلية العمل التنفيذية لنظام القضاء ونظام ديوان المظالم",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8b59b6e9-94ff-4d7c-90df-acc60000e5ee/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "- صدر المرسوم الملكي رقم (م/6) بتاريخ 1442/1/2هـ، والمتضمن الآتي:\n\nتعديل الفقرة رقم (5) لتكون بالنص الآتي: \"استمرار الهيئات الابتدائية لتسوية الخلافات العمالية والهيئة العليا لتسوية الخلافات العمالية، في النظر في الدعاوى العمالية، واستمرار العمل بلائحة المرافعات أمام تلك الهيئات وبالباب (الرابع عشر)",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/51",
+   "date_hijri": "1426/8/23",
+   "laws": [
+    {
+     "slug": "judiciary-and-grievances-executive-mechanism",
+     "title": "آلية العمل التنفيذية لنظام القضاء ونظام ديوان المظالم",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8b59b6e9-94ff-4d7c-90df-acc60000e5ee/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "- صدر المرسوم الملكي رقم (م/6) بتاريخ 1442/1/2هـ، والمتضمن الآتي:\n\nتعديل الفقرة رقم (5) لتكون بالنص الآتي: \"استمرار الهيئات الابتدائية لتسوية الخلافات العمالية والهيئة العليا لتسوية الخلافات العمالية، في النظر في الدعاوى العمالية، واستمرار العمل بلائحة المرافعات أمام تلك الهيئات وبالباب (الرابع عشر)",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "666",
+   "date_hijri": "1447/9/7",
+   "laws": [
+    {
+     "slug": "king-abdulaziz-complex-for-endowment-libraries-organization",
+     "title": "تنظيم مجمع الملك عبدالعزيز للمكتبات الوقفية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8f0b8e8e-a856-4567-9396-a9a700f20b4d/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- إضافة فقرة فرعية إلى الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (666) وتاريخ 1447/9/7هـ، لتكون بالنص الآتي:\n\n\" - أمين منطقة المدينة المنورة عضواً\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/39",
+   "date_hijri": "25/7/1399",
+   "laws": [
+    {
+     "slug": "king-abdulaziz-foundation-law",
+     "title": "نظام دارة الملك عبد العزيز",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0057fd8d-8ad4-48f9-b02f-a9a700f16a48/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل نص الفقرة (هـ ) من المادة الثالثة من النظام بموجب المرسوم الملكي رقم (م/39) وتاريخ 25/ 7/ 1399هـ ، ليكون بالنص التالي :\n\n(منح جائزة سنوية باسم - جائزة الملك عبد العزيز- لمؤلف أحسن كتاب يتفق مع أغراض الدارة).\n\nويكون نص المادة ; كما يلي :\n\nتقوم الدارة تحقيقا لأغراضها بالأمور الآتية :\n\nأ - إنش",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/51",
+   "date_hijri": "20/10/1403",
+   "laws": [
+    {
+     "slug": "king-abdulaziz-foundation-law",
+     "title": "نظام دارة الملك عبد العزيز",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0057fd8d-8ad4-48f9-b02f-a9a700f16a48/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب المرسوم الملكي رقم (م/51) وتاريخ 20/ 10/ 1403هـ ، لتكون بالنص التالي :\n\nيشكل للدارة مجلس إدارة على النحو التالي :\n\n- وزير التعليم العالي رئيساً\n- ممثل عن وزارة التعليم العالي عضواً\n- ممثل عن وزارة المعارف عضواً\n- ممثل عن وزارة الاعلام عضواً\n- ممثل عن جامعة الملك سعود عضواً\n",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "206",
+   "date_hijri": "28/12/1417",
+   "laws": [
+    {
+     "slug": "king-abdulaziz-foundation-law",
+     "title": "نظام دارة الملك عبد العزيز",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0057fd8d-8ad4-48f9-b02f-a9a700f16a48/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "تم إعادة تشكيل مجلس إدارة دارة الملك عبد العزيز بموجب قرار مجلس الوزراء رقم ( 206 ) وتاريخ 28 / 12 / 1417 هـ ، كما يلى :\n\nأولاً - إعادة تشكيل مجلس إدارة دارة الملك عبد العزيز على النحو التالي :\n\n- صاحب السمو الملكي الأمير سلمان بن عبد العزيز ( أمير منطقة الرياض ) رئيساً\n- وزير التعليم العالي نائباً ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/134",
+   "date_hijri": "1440/11/27",
+   "laws": [
+    {
+     "slug": "labor-law",
+     "title": "نظام العمل",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/08381293-6388-48e2-8ad2-a9a700f2aa94/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "- تعديل تعريف العامل وذلك بموجب المرسوم الملكي رقم (م/134) وتاريخ 1440/11/27هـ، ليكون بالنص الآتي:\n\n\"كل شخص طبيعي - ذكراً أو أنثى - يعمل لمصلحة صاحب عمل وتحت إدارته أو إشرافه مقابل أجر، ولو كان بعيداً عن نظارته\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/46",
+   "date_hijri": "5/6/1436",
+   "laws": [
+    {
+     "slug": "labor-law",
+     "title": "نظام العمل",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/08381293-6388-48e2-8ad2-a9a700f2aa94/1",
+     "articles": [
+      "233"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل أحكام المواد (التاسعة والعشرين بعد المائتين)، و(الثلاثين بعد المائتين)، و(الحادية والثلاثين بعد المائتين)، و(الثانية والثلاثين بعد المائتين)، و(الثالثة والثلاثين بعد المائتين)، و(الرابعة والثلاثين بعد المائتين)، و(الخامسة والثلاثين بعد المائتين)، و(السادسة والثلاثين بعد المائتين)، و(السابعة",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "707",
+   "date_hijri": "26/12/1440",
+   "laws": [
+    {
+     "slug": "martyrs-injured-prisoners-missing-fund-organization",
+     "title": "تنظيم صندوق الشهداء والمصابين والأسرى والمفقودين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/62d14b10-5bee-46e9-870a-a9a700f19762/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "• تعريف الوزير في المادة الأولى\n\n- حذف هذا التعريف بموجب قرار مجلس الوزراء رقم (707) وتاريخ 26/ 12/ 1440هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "170",
+   "date_hijri": "18/8/1419",
+   "laws": [
+    {
+     "slug": "military-colleges-law",
+     "title": "نظام الكليات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "تم تطبيق نظام الكليات العسكرية على (كلية قوات الدفاع الجوي) ، وذلك بموجب قرار مجلس الوزراء رقم (170) وتاريخ 18 / 8 / 1419 هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/46",
+   "date_hijri": "4/7/1402",
+   "laws": [
+    {
+     "slug": "military-colleges-law",
+     "title": "نظام الكليات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل نص الفقرة ( أ ) من هذه المادة بموجب المرسوم الملكي رقم ( م/46 ) وتاريخ 4 / 7 / 1402 هـ ، بحيث يضاف إليها :\n\n(ورئيس الحرس الوطني فيما يختص بكلية الملك خالد العسكرية ) .",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/11",
+   "date_hijri": "12/1/1441",
+   "laws": [
+    {
+     "slug": "military-colleges-law",
+     "title": "نظام الكليات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e36e899b-f29b-4db0-8b71-a9a700f23065/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "الفقرة (أ) من المادة (2)\n\nإضافة العبارة الآتية: \"ورئيس أمن الدولة فيما يختص بكلية نايف للأمن الوطني\" بموجب المرسوم الملكي رقم (م/11) وتاريخ 12/ 1/ 1441هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "449",
+   "date_hijri": "1447/7/3",
+   "laws": [
+    {
+     "slug": "military-industries-corporation-organization",
+     "title": "تنظيم المؤسسة العامة للصناعات العسكرية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/88e6a3d3-5a45-452b-8d0b-a9a700f1961d/1",
+     "articles": [
+      "11"
+     ]
+    }
+   ],
+   "example_note": "- عُدّل صدر هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (449) وتاريخ 1447/7/3هـ ، وذلك بإحلال عبارة \"يكون للمؤسسة رئيس يعين ويعفى بقرار من المجلس، ويحدد القرار أجره ومزاياه الأخرى بما لا يتعارض مع الأنظمة والقرارات ذات الصلة\". محل عبارة \"يكون للمؤسسة رئيس برتبة فريق أو مايعادلها، يعين بأمر ملكي بناء",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "440",
+   "date_hijri": "20/10/1437",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (440) وتاريخ 20/ 10 / 1437هـ ، كما يلى :\n\n1 - إحلال عبارة \"بناءً على اقتراح من مجلس الشؤون الاقتصادية والتنمية\"\n\nمحل عبارة \"بناءً على اقتراح وزير المالية\" الواردة في المادة.\n\n2 - إحلال عبارة \"ويحدد مجلس إدارة المؤسسة العامة للتقاعد\"\n\nمحل عبارة \"ويحدد و",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/49",
+   "date_hijri": "4/8/1429",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة ( جـ ) من هذه المادة بموجب المرسوم الملكي رقم (م/49) وتاريخ 4 / 8 / 1429 هـ ، لتصبح بالنص التالى :\n\n\"جـ مدة مساوية لنصف الفترة التي يقضيها العسكري الطيار في العمل في الطائرات، أو الضابط مشغل أنظمة التسليح في العمل في الطائرات المقاتلة. ولا تحسب هذه المدة الإضافية عن أي سنة تقل فيها س",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/24",
+   "date_hijri": "13/5/1398",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "ألغيت العبارة الأخيرة من الفقرة ( حـ ) من هذه المادة بموجب المرسوم الملكي رقم (م/24) وتاريخ 13 / 5 / 1398 هـ،\n\nكما أضاف المرسوم نفسه إلى بند (أولا) من هذه المادة الفقرة (ط) .\n\nوصدر في شأن الفقرة (ح ) قرارا مجلس الوزراء رقم (92) وتاريخ 13 / 6 / 1416 هـ ، ورقم (101) وتاريخ 20 / 4 / 1423 هـ.\n\nكما عدلت ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/79",
+   "date_hijri": "21/9/1428",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "ألغيت العبارة الأخيرة من الفقرة ( حـ ) من هذه المادة بموجب المرسوم الملكي رقم (م/24) وتاريخ 13 / 5 / 1398 هـ،\n\nكما أضاف المرسوم نفسه إلى بند (أولا) من هذه المادة الفقرة (ط) .\n\nوصدر في شأن الفقرة (ح ) قرارا مجلس الوزراء رقم (92) وتاريخ 13 / 6 / 1416 هـ ، ورقم (101) وتاريخ 20 / 4 / 1423 هـ.\n\nكما عدلت ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/56",
+   "date_hijri": "9/7/1396",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بموجب المرسوم الملكي رقم (م/56) وتاريخ 9 / 7 / 1396 هـ ، ليصبح نصها كمايلى :\n\n\" يسوى المعاش على أساس جزء من خمسة وثلاثين جزءًا من الراتب الأساسي الأخير على أن لا يتجاوز المعاش مقدار هذا الراتب\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/35",
+   "date_hijri": "26/9/1423",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "13"
+     ]
+    }
+   ],
+   "example_note": "صدر بشأن الفقرة ( أ ) قرارا مجلس الوزراء رقم (107) وتاريخ 2 / 7 / 1420 هـ ، ورقم (290) وتاريخ 24 / 12 / 1421 هـ،\n\nكما عدلت بإضافة النص التالى لنهاية الفقرة بموجب المرسوم الملكي رقم (م/35) وتاريخ 26 / 9 / 1423 هـ ، كما يلى :\n\n\"ويجوز بقرار من الوزير المختص – متى اقتضت مصلحة العمل – تمديد خدمة الضابط ا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/50",
+   "date_hijri": "19/10/1407",
+   "laws": [
+    {
+     "slug": "military-retirement-law",
+     "title": "نظام التقاعد العسكري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0838afd4-ca76-4b4a-b1d1-a9a700f22afd/1",
+     "articles": [
+      "20"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة ( ب ) من هذه المادة بالمرسوم الملكي رقم (م/50) وتاريخ 19 / 10 / 1407 هـ ، لتصبح بالنص التالى :\n\n( ب - إذا استشهد العسكري بسبب خدمة أُمر بها أثناء قيام الحرب أو أُمر بها أثناء التدريب بالذخيرة الحية أو التدريب الجوي أو التدريب البحري أو القيام بمهمات أو تحركات عسكرية أو نتيجة إصابته ب",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "47",
+   "date_hijri": "18/1/1441",
+   "laws": [
+    {
+     "slug": "military-uniform-and-equipment-law",
+     "title": "نظام الملابس والتجهيزات العسكرية الفردية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/985cf9ba-02ec-4eb1-9e36-a9a700f23514/1",
+     "articles": [
+      "16"
+     ]
+    }
+   ],
+   "example_note": "عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (47) وتاريخ 18 / 1 / 1441هـ. لتكون بالنص التالي :\n\nتتكون لجنة الملابس والتجهيزات العسكرية من رئيس هيئة الأركان العامة بوزارة الدفاع ومن يماثله في وزارة الداخلية، ووزارة الحرس الوطني، ورئاسة الاستخبارات العامة، ورئاسة أمن الدولة.\n\nتختص لجنة الملابس والتجهي",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "255",
+   "date_hijri": "1446/3/21",
+   "laws": [
+    {
+     "slug": "ministry-of-sport-organization",
+     "title": "تنظيم وزارة الرياضة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f34db566-b4d4-48fc-a64b-ac4500e680b6/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (2) وذلك بموجب قرار مجلس الوزراء رقم (255) وتاريخ 1446/3/21هـ، لتصبح بالنص الآتي: \"إقرار اللوائح المالية والإدارية، وغيرها من اللوائح الداخلية اللازمة لتسيير العمل في الوزارة، على أن يكون إقرار اللوائح الإدارية بالاتفاق مع وزارة الموارد البشرية والتنمية الاجتماعية، ويكون إقرار اللوائح",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/61",
+   "date_hijri": "4/10/1435",
+   "laws": [
+    {
+     "slug": "municipalities-and-villages-law",
+     "title": "نظام البلديات والقرى",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5f63d07-7de5-4a4d-a02f-a9a700f21187/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم إلغاء الفقرتين (ب) و (ج) من هذه المادة بموجب المرسوم الملكي رقم ( م/61 ) وتاريخ 4 / 10 / 1435.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "329",
+   "date_hijri": "11/8/1435",
+   "laws": [
+    {
+     "slug": "national-centre-for-documents-and-archives-law",
+     "title": "نظام المركز الوطني للوثائق والمحفوظات",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/bdf15375-52e6-4c94-9153-a9a700f16cc3/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (329) وتاريخ 11 / 8 / 1435 هـ ، لتصبح بالنص الآتي:\n\nأ - يكون للمركز هيئة تتشكل على النحو الآتي:\n\nرئيس الديوان الملكيرئيسًا\nالأمين العام لمجلس الوزراءعضوًا\nرئيس هيئة الخبراء بمجلس الوزراءعضوًا\nالمدير العام للمركزعضوًا\nالأمين العام لدارة الملك عبد العزيز",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "338",
+   "date_hijri": "1443/6/15",
+   "laws": [
+    {
+     "slug": "national-centre-for-mental-health-promotion-organization",
+     "title": "تنظيم المركز الوطني لتعزيز الصحة النفسية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/acf735b8-a606-424e-8c0e-aaab016118b6/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (1) و (3) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (338) وتاريخ 1443/6/15هـ، وذلك على النحو الآتي:\n\n\" الفقرة (1): يكون للمركز مجلس إدارة برئاسة وزير الصحة، وعضوية عدد لايتجاوز عشرة من ممثلي الجهات الحكومية والجهات غير الحكومية\".\n\nالفقرة (3): يرشح الرئيس الأعضاء المشار إليهم في ا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "213",
+   "date_hijri": "11/4/1438",
+   "laws": [
+    {
+     "slug": "national-centre-for-performance-measurement-organization",
+     "title": "تنظيم المركز الوطني لقياس أداء الأجهزة العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (213) وتاريخ 11/ 4/ 1438هـ، وذلك بإضافة فقرة فرعية جديدة يكون ترتيبها (د) بالنص الآتي:\n\n\"د – وزير المالية عضوا\".\n\nويعاد ترتيب بقية الفقرات الفرعية للفقرة (1) تبعًا لذلك.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "390",
+   "date_hijri": "21/6/1438",
+   "laws": [
+    {
+     "slug": "national-centre-for-performance-measurement-organization",
+     "title": "تنظيم المركز الوطني لقياس أداء الأجهزة العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم (390) وتاريخ 21/ 6 / 1438هـ ، وذلك بإضافة فقرة فرعية جديدة يكون ترتيبها (و) ، كما يلى :\n\nتعديل الفقرة (1) من هذه المادة (السادسة) وذلك بإضافة فقرة فرعية جديدة يكون ترتيبها (و) بالنص الآتي:\n\n\"و- عضو من ذوي الاختصاص أو الخبرة يصدر بتعيينه قرار من مجلس ال",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "241",
+   "date_hijri": "1441/3/29",
+   "laws": [
+    {
+     "slug": "national-centre-for-performance-measurement-organization",
+     "title": "تنظيم المركز الوطني لقياس أداء الأجهزة العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "عُدلت الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم 241 وتاريخ 1441/3/29هـ لتكون بالنص الآتي:\n\n1- \"يكون للمركز مجلس إدارة من خمسة أعضاء من القطاع الحكومي أو الخاص، يعينون بقرار من مجلس الوزراء، ويحدد القرار الرئيس من بينهم\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "388",
+   "date_hijri": "1439/8/17",
+   "laws": [
+    {
+     "slug": "national-centre-for-performance-measurement-organization",
+     "title": "تنظيم المركز الوطني لقياس أداء الأجهزة العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c4da61a8-c85e-49de-a751-a9a700f2db8b/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "عدلت الفقرة الفرعية (و) من الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم 388 وتاريخ 1439/8/17 هـ لتكون بالنص الآتي:\n\n\"و-عضوان من ذوي الاختصاص أو الخبرة يصدر بتعيينهما قرار مجلس الوزراء\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "298",
+   "date_hijri": "1442/5/28",
+   "laws": [
+    {
+     "slug": "national-committee-for-interfaith-dialogue-initiative-organization",
+     "title": "تنظيم اللجنة الوطنية لمتابعة مبادرة خادم الحرمين الشريفين الملك عبدالله بن عبدالعزيز آل سعود للحوار بين أتباع الأديان والثقافات",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2c8fa0b0-32d4-4fec-9dce-a9a700f1767a/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرتين (1) و (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (298) وتاريخ 1442/5/28هـ. لتكونا بالنص الآتي:\n\n1- تشكل اللجنة الوطنية على النحو الآتي:\n\nأ- نائب وزير الخارجية رئيساً.\n\nب- الأمين العام لمركز الملك عبدالله\n\nبن عبدالعزيز العالمي للحوار بين أتباع الأديان والثقافات عضواً.\n\nج- الأ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/62",
+   "date_hijri": "25/9/1427",
+   "laws": [
+    {
+     "slug": "non-saudi-real-estate-ownership-and-investment-law",
+     "title": "نظام تملك غير السعوديين للعقار واستثماره",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/753d7ffc-5e18-4f36-818d-a9a700f213a1/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "صدر في شأن هذه المادة المرسوم الملكي رقم (م/62) وتاريخ 25 / 9 / 1427 هـ، كما يلى :\n\nأولاً : يعاقب غير السعودي الذي يخالف حكم المادة (الخامسة) من نظام تملك غير السعوديين للعقار واستثماره، الصادر بالمرسوم الملكي رقم (م/15) وتاريخ 17 / 4 /1421هــ، بما يلي :\n1 - بيع العقار بالمزاد العلني واستيفاء الرسم ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/15",
+   "date_hijri": "17/4/1421",
+   "laws": [
+    {
+     "slug": "non-saudi-real-estate-ownership-and-investment-law",
+     "title": "نظام تملك غير السعوديين للعقار واستثماره",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/753d7ffc-5e18-4f36-818d-a9a700f213a1/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "صدر في شأن هذه المادة المرسوم الملكي رقم (م/62) وتاريخ 25 / 9 / 1427 هـ، كما يلى :\n\nأولاً : يعاقب غير السعودي الذي يخالف حكم المادة (الخامسة) من نظام تملك غير السعوديين للعقار واستثماره، الصادر بالمرسوم الملكي رقم (م/15) وتاريخ 17 / 4 /1421هــ، بما يلي :\n1 - بيع العقار بالمزاد العلني واستيفاء الرسم ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/94",
+   "date_hijri": "1439/9/15",
+   "laws": [
+    {
+     "slug": "non-saudi-real-estate-ownership-and-investment-law",
+     "title": "نظام تملك غير السعوديين للعقار واستثماره",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/753d7ffc-5e18-4f36-818d-a9a700f213a1/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "المادة الخامسة عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/94) وتاريخ 1439/9/15هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/6",
+   "date_hijri": "1403/3/21",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت فقرة (أ) وذلك بموجب المرسوم الملكي رقم (م/6) وتاريخ 1403/3/21هـ، لتكون بالصيغة الآتية: (أن يكون سعودي الأصل والمنشأ ويستثنى من شرط المنشأ من نشأ مع والده أثناء خدمته للدولة خارج المملكة).",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/8",
+   "date_hijri": "1434/3/28",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "11"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/8) وتاريخ 1434/3/28هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/15",
+   "date_hijri": "1405/5/24",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "18"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/15) وتاريخ 1405/5/24هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/54",
+   "date_hijri": "1429/8/26",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "18"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة (ح) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/54) وتاريخ 1429/8/26هـ، لتصبح بالنص الآتي:\n\n\"ح- أربع سنوات على الأقل في رتبة لواء (للترقية إلى رتبة فريق)\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/8",
+   "date_hijri": "1405/4/17",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "48"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/8) وتاريخ 1405/4/17هـ، بحيث تصبح بالنص التالي: (بالإضافة إلى ماسبق في المادة (47) يصرف لنقل امتعة الضابط المعين أو المنقول \"والملحق والمبتعث لمدة تزيد عن ستة أشهر\" راتب شهرين).",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/13",
+   "date_hijri": "1421/4/16",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "49"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة (ب) هذه المادة وذلك بموجب المرسوم الملكي رقم (م/13) وتاريخ 1421/4/16هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/30",
+   "date_hijri": "1425/6/1",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "54"
+     ]
+    }
+   ],
+   "example_note": "- إضافة مادة تحمل الرقم (54 مكرراً)، وذلك بموجب المرسوم الملكي رقم (م/30) وتاريخ 1425/6/1هـ، وذلك بالنص الآتي: \"يحجز على راتب الضابط بأمر من رئيس مجلس الوزراء إن كان متعلقاً بديون الحكومة، أو بحكم قضائي إن كان متعلقاً بغير ديون الحكومة، على ألا يتجاوز المقدار المحجوز ثلث صافي الراتب الشهري، وفي جميع",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/22",
+   "date_hijri": "1435/4/11",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "54"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/22) وتاريخ 1435/4/11هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/57",
+   "date_hijri": "1405/11/4",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "58"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/57) وتاريخ 1405/11/4هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/4",
+   "date_hijri": "1404/5/4",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "83"
+     ]
+    }
+   ],
+   "example_note": "- استثناء من هذه المادة يعامل الضابط الموفد للتدريب خارج المملكة منتدباً عن الثلاثين يومً الأولى وتطبق نصوص النظام الخاصة بالابتعاث فيما زاد عن ذلك. وذلك بموجب المرسوم الملكي رقم (م/4) وتاريخ 1404/5/4هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/45",
+   "date_hijri": "1395/6/12",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "102"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/45) وتاريخ 1395/6/12هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/11",
+   "date_hijri": "1406/5/1",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "102"
+     ]
+    }
+   ],
+   "example_note": "- إضافة فقرة جديدة الى هذه المادة وذلك بموجب المرسوم الملكي رقم (م/11) وتاريخ 1406/5/1هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/6",
+   "date_hijri": "1417/7/9",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "103"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/6) وتاريخ 1417/7/9هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/32",
+   "date_hijri": "1427/5/28",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "107"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة (ب) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/32) وتاريخ 1427/5/28هـ، لتصبح بالنص الآتي: \"ب- تصرف لضباط قوى الأمن الداخلي الذين يقومون بأعمال ميدانية، يومية الميدان المقررة في الفقرة (أ) من هذه المادة، وذلك بموجب ما يقترحه وزير الداخلية ويوافق عليه مجلس الوزراء\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/2",
+   "date_hijri": "1421/1/28",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "117"
+     ]
+    }
+   ],
+   "example_note": "- إضافة فقرة جديدة إلى هذه المادة وذلك بموجب المرسوم الملكي رقم (م/2) وتاريخ 1421/1/28هـ ، يكون نصها كما يأتي: (ط: الغياب أو الانقطاع عن العمل دون عذر مشروع لمدة خمسة عشر يوما متصلة أو منفصلة ولا يمنع انهاء الخدمة من محاكمته مسلكياً).",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/45",
+   "date_hijri": "1407/8/13",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "121"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/45) وتاريخ 1407/8/13هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/14",
+   "date_hijri": "1418/4/24",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "122"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت الفقرة ( 1 ) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/14) وتاريخ 1418/4/24هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/37",
+   "date_hijri": "1428/4/28",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "122"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/37) وتاريخ 1428/4/28هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/14",
+   "date_hijri": "1419/6/6",
+   "laws": [
+    {
+     "slug": "officers-service-law",
+     "title": "نظام خدمة الضباط",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8a12c94e-5a31-45cf-9c57-ac4400be8677/1",
+     "articles": [
+      "123"
+     ]
+    }
+   ],
+   "example_note": "- عُّدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/14) وتاريخ 1419/6/6هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "705",
+   "date_hijri": "1443/12/27",
+   "laws": [
+    {
+     "slug": "postal-law",
+     "title": "نظام البريد",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8ca91427-5be7-4807-80ae-adc700a97f0d/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "* صدر قرار مجلس الوزراء رقم (705) وتاريخ 1443/12/27هـ. المتضمن في الفقرة (رابعاً) الآتي:\n\n- حذف تعريف (الوزارة).\n\n- حذف عبارة \"وذلك بالاتفاق مع الهيئة العامة للنقل فيما يتصل باختصاصاتها المقررة نظاماً، وبما لا يخالف أحكام النظام\" من الفقرة (8) من تعريف (الخدمات البريدية).\n\n- حذف عبارة \"بالاتفاق مع ا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/71",
+   "date_hijri": "27/5/1441",
+   "laws": [
+    {
+     "slug": "premium-residency-law",
+     "title": "نظام الإقامة المميزة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5e9762df-2b15-4e66-8cdc-aa5200f62042/1",
+     "articles": [
+      "11"
+     ]
+    }
+   ],
+   "example_note": "المادة الحادية عشرة\n\nإضافة فقرة جديدة - فقرة (3) - بموجب المرسوم الملكي رقم (م/71) وتاريخ 27/5/1441هـ، وتكون بالنص الآتي:\n\n\"3- يستمر تمتع الأسرة بالحقوق والمزايا التي كانت تتمتع بها وفقاً للفقرة (2) من المادة (العاشرة) من النظام، وذلك في حال إلغاء الإقامة المميزة لحاملها وفقاً للفقرة الفرعية (و) من ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/18",
+   "date_hijri": "1441/12/2",
+   "laws": [
+    {
+     "slug": "press-and-publications-law",
+     "title": "نظام المطبوعات والنشر",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ecaaec43-8ff9-46b8-b269-a9a700f16e66/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (أ/1) من هذه المادة المعدلة بالمرسوم الملكي رقم (م/18) وتاريخ 1441/12/2هـ، وذلك بإحلال عبارة (وزير الاستثمار) محل عبارة (مجلس إدارة الهيئة العامة للاستثمار) ، وذلك بموجب قرار مجلس الوزراء رقم (594) وتاريخ 1442/10/13هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/45",
+   "date_hijri": "11/9/1430",
+   "laws": [
+    {
+     "slug": "prison-and-detention-law",
+     "title": "نظام السجن والتوقيف",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/19945fe2-e690-4b24-9ab0-a9a700f17d03/1",
+     "articles": [
+      "25"
+     ]
+    }
+   ],
+   "example_note": "تم إضافة الفقرة (ب) إلى هذه المادة بموجب المرسوم الملكي رقم ( م / 45 ) وتاريخ 11 / 9 / 1430 هـ ، ويسمى نص المادة الأساسي الفقرة ( أ ) ، لتكون المادة بالنص الآتي:\n\nأ - يجوز لوزير الداخلية أن يقرر الإفراج تحت شرط عن أي محكوم عليه بعقوبة السجن إذا أمضى في السجن ثلاثة أرباع مدة العقوبة وكان سلوكه أثناء ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "95",
+   "date_hijri": "2/2/1441",
+   "laws": [
+    {
+     "slug": "public-decorum-regulation",
+     "title": "لائحة المحافظة على الذوق العام",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3b96a591-47c8-4469-9abb-aa4700f1aa52/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "عُدلت الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (95) وتاريخ 2 / 2 / 1441هـ لتكون بالنص الآتي: \"توقع غرامة مالية على كل من يخالف أياً من الاحكام الواردة في اللائحة بما لا يتجاوز (خمسة آلاف) ريال، وفقاً لجدول تصنيف المخالفات المنصوص عليه في المادة (التاسعة) من اللائحة، ويضاعف مقدار الغرامة ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/25",
+   "date_hijri": "1442/2/28",
+   "laws": [
+    {
+     "slug": "public-investment-fund-law-1440",
+     "title": "نظام صندوق الاستثمارات العامة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/52da052e-9de3-4ead-abbf-aa3f00ef5083/1",
+     "articles": [
+      "24"
+     ]
+    }
+   ],
+   "example_note": "- عُّدل صدر هذه المادة وذلك بإحلال عبارة \"خلال (مائتين وعشرة) أيام من نهاية السنة المالية للصندوق\" محل عبارة \"خلال مائة وخمسين) يوماً من نهاية السنة المالية للصندوق\". وذلك بموجب المرسوم الملكي رقم (م/25) وتاريخ 1442/2/28هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "190",
+   "date_hijri": "20/3/1438",
+   "laws": [
+    {
+     "slug": "public-pension-agency-organization",
+     "title": "تنظيم المؤسسة العامة للتقاعد",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5160cfca-da74-4008-97e2-a9a700f23b92/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم إجراء عدة تعديلات على هذه المادة ، وكان آخرها بموجب قرار مجلس الوزراء رقم (190) وتاريخ 20/ 3/ 1438هـ، وذلك على النحو الآتي:\n\nأ - إحلال عبارة \"اثني عشر عضواً\"\n\nمحل عبارة \" أحد عشر عضواً\" الواردة في صدر المادة.\n\nب - إضافة فقرة جديدة تحمل الرقم (4) من المادة نفسها، بالنص الآتي:\n\n\"4 - محافظ المؤسسة ا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/180",
+   "date_hijri": "1446/8/17",
+   "laws": [
+    {
+     "slug": "public-prosecution-law",
+     "title": "نظام هيئة التحقيق والادعاء العام ( نظام النيابة العامة )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ac892eff-4aa4-4b26-b312-a9a700f2663d/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/180) وتاريخ 1446/8/17هـ، لتكون بالنص الآتي:\n\n\"1- يُنشأ مجلس يُسمى (مجلس النيابة العامة) ويكوَّن مما يأتي:\n\nأ- النائب العام\nرئيساً\n\nب- وكيل النيابة العامة.\nعضواً ونائباً للرئيس\n\nج- سبعة من أعضاء النيابة العامة لاتقل مرتبة\n\nأي منهم عن ر",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "741",
+   "date_hijri": "1442/12/24",
+   "laws": [
+    {
+     "slug": "radio-and-television-authority-organization",
+     "title": "تنظيم هيئة الإذاعة والتلفزيون",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/c18a4f9b-cd0a-45fd-9038-a9a700f17508/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء (741) وتاريخ 1442/12/24هـ، لتكون بالنص الآتي: \"إقرار الهيكل والدليل التنظيمي للهيئة\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "375",
+   "date_hijri": "1443/7/7",
+   "laws": [
+    {
+     "slug": "regions-and-cities-development-authorities-organization",
+     "title": "تنظيم هيئات تطوير المناطق والمدن واللائحة المالية لهيئات تطوير المناطق والمدن واللائحة الإدارية لهيئات تطوير المناطق والمدن",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2ae2b616-e5c9-4b81-b55e-ae3d00acbf1a/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "* عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (375) وتاريخ 1443/7/7هـ، وذلك على النحو الآتي:\n\n- حذف عبارة \"-ممثل من الشركة السعودية للكهرباء عضواً\" الواردة في الفقرة (1).\n\n- حذف عبارة \" ، وممثل من شركة أرامكو،\" الواردة في الفقرة (4).\n\n- إضافة عبارتين إلى الفقرة (1)، بالنصين الآتيين:\n\n\"- ممثل م",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/7",
+   "date_hijri": "11/2/1431",
+   "laws": [
+    {
+     "slug": "retirement-and-social-insurance-benefits-exchange-law",
+     "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة ( 6 ) من هذه المادة بموجب المرسوم الملكي رقم ( م / 7 ) وتاريخ 11 / 2 / 1431 هـ ، لتكون بالنص الآتى :\n\n\" 6 - ألا تكون مدد الاشتراك المضمومة مددا مكملة لاستحقاق معاش التقاعد قبل بلوغ سن الستين في النظام الاخير، وإنما يجب على المشترك إكمال المدة التي يتطلبها هذا النظام، ما لم تكن أسباب ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/60",
+   "date_hijri": "24/9/1437",
+   "laws": [
+    {
+     "slug": "retirement-and-social-insurance-benefits-exchange-law",
+     "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة (5) من هذه المادة بموجب المرسوم الملكي رقم (م/ 60) وتاريخ 24/ 9/ 1437هـ ، لتكون بالنص الآتي:\n\n\"أن يبدي المشترك رغبته بطلب ضم مدد اشتراكه في النظام الأول إلى مدد اشتراكه في النظام الأخير قبل انتهاء خدمته في النظام الأخير\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "419",
+   "date_hijri": "1442/7/25",
+   "laws": [
+    {
+     "slug": "retirement-and-social-insurance-benefits-exchange-law",
+     "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- صدر قرار مجلس الوزراء رقم (419) وتاريخ 1442/7/25هـ. المتضمن تعديل الفقرات ( 3 ) و ( 4 ) و ( 6 ). كما هو موضح في نسخة الـ(PDF)",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/208",
+   "date_hijri": "1447/9/20",
+   "laws": [
+    {
+     "slug": "retirement-and-social-insurance-benefits-exchange-law",
+     "title": "نظام تبادل المنافع بين نظامي التقاعد المدني والعسكري ونظام التأمينات الإجتماعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ae482429-33b8-4e3f-a3ae-a9a700f23d5c/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- حذف الفقرة ( 5 ) من هذه المادة وذلك بموجب المرسوم الملكي رقم (م/208) وتاريخ 1447/9/20هــ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "492",
+   "date_hijri": "1444/7/16",
+   "laws": [
+    {
+     "slug": "saudi-accreditation-centre-organization",
+     "title": "تنظيم المركز السعودي للاعتماد",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/39f72c5b-1156-43fc-8b56-aa8000aebae2/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (4) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (492) وتاريخ 1444/7/16هـ، لتصبح بالنص الآتي:\n\n\" إقرار الهيكل والدليل التنظيمي للمركز \".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/204",
+   "date_hijri": "1446/9/12",
+   "laws": [
+    {
+     "slug": "saudi-building-code-law",
+     "title": "نظام تطبيق كود البناء السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/cfc97985-4a9f-4012-832b-a9a700f21ed2/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "- تعديل تعريف (اللجنة الوطنية)، ليكون بالنص الآتي: \"المركز: المركز السعودي لكود البناء\"، وذلك بموجب المرسوم الملكي رقم (م/204) وتاريخ 1446/9/12هـ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "68",
+   "date_hijri": "1445/1/21",
+   "laws": [
+    {
+     "slug": "saudi-centre-for-commercial-arbitration-organization",
+     "title": "تنظيم المركز السعودي للتحكيم التجاري",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/54ff827d-8488-49aa-b593-aa4400c961fd/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "- حُذفت الفقرة (7) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (68) وتاريخ 1445/1/21هـ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "300",
+   "date_hijri": "1442/5/28",
+   "laws": [
+    {
+     "slug": "saudi-contractors-authority-organization",
+     "title": "تنظيم الهيئة السعودية للمقاولين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/0f1168b3-b5f0-46bd-ad62-a9a700f1ea17/1",
+     "articles": [
+      "9"
+     ]
+    }
+   ],
+   "example_note": "- تعديل نص هذه المادة المتعلقة في مجلس إدارة الهيئة ، وذلك بموجب قرار مجلس الوزراء رقم (300) وتاريخ 1442/5/28هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "388",
+   "date_hijri": "1443/7/14",
+   "laws": [
+    {
+     "slug": "saudi-council-of-engineers-law",
+     "title": "نظام الهيئة السعودية للمهندسين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3e1de77d-3cd1-44d8-b174-a9a700f1ab06/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- صدر قرار مجلس الوزراء رقم (388) وتاريخ 1443/7/14هـ، ليعدل على هذه المادة لتكون بالنص الآتي:\n\n\" 1- يتكون مجلس إدارة الهيئة من عشرة أعضاء على النحو الآتي:\n\nأ- الأعضاء الأساسيون الذين تنتخبهم الجمعية العمومية، ويكون عددهم نصف عدد أعضاء المجلس.\n\nب- ممثلون من جهات حكومية ومن ذوي خبرة واختصاص في مجال عم",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "105",
+   "date_hijri": "14/2/1440",
+   "laws": [
+    {
+     "slug": "saudi-export-development-authority-organization",
+     "title": "تنظيم هيئة تنمية الصادرات السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "•المادة الرابعة:\n\n-عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (105) وتاريخ 14 /2 / 1440هـ.\n\nتعديل المادة (الرابعة) من تنظيم هيئة تنمية الصادرات السعودية، الصادر بقرار مجلس الوزراء رقم (259) وتاريخ 7 /8 /1428هـ؛ لتكون بالنص الآتي:\n\n\"المادة الرابعة:\n\nيكون للهيئة مجلس إدارة برئاسة الوزير، وعضوية كل م",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "259",
+   "date_hijri": "7/8/1428",
+   "laws": [
+    {
+     "slug": "saudi-export-development-authority-organization",
+     "title": "تنظيم هيئة تنمية الصادرات السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/98642c12-dd48-4148-841d-a9a700f1b3ea/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "•المادة الرابعة:\n\n-عُدلت هذه المادة بموجب قرار مجلس الوزراء رقم (105) وتاريخ 14 /2 / 1440هـ.\n\nتعديل المادة (الرابعة) من تنظيم هيئة تنمية الصادرات السعودية، الصادر بقرار مجلس الوزراء رقم (259) وتاريخ 7 /8 /1428هـ؛ لتكون بالنص الآتي:\n\n\"المادة الرابعة:\n\nيكون للهيئة مجلس إدارة برئاسة الوزير، وعضوية كل م",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "150",
+   "date_hijri": "27/8/1401",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "زيد رأسمال الصندوق عدة مرات كان آخرها بموجب قرار مجلس الوزراء رقم (150) وتاريخ 27 / 8 / 1401 هـ ، ليصبح مجموع رأسماله ( 25.000.000.000 ) خمسة وعشرين ألف مليون ريال ، ليصبح نص المادة كما يلى :\n\n\" يحدد رأسمال الصندوق بمبلغ خمسة وعشرين ألف مليون ريال يغطى نصفه خلال الثلاث السنوات التالية وفقاً لاعتبارا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "474",
+   "date_hijri": "1437/11/5",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (474) وتاريخ 1437/11/5هـ المتضمن إعادة تشكيل مجلس الإدارة، لتكون بالنص الآتي:\n\nالمادة الثالثة: يدير الصندوق مجلس إدارة يعين رئيسه بأمر من رئيس مجلس الوزراء، وعضوية كل من:\n\n1- نائب للرئيس ويكون عضو منتدباً للمجلس.\n\n2- أربعة أعضاء من ذوي الخبرة والاخ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "164",
+   "date_hijri": "1438/3/6",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- إحلال عبارة \"مجلس إدارة الصندوق\" محل عبارة \"مجلس الوزراء\"، بناءً على اقتراح من رئيس مجلس الشؤون الاقتصادية والتنمية. وذلك بموجب قرار مجلس الوزراء رقم (164) وتاريخ 1438/3/6هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "282",
+   "date_hijri": "1443/5/24",
+   "laws": [
+    {
+     "slug": "saudi-fund-for-development-law",
+     "title": "نظام الصندوق السعودي للتنمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/7017dc70-15bb-4137-b87d-a9a700f1b950/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "* عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (282) وتاريخ 1443/5/24هـ،\n\n- وذلك بإضافة فقرة فرعية تحمل الترتيب (أ) إلى الفقرة (1) منها بالنص الآتي:\n\n\"أ- ممثل من وزارة المالية\"، وإعادة ترتيب الفقرات الفرعية للفقرة (1) تبعاً لذلك.\n\n- إحلال عبارة \"(1/د)\" محل عبارة \"(1/ج)\" الواردة في الفقرة (2) من",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "532",
+   "date_hijri": "1442/9/8",
+   "laws": [
+    {
+     "slug": "saudi-geological-survey-organization",
+     "title": "التنظيم الخاص بهيئة المساحة الجيولوجية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/5329f61e-2ad8-42b8-8592-a9a700f298d1/1",
+     "articles": [
+      "3"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة ( هـ ) من هذه المادة ، وذلك بموجب قرار مجلس الوزراء رقم (532) وتاريخ 1442/9/8هـ. لتكون بالنص الآتي: \" القيام بنفسها أو بوساطة غيرها بالأبحاث والدراسات وتقديم الخدمات الاستشارية والخدمات التي تتعلق بأعمال الهيئة ونشاطها إلى الجهات الحكومية والخاصة بمقابل مالي، ويجوز لها الحصول على مثل ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "136",
+   "date_hijri": "21/5/1424",
+   "laws": [
+    {
+     "slug": "saudi-industrial-cities-and-technology-zones-authority-organization",
+     "title": "تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f9bd197e-980e-4e9f-948c-a9a700f2994e/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بموجب قرار مجلس الوزراء رقم ( 136 ) وتاريخ 21 / 5 / 1424 هـ، لتكون بالنص التالى :\n\n\" يشكّل مجلس إدارة الهيئة على النحو الآتي :\n\n1 - وزير التجارة والصناعة رئيسًا\n2 - ممثل عن وزارة التجارة والصناعة عضواً\n3 - ممثل عن وزارة الشئون البلدية والقروية عضواً\n4 - ممثل عن وزارة المالية عضواً\n5 ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "17",
+   "date_hijri": "1444/1/4",
+   "laws": [
+    {
+     "slug": "saudi-industrial-cities-and-technology-zones-authority-organization",
+     "title": "تنظيم الهيئة السعودية للمدن الصناعية ومناطق التقنية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f9bd197e-980e-4e9f-948c-a9a700f2994e/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "-عُدلت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (17) وتاريخ 1444/1/4هـ، وذلك بإضافة فقرة تحمل الرقم (8) تنص على الآتي: \"ممثل من وزارة النقل والخدمات اللوجستية\" ، وإعادة ترتيب فقرات المادة تبعاً لذلك.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "132",
+   "date_hijri": "1439/3/3",
+   "laws": [
+    {
+     "slug": "saudi-industrial-development-fund-law",
+     "title": "نظام صندوق التنمية الصناعية السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "- إحلال عبارة \" تنظيماً بصندوق التنمية الوطني\" محل عبارة \"إدارياً بوزير الطاقة والصناعة والثروة المعدنية\" الواردة في عجز هذه المادة، وذلك بموجب قرار مجلس الوزراء رقم (132) وتاريخ 1439/3/3هـ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/71",
+   "date_hijri": "14/12/1394",
+   "laws": [
+    {
+     "slug": "saudi-industrial-development-fund-law",
+     "title": "نظام صندوق التنمية الصناعية السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "عدلت الفقرة رقم ( 6 ) من هذه المادة بالمرسوم الملكي رقم (م/71) وتاريخ 14 / 12 / 1394 هـ ، لتكون بالنص التالى :\n\n\" لا يجوز للصندوق أن يمول أكثر من (50%) خمسين في المائة من مجموع التمويل المطلوب للمشروع أو تطويره \" .",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/59",
+   "date_hijri": "16/10/1432",
+   "laws": [
+    {
+     "slug": "saudi-industrial-development-fund-law",
+     "title": "نظام صندوق التنمية الصناعية السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "عدلت الفقرة رقم ( 6 ) من هذه المادة بموجب المرسوم الملكي رقم (م/59) وتاريخ 16 / 10/ 1432 هـ، لتصبح بالنص الآتى :\n\n\"6 - يكون قرض الصندوق بما لا يزيد على (50%) من التمويل المطلوب للمشروع أو تطويره، وللصندوق رفع هذه النسبة إلى (75%) في المناطق أو المدن الأقل نموًا \".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/81",
+   "date_hijri": "20/11/1395",
+   "laws": [
+    {
+     "slug": "saudi-industrial-development-fund-law",
+     "title": "نظام صندوق التنمية الصناعية السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/407a32f0-2e60-4c3e-9994-a9a700f2952a/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تمت زيادة رأس مال الصندوق عدة مرات كان آخرها بموجب المرسوم الملكي رقم (م/81) وتاريخ 20 / 11 / 1395 هـ .",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "120",
+   "date_hijri": "18/4/1422",
+   "laws": [
+    {
+     "slug": "saudi-military-decorations-law",
+     "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة ( أ ) من البند ( أولا ) من هذه المادة بموجب قرار مجلس الوزراء رقم ( 120 ) وتاريخ 18 / 4 / 1422 هـ ، لتصبح بالنص الآتي:\n\n\"أ - يمنح هذا النوط للعسكريين السعوديين البارزين الذين أمضوا مدة لا تقل عن ثلاث سنوات في مناصب قيادية أثبتوا خلالها كفاية في القيادة وبراعة في التخطيط وإصدار القرار",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "240",
+   "date_hijri": "9/7/1431",
+   "laws": [
+    {
+     "slug": "saudi-military-decorations-law",
+     "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة (2/أ ) من البند ( ثانيا ) من هذه المادة بموجب قرار مجلس الوزراء رقم ( 240 ) وتاريخ 9 / 7 / 1431 هـ ، لتصبح بالنص الآتي:\n\n\" 2 - القيام بأعمال مجيدة أثناء العمليات الحربية أو العمليات الأمنية ، كالإغارة، وتخليص الأسرى والرهائن ومكافحة الإرهاب \".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/7",
+   "date_hijri": "14/3/1420",
+   "laws": [
+    {
+     "slug": "saudi-military-decorations-law",
+     "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة ( أ ) من البند ( عاشرا ) من هذه المادة بموجب المرسوم الملكي رقم ( م/ 7 ) وتاريخ 14 / 3 / 1420 هـ ، لتصبح بالنص الآتي:\n\n\"عاشرا : نوط (الابتكار)\n\nأ - يمنح هذا النوط للعسكريين، والمدنيين السعوديين، والعاملين معهم من الدول الشقيقة، والصديقة في حالة ابتكار تحسينات أو استحداث مخترعات علمية",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "135",
+   "date_hijri": "16/9/1411",
+   "laws": [
+    {
+     "slug": "saudi-military-decorations-law",
+     "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة (أ ) من البند ( الثاني عشر ) من هذه المادة بموجب قرار مجلس الوزراء رقم ( 135 ) وتاريخ 16 / 9 / 1411 هـ ، لتصبح على النحو التالي :\n\nأ - 1 - يمنح نوط الخدمة العسكرية ،حسب الإجراءات التنفيذية، للعسكريين السعوديين الذين يمضون خدمة فعلية متواصلة لمدة عشر سنوات ما لم يصدر خلالها بحقهم أي م",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "140",
+   "date_hijri": "9/5/1422",
+   "laws": [
+    {
+     "slug": "saudi-military-decorations-law",
+     "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم إضافة بند إلي هذه المادة يكون ترتيبه الثالث عشر بموجب قرار مجلس الوزراء رقم ( 140 ) وتاريخ 9 / 5 / 1422 هـ ، وذلك بالنص الآتي :\n\n\"ثالث عشر: نوط (الحج)\n\n1 - يمنح (نوط الحج) للمشاركين في أعمال الحج وخدمة ضيوف الرحمن من العسكريين والمدنيين ولمن شاركهم من الدول الشقيقة والصديقة الذين تميزوا بتقديم خد",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "54",
+   "date_hijri": "1/3/1431",
+   "laws": [
+    {
+     "slug": "saudi-military-decorations-law",
+     "title": "نظام الأنواط العسكرية السعودية ولائحته التنظيمية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/ea6489f2-9c4e-43ce-892e-a9a700f23355/1",
+     "articles": [
+      "2"
+     ]
+    }
+   ],
+   "example_note": "تم إضافة بند إلى هذه المادة ، يكون ترتيبه ( الرابع عشر) وذلك بموجب قرار مجلس الوزراء رقم ( 54 ) وتاريخ 1 / 3 / 1431 هـ ، وذلك بالنص الآتي:\n\nرابع عشر: نوط التمرين\n\nأ‌ - يمنح هذا النوط للعسكريين السعوديين والمشاركين معهم من الدول الشقيقة والصديقة في التمرينات بالذخيرة الحية.\nب‌ - تحدد اسماء المشاركين ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/14",
+   "date_hijri": "1405/5/24",
+   "laws": [
+    {
+     "slug": "saudi-nationality-law",
+     "title": "نظام الجنسية العربية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/d9f183b6-3afc-4405-834f-a9a700f18571/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت هذه المادة وذلك بموجب المرسوم الملكي رقم (م/14) وتاريخ 1405/5/24هـ، لتصبح بالنص الآتي:\n\n( يجوز منح الجنسية العربية السعودية بقرار من وزير الداخلية لمن ولد داخل المملكة العربية السعودية من أب أجنبي وأم سعودية إذا توفرت الشروط التالية:\n\nأ- أن تكون له صفة الإقامة الدائمة في المملكة العربية السع",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/54",
+   "date_hijri": "29/10/1425",
+   "laws": [
+    {
+     "slug": "saudi-nationality-law",
+     "title": "نظام الجنسية العربية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/d9f183b6-3afc-4405-834f-a9a700f18571/1",
+     "articles": [
+      "14"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بالمرسوم الملكي رقم (م / 54) وتاريخ 29 / 10 / 1425 هـ لتصبح كالآتى :\n\nيترتب على اكتساب الأجنبي الجنسية العربية السعودية ما يلي:\n\nأ – أن تصبح جنسية زوجته عربية سعودية متى قدمت إلى المملكة، وقررت رغبتها في ذلك، وتنازلت عن جنسيتها.\n\nب – أن يكسب أولاده اللذين لم يبلغوا سن الرشد الجنسية ا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "283",
+   "date_hijri": "1447/4/22",
+   "laws": [
+    {
+     "slug": "saudi-organization-for-chartered-and-professional-accountants-organization",
+     "title": "تنظيم الهيئة السعودية للمراجعين والمحاسبين",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3fd2d5d4-e39f-4543-a69f-ad0100b32c4d/1",
+     "articles": [
+      "9"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (14) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (283) وتاريخ 1447/4/22هـ، لتصبح بالنص الآتي:\n\n\" اقتراح تعديل الأنظمة والتنظيمات ذات العلاقة باختصاصات الهيئة أو بالمهنة، تمهيداً لرفعها لاستكمال الإجراءات النظامية\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "93",
+   "date_hijri": "24/5/1409",
+   "laws": [
+    {
+     "slug": "saudi-railways-organization-law",
+     "title": "نظام المؤسسة العامة لخطوط حديد حكومة المملكة العربية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4eb4bd77-cb8e-461d-b5bd-a9a700f2ee03/1",
+     "articles": [
+      "1"
+     ]
+    }
+   ],
+   "example_note": "تم بموجب قرار مجلس الوزراء رقم (93) وتاريخ 24 / 5 / 1409 هـ ،تعديل اسم ( المؤسسة العامة لخطوط حديد حكومة المملكة العربية السعودية ) ،\nليصبح: ( المؤسسة العامة للخطوط الحديدية )، ويصبح نص المادة كما يلى:\n\nتنشأ بموجب هذا النظام مؤسسة عامة تسمى: ( المؤسسة العامة للخطوط الحديدية )، وتتمتع بالشخصية المعنو",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "217",
+   "date_hijri": "11/4/1438",
+   "laws": [
+    {
+     "slug": "saudi-red-crescent-authority-organization",
+     "title": "تنظيم هيئة الهلال الأحمر السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/49ab78f2-a4ad-42f8-97ce-a9a700f28035/1",
+     "articles": [
+      "11"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرات (1) و(2) و(4) من هذه المادة بموجب قرار مجلس الوزراء رقم (217) وتاريخ 11/ 4/ 1438هـ ، وذلك كما يلى:\n\n1 – إحلال عبارة \"وزير الصحة رئيساً\"\n\nمحل عبارة \"رئيس الهيئة رئيساً\"، الواردة في الفقرة رقم (1).\n\n2- إحلال عبارة \"رئيس الهيئة عضواً ونائباً للرئيس\"\n\nمحل عبارة \"نائب رئيس الهيئة عضواً\"،",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "70",
+   "date_hijri": "27/1/1442",
+   "laws": [
+    {
+     "slug": "saudi-red-crescent-authority-organization",
+     "title": "تنظيم هيئة الهلال الأحمر السعودي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/49ab78f2-a4ad-42f8-97ce-a9a700f28035/1",
+     "articles": [
+      "14"
+     ]
+    }
+   ],
+   "example_note": "- عُّدل صدر هذه المادة بموجب قرار مجلس الوزراء رقم (70) وتاريخ 27 / 1 / 1442هـ ، لتصبح بالنص الآتي: \"يكون للهيئة رئيس يعين بقرار من مجلس إدارة الهيئة بعد موافقة رئيس مجلس الوزراء، ويحدد أجره ومزاياه المالية...\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "72",
+   "date_hijri": "16/3/1434",
+   "laws": [
+    {
+     "slug": "saudi-standards-metrology-and-quality-organization",
+     "title": "تنظيم الهيئة السعودية للمواصفات والمقاييس والجودة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2734fa93-a1a6-4c38-8e0d-a9a700f1e46f/1",
+     "articles": [
+      "8"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب قرار مجلس الوزراء رقم ( 72 ) وتاريخ 16 / 3 / 1434 هـ ، لتكون بالنص الآتى :\n\n\" يكون للهيئة مجلس برئاسة وزير التجارة والصناعة وتشكيله على النحو التالي:\n\n1 - وزير التجارة والصناعة رئيساً\n2 - المحافظ نائباً للرئيس\n3 - ممثل لوزارة الشؤون البلدية والقروية عضواً\n4 - ممثل لوزارة ال",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/2",
+   "date_hijri": "5/3/1400",
+   "laws": [
+    {
+     "slug": "saudia-airlines-corporation-law",
+     "title": "نظام المؤسسة العامة للخطوط الجوية العربية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/21bbfc47-571d-4916-82b6-a9a700f2e06c/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بموجب المرسوم الملكي رقم (م/2) وتاريخ 5 / 3 / 1400 هـ ، لتصبح بالنص التالى :\n\nيتولى إدارة المؤسسة مجلس يرأسه سمو وزير الدفاع والطيران أو من ينيبه، وتسعة أعضاء يصدر بتسميتهم قرار من مجلس الوزراء ، بناء على ترشيح وزير الدفاع والطيران ، ممن تتوفر فيهم المؤهلات المناسبة، ويكون من بينهم:\n",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "266",
+   "date_hijri": "21/6/1435",
+   "laws": [
+    {
+     "slug": "saudia-airlines-corporation-law",
+     "title": "نظام المؤسسة العامة للخطوط الجوية العربية السعودية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/21bbfc47-571d-4916-82b6-a9a700f2e06c/1",
+     "articles": [
+      "7"
+     ]
+    }
+   ],
+   "example_note": "تم تنفيذ تعديل آخر لهذه المادة بموجب قرار مجلس الوزراء رقم ( 266 ) وتاريخ 21 / 6 / 1435 هـ ، كما يلى:\n\nإحلال عبارة: \"يكون للمؤسسة مدير عام يعين ويعفى من منصبه بقرار من مجلس إدارة المؤسسة. ويحدد قرار مجلس الإدارة أجره ومزاياه المالية الأخرى\"\n\nمحل عبارة:\n\n\"يكون للمؤسسة مدير عام يصدر بتعيينه أمر ملكي ب",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "307",
+   "date_hijri": "1445/4/16",
+   "laws": [
+    {
+     "slug": "service-suspension-controls",
+     "title": "ضوابط إيقاف الخدمات",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/caca1b4d-f344-444b-a1f3-afce00d6840b/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- تعديل المدة المحددة للعمل بضوابط إيقاف الخدمات بحسب ماورد في هذا البند، ليكون العمل بها بعد (360) يوماً من تاريخ نشرها بدلاً من (180) يوماً.\n\nوذلك بموجب قرار مجلس الوزراء رقم (307) وتاريخ 1445/4/16هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/22",
+   "date_hijri": "11/6/1423",
+   "laws": [
+    {
+     "slug": "sharia-judiciary-responsibilities-law",
+     "title": "نظام تركيز مسؤوليات القضاء الشرعي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2072c9ff-5a70-444e-91cc-a9a700f26346/1",
+     "articles": [
+      "69"
+     ]
+    }
+   ],
+   "example_note": "عدلت هذه المادة بموجب المرسوم الملكي رقم (م/22) في 11 / 6 / 1423 هـ ، لتصبح بالنص التالى :\n\nأ - يصدر وزير العدل الرخص لمأذوني عقود الأنكحة وفقا لما يضعه من ضوابط، وتتولى وزارة العدل الإشراف على أعمالهم ومتابعتها، وتوثق المحكمة المختصة ما يصدر منهم بعد التحقق من صحة الإجراءات الشرعية والنظامية.\nب - د",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/21",
+   "date_hijri": "20/5/1421",
+   "laws": [
+    {
+     "slug": "sharia-judiciary-responsibilities-law",
+     "title": "نظام تركيز مسؤوليات القضاء الشرعي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2072c9ff-5a70-444e-91cc-a9a700f26346/1",
+     "articles": [
+      "84"
+     ]
+    }
+   ],
+   "example_note": "ألغي من هذه المادة ما يتعلق بالقضايا الحقوقية، وذلك بموجب المادة (265) من نظام المرافعات الشرعية، الصادر بالمرسوم الملكي رقم (م/21) وتاريخ 20 / 5 / 1421 هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "1424",
+   "date_hijri": "7-8/9/1388",
+   "laws": [
+    {
+     "slug": "sharia-judiciary-responsibilities-law",
+     "title": "نظام تركيز مسؤوليات القضاء الشرعي",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/2072c9ff-5a70-444e-91cc-a9a700f26346/1",
+     "articles": [
+      "189"
+     ]
+    }
+   ],
+   "example_note": "صدر قرار مجلس الوزراء رقم (1424) وتاريخ 7-8 / 9 / 1388 هـ، مبينا عدم وجود تعارض بين هذه المادة والمادة السادسة والتسعين بعد المائة (196) من ذات النظام.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/14",
+   "date_hijri": "1440/2/22",
+   "laws": [
+    {
+     "slug": "sharia-procedure-law",
+     "title": "نظام المرافعات الشرعية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f0eaae46-9f84-40ee-815e-a9a700f268b3/1",
+     "articles": [
+      "41"
+     ]
+    }
+   ],
+   "example_note": "- إضافة فقرة تحمل الترتيب (3) وذلك بموجب المرسوم الملكي رقم (م/14) وتاريخ 1440/2/22هـ، وذلك بالنص الآتي:\n\n\" 3- أ- تسري على المنازعات العمالية الجماعية القواعد والإجراءات المقررة في المنازعات العمالية الأخرى، ما لم يقرر المجلس الأعلى للقضاء خلاف ذلك.\n\nب- تكون المنازعة العمالية جماعية عندما تنشأ المنا",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "312",
+   "date_hijri": "1442/6/6",
+   "laws": [
+    {
+     "slug": "small-and-medium-enterprises-authority-organization",
+     "title": "تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5bfc2bb-5ad0-493f-b10c-a9a700f1f2e1/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عٌدلت هذه المادة وذلك بإضافة ممثل من وزارة البيئة والمياه والزراعة إلى عضوية مجلس إدارة الهيئة . وذلك بموجب قرار مجلس الوزراء رقم (312) وتاريخ 1442/6/6هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "552",
+   "date_hijri": "3/9/1438",
+   "laws": [
+    {
+     "slug": "small-and-medium-enterprises-authority-organization",
+     "title": "تنظيم الهيئة العامة للمنشآت الصغيرة والمتوسطة",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5bfc2bb-5ad0-493f-b10c-a9a700f1f2e1/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه الفقرة بموجب قرار مجلس الوزراء رقم (552) وتاريخ 3/ 9/ 1438هـ ، لتكون بالنص الآتي:\n\n\"إصدار اللوائح الإدارية والمالية التي تسير عليها الهيئة – بالتنسيق مع وزارة المالية ووزارة الخدمة المدنية – وغيرها من اللوائح الداخلية\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "685",
+   "date_hijri": "1443/11/29",
+   "laws": [
+    {
+     "slug": "support-and-liquidation-centre-organization",
+     "title": "تنظيم مركز الإسناد والتصفية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8847a132-156b-49e8-add9-aa52010570f2/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (685) وتاريخ 1443/11/29هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب ( هـ ) بالنص الآتي: \"هـ- ممثل لديوان المظالم\" ، وإعادة ترتيب الفقرات الفرعية للفقرة (1) تبعاً لذلك.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "364",
+   "date_hijri": "1447/5/20",
+   "laws": [
+    {
+     "slug": "support-and-liquidation-centre-organization",
+     "title": "تنظيم مركز الإسناد والتصفية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8847a132-156b-49e8-add9-aa52010570f2/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (364) وتاريخ 1447/5/20هـ، وذلك بإضافة فقرة فرعية تحمل الترتيب (و) بالنص الآتي:\n\n\"و- ممثل لهيئة السوق المالية\"، وإعادة ترتيب الفقرات الفرعية للفقرة (1) تبعاً لذلك.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "469",
+   "date_hijri": "20/7/1438",
+   "laws": [
+    {
+     "slug": "technical-and-vocational-training-corporation-organization",
+     "title": "تنظيم المؤسسة العامة للتدريب التقني والمهني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل الفقرة (1) من هذه المادة بموجب قرار مجلس الوزراء رقم (469) وتاريخ 20/ 7/ 1438هـ، لتكون بالنص الآتي:\n\n\"1- يكون للمؤسسة مجلس إدارة يشكل على النحو الآتي:\n\nأ - وزير التعليم رئيساً\nب – المحافظ نائباً للرئيس\nج – ممثل من وزارة التعليم عضواً\nد – ممثل من وزارة المالية عضواً\nهـ – ممثل من وزارة العمل ",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "745",
+   "date_hijri": "1442/12/24",
+   "laws": [
+    {
+     "slug": "technical-and-vocational-training-corporation-organization",
+     "title": "تنظيم المؤسسة العامة للتدريب التقني والمهني",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/750bf502-86c2-4928-bdb9-a9a700f1ff3b/1",
+     "articles": [
+      "4"
+     ]
+    }
+   ],
+   "example_note": "- عُدلت الفقرة (1) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (745) وتاريخ 1442/12/24هـ، وذلك بإضافة ممثل من الهيئة السعودية للمدن الصناعية ومناطق التقنية إلى عضوية مجلس إدارة المؤسسة.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/75",
+   "date_hijri": "2/12/1435",
+   "laws": [
+    {
+     "slug": "tourist-timeshare-law",
+     "title": "نظام المشاركة بالوقت فى الوحدات العقارية السياحية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3ab82e3c-de46-4463-a939-a9a700f1b2af/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "تم بموجب المرسوم الملكي رقم ( م/75 ) وتاريخ 2 / 12 / 1435 هـ\n\nتعديل الفقرة (4) من المادة (الخامسة) لتكون بالنص الآتي:\n\n\"4- مع مراعاة ما ورد في الفقرة (3) في المادة (الرابعة) من هذا النظام، ينتقل حق المشتري في عقد المشاركة بالوقت إلى ورثته بعد وفاته، وللمشتري بيع حقه في العقد أو التنازل عنه لغيره، أو",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/17",
+   "date_hijri": "1439/1/21",
+   "laws": [
+    {
+     "slug": "tourist-timeshare-law",
+     "title": "نظام المشاركة بالوقت فى الوحدات العقارية السياحية",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3ab82e3c-de46-4463-a939-a9a700f1b2af/1",
+     "articles": [
+      "9"
+     ]
+    }
+   ],
+   "example_note": "المادة التاسعة عُدلت هذه المادة بموجب المرسوم الملكي رقم (م/17) وتاريخ 1439/1/21هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "382",
+   "date_hijri": "1446/5/17",
+   "laws": [
+    {
+     "slug": "transport-general-authority-organization",
+     "title": "تنظيم هيئة النقل العام ( الهيئة العامة للنقل )",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/9a1c4977-c539-4e01-8c88-a9a700f2efa9/1",
+     "articles": [
+      "5"
+     ]
+    }
+   ],
+   "example_note": "- إضافة ممثل من وزارة الطاقة إلى عضوية مجلس إدارة الهيئة وإعادة ترتيب الفقرات الفرعية للفقرة (1) وذلك بموجب قرار مجلس الوزراء رقم (382) وتاريخ 1446/5/17هـ.",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "royal_decree",
+   "number": "م/48",
+   "date_hijri": "27/6/1437",
+   "laws": [
+    {
+     "slug": "travel-documents-law",
+     "title": "نظام وثائق السفر",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e29f08fa-d53e-4944-b22b-a9a700f17fd9/1",
+     "articles": [
+      "12"
+     ]
+    }
+   ],
+   "example_note": "تم تعديل هذه المادة بموجب المرسوم الملكي رقم (م/48) بتاريخ 27 / 6 / 1437هـ، لتكون بالنص التالي:\n\n\"تستحصل رسوم وثائق السفر التي تصدر وفق هذا النظام على النحو الآتي:\n\n* (ستون) ريالًا على أساس سنوي لرسم إصدار جواز السفر، أو تجديده.\n\n* (خمسون) ريالًا عن إصدار تذكرة المرور.\n\nويجوز بقرار من مجلس الوزراء ت",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "514",
+   "date_hijri": "1447/7/24",
+   "laws": [
+    {
+     "slug": "universities-law",
+     "title": "نظام الجامعات",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/8ee74282-7f0d-49ff-b6ee-aafc00a3d801/1",
+     "articles": [
+      "6"
+     ]
+    }
+   ],
+   "example_note": "- تعديل الفقرة (2) من هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (514) وتاريخ 1447/7/24هـ، وذلك بإحلال عبارة \"نائب وزير التعليم\" محل عبارة \"نائب وزير التعليم للجامعات والبحث والابتكار\".",
+   "articles_waiting": 1
+  },
+  {
+   "kind": "council_of_ministers_decision",
+   "number": "685",
+   "date_hijri": "1441/11/2",
+   "laws": [
+    {
+     "slug": "water-factories-arrangement",
+     "title": "الترتيب التنظيمي لمصانع المياه",
+     "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/3f29ae83-240d-4626-8cb1-a9a700f25425/1",
+     "articles": [
+      "11"
+     ]
+    }
+   ],
+   "example_note": "- حذف عبارة (مياه الشرب غير المعبأة) من الفقرة (2) من هذا البند (المعدل بقرار مجلس الوزراء رقم (685) وتاريخ 1441/11/2هـ)، وذلك بموجب قرار مجلس الوزراء رقم (893) وتاريخ 1447/12/2هـ. لتكون الفقرة بالنص الآتي:\n\n\"2- يمنع تصدير الثلج إلى خارج المملكة\".",
+   "articles_waiting": 1
+  }
+ ]
+}
