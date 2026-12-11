@@ -273,6 +273,8 @@ def improve(db) -> int:
             continue
         if target not in texts:
             texts[target] = "\n".join(t for (t,) in db.execute("SELECT text FROM articles WHERE law=? ORDER BY seq", (target,)))
+        if not texts[target].strip():  # an instrument held as a link to its official scan only: no text to apply
+            continue
         cur = apply({"num": num, "text": text, "amendments": json.loads(notes)}, texts[target], note, title)
         if cur:
             db.execute("UPDATE articles SET current_text=?, consolidation='decree_ops' WHERE law=? AND num=?", (cur, law, num))

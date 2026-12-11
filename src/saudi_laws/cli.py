@@ -132,6 +132,8 @@ def main() -> None:
     q.add_argument("file"); q.add_argument("law_slug")
     am = sub.add_parser("import-amending", help="raw/amending folder (amending decrees from AMENDING-INSTRUMENTS.md); clean Umm al-Qura text only unless --include-ocr")
     am.add_argument("src"); am.add_argument("--include-ocr", action="store_true")
+    al = sub.add_parser("import-amending-links", help="raw/amending folder: the instruments with no clean text, as entries with no text that link to the official scan (BOE viewer or NCAR)")
+    al.add_argument("src")
     dd = sub.add_parser("import-decisions", help="raw/decisions folder (one JSON per decision)")
     dd.add_argument("dir")
     rg = sub.add_parser("import-regulations", help="raw/ folder: raw/regulations documents + delegations-resolved list (run after import-decisions and detect-all)")
@@ -176,6 +178,9 @@ def main() -> None:
     elif a.cmd == "import-amending":
         from . import decisions
         print(decisions.import_amending(Path(a.src), DATA, a.include_ocr))
+    elif a.cmd == "import-amending-links":
+        from . import decisions
+        print(decisions.import_amending_links(Path(a.src), DATA))
     elif a.cmd == "import-regulations":
         from . import regulations
         raw = Path(a.raw_dir)
