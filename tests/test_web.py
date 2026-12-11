@@ -254,3 +254,64 @@ def test_law_without_its_regulations_says_so(client):
     r = client.get("/law/new-law")
     assert "صدر هذا النظام حديثًا" in r.text and "مادة واحدة" in r.text
     assert "لم نجدها بعد" not in client.get("/law/labor-law").text  # it has its regulation
+
+
+def test_single_paragraph_judgment_splits_sections_and_links_arabic_indic_digits():
+    from saudi_laws.web import app as webapp, judgment as jud
+    one_line = (
+        "الوقائع: افتتحت الجلسة الأولى بحضور المدعي وطلب التعويض عن إنهاء عقده. "
+        "وعليه تقرر رفع الجلسة وبالله التوفيق . وفي جلسة أخرى حضر المدعي وقدم البينة ورفعت الجلسة "
+        "الأسباب: وبما أن إنهاء العقد تم دون سبب مشروع واستنادًا إلى المادة (٧٧) من نظام العمل "
+        "تنتهي الدائرة لما يلي نص الحكم: حكمت الدائرة بإلزام المدعى عليها بالتعويض."
+    )
+    blks = jud.blocks(one_line)
+    heads = [lab for kind, lab, _ in blks if kind == "head"]
+    assert heads == ["الوقائع", "الأسباب", "نص الحكم"]
+    secs = jud.sections(one_line)
+    assert [s["id"] for s in secs] == ["sec-facts", "sec-reasons", "sec-ruling"]
+    cites = [{"law": "labor-law", "num": "77", "law_title": "نظام العمل", "label": "المادة السابعة والسبعون",
+              "quote": "واستنادا إلى المادة (77) من نظام العمل تنتهي الدائرة"}]
+    html = str(webapp.jblocks(one_line, cites))
+    assert 'id="sec-facts"' in html and 'id="sec-reasons"' in html and 'id="sec-ruling"' in html
+    assert 'class="jsec jsec-ruling"' in html
+    assert '<a class="cite" href="/law/labor-law/77">' in html
+
+
+def test_api_article_preview_and_suggest(client):
+    r = client.get("/api/article/labor-law/77")
+    assert r.status_code == 200
+    d = r.json()
+    assert d["law"] == "labor-law" and d["num"] == "77" and d["auto_merged"] is True
+    assert d["status"] == "amended" and d["url"] == "/law/labor-law/77"
+    assert any("غير مشروع" in p for p in d["paragraphs"])
+    assert client.get("/api/article/labor-law/999").status_code == 404
+
+    s = client.get("/api/suggest", params={"q": "نظام العمل ٧٧"})
+    assert s.status_code == 200
+    sd = s.json()
+    assert sd["direct"] and sd["direct"]["url"] == "/law/labor-law/77"
+    s2 = client.get("/api/suggest", params={"q": "العمل"})
+    assert s2.status_code == 200 and any(x["url"] == "/law/labor-law" for x in s2.json()["laws"])
+
+
+def test_precedents_cites_same_law_and_paired_articles():
+    from saudi_laws.precedents import LawIndex, cites_in
+    idx = LawIndex.__new__(LawIndex)
+    idx.titles = [("نظام المرافعات الشرعيه", "sharia-proc"), ("نظام الاثبات", "evidence")]
+    idx.articles = {"sharia-proc": {"41", "57", "67"}, "evidence": {"21", "29", "93", "105"}}
+    idx.regulation = {}
+    sample = (
+        "وفق أحكام المادة (57 الفقرة 2) من نظام المرافعات الشرعية، واستناداً للمادة (67) من ذات النظام، "
+        "واستناداً للمادة (21) من نظام الاثبات، وفق المادة (29) من نظام الاثبات، "
+        "وفقًا لمنطوق المادة (93) والمادة (105) من ذات النظام."
+    )
+    found = [(c["law"], c["article"]) for c in cites_in(sample, idx)]
+    assert found == [
+        ("sharia-proc", "57"),
+        ("sharia-proc", "67"),
+        ("evidence", "21"),
+        ("evidence", "29"),
+        ("evidence", "93"),
+        ("evidence", "105"),
+    ]
+

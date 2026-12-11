@@ -41,6 +41,7 @@
       </section>
       <section class="kinds" aria-labelledby="h-k"><div class="sechead"><h2 id="h-k">تصفّح المكتبة</h2></div>
         <ul class="libl">
+          <li><a href="/laws"><strong>الأنظمة</strong><b>{{ counts.law|ar }}</b><span>الأنظمة السعودية بنصها الساري ومصدرها الرسمي في هيئة الخبراء.</span></a></li>
           <li><a href="/laws?kind=executive_regulation"><strong>اللوائح والقواعد</strong><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><span>كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.</span></a></li>
           <li><a href="/laws?kind=decision"><strong>القرارات والمراسيم</strong><b>{{ counts.get('decision',0)|ar }}</b><span>ما يملأ إحالات «يصدر الوزير» و«تحدد اللائحة».</span></a></li>
           <li><a href="/laws?kind=agreement"><strong>الاتفاقيات الدولية</strong><b>{{ counts.get('agreement',0)|ar }}</b><span>اتفاقيات ومذكرات تفاهم المملكة طرف فيها، ومراسيم الموافقة عليها.</span></a></li>
@@ -52,7 +53,7 @@
       <ul class="jfeed">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><b>{{ p.court }}</b><span class="jd">صدر {{ p.date_hijri|hijri }}</span>{% if p.law_title %}<span class="jl">استشهد بـ{{ p|lab }} من {{ p.law_title }}</span>{% endif %}</a></li>{% endfor %}</ul>
     </section>
   </div>
-  <section class="mcp" aria-labelledby="h-mcp" style="margin-top:0;margin-bottom:64px"><div><h2 id="h-mcp">اربطها بنموذج الذكاء الاصطناعي</h2><p>المنصة خادم MCP مجاني. يقرأ منها Claude وChatGPT وغيرهما المادة ومصدرها، بدل أن يكتبها من ذاكرته.</p></div><a class="btn sec" href="/connect">طريقة الربط</a></section>
+  <section class="mcp" aria-labelledby="h-mcp" style="margin-top:0;margin-bottom:64px"><div><h2 id="h-mcp">اربطها بنموذج الذكاء الاصطناعي</h2><p>المنصة خادم MCP مجاني. يقرأ منها Claude وChatGPT وغيرهما المادة ومصدرها، بدل أن يكتبها من ذاكرته.</p></div><a class="btn navy" href="/connect">طريقة الربط</a></section>
 </div>
 </main>
 {% endblock %}

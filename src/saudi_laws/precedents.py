@@ -29,10 +29,12 @@ PORTAL = "https://laws.moj.gov.sa/ar/JudicialDecisionsList/"   # + <courtType>/<
 API = "https://laws-gateway.moj.gov.sa/apis/legislations/v1/Judgements/get-details?id="
 _TAG = re.compile(r"<[^>]+>")
 _DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
-# «المادة (٣٠/١) من نظام …», «للمادة التاسعة عشر من اللائحة التنفيذية لنظام …», «المواد (1، 2) من النظام ذاته»
+# «المادة (٣٠/١) من نظام …», «للمادة التاسعة عشر من اللائحة التنفيذية لنظام …», «المواد (1، 2) من النظام ذاته», «المادة (93) والمادة (105) من ذات النظام»
 _CITE = re.compile(
-    r"(?:ال|لل|بال|وال|وبال|فال)?(?:مادة|مواد)\s*(?:رقم\s*)?(?P<nums>\([^)]{1,40}\)|[0-9]+(?:\s*/\s*[0-9]+)?|(?:\S+\s+){0,3}?\S+?)"
-    r"\s*(?:\S+\s*\(\s*[0-9]+\s*\)\s*)?من\s+(?P<law>(?:اللائحة|لائحة|النظام|نظام)[^\n.:؛\"(]{0,90})")
+    r"(?:ال|لل|بال|وال|وبال|فال)?(?:مادة|مواد)\s*(?:رقم\s*)?"
+    r"(?P<nums>(?:\([^)]{1,40}\)|[0-9]+(?:\s*/\s*[0-9]+)?|(?:\S+\s+){0,3}?\S+?)"
+    r"(?:\s*و\s*(?:ال|لل|بال)?مادة\s*(?:رقم\s*)?(?:\([^)]{1,40}\)|[0-9]+))*)"
+    r"\s*(?:\S+\s*\(\s*[0-9]+\s*\)\s*)?من\s+(?P<law>(?:اللائحة|لائحة|ذات\s+النظام|نفس\s+النظام|النظام|نظام)[^\n.:؛،,\"(]{0,90})")
 
 
 def _plain(h: str | None) -> str:
@@ -70,8 +72,8 @@ def _nums(s: str) -> list[str]:
         k = article_key(s)
         return [k] if k else []
     out = []
-    for part in re.split(r"[،,]|\s+و\s*", s):
-        m = re.match(r"\s*([0-9]+)", part)
+    for part in re.split(r"[،,]|\s+و\s*(?:(?:ال|لل|بال)?مادة\s*(?:رقم\s*)?)?", s):
+        m = re.match(r"\s*\(?\s*([0-9]+)", part)
         if m and m.group(1) not in out:
             out.append(m.group(1))
     return out
@@ -114,7 +116,7 @@ def cites_in(text: str, idx: LawIndex) -> list[dict]:
         target = m.group("law")
         n = normalize(target)
         reg = n.startswith(("اللائحه", "لائحه"))
-        if n.startswith("النظام"):
+        if n.startswith(("النظام", "ذات النظام", "نفس النظام")):
             slug = last_law
         else:
             rest = re.sub(r"^(اللائحة|لائحة)\s+التنفيذية\s+(ل|في\s+|من\s+)?", "", target) if reg else target

@@ -15,7 +15,15 @@
     {% if kind %}<input type="hidden" name="type" value="{{ kind }}">{% endif %}{% if law %}<input type="hidden" name="law" value="{{ law }}">{% endif %}
     <button class="btn" type="submit">ابحث</button>
   </form>
-  {% if law_title %}<p class="state" style="margin-bottom:16px">تعرض الأحكام التي استشهدت بـ{{ law_title }}. <a href="/judgments{% if kind %}?type={{ kind|url }}{% endif %}" style="margin-inline-start:6px">اعرض كل الأحكام</a></p>{% endif %}
+  {% if kind or law_title or q %}
+  <div class="activefilters" aria-label="التصفية النشطة">
+    <span>تصفية:</span>
+    {% if kind %}<a class="afchip" href="/judgments?{% if law %}law={{ law|url }}&{% endif %}{% if q %}q={{ q|url }}{% endif %}">قضايا {{ kind }} <span aria-hidden="true">×</span></a>{% endif %}
+    {% if law_title %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ law_title }} <span aria-hidden="true">×</span></a>{% endif %}
+    {% if q %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}{% endif %}">«{{ q }}» <span aria-hidden="true">×</span></a>{% endif %}
+    <a class="afclear" href="/judgments">مسح الكل</a>
+  </div>
+  {% endif %}
   {% if rows %}
   <ul class="jcards">{% for p in rows %}<li><a class="jcard" href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{% if p.case_type %}<span class="jtype">{{ p.case_type }}</span>{% endif %}{{ p.date_hijri|hijri }}</span></span>{% if law and p.quote %}<span class="jq">…{{ p.quote|truncate(200, True, '…') }}</span>{% elif p.summary %}<span class="jq">{{ p.summary|truncate(240, True, '…') }}</span>{% elif p.quote %}<span class="jq">…{{ p.quote|truncate(200, True, '…') }}</span>{% endif %}{% if p.law_title %}<span class="jl">من المواد التي استند إليها: {{ p|lab }} من {{ p.law_title }}</span>{% endif %}</a></li>{% endfor %}</ul>
   {% else %}<h2 style="font-size:21px">لم نجد أحكامًا بهذا البحث{% if kind %} في قضايا {{ kind }}{% endif %}</h2><p class="empty" style="margin-top:8px">جرّب كلمة أخرى، أو <a href="/judgments">اعرض كل الأحكام</a>.</p>{% endif %}

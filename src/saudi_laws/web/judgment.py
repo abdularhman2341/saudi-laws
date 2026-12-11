@@ -13,7 +13,70 @@ import re
 
 
 _HEAD = re.compile(r"^[\s.ـ\-–:]*(الوقائع|الأسباب|أسباب الحكم|نص الحكم|منطوق الحكم)\s*(?:[:：]\s*(.*)|)$")
+_INLINE_HEAD = re.compile(r"(?<=[\s.،؛:])(الوقائع|الأسباب|أسباب الحكم|نص الحكم|منطوق الحكم)\s*[:：]")
+_INLINE_SESSION = re.compile(
+    r"(?<=التوفيق[\s.])\s*(?=وفي جلسة\b|فلدي\s*أنا\b|ففي هذا اليوم\b)"
+    r"|(?<=[\s.])(?=وفي جلسة أخرى\b)"
+)
 _LABEL = re.compile(r"^([^:：]{2,25})\s*[:：]\s*(.*)$")
+
+_SEC_SLUGS = {
+    "الوقائع": "facts",
+    "الأسباب": "reasons",
+    "أسباب الحكم": "reasons",
+    "نص الحكم": "ruling",
+    "منطوق الحكم": "ruling",
+}
+
+
+def section_kind(label: str) -> str:
+    """Map a section heading to a semantic slug: facts, reasons, ruling, or ''."""
+    return _SEC_SLUGS.get(label.strip(), "")
+
+
+def _split_inline(line: str) -> list[str]:
+    """Split single-paragraph MoJ dumps at inline section headings and session transitions, preserving wording."""
+    if len(line) <= 100:
+        return [line]
+    # 1. Split before inline section heads («الأسباب:», «نص الحكم:», «منطوق الحكم:», «الوقائع:»)
+    chunks: list[str] = []
+    pos = 0
+    for m in _INLINE_HEAD.finditer(line):
+        if m.start() > pos:
+            part = line[pos:m.start()].strip()
+            if part:
+                chunks.append(part)
+            pos = m.start()
+    tail = line[pos:].strip()
+    if tail:
+        chunks.append(tail)
+
+    # 2. Split very long narrative paragraphs at court-session transitions
+    out: list[str] = []
+    for chunk in chunks:
+        if len(chunk) > 350:
+            parts = [p.strip() for p in _INLINE_SESSION.split(chunk) if p.strip()]
+            out.extend(parts)
+        else:
+            out.append(chunk)
+    return out
+
+
+def sections(text: str | None, prefix: str = "sec") -> list[dict]:
+    """Major section headings present in a judgment text, with stable anchor IDs."""
+    seen: dict[str, int] = {}
+    out: list[dict] = []
+    for kind, label, _ in blocks(text):
+        if kind != "head":
+            continue
+        sk = section_kind(label)
+        if not sk:
+            continue
+        n = seen.get(sk, 0) + 1
+        seen[sk] = n
+        sid = f"{prefix}-{sk}" if n == 1 else f"{prefix}-{sk}-{n}"
+        out.append({"id": sid, "kind": sk, "label": label})
+    return out
 
 
 def parts(p: dict) -> list[dict]:
@@ -51,21 +114,24 @@ def _lines(text: str | None) -> list[str]:
 def blocks(text: str | None) -> list[tuple[str, str, str]]:
     """(kind, label, body) per paragraph: kind is head (a section head), label (a party or field label) or p."""
     out: list[tuple[str, str, str]] = []
-    for line in _lines(text):
-        m = _HEAD.match(line)
-        if m:
-            out.append(("head", m.group(1), ""))
-            if (m.group(2) or "").strip():
-                out.append(("p", "", m.group(2).strip()))
-            continue
-        m = _LABEL.match(line)
-        if m and not re.search(r"[.،؛]", m.group(1)):
-            out.append(("label", m.group(1).strip(), m.group(2).strip()))
-            continue
-        if out and out[-1][0] == "label" and not out[-1][2] and len(line) < 160:
-            out[-1] = ("label", out[-1][1], line)   # «المدعي:» on one line, the name on the next
-            continue
-        out.append(("p", "", line))
+    for raw_line in _lines(text):
+        for line in _split_inline(raw_line):
+            m = _HEAD.match(line)
+            if m:
+                out.append(("head", m.group(1), ""))
+                rest = (m.group(2) or "").strip()
+                if rest:
+                    for sub in _split_inline(rest) if len(rest) > 350 else [rest]:
+                        out.append(("p", "", sub))
+                continue
+            m = _LABEL.match(line)
+            if m and not re.search(r"[.،؛]", m.group(1)):
+                out.append(("label", m.group(1).strip(), m.group(2).strip()))
+                continue
+            if out and out[-1][0] == "label" and not out[-1][2] and len(line) < 160:
+                out[-1] = ("label", out[-1][1], line)   # «المدعي:» on one line, the name on the next
+                continue
+            out.append(("p", "", line))
     return out
 
 

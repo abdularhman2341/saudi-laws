@@ -19,12 +19,12 @@ import os
 import re
 from functools import lru_cache
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 from starlette.requests import Request
-from starlette.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
+from starlette.responses import HTMLResponse, JSONResponse, PlainTextResponse, RedirectResponse, Response
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
@@ -486,28 +486,116 @@ async def article_page(request: Request):
 
 
 
-_CITE_AT = re.compile(r"(?:ال|لل|بال|وال|وبال|فال)?(?:مادة|مواد)\s")
+_CITE_AT_NORM = re.compile(r"(?:ال|لل|بال|وال|وبال|فال)?(?:ماده|مواد)\s+")
+_SAME_LAW_NORM = re.compile(r"من\s+(?:ذات\s+النظام|النظام\s+ذاته|نفس\s+النظام|النظام\s+نفسه)")
+
+
+def _cite_end_norm(norm_line: str, start: int, law_title: str) -> int:
+    """Find the end offset (in normalized text) of a statutory citation starting at `start`."""
+    end = None
+    nt = normalize(law_title or "").strip()
+    if nt:
+        pos = norm_line.find(nt, start)
+        if 0 <= pos < start + 180:
+            end = pos + len(nt)
+        else:
+            short = nt[5:] if nt.startswith("نظام ") and len(nt) > 10 else ""
+            if short:
+                pos = norm_line.find(short, start)
+                if 0 <= pos < start + 180:
+                    end = pos + len(short)
+    if end is None:
+        m_same = _SAME_LAW_NORM.search(norm_line, start, min(len(norm_line), start + 140))
+        if m_same:
+            end = m_same.end()
+    if end is None:
+        m_num = re.search(r"(?:\([^)]{1,30}\)|[0-9]+(?:\s*/\s*[0-9]+)?)", norm_line[start:start + 60])
+        end = start + m_num.end() if m_num else min(len(norm_line), start + 40)
+    # If another article mention starts before `end` (e.g., «المادة (93) والمادة (105) من ذات النظام»), stop before it
+    m_next = _CITE_AT_NORM.search(norm_line, start + 6, end)
+    if m_next:
+        end = m_next.start()
+        while end > start and norm_line[end - 1] in " ،,و":
+            end -= 1
+    return end
 
 
 def _cite_spans(line: str, cites: list[dict]) -> list[tuple[int, int, dict]]:
-    """Where in this paragraph each cited article is mentioned: the stored quote is the text around the mention
-    (120 characters before it), so the mention starts at the first «المادة» after that point."""
-    spans = []
+    """Where in this paragraph each cited article is mentioned.
+    Uses normalized matching so Arabic-Indic digits (٤١) and hamza variants (الاثبات/الإثبات)
+    match reliably against stored ASCII-normalized quotes and law titles."""
+    if not line or not cites:
+        return []
+    norm_line, idx_map = normalize_with_map(line)
+    if not norm_line or not idx_map:
+        return []
+
+    spans: list[tuple[int, int, dict]] = []
+
+    def add_norm_span(ns: int, ne: int, c: dict) -> bool:
+        if ns < 0 or ne <= ns or ne > len(idx_map):
+            return False
+        a = idx_map[ns]
+        b = idx_map[ne - 1] + 1
+        if a >= b:
+            return False
+        if any(sa < b and a < sb for sa, sb, _ in spans):
+            return False
+        spans.append((a, b, c))
+        return True
+
     for c in cites:
-        q = c.get("quote") or ""
-        if len(q) < 160:
+        matched = False
+        nq = normalize(c.get("quote") or "").strip()
+        # Pass 1: locate via normalized quote probe
+        if len(nq) >= 24:
+            probes = ([nq[95:155], nq[65:125], nq[30:90]] if len(nq) >= 155
+                      else [nq[:min(len(nq), 60)]])
+            for probe in probes:
+                if len(probe) < 16:
+                    continue
+                ni = norm_line.find(probe)
+                if ni < 0:
+                    continue
+                lo = max(0, ni - 20)
+                hi = min(len(norm_line), ni + len(probe) + 40)
+                num_s = str(c.get("num") or "").strip()
+                cand = None
+                for m in _CITE_AT_NORM.finditer(norm_line, lo, hi):
+                    if cand is None:
+                        cand = m
+                    if num_s and re.search(r"(?:^|[\s(/])" + re.escape(num_s) + r"(?:\b|\s|\)|/)", norm_line[m.end():m.end() + 24]):
+                        cand = m
+                        break
+                if cand:
+                    ne = _cite_end_norm(norm_line, cand.start(), c.get("law_title") or "")
+                    if add_norm_span(cand.start(), ne, c):
+                        matched = True
+                        break
+        if matched:
             continue
-        probe = q[100:160]
-        i = line.find(probe)
-        if i < 0:
+
+        # Pass 2: direct normalized match by article number/ordinal + law title
+        num = str(c.get("num") or "").strip()
+        nt = normalize(c.get("law_title") or "").strip()
+        if not num:
             continue
-        m = _CITE_AT.search(line, i + 10)
-        if not m or m.start() > i + 60:
-            continue
-        end = line.find(c.get("law_title") or "\x00", m.start())
-        end = end + len(c["law_title"]) if 0 <= end < m.start() + 160 else min(len(line), m.start() + 40)
-        if not any(a < end and m.start() < b for a, b, _ in spans):
-            spans.append((m.start(), end, c))
+        pat_parts = [re.escape(num)]
+        lab = normalize(c.get("label") or "").strip()
+        if lab.startswith("الماده "):
+            ord_word = lab[7:].strip()
+            if ord_word and ord_word != num:
+                pat_parts.append(re.escape(ord_word))
+        num_re = re.compile(
+            r"(?:ال|لل|بال|وال|وبال|فال)?(?:ماده|مواد)\s*(?:رقم\s*)?(?:\(\s*)?(?:" + "|".join(pat_parts) + r")(?:\b|\s|\)|/)"
+        )
+        for m in num_re.finditer(norm_line):
+            window = norm_line[m.start():min(len(norm_line), m.start() + 180)]
+            if (nt and nt in window) or _SAME_LAW_NORM.search(window):
+                ne = _cite_end_norm(norm_line, m.start(), c.get("law_title") or "")
+                if add_norm_span(m.start(), ne, c):
+                    break
+
     return sorted(spans, key=lambda x: x[0])
 
 
@@ -521,18 +609,32 @@ def _linked(line: str, cites: list[dict]) -> str:
     return "".join(html)
 
 
-def jblocks(text: str | None, cites: list[dict] | None = None) -> Markup:
-    """Judgment text → paragraphs (see judgment.blocks): «الوقائع»، «الأسباب»، «نص الحكم» and other short lines
-    ending with a colon are headings, a party label stays on one line with the name.
+def jblocks(text: str | None, cites: list[dict] | None = None, prefix: str = "sec") -> Markup:
+    """Judgment text → semantic sections and paragraphs (see judgment.blocks): «الوقائع»، «الأسباب»، «نص الحكم»
+    become anchored sections with headings even when published as a single paragraph.
     Mentions of the articles the judgment cites become links to those articles."""
-    out = []
+    out: list[str] = []
+    in_sec = False
+    seen: dict[str, int] = {}
     for kind, label, body in jud.blocks(text):
         if kind == "head" or (kind == "label" and not body and not jud.PARTY.match(label)):
-            out.append(f"<h3>{escape(label)}</h3>")
+            sk = jud.section_kind(label) if kind == "head" else ""
+            if sk:
+                if in_sec:
+                    out.append("</div>")
+                n = seen.get(sk, 0) + 1
+                seen[sk] = n
+                sid = f"{prefix}-{sk}" if n == 1 else f"{prefix}-{sk}-{n}"
+                out.append(f'<div class="jsec jsec-{sk}" id="{sid}"><h3>{escape(label)}</h3>')
+                in_sec = True
+            else:
+                out.append(f"<h3>{escape(label)}</h3>")
         elif kind == "label":
             out.append(f'<p><b class="jlab">{escape(label)}:</b>{" " + _linked(body, cites or []) if body else ""}</p>')
         else:
             out.append("<p>" + _linked(body, cites or []) + "</p>")
+    if in_sec:
+        out.append("</div>")
     return Markup("".join(out))
 
 
@@ -597,19 +699,103 @@ async def judgment_word(request: Request):
                              "Cache-Control": "public, max-age=600"})
 
 
+def _related_judgments(pid: str, cites: list[dict], limit: int = 3) -> list[dict]:
+    """Other published judgments sharing cited articles with this one."""
+    pairs = [(c["law"], c["num"]) for c in cites if c.get("law") and c.get("num")][:6]
+    if not pairs:
+        return []
+    conds = " OR ".join("(c.law=? AND c.num=?)" for _ in pairs)
+    args: list = [pid]
+    for law, num in pairs:
+        args.extend([law, num])
+    args.append(limit)
+    return SITE.rows(
+        f"""SELECT p.id, p.court, p.case_type, p.date_hijri, p.summary, count(*) AS shared
+            FROM precedent_cites c JOIN precedents p ON p.id=c.precedent
+            WHERE c.precedent != ? AND ({conds})
+            GROUP BY p.id ORDER BY shared DESC, p.date_hijri DESC LIMIT ?""",
+        args,
+    )
+
+
 async def judgment_page(request: Request):
     p = _precedent(request.path_params["pid"])
     if not p:
         return not_found(request, "الحكم")
     if p["id"] != request.path_params["pid"]:     # a duplicate dropped on reload: send to the copy kept
         return RedirectResponse(f"/judgment/{quote(p['id'])}", status_code=301)
+    cite_groups_map: dict[str, dict] = {}
     for c in p["cites"]:
         t = SITE.rows("SELECT title FROM laws WHERE slug=?", (c["law"],))
-        c["law_title"] = t[0]["title"] if t else c["law"]
+        c["law_title"] = quality.display_title(t[0]["title"]) if t else c["law"]
         if c["num"]:
             lab = SITE.rows("SELECT label FROM articles WHERE law=? AND num=?", (c["law"], c["num"]))
             c["label"] = lab[0]["label"] if lab else f"المادة {c['num']}"
-    return render(request, "judgment.html", p=p, copy_head="\n".join(judgment_header(p)), nav="judgments")
+        g = cite_groups_map.setdefault(c["law"], {"law": c["law"], "law_title": c["law_title"], "items": []})
+        g["items"].append(c)
+    secs = jud.sections(p.get("judgment_text"), "sec")
+    if p.get("appeal_text"):
+        secs.append({"id": "sec-appeal", "kind": "appeal", "label": "حكم الاستئناف"})
+    related = _related_judgments(p["id"], p["cites"])
+    return render(request, "judgment.html", p=p, copy_head="\n".join(judgment_header(p)),
+                  sections=secs, cite_groups=list(cite_groups_map.values()), related=related, nav="judgments")
+
+
+async def api_article_preview(request: Request):
+    """Lightweight JSON for inline statutory article quick-preview drawer."""
+    slug, num = request.path_params["slug"], request.path_params["num"]
+    if SITE.withheld.get(slug):
+        return JSONResponse({"error": "withheld"}, status_code=404)
+    a = SITE.store.get_article(slug, num)
+    if not a:
+        return JSONResponse({"error": "not_found"}, status_code=404)
+    law = SITE.law_meta(slug)
+    if not law:
+        return JSONResponse({"error": "not_found"}, status_code=404)
+    has_cur = bool(a.get("current_text") and a.get("consolidation") in CURRENT and a.get("consolidation") != "added")
+    gone = a.get("status") == "repealed" or a.get("consolidation") in ("repealed", "merged")
+    body = a["text"] if gone else (a["current_text"] if (has_cur or a.get("consolidation") == "added") else a["text"])
+    status_key = "repealed" if gone else ("amended" if (a.get("amendments") or a.get("consolidation") == "added") else "in_force")
+    status_label = "ملغاة" if gone else ("مضافة بتعديل" if a.get("consolidation") == "added" else ("معدّلة" if a.get("amendments") else "سارية"))
+    return JSONResponse({
+        "law": slug,
+        "law_title": law["title"],
+        "num": a["num"],
+        "label": article_label(a),
+        "status": status_key,
+        "status_label": status_label,
+        "auto_merged": has_cur,
+        "needs_review": bool(a.get("amendments") and not has_cur and not gone),
+        "paragraphs": split_paras(body),
+        "source_name": source_name(law.get("source_url")),
+        "precedents_total": a.get("precedents_total") or 0,
+        "url": f"/law/{quote(slug)}/{quote(str(a['num']))}",
+    }, headers={"Cache-Control": "public, max-age=600"})
+
+
+async def api_suggest(request: Request):
+    """Fast autocomplete suggestions for homepage and header search inputs."""
+    q = request.query_params.get("q", "").strip()[:100]
+    if len(q) < 2:
+        return JSONResponse({"direct": None, "laws": [], "q": q}, headers={"Cache-Control": "public, max-age=120"})
+    direct = None
+    target = direct_target(q)
+    if target:
+        parts = target.strip("/").split("/")
+        if len(parts) == 3 and parts[0] == "law":
+            slug, num = unquote(parts[1]), unquote(parts[2])
+            law = SITE.law_meta(slug)
+            art = SITE.rows("SELECT num, label FROM articles WHERE law=? AND num=?", (slug, num))
+            if law and art:
+                direct = {"url": target, "title": f"{article_label(art[0])} — {law['title']}", "meta": "انتقال مباشر للمادة"}
+    cands = [t for t in law_candidates(q) if not t.get("withheld")][:5]
+    laws = [{
+        "url": f"/law/{quote(t['slug'])}",
+        "title": t["title"],
+        "kind": KIND_LABEL.get(t["kind"], t["kind"]),
+        "meta": count_noun(int(t["n"] or 0), "مادة واحدة", "مادتان", "مواد", "مادة"),
+    } for t in cands]
+    return JSONResponse({"direct": direct, "laws": laws, "q": q}, headers={"Cache-Control": "public, max-age=120"})
 
 
 async def article_judgments(request: Request):
@@ -846,6 +1032,8 @@ def web_routes() -> list:
         Route("/", home), Route("/laws", laws_index), Route("/search", search),
         Route("/law/{slug}", law_page), Route("/law/{slug}/{num}", article_page),
         Route("/law/{slug}/{num}/judgments", article_judgments),
+        Route("/api/article/{slug}/{num}", api_article_preview),
+        Route("/api/suggest", api_suggest),
         Route("/judgment/{pid}", judgment_page), Route("/judgment/{pid}/download", judgment_download), Route("/judgment/{pid}/word", judgment_word), Route("/judgments", judgments_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
