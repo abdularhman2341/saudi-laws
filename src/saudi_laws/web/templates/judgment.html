@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}حكم {{ p.court }} {{ p.date_hijri|hijri }} · الأنظمة السعودية{% endblock %}
-{% block desc %}حكم {{ p.court }} الصادر {{ p.date_hijri|hijri }}، بنصه الكامل ورابط مصدره في منصة الأحكام القضائية بوزارة العدل، والمواد التي استشهد بها.{% endblock %}
+{% block desc %}حكم {{ p.court }} الصادر {{ p.date_hijri|hijri }}، بنصه الكامل ورابط مصدره في {{ src.desc }}، والمواد التي استشهد بها.{% endblock %}
 {% block reportq %}?page={{ request.url.path|url }}{% endblock %}
 {% block body %}
 <div class="jhead"><div class="container">
@@ -12,8 +12,9 @@
     {% if p.judgment_no %}<div><dt>رقم الحكم</dt><dd>{{ p.judgment_no|ar }}</dd></div>{% endif %}
     {% if p.case_no and p.case_no != p.judgment_no %}<div><dt>رقم القضية</dt><dd>{{ p.case_no|ar }}</dd></div>{% endif %}
     <div><dt>الاستئناف</dt><dd>{% if p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>
-    <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">وزارة العدل</a>{% else %}وزارة العدل{% endif %}</dd></div>
+    <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }}</a>{% else %}{{ src.org }}{% endif %}</dd></div>
   </dl>
+  {% if deduped %}<p class="state" style="margin-top:12px">نُظّف تكرارٌ واردٌ في النص المنشور بالمصدر لتسهيل القراءة، والنص الأصلي كاملًا متاح في رابط المصدر.</p>{% endif %}
   {% if p.listed_as %}<p class="lawmeta jlisted">تعرضه منصة وزارة العدل تحت «{{ p.listed_as }}»، ونص الحكم نفسه يدل على أنه قضية {{ p.case_type }}، فصنّفناه بحسب نصه.</p>{% endif %}
 </div></div>
 <div class="container jlayout" id="jlayout">
@@ -39,7 +40,7 @@
       <h2 class="jpart">{% if p.appeal_text %}الحكم الابتدائي{% else %}صك الحكم{% endif %}</h2>
       <div class="sheet"><div class="text" id="jbody">{{ p.judgment_text|jblocks(p.cites) }}</div></div>
       {% if p.appeal_text %}<h2 class="jpart" id="sec-appeal">حكم الاستئناف</h2><div class="sheet"><div class="text" id="jappeal">{{ p.appeal_text|jblocks(p.cites, 'app') }}</div></div>{% endif %}
-      <p class="lawmeta" style="margin-top:16px">المواد المظللة في النص روابط إلى نصها في المنصة (اضغط عليها لمعاينة نص المادة دون مغادرة الحكم). النص كما نشرته منصة الأحكام القضائية بوزارة العدل، وأسماء الأطراف محجوبة في المصدر. للاطلاع وليس استشارة قانونية.</p>
+      <p class="lawmeta" style="margin-top:16px">المواد المظللة في النص روابط إلى نصها في المنصة (اضغط عليها لمعاينة نص المادة دون مغادرة الحكم). النص منشور في {{ src.desc }}، وأسماء الأطراف محجوبة في المصدر. للاطلاع وليس استشارة قانونية.</p>
     {% else %}
       <p class="state">لم نحفظ نص هذا الحكم بعد. نعرض المواضع التي يستشهد فيها بمواد الأنظمة، والنص الكامل في مصدره.</p>
       {% for c in p.cites %}{% if c.quote %}<div class="sheet"><p class="lawmeta">{% if c.num %}{{ c|lab }} من {% endif %}{{ c.law_title }}</p><div class="text"><p>…{{ c.quote }}…</p></div></div>{% endif %}{% endfor %}
@@ -53,7 +54,7 @@
       <a class="btn sec" href="/judgment/{{ p.id|url }}/download" download><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lg">نزّله ملفًا نصيًا</span><span class="sh">نص</span></a>
       <button class="btn sec" type="button" id="jprint"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="lg">اطبعه أو احفظه بصيغة PDF</span><span class="sh">اطبع</span></button>
       {% endif %}
-      {% if p.portal_url or p.source_url %}<a class="btn sec{% if not p.judgment_text %} wide{% endif %}" href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lg">الحكم في منصة وزارة العدل</span><span class="sh">المصدر</span></a>{% endif %}
+      {% if p.portal_url or p.source_url %}<a class="btn sec{% if not p.judgment_text %} wide{% endif %}" href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="lg">{{ src.btn }}</span><span class="sh">المصدر</span></a>{% endif %}
       <span class="copied" id="jcopied" role="status" aria-live="polite"></span>
     </div>
     {% if p.cites %}
@@ -110,10 +111,10 @@
 </dialog>
 {% if p.judgment_text %}<textarea id="jcopy" hidden>{{ copy_head }}
 
-{{ p.judgment_text }}{% if p.appeal_text %}
+{{ copy_body }}{% if copy_appeal %}
 
 حكم الاستئناف
 
-{{ p.appeal_text }}{% endif %}</textarea>{% endif %}
+{{ copy_appeal }}{% endif %}</textarea>{% endif %}
 {% endblock %}
 {% block scripts %}<script src="/static/judgment.js?v=2" defer></script>{% endblock %}

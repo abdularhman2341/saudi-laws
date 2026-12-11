@@ -343,3 +343,28 @@ def test_clean_titles_diff_faceted_judgments_and_unified_search(client):
     assert "من الأحكام القضائية" in sr and "/judgment/moj-3" in sr
 
 
+def test_judgment_deduplication_and_bog_source():
+    from saudi_laws.web import judgment as jud
+    from saudi_laws import bog
+
+    # Reproduces moj-4630775946: المرافعة duplicates الوقائع AND entire judgment doubles after «رد الدعوى.»
+    facts = "استنادًا إلى قرار المجلس الأعلى للقضاء بشأن الجلسات عن بعد حضر المدعي وكالة وادعى بوجود أجور ساعات إضافية بقيمة كبيرة."
+    reasons = "فبناء على ما تقدم من وقائع الدعوى وبعد الاطلاع على الأوراق والمادة السادسة والثلاثين من نظام العمل تنتهي الدائرة إلى رفض الدعوى."
+    dup_text = (
+        f"المرافعة:\n{facts}\nالوقائع:\n{facts}\nالأسباب:\n{reasons}\nالحكم:\nرد الدعوى."
+        f"المرافعة:\n{facts}\nالوقائع:\n{facts}\nالأسباب:\n{reasons}\nالحكم:\nرد الدعوى."
+    )
+    blks, removed = jud.blocks_with_info(dup_text)
+    assert removed is True
+    heads = [lab for kind, lab, _ in blks if kind == "head"]
+    assert heads == ["الوقائع", "الأسباب", "الحكم"]
+    assert sum(1 for _, _, b in blks if "ساعات إضافية" in b) == 1
+
+    # BOG cleaner fixes Adobe/AxT font tooth & ligature artifacts cleanly
+    assert bog.clean_bog_line("اخت|صا8ص املحكمة لاإدارية 9ِ ضدَّ الق¦ضية ال{شكلية اال6ستئناف") != ""
+    assert "القضية" in bog.clean_bog_line("الق¦ضية")
+    assert "الإدارية" in bog.clean_bog_line("المحكمة لاإدارية")
+    assert "الاستئناف" in bog.clean_bog_line("الا6ستئناف")
+
+
+

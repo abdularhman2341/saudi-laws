@@ -217,6 +217,7 @@ def source_name(url: str | None) -> str:
     for host, name in (("boe.gov.sa", "هيئة الخبراء بمجلس الوزراء"), ("uqn.gov.sa", "جريدة أم القرى"),
                        ("ncar.gov.sa", "المركز الوطني للوثائق والمحفوظات"), ("hrsd.gov.sa", "وزارة الموارد البشرية"),
                        ("mc.gov.sa", "وزارة التجارة"), ("qadha.org.sa", "مركز قضاء"), ("moj.gov.sa", "وزارة العدل"),
+                       ("bog.gov.sa", "ديوان المظالم"),
                        ("momah.gov.sa", "وزارة البلديات والإسكان"), ("moh.gov.sa", "وزارة الصحة"),
                        ("sama.gov.sa", "البنك المركزي السعودي"), ("saso.gov.sa", "هيئة المواصفات والمقاييس")):
         if host in u:
@@ -291,7 +292,7 @@ async def home(request: Request):
 
 
 def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = "",
-                     year: str = "", city: str = "", appeal: bool = False) -> tuple[str, str, list]:
+                     year: str = "", city: str = "", appeal: bool = False, source: str = "") -> tuple[str, str, list]:
     args: list = []
     lawf = ""
     where = " WHERE 1=1"
@@ -305,6 +306,9 @@ def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = ""
     if level:
         where += " AND p.level=?"
         args.append(level)
+    if source in ("moj", "bog"):
+        where += " AND p.id LIKE ?"
+        args.append(f"{source}-%")
     if year and re.fullmatch(r"1[34]\d\d", year):
         where += " AND p.date_hijri LIKE ?"
         args.append(f"{year}%")
@@ -320,9 +324,9 @@ def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = ""
 
 
 def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset: int = 0,
-                     level: str = "", year: str = "", city: str = "", appeal: bool = False) -> list[dict]:
+                     level: str = "", year: str = "", city: str = "", appeal: bool = False, source: str = "") -> list[dict]:
     """Newest judgments, each with the first article it cites (if any), level, appeal flag, and opening facts."""
-    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal)
+    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source)
     sql = f"""SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri, c.law, c.num, c.quote,
                      l.title AS law_title, a.label,
                      EXISTS (SELECT 1 FROM precedent_texts pt WHERE pt.id=p.id AND length(pt.appeal) > 10) AS has_appeal
@@ -340,10 +344,10 @@ def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset:
 
 
 def count_judgments(kind: str = "", law: str = "", q: str = "", level: str = "",
-                    year: str = "", city: str = "", appeal: bool = False) -> int:
-    if not any([kind, law, q, level, year, city, appeal]):
+                    year: str = "", city: str = "", appeal: bool = False, source: str = "") -> int:
+    if not any([kind, law, q, level, year, city, appeal, source]):
         return case_type_counts().get("", 0)
-    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal)
+    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source)
     sql = f"""SELECT count(*) n FROM precedents p
               LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
               {where}"""
@@ -382,7 +386,8 @@ def judgment_facets() -> dict:
             if c and len(c) <= 24:
                 city_counts[c] = city_counts.get(c, 0) + r["n"]
         cities = [c for c, _ in sorted(city_counts.items(), key=lambda x: -x[1])[:15]]
-        _jfacets = {"levels": levels, "years": years, "cities": cities}
+        has_bog = bool(SITE.rows("SELECT 1 FROM precedents WHERE id LIKE 'bog-%' LIMIT 1"))
+        _jfacets = {"levels": levels, "years": years, "cities": cities, "has_bog": has_bog}
     return _jfacets
 
 
@@ -397,11 +402,14 @@ async def judgments_index(request: Request):
     level = request.query_params.get("level", "").strip()[:30]
     year = request.query_params.get("year", "").strip()[:4]
     city = request.query_params.get("city", "").strip()[:30]
+    source = request.query_params.get("source", "").strip()
+    if source not in ("moj", "bog"):
+        source = ""
     appeal = request.query_params.get("appeal", "") in ("1", "true", "yes")
     q = request.query_params.get("q", "").strip()[:100]
     page = max(1, int(request.query_params.get("page", "1") or 1))
-    rows = recent_judgments(30, kind, law, q, (page - 1) * 30, level=level, year=year, city=city, appeal=appeal)
-    filtered_total = count_judgments(kind, law, q, level=level, year=year, city=city, appeal=appeal)
+    rows = recent_judgments(30, kind, law, q, (page - 1) * 30, level=level, year=year, city=city, appeal=appeal, source=source)
+    filtered_total = count_judgments(kind, law, q, level=level, year=year, city=city, appeal=appeal, source=source)
     top_laws = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
                             GROUP BY c.law ORDER BY n DESC LIMIT 8""")
     for tl in top_laws:
@@ -411,7 +419,7 @@ async def judgments_index(request: Request):
     tabs = [("", "كل الأحكام", counts.get("", 0))] + [(t, t, counts[t]) for t in CASE_TYPES if counts.get(t)]
     facets = judgment_facets()
     return render(request, "judgments_index.html", rows=rows, total=counts[""], filtered_total=filtered_total,
-                  kind=kind, law=law, law_title=law_title, level=level, year=year, city=city, appeal=appeal,
+                  kind=kind, law=law, law_title=law_title, level=level, year=year, city=city, source=source, appeal=appeal,
                   q=q, page=page, top_laws=top_laws, tabs=tabs, facets=facets, nav="judgments")
 
 
@@ -803,23 +811,41 @@ def judgment_header(p: dict) -> list[str]:
     return lines
 
 
+def _judgment_source(p: dict) -> dict:
+    if (p.get("id") or "").startswith("bog-") or "bog.gov.sa" in (p.get("source_url") or ""):
+        return {
+            "org": "ديوان المظالم",
+            "btn": "الحكم في بوابة ديوان المظالم",
+            "desc": "مدونة الأحكام والمبادئ بديوان المظالم",
+        }
+    return {
+        "org": "وزارة العدل",
+        "btn": "الحكم في منصة وزارة العدل",
+        "desc": "منصة الأحكام القضائية بوزارة العدل",
+    }
+
+
 async def judgment_download(request: Request):
     p = _precedent(request.path_params["pid"])
     if not p or not p.get("judgment_text"):
         return not_found(request, "الحكم")
-    body = "\n".join(judgment_header(p)) + "\n\n" + p["judgment_text"]
-    if p.get("appeal_text"):
-        body += "\n\nحكم الاستئناف\n\n" + p["appeal_text"]
-    body += "\n\n(نُشر هذا الحكم في منصة الأحكام القضائية بوزارة العدل. نُقل عن الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
-    name = f"judgment-{p.get('judgment_no') or 'moj'}.txt"
+    appeal_clean, _ = jud.dedupe_appeal(p.get("judgment_text"), p.get("appeal_text"))
+    body = "\n".join(judgment_header(p)) + "\n\n" + jud.clean_text(p["judgment_text"])
+    if appeal_clean:
+        body += "\n\nحكم الاستئناف\n\n" + jud.clean_text(appeal_clean)
+    src = _judgment_source(p)
+    body += f"\n\n(نُشر هذا الحكم في {src['desc']}. نُقل عن الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
+    name = f"judgment-{p.get('judgment_no') or p['id']}.txt"
     return Response(body.encode("utf-8"), media_type="text/plain; charset=utf-8",
-                    headers={"Content-Disposition": f'attachment; filename="{name}"', "Cache-Control": "public, max-age=600"})
+                    headers={"Content-Disposition": f'attachment; filename="{quote(name)}"', "Cache-Control": "public, max-age=600"})
 
 
 async def judgment_word(request: Request):
     p = _precedent(request.path_params["pid"])
     if not p or not p.get("judgment_text"):
         return not_found(request, "الحكم")
+    appeal_clean, _ = jud.dedupe_appeal(p.get("judgment_text"), p.get("appeal_text"))
+    p["appeal_text"] = appeal_clean
     for c in p["cites"]:
         t = SITE.rows("SELECT title FROM laws WHERE slug=?", (c["law"],))
         c["law_title"] = quality.display_title(t[0]["title"]) if t else c["law"]
@@ -861,6 +887,11 @@ async def judgment_page(request: Request):
         return not_found(request, "الحكم")
     if p["id"] != request.path_params["pid"]:     # a duplicate dropped on reload: send to the copy kept
         return RedirectResponse(f"/judgment/{quote(p['id'])}", status_code=301)
+    appeal_clean, app_dup = jud.dedupe_appeal(p.get("judgment_text"), p.get("appeal_text"))
+    p["appeal_text"] = appeal_clean
+    _, j_dup = jud.blocks_with_info(p.get("judgment_text"))
+    _, a_dup = jud.blocks_with_info(p.get("appeal_text"))
+    deduped = bool(j_dup or a_dup or app_dup)
     cite_groups_map: dict[str, dict] = {}
     for c in p["cites"]:
         t = SITE.rows("SELECT title FROM laws WHERE slug=?", (c["law"],))
@@ -874,7 +905,10 @@ async def judgment_page(request: Request):
     if p.get("appeal_text"):
         secs.append({"id": "sec-appeal", "kind": "appeal", "label": "حكم الاستئناف"})
     related = _related_judgments(p["id"], p["cites"])
+    copy_body = jud.clean_text(p["judgment_text"]) if p.get("judgment_text") else ""
+    copy_appeal = jud.clean_text(p["appeal_text"]) if p.get("appeal_text") else ""
     return render(request, "judgment.html", p=p, copy_head="\n".join(judgment_header(p)),
+                  copy_body=copy_body, copy_appeal=copy_appeal, deduped=deduped, src=_judgment_source(p),
                   sections=secs, cite_groups=list(cite_groups_map.values()), related=related, nav="judgments")
 
 

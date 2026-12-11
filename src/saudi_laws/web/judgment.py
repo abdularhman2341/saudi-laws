@@ -11,9 +11,14 @@ from __future__ import annotations
 import io
 import re
 
+from ..normalize import search_key
 
-_HEAD = re.compile(r"^[\s.ـ\-–:]*(الوقائع|الأسباب|أسباب الحكم|نص الحكم|منطوق الحكم)\s*(?:[:：]\s*(.*)|)$")
-_INLINE_HEAD = re.compile(r"(?<=[\s.،؛:])(الوقائع|الأسباب|أسباب الحكم|نص الحكم|منطوق الحكم)\s*[:：]")
+
+_HEAD = re.compile(r"^[\s.ـ\-–:]*(المرافعة|الوقائع|الأسباب|أسباب الحكم|الحكم|نص الحكم|منطوق الحكم)\s*(?:[:：]\s*(.*)|)$")
+_INLINE_HEAD = re.compile(
+    r"(?<=[\s.،؛:])(المرافعة|الوقائع|الأسباب|أسباب الحكم|نص الحكم|منطوق الحكم)\s*[:：]"
+    r"|(?<=[.])\s*(الحكم)\s*[:：]"
+)
 _INLINE_SESSION = re.compile(
     r"(?<=التوفيق[\s.])\s*(?=وفي جلسة\b|فلدي\s*أنا\b|ففي هذا اليوم\b)"
     r"|(?<=[\s.])(?=وفي جلسة أخرى\b)"
@@ -21,9 +26,11 @@ _INLINE_SESSION = re.compile(
 _LABEL = re.compile(r"^([^:：]{2,25})\s*[:：]\s*(.*)$")
 
 _SEC_SLUGS = {
+    "المرافعة": "facts",
     "الوقائع": "facts",
     "الأسباب": "reasons",
     "أسباب الحكم": "reasons",
+    "الحكم": "ruling",
     "نص الحكم": "ruling",
     "منطوق الحكم": "ruling",
 }
@@ -36,9 +43,9 @@ def section_kind(label: str) -> str:
 
 def _split_inline(line: str) -> list[str]:
     """Split single-paragraph MoJ dumps at inline section headings and session transitions, preserving wording."""
-    if len(line) <= 100:
+    if len(line) <= 10:
         return [line]
-    # 1. Split before inline section heads («الأسباب:», «نص الحكم:», «منطوق الحكم:», «الوقائع:»)
+    # 1. Split before inline section heads («المرافعة:», «الوقائع:», «الأسباب:», «نص الحكم:», «منطوق الحكم:», «.الحكم:»)
     chunks: list[str] = []
     pos = 0
     for m in _INLINE_HEAD.finditer(line):
@@ -60,6 +67,121 @@ def _split_inline(line: str) -> list[str]:
         else:
             out.append(chunk)
     return out
+
+
+def _sec_body_key(items: list[tuple[str, str, str]]) -> str:
+    return search_key(" ".join(f"{l} {b}" for _, l, b in items))
+
+
+def _dedupe_blocks(raw: list[tuple[str, str, str]]) -> tuple[list[tuple[str, str, str]], bool]:
+    """Remove source-level duplicate sections (e.g. MoJ repeating «المرافعة» verbatim as «الوقائع»,
+    or concatenating the whole judgment twice back-to-back)."""
+    if not raw:
+        return raw, False
+    # Group into sections keyed by leading head
+    groups: list[tuple[tuple[str, str, str] | None, list[tuple[str, str, str]]]] = []
+    cur_head: tuple[str, str, str] | None = None
+    cur_items: list[tuple[str, str, str]] = []
+    for item in raw:
+        if item[0] == "head":
+            if cur_head is not None or cur_items:
+                groups.append((cur_head, cur_items))
+            cur_head = item
+            cur_items = []
+        else:
+            cur_items.append(item)
+    if cur_head is not None or cur_items:
+        groups.append((cur_head, cur_items))
+
+    removed = False
+    # Pass 1: drop redundant «المرافعة» immediately followed by identical «الوقائع»
+    step1: list[tuple[tuple[str, str, str] | None, list[tuple[str, str, str]]]] = []
+    i = 0
+    while i < len(groups):
+        hd, items = groups[i]
+        if (hd and hd[1] == "المرافعة" and i + 1 < len(groups)
+                and groups[i + 1][0] and groups[i + 1][0][1] == "الوقائع"):
+            k1 = _sec_body_key(items)
+            k2 = _sec_body_key(groups[i + 1][1])
+            if len(k1) > 60 and (k1 == k2 or k1[:160] == k2[:160] or k1 in k2 or k2 in k1):
+                removed = True
+                i += 1
+                continue
+        step1.append((hd, items))
+        i += 1
+
+    # Pass 2: drop exact/near-duplicate repeated sections (e.g. entire judgment doubled in source)
+    seen_sigs: set[tuple[str, str]] = set()
+    kept: list[tuple[str, str, str]] = []
+    for hd, items in step1:
+        k = _sec_body_key(items)
+        sk = section_kind(hd[1]) if hd else ""
+        if sk and k:
+            sig = (sk, k[:180])
+            if sig in seen_sigs and (len(k) > 80 or sk == "ruling"):
+                removed = True
+                continue
+            seen_sigs.add(sig)
+        if hd is not None:
+            kept.append(hd)
+        kept.extend(items)
+
+    return kept, removed
+
+
+def dedupe_appeal(judgment_text: str | None, appeal_text: str | None) -> tuple[str | None, bool]:
+    """Suppress appeal_text if the source accidentally pasted the identical first-instance judgment into appeal."""
+    if not appeal_text or not judgment_text:
+        return appeal_text, False
+    kj = search_key(judgment_text)
+    ka = search_key(appeal_text)
+    if len(ka) > 80 and (ka == kj or ka in kj):
+        return None, True
+    return appeal_text, False
+
+
+def blocks_with_info(text: str | None) -> tuple[list[tuple[str, str, str]], bool]:
+    """Return (deduplicated_blocks, had_source_duplicates)."""
+    raw: list[tuple[str, str, str]] = []
+    for raw_line in _lines(text):
+        for line in _split_inline(raw_line):
+            m = _HEAD.match(line)
+            if m:
+                raw.append(("head", m.group(1), ""))
+                rest = (m.group(2) or "").strip()
+                if rest:
+                    for sub in _split_inline(rest) if len(rest) > 10 else [rest]:
+                        m2 = _HEAD.match(sub)
+                        if m2:
+                            raw.append(("head", m2.group(1), ""))
+                            r2 = (m2.group(2) or "").strip()
+                            if r2:
+                                raw.append(("p", "", r2))
+                        else:
+                            raw.append(("p", "", sub))
+                continue
+            m = _LABEL.match(line)
+            if m and not re.search(r"[.،؛]", m.group(1)):
+                raw.append(("label", m.group(1).strip(), m.group(2).strip()))
+                continue
+            if raw and raw[-1][0] == "label" and not raw[-1][2] and len(line) < 160:
+                raw[-1] = ("label", raw[-1][1], line)   # «المدعي:» on one line, the name on the next
+                continue
+            raw.append(("p", "", line))
+    return _dedupe_blocks(raw)
+
+
+def clean_text(text: str | None) -> str:
+    """Plain deduplicated text suitable for copy/download."""
+    out = []
+    for kind, label, body in blocks(text):
+        if kind == "head":
+            out.append(f"{label}:")
+        elif kind == "label":
+            out.append(f"{label}: {body}".strip())
+        else:
+            out.append(body)
+    return "\n\n".join(out)
 
 
 def sections(text: str | None, prefix: str = "sec") -> list[dict]:
@@ -113,26 +235,8 @@ def _lines(text: str | None) -> list[str]:
 
 def blocks(text: str | None) -> list[tuple[str, str, str]]:
     """(kind, label, body) per paragraph: kind is head (a section head), label (a party or field label) or p."""
-    out: list[tuple[str, str, str]] = []
-    for raw_line in _lines(text):
-        for line in _split_inline(raw_line):
-            m = _HEAD.match(line)
-            if m:
-                out.append(("head", m.group(1), ""))
-                rest = (m.group(2) or "").strip()
-                if rest:
-                    for sub in _split_inline(rest) if len(rest) > 350 else [rest]:
-                        out.append(("p", "", sub))
-                continue
-            m = _LABEL.match(line)
-            if m and not re.search(r"[.،؛]", m.group(1)):
-                out.append(("label", m.group(1).strip(), m.group(2).strip()))
-                continue
-            if out and out[-1][0] == "label" and not out[-1][2] and len(line) < 160:
-                out[-1] = ("label", out[-1][1], line)   # «المدعي:» on one line, the name on the next
-                continue
-            out.append(("p", "", line))
-    return out
+    blks, _ = blocks_with_info(text)
+    return blks
 
 
 def citation(p: dict, hijri, ar=str) -> str:

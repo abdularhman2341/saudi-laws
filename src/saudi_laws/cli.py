@@ -151,6 +151,8 @@ def main() -> None:
     r.add_argument("dir"); r.add_argument("--skip", nargs="*", default=[])
     sub.add_parser("split-missed-headings", help="split article headings the first regulation fetcher missed («المادة الثامنة»)")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
+    ib = sub.add_parser("import-bog", help="Board of Grievances (ديوان المظالم) compendia folder → data/precedents/bog-*.jsonl")
+    ib.add_argument("dir")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
     a = ap.parse_args()
     if a.cmd == "fetch-boe":
@@ -206,6 +208,9 @@ def main() -> None:
     elif a.cmd == "import-committees":
         from . import precedents
         print(precedents.import_committees(Path(a.dir), DATA))
+    elif a.cmd == "import-bog":
+        from . import bog
+        print(bog.import_bog(Path(a.dir), DATA))
     elif a.cmd == "import-qadha-dir":
         mp = json.loads((Path(a.dir) / "_map.json").read_text(encoding="utf-8"))
         for pdf in mp:
