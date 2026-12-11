@@ -367,4 +367,79 @@ def test_judgment_deduplication_and_bog_source():
     assert "الاستئناف" in bog.clean_bog_line("الا6ستئناف")
 
 
+def test_amendment_decision_linking_and_preview(tmp_path):
+    from saudi_laws.amendrefs import decision_keys, refs
+    from saudi_laws.store import SCHEMA, _amendment_refs
+    from saudi_laws.web.app import create_app
+
+    # 1. Regex parsing: colons after date, diacritics, and Royal Orders
+    r_col = refs("تم تعديل هذه المادة بموجب المرسوم الملكي رقم: (م / 69) وتاريخ: 6/ 11/ 1437هـ")
+    assert r_col and (r_col[0]["kind"], r_col[0]["number"], r_col[0]["year"]) == ("rd", "69", "1437")
+    r_ro = refs("عدلت بموجب الأمر الملكي رقم (أ/76) وتاريخ 1447/2/10هـ")
+    assert r_ro and (r_ro[0]["kind"], r_ro[0]["number"], r_ro[0]["year"]) == ("ro", "76", "1447")
+
+    # 2. UQN subject-titled decision with shadda+fatha on «إنَّ مجلس الوزراء» matches,
+    #    and UQN decision mentioning an older amended decree in instruments does NOT mislink
+    uqn_text = "قرار رقم (143) وتاريخ 18 /02/ 1447هـ\nإنَّ مجلس الوزراء\nيقرر:\nأولاً: حذف المادة (السابعة)."
+    assert ("cm", "143", "1447") in decision_keys(
+        "decision-uqn-old-259447f246", "تعديل تنظيم الهيئة السعودية للمحامين",
+        '["2025-08-22"]', "1447/02/28", uqn_text,
+    )
+    old_dec_keys = decision_keys(
+        "decision-uqn-old-22b7bc39b2",
+        "تعديل الفقرة (5) من المرسوم الملكي رقم (م/43) وتاريخ 29/11/1377هـ",
+        '["رقم م/43", "2022-06-17"]', "1443/11/18",
+        "قرار رقم (608) وتاريخ 08 /11/ 1443هـ\nإن مجلس الوزراء يقرر تعديل المرسوم.",
+    )
+    assert ("cm", "608", "1443") in old_dec_keys
+    assert ("rd", "43", "1443") not in old_dec_keys
+
+    # 3. End-to-end DB + web rendering: prefers clean UQN over OCR NCAR, renders repeal banner + inline preview + reverse link
+    db_path = tmp_path / "amend.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("sba-org", "تنظيم الهيئة السعودية للمحامين", "law", None, "ساري", "1436/07/08", None,
+                "[]", None, "https://laws.boe.gov.sa/sba", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("sba-org", "7", 1, "المادة السابعة", "نص المادة السابعة الأصلي قبل الحذف.", 1, "repealed",
+                json.dumps(["حُذفت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ."], ensure_ascii=False),
+                None, "repealed"))
+    # OCR duplicate (reg-ncar) AND clean digital UQN version of the exact same decision
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("reg-ncar-dec-143-1447", "حذف المادة (7) من تنظيم المحامين", "decision", None, "ساري", "1447/02/18", None,
+                '["رقم 143"]', None, "https://ncar.gov.sa/x", None, "2026-12-04", "(OCR)"))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("reg-ncar-dec-143-1447", "1", 1, "نص القرار", "إن مجلس الوزراء\u200e يقرر حذف المادة السابعة.", 0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("decision-uqn-old-259447f246", "تعديل تنظيم الهيئة السعودية للمحامين", "decision", None, "ساري", "1447/02/28", None,
+                '["2025-08-22"]', None, "https://www.uqn.gov.sa/details?p=27367", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("decision-uqn-old-259447f246", "1", 1, "نص القرار", uqn_text, 0, "in_force", "[]", None, "original"))
+    _amendment_refs(db)
+    db.commit()
+    target = db.execute("SELECT target FROM amendment_refs WHERE law='sba-org' AND num='7'").fetchone()[0]
+    db.close()
+    assert target == "decision-uqn-old-259447f246"
+
+    import os
+    old_db = os.environ.get("SAUDI_LAWS_DB")
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c:
+            art = c.get("/law/sba-org/7").text
+            assert "/law/decision-uqn-old-259447f246" in art
+            assert "اطّلع على القرار" in art
+            assert "عرض نص القرار هنا" in art
+            assert "أولاً: حذف المادة (السابعة)." in art
+            assert "أُلغيت هذه المادة" in art
+            dec = c.get("/law/decision-uqn-old-259447f246").text
+            assert "ما عدّله في" in dec and "/law/sba-org/7" in dec
+            assert "٢٠٢٥-٠٨-٢٢ هـ" not in dec
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+
+
 

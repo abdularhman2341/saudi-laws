@@ -15,14 +15,14 @@
   {% if law.kind == 'law' %}{% include "_pin.html" %}{% endif %}
   <dl class="facts">
     <div><dt>الحالة</dt><dd><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd></div>
-    {% if law.instruments %}<div><dt>صدر</dt><dd>{{ law.instruments[0]|issued }}</dd></div>{% elif law.issued_hijri %}<div><dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd></div>{% endif %}
+    {% if law.instruments and not (law.instruments[0]|length == 10 and law.instruments[0][4:5] == '-') %}<div><dt>صدر</dt><dd>{{ law.instruments[0]|issued }}</dd></div>{% elif law.issued_hijri %}<div><dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd></div>{% elif law.instruments %}<div><dt>صدر</dt><dd>{{ law.instruments[0]|issued }}</dd></div>{% endif %}
     {% if not as_text and arts|length > 1 %}<div><dt>المواد</dt><dd>{{ arts|length|ar }}{% if amended %}، منها {{ amended|ar }} معدّلة{% endif %}{% if repealed %} و{{ repealed|ar }} ملغاة{% endif %}</dd></div>{% endif %}
     {% if under %}<div><dt>ما صدر تحته</dt><dd><a href="#h-under">{{ under|length|lawaeh }}</a></dd></div>{% endif %}
     {% if jn %}<div><dt>طبّقته المحاكم</dt><dd><a href="/judgments?law={{ law.slug|url }}">{{ jn|ahkam }}</a></dd></div>{% endif %}
     <div><dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd></div>
   </dl>
   <div class="notes">
-  {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
+  {% if law.ocr %}<p class="state warn">نُقل هذا النص بالتعرف الضوئي (OCR) من نسخة مصوّرة، وقد ترد فيه فروق إملائية طفيفة؛ يُرجى مطابقته مع الوثيقة الرسمية في المصدر.</p>{% endif %}
   {% if refers %}<p class="state">{% if recent %}صدر هذا النظام حديثًا، وتحيل {{ refers|mawad }} منه إلى لوائح أو قرارات لم نجدها بعد، وقد لا تكون صدرت حتى الآن. سنضيفها حين تُنشر.{% else %}تحيل {{ refers|mawad }} من هذا النظام إلى لوائح أو قرارات لم نجدها بعد في مصادرنا، ونعمل على إضافتها.{% endif %}</p>{% endif %}
   {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.kind|the }} في مصدره: {{ law.status|st }}. راجع المصدر قبل الاعتماد على نصه.</p>{% endif %}
   </div>
@@ -61,7 +61,7 @@
         <div class="text">{{ x.body|paras }}</div>
         {% if x.consolidation in ('repealed', 'merged') and x.status != 'repealed' %}<p class="artnote">{% if x.consolidation == 'merged' %}أُعيدت صياغتها مع مواد أخرى بتعديل لاحق، فلم تعد قائمة بنصها هذا.{% else %}أُلغيت هذه المادة بتعديل لاحق.{% endif %} <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">سجل التعديلات</a></p>
         {% elif x.status != 'repealed' and x.has_am and x.consolidation not in CURRENT %}<p class="artnote">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">اقرأ نص التعديل</a></p>
-        {% elif x.has_am and x.consolidation in CURRENT %}<p class="artnote">النص بعد آخر تعديل، دُمج آليًا ولم يراجعه أحد بعد. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">النص الأصلي وسجل التعديلات</a></p>{% endif %}
+        {% elif x.has_am and x.consolidation in CURRENT %}<p class="artnote">النص الساري بعد آخر تعديل (مدمج آليًا وقيد المراجعة التحريرية). <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">النص الأصلي وسجل التعديلات</a></p>{% endif %}
       </li>{% endfor %}
     </ol>
     {% endif %}
@@ -69,11 +69,11 @@
   </section>
 
   {% if under %}<section class="dsec" aria-labelledby="h-under"><h2 id="h-under">اللوائح والقرارات المرتبطة به <small>{{ under|length|ar }}</small></h2>
-    <p class="lawmeta">الربط بين {{ law.kind|the }} واللوائح والقرارات المرتبطة به آلي، ولم يراجعه أحد بعد.</p>
+    <p class="lawmeta">أُنشئ الربط بين {{ law.kind|the }} واللوائح والقرارات ذات الصلة آليًا، وهو قيد المراجعة التحريرية.</p>
     {% if regs %}<ul class="linked">{% for u in regs %}<li><div class="tgt"><span class="pill k">{{ u.kind|kind }}</span><a class="to" href="/law/{{ u.slug|url }}">{{ u.title }}</a></div><p class="imeta">{{ u.n|mawad }}</p></li>{% endfor %}</ul>{% endif %}
     {% if decs %}<details class="chunk"{% if not regs %} open{% endif %}><summary>قرارات وتعاميم ذات صلة<span>{{ decs|length|ar }}</span></summary><ul class="rowlist" style="margin-top:8px">{% for u in decs %}<li><a href="/law/{{ u.slug|url }}"><span class="rt">{{ u.title }}</span></a></li>{% endfor %}</ul></details>{% endif %}
   </section>{% endif %}
-  {% for am in amends %}<section class="dsec"><h2>ما عدّله في {{ am.title }} <small>{{ am.articles|length|ar }}</small></h2><ul class="rowlist" style="margin-top:12px">{% for x in am.articles %}<li><a href="/law/{{ am.law|url }}/{{ x.num|url }}"><span class="rt">{{ x|lab }}</span></a></li>{% endfor %}</ul></section>{% endfor %}
+  {% for am in amends %}<section class="dsec"><h2>ما عدّله في <a href="/law/{{ am.law|url }}">{{ am.title }}</a> <small>{{ am.articles|length|ar }}</small></h2><ul class="rowlist" style="margin-top:12px">{% for x in am.articles %}<li><a href="/law/{{ am.law|url }}/{{ x.num|url }}"><span class="rt">{{ x|lab }}</span></a></li>{% endfor %}</ul></section>{% endfor %}
 
   <section class="dsec" aria-labelledby="h-src">
     <h2 id="h-src">المصدر</h2>

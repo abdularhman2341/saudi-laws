@@ -72,7 +72,7 @@
       {% else %}
       <ul class="citelist">{% for c in p.cites %}<li><a href="/law/{{ c.law|url }}{% if c.num %}/{{ c.num|url }}{% endif %}" class="citeitem">{% if c.num %}{{ c|lab }}{% else %}{{ c.law_title }}{% endif %}{% if c.num %}<small>{{ c.law_title }}</small>{% endif %}</a></li>{% endfor %}</ul>
       {% endif %}
-      <p class="lawmeta" style="margin-top:8px;font-size:13px">الربط آلي من نص الحكم ولم يراجعه أحد بعد.</p>
+      <p class="lawmeta" style="margin-top:8px;font-size:13px">استُخرجت الإحالات النظامية آليًا من نص الحكم.</p>
     </div>
     {% endif %}
     {% if related %}

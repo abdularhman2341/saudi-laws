@@ -4,7 +4,7 @@
 <div class="pagehead" style="padding-bottom:28px"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">ساهم معنا</li></ol></nav>
   <h1>ساهم معنا</h1>
-  <p class="sub">عندك حكم منشور، أو لائحة أو قرار ناقص، أو تصحيح؟ أرسله هنا. نراجع كل ما يصلنا، ولا يُنشر شيء قبل مراجعته.</p>
+  <p class="sub">يمكنك إرسال حكم قضائي منشور، أو لائحة أو قرار غير مدرج، أو ملاحظة تصحيح عبر النموذج أدناه؛ وتخضع جميع المساهمات للمراجعة قبل النشر.</p>
 </div></div>
 <main id="main" class="container prose">
   {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
@@ -26,7 +26,7 @@
     <label for="email">بريدك (اختياري، لنرد عليك)</label>
     <input id="email" name="email" type="email" dir="ltr" value="{{ form.get('email','') }}">
     <div class="hp" aria-hidden="true"><label>اترك هذا فارغًا <input name="website" tabindex="-1" autocomplete="off"></label></div>
-    <p class="state plain" style="margin-top:8px">نحجب البيانات الشخصية آليًا: أرقام الهوية والجوال والبريد والحسابات البنكية، وأسماء أطراف القضايا. ونراجع كل شيء بأنفسنا قبل النشر.</p>
+    <p class="state plain" style="margin-top:8px">تُحجب البيانات الشخصية آليًا (أرقام الهوية والجوال والبريد الإلكتروني والحسابات البنكية وأسماء الأطراف)، وتُراجع جميع المساهمات قبل النشر.</p>
     <button class="btn" type="submit">أرسل المساهمة</button>
   </form>
 </main>

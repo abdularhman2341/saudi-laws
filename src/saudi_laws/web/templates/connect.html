@@ -4,13 +4,13 @@
 <div class="pagehead" style="padding-bottom:28px"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">اربطها بنموذجك</li></ol></nav>
   <h1>اربط الأنظمة السعودية بنموذج الذكاء الاصطناعي</h1>
-  <p class="sub">المنصة تعمل خادمَ MCP عامًّا ومجانيًا. إذا ربطتها بنموذجك قرأ المادة ومصدرها والأحكام التي طبّقتها مباشرة، بدل أن يكتبها من ذاكرته.</p>
+  <p class="sub">توفر المنصة خادم MCP عامًا ومجانيًا يتيح لنماذج الذكاء الاصطناعي الرجوع المباشر إلى نصوص المواد النظامية ومصادرها الرسمية والأحكام القضائية المرتبطة بها.</p>
 </div></div>
 <main id="main" class="container prose">
   <section class="infocard">
     <h2>عنوان الخادم (Endpoint)</h2>
     <p class="codeline"><code id="mcpurl" dir="ltr">{{ (site_url or (request.base_url|string).rstrip('/')) }}/mcp</code> <button class="btn" type="button" data-copy-target="mcpurl">انسخ العنوان</button><span class="copied" role="status" aria-live="polite"></span></p>
-    <p class="lawmeta" style="margin-top:8px">بلا تسجيل ولا مفتاح API. لكل جهاز حد معقول من الطلبات في الدقيقة.</p>
+    <p class="lawmeta" style="margin-top:8px">لا يتطلب تسجيلًا أو مفتاح API، مع حد استخدام عادل لكل جهاز.</p>
   </section>
 
   <h2 style="margin-top:36px">طريقة الربط</h2>
@@ -36,7 +36,7 @@
 
   <h2>الأدوات المتاحة ({{ 8|ar }})</h2>
   <dl class="tools toolsgrid"><dt dir="ltr">search_articles</dt><dd>بحث في نصوص المواد</dd><dt dir="ltr">get_article</dt><dd>المادة بنصها وتعديلاتها وإحالاتها وأحكامها</dd><dt dir="ltr">get_law</dt><dd>النظام وفهرسه واللوائح والقرارات المرتبطة به</dd><dt dir="ltr">list_laws</dt><dd>قائمة الأنظمة واللوائح والقرارات</dd><dt dir="ltr">find_delegations</dt><dd>الإحالات إلى لوائح وقرارات</dd><dt dir="ltr">find_precedents</dt><dd>الأحكام المنشورة التي تستشهد بمادة</dd><dt dir="ltr">get_precedent</dt><dd>حكم واحد والمواد التي طبّقها</dd><dt dir="ltr">query</dt><dd>استعلام SQL للقراءة فقط على كل البيانات، لأسئلة لا تغطيها الأدوات الأخرى</dd></dl>
-  <p class="state warn" style="margin-top:24px">ما يكتبه النموذج مسؤوليته وليس نصًا رسميًا. راجع المادة ومصدرها قبل الاعتماد عليها.</p>
+  <p class="state warn" style="margin-top:24px">تُعرض إجابات نماذج الذكاء الاصطناعي للاستعانة والاطلاع فقط ولا تُعد نصًا نظاميًا رسميًا؛ يُرجى الرجوع دائمًا إلى نص المادة ومصدرها الرسمي قبل الاعتماد.</p>
 </main>
 {% endblock %}
 {% block scripts %}<script>document.querySelectorAll('[data-copy-target]').forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(b.getAttribute('data-copy-target')),s=b.parentElement.querySelector('.copied');if(!el)return;var t=el.innerText;function ok(){if(s){s.textContent='نُسخ.';setTimeout(function(){s.textContent=''},2200)}}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok);else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}})});</script>{% endblock %}

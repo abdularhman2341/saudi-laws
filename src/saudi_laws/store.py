@@ -331,23 +331,37 @@ class Store:
 
 
 def _amendment_refs(db) -> None:
-    from .amendrefs import refs, title_key
-    held = {}
-    for slug, title, inst in db.execute("SELECT slug, title, instruments FROM laws WHERE kind IN ('decision', 'agreement')").fetchall():
-        k = title_key(title)
-        if not k:
-            # Council of Ministers decisions are titled by subject; the number is in the instruments field
-            m = re.search(r"قرار\s+رقم\s*\(\s*(\d+)\s*\)\s*وتاريخ\s*([\d/\s]+)", inst or "")
-            if m:
-                first = db.execute("SELECT text FROM articles WHERE law=? ORDER BY seq LIMIT 1", (slug,)).fetchone()
-                y = re.search(r"1[34]\d\d", m.group(2))
-                if y and first and "مجلس الوزراء" in (first[0] or "")[:300]:
-                    k = ("cm", m.group(1), y.group(0))
-        if k and k not in held:
-            held[k] = slug
+    from .amendrefs import decision_keys, refs
+    from .quality import garbled, placeholder
+
+    # Collect held decisions/agreements, excluding withheld records and preferring clean digital (non-OCR) texts
+    held: dict[tuple[str, str, str], tuple[int, int, str]] = {}
+    dec_rows = db.execute(
+        "SELECT slug, title, instruments, issued_hijri, note FROM laws WHERE kind IN ('decision', 'agreement')"
+    ).fetchall()
+    for slug, title, inst, hijri, note in dec_rows:
+        if placeholder(title or ""):
+            continue
+        art_rows = db.execute("SELECT coalesce(text, '') FROM articles WHERE law=? ORDER BY seq", (slug,)).fetchall()
+        texts = [r[0] for r in art_rows]
+        if texts and garbled(texts):
+            continue
+        first_text = texts[0] if texts else ""
+        keys = decision_keys(slug, title or "", inst, hijri, first_text)
+        if not keys:
+            continue
+        total_len = sum(len(t) for t in texts)
+        bidi = sum(t.count("\u200e") + t.count("\u200f") for t in texts)
+        is_ocr = ("(OCR)" in (note or "")) or (total_len > 0 and bidi * 1000 > total_len) or slug.startswith("reg-ncar-")
+        prio = 1 if is_ocr else 0
+        rank = (prio, len(slug), slug)
+        for k in keys:
+            if k not in held or rank < held[k]:
+                held[k] = rank
     rows = db.execute("SELECT law, num, amendments FROM articles WHERE amendments != '[]'").fetchall()
     for law, num, notes in rows:
         for i, note in enumerate(json.loads(notes)):
             for r in refs(note):
+                hit = held.get((r["kind"], r["number"], r["year"]))
                 db.execute("INSERT INTO amendment_refs VALUES (?,?,?,?,?,?,?)",
-                           (law, num, i, r["kind"], r["number"], r["date"], held.get((r["kind"], r["number"], r["year"]))))
+                           (law, num, i, r["kind"], r["number"], r["date"], hit[2] if hit else None))

@@ -66,7 +66,7 @@
   </ul>
 
   {% if withheld_n and not show_withheld %}
-  <p class="lawmeta" style="margin-top:24px">أخفينا {{ withheld_n|ar }} وثيقة نصوصها قيد المراجعة لتبقى القائمة نظيفة. <a href="/laws?kind={{ kind }}&show=withheld">اعرض الوثائق قيد المراجعة</a></p>
+  <p class="lawmeta" style="margin-top:24px">تُعرض القائمة الرئيسية بعد استبعاد {{ withheld_n|ar }} وثيقة قيد المراجعة التحريرية. <a href="/laws?kind={{ kind }}&show=withheld">اعرض الوثائق قيد المراجعة</a></p>
   {% endif %}
 </main>
 {% endblock %}

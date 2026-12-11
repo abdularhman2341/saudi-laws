@@ -32,17 +32,17 @@
       {% endif %}
 
       <div class="notes">
-      {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
+      {% if law.ocr %}<p class="state warn">نُقل هذا النص بالتعرف الضوئي (OCR) من نسخة مصوّرة، وقد ترد فيه فروق إملائية طفيفة؛ يُرجى مطابقته مع الوثيقة الرسمية في المصدر.</p>{% endif %}
       {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
       {% if gone %}
-        <p class="state warn">{% if a.status == 'repealed' %}هذه المادة ملغاة.{% elif a.consolidation == 'merged' %}أُعيدت صياغة هذه المادة مع مواد أخرى في عدد أقل من المواد بتعديل لاحق، فلم تعد قائمة بنصها هذا (انظر سجل التعديلات).{% else %}أُلغيت هذه المادة بتعديل لاحق (انظر سجل التعديلات).{% endif %} نعرض نصها كما كان للاطلاع فقط.</p>
+        <p class="state warn">{% if repeal_note %}{{ repeal_note }}.{% elif a.status == 'repealed' %}هذه المادة ملغاة.{% elif a.consolidation == 'merged' %}أُعيدت صياغة هذه المادة مع مواد أخرى في عدد أقل من المواد بتعديل لاحق، فلم تعد قائمة بنصها هذا (انظر سجل التعديلات).{% else %}أُلغيت هذه المادة بتعديل لاحق (انظر سجل التعديلات).{% endif %} نعرض نصها كما كان للاطلاع فقط.</p>
       {% elif a.consolidation == 'added' %}
         <p class="state ok">مادة أُضيفت بتعديل لاحق. نصها كما ورد في نص الإضافة في المصدر.</p>
       {% elif has_cur %}
-        {% set note_cur = 'النص الساري كما في الطبعة الموحدة لمركز قضاء، ولم يراجعه أحد بعد.' if a.consolidation == 'qadha_edition' else ('النص الساري بعد التعديلات، طبّقنا آخرها آليًا من نص المرسوم أو القرار المعدِّل نفسه، ولم يراجعه أحد بعد.' if a.consolidation == 'decree_ops' else 'النص الساري بعد التعديلات، طبّقناها آليًا من نصوص التعديل في المصدر ولم يراجعه أحد بعد.') %}
+        {% set note_cur = 'النص الساري وفق الطبعة الموحّدة لمركز قضاء، قيد المراجعة التحريرية.' if a.consolidation == 'qadha_edition' else ('النص الساري بعد التعديلات، طُبّق آخرها آليًا من نص الأداة المعدِّلة، وقيد المراجعة التحريرية.' if a.consolidation == 'decree_ops' else 'النص الساري بعد التعديلات، طبّقناها آليًا من نصوص التعديل الواردة في المصدر، وقيد المراجعة التحريرية.') %}
         <p class="state warn" id="state" data-cur="{{ note_cur }}" data-orig="النص الأصلي كما صدر، قبل التعديل. ليس النص الساري." data-diff="مقارنة بين النص الأصلي والنص الساري: الكلمات المظللة بالأخضر أُضيفت والمشطوبة بالأحمر حُذفت.">{{ note_cur }}</p>
       {% elif a.amendments %}
-        <p class="state warn">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا. نص التعديل تحت النص الأصلي، وهو المعتبر.</p>
+        <p class="state warn">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا؛ يظهر نص التعديل المعتمد أسفل النص الأصلي.</p>
       {% endif %}
       </div>
       {% if has_cur and not gone %}
@@ -64,7 +64,7 @@
         {% if adiff %}<div class="text artdiff" id="art-diff" hidden><p class="diffkey"><span class="dins">مُضاف بعد التعديل</span> <span class="ddel">محذوف من النص الأصلي</span></p>{{ adiff }}</div>{% endif %}
       {% else %}
         <div class="text" id="art-cur">{{ a.text|paras }}</div>
-        {% if a.amendments %}<div class="amendbox">{% for h in history %}<h2>{{ h.what }}</h2>{% if h.wording %}<div class="text">{{ h.wording|paras }}</div>{% endif %}{% endfor %}</div>{% endif %}
+        {% if a.amendments %}<div class="amendbox">{% for h in history %}<h2>{% if h.target %}<a href="/law/{{ h.target.slug|url }}">{{ h.what }}</a>{% else %}{{ h.what }}{% endif %}</h2>{% if h.wording %}<div class="text">{{ h.wording|paras }}</div>{% endif %}{% endfor %}</div>{% endif %}
       {% endif %}
         <div class="sheetbar">
           <button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}" data-year="{{ cur_year if has_cur else '' }}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg>انسخ النص مع مصدره</button>
@@ -81,7 +81,7 @@
     {% if a.implementing_articles or issued or pending_now %}
     <section class="dsec" id="issued" aria-labelledby="h-issued">
       <h2 id="h-issued">ما صدر تنفيذًا لهذه المادة</h2>
-      <p class="lawmeta">الربط بين المادة وما صدر تنفيذًا لها آلي، ولم يراجعه أحد بعد.</p>
+      <p class="lawmeta">أُنشئ الربط بين هذه المادة والأدوات الصادرة تنفيذًا لها آليًا، وهو قيد المراجعة التحريرية.</p>
       <ol class="linked">
         {% for k in a.implementing_articles %}<li><div class="tgt"><a class="to" href="/law/{{ k.law|url }}/{{ k.article|url }}">{{ k|lab }} من {{ k.law_title }}</a>{% if k.status != 'verified' %}<span class="flag">غير مراجع</span>{% endif %}</div>{% if k.text %}<p class="quote">{{ k.text|truncate(320, True, '…') }}</p>{% endif %}</li>{% endfor %}
         {% for c in issued %}<li><div class="tgt"><span class="pill k">{{ c.kind|kind }}</span><a class="to" href="/law/{{ c.slug|url }}{% if c.article %}/{{ c.article.num|url }}{% endif %}">{% if c.article %}{{ c.article|lab }} من {% endif %}{{ c.title }}</a><span class="flag">غير مراجع</span></div>
@@ -102,18 +102,39 @@
     <section class="dsec" aria-labelledby="h-courts">
       <h2 id="h-courts">طبّقتها المحاكم{% if a.precedents_total %} <small>{{ a.precedents_total|ahkam }}</small>{% endif %}</h2>
       {% if a.precedents %}
-        <p class="lawmeta">أحكام منشورة تستشهد بهذه المادة، الأحدث أولًا. الربط آلي من نص الحكم ولم يُراجع، ونضيف الأحكام تباعًا (يُستكمل).</p>
+        <p class="lawmeta">أحكام قضائية منشورة تستند إلى هذه المادة، مرتّبة من الأحدث. الربط مستخرج آليًا من نص الحكم، وتُضاف الأحكام تباعًا (يُستكمل).</p>
         <ul class="jrows">{% for p in a.precedents[:5] %}<li><a href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{{ p.date_hijri|hijri }}، رقم {{ p.id.removeprefix('moj-')|ar }}</span></span>{% if p.quote %}<span class="jq">…{{ p.quote|truncate(200, True, '…') }}</span>{% endif %}</a></li>{% endfor %}</ul>
         {% if a.precedents_total > 5 %}<a class="btn sec" style="margin-top:16px" href="/law/{{ law.slug|url }}/{{ a.num|url }}/judgments">كل الأحكام التي طبّقتها ({{ a.precedents_total|ar }})</a>{% endif %}
       {% else %}
-        <p class="empty" style="margin-top:8px">لم نجد أحكامًا منشورة مربوطة بهذه المادة بعد. نضيف الأحكام تباعًا (يُستكمل). <a href="/contribute">عندك حكم طبّقها؟ أرسله</a></p>
+        <p class="empty" style="margin-top:8px">لا توجد أحكام منشورة مرتبطة بهذه المادة حتى الآن، وتُضاف الأحكام تباعًا (يُستكمل). <a href="/contribute">اقتراح إضافة حكم</a></p>
       {% endif %}
     </section>
 
     {% if history %}
     <section class="dsec" aria-labelledby="h-hist">
       <h2 id="h-hist">سجل التعديلات <small>{{ history|length|ar }}</small></h2>
-      <ol class="timeline">{% for h in history %}<li>{% if h.target %}<a href="/law/{{ h.target.slug|url }}">{{ h.what }}</a>{% else %}{{ h.what }}{% endif %}{% if h.wording and has_cur %}<details><summary>نص التعديل كما في المصدر</summary><div class="text">{{ h.wording|paras }}</div></details>{% endif %}</li>{% endfor %}</ol>
+      <ol class="timeline">{% for h in history %}<li>
+        <p class="tline-what">{% if h.target %}<a href="/law/{{ h.target.slug|url }}">{{ h.what }}</a>{% else %}{{ h.what }}{% endif %}</p>
+        {% for t in h.targets %}
+        <div class="amend-dec">
+          <div class="amend-dec-head">
+            <span class="pill k">{{ t.kind_label }}</span>
+            <a class="amend-dec-title" href="/law/{{ t.slug|url }}">{{ t.title }}</a>
+            <a class="amend-dec-go" href="/law/{{ t.slug|url }}">اطّلع على القرار ←</a>
+          </div>
+          <p class="amend-dec-meta">المصدر: {{ t.source_name }}{% if t.ocr %} · <span class="amend-ocr">نص مقروء آليًا (OCR)</span>{% endif %}</p>
+          {% if t.excerpt %}
+          <details class="amend-prev">
+            <summary>عرض نص القرار هنا</summary>
+            <div class="text">{{ t.excerpt|paras }}</div>
+            <p class="amend-prev-foot"><a href="/law/{{ t.slug|url }}">فتح صفحة القرار كاملة ←</a></p>
+          </details>
+          {% endif %}
+        </div>
+        {% endfor %}
+        {% if not h.targets and h.refs %}<p class="amend-miss">نص هذه الأداة غير متوفر في المنصة بعد. <a href="/contribute">اقتراح إضافة النص</a></p>{% endif %}
+        {% if h.wording and has_cur %}<details><summary>نص التعديل كما في المصدر</summary><div class="text">{{ h.wording|paras }}</div></details>{% endif %}
+      </li>{% endfor %}</ol>
     </section>
     {% endif %}
 

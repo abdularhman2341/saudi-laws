@@ -4,7 +4,7 @@
 <div class="pagehead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">الأحكام</li></ol></nav>
   <h1>{% if law_title %}أحكام طبّقت {{ law_title }}{% else %}الأحكام المنشورة{% endif %}</h1>
-  <p class="sub">{% if law_title %}الأحكام التي استندت إلى {{ law_title }}.{% else %}الأحكام المنشورة من وزارة العدل{% if facets.has_bog %} ومدونات ديوان المظالم{% endif %} ({{ total|ar }} حكمًا)، بنصها الكامل ورابط مصدرها. صفّها بنوع القضية، المصدر، درجة التقاضي، السنة، أو المدينة.{% endif %} نوع القضية مأخوذ من نص الحكم نفسه، وربطه بالمواد آلي لم يُراجع.</p>
+  <p class="sub">{% if law_title %}الأحكام التي استندت إلى {{ law_title }}.{% else %}الأحكام المنشورة من وزارة العدل{% if facets.has_bog %} ومدونات ديوان المظالم{% endif %} ({{ total|ar }} حكمًا)، بنصها الكامل ورابط مصدرها. صفّها بنوع القضية، المصدر، درجة التقاضي، السنة، أو المدينة.{% endif %} يُحدَّد التصنيف القضائي والإحالات النظامية آليًا من نص الحكم.</p>
   <nav class="tabs" aria-label="نوع القضية">{% for v, t, n in tabs %}<a href="/judgments{% if v %}?type={{ v|url }}{% else %}?{% endif %}{% if law %}&law={{ law|url }}{% endif %}{% if source %}&source={{ source|url }}{% endif %}{% if level %}&level={{ level|url }}{% endif %}{% if year %}&year={{ year|url }}{% endif %}{% if city %}&city={{ city|url }}{% endif %}{% if appeal %}&appeal=1{% endif %}{% if q %}&q={{ q|url }}{% endif %}"{% if kind == v %} aria-current="true"{% endif %}>{{ t }} <span>{{ n|ar }}</span></a>{% endfor %}</nav>
 </div></div>
 <div class="container listpage">
@@ -86,7 +86,7 @@
   <div class="asidebox"><h2>الأنظمة الأكثر استشهادًا</h2>
     <ul class="chiplist">{% for t in top_laws %}<li><a href="/judgments?law={{ t.law|url }}{% if kind %}&type={{ kind|url }}{% endif %}{% if level %}&level={{ level|url }}{% endif %}{% if year %}&year={{ year|url }}{% endif %}{% if city %}&city={{ city|url }}{% endif %}{% if appeal %}&appeal=1{% endif %}"{% if law == t.law %} aria-current="true"{% endif %}>{{ t.title }} <small>{{ t.n|ar }}</small></a></li>{% endfor %}</ul>
   </div>
-  <div class="asidebox"><h2>عندك حكم منشور؟</h2><p>أرسله لنا، ونحجب البيانات الشخصية قبل النشر. <a href="/contribute">ساهم بحكم</a></p></div>
+  <div class="asidebox"><h2>المساهمة بالأحكام المنشورة</h2><p>يمكنك اقتراح إضافة حكم قضائي منشور، مع حجب البيانات الشخصية قبل النشر. <a href="/contribute">أضف حكمًا</a></p></div>
 </aside>
 </div>
 {% endblock %}

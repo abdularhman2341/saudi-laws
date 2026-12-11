@@ -43,7 +43,7 @@
 <aside class="aside" aria-label="مساعدة البحث">
   <div class="asidebox"><h2>ابحث في الأحكام القضائية</h2><p>تبحث عن تطبيق عملي لـ«{{ q }}»؟</p><p style="margin-top:10px"><a class="btn sec" style="width:100%" href="/judgments?q={{ q|url }}">ابحث عن «{{ q|truncate(24, True, '…') }}» في الأحكام</a></p></div>
   <div class="asidebox"><h2>أسرع طريق إلى مادة بعينها</h2><p>اكتب اسم النظام ورقم المادة، مثل «نظام العمل ٧٧» أو «المحاماة ٢»، فتفتح المادة مباشرة.</p></div>
-  <div class="asidebox"><h2>لم تجد ما تبحث عنه؟</h2><p>بعض اللوائح والقرارات لم تصلنا بعد. <a href="/contribute">أرسلها لنا</a> أو <a href="/report?page={{ request.url.path|url }}">بلّغ عن نقص</a>.</p></div>
+  <div class="asidebox"><h2>لم تجد ما تبحث عنه؟</h2><p>قد لا تكون بعض اللوائح والقرارات مدرجة بعد. <a href="/contribute">اقترح إضافتها</a> أو <a href="/report?page={{ request.url.path|url }}">بلّغ عن نقص</a>.</p></div>
 </aside>
 </div>
 {% endblock %}

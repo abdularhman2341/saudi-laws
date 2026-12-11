@@ -63,12 +63,16 @@ def hijri(value: str | None) -> str:
 
 
 def issued(inst: str) -> str:
-    s = re.sub(r"^(مرسوم ملكي|المرسوم الملكي)", "بالمرسوم الملكي", inst.strip())
+    raw = (inst or "").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+        return gdate(raw)
+    s = re.sub(r"^(مرسوم ملكي|المرسوم الملكي)", "بالمرسوم الملكي", raw)
     s = re.sub(r"^(قرار مجلس الوزراء)", "بقرار مجلس الوزراء", s)
+    s = re.sub(r"^(أمر ملكي|الأمر الملكي)", "بالأمر الملكي", s)
     s = re.sub(r"(\d+)\s*/\s*(\d+)\s*/\s*(\d{4})", r"\3/\2/\1", s)  # d/m/y → y/m/d as in the approved screens
     s = re.sub(r"(\d{4})/(\d)(?=/)", r"\1/0\2", s)
     s = re.sub(r"(\d{4}/\d\d)/(\d)\b", r"\1/0\2", s)
-    return ar(s) + (" هـ" if re.search(r"\d{4}", s) and "هـ" not in s else "")
+    return ar(s) + (" هـ" if re.search(r"\b1[34]\d\d\b", s) and "هـ" not in s else "")
 
 
 _MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
@@ -592,24 +596,69 @@ async def article_page(request: Request):
     i = next((k for k, s in enumerate(seqs) if s["num"] == a["num"]), 0)
     prev_a = seqs[i - 1] if i > 0 else None
     next_a = seqs[i + 1] if i + 1 < len(seqs) else None
-    refs = {r["note"]: r for r in a.get("amendment_refs", [])}
+    refs_by_note: dict[int, list[dict]] = {}
+    for r in a.get("amendment_refs", []):
+        refs_by_note.setdefault(r["note"], []).append(r)
+
+    _REF_KIND_LABEL = {"rd": "مرسوم ملكي", "cm": "قرار مجلس الوزراء", "ro": "أمر ملكي"}
+    _REF_PREFIX = {"rd": "بالمرسوم الملكي م/", "cm": "بقرار مجلس الوزراء رقم ", "ro": "بالأمر الملكي أ/"}
+
+    def _resolve_target(r: dict) -> dict | None:
+        tslug = r.get("target")
+        if not tslug or SITE.withheld.get(tslug):
+            return None
+        rows = SITE.rows("SELECT slug, title, source_url, issued_hijri FROM laws WHERE slug=?", (tslug,))
+        if not rows:
+            return None
+        t = dict(rows[0])
+        t["title"] = quality.display_title(t["title"])
+        t["source_name"] = source_name(t.get("source_url"))
+        t["kind"] = r["kind"]
+        t["kind_label"] = _REF_KIND_LABEL.get(r["kind"], "قرار")
+        t["number"] = r["number"]
+        t["date"] = r.get("date") or ""
+        t["ocr"] = tslug in SITE.ocr
+        art_rows = SITE.rows("SELECT text FROM articles WHERE law=? ORDER BY seq LIMIT 3", (tslug,))
+        full_txt = "\n\n".join((x["text"] or "").strip() for x in art_rows if (x["text"] or "").strip())
+        if len(full_txt) > 3200:
+            full_txt = full_txt[:3200].rsplit(" ", 1)[0] + "…"
+        t["excerpt"] = full_txt
+        return t
+
     history = []
     for k, note in enumerate(a["amendments"]):
         what, wording = _split_amend(note)
-        r = refs.get(k)
-        target = None
-        if r and r.get("target"):
-            t = SITE.rows("SELECT slug, title FROM laws WHERE slug=?", (r["target"],))
-            target = t[0] if t else None
-        history.append({"what": what, "wording": wording, "ref": r, "target": target})
+        nrefs = refs_by_note.get(k, [])
+        targets = []
+        seen_t: set[str] = set()
+        pref_ref = None
+        for r in nrefs:
+            tgt = _resolve_target(r)
+            if tgt and tgt["slug"] not in seen_t:
+                seen_t.add(tgt["slug"])
+                targets.append(tgt)
+                if pref_ref is None:
+                    pref_ref = r
+        if pref_ref is None and nrefs:
+            pref_ref = nrefs[-1]
+        history.append({
+            "what": what,
+            "wording": wording,
+            "ref": pref_ref,
+            "refs": nrefs,
+            "target": targets[0] if targets else None,
+            "targets": targets,
+        })
     last = next((h for h in reversed(history) if h["ref"]), None)
-    amend_note, cur_year = Markup(""), ""
+    amend_note, repeal_note, cur_year = Markup(""), Markup(""), ""
     if last:
         r = last["ref"]
-        what = ("بالمرسوم الملكي م/" if r["kind"] == "rd" else "بقرار مجلس الوزراء رقم ") + ar(r["number"])
+        what_lbl = _REF_PREFIX.get(r["kind"], "بقرار مجلس الوزراء رقم ") + ar(r["number"])
         when = f" في {hijri(r['date'])}" if r.get("date") else ""
-        link = f'<a href="/law/{quote(last["target"]["slug"])}">{what}</a>' if last["target"] else what
+        link = f'<a href="/law/{quote(last["target"]["slug"])}">{what_lbl}</a>' if last["target"] else what_lbl
         amend_note = Markup(f"عُدّلت {link}{escape(when)}")
+        if a.get("status") == "repealed" or a.get("consolidation") == "repealed":
+            repeal_note = Markup(f"أُلغيت هذه المادة {link}{escape(when)}")
         y = re.search(r"1[34]\d\d", r.get("date") or "")
         cur_year = ar(y.group(0)) if y else ""
     orig_year = ""
@@ -626,7 +675,7 @@ async def article_page(request: Request):
     adiff = diff_html(a.get("text"), a.get("current_text")) if has_cur_diff else Markup("")
     return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a, jn=jn,
                   history=history, linked=linked, pending=pending, under_n=under_n, issued=issued, pending_now=pending_now,
-                  amend_note=amend_note, cur_year=cur_year, orig_year=orig_year, adiff=adiff)
+                  amend_note=amend_note, repeal_note=repeal_note, cur_year=cur_year, orig_year=orig_year, adiff=adiff)
 
 
 
