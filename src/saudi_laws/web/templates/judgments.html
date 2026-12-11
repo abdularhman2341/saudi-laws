@@ -5,11 +5,13 @@
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li><a href="/law/{{ law.slug|url }}/{{ a.num|url }}">{{ a|lab }}</a></li><li aria-current="page">الأحكام</li></ol></nav>
   <h1>أحكام طبّقت {{ a|lab }} من {{ law.title }}</h1>
   <p class="sub">{{ total|ahkam }} منشورة حتى الآن، ونضيف غيرها تباعًا. الربط آلي من نص الحكم ولم يُراجع.</p>
+  <p style="margin-top:14px"><a class="more" href="/law/{{ law.slug|url }}/{{ a.num|url }}">→ العودة إلى نص {{ a|lab }}</a></p>
 </div></div>
 <main id="main" class="container listpage one">
   <div>
-  <ul class="jcards">{% for p in rows %}<li><a class="jcard" href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{{ p.date_hijri|hijri }}</span></span>{% if p.quote %}<span class="jq">…{{ p.quote|truncate(300, True, '…') }}</span>{% endif %}<span class="jl">اقرأ الحكم كاملًا</span></a></li>{% endfor %}</ul>
-  <nav class="pager" aria-label="الصفحات">{% if page > 1 %}<a class="btn sec" href="?page={{ page-1 }}" rel="prev">→ الصفحة السابقة</a>{% else %}<span></span>{% endif %}{% if page*30 < total %}<a class="btn sec" href="?page={{ page+1 }}" rel="next">الصفحة التالية ←</a>{% endif %}</nav>
+  <ul class="jcards">{% for p in rows %}<li><a class="jcard" href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{{ p.date_hijri|hijri }}</span></span>{% if p.quote %}<span class="jq">…{{ p.quote|truncate(300, True, '…') }}</span>{% endif %}<span class="jl">اقرأ الحكم كاملًا ←</span></a></li>{% endfor %}</ul>
+  {% set pages = ((total - 1) // 30 + 1) if total else 1 %}
+  <nav class="pager" aria-label="الصفحات">{% if page > 1 %}<a class="btn sec" href="?page={{ page-1 }}" rel="prev">→ الصفحة السابقة</a>{% else %}<span></span>{% endif %}{% if pages > 1 %}<span class="pager-info">صفحة {{ page|ar }} من {{ pages|ar }}</span>{% endif %}{% if page*30 < total %}<a class="btn sec" href="?page={{ page+1 }}" rel="next">الصفحة التالية ←</a>{% else %}<span></span>{% endif %}</nav>
   </div>
 </main>
 {% endblock %}

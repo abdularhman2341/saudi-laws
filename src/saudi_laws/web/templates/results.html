@@ -24,9 +24,9 @@
   </section>
   {% endif %}
   {% for g in groups %}
-  <section class="rgroup"><h2><a href="/law/{{ g.law|url }}">{{ g.title }}</a>{% if g.kind == 'law' and g.status == 'ساري' %}<span class="pill">ساري</span>{% elif g.kind != 'law' %}<span class="pill k">{{ g.kind|kind }}</span>{% else %}<span class="pill rep">{{ g.status|st }}</span>{% endif %}</h2>
+  <section class="rgroup"><h2><a href="/law/{{ g.law|url }}">{{ g.title }}</a>{% if g.kind == 'law' and g.status == 'ساري' %}<span class="pill">ساري</span>{% elif g.kind != 'law' %}<span class="pill k">{{ g.kind|kind }}</span>{% else %}<span class="pill rep">{{ g.status|st }}</span>{% endif %}<small class="rgcount">{{ g.n|mawad }}</small></h2>
     <ul class="hits">{% for r in g.hits %}<li><a href="/law/{{ r.law|url }}/{{ r.num|url }}"><b>{{ r|lab }}{% if r.status == 'repealed' %} <span class="pill rep">ملغاة</span>{% endif %}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
-    {% if g.n > g.hits|length %}<a class="more" href="/law/{{ g.law|url }}?q={{ q|url }}#h-idx">كل النتائج في {{ g.title }} ({{ g.n|ar }})</a>{% endif %}
+    {% if g.n > g.hits|length %}<a class="more" href="/law/{{ g.law|url }}?q={{ q|url }}#h-idx">كل النتائج في {{ g.title }} ({{ g.n|ar }}) ←</a>{% endif %}
   </section>
   {% endfor %}
   {% if not groups and not named %}
@@ -35,6 +35,7 @@
   {% endif %}
 </main>
 <aside class="aside" aria-label="مساعدة البحث">
+  <div class="asidebox"><h2>ابحث في الأحكام القضائية</h2><p>تبحث عن تطبيق عملي لـ«{{ q }}»؟</p><p style="margin-top:10px"><a class="btn sec" style="width:100%" href="/judgments?q={{ q|url }}">ابحث عن «{{ q|truncate(24, True, '…') }}» في الأحكام</a></p></div>
   <div class="asidebox"><h2>أسرع طريق إلى مادة بعينها</h2><p>اكتب اسم النظام ورقم المادة، مثل «نظام العمل ٧٧» أو «المحاماة ٢»، فتفتح المادة مباشرة.</p></div>
   <div class="asidebox"><h2>لم تجد ما تبحث عنه؟</h2><p>بعض اللوائح والقرارات لم تصلنا بعد. <a href="/contribute">أرسلها لنا</a> أو <a href="/report?page={{ request.url.path|url }}">بلّغ عن نقص</a>.</p></div>
 </aside>

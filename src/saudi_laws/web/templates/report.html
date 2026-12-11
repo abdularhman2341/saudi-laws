@@ -1,11 +1,15 @@
 {% extends "base.html" %}
 {% block title %}بلّغ عن خطأ · الأنظمة السعودية{% endblock %}
 {% block body %}
-<main id="main" class="container prose">
+<div class="pagehead" style="padding-bottom:28px"><div class="container">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">بلّغ عن خطأ</li></ol></nav>
   <h1>بلّغ عن خطأ</h1>
-  {% if label %}<p class="state plain">عن: {{ label }} من {{ law_title }}</p>{% elif law_title %}<p class="state plain">عن: {{ law_title }}</p>{% endif %}
-  {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
-  <form method="post" action="/report" class="form">
+  <p class="sub">نراجع كل بلاغ ونصحح النصوص والروابط بناءً على المصدر الرسمي.</p>
+</div></div>
+<main id="main" class="container prose">
+  {% if label %}<p class="state plain">عن: <strong>{{ label }}</strong> من {{ law_title }}</p>{% elif law_title %}<p class="state plain">عن: <strong>{{ law_title }}</strong></p>{% endif %}
+  {% if error %}<p class="state warn" role="alert" style="margin-top:12px">{{ error }}</p>{% endif %}
+  <form method="post" action="/report" class="form formcard">
     <input type="hidden" name="law" value="{{ law }}"><input type="hidden" name="num" value="{{ num }}"><input type="hidden" name="page" value="{{ page }}">
     <fieldset><legend>نوع الخطأ</legend>
       {% for v, t in [('text','النص يختلف عن المصدر الرسمي'),('current','النص ليس الساري بعد التعديل'),('link','رابط لائحة أو قرار خاطئ'),('judgment','حكم مربوط خطأ'),('other','غير ذلك')] %}
@@ -17,7 +21,7 @@
     <label for="email">بريدك (اختياري، لنرد عليك)</label>
     <input id="email" name="email" type="email" dir="ltr" value="{{ form.get('email','') }}">
     <div class="hp" aria-hidden="true"><label>اترك هذا فارغًا <input name="website" tabindex="-1" autocomplete="off"></label></div>
-    <p class="lawmeta">نحجب آليًا أرقام الهوية والجوال والحسابات البنكية من النص قبل حفظه.</p>
+    <p class="state plain" style="margin-top:8px">نحجب آليًا أرقام الهوية والجوال والحسابات البنكية من النص قبل حفظه.</p>
     <button class="btn" type="submit">أرسل البلاغ</button>
   </form>
 </main>

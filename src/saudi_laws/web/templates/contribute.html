@@ -1,11 +1,14 @@
 {% extends "base.html" %}
 {% block title %}ساهم معنا · الأنظمة السعودية{% endblock %}
 {% block body %}
-<main id="main" class="container prose">
+<div class="pagehead" style="padding-bottom:28px"><div class="container">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">ساهم معنا</li></ol></nav>
   <h1>ساهم معنا</h1>
-  <p>عندك حكم منشور، أو لائحة أو قرار ناقص، أو تصحيح؟ أرسله هنا. نراجع كل ما يصلنا، ولا يُنشر شيء قبل مراجعته.</p>
+  <p class="sub">عندك حكم منشور، أو لائحة أو قرار ناقص، أو تصحيح؟ أرسله هنا. نراجع كل ما يصلنا، ولا يُنشر شيء قبل مراجعته.</p>
+</div></div>
+<main id="main" class="container prose">
   {% if error %}<p class="state warn" role="alert">{{ error }}</p>{% endif %}
-  <form method="post" action="/contribute" enctype="multipart/form-data" class="form">
+  <form method="post" action="/contribute" enctype="multipart/form-data" class="form formcard">
     <fieldset><legend>ماذا تريد أن ترسل؟</legend>
       {% for v, t in [('judgment','حكم قضائي'),('regulation','لائحة أو قرار ناقص'),('correction','تصحيح'),('idea','فكرة أو ملاحظة')] %}
       <label class="opt"><input type="radio" name="type" value="{{ v }}"{% if (form.get('type') or 'judgment') == v %} checked{% endif %}> {{ t }}</label>
@@ -19,11 +22,11 @@
     <input id="source" name="source" type="url" dir="ltr" value="{{ form.get('source','') }}">
     <label for="name">اسمك (اختياري)</label>
     <input id="name" name="name" value="{{ form.get('name','') }}">
-    <label class="opt"><input type="checkbox" name="credit" value="yes"{% if form.get('credit') %} checked{% endif %}> اذكر اسمي مع ما يُنشر من مساهمتي («أضافه مساهم»)</label>
+    <label class="opt" style="margin-top:8px"><input type="checkbox" name="credit" value="yes"{% if form.get('credit') %} checked{% endif %}> اذكر اسمي مع ما يُنشر من مساهمتي («أضافه مساهم»)</label>
     <label for="email">بريدك (اختياري، لنرد عليك)</label>
     <input id="email" name="email" type="email" dir="ltr" value="{{ form.get('email','') }}">
     <div class="hp" aria-hidden="true"><label>اترك هذا فارغًا <input name="website" tabindex="-1" autocomplete="off"></label></div>
-    <p class="state plain">نحجب البيانات الشخصية آليًا: أرقام الهوية والجوال والبريد والحسابات البنكية، وأسماء أطراف القضايا. ونراجع كل شيء بأنفسنا قبل النشر.</p>
+    <p class="state plain" style="margin-top:8px">نحجب البيانات الشخصية آليًا: أرقام الهوية والجوال والبريد والحسابات البنكية، وأسماء أطراف القضايا. ونراجع كل شيء بأنفسنا قبل النشر.</p>
     <button class="btn" type="submit">أرسل المساهمة</button>
   </form>
 </main>

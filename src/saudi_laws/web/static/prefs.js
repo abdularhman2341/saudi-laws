@@ -98,3 +98,25 @@
 })();
 // زر «اطبع أو احفظ PDF» في صفحات المادة والنظام
 document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-print]')) window.print(); });
+
+// اختصار لوحة المفاتيح «/» للانتقال فورًا إلى حقل البحث
+document.addEventListener('keydown', function (e) {
+  if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+  var tag = (document.activeElement && document.activeElement.tagName) || '';
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (document.activeElement && document.activeElement.isContentEditable)) return;
+  var q = document.getElementById('hq') || document.getElementById('q') || document.getElementById('lq');
+  if (!q) return;
+  e.preventDefault();
+  q.focus();
+  if (q.select) q.select();
+});
+
+// زر العودة إلى الأعلى في الصفحات الطويلة
+(function () {
+  var btn = document.getElementById('totop');
+  if (!btn) return;
+  function check() { btn.hidden = (window.scrollY || document.documentElement.scrollTop || 0) < 600; }
+  window.addEventListener('scroll', check, { passive: true });
+  check();
+  btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+})();

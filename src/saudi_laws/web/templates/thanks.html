@@ -2,8 +2,11 @@
 {% block title %}شكرًا · الأنظمة السعودية{% endblock %}
 {% block body %}
 <main id="main" class="container prose">
-  <h1>وصلنا، شكرًا لك</h1>
-  <p>{% if kind == 'report' %}نراجع البلاغ ونصحح إذا ثبت الخطأ.{% else %}نراجع مساهمتك، ولا يُنشر شيء قبل مراجعته.{% endif %}</p>
-  <p><a href="/">ارجع إلى الرئيسية</a></p>
+  <section class="infocard statecard">
+    <p class="pill" style="margin-bottom:12px">تم الاستلام</p>
+    <h1>وصلنا، شكرًا لك</h1>
+    <p style="margin-top:8px">{% if kind == 'report' %}نراجع البلاغ ونصحح إذا ثبت الخطأ بناءً على المصدر الرسمي.{% else %}نراجع مساهمتك، ولا يُنشر شيء قبل مراجعته وحجب البيانات الشخصية.{% endif %}</p>
+    <p class="stateacts"><a class="btn" href="/">ارجع إلى الرئيسية</a><a class="btn sec" href="/laws">تصفّح الأنظمة</a></p>
+  </section>
 </main>
 {% endblock %}

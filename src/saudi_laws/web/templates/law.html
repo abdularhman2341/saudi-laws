@@ -2,7 +2,7 @@
 {% set back = '/laws' ~ ('?kind=' ~ law.kind if law.kind in ('decision', 'agreement') else ('?kind=executive_regulation' if law.kind != 'law' else '')) %}
 {% block title %}{{ law.title }} · الأنظمة السعودية{% endblock %}
 {% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}"></span>{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=9" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=3" defer></script><script src="/static/article.js?v=10" defer></script>{% endblock %}
 {% block desc %}{{ law.title }} بنصه ومصدره الرسمي{% if law.n %}، {{ law.n|mawad }}{% endif %}، مع اللوائح والقرارات المرتبطة به.{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&page={{ request.url.path|url }}{% endblock %}
 {% block body %}
@@ -44,13 +44,20 @@
       <input id="lq" name="q" type="search" value="{{ q }}" placeholder="ابحث في مواد {{ law.kind|the }}" data-filter="idx" enterkeyhint="search">
       <button class="btn" type="submit">ابحث</button>
     </form>
+    {% if hits is none and (amended or repealed) %}
+    <div class="stfilters" role="group" aria-label="تصفية حسب حالة المادة" data-stfilter="idx">
+      <button type="button" class="stchip" data-st="all" aria-pressed="true">الكل <span>{{ arts|length|ar }}</span></button>
+      {% if amended %}<button type="button" class="stchip" data-st="amended" aria-pressed="false">المعدّلة <span>{{ amended|ar }}</span></button>{% endif %}
+      {% if repealed %}<button type="button" class="stchip" data-st="repealed" aria-pressed="false">الملغاة <span>{{ repealed|ar }}</span></button>{% endif %}
+    </div>
+    {% endif %}
     {% if hits is not none %}
       <p class="lawmeta" style="margin-top:14px">{% if hits %}{{ hits|length|mawad }} فيها «{{ q }}». <a href="/law/{{ law.slug|url }}">اعرض كل المواد</a>{% else %}لم نجد «{{ q }}» في {{ law.kind|the }}. <a href="/law/{{ law.slug|url }}">اعرض كل المواد</a>{% endif %}</p>
       <ul class="hits" style="margin-top:8px;border-top:1px solid var(--line)">{% for r in hits %}<li><a href="/law/{{ law.slug|url }}/{{ r.num|url }}"><b>{{ r|lab }}</b><span>{{ r.snip }}</span></a></li>{% endfor %}</ul>
     {% else %}
-    <ol id="idx" class="fulltext">{% for x in arts %}
-      <li id="a-{{ x.num }}" class="art{% if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') %} rep{% endif %}">
-        <h3><a href="/law/{{ law.slug|url }}/{{ x.num|url }}">{{ x|lab }}</a>{% if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') %}<span class="pill rep">ملغاة</span>{% elif x.consolidation == 'added' %}<span class="pill am">مضافة</span>{% elif x.has_am %}<span class="pill am">معدّلة</span>{% endif %} <span class="sr">{{ x.num }}</span></h3>
+    <ol id="idx" class="fulltext" data-lawtitle="{{ law.title }}" data-srcname="{{ law.source_url|source_name }}">{% for x in arts %}
+      <li id="a-{{ x.num }}" class="art{% if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') %} rep{% endif %}" data-amended="{{ '1' if x.has_am or x.consolidation == 'added' else '0' }}" data-repealed="{{ '1' if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') else '0' }}">
+        <h3><a href="/law/{{ law.slug|url }}/{{ x.num|url }}">{{ x|lab }}</a>{% if x.status == 'repealed' or x.consolidation in ('repealed', 'merged') %}<span class="pill rep">ملغاة</span>{% elif x.consolidation == 'added' %}<span class="pill am">مضافة</span>{% elif x.has_am %}<span class="pill am">معدّلة</span>{% endif %} <span class="sr">{{ x.num }}</span><button type="button" class="artcopy" data-artcopy data-label="{{ x|lab }}" title="انسخ نص هذه المادة">نسخ</button></h3>
         <div class="text">{{ x.body|paras }}</div>
         {% if x.consolidation in ('repealed', 'merged') and x.status != 'repealed' %}<p class="artnote">{% if x.consolidation == 'merged' %}أُعيدت صياغتها مع مواد أخرى بتعديل لاحق، فلم تعد قائمة بنصها هذا.{% else %}أُلغيت هذه المادة بتعديل لاحق.{% endif %} <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">سجل التعديلات</a></p>
         {% elif x.status != 'repealed' and x.has_am and x.consolidation not in CURRENT %}<p class="artnote">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا. <a href="/law/{{ law.slug|url }}/{{ x.num|url }}">اقرأ نص التعديل</a></p>

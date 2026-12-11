@@ -21,6 +21,16 @@
         <div><dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd></div>
       </dl>
 
+      {% if a.implementing_articles or issued or pending_now or a.precedents_total or history %}
+      <nav class="artjump" aria-label="أقسام الصفحة">
+        <a href="#article" aria-current="true">النص</a>
+        {% if a.implementing_articles or issued or pending_now %}<a href="#issued">ما صدر تنفيذًا لها</a>{% endif %}
+        {% if a.precedents_total %}<a href="#h-courts">طبّقتها المحاكم <span>{{ a.precedents_total|ar }}</span></a>{% endif %}
+        {% if history %}<a href="#h-hist">التعديلات <span>{{ history|length|ar }}</span></a>{% endif %}
+        <a href="#src">المصدر</a>
+      </nav>
+      {% endif %}
+
       <div class="notes">
       {% if law.ocr %}<p class="state warn">هذا النص مقروء آليًا من ملف PDF مصوّر، وقد تتبدّل فيه بعض الحروف. اعتمد على الملف الأصلي في المصدر.</p>{% endif %}
       {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
@@ -56,8 +66,9 @@
       {% endif %}
         <div class="sheetbar">
           <button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}" data-year="{{ cur_year if has_cur else '' }}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg>انسخ النص مع مصدره</button>
+          <button class="btn sec" type="button" id="copylink" title="انسخ رابط هذه المادة"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>انسخ الرابط</button>
+          <button class="btn sec" type="button" data-print><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>اطبع / PDF</button>
           <a class="btn sec" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a>
-          <button class="btn sec" type="button" data-print><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>اطبع أو احفظ بصيغة PDF</button>
           <span class="copied" id="copied" role="status" aria-live="polite"></span>
           <div class="tsize" role="group" aria-label="حجم خط النص"><span class="tslab">الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div>
         </div>
@@ -117,4 +128,4 @@
 </div>
 {% endblock %}
 {% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}/{{ a.num|url }}" data-sub="{{ title }}"></span>{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script><script src="/static/article.js?v=9" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=3" defer></script><script src="/static/article.js?v=10" defer></script>{% endblock %}

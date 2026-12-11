@@ -19,9 +19,9 @@
       tsCur = steps[i]; root.style.setProperty('--ts', tsCur);
       try { localStorage.setItem('ts', tsCur); } catch (e) {}
       paint();
-  document.addEventListener('prefs-cleared', function () { tsCur = 1; paint(); });
     });
   });
+  document.addEventListener('prefs-cleared', function () { tsCur = 1; paint(); });
   paint();
 
   var tg = document.querySelector('.lntoggle'), nav = document.querySelector('.lawnav');
@@ -67,6 +67,47 @@
   var idx = document.querySelector('#artindex [aria-current="true"]');
   var lst = document.querySelector('.lnpanel');
   if (idx && lst && lst.scrollHeight > lst.clientHeight) lst.scrollTop = idx.offsetTop - lst.offsetTop - lst.clientHeight / 3;
+
+  // نسخ رابط المادة (صفحة المادة)
+  var copyLink = document.getElementById('copylink');
+  if (copyLink) {
+    copyLink.addEventListener('click', function () {
+      var url = window.location.href.split('#')[0];
+      var s = document.getElementById('copied');
+      function ok() { if (s) { s.textContent = 'نُسخ رابط المادة.'; setTimeout(function () { s.textContent = ''; }, 2400); } }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(ok);
+      else { var ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok(); } catch (e) {} ta.remove(); }
+    });
+  }
+
+  // نسخ مادة منفردة من عرض النظام كاملًا
+  var fullList = document.getElementById('idx');
+  if (fullList) {
+    fullList.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('[data-artcopy]');
+      if (!b) return;
+      var li = b.closest('li.art');
+      if (!li) return;
+      var ps = [].map.call(li.querySelectorAll('.text p'), function (p) { return (p.textContent || '').replace(/\s+/g, ' ').trim(); }).filter(Boolean);
+      var txt = b.getAttribute('data-label') + ' من ' + (fullList.getAttribute('data-lawtitle') || '') + ':\n«' + ps.join('\n') + '»\n(المصدر: ' + (fullList.getAttribute('data-srcname') || '') + '.)';
+      function done() { var old = b.textContent; b.textContent = 'تم النسخ ✓'; b.classList.add('ok'); setTimeout(function () { b.textContent = old; b.classList.remove('ok'); }, 1800); }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(done);
+      else { var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (err) {} ta.remove(); }
+    });
+  }
+
+  // التنقل بين المادة السابقة والتالية بلوحة المفاتيح (يمين = السابقة، يسار = التالية)
+  var prevLink = document.querySelector('.endpager a[rel="prev"]'), nextLink = document.querySelector('.endpager a[rel="next"]');
+  if (prevLink || nextLink) {
+    document.addEventListener('keydown', function (e) {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      var tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.key === 'ArrowLeft' && nextLink) window.location.href = nextLink.href;
+      else if (e.key === 'ArrowRight' && prevLink) window.location.href = prevLink.href;
+    });
+  }
+
   var btn = document.getElementById('copy');
   if (!btn) return;
   // نسخ للمذكرات: المادة ونصها بين قوسين ومصدر قصير، بلا روابط ولا علامات اتجاه خفية ولا حواشي الصفحة

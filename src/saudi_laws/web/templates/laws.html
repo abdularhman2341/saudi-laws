@@ -2,7 +2,7 @@
 {% set names = {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية'} %}
 {% set subs = {'law':'الأنظمة السعودية بنصها ومصدرها الرسمي في هيئة الخبراء بمجلس الوزراء، والسارية أولًا.','executive_regulation':'كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.','decision':'قرارات ومراسيم تملأ إحالات الأنظمة، من جريدة أم القرى ومواقع الجهات.','agreement':'الاتفاقيات ومذكرات التفاهم التي المملكة طرف فيها، ومراسيم الموافقة عليها.'} %}
 {% block title %}{{ names[kind] }} · الأنظمة السعودية{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=2" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=3" defer></script>{% endblock %}
 {% block body %}
 <div class="pagehead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ names[kind] }}</li></ol></nav>
@@ -22,8 +22,18 @@
     <input type="hidden" name="kind" value="{{ kind }}">
     <button class="btn" type="submit">ابحث في النصوص</button>
   </form>
+  {% set inforce_n = rows|selectattr('status', 'equalto', 'ساري')|list|length %}
+  <div class="listmeta">
+    {% if kind == 'law' and inforce_n and inforce_n < rows|length %}
+    <div class="stfilters" role="group" aria-label="تصفية حسب الحالة" data-stfilter="lawlist">
+      <button type="button" class="stchip" data-st="all" aria-pressed="true">الكل <span>{{ rows|length|ar }}</span></button>
+      <button type="button" class="stchip" data-st="in_force" aria-pressed="false">السارية فقط <span>{{ inforce_n|ar }}</span></button>
+    </div>
+    {% endif %}
+    <span class="filtercount" data-filter-count="lawlist" role="status" aria-live="polite"></span>
+  </div>
   <ul class="rowlist{% if kind in ('law', 'executive_regulation') %} cols2{% endif %}" id="lawlist">
-  {% for t in rows %}<li><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}
+  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}
   </ul>
 </main>
 {% endblock %}

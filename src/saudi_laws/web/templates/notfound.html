@@ -2,7 +2,15 @@
 {% block title %}لم نجد {{ what }} · الأنظمة السعودية{% endblock %}
 {% block body %}
 <main id="main" class="container prose">
-  <h1>لم نجد {{ what }}</h1>
-  <p>ربما تغيّر الرابط. ابحث باسم النظام ورقم المادة من الشريط أعلاه، أو <a href="/laws">تصفّح كل الأنظمة</a>.</p>
+  <section class="infocard statecard">
+    <h1>لم نجد {{ what }}</h1>
+    <p style="margin-top:8px">ربما تغيّر الرابط أو لم تُضف هذه الوثيقة بعد. ابحث باسم النظام ورقم المادة، أو تصفّح المكتبة.</p>
+    <form role="search" class="filterbox" action="/search" style="margin-top:18px;margin-bottom:0">
+      <label for="nfq" class="sr">ابحث في الأنظمة</label>
+      <input id="nfq" class="field" name="q" type="search" placeholder="نظام العمل ٧٧، أو كلمة" enterkeyhint="search">
+      <button class="btn" type="submit">ابحث</button>
+    </form>
+    <p class="stateacts"><a class="btn sec" href="/laws">تصفّح الأنظمة</a><a class="btn sec" href="/judgments">الأحكام المنشورة</a><a class="more" href="/">الرئيسية</a></p>
+  </section>
 </main>
 {% endblock %}
