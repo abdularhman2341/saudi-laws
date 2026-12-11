@@ -72,6 +72,7 @@ def client(tmp_path_factory):
     line = body.split("\n")[1]
     at = line.index("المادة السابعة")
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-2", "labor-law", "77", "cites", line[at - 120: at + 180]))
+    db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-2", "labor-law", "1", "cites", "استنادا إلى المادة 1 من نظام العمل"))
     db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
                ("moj-2", "3", "AbC-1", zlib.compress(body.encode()), zlib.compress(b"")))
     body3 = ("الحمد لله وحده، أما بعد:\nالمدعي:\nشركة (...)\nالمدعى عليه:\n(...)\n"

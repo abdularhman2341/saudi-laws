@@ -731,8 +731,8 @@ async def judgment_page(request: Request):
         if c["num"]:
             lab = SITE.rows("SELECT label FROM articles WHERE law=? AND num=?", (c["law"], c["num"]))
             c["label"] = lab[0]["label"] if lab else f"المادة {c['num']}"
-        g = cite_groups_map.setdefault(c["law"], {"law": c["law"], "law_title": c["law_title"], "items": []})
-        g["items"].append(c)
+        g = cite_groups_map.setdefault(c["law"], {"law": c["law"], "law_title": c["law_title"], "cites": []})
+        g["cites"].append(c)
     secs = jud.sections(p.get("judgment_text"), "sec")
     if p.get("appeal_text"):
         secs.append({"id": "sec-appeal", "kind": "appeal", "label": "حكم الاستئناف"})

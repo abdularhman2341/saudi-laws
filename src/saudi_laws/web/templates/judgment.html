@@ -64,7 +64,7 @@
         {% for g in cite_groups %}
         <div class="citegroup">
           <p class="citeghead"><a href="/law/{{ g.law|url }}">{{ g.law_title }}</a></p>
-          <ul class="citelist">{% for c in g.items %}<li><a href="/law/{{ c.law|url }}{% if c.num %}/{{ c.num|url }}{% endif %}" class="citeitem">{% if c.num %}{{ c|lab }}{% else %}{{ c.law_title }}{% endif %}</a></li>{% endfor %}</ul>
+          <ul class="citelist">{% for c in g.cites %}<li><a href="/law/{{ c.law|url }}{% if c.num %}/{{ c.num|url }}{% endif %}" class="citeitem">{% if c.num %}{{ c|lab }}{% else %}{{ c.law_title }}{% endif %}</a></li>{% endfor %}</ul>
         </div>
         {% endfor %}
       </div>
