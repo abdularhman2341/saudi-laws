@@ -2,11 +2,11 @@
 {% set names = {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية'} %}
 {% set subs = {'law':'الأنظمة السعودية بنصها ومصدرها الرسمي في هيئة الخبراء بمجلس الوزراء، والسارية أولًا.','executive_regulation':'كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.','decision':'قرارات ومراسيم تملأ إحالات الأنظمة، من جريدة أم القرى ومواقع الجهات.','agreement':'الاتفاقيات ومذكرات التفاهم التي المملكة طرف فيها، ومراسيم الموافقة عليها.'} %}
 {% block title %}{{ names[kind] }} · الأنظمة السعودية{% endblock %}
-{% block scripts %}<script src="/static/filter.js?v=3" defer></script>{% endblock %}
+{% block scripts %}<script src="/static/filter.js?v=4" defer></script>{% endblock %}
 {% block body %}
 <div class="pagehead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ names[kind] }}</li></ol></nav>
-  <h1>{{ names[kind] }}</h1>
+  <h1>{{ names[kind] }}{% if show_withheld %} <small style="font-size:.55em;color:var(--ink-3);font-weight:500">(وثائق قيد المراجعة)</small>{% endif %}</h1>
   <p class="sub">{{ subs[kind] }}</p>
   <nav class="tabs" aria-label="النوع">
     <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ counts.law|ar }}</span></a>
@@ -15,25 +15,58 @@
     <a href="/laws?kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات الدولية <span>{{ counts.get('agreement',0)|ar }}</span></a>
   </nav>
 </div></div>
-<main id="main" class="container" style="padding-block:28px 64px">
+<main id="main" class="container" style="padding-block:24px 64px">
   <form role="search" class="filterbox" action="/search">
     <label for="lq" class="sr">ابحث في القائمة بجزء من الاسم</label>
     <input id="lq" class="field" name="q" type="search" placeholder="ابحث في {{ rows|length|ar }} {% if kind=='agreement' %}اتفاقية{% elif kind=='decision' %}قرارًا{% elif kind=='law' %}نظامًا{% else %}لائحة{% endif %} بجزء من الاسم" data-filter="lawlist" autocomplete="off">
     <input type="hidden" name="kind" value="{{ kind }}">
     <button class="btn" type="submit">ابحث في النصوص</button>
   </form>
+
+  {% if show_withheld %}
+  <p class="state warn" style="margin-bottom:16px">هذه الوثائق نصوصها المستخرجة قيد المراجعة والإصلاح، فلا تظهر في القوائم الرئيسية. <a href="/laws?kind={{ kind }}" style="margin-inline-start:8px;font-weight:700">العودة للقائمة الرئيسية</a></p>
+  {% endif %}
+
   {% set inforce_n = rows|selectattr('status', 'equalto', 'ساري')|list|length %}
-  <div class="listmeta">
-    {% if kind == 'law' and inforce_n and inforce_n < rows|length %}
-    <div class="stfilters" role="group" aria-label="تصفية حسب الحالة" data-stfilter="lawlist">
+  {% set hasreg_n = rows|selectattr('has_reg')|list|length %}
+  <div class="listtoolbar">
+    <div class="stfilters" role="group" aria-label="تصفية القائمة" data-stfilter="lawlist">
+      {% if kind == 'law' and not show_withheld and inforce_n and inforce_n < rows|length %}
       <button type="button" class="stchip" data-st="all" aria-pressed="true">الكل <span>{{ rows|length|ar }}</span></button>
       <button type="button" class="stchip" data-st="in_force" aria-pressed="false">السارية فقط <span>{{ inforce_n|ar }}</span></button>
+      {% if hasreg_n %}<button type="button" class="stchip" data-st="has_reg" aria-pressed="false">بها لائحة <span>{{ hasreg_n|ar }}</span></button>{% endif %}
+      {% endif %}
     </div>
-    {% endif %}
-    <span class="filtercount" data-filter-count="lawlist" role="status" aria-live="polite"></span>
+    <div class="listcontrols">
+      <span class="filtercount" data-filter-count="lawlist" role="status" aria-live="polite"></span>
+      {% if not show_withheld %}
+      <nav class="sortbar" aria-label="ترتيب القائمة">
+        <span>ترتيب:</span>
+        <a href="/laws?kind={{ kind }}"{% if not sort %} aria-current="true"{% endif %}>الافتراضي</a>
+        <a href="/laws?kind={{ kind }}&sort=newest"{% if sort=='newest' %} aria-current="true"{% endif %}>الأحدث</a>
+        <a href="/laws?kind={{ kind }}&sort=articles"{% if sort=='articles' %} aria-current="true"{% endif %}>الأكثر موادًا</a>
+      </nav>
+      <div class="viewswitch" role="group" aria-label="طريقة العرض" data-viewswitch="lawlist">
+        <button type="button" class="vsb" data-view="list" aria-pressed="true" title="عرض قائمة">قائمة</button>
+        <button type="button" class="vsb" data-view="grid" aria-pressed="false" title="عرض بطاقات">بطاقات</button>
+      </div>
+      {% endif %}
+    </div>
   </div>
+
+  {% if alpha_letters and alpha_letters|length > 4 %}
+  <div class="alphabar" role="group" aria-label="تصفية حسب الحرف" data-alphafilter="lawlist">
+    <button type="button" class="alphab" data-letter="" aria-pressed="true">الكل</button>
+    {% for ch in alpha_letters %}<button type="button" class="alphab" data-letter="{{ ch }}" aria-pressed="false">{{ ch }}</button>{% endfor %}
+  </div>
+  {% endif %}
+
   <ul class="rowlist{% if kind in ('law', 'executive_regulation') %} cols2{% endif %}" id="lawlist">
-  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{{ t.n|mawad }}</span></a></li>{% endfor %}
+  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
   </ul>
+
+  {% if withheld_n and not show_withheld %}
+  <p class="lawmeta" style="margin-top:24px">أخفينا {{ withheld_n|ar }} وثيقة نصوصها قيد المراجعة لتبقى القائمة نظيفة. <a href="/laws?kind={{ kind }}&show=withheld">اعرض الوثائق قيد المراجعة</a></p>
+  {% endif %}
 </main>
 {% endblock %}

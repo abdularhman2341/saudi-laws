@@ -14,6 +14,7 @@ that search engines read and that works without JavaScript.
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import os
 import re
@@ -121,6 +122,39 @@ def changed_paras(current: str | None, original: str | None) -> set:
     return {_pkey(p) for p in split_paras(current) if _pkey(p) not in orig}
 
 
+def diff_html(original: str | None, current: str | None) -> Markup:
+    """Word-level visual diff between original and current article text (<ins>/<del>)."""
+    old_t = "\n".join(split_paras(original))
+    new_t = "\n".join(split_paras(current))
+    if not old_t or not new_t:
+        return Markup("")
+    a = re.findall(r"\n|\S+|\s+", old_t)
+    b = re.findall(r"\n|\S+|\s+", new_t)
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    parts: list[str] = []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            parts.append(str(escape("".join(a[i1:i2]))))
+        elif tag == "delete":
+            seg = "".join(a[i1:i2])
+            if seg.strip():
+                parts.append(f'<del class="ddel">{escape(seg)}</del>')
+        elif tag == "insert":
+            seg = "".join(b[j1:j2])
+            if seg.strip():
+                parts.append(f'<ins class="dins">{escape(seg)}</ins>')
+        elif tag == "replace":
+            dseg = "".join(a[i1:i2])
+            iseg = "".join(b[j1:j2])
+            if dseg.strip():
+                parts.append(f'<del class="ddel">{escape(dseg)}</del>')
+            if iseg.strip():
+                parts.append(f'<ins class="dins">{escape(iseg)}</ins>')
+    joined = "".join(parts)
+    paras_html = [f"<p>{p.strip()}</p>" for p in joined.split("\n") if p.strip()]
+    return Markup("".join(paras_html))
+
+
 env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html", "xml"]),
                   trim_blocks=True, lstrip_blocks=True)
 env.globals.update(changed_paras=changed_paras, CURRENT=CURRENT, KIND_PLURAL=KIND_PLURAL)
@@ -146,11 +180,15 @@ class Site:
 
     @lru_cache(maxsize=1)
     def titles(self) -> list[dict]:
-        rows = self.rows("""SELECT slug, title, kind, status, parent,
-                            (SELECT count(*) FROM articles a WHERE a.law=slug) AS n FROM laws""")
+        rows = self.rows("""SELECT slug, title, kind, status, parent, issued_hijri,
+                            (SELECT count(*) FROM articles a WHERE a.law=slug) AS n,
+                            EXISTS (SELECT 1 FROM laws c WHERE c.parent=laws.slug AND c.kind IN ('executive_regulation','rules')) AS has_reg
+                            FROM laws""")
         for r in rows:
             r["title"] = quality.display_title(r["title"])
             r["key"] = search_key(r["title"])
+            m = re.search(r"(1[34]\d\d)", r.get("issued_hijri") or "")
+            r["year_h"] = int(m.group(1)) if m else 0
             r["withheld"] = self.withheld.get(r["slug"])
             if r["withheld"] == "placeholder":
                 r["title"] = "وثيقة عنوانها قيد المراجعة"
@@ -240,32 +278,59 @@ def not_found(request: Request, what: str = "الصفحة") -> HTMLResponse:
 
 # ---------- pages ----------
 
+_CORE_SLUGS = (
+    "labor-law", "civil-transactions-law", "evidence-law", "sharia-procedure-law",
+    "commercial-courts-law", "companies-law", "personal-status-law", "criminal-procedure-law",
+)
+
+
 async def home(request: Request):
-    return render(request, "home.html", recent=recent_judgments(6))
+    by_slug = {t["slug"]: t for t in SITE.titles() if not t.get("withheld")}
+    quick_laws = [by_slug[s] for s in _CORE_SLUGS if s in by_slug]
+    return render(request, "home.html", recent=recent_judgments(6), quick_laws=quick_laws)
 
 
-def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset: int = 0) -> list[dict]:
-    """Newest judgments, each with the first article it cites (if any) and the opening of its facts."""
-    sql = """SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri, c.law, c.num, c.quote,
-                    l.title AS law_title, a.label
-             FROM precedents p
-             LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
-             LEFT JOIN laws l ON l.slug=c.law LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
-             WHERE 1=1"""
+def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = "",
+                     year: str = "", city: str = "", appeal: bool = False) -> tuple[str, str, list]:
     args: list = []
     lawf = ""
+    where = " WHERE 1=1"
     if law:
         lawf = " AND law=?"
         args.append(law)
-        sql += " AND c.law IS NOT NULL"
-    sql = sql.replace("{lawf}", lawf)
+        where += " AND c.law IS NOT NULL"
     if kind:
-        sql += " AND p.case_type=?"
+        where += " AND p.case_type=?"
         args.append(kind)
+    if level:
+        where += " AND p.level=?"
+        args.append(level)
+    if year and re.fullmatch(r"1[34]\d\d", year):
+        where += " AND p.date_hijri LIKE ?"
+        args.append(f"{year}%")
+    if city:
+        where += " AND p.court LIKE ?"
+        args.append(f"% - {city}")
+    if appeal:
+        where += " AND EXISTS (SELECT 1 FROM precedent_texts pt WHERE pt.id=p.id AND length(pt.appeal) > 10)"
     if q:
-        sql += " AND (p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
+        where += " AND (p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
         args += [f"%{q}%", f"%{q}%"]
-    sql += " ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"
+    return lawf, where, args
+
+
+def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset: int = 0,
+                     level: str = "", year: str = "", city: str = "", appeal: bool = False) -> list[dict]:
+    """Newest judgments, each with the first article it cites (if any), level, appeal flag, and opening facts."""
+    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal)
+    sql = f"""SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri, c.law, c.num, c.quote,
+                     l.title AS law_title, a.label,
+                     EXISTS (SELECT 1 FROM precedent_texts pt WHERE pt.id=p.id AND length(pt.appeal) > 10) AS has_appeal
+              FROM precedents p
+              LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
+              LEFT JOIN laws l ON l.slug=c.law LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
+              {where}
+              ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"""
     args += [n, offset]
     rows = SITE.rows(sql, args)
     for r in rows:
@@ -274,12 +339,24 @@ def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset:
     return rows
 
 
+def count_judgments(kind: str = "", law: str = "", q: str = "", level: str = "",
+                    year: str = "", city: str = "", appeal: bool = False) -> int:
+    if not any([kind, law, q, level, year, city, appeal]):
+        return case_type_counts().get("", 0)
+    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal)
+    sql = f"""SELECT count(*) n FROM precedents p
+              LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
+              {where}"""
+    return SITE.rows(sql, args)[0]["n"]
+
+
 # Case types in the order the tabs show them. The type is read from the judgment's own text (classify.py),
 # because the MoJ portal files some commercial judgments under labor, personal status or criminal courts.
 CASE_TYPES = ["تجارية", "عامة", "عمالية", "أحوال شخصية", "جزائية", "إدارية", "تحكيم"]
 _OLD_COURT = {"التجارية": "تجارية", "العامة": "عامة", "العمالية": "عمالية", "الأحوال الشخصية": "أحوال شخصية",
               "الجزائية": "جزائية", "الإدارية": "إدارية"}
 _type_counts: dict | None = None
+_jfacets: dict | None = None
 
 
 def case_type_counts() -> dict[str, int]:
@@ -291,6 +368,24 @@ def case_type_counts() -> dict[str, int]:
     return _type_counts
 
 
+def judgment_facets() -> dict:
+    global _jfacets
+    if _jfacets is None:
+        levels = [r["level"] for r in SITE.rows(
+            "SELECT level, count(*) n FROM precedents WHERE level IS NOT NULL AND trim(level)!='' GROUP BY level ORDER BY n DESC")]
+        years = [r["y"] for r in SITE.rows(
+            "SELECT substr(date_hijri, 1, 4) y, count(*) n FROM precedents WHERE date_hijri GLOB '1[34][0-9][0-9]*' GROUP BY y ORDER BY y DESC LIMIT 20")]
+        cities_raw = SITE.rows("SELECT court, count(*) n FROM precedents WHERE court LIKE '% - %' GROUP BY court")
+        city_counts: dict[str, int] = {}
+        for r in cities_raw:
+            c = r["court"].rsplit(" - ", 1)[1].strip()
+            if c and len(c) <= 24:
+                city_counts[c] = city_counts.get(c, 0) + r["n"]
+        cities = [c for c, _ in sorted(city_counts.items(), key=lambda x: -x[1])[:15]]
+        _jfacets = {"levels": levels, "years": years, "cities": cities}
+    return _jfacets
+
+
 async def judgments_index(request: Request):
     kind = request.query_params.get("type", "")
     old = request.query_params.get("court", "")
@@ -299,31 +394,70 @@ async def judgments_index(request: Request):
     if kind not in CASE_TYPES:
         kind = ""
     law = request.query_params.get("law", "")
+    level = request.query_params.get("level", "").strip()[:30]
+    year = request.query_params.get("year", "").strip()[:4]
+    city = request.query_params.get("city", "").strip()[:30]
+    appeal = request.query_params.get("appeal", "") in ("1", "true", "yes")
     q = request.query_params.get("q", "").strip()[:100]
     page = max(1, int(request.query_params.get("page", "1") or 1))
-    rows = recent_judgments(30, kind, law, q, (page - 1) * 30)
+    rows = recent_judgments(30, kind, law, q, (page - 1) * 30, level=level, year=year, city=city, appeal=appeal)
+    filtered_total = count_judgments(kind, law, q, level=level, year=year, city=city, appeal=appeal)
     top_laws = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
                             GROUP BY c.law ORDER BY n DESC LIMIT 8""")
+    for tl in top_laws:
+        tl["title"] = quality.display_title(tl["title"])
     law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
     counts = case_type_counts()
     tabs = [("", "كل الأحكام", counts.get("", 0))] + [(t, t, counts[t]) for t in CASE_TYPES if counts.get(t)]
-    return render(request, "judgments_index.html", rows=rows, total=case_type_counts()[""], kind=kind, law=law, law_title=law_title, q=q,
-                  page=page, top_laws=top_laws, tabs=tabs, nav="judgments")
+    facets = judgment_facets()
+    return render(request, "judgments_index.html", rows=rows, total=counts[""], filtered_total=filtered_total,
+                  kind=kind, law=law, law_title=law_title, level=level, year=year, city=city, appeal=appeal,
+                  q=q, page=page, top_laws=top_laws, tabs=tabs, facets=facets, nav="judgments")
+
+
+def _sort_letter(key: str) -> str:
+    k = key
+    for pref in ("نظام ", "لائحه ", "اللائحه التنفيذيه لنظام ", "قرار ", "قواعد ", "تنظيم ", "اتفاقيه "):
+        if k.startswith(pref):
+            k = k[len(pref):]
+            break
+    if k.startswith("ال") and len(k) > 2:
+        k = k[2:]
+    ch = k[:1] or "؟"
+    return "أ" if ch in ("ا", "أ", "إ", "آ") else ch
 
 
 async def laws_index(request: Request):
     kind = request.query_params.get("kind", "law")
     if kind not in KIND_LABEL:
         kind = "law"
-    rows = [t for t in SITE.titles() if t["kind"] == kind or (kind == "executive_regulation" and t["kind"] == "rules")]
-    rows.sort(key=lambda t: (t["status"] != "ساري", t["key"]))
-    letters: dict[str, list] = {}
-    for t in rows:
-        k = t["key"]
-        k = k[5:] if k.startswith("نظام ") else k
-        k = k[2:] if k.startswith("ال") else k
-        letters.setdefault((k[:1] or "؟"), []).append(t)
-    return render(request, "laws.html", kind=kind, rows=rows, nav="laws")
+    sort = request.query_params.get("sort", "")
+    if sort not in ("", "newest", "articles", "alpha"):
+        sort = ""
+    show_withheld = request.query_params.get("show") == "withheld"
+    all_rows = [t for t in SITE.titles() if t["kind"] == kind or (kind == "executive_regulation" and t["kind"] == "rules")]
+    withheld_rows = [t for t in all_rows if t.get("withheld")]
+    rows = withheld_rows if show_withheld else [t for t in all_rows if not t.get("withheld")]
+    if sort == "newest":
+        rows.sort(key=lambda t: (-t.get("year_h", 0), t["status"] != "ساري", t["key"]))
+    elif sort == "articles":
+        rows.sort(key=lambda t: (-(t.get("n") or 0), t["key"]))
+    elif sort == "alpha":
+        rows.sort(key=lambda t: _sort_letter(t["key"]) + " " + t["key"])
+    else:
+        rows.sort(key=lambda t: (t["status"] != "ساري", t["key"]))
+    alpha_letters: list[str] = []
+    if sort in ("", "alpha") and not show_withheld:
+        seen_l: set[str] = set()
+        for t in rows:
+            ch = _sort_letter(t["key"])
+            t["letter"] = ch
+            if ch not in seen_l and "ء" <= ch <= "ي":
+                seen_l.add(ch)
+                alpha_letters.append(ch)
+        alpha_letters.sort()
+    return render(request, "laws.html", kind=kind, sort=sort, rows=rows, withheld_n=len(withheld_rows),
+                  show_withheld=show_withheld, alpha_letters=alpha_letters, nav="laws")
 
 
 async def law_page(request: Request):
@@ -479,9 +613,12 @@ async def article_page(request: Request):
     pending = [d for d in a["delegations"] if not d["target_law"]]
     issued, pending_now = issued_under(a, linked, pending)
     jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
+    has_cur_diff = bool(a.get("current_text") and a.get("consolidation") in CURRENT and a.get("consolidation") != "added"
+                        and a.get("status") != "repealed" and a.get("consolidation") not in ("repealed", "merged"))
+    adiff = diff_html(a.get("text"), a.get("current_text")) if has_cur_diff else Markup("")
     return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a, jn=jn,
                   history=history, linked=linked, pending=pending, under_n=under_n, issued=issued, pending_now=pending_now,
-                  amend_note=amend_note, cur_year=cur_year, orig_year=orig_year)
+                  amend_note=amend_note, cur_year=cur_year, orig_year=orig_year, adiff=adiff)
 
 
 
@@ -937,10 +1074,12 @@ async def search(request: Request):
     groups_list = list(groups.values())
     # laws before regulations and decisions; in force first; then the best-matching text, not the most hits
     groups_list.sort(key=lambda g: (g["kind"] != "law", g["status"] != "ساري", g["first"]))
-    if not rows and not named:
+    judgment_hits = recent_judgments(4, q=q) if (not kind and len(q) >= 2) else []
+    if not rows and not named and not judgment_hits:
         inbox.log_miss(q)
     return render(request, "results.html", q=q, kind=kind, groups=groups_list[:25], kcounts=counts,
-                  total=len(rows), capped=len(rows) >= 400 and not kind, named=named, cache=300)
+                  total=len(rows), capped=len(rows) >= 400 and not kind, named=named,
+                  judgment_hits=judgment_hits, cache=300)
 
 
 # ---------- static pages ----------
@@ -1044,7 +1183,9 @@ def web_routes() -> list:
 
 def create_app():
     """The site and the MCP endpoint (/mcp) in one Starlette app."""
-    global SITE
+    global SITE, _type_counts, _jfacets
+    _type_counts = None
+    _jfacets = None
     from mcp.server.transport_security import TransportSecuritySettings
 
     from .. import mcp_server

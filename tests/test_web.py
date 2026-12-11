@@ -316,3 +316,30 @@ def test_precedents_cites_same_law_and_paired_articles():
         ("evidence", "105"),
     ]
 
+
+def test_clean_titles_diff_faceted_judgments_and_unified_search(client):
+    from saudi_laws.quality import display_title
+    assert display_title("قرار قصر العمل في منافذ البيع |") == "قرار قصر العمل في منافذ البيع"
+    assert display_title("نظام  السجل   التجاري  |HRSD ") == "نظام السجل التجاري"
+
+    # Article diff tab for amended article 77
+    art77 = client.get("/law/labor-law/77").text
+    assert "مقارنة التعديل" in art77 and 'id="art-diff"' in art77 and '<ins class="dins">' in art77
+
+    # Faceted judgments filters (level, year, city, appeal)
+    r_app = client.get("/judgments?appeal=1").text
+    assert "/judgment/moj-3" in r_app and "/judgment/moj-2" not in r_app
+    r_city = client.get("/judgments?city=الرياض").text
+    assert "/judgment/moj-3" in r_city and "/judgment/moj-2" not in r_city
+    r_yr = client.get("/judgments?year=1446").text
+    assert "/judgment/moj-2" in r_yr and "/judgment/moj-3" not in r_yr
+
+    # Laws sorting
+    assert client.get("/laws?sort=newest").status_code == 200
+    assert client.get("/laws?sort=articles").status_code == 200
+
+    # Unified search shows matching judgments alongside statutes
+    sr = client.get("/search", params={"q": "إنهاء العقد"}).text
+    assert "من الأحكام القضائية" in sr and "/judgment/moj-3" in sr
+
+

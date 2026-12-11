@@ -632,7 +632,7 @@ mark.jhit.cur { background: var(--blue); color: var(--on-blue); box-shadow: 0 0 
   }
   html, body { height: auto !important; overflow: visible !important; background: #fff !important; color: #000; }
   body { font-size: 11.5pt; }
-  .top, .foot, .skip, .themebtn, .lawnav, .lnpanel, .lntoggle, .sheetbar, .jacts, .jbar, .jmbar, .artdlg, .suggest, .activefilters, .artjump, .stfilters, .artcopy, .totop, .tsize, .vswitch, .pager, .endpager, .tabs,
+  .top, .foot, .skip, .themebtn, .lawnav, .lnpanel, .lntoggle, .sheetbar, .jacts, .jbar, .jmbar, .artdlg, .suggest, .activefilters, .artjump, .stfilters, .artcopy, .totop, .alphabar, .listtoolbar, .jfacets, .corestrip, .tsize, .vswitch, .pager, .endpager, .tabs,
   button, .lawsearch, .filterbox, .copied, a[href^="/report"], a[href^="/contribute"], .aside, .rail, form { display: none !important; }
   .docshell, .docmain, .docin, .jlayout, .listpage, .jside, .container, main, section, .sheet, .fulltext, .art {
     display: block !important; position: static !important; overflow: visible !important; max-height: none !important;
@@ -725,3 +725,65 @@ mark.jhit.cur { background: var(--blue); color: var(--on-blue); box-shadow: 0 0 
 .totop:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
 .totop[hidden] { display: none; }
 @media (max-width: 960px) { .totop { bottom: 76px; inset-inline-end: 14px; } }
+
+/* شريط الأنظمة الأساسية في الرئيسية */
+.corestrip { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.corestrip h2 { font-size: 15px; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
+.corechips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.corechips a { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 13px; border-radius: 999px; background: var(--canvas); border: 1px solid var(--line); color: var(--ink); font-size: 14px; font-weight: 500; }
+.corechips a:hover { background: var(--blue-tint); border-color: var(--blue); color: var(--blue-dark); text-decoration: none; }
+.corechips a span { font-size: 12px; color: var(--ink-3); font-weight: 400; }
+
+/* بطاقات الأحكام الغنية في الرئيسية والقوائم */
+.jftop { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }
+.jfbadges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; }
+.jfsnip { display: block; margin-top: 6px; font-family: var(--text); font-size: 15.5px; line-height: 1.85; color: var(--ink-2); }
+.jbadge { display: inline-block; margin-inline-end: 6px; padding: 1px 9px; border-radius: 999px; background: var(--canvas-2); color: var(--ink-2); font-size: 12.5px; font-weight: 500; }
+.jbadge.ap { background: var(--blue-tint); color: var(--blue-dark); }
+.jfbadges .jtype, .jfbadges .jbadge { margin-inline-end: 0; }
+.lyear { color: var(--ink-3); font-size: 13px; margin-inline-end: 10px; }
+
+/* أدوات صفحة الأنظمة: تصفية، فرز، حروف، تبديل قائمة/بطاقات */
+.listtoolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; margin-bottom: 14px; }
+.listtoolbar .stfilters { margin-top: 0; }
+.listcontrols { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-inline-start: auto; }
+.sortbar { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; color: var(--ink-3); }
+.sortbar a { display: inline-flex; align-items: center; min-height: 34px; padding: 0 10px; border-radius: var(--r-s); color: var(--ink-2); font-weight: 500; }
+.sortbar a:hover { background: var(--canvas); color: var(--ink); text-decoration: none; }
+.sortbar a[aria-current="true"] { background: var(--blue-tint); color: var(--blue-dark); font-weight: 700; }
+.viewswitch { display: inline-flex; gap: 2px; padding: 2px; border-radius: var(--r-s); background: var(--canvas-2); }
+.vsb { min-height: 32px; padding: 0 11px; border: 0; border-radius: 6px; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+.vsb[aria-pressed="true"] { background: var(--paper); color: var(--ink); font-weight: 700; box-shadow: 0 1px 2px rgba(15,59,46,.14); }
+.alphabar { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 18px; padding: 8px 10px; border-radius: 10px; background: var(--canvas); border: 1px solid var(--line-2); }
+.alphab { min-width: 32px; height: 32px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; color: var(--ink-2); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.alphab:hover { background: var(--paper); color: var(--ink); }
+.alphab[aria-pressed="true"] { background: var(--navy); color: #fff; }
+
+/* عرض البطاقات لصفحة الأنظمة */
+.rowlist.as-grid { columns: unset !important; border-top: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+.rowlist.as-grid li { border: 0; }
+.rowlist.as-grid li > a { height: 100%; flex-direction: column; align-items: stretch; justify-content: space-between; gap: 10px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.rowlist.as-grid li > a:hover { border-color: var(--blue); background: var(--paper); box-shadow: 0 8px 20px -14px rgba(15,59,46,.35); }
+.rowlist.as-grid .rt { font-weight: 700; line-height: 1.5; }
+.rowlist.as-grid .meta { display: flex; justify-content: space-between; padding-top: 8px; border-top: 1px solid var(--line-2); }
+
+/* فلاتر مستكشف الأحكام المتقدمة */
+.jsearchform { margin-bottom: 18px; }
+.jfacets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.jselect-wrap { display: inline-flex; align-items: center; gap: 6px; padding: 0 10px 0 4px; height: 40px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--paper); font-size: 14px; color: var(--ink-3); }
+.jselect { height: 36px; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; outline: 0; padding-inline: 4px; }
+.jcheck { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--paper); font-size: 14px; font-weight: 500; color: var(--ink-2); cursor: pointer; }
+.jcheck:has(input:checked) { background: var(--blue-tint); border-color: var(--blue); color: var(--blue-dark); }
+.jcheck input { width: 16px; height: 16px; accent-color: var(--blue); }
+
+/* مقارنة التعديلات (Diff) في صفحة المادة */
+.diffkey { display: flex; flex-wrap: wrap; gap: 10px; font-family: var(--sans); font-size: 13px; margin-bottom: 14px !important; padding-bottom: 10px; border-bottom: 1px solid var(--line-2); }
+.dins { background: var(--green-bg); color: var(--green); text-decoration: none; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+.ddel { background: var(--red-bg); color: var(--red); text-decoration: line-through; padding: 1px 4px; border-radius: 4px; opacity: .9; }
+
+@media (max-width: 760px) {
+  .jfacets { gap: 8px; }
+  .jselect-wrap { flex: 1 1 calc(50% - 6px); justify-content: space-between; }
+  .jcheck { flex: 1 1 100%; justify-content: center; }
+  .listcontrols { margin-inline-start: 0; width: 100%; justify-content: space-between; }
+}

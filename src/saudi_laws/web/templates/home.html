@@ -24,7 +24,6 @@
       <button class="btn" type="submit">ابحث</button>
     </form>
     <p class="examples"><span>جرّب:</span><a href="/search?q=نظام العمل 77">نظام العمل ٧٧</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a><a href="/search?q=جدول المحامين">جدول المحامين</a><a href="/search?q=نظام الإثبات 22">نظام الإثبات ٢٢</a></p>
-
   </div>
 </div></section>
 <div class="container">
@@ -33,6 +32,12 @@
     <ul class="reclist" id="reclist"></ul>
     <button type="button" class="linkbtn" id="recclear" title="يُحفظ هذا السجل في جهازك فقط">امسح السجل</button>
   </section>
+  {% if quick_laws %}
+  <section class="corestrip" aria-labelledby="h-core">
+    <h2 id="h-core">أنظمة أساسية</h2>
+    <ul class="corechips">{% for t in quick_laws %}<li><a href="/law/{{ t.slug|url }}">{{ t.title }}<span>{{ t.n|mawad }}</span></a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
   <div class="homegrid">
     <div>
       <section class="mine" id="mine" aria-labelledby="h-mine"><div class="sechead"><h2 id="h-mine">أنظمتي</h2><a href="/laws">كل الأنظمة ({{ counts.law|ar }})</a></div>
@@ -50,7 +55,12 @@
       </section>
     </div>
     <section aria-labelledby="h-j"><div class="sechead"><h2 id="h-j">أحدث الأحكام</h2><a href="/judgments">كل الأحكام</a></div>
-      <ul class="jfeed">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}"><b>{{ p.court }}</b><span class="jd">صدر {{ p.date_hijri|hijri }}</span>{% if p.law_title %}<span class="jl">استشهد بـ{{ p|lab }} من {{ p.law_title }}</span>{% endif %}</a></li>{% endfor %}</ul>
+      <ul class="jfeed">{% for p in recent %}<li><a href="/judgment/{{ p.id|url }}">
+        <span class="jftop"><b>{{ p.court }}</b><span class="jd">{{ p.date_hijri|hijri }}</span></span>
+        <span class="jfbadges">{% if p.case_type %}<span class="jtype">{{ p.case_type }}</span>{% endif %}{% if p.level %}<span class="jbadge">{{ p.level }}</span>{% endif %}{% if p.has_appeal %}<span class="jbadge ap">به استئناف</span>{% endif %}</span>
+        {% if p.summary %}<span class="jfsnip">{{ p.summary|truncate(130, True, '…') }}</span>{% endif %}
+        {% if p.law_title %}<span class="jl">استشهد بـ{{ p|lab }} من {{ p.law_title }}</span>{% endif %}
+      </a></li>{% endfor %}</ul>
     </section>
   </div>
   <section class="mcp" aria-labelledby="h-mcp" style="margin-top:0;margin-bottom:64px"><div><h2 id="h-mcp">اربطها بنموذج الذكاء الاصطناعي</h2><p>المنصة خادم MCP مجاني. يقرأ منها Claude وChatGPT وغيرهما المادة ومصدرها، بدل أن يكتبها من ذاكرته.</p></div><a class="btn navy" href="/connect">طريقة الربط</a></section>

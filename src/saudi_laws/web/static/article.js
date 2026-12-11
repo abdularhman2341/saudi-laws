@@ -54,14 +54,24 @@
   }
   var cur = 'cur';
   var st = document.getElementById('state');
+  var diffEl = document.getElementById('art-diff');
   document.querySelectorAll('.vswitch .v').forEach(function (b) {
     b.addEventListener('click', function () {
       cur = b.dataset.v;
       document.querySelectorAll('.vswitch .v').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       document.getElementById('art-cur').hidden = cur !== 'cur';
-      document.getElementById('art-orig').hidden = cur !== 'orig';
-      if (st) st.textContent = st.dataset[cur];
-      document.getElementById('copy').textContent = cur === 'cur' ? 'انسخ النص مع مصدره' : 'انسخ النص الأصلي مع مصدره';
+      var origEl = document.getElementById('art-orig');
+      if (origEl) origEl.hidden = cur !== 'orig';
+      if (diffEl) diffEl.hidden = cur !== 'diff';
+      if (st && st.dataset[cur]) st.textContent = st.dataset[cur];
+      var copyBtn = document.getElementById('copy');
+      if (copyBtn) {
+        var spanText = cur === 'orig' ? 'انسخ النص الأصلي مع مصدره' : 'انسخ النص مع مصدره';
+        var svg = copyBtn.querySelector('svg');
+        copyBtn.textContent = '';
+        if (svg) copyBtn.appendChild(svg);
+        copyBtn.appendChild(document.createTextNode(spanText));
+      }
     });
   });
   var idx = document.querySelector('#artindex [aria-current="true"]');
@@ -115,7 +125,7 @@
     return x.replace(/[​-‏‪-‮⁦-⁩﻿]/g, '').replace(/[ \t ]+/g, ' ').trim();
   }
   btn.addEventListener('click', function () {
-    var el = document.getElementById(cur === 'cur' ? 'art-cur' : 'art-orig');
+    var el = document.getElementById(cur === 'orig' ? 'art-orig' : 'art-cur');
     var ps = [].map.call(el.querySelectorAll('p'), function (p) {
       var c = p.cloneNode(true); c.querySelectorAll('.am').forEach(function (n) { n.remove(); });
       return clean(c.textContent);

@@ -17,6 +17,7 @@ import os
 import re
 import sqlite3
 import sys
+import unicodedata
 from functools import lru_cache
 
 _AR = "ء-ي"
@@ -85,8 +86,10 @@ def withheld_for(db_path: str) -> dict[str, str]:
 
 
 def display_title(title: str) -> str:
-    """Drop fetcher suffixes such as « |HRSD»."""
-    return re.sub(r"\s*\|\s*[A-Z]{2,}\s*$", "", title).strip()
+    """Drop fetcher suffixes such as « |HRSD» or trailing «|», normalize NFC and whitespace."""
+    t = unicodedata.normalize("NFC", title or "")
+    t = re.sub(r"\s*\|\s*(?:[A-Za-z0-9 _-]{0,30})?$", "", t)
+    return re.sub(r"\s+", " ", t).strip()
 
 
 @lru_cache(maxsize=4)
