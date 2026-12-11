@@ -498,6 +498,7 @@ details.chunk summary span { color: var(--ink-3); font-weight: 400; font-size: 1
 .jfind input::placeholder { color: var(--ink-3); }
 .jfind-n { font-size: 12px; font-weight: 700; color: var(--blue); padding-inline: 4px; white-space: nowrap; }
 .jfind-b { width: 28px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: var(--ink-2); cursor: pointer; font: inherit; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; }
+.jfind-b[hidden], .jfind[hidden], .jfocusbtn[hidden] { display: none; }
 .jfind-b:hover { background: var(--canvas-2); color: var(--ink); }
 .jbar .tsize { height: 38px; padding: 2px; }
 .jbar .tsb { width: 34px; height: 34px; }
