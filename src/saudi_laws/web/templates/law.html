@@ -29,7 +29,11 @@
 
 
   <section class="dsec" style="margin-top:40px" aria-labelledby="h-idx">
-  {% if as_text %}
+  {% if as_text and not full %}
+    <h2 id="h-idx">النص</h2>
+    <p class="state">لا ننشر نص هذا الصك هنا: نسخته الرسمية صورة ممسوحة، والنص المقروء منها آليًا فيه أخطاء. اقرأه في مصدره الرسمي.</p>
+    {% if law.source_url %}<p style="margin-top:16px"><a class="btn" href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">اقرأ الصك في {{ law.source_url|source_name }}</a></p>{% endif %}
+  {% elif as_text %}
     <h2 id="h-idx">النص</h2>
     <div class="sheet">
       <div class="text">{% for f in full %}{% if full|length > 1 and f.label %}<h3 class="sub">{{ f.label }}</h3>{% endif %}{{ f.text|paras }}{% endfor %}</div>

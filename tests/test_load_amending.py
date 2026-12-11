@@ -92,3 +92,35 @@ def test_located_replacement_beside_a_global_one_is_not_skipped():
     assert ok == "الرئيس التنفيذي: الرئيس التنفيذي للهيئة."
     # BOE spaced the colon, so the located wording is not found: the article is left for review, not half-amended
     assert apply({"num": "1", "text": "الأمين العام : أمين عام الهيئة.", "amendments": ["n"]}, decree, 0, title) is None
+
+
+def test_links_only_for_instruments_without_clean_text(tmp_path):
+    """An instrument with only an OCR copy (or a gazette page that is another instrument) becomes an entry with no
+    text whose source is the official scan; one already held with clean text is left as it is."""
+    from saudi_laws.decisions import import_amending_links
+    src, data = tmp_path / "amending", tmp_path / "data"
+    for folder in ("uqn", "boe", "ncar"):
+        (src / folder).mkdir(parents=True)
+    (data / "laws" / "some-law").mkdir(parents=True)
+    (data / "laws" / "some-law" / "law.json").write_text("{}", encoding="utf-8")
+    held = data / "laws" / "amending-cm-123-1443-02-21" / "law.json"
+    held.parent.mkdir(parents=True)
+    held.write_text('{"kept": true}', encoding="utf-8")
+    amends = {"parent": "some-law", "amends": [{"slug": "some-law", "title": "نظام ما"}]}
+    boe = _cm("77", "1/1/1440", "قراءة آلية مشوهة") | amends | {
+        "text_kind": "ocr", "source_url": "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/abc", "sha256": "aa"}
+    ncar = _cm("88", "1/1/1441", "قراءة آلية") | amends | {
+        "text_kind": "ocr", "source_url": "https://ncar.gov.sa/api/x/OriginalAttachPath",
+        "source_page": "https://ncar.gov.sa/document-details/y", "sha256": "bb"}
+    for folder, name, d in (("boe", "cm-77-1440-01-01", boe), ("ncar", "cm-88-1441-01-01", ncar),
+                            ("boe", "cm-123-1443-02-21", boe), ("uqn", "cm-123-1443-02-21", boe)):
+        (src / folder / f"{name}.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    counts = import_amending_links(src, data)
+    assert counts == {"loaded": 2, "kept_existing": 1, "no_source": []}
+    assert held.read_text(encoding="utf-8") == '{"kept": true}'
+    law = json.loads((data / "laws" / "amending-cm-77-1440-01-01" / "law.json").read_text(encoding="utf-8"))
+    assert law["title"].startswith("قرار مجلس الوزراء رقم (77)") and law["parent"] == "some-law"
+    assert law["articles"] == [] and "قراءة" not in json.dumps(law, ensure_ascii=False)
+    assert law["source"]["url"] == "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/abc" and "صورة ممسوحة" in law["note"]
+    law = json.loads((data / "laws" / "amending-cm-88-1441-01-01" / "law.json").read_text(encoding="utf-8"))
+    assert law["source"]["url"] == "https://ncar.gov.sa/document-details/y"

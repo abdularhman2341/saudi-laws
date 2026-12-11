@@ -22,3 +22,8 @@ articles it names. An item that doesn't land exactly leaves the article as `need
 
 Not in the list: 32 needs_review articles whose notes name no decree or decision, and 63 whose decree is
 already held but whose wording decree_ops couldn't apply.
+
+Status 2026-12-11: all 219 fetched (`raw/amending` on `data/boe-all`). 48 loaded with Umm Al-Qura text
+(`import-amending`). The other 171 (167 with only an OCR copy of a scan, and 4 whose gazette page was another
+instrument) are loaded by `import-amending-links` as entries with no text that link to the official scan, so the
+articles they amend point to them; decree_ops does not apply anything from them.

@@ -203,3 +203,49 @@ def import_amending(src: Path, data: Path, include_ocr: bool = False) -> dict:
         p.write_text(json.dumps(law, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         counts["loaded"] += 1
     return counts
+
+
+def import_amending_links(src: Path, data: Path) -> dict:
+    """The amending instruments that import_amending leaves out because no clean copy exists (only OCR of a scan,
+    or a gazette page that turned out to be another instrument): each becomes a decision with no text, whose title
+    starts with the instrument (so amendment_refs links the articles it amends to it) and whose source is the
+    official scan: the BOE viewer page BOE attaches to the amended article, else the NCAR document page
+    (sha256 = the scan as fetched into raw/amending).
+
+    The OCR text is never stored. An instrument already in data/laws (clean text) is left as it is."""
+    counts = {"loaded": 0, "kept_existing": 0, "no_source": []}
+    ids = sorted({f.stem for folder in ("uqn", "boe", "ncar") for f in (src / folder).glob("*.json")})
+    for iid in ids:
+        p = data / "laws" / f"amending-{iid}" / "law.json"
+        if p.exists():
+            counts["kept_existing"] += 1
+            continue
+        d, url, name = None, None, None
+        for folder, key, label in (("boe", "source_url", "هيئة الخبراء"),
+                                   ("ncar", "source_page", "المركز الوطني للوثائق والمحفوظات")):
+            f = src / folder / f"{iid}.json"
+            if f.exists():
+                d = json.loads(f.read_text(encoding="utf-8"))
+                url, name = d.get(key), label
+                if url:
+                    break
+        if not d or not url or not str(url).startswith("https://") or not d.get("sha256"):
+            counts["no_source"].append(iid)
+            continue
+        law = to_law({"title": d["title"], "issuer": d.get("issuer"), "number": d.get("number"),
+                      "date_hijri": d.get("date"), "source_url": url, "sha256": d.get("sha256"),
+                      "fetched_at": d.get("fetched_at"), "law_slug": d.get("parent"), "slug": f"amending-{iid}"}, name)
+        amended = "، ".join(a["title"] for a in d.get("amends") or [])
+        law["note"] = (f"صك معدِّل ({amended})." if amended else "صك معدِّل.") + (
+            " نسخته الرسمية صورة ممسوحة، فلم ننشر نصه هنا؛ اقرأه في مصدره الرسمي.")
+        law["source"]["name"] = name
+        law["published_hijri"] = None
+        law["text_source_only"] = True
+        law["warnings"] = []
+        law["articles"] = []
+        if law["parent"] and not (data / "laws" / law["parent"] / "law.json").exists():
+            law["parent"] = None
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(law, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        counts["loaded"] += 1
+    return counts

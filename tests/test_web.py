@@ -84,6 +84,10 @@ def client(tmp_path_factory):
     db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)", ("moj-3", "labor-law", "77", "cites", "وفق المادة السابعة والسبعين من نظام العمل"))
     db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
                ("moj-3", "1", "XyZ", zlib.compress(body3.encode()), zlib.compress("قررت الدائرة تأييد الحكم.".encode())))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("amending-rd-m46-1436-06-05", "المرسوم الملكي رقم (م/46) وتاريخ 1436/6/5هـ", "decision", None, "ساري",
+                "1436/06/05", None, "[]", "labor-law", "https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/abc", None,
+                "2026-12-10", "صك معدِّل (نظام العمل). نسخته الرسمية صورة ممسوحة، فلم ننشر نصه هنا؛ اقرأه في مصدره الرسمي."))
     db.commit()
     db.close()
     import os
@@ -254,3 +258,9 @@ def test_law_without_its_regulations_says_so(client):
     r = client.get("/law/new-law")
     assert "صدر هذا النظام حديثًا" in r.text and "مادة واحدة" in r.text
     assert "لم نجدها بعد" not in client.get("/law/labor-law").text  # it has its regulation
+
+
+def test_amending_decree_held_without_text_points_to_its_scan(client):
+    t = client.get("/law/amending-rd-m46-1436-06-05").text
+    assert "لا ننشر نص هذا الصك هنا" in t
+    assert 'href="https://laws.boe.gov.sa/BoeLaws/Laws/Viewer/abc"' in t
