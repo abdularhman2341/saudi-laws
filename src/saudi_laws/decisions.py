@@ -132,3 +132,74 @@ def _link(decision: dict, data: Path) -> int:
             n += 1
     f.write_text(json.dumps(dels, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return n
+
+
+_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+
+
+def wrong_instrument(d: dict) -> str | None:
+    """Why the fetched text is not the instrument it is filed under, or None. A gazette search can land on a later
+    instrument that only cites this one (its number then shows in the text as a reference), so: a Council of
+    Ministers decision must open with its own «قرار رقم (N) وتاريخ … Y», and no instrument can cite a date later
+    than its own."""
+    text = (d.get("text") or "").translate(_DIGITS)
+    num = str(d.get("number") or "").translate(_DIGITS).strip()
+    try:
+        year = int(str(d.get("date") or "").translate(_DIGITS).split("/")[0])
+    except ValueError:
+        return None
+    if year < 1000:  # a date written day/month/year
+        year = int(str(d.get("date")).translate(_DIGITS).split("/")[-1])
+    if "council" in str(d.get("instrument_kind", "")) or str(d.get("issuer", "")) == "مجلس الوزراء":
+        head = re.search(r"قرار\s*رقم\s*\(\s*([^)]+?)\s*\)\s*وتاريخ\s*[\d\s/]*?(1[34]\d\d)", text[:400])
+        if head and (head.group(1) != num or int(head.group(2)) != year):
+            return f"the text opens with decision {head.group(1)} of {head.group(2)}"
+    later = sorted({int(y) for y in re.findall(r"/\s*(1[34]\d\d)\s*هـ", text) if int(y) > year})
+    if later:
+        return f"the text cites dates of {later[0]}, after the instrument's own year {year}"
+    return None
+
+
+def import_amending(src: Path, data: Path, include_ocr: bool = False) -> dict:
+    """raw/amending (data/_pending/AMENDING-INSTRUMENTS.md): the royal decrees and Council of Ministers decisions
+    that BOE's notes name as amending an article. Each becomes a decision whose title starts with the instrument,
+    so amendment_refs finds it and decree_ops can apply its items.
+
+    Only clean text is loaded by default: the Umm al-Qura page (uqn/). BOE and NCAR copies are OCR of scans and
+    misread words and digits, so they are skipped unless include_ocr, and even then decree_ops leaves them alone
+    (the note says OCR)."""
+    counts = {"loaded": 0, "skipped_ocr": 0, "skipped_empty": 0, "skipped_wrong": []}
+    best: dict[str, Path] = {}
+    for folder in ("uqn", "boe", "ncar"):
+        for f in sorted((src / folder).glob("*.json")):
+            best.setdefault(f.stem, f)
+    for iid, f in sorted(best.items()):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        ocr = str(d.get("text_kind", "")).startswith("ocr")
+        if ocr and not include_ocr:
+            counts["skipped_ocr"] += 1
+            continue
+        if len((d.get("text") or "").strip()) < 200:
+            counts["skipped_empty"] += 1
+            continue
+        why = wrong_instrument(d)
+        if why:
+            counts["skipped_wrong"].append(f"{iid}: {why}")
+            continue
+        law = to_law({"title": d["title"], "issuer": d.get("issuer"), "number": d.get("number"),
+                      "date_hijri": d.get("date"), "source_url": d.get("source_url"), "sha256": d.get("sha256"),
+                      "fetched_at": d.get("fetched_at"), "text": d["text"], "law_slug": d.get("parent"),
+                      "slug": f"amending-{iid}"}, f.parent.name)
+        amended = "، ".join(a["title"] for a in d.get("amends") or [])
+        law["note"] = (f"صك معدِّل ({amended})." if amended else "صك معدِّل.") + (
+            " نص مستخرج آليًا (OCR) من صورة الصك؛ قد يحوي أخطاء قراءة، والمرجع هو الأصل." if ocr
+            else " النص من جريدة أم القرى.")
+        law["source"]["name"] = {"uqn": "أم القرى", "boe": "هيئة الخبراء", "ncar": "المركز الوطني للوثائق والمحفوظات"}.get(
+            f.parent.name, f.parent.name)
+        if law["parent"] and not (data / "laws" / law["parent"] / "law.json").exists():
+            law["parent"] = None
+        p = data / "laws" / law["slug"] / "law.json"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(law, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        counts["loaded"] += 1
+    return counts

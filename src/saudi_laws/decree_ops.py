@@ -24,7 +24,7 @@ _ITEM = re.compile(r"^\s*(?:(?:أولا|ثانيا|ثالثا|رابعا|خام�
 _ART = re.compile(r"(?:من\s+|في\s+|إلى\s+)?(?:هذه\s+)?المادة\s*\(\s*([^()]{2,40}?)\s*\)")
 _WORD_ART = re.compile(r"المادة\s+((?:ال\S+)(?:\s+و\S+)?(?:\s+مكرر(?:\s*\(\d\))?)?)")
 _ART_P = re.compile(r"\s*((?:من|في|إلى)\s+)?(?:هذه\s+)?المادة\s*\(\s*([^()]{2,40}?)\s*\)")
-_GLOBAL = re.compile(r"أينما\s+(?:وردت|ورد)\s+في\s+(?:هذا\s+)?النظام|في\s+جميع\s+مواد\s+النظام")
+_GLOBAL = re.compile(r"(?:أينما|حيثما)\s+(?:وردت|ورد)\s+في\s+(?:هذا\s+)?(?:النظام|التنظيم|اللائحة)|في\s+جميع\s+مواد\s+النظام")
 _OPEN, _CLOSE = "«“\"", "»”\""
 
 
@@ -115,6 +115,8 @@ def items(text: str) -> list[dict]:
 
 
 _TOP = re.compile(r"^\s*(?:أولا|ثانيا|ثالثا|رابعا|خامسا|سادسا|سابعا|ثامنا|تاسعا|عاشرا)[ًٌ]?\s*[:：\-–]", re.M)
+# a top item that changes wording in another instrument «… الواردة في المادة (5) من نظام …»
+_OTHER = re.compile(r"(?:الواردة|أينما\s+وردت|حيثما\s+وردت)\s+(?:[^\n]{0,80}?\s)?في\s+(?:[^\n]{0,80}?\s)?(?:من\s+)?(?:نظام|تنظيم|لائحة|اللائحة|قواعد|قرار)\s")
 _NAMES = re.compile(r"تعديل\s+(?:بعض\s+(?:مواد|أحكام)\s+)?((?:نظام|تنظيم|لائحة|اللائحة|النظام)\s[^،,\n(–-]{3,120})")
 
 
@@ -139,9 +141,14 @@ def section_for(text: str, title: str) -> str | None:
             named.append((a, m.group(1)))
     if not named:
         return body if len(_NAMES.findall(_statement(body))) <= 1 else None
-    if len({_key(n) for _, n in named}) == 1:
-        return body  # one law, perhaps over several top items
     want = _key(title)
+    if len({_key(n) for _, n in named}) == 1:
+        name = named[0][1]
+        if want and (want in _key(name) or _key(name).startswith(want[:25])):
+            return body  # one law, perhaps over several top items
+        if len(named) == len(tops) and len(_OTHER.findall(_statement(body))) == 0:
+            return body  # every top item amends the one law the decree names
+        return None  # an omnibus decree: the other top items change other instruments in passing
     for k, (a, name) in enumerate(named):
         if want and (want in _key(name) or _key(name).startswith(want[:25])):
             return body[a:named[k + 1][0] if k + 1 < len(named) else len(body)]
@@ -168,7 +175,8 @@ def for_article(text: str, num: str) -> str | None:
             else:
                 t = _outside(t, lambda p: _ART_P.sub(
                     lambda m: f" {m.group(1) or ''}هذه المادة" if article_key("المادة " + m.group(2)) == num else m.group(0), p))
-            chunks.append(("- " + t, it["global"]))
+            named_here = it["article"] == num or num in it.get("listed", [])
+            chunks.append(("- " + t, it["global"] and not named_here))
     if not chunks or all(g for _, g in chunks):
         return None  # only global replacements: not enough to say the decree is about this article
     return "\n".join(c for c, _ in chunks)
@@ -215,12 +223,18 @@ def apply(article: dict, decree_text: str, note_index: int, title: str = "") -> 
                 return None
             pieces = []
             for chunk in re.split(r"\n(?=- )", note):
-                if _GLOBAL.search(_statement(chunk)):
-                    # «إحلال X محل Y، وإحلال Z محل W أينما وردت في النظام»: each replacement on its own,
-                    # so one with nothing to replace in this article does not drop the others
-                    pieces += ["- " + p.lstrip("- ") + " أينما وردت في النظام" for p in re.split(r"[،,]\s*و(?=إحلال)", chunk)]
-                else:
-                    pieces.append(chunk)
+                # «إحلال X محل Y، وإحلال Z محل W أينما وردت في النظام» / «تعديل عبارة X -الواردة في المادة- إلى Y،
+                # وإحلال Z محل W أينما وردت»: each operation on its own, so one with nothing to replace in this
+                # article does not drop the others and one handler does not take the line for both. A piece that
+                # names where its words are («الواردة في المادة …») stays local: not finding them fails the article.
+                parts = re.split(r"[،,]\s*و(?=إحلال)", chunk)
+                glob = bool(_GLOBAL.search(chunk))
+                if len(parts) == 1 or (not glob and re.match(r"^[-\s]*إحلال", parts[0])):
+                    pieces.append(chunk)  # replacements sharing one place («… الواردة في الفقرة (2)») stay together
+                    continue
+                for p in parts:
+                    local = re.search(r"الواردة\s+في\s+(?:المادة|الفقرة|البند|هذه)", p)
+                    pieces.append("- " + p.lstrip("- ") + (" أينما وردت في النظام" if glob and not local and not _GLOBAL.search(p) else ""))
             for chunk in pieces:
                 glob = bool(_GLOBAL.search(_statement(chunk)))
                 whole_new = _note_result(chunk)
@@ -248,7 +262,9 @@ def improve(db) -> int:
 
     rows = db.execute("""SELECT a.law, a.num, a.text, a.amendments, r.target, r.note, l.title
                          FROM articles a JOIN amendment_refs r ON r.law=a.law AND r.num=a.num JOIN laws l ON l.slug=a.law
+                         JOIN laws t ON t.slug=r.target
                          WHERE a.consolidation='needs_review' AND r.target IS NOT NULL
+                           AND coalesce(t.note, '') NOT LIKE '%OCR%'  -- a scan's OCR misreads words: never build wording from it
                          ORDER BY a.law, a.num, r.note DESC""").fetchall()
     texts: dict[str, str] = {}
     done: set = set()
