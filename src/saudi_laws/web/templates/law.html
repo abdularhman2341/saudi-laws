@@ -15,6 +15,7 @@
   {% if law.kind == 'law' %}{% include "_pin.html" %}{% endif %}
   <dl class="facts">
     <div><dt>الحالة</dt><dd><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd></div>
+    {% if law.tier_label %}<div><dt>التصنيف</dt><dd><a href="/laws?tier={{ law.tier }}" class="pill{% if law.tier == 'basic' %} basic{% else %} k{% endif %}">{{ law.tier_label }}</a></dd></div>{% endif %}
     {% set first_i = law.instruments_linked[0] if law.instruments_linked else none %}
     {% if first_i and not (first_i.raw|length == 10 and first_i.raw[4:5] == '-') %}<div><dt>صدر</dt><dd>{% if first_i.target %}<a href="/law/{{ first_i.target.slug|url }}" title="{{ first_i.target.title }}">{{ first_i.formatted }}</a>{% else %}{{ first_i.formatted }}{% endif %}</dd></div>{% elif law.issued_hijri %}<div><dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd></div>{% elif first_i %}<div><dt>صدر</dt><dd>{{ first_i.formatted }}</dd></div>{% endif %}
     {% if not as_text and arts|length > 1 %}<div><dt>المواد</dt><dd>{{ arts|length|ar }}{% if amended %}، منها {{ amended|ar }} معدّلة{% endif %}{% if repealed %} و{{ repealed|ar }} ملغاة{% endif %}</dd></div>{% endif %}

@@ -1,13 +1,15 @@
 {% extends "base.html" %}
 {% set names = {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية'} %}
 {% set subs = {'law':'الأنظمة السعودية بنصها ومصدرها الرسمي في هيئة الخبراء بمجلس الوزراء، والسارية أولًا.','executive_regulation':'كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.','decision':'قرارات ومراسيم تملأ إحالات الأنظمة، من جريدة أم القرى ومواقع الجهات.','agreement':'الاتفاقيات ومذكرات التفاهم التي المملكة طرف فيها، ومراسيم الموافقة عليها.'} %}
-{% block title %}{{ names[kind] }} · الأنظمة السعودية{% endblock %}
+{% set page_name = tier_labels[tier] if (kind == 'law' and tier) else names[kind] %}
+{% set tier_subs = {'basic':'الأنظمة الدستورية الأساسية الخمسة في المملكة العربية السعودية الصادرة بأمر ملكي.','ordinary':'الأنظمة العادية الصادرة بمراسيم ملكية، والسارية أولًا.','org':'تنظيمات الهيئات والمؤسسات العامة والترتيبات التنظيمية الصادرة بقرارات مجلس الوزراء أو أوامر ملكية.'} %}
+{% block title %}{{ page_name }} · الأنظمة السعودية{% endblock %}
 {% block scripts %}<script src="/static/filter.js?v=4" defer></script>{% endblock %}
 {% block body %}
 <div class="pagehead"><div class="container">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">{{ names[kind] }}</li></ol></nav>
-  <h1>{{ names[kind] }}{% if show_withheld %} <small style="font-size:.55em;color:var(--ink-3);font-weight:500">(وثائق قيد المراجعة)</small>{% endif %}</h1>
-  <p class="sub">{{ subs[kind] }}</p>
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li>{% if kind == 'law' and tier %}<li><a href="/laws">الأنظمة</a></li><li aria-current="page">{{ page_name }}</li>{% else %}<li aria-current="page">{{ names[kind] }}</li>{% endif %}</ol></nav>
+  <h1>{{ page_name }}{% if show_withheld %} <small style="font-size:.55em;color:var(--ink-3);font-weight:500">(وثائق قيد المراجعة)</small>{% endif %}</h1>
+  <p class="sub">{{ tier_subs[tier] if (kind == 'law' and tier) else subs[kind] }}</p>
   <nav class="tabs" aria-label="النوع">
     <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ counts.law|ar }}</span></a>
     <a href="/laws?kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح <span>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</span></a>
@@ -16,9 +18,38 @@
   </nav>
 </div></div>
 <main id="main" class="container" style="padding-block:24px 64px">
+  {% if kind == 'law' and not show_withheld %}
+  <nav class="tiernav" aria-label="تصنيف الأنظمة حسب التدرج التشريعي">
+    <a href="/laws"{% if not tier %} aria-current="true"{% endif %}>كل الأنظمة <span>{{ tier_counts.all|ar }}</span></a>
+    <a href="/laws?tier=basic"{% if tier=='basic' %} aria-current="true"{% endif %}>الأنظمة الأساسية <span>{{ tier_counts.basic|ar }}</span></a>
+    <a href="/laws?tier=ordinary"{% if tier=='ordinary' %} aria-current="true"{% endif %}>الأنظمة العادية <span>{{ tier_counts.ordinary|ar }}</span></a>
+    <a href="/laws?tier=org"{% if tier=='org' %} aria-current="true"{% endif %}>التنظيمات والترتيبات <span>{{ tier_counts.org|ar }}</span></a>
+  </nav>
+
+  {% if basic_laws and tier in ('', 'basic') %}
+  <section class="basicbox" aria-labelledby="h-basic">
+    <div class="basichead">
+      <div>
+        <h2 id="h-basic">الأنظمة الأساسية <small>{{ basic_laws|length|ar }}</small></h2>
+        <p class="lawmeta">الأنظمة الدستورية الأساسية في المملكة العربية السعودية الصادرة بأمر ملكي.</p>
+      </div>
+      {% if not tier %}<a class="more" href="/laws?tier=basic">عرض مستقل ←</a>{% endif %}
+    </div>
+    <ul class="basicgrid">
+      {% for b in basic_laws %}<li><a href="/law/{{ b.slug|url }}">
+        <span class="btag">{{ b.order_tag }}</span>
+        <strong>{{ b.title }}</strong>
+        <span class="bmeta">{% if b.year_h %}{{ b.year_h|ar }} هـ · {% endif %}{{ b.n|mawad }}</span>
+      </a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% endif %}
+
+  {% if tier != 'basic' or show_withheld %}
   <form role="search" class="filterbox" action="/search">
     <label for="lq" class="sr">ابحث في القائمة بجزء من الاسم</label>
-    <input id="lq" class="field" name="q" type="search" placeholder="ابحث في {{ rows|length|ar }} {% if kind=='agreement' %}اتفاقية{% elif kind=='decision' %}قرارًا{% elif kind=='law' %}نظامًا{% else %}لائحة{% endif %} بجزء من الاسم" data-filter="lawlist" autocomplete="off">
+    <input id="lq" class="field" name="q" type="search" placeholder="ابحث في {{ rows|length|ar }} {% if kind=='agreement' %}اتفاقية{% elif kind=='decision' %}قرارًا{% elif kind=='law' %}{% if tier=='org' %}تنظيمًا{% else %}نظامًا{% endif %}{% else %}لائحة{% endif %} بجزء من الاسم" data-filter="lawlist" autocomplete="off">
     <input type="hidden" name="kind" value="{{ kind }}">
     <button class="btn" type="submit">ابحث في النصوص</button>
   </form>
@@ -29,6 +60,7 @@
 
   {% set inforce_n = rows|selectattr('status', 'equalto', 'ساري')|list|length %}
   {% set hasreg_n = rows|selectattr('has_reg')|list|length %}
+  {% set tierq = ('&tier=' ~ tier) if tier else '' %}
   <div class="listtoolbar">
     <div class="stfilters" role="group" aria-label="تصفية القائمة" data-stfilter="lawlist">
       {% if kind == 'law' and not show_withheld and inforce_n and inforce_n < rows|length %}
@@ -42,9 +74,9 @@
       {% if not show_withheld %}
       <nav class="sortbar" aria-label="ترتيب القائمة">
         <span>ترتيب:</span>
-        <a href="/laws?kind={{ kind }}"{% if not sort %} aria-current="true"{% endif %}>الافتراضي</a>
-        <a href="/laws?kind={{ kind }}&sort=newest"{% if sort=='newest' %} aria-current="true"{% endif %}>الأحدث</a>
-        <a href="/laws?kind={{ kind }}&sort=articles"{% if sort=='articles' %} aria-current="true"{% endif %}>الأكثر موادًا</a>
+        <a href="/laws?kind={{ kind }}{{ tierq }}"{% if not sort %} aria-current="true"{% endif %}>الافتراضي</a>
+        <a href="/laws?kind={{ kind }}{{ tierq }}&sort=newest"{% if sort=='newest' %} aria-current="true"{% endif %}>الأحدث</a>
+        <a href="/laws?kind={{ kind }}{{ tierq }}&sort=articles"{% if sort=='articles' %} aria-current="true"{% endif %}>الأكثر موادًا</a>
       </nav>
       <div class="viewswitch" role="group" aria-label="طريقة العرض" data-viewswitch="lawlist">
         <button type="button" class="vsb" data-view="list" aria-pressed="true" title="عرض قائمة">قائمة</button>
@@ -62,8 +94,9 @@
   {% endif %}
 
   <ul class="rowlist{% if kind in ('law', 'executive_regulation') %} cols2{% endif %}" id="lawlist">
-  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
+  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.tier == 'basic' %}<span class="pill basic">نظام أساسي</span>{% endif %}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
   </ul>
+  {% endif %}
 
   {% if withheld_n and not show_withheld %}
   <p class="lawmeta" style="margin-top:24px">تُعرض القائمة الرئيسية بعد استبعاد {{ withheld_n|ar }} وثيقة قيد المراجعة التحريرية. <a href="/laws?kind={{ kind }}&show=withheld">اعرض الوثائق قيد المراجعة</a></p>

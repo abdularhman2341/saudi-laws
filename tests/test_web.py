@@ -474,5 +474,50 @@ def test_amendment_decision_linking_and_preview(tmp_path):
             os.environ["SAUDI_LAWS_DB"] = old_db
 
 
+def test_three_tier_statutory_classification(tmp_path):
+    from saudi_laws.store import SCHEMA
+    from saudi_laws.web.app import create_app, law_tier
+
+    assert law_tier("basic-law-of-governance", "law", "النظام الأساسي للحكم") == "basic"
+    assert law_tier("council-of-ministers-law", "law", "نظام مجلس الوزراء") == "basic"
+    assert law_tier("labor-law", "law", "نظام العمل") == "ordinary"
+    assert law_tier("saudi-bar-association-organization", "law", "تنظيم الهيئة السعودية للمحامين") == "org"
+    assert law_tier("some-dec", "decision", "قرار") == ""
+
+    db_path = tmp_path / "tiers.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    for slug, title, hijri in [
+        ("basic-law-of-governance", "النظام الأساسي للحكم", "1412/08/27"),
+        ("labor-law", "نظام العمل", "1426/08/23"),
+        ("sba-org", "تنظيم الهيئة السعودية للمحامين", "1436/07/08"),
+    ]:
+        db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                   (slug, title, "law", None, "ساري", hijri, None, "[]", None, "https://laws.boe.gov.sa/x", None, "2026-12-04", None))
+        db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+                   (slug, "1", 1, "المادة الأولى", "نص المادة.", 0, "in_force", "[]", None, "original"))
+    db.commit()
+    db.close()
+
+    import os
+    old_db = os.environ.get("SAUDI_LAWS_DB")
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c:
+            h_basic = c.get("/laws?tier=basic").text
+            assert "/law/basic-law-of-governance" in h_basic and "/law/labor-law" not in h_basic
+            h_ord = c.get("/laws?tier=ordinary").text
+            assert "/law/labor-law" in h_ord and "/law/sba-org" not in h_ord and "/law/basic-law-of-governance" not in h_ord
+            h_org = c.get("/laws?tier=org").text
+            assert "/law/sba-org" in h_org and "/law/labor-law" not in h_org
+            assert "نظام أساسي" in c.get("/law/basic-law-of-governance").text
+            assert "نظام عادي" in c.get("/law/labor-law").text
+            assert "تنظيم" in c.get("/law/sba-org").text
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+
+
 
 

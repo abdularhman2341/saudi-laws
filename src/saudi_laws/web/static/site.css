@@ -745,13 +745,41 @@ mark.jhit.cur { background: var(--blue); color: var(--on-blue); box-shadow: 0 0 
 .totop[hidden] { display: none; }
 @media (max-width: 960px) { .totop { bottom: 76px; inset-inline-end: 14px; } }
 
-/* شريط الأنظمة الأساسية في الرئيسية */
-.corestrip { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+/* شريط الأنظمة الأساسية والرئيسية في الرئيسية */
+.corestrip { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+.corehead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+.corehead a { font-size: 13.5px; font-weight: 600; color: var(--brand-ink); }
 .corestrip h2 { font-size: 15px; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
 .corechips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .corechips a { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 13px; border-radius: 999px; background: var(--canvas); border: 1px solid var(--line); color: var(--ink); font-size: 14px; font-weight: 500; }
 .corechips a:hover { background: var(--blue-tint); border-color: var(--blue); color: var(--blue-dark); text-decoration: none; }
 .corechips a span { font-size: 12px; color: var(--ink-3); font-weight: 400; }
+.basicchips a { background: var(--brand-soft); border-color: rgba(15, 59, 46, .22); color: var(--brand-ink); font-weight: 600; }
+.basicchips a span { color: var(--brand-ink); opacity: .78; }
+.basicchips a:hover { background: var(--brand); border-color: var(--brand); color: #fff; }
+.basicchips a:hover span { color: #fff; opacity: .9; }
+
+/* التدرج التشريعي للأنظمة (الأنظمة الأساسية / العادية / التنظيمات) */
+.tiernav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.tiernav a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 15px; border-radius: 10px; background: var(--canvas); border: 1px solid var(--line); color: var(--ink-2); font-size: 14.5px; font-weight: 600; }
+.tiernav a span { font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
+.tiernav a:hover { background: var(--paper); border-color: var(--brand-ink); color: var(--ink); text-decoration: none; }
+.tiernav a[aria-current="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+.tiernav a[aria-current="true"] span { color: rgba(255,255,255,.85); }
+.basicbox { margin-bottom: 26px; padding: 20px 22px; border-radius: 14px; background: var(--canvas); border: 1px solid var(--line); }
+.basichead { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 16px; margin-bottom: 14px; }
+.basichead h2 { font-size: 20px; display: flex; align-items: baseline; gap: 8px; margin: 0; }
+.basichead h2 small { font-size: 14px; font-weight: 500; color: var(--ink-3); }
+.basichead .lawmeta { margin-top: 4px; font-size: 14px; }
+.basicgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+.basicgrid a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 14px 16px; border-radius: 12px; background: var(--paper); border: 1px solid var(--line); color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+.basicgrid a:hover { border-color: var(--brand-ink); box-shadow: 0 6px 18px -12px rgba(15,59,46,.35); text-decoration: none; }
+.basicgrid strong { font-size: 16px; line-height: 1.45; color: var(--ink); }
+.btag { align-self: flex-start; padding: 2px 9px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink); font-size: 12px; font-weight: 600; }
+.bmeta { margin-top: auto; font-size: 13px; color: var(--ink-3); }
+.pill.basic { background: var(--brand-soft); color: var(--brand-ink); font-weight: 700; }
+a.pill { text-decoration: none; }
+a.pill:hover { opacity: .88; }
 
 /* بطاقات الأحكام الغنية في الرئيسية والقوائم */
 .jftop { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; }

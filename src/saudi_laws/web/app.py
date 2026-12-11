@@ -46,6 +46,38 @@ KIND_DEF = {"law": "النظام", "executive_regulation": "اللائحة", "ru
 KIND_PLURAL = {"law": "الأنظمة", "executive_regulation": "اللوائح", "rules": "اللوائح", "decision": "القرارات",
                "agreement": "الاتفاقيات الدولية"}
 
+BASIC_LAW_ORDER = (
+    "basic-law-of-governance",
+    "council-of-ministers-law",
+    "shura-council-law",
+    "regions-law",
+    "allegiance-council-law",
+)
+BASIC_LAW_META = {
+    "basic-law-of-governance": "أمر ملكي أ/٩٠",
+    "council-of-ministers-law": "أمر ملكي أ/١٣",
+    "shura-council-law": "أمر ملكي أ/٩١",
+    "regions-law": "أمر ملكي أ/٩٢",
+    "allegiance-council-law": "أمر ملكي أ/١٣٥",
+}
+_ORG_TITLE_RE = re.compile(
+    r"^(?:تنظيم|التنظيم|الترتيبات|ترتيبات|النظام\s+الأساس\s+ل|قواعد|القواعد|ضوابط|الضوابط|لائحة|اللائحة|آلية|الآلية)\b"
+)
+TIER_LABEL = {"basic": "نظام أساسي", "ordinary": "نظام عادي", "org": "تنظيم"}
+TIER_PLURAL = {"basic": "الأنظمة الأساسية", "ordinary": "الأنظمة العادية", "org": "التنظيمات والترتيبات"}
+
+
+def law_tier(slug: str, kind: str, title: str) -> str:
+    """Classify statutes (kind='law') along the Saudi legislative hierarchy:
+    basic (الأنظمة الأساسية الخمسة بأمر ملكي), ordinary (الأنظمة العادية), org (التنظيمات والترتيبات)."""
+    if kind != "law":
+        return ""
+    if slug in BASIC_LAW_META:
+        return "basic"
+    if _ORG_TITLE_RE.match((title or "").strip()):
+        return "org"
+    return "ordinary"
+
 _AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
 
@@ -223,6 +255,7 @@ class Site:
             r["key"] = search_key(r["title"])
             m = re.search(r"(1[34]\d\d)", r.get("issued_hijri") or "")
             r["year_h"] = int(m.group(1)) if m else 0
+            r["tier"] = law_tier(r["slug"], r["kind"], r["title"])
             r["withheld"] = self.withheld.get(r["slug"])
             if r["withheld"] == "placeholder":
                 r["title"] = "وثيقة عنوانها قيد المراجعة"
@@ -275,6 +308,8 @@ class Site:
             return None
         law = r[0]
         law["title"] = quality.display_title(law["title"])
+        law["tier"] = law_tier(slug, law["kind"], law["title"])
+        law["tier_label"] = TIER_LABEL.get(law["tier"], "")
         law["withheld"] = self.withheld.get(slug)
         law["ocr"] = slug in self.ocr
         if law["withheld"] == "placeholder":
@@ -374,8 +409,9 @@ _CORE_SLUGS = (
 
 async def home(request: Request):
     by_slug = {t["slug"]: t for t in SITE.titles() if not t.get("withheld")}
+    basic_laws = [dict(by_slug[s], order_tag=BASIC_LAW_META[s]) for s in BASIC_LAW_ORDER if s in by_slug]
     quick_laws = [by_slug[s] for s in _CORE_SLUGS if s in by_slug]
-    return render(request, "home.html", recent=recent_judgments(6), quick_laws=quick_laws)
+    return render(request, "home.html", recent=recent_judgments(6), basic_laws=basic_laws, quick_laws=quick_laws)
 
 
 def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = "",
@@ -526,23 +562,44 @@ async def laws_index(request: Request):
     kind = request.query_params.get("kind", "law")
     if kind not in KIND_LABEL:
         kind = "law"
+    tier = request.query_params.get("tier", "") if kind == "law" else ""
+    if tier not in ("", "basic", "ordinary", "org"):
+        tier = ""
     sort = request.query_params.get("sort", "")
     if sort not in ("", "newest", "articles", "alpha"):
         sort = ""
     show_withheld = request.query_params.get("show") == "withheld"
     all_rows = [t for t in SITE.titles() if t["kind"] == kind or (kind == "executive_regulation" and t["kind"] == "rules")]
     withheld_rows = [t for t in all_rows if t.get("withheld")]
-    rows = withheld_rows if show_withheld else [t for t in all_rows if not t.get("withheld")]
+    clean_rows = [t for t in all_rows if not t.get("withheld")]
+    tier_counts = {"all": len(clean_rows), "basic": 0, "ordinary": 0, "org": 0}
+    basic_laws: list[dict] = []
+    if kind == "law":
+        by_slug = {t["slug"]: t for t in clean_rows}
+        for t in clean_rows:
+            tk = t.get("tier") or "ordinary"
+            if tk in tier_counts:
+                tier_counts[tk] += 1
+        basic_laws = [dict(by_slug[s], order_tag=BASIC_LAW_META[s]) for s in BASIC_LAW_ORDER if s in by_slug]
+    if show_withheld:
+        rows = list(withheld_rows)
+    elif kind == "law" and tier:
+        rows = [t for t in clean_rows if t.get("tier") == tier]
+    else:
+        rows = list(clean_rows)
     if sort == "newest":
         rows.sort(key=lambda t: (-t.get("year_h", 0), t["status"] != "ساري", t["key"]))
     elif sort == "articles":
         rows.sort(key=lambda t: (-(t.get("n") or 0), t["key"]))
     elif sort == "alpha":
         rows.sort(key=lambda t: _sort_letter(t["key"]) + " " + t["key"])
+    elif kind == "law" and tier == "basic":
+        order_idx = {s: idx for idx, s in enumerate(BASIC_LAW_ORDER)}
+        rows.sort(key=lambda t: order_idx.get(t["slug"], 99))
     else:
         rows.sort(key=lambda t: (t["status"] != "ساري", t["key"]))
     alpha_letters: list[str] = []
-    if sort in ("", "alpha") and not show_withheld:
+    if sort in ("", "alpha") and not show_withheld and tier != "basic":
         seen_l: set[str] = set()
         for t in rows:
             ch = _sort_letter(t["key"])
@@ -551,7 +608,8 @@ async def laws_index(request: Request):
                 seen_l.add(ch)
                 alpha_letters.append(ch)
         alpha_letters.sort()
-    return render(request, "laws.html", kind=kind, sort=sort, rows=rows, withheld_n=len(withheld_rows),
+    return render(request, "laws.html", kind=kind, tier=tier, tier_counts=tier_counts, tier_labels=TIER_PLURAL,
+                  basic_laws=basic_laws, sort=sort, rows=rows, withheld_n=len(withheld_rows),
                   show_withheld=show_withheld, alpha_letters=alpha_letters, nav="laws")
 
 

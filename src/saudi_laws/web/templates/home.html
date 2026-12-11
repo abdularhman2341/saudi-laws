@@ -32,9 +32,15 @@
     <ul class="reclist" id="reclist"></ul>
     <button type="button" class="linkbtn" id="recclear" title="يُحفظ هذا السجل في جهازك فقط">امسح السجل</button>
   </section>
+  {% if basic_laws %}
+  <section class="corestrip" aria-labelledby="h-basic-home">
+    <div class="corehead"><h2 id="h-basic-home">الأنظمة الأساسية</h2><a href="/laws?tier=basic">عرض الكل ({{ basic_laws|length|ar }}) ←</a></div>
+    <ul class="corechips basicchips">{% for b in basic_laws %}<li><a href="/law/{{ b.slug|url }}">{{ b.title }}<span>{{ b.order_tag }}</span></a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
   {% if quick_laws %}
   <section class="corestrip" aria-labelledby="h-core">
-    <h2 id="h-core">أنظمة أساسية</h2>
+    <div class="corehead"><h2 id="h-core">أنظمة رئيسية</h2><a href="/laws?tier=ordinary">كل الأنظمة العادية ←</a></div>
     <ul class="corechips">{% for t in quick_laws %}<li><a href="/law/{{ t.slug|url }}">{{ t.title }}<span>{{ t.n|mawad }}</span></a></li>{% endfor %}</ul>
   </section>
   {% endif %}
