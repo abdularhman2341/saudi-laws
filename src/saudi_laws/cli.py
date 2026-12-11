@@ -130,6 +130,8 @@ def main() -> None:
     sub.add_parser("detect-all")
     q = sub.add_parser("import-qadha", help="Qadha consolidated edition JSON (law + its regulation under each article)")
     q.add_argument("file"); q.add_argument("law_slug")
+    am = sub.add_parser("import-amending", help="raw/amending folder (amending decrees from AMENDING-INSTRUMENTS.md); clean Umm al-Qura text only unless --include-ocr")
+    am.add_argument("src"); am.add_argument("--include-ocr", action="store_true")
     dd = sub.add_parser("import-decisions", help="raw/decisions folder (one JSON per decision)")
     dd.add_argument("dir")
     rg = sub.add_parser("import-regulations", help="raw/ folder: raw/regulations documents + delegations-resolved list (run after import-decisions and detect-all)")
@@ -171,6 +173,9 @@ def main() -> None:
     elif a.cmd == "import-decisions":
         from . import decisions
         print(decisions.import_dir(Path(a.dir), DATA))
+    elif a.cmd == "import-amending":
+        from . import decisions
+        print(decisions.import_amending(Path(a.src), DATA, a.include_ocr))
     elif a.cmd == "import-regulations":
         from . import regulations
         raw = Path(a.raw_dir)

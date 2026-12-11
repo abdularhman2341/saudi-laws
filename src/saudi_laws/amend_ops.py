@@ -377,8 +377,8 @@ def _apply_op(text: str, chunk: str, num: str, label: str) -> object:
             out = _apply_op(out, more, num, label)  # «إحلال X محل Y، وإحلال Z محل W»: each in turn
         return out
 
-    # «عُدلت عبارة (X) … لتكون (Y)» / «تعديل عبارة "X" … لتصبح "Y"»
-    m = _search_q(r"(?:عدلت|عُدلت|عُّدلت|تعديل|بتعديل)\s+(?:عبارة|كلمة)\s*{Q}(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح)\s*(?:بالنص\s+الآتي|كالآتي|كما\s+يلي)?\s*[:：]?\s*{Q}", c, re.S)
+    # «عُدلت عبارة (X) … لتكون (Y)» / «تعديل عبارة "X" … لتصبح "Y"» / «تعديل عبارة "X" -الواردة في …- إلى "Y"»
+    m = _search_q(r"(?:عدلت|عُدلت|عُّدلت|تعديل|بتعديل)\s+(?:عبارة|كلمة)\s*{Q}(.{0,120}?)(?:لتكون|لتصبح|ليكون|ليصبح|إلى|الى)\s*(?:بالنص\s+الآتي|كالآتي|كما\s+يلي)?\s*[:：]?\s*{Q}", c, re.S)
     if m:
         old, new = m.group(1).strip(), m.group(3).strip()
         para, letter = _parse_target(m.group(2))
@@ -728,11 +728,12 @@ def _more_ops(text: str, c: str, lead: str, head_q) -> str | None:
         return _replace_words(text, m.group(2).strip(), [m.group(1).strip()])
 
     # definitions: «إحلال تعريف "X: …" محل تعريف "Y"», «حذف تعريف "Y"», «عدل تعريف (Y) ليكون: "X: …"»
-    m = re.search(r"(?:إحلال|يحل|تحل)\s+تعريف\s*[\"“«]([^\"“«”»]+)[\"”»]\s*محل\s+تعريف\s*[\"“«(]\s*([^\"“«”»():]+?)\s*(?:[:：][^\"”»)]*)?[\"”»)]", c)
+    m = re.search(r"(?:إحلال|يحل|تحل)\s+تعريف\s*(?:[\"“«]([^\"“«”»]+)[\"”»]|\(([^\"“«”»()\n:：]{2,40}[:：][^\"“«”»()]+)\))"
+                  r"\s*محل\s+تعريف\s*[\"“«(]\s*([^\"“«”»():]+?)\s*(?:[:：][^\"”»)]*)?[\"”»)]", c)
     if m:
         lines = _lines(text)
-        i = _def_line(lines, m.group(2).strip())
-        lines[i] = _keep_stop(lines[i], _def_prefix(lines[i]) + m.group(1).strip())
+        i = _def_line(lines, m.group(3).strip())
+        lines[i] = _keep_stop(lines[i], _def_prefix(lines[i]) + (m.group(1) or m.group(2)).strip())
         return _join(lines)
     m = re.search(r"(?:حذف|حذفت|إلغاء|ألغي)\s+تعريف\s*[\"“«(]\s*([^\"“«”»()]+?)\s*[\"”»)]", c)
     if m and not head_q:
@@ -740,7 +741,12 @@ def _more_ops(text: str, c: str, lead: str, head_q) -> str | None:
         i = _def_line(lines, m.group(1).strip())
         return _join(lines[:i] + lines[i + 1:])
     m = re.search(r"تعريف\s*[(\"“«]\s*([^\"“«”»()\n]{2,40}?)\s*[)\"”»]", head_q[0]) if head_q else None
-    if m and not re.search(r"إضافة|تعريفين|تعريفات|التعريفات", head_q[0]) and re.match(r"^[^:：\n]{2,40}[:：]", head_q[1]):
+    term = re.match(r"^([^:：\n]{2,40}?)\s*[:：]", head_q[1]) if m else None
+    # «إضافة عبارة "Z" إلى تعريف (X) … ليكون بالنص الآتي: "X: …"» gives the whole new definition too, but
+    # «إضافة تعريف» adds a line, so an addition counts only when the new wording defines the same term
+    adds = bool(re.search(r"إضافة|تعريفين|تعريفات|التعريفات", head_q[0])) if m else False
+    if m and term and (not adds or (not re.search(r"إضافة\s+تعريف|تعريفين|تعريفات|التعريفات", head_q[0])
+                                    and term.group(1).strip() == m.group(1).strip())):
         lines = _lines(text)
         i = _def_line(lines, m.group(1).strip())
         lines[i] = _keep_stop(lines[i], _def_prefix(lines[i]) + head_q[1].strip())
