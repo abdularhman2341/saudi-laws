@@ -36,7 +36,7 @@
 
   <h2>الأدوات المتاحة ({{ 8|ar }})</h2>
   <dl class="tools toolsgrid"><dt dir="ltr">search_articles</dt><dd>بحث في نصوص المواد</dd><dt dir="ltr">get_article</dt><dd>المادة بنصها وتعديلاتها وإحالاتها وأحكامها</dd><dt dir="ltr">get_law</dt><dd>النظام وفهرسه واللوائح والقرارات المرتبطة به</dd><dt dir="ltr">list_laws</dt><dd>قائمة الأنظمة واللوائح والقرارات</dd><dt dir="ltr">find_delegations</dt><dd>الإحالات إلى لوائح وقرارات</dd><dt dir="ltr">find_precedents</dt><dd>الأحكام المنشورة التي تستشهد بمادة</dd><dt dir="ltr">get_precedent</dt><dd>حكم واحد والمواد التي طبّقها</dd><dt dir="ltr">query</dt><dd>استعلام SQL للقراءة فقط على كل البيانات، لأسئلة لا تغطيها الأدوات الأخرى</dd></dl>
-  <p class="state warn" style="margin-top:24px">تُعرض إجابات نماذج الذكاء الاصطناعي للاستعانة والاطلاع فقط ولا تُعد نصًا نظاميًا رسميًا؛ يُرجى الرجوع دائمًا إلى نص المادة ومصدرها الرسمي قبل الاعتماد.</p>
+  <p class="state warn" style="margin-top:24px">إجابات نماذج الذكاء الاصطناعي للاستعانة فقط؛ يُرجى مراجعة نص المادة ومصدرها الرسمي قبل الاعتماد.</p>
 </main>
 {% endblock %}
 {% block scripts %}<script>document.querySelectorAll('[data-copy-target]').forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(b.getAttribute('data-copy-target')),s=b.parentElement.querySelector('.copied');if(!el)return;var t=el.innerText;function ok(){if(s){s.textContent='نُسخ.';setTimeout(function(){s.textContent=''},2200)}}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok);else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}})});</script>{% endblock %}

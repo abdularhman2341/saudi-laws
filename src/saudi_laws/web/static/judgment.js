@@ -212,7 +212,7 @@
     dlgLaw.textContent = data.law_title || '';
     dlgTitle.textContent = data.label || '';
     var pillCls = data.status === 'repealed' ? 'pill rep' : (data.status === 'amended' ? 'pill am' : 'pill');
-    var note = data.auto_merged ? ' · دُمج التعديل آليًا ولم يراجعه أحد بعد' : (data.needs_review ? ' · عُدّلت المادة ولم يُدمج تعديلها آليًا (راجع الصفحة الكاملة)' : '');
+    var note = data.auto_merged ? ' · النص الساري بعد التعديل (مدمج آليًا)' : (data.needs_review ? ' · عُدّلت المادة ولم يُدمج تعديلها آليًا (راجع الصفحة الكاملة)' : '');
     dlgMeta.innerHTML = '<span class="' + pillCls + '">' + (data.status_label || 'سارية') + '</span> <span class="muted">المصدر: ' + (data.source_name || '') + note + '</span>';
     dlgText.textContent = '';
     (data.paragraphs || []).forEach(function (para) {

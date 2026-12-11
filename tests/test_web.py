@@ -106,7 +106,7 @@ def test_pages(client):
 
 def test_every_page_has_disclaimer_source_and_qarina(client):
     html = client.get("/law/labor-law/1").text
-    assert "للاطلاع وليس استشارة قانونية" in html
+    assert "للاطلاع والبحث لا يُغني عن الاستشارة القانونية" in html
     assert "https://laws.boe.gov.sa/x" in html
     assert "من قرينة" in html
     assert "مفتوحة المصدر" not in html

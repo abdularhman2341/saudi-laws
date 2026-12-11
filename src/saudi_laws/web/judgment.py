@@ -326,7 +326,7 @@ def word(p: dict, hijri, page_url: str, ar=str) -> bytes:
     para("المصدر: " + (p.get("publication") or "منصة الأحكام القضائية، وزارة العدل") + ".", size=11, color="555555")
     if p.get("portal_url") or p.get("source_url"):
         para("الحكم في مصدره: " + (p.get("portal_url") or p["source_url"]), size=10, color="555555")
-    para("نُزّل من منصة الأنظمة السعودية: " + page_url + ". للاطلاع، وليس استشارة قانونية.", size=10, color="555555")
+    para("من منصة الأنظمة السعودية: " + page_url + " — للاطلاع والبحث لا يُغني عن الاستشارة القانونية.", size=10, color="555555")
     buf = io.BytesIO()
     doc.save(buf)
     return buf.getvalue()

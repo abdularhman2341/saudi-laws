@@ -14,7 +14,7 @@
     <div><dt>الاستئناف</dt><dd>{% if p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>
     <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }}</a>{% else %}{{ src.org }}{% endif %}</dd></div>
   </dl>
-  {% if deduped %}<p class="state" style="margin-top:12px">نُظّف تكرارٌ واردٌ في النص المنشور بالمصدر لتسهيل القراءة، والنص الأصلي كاملًا متاح في رابط المصدر.</p>{% endif %}
+  {% if deduped %}<p class="state" style="margin-top:12px">أُزيل تكرار وارد في نص المصدر لتسهيل القراءة، والنص الأصلي متاح في رابط المصدر.</p>{% endif %}
   {% if p.listed_as %}<p class="lawmeta jlisted">تعرضه منصة وزارة العدل تحت «{{ p.listed_as }}»، ونص الحكم نفسه يدل على أنه قضية {{ p.case_type }}، فصنّفناه بحسب نصه.</p>{% endif %}
 </div></div>
 <div class="container jlayout" id="jlayout">
@@ -40,7 +40,7 @@
       <h2 class="jpart">{% if p.appeal_text %}الحكم الابتدائي{% else %}صك الحكم{% endif %}</h2>
       <div class="sheet"><div class="text" id="jbody">{{ p.judgment_text|jblocks(p.cites) }}</div></div>
       {% if p.appeal_text %}<h2 class="jpart" id="sec-appeal">حكم الاستئناف</h2><div class="sheet"><div class="text" id="jappeal">{{ p.appeal_text|jblocks(p.cites, 'app') }}</div></div>{% endif %}
-      <p class="lawmeta" style="margin-top:16px">المواد المظللة في النص روابط إلى نصها في المنصة (اضغط عليها لمعاينة نص المادة دون مغادرة الحكم). النص منشور في {{ src.desc }}، وأسماء الأطراف محجوبة في المصدر. للاطلاع وليس استشارة قانونية.</p>
+      <p class="lawmeta" style="margin-top:16px">اضغط على أي مادة مظللة لمعاينة نصها مباشرة. المصدر: {{ src.desc }} (بأسماء أطراف محجوبة في الأصل).</p>
     {% else %}
       <p class="state">لم نحفظ نص هذا الحكم بعد. نعرض المواضع التي يستشهد فيها بمواد الأنظمة، والنص الكامل في مصدره.</p>
       {% for c in p.cites %}{% if c.quote %}<div class="sheet"><p class="lawmeta">{% if c.num %}{{ c|lab }} من {% endif %}{{ c.law_title }}</p><div class="text"><p>…{{ c.quote }}…</p></div></div>{% endif %}{% endfor %}
