@@ -14,6 +14,7 @@ that search engines read and that works without JavaScript.
 from __future__ import annotations
 
 import argparse
+import datetime
 import difflib
 import json
 import os
@@ -65,6 +66,59 @@ _ORG_TITLE_RE = re.compile(
 )
 TIER_LABEL = {"basic": "نظام أساسي", "ordinary": "نظام عادي", "org": "تنظيم"}
 TIER_PLURAL = {"basic": "الأنظمة الأساسية", "ordinary": "الأنظمة العادية", "org": "التنظيمات والترتيبات"}
+
+
+_EFF_DIG = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+_EFF_DIAC = re.compile(r"[\u064b-\u065f\u0670\u0640]")
+_EFF_WORD_DAYS = {
+    "ثلاثين": 30, "ستين": 60, "تسعين": 90,
+    "مائة وعشرين": 120, "مئة وعشرين": 120,
+    "مائة وخمسين": 150, "مئة وخمسين": 150,
+    "مائة وثمانين": 180, "مئة وثمانين": 180, "مائة وثمانون": 180, "مئة وثمانون": 180,
+    "ثلاثمائة وستين": 360, "ثلاثمئة وستين": 360,
+    "سنة": 365, "عام": 365, "عامين": 730, "سنتين": 730,
+    "ستة أشهر": 180, "ثلاثة أشهر": 90, "أربعة أشهر": 120, "تسعة أشهر": 270,
+    "اثني عشر شهرا": 365, "اثنا عشر شهرا": 365,
+}
+_EFF_DELAY_RE = re.compile(
+    r"(?:يعمل|ينفذ|يسري)\s+(?:به|بها|بالنظام|بالتنظيم|باللائحة|بهذا\s+(?:النظام|التنظيم)|بهذه\s+(?:اللائحة|القواعد)|بأحكامه(?:ا)?)\s+بعد\s+(?:مضي\s+|انقضاء\s+)?\(?\s*(?:(\d+)\s*\)?\s*(يوما|يوم|أيام|ايام|شهرا|شهر|أشهر|اشهر|سنة|سنوات)?|(مائة\s+وثمان[يو]ن|مئة\s+وثمان[يو]ن|مائة\s+وعشرين|مئة\s+وعشرين|مائة\s+وخمسين|مئة\s+وخمسين|ثلاثمائة\s+وستين|ثلاثمئة\s+وستين|تسعين|ستين|ثلاثين|تسعة\s+أشهر|ستة\s+أشهر|ثلاثة\s+أشهر|أربعة\s+أشهر|اثن[يا]\s+عشر\s+شهرا|سنة|سنتين|عامين|عام)\s*\)?)"
+)
+
+
+def parse_effective_delay(text: str | None) -> int | None:
+    """Return entry-into-force delay in days if the article states «يعمل به بعد (N) يومًا/شهرًا/سنة»."""
+    t = _EFF_DIAC.sub("", (text or "").translate(_EFF_DIG))
+    m = _EFF_DELAY_RE.search(t)
+    if not m:
+        return None
+    if m.group(1):
+        n = int(m.group(1))
+        u = m.group(2) or "يوم"
+        if "شهر" in u or "أشهر" in u or "اشهر" in u:
+            return n * 30
+        if "سن" in u:
+            return n * 365
+        return n
+    w = re.sub(r"\s+", " ", (m.group(3) or "").strip())
+    return _EFF_WORD_DAYS.get(w)
+
+
+def _extract_pub_date(instruments_raw: str | list | None) -> datetime.date | None:
+    if isinstance(instruments_raw, str):
+        try:
+            items = json.loads(instruments_raw or "[]") or []
+        except ValueError:
+            items = []
+    else:
+        items = list(instruments_raw or [])
+    for it in items:
+        m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", str(it).strip())
+        if m:
+            try:
+                return datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            except ValueError:
+                pass
+    return None
 
 
 def law_tier(slug: str, kind: str, title: str) -> str:
@@ -245,7 +299,49 @@ class Site:
         return c
 
     @lru_cache(maxsize=1)
+    def pending_effective_map(self) -> dict[str, dict]:
+        """Map slug → {pub_date, delay_days, effective_date} for recently published instruments with a post-publication delay."""
+        out: dict[str, dict] = {}
+        for row in self.rows("SELECT slug, instruments FROM laws WHERE instruments LIKE '%202%'"):
+            gd = _extract_pub_date(row["instruments"])
+            if not gd or gd.year < 2025:
+                continue
+            arts = self.rows("SELECT text FROM articles WHERE law=? ORDER BY seq DESC LIMIT 4", (row["slug"],))
+            for a in arts:
+                days = parse_effective_delay(a["text"])
+                if days:
+                    eff = gd + datetime.timedelta(days=days)
+                    out[row["slug"]] = {
+                        "pub_date": gd,
+                        "delay_days": days,
+                        "effective_date": eff,
+                        "pub": gdate(gd.isoformat()),
+                        "effective": gdate(eff.isoformat()),
+                    }
+                    break
+        return out
+
+    def pending_effective(self, slug: str) -> dict | None:
+        info = self.pending_effective_map().get(slug)
+        if info and datetime.date.today() < info["effective_date"]:
+            return info
+        return None
+
     def titles(self) -> list[dict]:
+        rows = self._titles_base()
+        today = datetime.date.today()
+        eff_map = self.pending_effective_map()
+        out = []
+        for r in rows:
+            info = eff_map.get(r["slug"])
+            if info and today < info["effective_date"] and (r["status"] or "ساري") == "ساري":
+                out.append({**r, "status": "لم ينفذ بعد", "effective_info": info})
+            else:
+                out.append(r)
+        return out
+
+    @lru_cache(maxsize=1)
+    def _titles_base(self) -> list[dict]:
         rows = self.rows("""SELECT slug, title, kind, status, parent, issued_hijri,
                             (SELECT count(*) FROM articles a WHERE a.law=slug) AS n,
                             EXISTS (SELECT 1 FROM laws c WHERE c.parent=laws.slug AND c.kind IN ('executive_regulation','rules')) AS has_reg
@@ -310,6 +406,10 @@ class Site:
         law["title"] = quality.display_title(law["title"])
         law["tier"] = law_tier(slug, law["kind"], law["title"])
         law["tier_label"] = TIER_LABEL.get(law["tier"], "")
+        eff_info = self.pending_effective(slug)
+        law["effective_info"] = eff_info
+        if eff_info and (law.get("status") or "ساري") == "ساري":
+            law["status"] = "لم ينفذ بعد"
         law["withheld"] = self.withheld.get(slug)
         law["ocr"] = slug in self.ocr
         if law["withheld"] == "placeholder":

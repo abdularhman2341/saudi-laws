@@ -14,7 +14,7 @@
   <h1 class="doctitle" style="margin-top:14px">{{ law.title }}</h1>
   {% if law.kind == 'law' %}{% include "_pin.html" %}{% endif %}
   <dl class="facts">
-    <div><dt>الحالة</dt><dd><span class="pill{% if law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd></div>
+    <div><dt>الحالة</dt><dd><span class="pill{% if law.status == 'لم ينفذ بعد' %} am{% elif law.status and law.status != 'ساري' %} off{% endif %}">{{ (law.status or 'ساري')|st }}</span></dd></div>
     {% if law.tier_label %}<div><dt>التصنيف</dt><dd><a href="/laws?tier={{ law.tier }}" class="pill{% if law.tier == 'basic' %} basic{% else %} k{% endif %}">{{ law.tier_label }}</a></dd></div>{% endif %}
     {% set first_i = law.instruments_linked[0] if law.instruments_linked else none %}
     {% if first_i and not (first_i.raw|length == 10 and first_i.raw[4:5] == '-') %}<div><dt>صدر</dt><dd>{% if first_i.target %}<a href="/law/{{ first_i.target.slug|url }}" title="{{ first_i.target.title }}">{{ first_i.formatted }}</a>{% else %}{{ first_i.formatted }}{% endif %}</dd></div>{% elif law.issued_hijri %}<div><dt>صدر</dt><dd>{{ law.issued_hijri|hijri }}</dd></div>{% elif first_i %}<div><dt>صدر</dt><dd>{{ first_i.formatted }}</dd></div>{% endif %}
@@ -26,7 +26,8 @@
   <div class="notes">
   {% if law.ocr %}<p class="state warn">نُقل هذا النص بالتعرف الضوئي (OCR) من نسخة مصوّرة، وقد ترد فيه فروق إملائية طفيفة؛ يُرجى مطابقته مع الوثيقة الرسمية في المصدر.</p>{% endif %}
   {% if refers %}<p class="state">{% if recent %}صدر هذا النظام حديثًا، وتحيل {{ refers|mawad }} منه إلى لوائح أو قرارات لم نجدها بعد، وقد لا تكون صدرت حتى الآن. سنضيفها حين تُنشر.{% else %}تحيل {{ refers|mawad }} من هذا النظام إلى لوائح أو قرارات لم نجدها بعد في مصادرنا، ونعمل على إضافتها.{% endif %}</p>{% endif %}
-  {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.kind|the }} في مصدره: {{ law.status|st }}. راجع المصدر قبل الاعتماد على نصه.</p>{% endif %}
+  {% if law.effective_info %}<p class="state warn">صدر {{ law.kind|the }} ونُشر في الجريدة الرسمية بتاريخ {{ law.effective_info.pub }}، ولم يدخل حيز النفاذ بعد؛ يبدأ العمل به بعد {{ law.effective_info.delay_days|ar }} يومًا من تاريخ نشره (في {{ law.effective_info.effective }}).</p>
+  {% elif law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.kind|the }} في مصدره: {{ law.status|st }}. راجع المصدر قبل الاعتماد على نصه.</p>{% endif %}
   </div>
 
 

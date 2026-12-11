@@ -94,7 +94,7 @@
   {% endif %}
 
   <ul class="rowlist{% if kind in ('law', 'executive_regulation') %} cols2{% endif %}" id="lawlist">
-  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.tier == 'basic' %}<span class="pill basic">نظام أساسي</span>{% endif %}{% if t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
+  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.tier == 'basic' %}<span class="pill basic">نظام أساسي</span>{% endif %}{% if t.status == 'لم ينفذ بعد' %}<span class="pill am">لم ينفذ بعد</span>{% elif t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
   </ul>
   {% endif %}
 

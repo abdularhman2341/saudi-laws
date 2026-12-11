@@ -33,7 +33,8 @@
 
       <div class="notes">
       {% if law.ocr %}<p class="state warn">نُقل هذا النص بالتعرف الضوئي (OCR) من نسخة مصوّرة، وقد ترد فيه فروق إملائية طفيفة؛ يُرجى مطابقته مع الوثيقة الرسمية في المصدر.</p>{% endif %}
-      {% if law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
+      {% if law.effective_info %}<p class="state warn">صدر {{ law.title }} ونُشر في الجريدة الرسمية بتاريخ {{ law.effective_info.pub }}، ولم يدخل حيز النفاذ بعد؛ يبدأ العمل به بعد {{ law.effective_info.delay_days|ar }} يومًا من تاريخ نشره (في {{ law.effective_info.effective }}).</p>
+      {% elif law.status and law.status != 'ساري' %}<p class="state warn">حالة {{ law.title }} في مصدره: {{ law.status|st }}.</p>{% endif %}
       {% if gone %}
         <p class="state warn">{% if repeal_note %}{{ repeal_note }}.{% elif a.status == 'repealed' %}هذه المادة ملغاة.{% elif a.consolidation == 'merged' %}أُعيدت صياغة هذه المادة مع مواد أخرى في عدد أقل من المواد بتعديل لاحق، فلم تعد قائمة بنصها هذا (انظر سجل التعديلات).{% else %}أُلغيت هذه المادة بتعديل لاحق (انظر سجل التعديلات).{% endif %} نعرض نصها كما كان للاطلاع فقط.</p>
       {% elif a.consolidation == 'added' %}

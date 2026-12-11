@@ -518,6 +518,53 @@ def test_three_tier_statutory_classification(tmp_path):
             os.environ["SAUDI_LAWS_DB"] = old_db
 
 
+def test_pending_effective_date_status(tmp_path):
+    import datetime
+    from saudi_laws.store import SCHEMA
+    from saudi_laws.web.app import create_app, parse_effective_delay
+
+    assert parse_effective_delay("يعمل بهذا النظام بعد مضي (مائة وثمانين) يومًا من تاريخ نشره في الجريدة الرسمية.") == 180
+    assert parse_effective_delay("يُعمل بالنظام بعد (تسعين) يومًا من تاريخ نشره.") == 90
+    assert parse_effective_delay("يعمل به من تاريخ نشره.") is None
+
+    pub_future = (datetime.date.today() - datetime.timedelta(days=10)).isoformat()
+    pub_past = (datetime.date.today() - datetime.timedelta(days=400)).isoformat()
+
+    db_path = tmp_path / "eff.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("pending-law", "نظام المعاملات التجارية", "law", None, "ساري", "1448/05/21", "1448/06/03",
+                json.dumps([pub_future]), None, "https://www.uqn.gov.sa/x", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("pending-law", "271", 1, "المادة 271", "يعمل بهذا النظام بعد مضي (مائة وثمانين) يومًا من تاريخ نشره في الجريدة الرسمية.",
+                0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("active-law", "نظام ساري قديم", "law", None, "ساري", "1446/01/01", None,
+                json.dumps([pub_past]), None, "https://www.uqn.gov.sa/y", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("active-law", "10", 1, "المادة 10", "يعمل بهذا النظام بعد مضي (مائة وثمانين) يومًا من تاريخ نشره في الجريدة الرسمية.",
+                0, "in_force", "[]", None, "original"))
+    db.commit()
+    db.close()
+
+    import os
+    old_db = os.environ.get("SAUDI_LAWS_DB")
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c:
+            pl = c.get("/law/pending-law").text
+            assert "لم ينفذ بعد" in pl and "ولم يدخل حيز النفاذ بعد" in pl
+            al = c.get("/law/active-law").text
+            assert "ولم يدخل حيز النفاذ بعد" not in al
+            idx = c.get("/laws").text
+            assert "لم ينفذ بعد" in idx
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+
+
 
 
 
