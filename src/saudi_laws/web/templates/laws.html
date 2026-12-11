@@ -1,15 +1,16 @@
 {% extends "base.html" %}
 {% set names = {'law':'الأنظمة','executive_regulation':'اللوائح التنفيذية والقواعد','decision':'القرارات والمراسيم','agreement':'الاتفاقيات الدولية'} %}
 {% set subs = {'law':'الأنظمة السعودية بنصها ومصدرها الرسمي، والسارية أولًا.','executive_regulation':'كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.','decision':'المراسيم الملكية وقرارات مجلس الوزراء والقرارات التنظيمية من مصادرها الرسمية.','agreement':'الاتفاقيات ومذكرات التفاهم التي المملكة طرف فيها، ومراسيم الموافقة عليها.'} %}
-{% set page_name = tier_labels[tier] if (kind == 'law' and tier) else names[kind] %}
+{% set page_name = tier_labels[tier] if (kind == 'law' and tier) else (region_labels[region] if (kind == 'agreement' and region) else names[kind]) %}
 {% set tier_subs = {'basic':'الأنظمة الدستورية الأساسية الخمسة في المملكة العربية السعودية الصادرة بأمر ملكي.','ordinary':'الأنظمة العادية الصادرة بمراسيم ملكية، والسارية أولًا.','org':'تنظيمات الهيئات والمؤسسات العامة والترتيبات التنظيمية الصادرة بقرارات مجلس الوزراء أو أوامر ملكية.'} %}
+{% set region_subs = {'arab':'الاتفاقيات العربية متعددة الأطراف والمواثيق التي المملكة العربية السعودية طرف فيها.','gcc':'الاتفاقيات الموحدة لدول مجلس التعاون لدول الخليج العربية.','intl':'الاتفاقيات ومذكرات التفاهم الثنائية والدولية التي المملكة طرف فيها.'} %}
 {% block title %}{{ page_name }} · الأنظمة السعودية{% endblock %}
 {% block scripts %}<script src="/static/filter.js?v=4" defer></script>{% endblock %}
 {% block body %}
 <div class="pagehead"><div class="container">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li>{% if kind == 'law' and tier %}<li><a href="/laws">الأنظمة</a></li><li aria-current="page">{{ page_name }}</li>{% else %}<li aria-current="page">{{ names[kind] }}</li>{% endif %}</ol></nav>
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li>{% if kind == 'law' and tier %}<li><a href="/laws">الأنظمة</a></li><li aria-current="page">{{ page_name }}</li>{% elif kind == 'agreement' and region %}<li><a href="/laws?kind=agreement">الاتفاقيات الدولية</a></li><li aria-current="page">{{ page_name }}</li>{% else %}<li aria-current="page">{{ names[kind] }}</li>{% endif %}</ol></nav>
   <h1>{{ page_name }}{% if show_withheld %} <small style="font-size:.55em;color:var(--ink-3);font-weight:500">(وثائق قيد المراجعة)</small>{% endif %}</h1>
-  <p class="sub">{{ tier_subs[tier] if (kind == 'law' and tier) else subs[kind] }}</p>
+  <p class="sub">{{ tier_subs[tier] if (kind == 'law' and tier) else (region_subs[region] if (kind == 'agreement' and region) else subs[kind]) }}</p>
   <nav class="tabs" aria-label="النوع">
     <a href="/laws"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ counts.law|ar }}</span></a>
     <a href="/laws?kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح <span>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</span></a>
@@ -46,6 +47,15 @@
   {% endif %}
   {% endif %}
 
+  {% if kind == 'agreement' and not show_withheld and (region_counts.arab or region_counts.gcc) %}
+  <nav class="tiernav" aria-label="تصنيف الاتفاقيات">
+    <a href="/laws?kind=agreement"{% if not region %} aria-current="true"{% endif %}>كل الاتفاقيات <span>{{ region_counts.all|ar }}</span></a>
+    <a href="/laws?kind=agreement&region=arab"{% if region=='arab' %} aria-current="true"{% endif %}>الاتفاقيات العربية <span>{{ region_counts.arab|ar }}</span></a>
+    <a href="/laws?kind=agreement&region=gcc"{% if region=='gcc' %} aria-current="true"{% endif %}>اتفاقيات مجلس التعاون <span>{{ region_counts.gcc|ar }}</span></a>
+    <a href="/laws?kind=agreement&region=intl"{% if region=='intl' %} aria-current="true"{% endif %}>اتفاقيات دولية أخرى <span>{{ region_counts.intl|ar }}</span></a>
+  </nav>
+  {% endif %}
+
   {% if tier != 'basic' or show_withheld %}
   <form role="search" class="filterbox" action="/search">
     <label for="lq" class="sr">ابحث في القائمة بجزء من الاسم</label>
@@ -60,7 +70,7 @@
 
   {% set inforce_n = rows|selectattr('status', 'equalto', 'ساري')|list|length %}
   {% set hasreg_n = rows|selectattr('has_reg')|list|length %}
-  {% set tierq = ('&tier=' ~ tier) if tier else '' %}
+  {% set tierq = ('&tier=' ~ tier) if tier else (('&region=' ~ region) if region else '') %}
   <div class="listtoolbar">
     <div class="stfilters" role="group" aria-label="تصفية القائمة" data-stfilter="lawlist">
       {% if kind == 'law' and not show_withheld and inforce_n and inforce_n < rows|length %}

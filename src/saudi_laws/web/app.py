@@ -66,6 +66,21 @@ _ORG_TITLE_RE = re.compile(
 )
 TIER_LABEL = {"basic": "نظام أساسي", "ordinary": "نظام عادي", "org": "تنظيم"}
 TIER_PLURAL = {"basic": "الأنظمة الأساسية", "ordinary": "الأنظمة العادية", "org": "التنظيمات والترتيبات"}
+REGION_PLURAL = {"arab": "الاتفاقيات العربية", "gcc": "اتفاقيات مجلس التعاون الخليجي", "intl": "الاتفاقيات الدولية الأخرى"}
+
+
+def agreement_region(slug: str, title: str) -> str:
+    """Classify international agreements (kind='agreement') into arab, gcc, or intl."""
+    if slug.startswith("treaty-arab-"):
+        return "arab"
+    if slug.startswith("treaty-gcc-"):
+        return "gcc"
+    t = (title or "").replace("المملكة العربية السعودية", "")
+    if "مجلس التعاون" in t or "الخليج العربية" in t or "الخليجية" in t:
+        return "gcc"
+    if any(k in t for k in ("العربية", "العربي", "الدول العربية", "جامعة الدول", "العالم العربي", "البلدان العربية")):
+        return "arab"
+    return "intl"
 
 
 _EFF_DIG = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
@@ -440,6 +455,10 @@ def source_name(url: str | None) -> str:
                        ("ncar.gov.sa", "المركز الوطني للوثائق والمحفوظات"), ("hrsd.gov.sa", "وزارة الموارد البشرية"),
                        ("mc.gov.sa", "وزارة التجارة"), ("qadha.org.sa", "مركز قضاء"), ("moj.gov.sa", "وزارة العدل"),
                        ("bog.gov.sa", "ديوان المظالم"),
+                       ("gstc.gov.sa", "الأمانة العامة للجان الزكوية والضريبية والجمركية"),
+                       ("crsd.gov.sa", "الأمانة العامة للجان الفصل في منازعات الأوراق المالية"),
+                       ("idc.gov.sa", "الأمانة العامة للجان الفصل في المنازعات والمخالفات التأمينية"),
+                       ("bfc.gov.sa", "الأمانة العامة للجان المنازعات والمخالفات المصرفية والتمويلية"),
                        ("momah.gov.sa", "وزارة البلديات والإسكان"), ("moh.gov.sa", "وزارة الصحة"),
                        ("sama.gov.sa", "البنك المركزي السعودي"), ("saso.gov.sa", "هيئة المواصفات والمقاييس")):
         if host in u:
@@ -529,7 +548,9 @@ def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = ""
     if level:
         where += " AND p.level=?"
         args.append(level)
-    if source in ("moj", "bog"):
+    if source == "committees":
+        where += " AND (p.id LIKE 'gstc-%' OR p.id LIKE 'crsd-%' OR p.id LIKE 'idc-%' OR p.id LIKE 'bfc-%')"
+    elif source in ("moj", "bog", "gstc", "crsd", "idc", "bfc"):
         where += " AND p.id LIKE ?"
         args.append(f"{source}-%")
     if year and re.fullmatch(r"1[34]\d\d", year):
@@ -579,7 +600,19 @@ def count_judgments(kind: str = "", law: str = "", q: str = "", level: str = "",
 
 # Case types in the order the tabs show them. The type is read from the judgment's own text (classify.py),
 # because the MoJ portal files some commercial judgments under labor, personal status or criminal courts.
-CASE_TYPES = ["تجارية", "عامة", "عمالية", "أحوال شخصية", "جزائية", "إدارية", "تحكيم"]
+CASE_TYPES = [
+    "تجارية", "زكوية وضريبية", "جمركية", "أوراق مالية", "إدارية",
+    "تأمينية", "مصرفية وتمويلية", "جزائية", "تحكيم", "عامة", "عمالية", "أحوال شخصية",
+]
+JUDGMENT_SOURCES = {
+    "moj": "وزارة العدل",
+    "bog": "ديوان المظالم",
+    "committees": "جميع اللجان شبه القضائية",
+    "gstc": "اللجان الزكوية والضريبية والجمركية",
+    "crsd": "لجان الأوراق المالية",
+    "idc": "لجان التأمين",
+    "bfc": "اللجان المصرفية والتمويلية",
+}
 _OLD_COURT = {"التجارية": "تجارية", "العامة": "عامة", "العمالية": "عمالية", "الأحوال الشخصية": "أحوال شخصية",
               "الجزائية": "جزائية", "الإدارية": "إدارية"}
 _type_counts: dict | None = None
@@ -609,8 +642,21 @@ def judgment_facets() -> dict:
             if c and len(c) <= 24:
                 city_counts[c] = city_counts.get(c, 0) + r["n"]
         cities = [c for c, _ in sorted(city_counts.items(), key=lambda x: -x[1])[:15]]
-        has_bog = bool(SITE.rows("SELECT 1 FROM precedents WHERE id LIKE 'bog-%' LIMIT 1"))
-        _jfacets = {"levels": levels, "years": years, "cities": cities, "has_bog": has_bog}
+        present = {r["pfx"] for r in SITE.rows("SELECT substr(id, 1, instr(id, '-') - 1) pfx FROM precedents GROUP BY pfx")}
+        has_bog = "bog" in present
+        has_committees = bool(present & {"gstc", "crsd", "idc", "bfc"})
+        sources: list[tuple[str, str]] = []
+        if "moj" in present:
+            sources.append(("moj", JUDGMENT_SOURCES["moj"]))
+        if has_bog:
+            sources.append(("bog", JUDGMENT_SOURCES["bog"]))
+        if has_committees:
+            sources.append(("committees", JUDGMENT_SOURCES["committees"]))
+            for code in ("gstc", "crsd", "idc", "bfc"):
+                if code in present:
+                    sources.append((code, JUDGMENT_SOURCES[code]))
+        _jfacets = {"levels": levels, "years": years, "cities": cities,
+                    "has_bog": has_bog, "has_committees": has_committees, "sources": sources}
     return _jfacets
 
 
@@ -626,7 +672,7 @@ async def judgments_index(request: Request):
     year = request.query_params.get("year", "").strip()[:4]
     city = request.query_params.get("city", "").strip()[:30]
     source = request.query_params.get("source", "").strip()
-    if source not in ("moj", "bog"):
+    if source not in JUDGMENT_SOURCES:
         source = ""
     appeal = request.query_params.get("appeal", "") in ("1", "true", "yes")
     q = request.query_params.get("q", "").strip()[:100]
@@ -643,7 +689,7 @@ async def judgments_index(request: Request):
     facets = judgment_facets()
     return render(request, "judgments_index.html", rows=rows, total=counts[""], filtered_total=filtered_total,
                   kind=kind, law=law, law_title=law_title, level=level, year=year, city=city, source=source, appeal=appeal,
-                  q=q, page=page, top_laws=top_laws, tabs=tabs, facets=facets, nav="judgments")
+                  q=q, page=page, top_laws=top_laws, tabs=tabs, facets=facets, source_labels=JUDGMENT_SOURCES, nav="judgments")
 
 
 def _sort_letter(key: str) -> str:
@@ -665,6 +711,9 @@ async def laws_index(request: Request):
     tier = request.query_params.get("tier", "") if kind == "law" else ""
     if tier not in ("", "basic", "ordinary", "org"):
         tier = ""
+    region = request.query_params.get("region", "") if kind == "agreement" else ""
+    if region not in ("", "arab", "gcc", "intl"):
+        region = ""
     sort = request.query_params.get("sort", "")
     if sort not in ("", "newest", "articles", "alpha"):
         sort = ""
@@ -673,6 +722,7 @@ async def laws_index(request: Request):
     withheld_rows = [t for t in all_rows if t.get("withheld")]
     clean_rows = [t for t in all_rows if not t.get("withheld")]
     tier_counts = {"all": len(clean_rows), "basic": 0, "ordinary": 0, "org": 0}
+    region_counts = {"all": len(clean_rows), "arab": 0, "gcc": 0, "intl": 0}
     basic_laws: list[dict] = []
     if kind == "law":
         by_slug = {t["slug"]: t for t in clean_rows}
@@ -681,10 +731,17 @@ async def laws_index(request: Request):
             if tk in tier_counts:
                 tier_counts[tk] += 1
         basic_laws = [dict(by_slug[s], order_tag=BASIC_LAW_META[s]) for s in BASIC_LAW_ORDER if s in by_slug]
+    elif kind == "agreement":
+        for t in clean_rows:
+            rg = agreement_region(t["slug"], t["title"])
+            t["region"] = rg
+            region_counts[rg] += 1
     if show_withheld:
         rows = list(withheld_rows)
     elif kind == "law" and tier:
         rows = [t for t in clean_rows if t.get("tier") == tier]
+    elif kind == "agreement" and region:
+        rows = [t for t in clean_rows if t.get("region") == region]
     else:
         rows = list(clean_rows)
     if sort == "newest":
@@ -709,6 +766,7 @@ async def laws_index(request: Request):
                 alpha_letters.append(ch)
         alpha_letters.sort()
     return render(request, "laws.html", kind=kind, tier=tier, tier_counts=tier_counts, tier_labels=TIER_PLURAL,
+                  region=region, region_counts=region_counts, region_labels=REGION_PLURAL,
                   basic_laws=basic_laws, sort=sort, rows=rows, withheld_n=len(withheld_rows),
                   show_withheld=show_withheld, alpha_letters=alpha_letters, nav="laws")
 
@@ -1106,11 +1164,37 @@ def judgment_header(p: dict) -> list[str]:
 
 
 def _judgment_source(p: dict) -> dict:
-    if (p.get("id") or "").startswith("bog-") or "bog.gov.sa" in (p.get("source_url") or ""):
+    pid = p.get("id") or ""
+    url = p.get("source_url") or ""
+    if pid.startswith("bog-") or "bog.gov.sa" in url:
         return {
             "org": "ديوان المظالم",
             "btn": "الحكم في بوابة ديوان المظالم",
             "desc": "مدونة الأحكام والمبادئ بديوان المظالم",
+        }
+    if pid.startswith("gstc-") or "gstc.gov.sa" in url:
+        return {
+            "org": "اللجان الزكوية والضريبية والجمركية",
+            "btn": "القرار في بوابة اللجان الزكوية والضريبية والجمركية",
+            "desc": "الأمانة العامة للجان الزكوية والضريبية والجمركية",
+        }
+    if pid.startswith("crsd-") or "crsd.gov.sa" in url:
+        return {
+            "org": "لجان منازعات الأوراق المالية",
+            "btn": "القرار في بوابة لجان الأوراق المالية",
+            "desc": "الأمانة العامة للجان الفصل في منازعات الأوراق المالية",
+        }
+    if pid.startswith("idc-") or "idc.gov.sa" in url:
+        return {
+            "org": "لجان المنازعات التأمينية",
+            "btn": "المدونة في بوابة لجان التأمين",
+            "desc": "الأمانة العامة للجان الفصل في المنازعات والمخالفات التأمينية",
+        }
+    if pid.startswith("bfc-") or "bfc.gov.sa" in url:
+        return {
+            "org": "اللجان المصرفية والتمويلية",
+            "btn": "المدونة في بوابة اللجان المصرفية",
+            "desc": "الأمانة العامة للجان المنازعات والمخالفات المصرفية والتمويلية",
         }
     return {
         "org": "وزارة العدل",

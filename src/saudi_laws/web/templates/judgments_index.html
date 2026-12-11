@@ -4,7 +4,7 @@
 <div class="pagehead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">الأحكام</li></ol></nav>
   <h1>{% if law_title %}أحكام طبّقت {{ law_title }}{% else %}الأحكام المنشورة{% endif %}</h1>
-  <p class="sub">{% if law_title %}الأحكام التي استندت إلى {{ law_title }}.{% else %}الأحكام المنشورة من وزارة العدل{% if facets.has_bog %} ومدونات ديوان المظالم{% endif %} ({{ total|ar }} حكمًا)، بنصها الكامل ومصدرها الرسمي.{% endif %}</p>
+  <p class="sub">{% if law_title %}الأحكام والقرارات التي استندت إلى {{ law_title }}.{% else %}الأحكام المنشورة من وزارة العدل{% if facets.has_bog %} ومدونات ديوان المظالم{% endif %}{% if facets.has_committees %} ولجان الفصل شبه القضائية{% endif %} ({{ total|ar }} حكمًا وقرارًا)، بنصها الكامل ومصدرها الرسمي.{% endif %}</p>
   <nav class="tabs" aria-label="نوع القضية">{% for v, t, n in tabs %}<a href="/judgments{% if v %}?type={{ v|url }}{% else %}?{% endif %}{% if law %}&law={{ law|url }}{% endif %}{% if source %}&source={{ source|url }}{% endif %}{% if level %}&level={{ level|url }}{% endif %}{% if year %}&year={{ year|url }}{% endif %}{% if city %}&city={{ city|url }}{% endif %}{% if appeal %}&appeal=1{% endif %}{% if q %}&q={{ q|url }}{% endif %}"{% if kind == v %} aria-current="true"{% endif %}>{{ t }} <span>{{ n|ar }}</span></a>{% endfor %}</nav>
 </div></div>
 <div class="container listpage">
@@ -17,12 +17,11 @@
       <button class="btn" type="submit">ابحث</button>
     </div>
     <div class="jfacets">
-      {% if facets.has_bog %}
+      {% if facets.sources and facets.sources|length > 1 %}
       <label class="jselect-wrap"><span>المصدر</span>
         <select name="source" class="jselect" onchange="this.form.submit()">
           <option value="">كل المصادر</option>
-          <option value="moj"{% if source == 'moj' %} selected{% endif %}>وزارة العدل</option>
-          <option value="bog"{% if source == 'bog' %} selected{% endif %}>ديوان المظالم</option>
+          {% for scode, sname in facets.sources %}<option value="{{ scode }}"{% if source == scode %} selected{% endif %}>{{ sname }}</option>{% endfor %}
         </select>
       </label>
       {% endif %}
@@ -63,7 +62,7 @@
   <div class="activefilters" aria-label="التصفية النشطة">
     <span>النتائج: <strong>{{ filtered_total|ahkam }}</strong></span>
     {% if kind %}<a class="afchip" href="/judgments?{% if law %}law={{ law|url }}&{% endif %}{% if source %}source={{ source|url }}&{% endif %}{% if level %}level={{ level|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if city %}city={{ city|url }}&{% endif %}{% if appeal %}appeal=1&{% endif %}{% if q %}q={{ q|url }}{% endif %}">قضايا {{ kind }} <span aria-hidden="true">×</span></a>{% endif %}
-    {% if source %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if level %}level={{ level|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if city %}city={{ city|url }}&{% endif %}{% if appeal %}appeal=1&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ 'ديوان المظالم' if source == 'bog' else 'وزارة العدل' }} <span aria-hidden="true">×</span></a>{% endif %}
+    {% if source %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if level %}level={{ level|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if city %}city={{ city|url }}&{% endif %}{% if appeal %}appeal=1&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ source_labels.get(source, source) }} <span aria-hidden="true">×</span></a>{% endif %}
     {% if level %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if city %}city={{ city|url }}&{% endif %}{% if appeal %}appeal=1&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ level }} <span aria-hidden="true">×</span></a>{% endif %}
     {% if year %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if level %}level={{ level|url }}&{% endif %}{% if city %}city={{ city|url }}&{% endif %}{% if appeal %}appeal=1&{% endif %}{% if q %}q={{ q|url }}{% endif %}">سنة {{ year|ar }} هـ <span aria-hidden="true">×</span></a>{% endif %}
     {% if city %}<a class="afchip" href="/judgments?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if level %}level={{ level|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if appeal %}appeal=1&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ city }} <span aria-hidden="true">×</span></a>{% endif %}

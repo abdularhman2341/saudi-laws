@@ -55,8 +55,8 @@
           <li><a href="/laws"><strong>الأنظمة</strong><b>{{ counts.law|ar }}</b><span>الأنظمة السعودية بنصها الساري ومصدرها الرسمي في هيئة الخبراء.</span></a></li>
           <li><a href="/laws?kind=executive_regulation"><strong>اللوائح والقواعد</strong><b>{{ (counts.get('executive_regulation',0) + counts.get('rules',0))|ar }}</b><span>كل لائحة مربوطة بالنظام الذي صدرت تنفيذًا له.</span></a></li>
           <li><a href="/laws?kind=decision"><strong>القرارات والمراسيم</strong><b>{{ counts.get('decision',0)|ar }}</b><span>ما يملأ إحالات «يصدر الوزير» و«تحدد اللائحة».</span></a></li>
-          <li><a href="/laws?kind=agreement"><strong>الاتفاقيات الدولية</strong><b>{{ counts.get('agreement',0)|ar }}</b><span>اتفاقيات ومذكرات تفاهم المملكة طرف فيها، ومراسيم الموافقة عليها.</span></a></li>
-          <li><a href="/judgments"><strong>الأحكام المنشورة</strong><b>{{ counts.precedents|ar }}</b><span>نص الحكم كاملًا، مربوطًا بالمواد التي استشهد بها.</span></a></li>
+          <li><a href="/laws?kind=agreement"><strong>الاتفاقيات الدولية</strong><b>{{ counts.get('agreement',0)|ar }}</b><span>الاتفاقيات العربية والخليجية والدولية التي المملكة طرف فيها ومراسيم الموافقة عليها.</span></a></li>
+          <li><a href="/judgments"><strong>الأحكام المنشورة</strong><b>{{ counts.precedents|ar }}</b><span>أحكام القضاء العام والإداري وقرارات اللجان شبه القضائية، مربوطة بالمواد التي استشهدت بها.</span></a></li>
         </ul>
       </section>
     </div>

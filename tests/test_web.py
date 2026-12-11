@@ -564,6 +564,77 @@ def test_pending_effective_date_status(tmp_path):
             os.environ["SAUDI_LAWS_DB"] = old_db
 
 
+def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
+    from saudi_laws.committees import clean_committee_text, is_clean_committee_text, parse_hijri_date
+    from saudi_laws.store import SCHEMA
+    from saudi_laws.web.app import agreement_region, create_app
+
+    # 1. Committee date parser, cleaner, and shifted-digit rejection gate
+    assert parse_hijri_date("07 شوال 1447") == "1447-10-07"
+    assert parse_hijri_date("24 ذو القعدة 1447") == "1447-11-24"
+    assert parse_hijri_date("1447/01/12هـ") == "1447-01-12"
+    cleaned = clean_committee_text("المستأن ِفة رقم ()Z-48952-2021 تاري خ صدور القرار ١٤٤٧هـ يخــرج عــن")
+    assert "المستأنِفة" in cleaned and "(Z-48952-2021)" in cleaned and "تاريخ" in cleaned
+    assert "١٤٤٧هـ" in cleaned and "يخرج عن" in cleaned
+    # Reject shifted-digit CRSD PDFs (e.g. 1623هـ / 3111م), U+FFFD broken glyphs, and reversed-ligature PDFs
+    bad_pdf = "تاريخ صدور القرار 1623/10/32هـ الموافق 3111/14/38م " + ("نص قرار لجنة الفصل في منازعات الأوراق المالية " * 12)
+    assert not is_clean_committee_text(bad_pdf)
+    bad_fffd = "قرار لجنة الفصل في منازعات الأوراق المال\ufffdة " + ("الوقائع تتلخص في أن المدعي تقدم بدعوى " * 12)
+    assert not is_clean_committee_text(bad_fffd)
+    bad_lig = "تتلخص وقائع هذه الدعوى يف أن المد يع تقدم ضد ال رشكة يف منازعات الأوراق المالية " + ("وتقدمت ال رشكة بمذكرة جوابية " * 12)
+    assert not is_clean_committee_text(bad_lig)
+    good_pdf = "تاريخ صدور القرار 1447/01/12هـ الموافق 2025/07/07م " + ("الدائرة الاستئنافية الأولى لمخالفات ومنازعات ضريبة الدخل " * 10)
+    assert is_clean_committee_text(good_pdf)
+
+    # 2. Agreement region classification
+    assert agreement_region("treaty-arab-abc", "اتفاقية الرياض العربية للتعاون القضائي") == "arab"
+    assert agreement_region("treaty-gcc-abc", "الاتفاقية الموحدة لضريبة القيمة المضافة لدول مجلس التعاون") == "gcc"
+    assert agreement_region("decision-uqn-x", "اتفاقية عامة للتعاون بين حكومتي المملكة العربية السعودية وجمهورية غانا") == "intl"
+
+    # 3. End-to-end web filtering for committees and Arab agreements
+    import zlib
+    db_path = tmp_path / "comm.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    for slug, title in [
+        ("treaty-arab-1", "اتفاقية الرياض العربية للتعاون القضائي"),
+        ("treaty-gcc-1", "الاتفاقية الموحدة لضريبة القيمة المضافة لدول مجلس التعاون"),
+        ("agr-ghana", "اتفاقية بين حكومتي المملكة العربية السعودية وغانا"),
+    ]:
+        db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                   (slug, title, "agreement", None, "ساري", "1420/08/12", None, "[]", None, "https://ncar.gov.sa/x", None, "2026-12-04", None))
+        db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+                   (slug, "1", 1, "نص الاتفاقية", "نص.", 0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("gstc-1", "الدائرة الاستئنافية لمخالفات ومنازعات ضريبة الدخل", "1", "IR-2024-1", "1446-05-01",
+                "الأمانة العامة للجان الزكوية والضريبية والجمركية", None, "نزاع ضريبي حول الإقرار.", "https://gstc.gov.sa/1.pdf",
+                "زكوية وضريبية", None, "استئناف"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("gstc-1", None, None, zlib.compress("الوقائع:\nنزاع ضريبي حول الإقرار الضريبي.\nالأسباب:\nقررت الدائرة رفض الاستئناف.".encode()), zlib.compress(b"")))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-10", "المحكمة التجارية - الرياض", "10", "10", "1446-05-01", "وزارة العدل", None, "نزاع تجاري.",
+                "https://moj.gov.sa/10", "تجارية", None, "ابتدائي"))
+    db.commit()
+    db.close()
+
+    import os
+    old_db = os.environ.get("SAUDI_LAWS_DB")
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c:
+            h_comm = c.get("/judgments?source=committees").text
+            assert "/judgment/gstc-1" in h_comm and "/judgment/moj-10" not in h_comm
+            assert "اللجان الزكوية والضريبية والجمركية" in c.get("/judgment/gstc-1").text
+            h_arab = c.get("/laws?kind=agreement&region=arab").text
+            assert "/law/treaty-arab-1" in h_arab and "/law/agr-ghana" not in h_arab
+            h_gcc = c.get("/laws?kind=agreement&region=gcc").text
+            assert "/law/treaty-gcc-1" in h_gcc and "/law/treaty-arab-1" not in h_gcc
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+
+
 
 
 

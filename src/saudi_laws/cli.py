@@ -206,8 +206,8 @@ def main() -> None:
         from .consolidate import from_qadha
         print(from_qadha(Path(a.dir), DATA))
     elif a.cmd == "import-committees":
-        from . import precedents
-        print(precedents.import_committees(Path(a.dir), DATA))
+        from . import committees
+        print(committees.import_committees(Path(a.dir), DATA))
     elif a.cmd == "import-bog":
         from . import bog
         print(bog.import_bog(Path(a.dir), DATA))
