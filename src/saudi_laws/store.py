@@ -331,37 +331,59 @@ class Store:
 
 
 def _amendment_refs(db) -> None:
-    from .amendrefs import decision_keys, refs
+    from .amendrefs import decision_keys, law_issuing_keys, refs
     from .quality import garbled, placeholder
 
-    # Collect held decisions/agreements, excluding withheld records and preferring clean digital (non-OCR) texts
-    held: dict[tuple[str, str, str], tuple[int, int, str]] = {}
-    dec_rows = db.execute(
-        "SELECT slug, title, instruments, issued_hijri, note FROM laws WHERE kind IN ('decision', 'agreement')"
+    # Collect held instruments, excluding withheld records and preferring clean digital decisions over OCR and promulgating laws
+    held_dec: dict[tuple[str, str, str], tuple[int, int, str]] = {}
+    held_law: dict[tuple[str, str, str], tuple[int, int, str]] = {}
+    all_rows = db.execute(
+        "SELECT slug, kind, title, instruments, issued_hijri, note FROM laws"
     ).fetchall()
-    for slug, title, inst, hijri, note in dec_rows:
+    for slug, kind, title, inst, hijri, note in all_rows:
         if placeholder(title or ""):
             continue
-        art_rows = db.execute("SELECT coalesce(text, '') FROM articles WHERE law=? ORDER BY seq", (slug,)).fetchall()
-        texts = [r[0] for r in art_rows]
-        if texts and garbled(texts):
-            continue
-        first_text = texts[0] if texts else ""
-        keys = decision_keys(slug, title or "", inst, hijri, first_text)
-        if not keys:
-            continue
-        total_len = sum(len(t) for t in texts)
-        bidi = sum(t.count("\u200e") + t.count("\u200f") for t in texts)
-        is_ocr = ("(OCR)" in (note or "")) or (total_len > 0 and bidi * 1000 > total_len) or slug.startswith("reg-ncar-")
-        prio = 1 if is_ocr else 0
-        rank = (prio, len(slug), slug)
-        for k in keys:
-            if k not in held or rank < held[k]:
-                held[k] = rank
+        if kind in ("decision", "agreement"):
+            art_rows = db.execute("SELECT coalesce(text, '') FROM articles WHERE law=? ORDER BY seq", (slug,)).fetchall()
+            texts = [r[0] for r in art_rows]
+            if texts and garbled(texts):
+                continue
+            first_text = texts[0] if texts else ""
+            keys = decision_keys(slug, title or "", inst, hijri, first_text)
+            if not keys:
+                continue
+            total_len = sum(len(t) for t in texts)
+            bidi = sum(t.count("\u200e") + t.count("\u200f") for t in texts)
+            is_ocr = ("(OCR)" in (note or "")) or (total_len > 0 and bidi * 1000 > total_len) or slug.startswith("reg-ncar-")
+            rank = (1 if is_ocr else 0, len(slug), slug)
+            for k in keys:
+                if k not in held_dec or rank < held_dec[k]:
+                    held_dec[k] = rank
+        else:
+            keys = law_issuing_keys(inst)
+            if not keys:
+                continue
+            art_rows = db.execute("SELECT coalesce(text, '') FROM articles WHERE law=? ORDER BY seq", (slug,)).fetchall()
+            texts = [r[0] for r in art_rows]
+            if texts and garbled(texts):
+                continue
+            rank = (0 if kind == "law" else 1, len(slug), slug)
+            for k in keys:
+                if k not in held_law or rank < held_law[k]:
+                    held_law[k] = rank
+
     rows = db.execute("SELECT law, num, amendments FROM articles WHERE amendments != '[]'").fetchall()
     for law, num, notes in rows:
         for i, note in enumerate(json.loads(notes)):
             for r in refs(note):
-                hit = held.get((r["kind"], r["number"], r["year"]))
+                k = (r["kind"], r["number"], r["year"])
+                target = None
+                hit = held_dec.get(k)
+                if hit and hit[2] != law:
+                    target = hit[2]
+                else:
+                    lhit = held_law.get(k)
+                    if lhit and lhit[2] != law:
+                        target = lhit[2]
                 db.execute("INSERT INTO amendment_refs VALUES (?,?,?,?,?,?,?)",
-                           (law, num, i, r["kind"], r["number"], r["date"], hit[2] if hit else None))
+                           (law, num, i, r["kind"], r["number"], r["date"], target))

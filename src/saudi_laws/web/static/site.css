@@ -433,6 +433,8 @@ a.jcard:hover { border-color: var(--blue); text-decoration: none; box-shadow: 0 
 .amendbox { margin-top: 20px; padding: 20px 24px; border-radius: 12px; background: var(--amber-bg); }
 .amendbox h2 { font-size: 16px; color: var(--amber); margin-bottom: 8px; }
 .amendbox h2 a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.instcite { color: var(--brand-ink); text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 4px; border-radius: 4px; padding: 0 2px; transition: background .12s; }
+.instcite:hover { background: var(--brand-soft); text-decoration-style: solid; }
 .srcbox { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 16px 0 0; padding: 20px 24px; background: var(--canvas); border-radius: 12px; font-size: 15px; }
 .srcbox dt { color: var(--ink-3); }
 .srcbox dd { margin: 0; font-weight: 500; }

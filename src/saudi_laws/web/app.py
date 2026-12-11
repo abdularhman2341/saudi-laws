@@ -29,6 +29,7 @@ from starlette.responses import HTMLResponse, JSONResponse, PlainTextResponse, R
 from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
+from ..amendrefs import decision_keys, law_issuing_keys, refs as amend_refs, refs_with_spans
 from ..consolidate import CURRENT
 from .. import quality
 from ..normalize import normalize, normalize_with_map, search_key
@@ -103,16 +104,45 @@ def split_paras(text: str | None) -> list[str]:
     return out
 
 
-def paras(text: str | None, changed: set | None = None, note: str = "") -> Markup:
+def link_instruments_html(text: str, self_slug: str = "", prefer_dec_only: bool = False) -> str:
+    """Escape text and link any held Council of Ministers decision, Royal Decree, or Royal Order mentioned inside it."""
+    if not text or SITE is None:
+        return str(escape(text or ""))
+    if "مجلس" not in text and "مرسوم" not in text and "أمر" not in text and "امر" not in text:
+        return str(escape(text))
+    spans = refs_with_spans(text)
+    if not spans:
+        return str(escape(text))
+    dec_map, all_map = SITE.instrument_index()
+    lookup = dec_map if prefer_dec_only else all_map
+    out: list[str] = []
+    pos = 0
+    for r in spans:
+        tgt = lookup.get((r["kind"], r["number"], r["year"]))
+        if not tgt or tgt["slug"] == self_slug:
+            continue
+        a, b = r["start"], r["end"]
+        out.append(str(escape(text[pos:a])))
+        out.append(
+            f'<a class="instcite" href="/law/{quote(tgt["slug"])}" title="{escape(tgt["title"])}">'
+            f'{escape(text[a:b])}</a>'
+        )
+        pos = b
+    out.append(str(escape(text[pos:])))
+    return "".join(out)
+
+
+def paras(text: str | None, changed: set | None = None, note: str = "", link_slug: str | None = None) -> Markup:
     html = []
     ps = split_paras(text)
     if changed is not None and ps and all(_pkey(x) in changed for x in ps):
         changed = None  # whole article amended: the state line above says it once, no per-paragraph marks
     for ptext in ps:
+        rendered = link_instruments_html(ptext, self_slug=link_slug) if link_slug is not None else str(escape(ptext))
         if changed is not None and _pkey(ptext) in changed:
-            html.append(f'<p class="amended">{escape(ptext)}{f' <span class="am">{note}</span>' if note else ''}</p>')
+            html.append(f'<p class="amended">{rendered}{f' <span class="am">{note}</span>' if note else ''}</p>')
         else:
-            html.append(f"<p>{escape(ptext)}</p>")
+            html.append(f"<p>{rendered}</p>")
     return Markup("".join(html))
 
 
@@ -198,6 +228,47 @@ class Site:
                 r["title"] = "وثيقة عنوانها قيد المراجعة"
         return rows
 
+    @lru_cache(maxsize=1)
+    def instrument_index(self) -> tuple[dict[tuple[str, str, str], dict], dict[tuple[str, str, str], dict]]:
+        """Authoritative lookup (kind, number, hijri_year) → {slug, title, kind} for held decisions & laws."""
+        dec_best: dict[tuple[str, str, str], tuple[int, int, str, dict]] = {}
+        law_best: dict[tuple[str, str, str], tuple[int, int, str, dict]] = {}
+        first_texts = {
+            r["law"]: r["text"] or ""
+            for r in self.rows(
+                "SELECT a.law, a.text FROM articles a JOIN (SELECT law, min(seq) s FROM articles GROUP BY law) m "
+                "ON a.law=m.law AND a.seq=m.s"
+            )
+        }
+        for row in self.rows("SELECT slug, kind, title, instruments, issued_hijri FROM laws"):
+            slug = row["slug"]
+            if self.withheld.get(slug):
+                continue
+            title = quality.display_title(row["title"])
+            entry = {"slug": slug, "title": title, "kind": row["kind"]}
+            if row["kind"] in ("decision", "agreement"):
+                keys = decision_keys(slug, row["title"] or "", row["instruments"], row["issued_hijri"], first_texts.get(slug, ""))
+                if not keys:
+                    continue
+                prio = 1 if (slug in self.ocr or slug.startswith("reg-ncar-")) else 0
+                rank = (prio, len(slug), slug, entry)
+                for k in keys:
+                    if k not in dec_best or rank[:3] < dec_best[k][:3]:
+                        dec_best[k] = rank
+            else:
+                keys = law_issuing_keys(row["instruments"])
+                if not keys:
+                    continue
+                prio = 0 if row["kind"] == "law" else 1
+                rank = (prio, len(slug), slug, entry)
+                for k in keys:
+                    if k not in law_best or rank[:3] < law_best[k][:3]:
+                        law_best[k] = rank
+        dec_map = {k: v[3] for k, v in dec_best.items()}
+        all_map = {k: v[3] for k, v in law_best.items()}
+        all_map.update(dec_map)
+        return dec_map, all_map
+
     def law_meta(self, slug: str) -> dict | None:
         r = self.rows("SELECT * FROM laws WHERE slug=?", (slug,))
         if not r:
@@ -209,6 +280,18 @@ class Site:
         if law["withheld"] == "placeholder":
             law["title"] = "وثيقة عنوانها قيد المراجعة"
         law["instruments"] = json.loads(law["instruments"] or "null") or []
+        dec_map, _ = self.instrument_index()
+        inst_linked = []
+        for raw_i in law["instruments"]:
+            s = str(raw_i).strip()
+            tgt = None
+            for ref in amend_refs(s):
+                cand = dec_map.get((ref["kind"], ref["number"], ref["year"]))
+                if cand and cand["slug"] != slug:
+                    tgt = cand
+                    break
+            inst_linked.append({"raw": s, "formatted": issued(s), "target": tgt})
+        law["instruments_linked"] = inst_linked
         law["n"] = self.rows("SELECT count(*) n FROM articles WHERE law=?", (slug,))[0]["n"]
         if law["parent"]:
             p = self.rows("SELECT slug, title FROM laws WHERE slug=?", (law["parent"],))
@@ -607,22 +690,26 @@ async def article_page(request: Request):
         tslug = r.get("target")
         if not tslug or SITE.withheld.get(tslug):
             return None
-        rows = SITE.rows("SELECT slug, title, source_url, issued_hijri FROM laws WHERE slug=?", (tslug,))
+        rows = SITE.rows("SELECT slug, kind, title, source_url, issued_hijri FROM laws WHERE slug=?", (tslug,))
         if not rows:
             return None
         t = dict(rows[0])
+        t["target_kind"] = t["kind"]
         t["title"] = quality.display_title(t["title"])
         t["source_name"] = source_name(t.get("source_url"))
         t["kind"] = r["kind"]
-        t["kind_label"] = _REF_KIND_LABEL.get(r["kind"], "قرار")
+        t["kind_label"] = "نظام صادر بالأداة" if t["target_kind"] == "law" else _REF_KIND_LABEL.get(r["kind"], "قرار")
         t["number"] = r["number"]
         t["date"] = r.get("date") or ""
         t["ocr"] = tslug in SITE.ocr
-        art_rows = SITE.rows("SELECT text FROM articles WHERE law=? ORDER BY seq LIMIT 3", (tslug,))
-        full_txt = "\n\n".join((x["text"] or "").strip() for x in art_rows if (x["text"] or "").strip())
-        if len(full_txt) > 3200:
-            full_txt = full_txt[:3200].rsplit(" ", 1)[0] + "…"
-        t["excerpt"] = full_txt
+        if t["target_kind"] in ("decision", "agreement"):
+            art_rows = SITE.rows("SELECT text FROM articles WHERE law=? ORDER BY seq LIMIT 3", (tslug,))
+            full_txt = "\n\n".join((x["text"] or "").strip() for x in art_rows if (x["text"] or "").strip())
+            if len(full_txt) > 3200:
+                full_txt = full_txt[:3200].rsplit(" ", 1)[0] + "…"
+            t["excerpt"] = full_txt
+        else:
+            t["excerpt"] = ""
         return t
 
     history = []
@@ -797,9 +884,9 @@ def _linked(line: str, cites: list[dict]) -> str:
     html, pos = [], 0
     for a, b, c in _cite_spans(line, cites):
         href = f"/law/{quote(c['law'])}" + (f"/{quote(str(c['num']))}" if c.get("num") else "")
-        html.append(str(escape(line[pos:a])) + f'<a class="cite" href="{href}">{escape(line[a:b])}</a>')
+        html.append(link_instruments_html(line[pos:a]) + f'<a class="cite" href="{href}">{escape(line[a:b])}</a>')
         pos = b
-    html.append(str(escape(line[pos:])))
+    html.append(link_instruments_html(line[pos:]))
     return "".join(html)
 
 

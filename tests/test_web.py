@@ -394,16 +394,39 @@ def test_amendment_decision_linking_and_preview(tmp_path):
     assert ("cm", "608", "1443") in old_dec_keys
     assert ("rd", "43", "1443") not in old_dec_keys
 
-    # 3. End-to-end DB + web rendering: prefers clean UQN over OCR NCAR, renders repeal banner + inline preview + reverse link
+    # 3. End-to-end DB + web rendering: prefers clean UQN over OCR NCAR, renders repeal banner + inline preview + reverse link,
+    #    links issuing instruments on law page, inline instrument citations in body text, and promulgating-law fallback
     db_path = tmp_path / "amend.db"
     db = sqlite3.connect(db_path)
     db.executescript(SCHEMA)
     db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                ("sba-org", "تنظيم الهيئة السعودية للمحامين", "law", None, "ساري", "1436/07/08", None,
-                "[]", None, "https://laws.boe.gov.sa/sba", None, "2026-12-04", None))
+                json.dumps(["قرار مجلس الوزراء رقم (317) وتاريخ 1436/7/8هـ"], ensure_ascii=False), None,
+                "https://laws.boe.gov.sa/sba", None, "2026-12-04", None))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("dec-317-1436", "قرار رقم (317) وتاريخ 1436/07/08هـ", "decision", None, "ساري", "1436/07/08", None,
+                '["2015-04-27"]', None, "https://www.uqn.gov.sa/details?p=317", None, "2026-12-04", None))
     db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
-               ("sba-org", "7", 1, "المادة السابعة", "نص المادة السابعة الأصلي قبل الحذف.", 1, "repealed",
+               ("dec-317-1436", "1", 1, "نص القرار", "إن مجلس الوزراء يقرر الموافقة على تنظيم الهيئة السعودية للمحامين.",
+                0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("sba-org", "7", 1, "المادة السابعة",
+                "نص المادة السابعة الأصلي الصادر بقرار مجلس الوزراء رقم (317) وتاريخ 1436/7/8هـ قبل الحذف.", 1, "repealed",
                 json.dumps(["حُذفت هذه المادة وذلك بموجب قرار مجلس الوزراء رقم (143) وتاريخ 1447/2/18هـ."], ensure_ascii=False),
+                None, "repealed"))
+    # Promulgating-law fallback test: old-law amended by new-proc-law's Royal Decree م/1 of 1435 (no standalone decision)
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("new-proc-law", "نظام المرافعات الشرعية", "law", None, "ساري", "1435/01/22", None,
+                json.dumps(["مرسوم ملكي رقم (م/1) وتاريخ 1435/1/22هـ"], ensure_ascii=False), None,
+                "https://laws.boe.gov.sa/proc", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("new-proc-law", "1", 1, "المادة الأولى", "تطبق المحاكم أحكام هذا النظام.", 0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("old-comm-law", "نظام المحكمة التجارية", "law", None, "ساري", "1350/01/15", None,
+                "[]", None, "https://laws.boe.gov.sa/comm", None, "2026-12-04", None))
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("old-comm-law", "2", 1, "المادة الثانية", "نص قديم.", 1, "repealed",
+                json.dumps(["أُلغيت هذه المادة بموجب المرسوم الملكي رقم (م/1) وتاريخ 22/1/1435هـ."], ensure_ascii=False),
                 None, "repealed"))
     # OCR duplicate (reg-ncar) AND clean digital UQN version of the exact same decision
     db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
@@ -419,8 +442,10 @@ def test_amendment_decision_linking_and_preview(tmp_path):
     _amendment_refs(db)
     db.commit()
     target = db.execute("SELECT target FROM amendment_refs WHERE law='sba-org' AND num='7'").fetchone()[0]
+    prom_target = db.execute("SELECT target FROM amendment_refs WHERE law='old-comm-law' AND num='2'").fetchone()[0]
     db.close()
     assert target == "decision-uqn-old-259447f246"
+    assert prom_target == "new-proc-law"
 
     import os
     old_db = os.environ.get("SAUDI_LAWS_DB")
@@ -433,6 +458,14 @@ def test_amendment_decision_linking_and_preview(tmp_path):
             assert "عرض نص القرار هنا" in art
             assert "أولاً: حذف المادة (السابعة)." in art
             assert "أُلغيت هذه المادة" in art
+            # Inline decision link inside article text
+            assert 'class="instcite" href="/law/dec-317-1436"' in art
+            # Issuing instrument linked on law page
+            law_html = c.get("/law/sba-org").text
+            assert 'href="/law/dec-317-1436"' in law_html
+            # Promulgating law fallback badge & CTA
+            old_art = c.get("/law/old-comm-law/2").text
+            assert "نظام صادر بالأداة" in old_art and "اطّلع على النظام" in old_art and "/law/new-proc-law" in old_art
             dec = c.get("/law/decision-uqn-old-259447f246").text
             assert "ما عدّله في" in dec and "/law/sba-org/7" in dec
             assert "٢٠٢٥-٠٨-٢٢ هـ" not in dec
