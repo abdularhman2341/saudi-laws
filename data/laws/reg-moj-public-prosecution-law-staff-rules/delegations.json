@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "reg-moj-public-prosecution-law-staff-rules/16/1",
+    "num": "16",
+    "found_in": "text",
+    "phrase": "بقرار من مجلس\nالهيئة",
+    "sentence": "يكون نقل أعضاء الحيئة داخل نطاقهاء أو ندبهم» أو إعارتهم بقرار من مجلس\nالهيئة» وتكون مدة الندب» أو الإعارة سنة واحدة قابلة للتجديد لسنة أخرى»",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moj-public-prosecution-law-staff-rules/22/1",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "بقرار المجلس",
+    "sentence": "بقرار المجلس كتابة» ويكون قرار المجلس في هذا الشأن نائيا.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-moj-public-prosecution-law-staff-rules/22/2",
+    "num": "22",
+    "found_in": "text",
+    "phrase": "قرار المجلس",
+    "sentence": "بقرار المجلس كتابة» ويكون قرار المجلس في هذا الشأن نائيا.",
+    "delegate": "board",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  }
+]

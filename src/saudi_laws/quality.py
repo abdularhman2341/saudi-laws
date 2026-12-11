@@ -103,7 +103,8 @@ def ocr_for(db_path: str) -> frozenset[str]:
         for law, text in db.execute("SELECT law, coalesce(text, '') FROM articles"):
             marks[law] = marks.get(law, 0) + text.count("\u200e") + text.count("\u200f")
             size[law] = size.get(law, 0) + len(text)
-        return frozenset(k for k, m in marks.items() if m * 1000 > size[k] * 1)
+        noted = {k for (k,) in db.execute("SELECT slug FROM laws WHERE note LIKE '%(OCR)%'")}  # reextract.OCR_NOTE
+        return frozenset({k for k, m in marks.items() if m * 1000 > size[k] * 1} | noted)
     finally:
         db.close()
 

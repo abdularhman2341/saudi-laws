@@ -147,6 +147,9 @@ def main() -> None:
     qd = sub.add_parser("import-qadha-dir", help="every edition listed in <dir>/_map.json")
     qd.add_argument("dir")
     sub.add_parser("link-articles", help="point delegations at the regulation article that implements them (في تنفيذ أحكام، 3/1، Qadha editions)")
+    r = sub.add_parser("import-reextract", help="load regulations re-extracted from their PDFs (raw/regulations-reextract)")
+    r.add_argument("dir"); r.add_argument("--skip", nargs="*", default=[])
+    sub.add_parser("split-missed-headings", help="split article headings the first regulation fetcher missed («المادة الثامنة»)")
     sub.add_parser("link-regulations", help="set each executive regulation's parent law and link that law's regulation delegations to it (status linked)")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
     a = ap.parse_args()
@@ -163,6 +166,12 @@ def main() -> None:
         cmd_import_dir(Path(a.dir), a.fetched_at)
     elif a.cmd == "detect":
         cmd_detect(a.slug)
+    elif a.cmd == "import-reextract":
+        from .reextract import load
+        print(load(a.dir, DATA, set(a.skip)))
+    elif a.cmd == "split-missed-headings":
+        from .reextract import fix_all
+        print(fix_all(DATA))
     elif a.cmd == "link-articles":
         from .reglinks import link
         print(link(DATA))
