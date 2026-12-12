@@ -361,11 +361,16 @@ class Site:
 
     @lru_cache(maxsize=1)
     def _titles_base(self) -> list[dict]:
-        rows = self.rows("""SELECT slug, title, kind, status, parent, issued_hijri,
-                            (SELECT count(*) FROM articles a WHERE a.law=slug) AS n,
-                            EXISTS (SELECT 1 FROM laws c WHERE c.parent=laws.slug AND c.kind IN ('executive_regulation','rules')) AS has_reg
-                            FROM laws""")
+        art_counts = {r["law"]: r["n"] for r in self.rows("SELECT law, count(*) n FROM articles GROUP BY law")}
+        has_reg_set = {
+            r["parent"] for r in self.rows(
+                "SELECT DISTINCT parent FROM laws WHERE parent IS NOT NULL AND kind IN ('executive_regulation','rules')"
+            )
+        }
+        rows = self.rows("SELECT slug, title, kind, status, parent, issued_hijri FROM laws")
         for r in rows:
+            r["n"] = art_counts.get(r["slug"], 0)
+            r["has_reg"] = 1 if r["slug"] in has_reg_set else 0
             r["title"] = quality.display_title(r["title"])
             r["key"] = search_key(r["title"])
             m = re.search(r"(1[34]\d\d)", r.get("issued_hijri") or "")
@@ -544,8 +549,8 @@ def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = ""
     where = " WHERE 1=1"
     if law:
         lawf = " AND law=?"
+        where += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE law=?)"
         args.append(law)
-        where += " AND c.law IS NOT NULL"
     if kind:
         where += " AND p.case_type=?"
         args.append(kind)
@@ -575,16 +580,23 @@ def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset:
                      level: str = "", year: str = "", city: str = "", appeal: bool = False, source: str = "") -> list[dict]:
     """Newest judgments, each with the first article it cites (if any), level, appeal flag, and opening facts."""
     lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source)
-    sql = f"""SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri, c.law, c.num, c.quote,
+    sql = f"""WITH page_p AS (
+                  SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri
+                  FROM precedents p
+                  {where}
+                  ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?
+              )
+              SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri, c.law, c.num, c.quote,
                      l.title AS law_title, a.label,
                      EXISTS (SELECT 1 FROM precedent_texts pt WHERE pt.id=p.id AND length(pt.appeal) > 10) AS has_appeal
-              FROM precedents p
+              FROM page_p p
               LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
               LEFT JOIN laws l ON l.slug=c.law LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
-              {where}
-              ORDER BY p.date_hijri DESC LIMIT ? OFFSET ?"""
-    args += [n, offset]
-    rows = SITE.rows(sql, args)
+              ORDER BY p.date_hijri DESC"""
+    qargs = [*args, n, offset]
+    if law:
+        qargs.append(law)
+    rows = SITE.rows(sql, qargs)
     for r in rows:
         if r.get("law_title"):
             r["law_title"] = quality.display_title(r["law_title"])
@@ -599,11 +611,10 @@ def count_judgments(kind: str = "", law: str = "", q: str = "", level: str = "",
                     year: str = "", city: str = "", appeal: bool = False, source: str = "") -> int:
     if not any([kind, law, q, level, year, city, appeal, source]):
         return case_type_counts().get("", 0)
-    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source)
-    sql = f"""SELECT count(*) n FROM precedents p
-              LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
-              {where}"""
-    return SITE.rows(sql, args)[0]["n"]
+    if kind and not any([law, q, level, year, city, appeal, source]):
+        return case_type_counts().get(kind, 0)
+    _lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source)
+    return SITE.rows(f"SELECT count(*) n FROM precedents p {where}", args)[0]["n"]
 
 
 # Case types in the order the tabs show them. The type is read from the judgment's own text (classify.py),
@@ -625,7 +636,10 @@ _OLD_COURT = {"التجارية": "تجارية", "العامة": "عامة", "�
               "الجزائية": "جزائية", "الإدارية": "إدارية"}
 _type_counts: dict | None = None
 _jfacets: dict | None = None
+_jtoplaws: list[dict] | None = None
 _pcounts: dict | None = None
+_pfacets_cache: dict[str, dict] = {}
+_ptoplaws_cache: dict[str, list[dict]] = {}
 
 PRINCIPLE_BUCKETS = {
     "supreme": "المحكمة العليا",
@@ -700,8 +714,8 @@ async def principles_index(request: Request):
     where = f" WHERE {_principle_bucket_sql(bucket)}"
     if law:
         lawf = " AND law=?"
+        where += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE law=?)"
         args.append(law)
-        where += " AND c.law IS NOT NULL"
     if kind:
         where += " AND p.case_type=?"
         args.append(kind)
@@ -712,21 +726,35 @@ async def principles_index(request: Request):
         where += " AND (p.principle LIKE ? OR p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
         args += [f"%{q}%", f"%{q}%", f"%{q}%"]
 
-    join = f"""LEFT JOIN (SELECT precedent, min(rowid) AS rid FROM precedent_cites WHERE 1=1{lawf} GROUP BY precedent) fc ON fc.precedent=p.id
-               LEFT JOIN precedent_cites c ON c.rowid=fc.rid"""
-    filtered_total = SITE.rows(f"SELECT count(*) n FROM precedents p {join}{where}", tuple(args))[0]["n"]
+    bcounts = principle_bucket_counts()
+    if not any([kind, law, year, q]):
+        filtered_total = bcounts.get(bucket, 0)
+    else:
+        filtered_total = SITE.rows(f"SELECT count(*) n FROM precedents p {where}", tuple(args))[0]["n"]
+
+    order_sql = (
+        "ORDER BY CASE WHEN p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' THEN 0 "
+        "WHEN p.court LIKE '%العليا%' THEN 1 ELSE 2 END, p.date_hijri DESC, p.id"
+    )
+    qargs = [*args, (page - 1) * 25]
+    if law:
+        qargs.append(law)
     rows = SITE.rows(
-        f"""SELECT p.id, p.court, p.case_type, p.level, p.judgment_no, p.principle, p.summary, p.date_hijri,
+        f"""WITH page_p AS (
+                SELECT p.id, p.court, p.case_type, p.level, p.judgment_no, p.principle, p.summary, p.date_hijri
+                FROM precedents p
+                {where}
+                {order_sql}
+                LIMIT 25 OFFSET ?
+            )
+            SELECT p.id, p.court, p.case_type, p.level, p.judgment_no, p.principle, p.summary, p.date_hijri,
                    c.law, c.num, c.quote, l.title AS law_title, a.label
-            FROM precedents p {join}
+            FROM page_p p
+            LEFT JOIN precedent_cites c ON c.rowid = (SELECT min(rowid) FROM precedent_cites WHERE precedent=p.id{lawf})
             LEFT JOIN laws l ON l.slug=c.law
             LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
-            {where}
-            ORDER BY CASE WHEN p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' THEN 0
-                          WHEN p.court LIKE '%العليا%' THEN 1 ELSE 2 END,
-                     p.date_hijri DESC, p.id
-            LIMIT 25 OFFSET ?""",
-        (*args, (page - 1) * 25),
+            {order_sql}""",
+        tuple(qargs),
     )
     for r in rows:
         if r.get("law_title"):
@@ -738,27 +766,31 @@ async def principles_index(request: Request):
         if r.get("principle"):
             r["principle"] = quality.clean_display_text(r["principle"])
 
-    bcounts = principle_bucket_counts()
     tabs = [("", "كل المبادئ العليا", bcounts.get("", 0))] + [
         (b, PRINCIPLE_BUCKETS[b], bcounts[b]) for b in ("supreme", "admin_supreme") if bcounts.get(b)
     ]
     base_sql = _principle_bucket_sql(bucket)
-    pfacets = {
-        "types": [r["case_type"] for r in SITE.rows(
-            f"SELECT case_type, count(*) n FROM precedents p WHERE {base_sql} AND case_type IS NOT NULL GROUP BY case_type ORDER BY n DESC"
-        )],
-        "years": [r["y"] for r in SITE.rows(
-            f"SELECT substr(date_hijri,1,4) y, count(*) n FROM precedents p WHERE {base_sql} AND date_hijri GLOB '1[34][0-9][0-9]*' GROUP BY y ORDER BY y DESC LIMIT 20"
-        )],
-    }
-    top_laws = SITE.rows(
-        f"""SELECT c.law, l.title, count(DISTINCT c.precedent) n
-            FROM precedent_cites c JOIN precedents p ON p.id=c.precedent JOIN laws l ON l.slug=c.law
-            WHERE {base_sql}
-            GROUP BY c.law ORDER BY n DESC LIMIT 8"""
-    )
-    for tl in top_laws:
-        tl["title"] = quality.display_title(tl["title"])
+    if bucket not in _pfacets_cache:
+        _pfacets_cache[bucket] = {
+            "types": [r["case_type"] for r in SITE.rows(
+                f"SELECT case_type, count(*) n FROM precedents p WHERE {base_sql} AND case_type IS NOT NULL GROUP BY case_type ORDER BY n DESC"
+            )],
+            "years": [r["y"] for r in SITE.rows(
+                f"SELECT substr(date_hijri,1,4) y, count(*) n FROM precedents p WHERE {base_sql} AND date_hijri GLOB '1[34][0-9][0-9]*' GROUP BY y ORDER BY y DESC LIMIT 20"
+            )],
+        }
+    pfacets = _pfacets_cache[bucket]
+    if bucket not in _ptoplaws_cache:
+        tl_rows = SITE.rows(
+            f"""SELECT c.law, l.title, count(DISTINCT c.precedent) n
+                FROM precedents p JOIN precedent_cites c ON c.precedent=p.id JOIN laws l ON l.slug=c.law
+                WHERE {base_sql}
+                GROUP BY c.law ORDER BY n DESC LIMIT 8"""
+        )
+        for tl in tl_rows:
+            tl["title"] = quality.display_title(tl["title"])
+        _ptoplaws_cache[bucket] = tl_rows
+    top_laws = _ptoplaws_cache[bucket]
     law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
     page_title = PRINCIPLE_BUCKETS[bucket] if bucket else "المبادئ القضائية العليا"
     pages = ((filtered_total - 1) // 25 + 1) if filtered_total else 1
@@ -832,10 +864,14 @@ async def judgments_index(request: Request):
     page = max(1, int(request.query_params.get("page", "1") or 1))
     rows = recent_judgments(30, kind, law, q, (page - 1) * 30, level=level, year=year, city=city, appeal=appeal, source=source)
     filtered_total = count_judgments(kind, law, q, level=level, year=year, city=city, appeal=appeal, source=source)
-    top_laws = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
-                            GROUP BY c.law ORDER BY n DESC LIMIT 8""")
-    for tl in top_laws:
-        tl["title"] = quality.display_title(tl["title"])
+    global _jtoplaws
+    if _jtoplaws is None:
+        tl_rows = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
+                               GROUP BY c.law ORDER BY n DESC LIMIT 8""")
+        for tl in tl_rows:
+            tl["title"] = quality.display_title(tl["title"])
+        _jtoplaws = tl_rows
+    top_laws = _jtoplaws
     law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
     counts = case_type_counts()
     tabs = [("", "كل الأحكام", counts.get("", 0))] + [(t, t, counts[t]) for t in CASE_TYPES if counts.get(t)]
@@ -1787,10 +1823,13 @@ def web_routes() -> list:
 
 def create_app():
     """The site and the MCP endpoint (/mcp) in one Starlette app."""
-    global SITE, _type_counts, _jfacets, _pcounts
+    global SITE, _type_counts, _jfacets, _jtoplaws, _pcounts, _pfacets_cache, _ptoplaws_cache
     _type_counts = None
     _jfacets = None
+    _jtoplaws = None
     _pcounts = None
+    _pfacets_cache = {}
+    _ptoplaws_cache = {}
     from mcp.server.transport_security import TransportSecuritySettings
 
     from .. import mcp_server
