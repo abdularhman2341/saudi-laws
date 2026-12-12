@@ -57,6 +57,7 @@
     </div>
   </form>
 
+  {% if corrected %}<p class="state ok" role="status" style="margin-bottom:14px">لم نجد نتائج لـ«{{ q }}» — نعرض نتائج <strong>«{{ corrected }}»</strong> في النصوص الكاملة للأحكام.</p>{% endif %}
   {% set has_filters = kind or law_title or source or level or year or city or appeal or q %}
   {% if has_filters %}
   <div class="activefilters" aria-label="التصفية النشطة">

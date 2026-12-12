@@ -855,6 +855,64 @@ def test_admin_inbox_auth_and_workflow(client, tmp_path, monkeypatch):
     assert "تسجيل الدخول للإدارة" in client.get("/admin/inbox").text
 
 
+def test_fulltext_precedent_search_and_arabic_typo_correction(tmp_path):
+    import os, zlib
+    from saudi_laws.normalize import index_key
+    from saudi_laws.store import SCHEMA, rebuild_precedents_fts
+    from saudi_laws.web.app import create_app
+
+    db_path = tmp_path / "search_fts.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    db.execute("INSERT INTO laws VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("admin-law", "نظام القضاء الإداري", "law", None, "ساري", "1428/09/19", None, "[]", None, "https://laws.boe.gov.sa/x", None, "2026-12-04", None))
+    # Article uses indefinite «سلطة تقديرية» (without ال)
+    art_txt = "تتمتع جهة الإدارة عند تقدير الجزاء بسلطة تقديرية في حدود النظام."
+    db.execute("INSERT INTO articles VALUES (?,?,?,?,?,?,?,?,?,?)",
+               ("admin-law", "1", 1, "المادة الأولى", art_txt, 0, "in_force", "[]", None, "original"))
+    db.execute("INSERT INTO articles_fts VALUES (?,?,?)", ("admin-law", "1", index_key("نظام القضاء الإداري المادة الأولى " + art_txt)))
+    # Judgment mentions «السلطة التقديرية» ONLY deep inside full text (NOT in summary!)
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("bogsup-99", "المحكمة الإدارية العليا - الدائرة الأولى", "99", "99", "1444-05-01", "ديوان المظالم",
+                "مبدأ إداري حول رقابة القضاء على قرارات الإدارة.", "دعوى إلغاء قرار إداري.",
+                "https://bog.gov.sa/99", "إدارية", None, "مبدأ قضائي"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("bogsup-99", None, None,
+                zlib.compress("الأسباب: استقر قضاء المحكمة الإدارية العليا على أن السلطة التقديرية لجهة الإدارة مقيدة بغاية المصلحة العامة.".encode()),
+                zlib.compress(b"")))
+    db.commit()
+    db.close()
+
+    assert rebuild_precedents_fts(db_path) == 1
+
+    old_db = os.environ.get("SAUDI_LAWS_DB")
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c:
+            # 1. Definite query «السلطة التقديرية» finds indefinite article «بسلطة تقديرية» AND full-text judgment + Supreme principle
+            r_exact = c.get("/search", params={"q": "السلطة التقديرية"})
+            assert r_exact.status_code == 200
+            assert "/law/admin-law/1" in r_exact.text
+            assert "/judgment/bogsup-99" in r_exact.text
+
+            # 2. Misspelled query «السلطة التقدرية» (missing ي) auto-corrects and returns results across /search, /judgments, and /principles!
+            r_typo = c.get("/search", params={"q": "السلطة التقدرية"})
+            assert r_typo.status_code == 200
+            assert "السلطة التقديرية" in r_typo.text
+            assert "/law/admin-law/1" in r_typo.text
+            assert "/judgment/bogsup-99" in r_typo.text
+
+            r_j = c.get("/judgments", params={"q": "السلطة التقدرية"})
+            assert r_j.status_code == 200 and "/judgment/bogsup-99" in r_j.text
+
+            r_p = c.get("/principles", params={"q": "السلطة التقدرية"})
+            assert r_p.status_code == 200 and "/judgment/bogsup-99" in r_p.text
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+
+
 
 
 

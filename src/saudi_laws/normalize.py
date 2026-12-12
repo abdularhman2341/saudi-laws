@@ -48,6 +48,65 @@ def search_key(text: str) -> str:
 
 
 _PROCLITICS = ("وال", "فال", "بال", "كال", "لل", "و", "ف", "ب", "ك", "ل")
+_FAST_TRANS = str.maketrans({
+    "أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا",
+    "ة": "ه", "ى": "ي", "ؤ": "و", "ئ": "ي",
+    **{chr(c): "" for c in range(0x064B, 0x0653)},
+    "\u0670": "", "\u0640": "",
+    **{chr(0x0660 + i): str(i) for i in range(10)},
+    **{chr(0x06F0 + i): str(i) for i in range(10)},
+})
+_FAST_TOK = re.compile(r"[\u0621-\u064A0-9A-Za-z]{2,}")
+
+
+def strip_ar_prefix(word: str) -> str:
+    """Strip Arabic definite article / common proclitic for broader recall (e.g. «التقديريه» → «تقديريه»)."""
+    if len(word) >= 5 and word.startswith("ال"):
+        return word[2:]
+    for p in ("وال", "فال", "بال", "كال", "لل"):
+        if word.startswith(p) and len(word) - len(p) >= 3:
+            return word[len(p):]
+    return word
+
+
+def fts_match_expr(q: str) -> tuple[list[str], str]:
+    """Build an FTS5 MATCH expression where each term matches both its normalized form and bare (non-ال) form."""
+    raw = [t for t in search_key(q).split() if t]
+    if not raw:
+        return [], ""
+    clauses: list[str] = []
+    terms: list[str] = []
+    for t in raw:
+        bare = strip_ar_prefix(t)
+        if bare != t:
+            clauses.append(f'("{t}"* OR "{bare}"*)')
+            terms.append(bare)
+        else:
+            clauses.append(f'"{t}"*')
+            terms.append(t)
+    return terms, " AND ".join(clauses)
+
+
+def fast_index_terms(text: str) -> str:
+    """C-speed deduplicated Arabic token index (with bare non-ال/non-proclitic forms) for contentless FTS5."""
+    words = set(_FAST_TOK.findall((text or "").translate(_FAST_TRANS)))
+    if not words:
+        return ""
+    extra: set[str] = set()
+    for w in words:
+        if len(w) >= 5 and w.startswith("ال"):
+            extra.add(w[2:])
+        elif len(w) >= 4:
+            for p in _PROCLITICS:
+                if w.startswith(p) and len(w) - len(p) >= 3:
+                    rest = w[len(p):]
+                    extra.add(rest)
+                    if p.endswith("ال"):
+                        extra.add("ال" + rest)
+                    elif rest.startswith("ال") and len(rest) >= 5:
+                        extra.add(rest[2:])
+                    break
+    return " ".join(words | extra)
 
 
 def index_key(text: str) -> str:

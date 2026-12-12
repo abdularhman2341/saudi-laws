@@ -35,7 +35,7 @@ from starlette.staticfiles import StaticFiles
 from ..amendrefs import decision_keys, law_issuing_keys, refs as amend_refs, refs_with_spans
 from ..consolidate import CURRENT
 from .. import quality
-from ..normalize import normalize, normalize_with_map, search_key
+from ..normalize import fts_match_expr, normalize, normalize_with_map, search_key, strip_ar_prefix
 from ..store import Store, article_num
 from . import inbox
 from . import judgment as jud
@@ -304,9 +304,76 @@ class Site:
         self.db = self.store.db
         self.withheld = quality.withheld_for(str(db_path))
         self.ocr = quality.ocr_for(str(db_path))
+        self.has_pfts = self._check_pfts()
+
+    def _check_pfts(self) -> bool:
+        try:
+            row = self.db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='precedents_fts_docsize'").fetchone()
+            if not row:
+                return False
+            return bool(self.db.execute("SELECT 1 FROM precedents_fts_docsize LIMIT 1").fetchone())
+        except Exception:
+            return False
 
     def rows(self, sql, args=()):
         return [dict(r) for r in self.db.execute(sql, args)]
+
+    @lru_cache(maxsize=1)
+    def vocab(self) -> dict[str, int]:
+        """Corpus vocabulary (normalized term → doc freq) for Arabic typo correction via fts5vocab."""
+        try:
+            self.db.execute("CREATE VIRTUAL TABLE IF NOT EXISTS temp._avocab USING fts5vocab(main, articles_fts, row)")
+            v = {r[0]: r[1] for r in self.db.execute("SELECT term, doc FROM temp._avocab WHERE length(term) >= 4 AND doc >= 3")}
+            if len(v) < 300:
+                v = {r[0]: r[1] for r in self.db.execute("SELECT term, doc FROM temp._avocab WHERE length(term) >= 4")}
+            return v
+        except Exception:
+            return {}
+
+    def correct_query(self, q: str) -> str | None:
+        """Suggest a spelling-corrected Arabic legal query when exact/normalized search yields 0 results."""
+        vocab = self.vocab()
+        if not vocab:
+            return None
+        words = q.strip().split()
+        if not words or len(words) > 10:
+            return None
+        vkeys = list(vocab.keys())
+        changed = False
+        fixed: list[str] = []
+        for w in words:
+            nw = search_key(w)
+            bare = strip_ar_prefix(nw)
+            if len(nw) < 4 or nw in vocab or (bare != nw and bare in vocab):
+                fixed.append(w)
+                continue
+            cands = difflib.get_close_matches(nw, vkeys, n=8, cutoff=0.76)
+            if not cands and bare != nw:
+                cands = difflib.get_close_matches(bare, vkeys, n=8, cutoff=0.76)
+            if not cands:
+                fixed.append(w)
+                continue
+            # Prefer candidates matching the first letter and highest corpus frequency
+            best = max(
+                cands,
+                key=lambda c: (
+                    c[0] == nw[0],
+                    difflib.SequenceMatcher(None, nw, c).ratio() >= 0.85,
+                    vocab.get(c, 0),
+                ),
+            )
+            # Restore readable final ة and leading ال to match the user's phrasing
+            if w.endswith("ة") and best.endswith("ه"):
+                best = best[:-1] + "ة"
+            if w.startswith("ال") and not best.startswith("ال"):
+                best = "ال" + best
+            fixed.append(best)
+            if search_key(best) != nw:
+                changed = True
+        if not changed:
+            return None
+        out = " ".join(fixed)
+        return out if out != q.strip() else None
 
     @lru_cache(maxsize=1)
     def counts(self) -> dict:
@@ -576,8 +643,13 @@ def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = ""
     if appeal:
         where += " AND EXISTS (SELECT 1 FROM precedent_texts pt WHERE pt.id=p.id AND length(pt.appeal) > 10)"
     if q:
-        where += " AND (p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
-        args += [f"%{q}%", f"%{q}%"]
+        _, fts_m = fts_match_expr(q)
+        if SITE.has_pfts and fts_m:
+            where += " AND p.rowid IN (SELECT rowid FROM precedents_fts WHERE precedents_fts MATCH ?)"
+            args.append(fts_m)
+        else:
+            where += " AND (p.principle LIKE ? OR p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
+            args += [f"%{q}%", f"%{q}%", f"%{q}%"]
     return lawf, where, args
 
 
@@ -716,28 +788,45 @@ async def principles_index(request: Request):
     q = request.query_params.get("q", "").strip()[:100]
     page = max(1, int(request.query_params.get("page", "1") or 1))
 
-    args: list = []
-    lawf = ""
-    where = f" WHERE {_principle_bucket_sql(bucket)}"
-    if law:
-        lawf = " AND law=?"
-        where += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE law=?)"
-        args.append(law)
-    if kind:
-        where += " AND p.case_type=?"
-        args.append(kind)
-    if year and re.fullmatch(r"1[34]\d\d", year):
-        where += " AND p.date_hijri LIKE ?"
-        args.append(f"{year}%")
-    if q:
-        where += " AND (p.principle LIKE ? OR p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
-        args += [f"%{q}%", f"%{q}%", f"%{q}%"]
+    def _build_pwhere(query_text: str) -> tuple[str, list]:
+        a: list = []
+        w = f" WHERE {_principle_bucket_sql(bucket)}"
+        if law:
+            w += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE law=?)"
+            a.append(law)
+        if kind:
+            w += " AND p.case_type=?"
+            a.append(kind)
+        if year and re.fullmatch(r"1[34]\d\d", year):
+            w += " AND p.date_hijri LIKE ?"
+            a.append(f"{year}%")
+        if query_text:
+            _, fts_m = fts_match_expr(query_text)
+            if SITE.has_pfts and fts_m:
+                w += " AND p.rowid IN (SELECT rowid FROM precedents_fts WHERE precedents_fts MATCH ?)"
+                a.append(fts_m)
+            else:
+                w += " AND (p.principle LIKE ? OR p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
+                a += [f"%{query_text}%", f"%{query_text}%", f"%{query_text}%"]
+        return w, a
+
+    lawf = " AND law=?" if law else ""
+    active_q = q
+    corrected = ""
+    where, args = _build_pwhere(active_q)
 
     bcounts = principle_bucket_counts()
-    if not any([kind, law, year, q]):
+    if not any([kind, law, year, active_q]):
         filtered_total = bcounts.get(bucket, 0)
     else:
         filtered_total = SITE.rows(f"SELECT count(*) n FROM precedents p {where}", tuple(args))[0]["n"]
+        if filtered_total == 0 and active_q:
+            cand = SITE.correct_query(active_q)
+            if cand:
+                w2, a2 = _build_pwhere(cand)
+                ft2 = SITE.rows(f"SELECT count(*) n FROM precedents p {w2}", tuple(a2))[0]["n"]
+                if ft2 > 0:
+                    where, args, filtered_total, active_q, corrected = w2, a2, ft2, cand, cand
 
     order_sql = (
         "ORDER BY CASE WHEN p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' THEN 0 "
@@ -804,7 +893,7 @@ async def principles_index(request: Request):
     return render(
         request, "principles.html", rows=rows, filtered_total=filtered_total, bucket=bucket,
         bucket_labels=PRINCIPLE_BUCKETS, bcounts=bcounts, tabs=tabs, pfacets=pfacets,
-        kind=kind, law=law, law_title=law_title, year=year, q=q, page=page,
+        kind=kind, law=law, law_title=law_title, year=year, q=q, corrected=corrected, page=page,
         page_nums=_page_window(page, pages), top_laws=top_laws,
         page_title=page_title, page_sub=PRINCIPLE_SUBS[bucket], nav="principles",
     )
@@ -869,8 +958,16 @@ async def judgments_index(request: Request):
     appeal = request.query_params.get("appeal", "") in ("1", "true", "yes")
     q = request.query_params.get("q", "").strip()[:100]
     page = max(1, int(request.query_params.get("page", "1") or 1))
-    rows = recent_judgments(30, kind, law, q, (page - 1) * 30, level=level, year=year, city=city, appeal=appeal, source=source)
-    filtered_total = count_judgments(kind, law, q, level=level, year=year, city=city, appeal=appeal, source=source)
+    active_q = q
+    corrected = ""
+    filtered_total = count_judgments(kind, law, active_q, level=level, year=year, city=city, appeal=appeal, source=source)
+    if filtered_total == 0 and active_q:
+        cand = SITE.correct_query(active_q)
+        if cand:
+            ft2 = count_judgments(kind, law, cand, level=level, year=year, city=city, appeal=appeal, source=source)
+            if ft2 > 0:
+                active_q, filtered_total, corrected = cand, ft2, cand
+    rows = recent_judgments(30, kind, law, active_q, (page - 1) * 30, level=level, year=year, city=city, appeal=appeal, source=source)
     global _jtoplaws
     if _jtoplaws is None:
         tl_rows = SITE.rows("""SELECT c.law, l.title, count(DISTINCT c.precedent) n FROM precedent_cites c JOIN laws l ON l.slug=c.law
@@ -886,7 +983,7 @@ async def judgments_index(request: Request):
     pages = ((filtered_total - 1) // 30 + 1) if filtered_total else 1
     return render(request, "judgments_index.html", rows=rows, total=counts[""], filtered_total=filtered_total,
                   kind=kind, law=law, law_title=law_title, level=level, year=year, city=city, source=source, appeal=appeal,
-                  q=q, page=page, page_nums=_page_window(page, pages), top_laws=top_laws, tabs=tabs, facets=facets,
+                  q=q, corrected=corrected, page=page, page_nums=_page_window(page, pages), top_laws=top_laws, tabs=tabs, facets=facets,
                   source_labels=JUDGMENT_SOURCES, nav="judgments")
 
 
@@ -1682,10 +1779,9 @@ def snippet(text: str, terms: list[str], width: int = 90) -> Markup:
 
 
 def search_rows(q: str, law: str | None = None, limit: int = 400) -> list[dict]:
-    terms = [t for t in search_key(q).split() if t]
-    if not terms:
+    terms, match = fts_match_expr(q)
+    if not match:
         return []
-    match = " AND ".join(f'"{t}"*' for t in terms)
     sql = """SELECT f.law, f.num, l.title AS law_title, l.kind, l.status AS law_status, a.label, a.status,
                     coalesce(a.current_text, a.text) AS text, a.seq
              FROM articles_fts f JOIN articles a ON a.law=f.law AND a.num=f.num JOIN laws l ON l.slug=f.law
@@ -1707,6 +1803,32 @@ def search_rows(q: str, law: str | None = None, limit: int = 400) -> list[dict]:
     return rows
 
 
+def search_principles_quick(q: str, limit: int = 4) -> list[dict]:
+    if not q or len(q) < 2:
+        return []
+    base = _principle_bucket_sql("")
+    _, fts_m = fts_match_expr(q)
+    if SITE.has_pfts and fts_m:
+        where = f"{base} AND p.rowid IN (SELECT rowid FROM precedents_fts WHERE precedents_fts MATCH ?)"
+        args: tuple = (fts_m, limit)
+    else:
+        where = f"{base} AND (p.principle LIKE ? OR p.summary LIKE ?)"
+        args = (f"%{q}%", f"%{q}%", limit)
+    rows = SITE.rows(
+        f"""SELECT p.id, p.court, p.case_type, p.date_hijri, p.principle, p.summary
+            FROM precedents p WHERE {where}
+            ORDER BY CASE WHEN p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' THEN 0 ELSE 1 END, p.date_hijri DESC
+            LIMIT ?""",
+        args,
+    )
+    for r in rows:
+        if r.get("principle"):
+            r["principle"] = quality.clean_display_text(r["principle"])
+        if r.get("summary"):
+            r["summary"] = quality.clean_display_text(r["summary"])
+    return rows
+
+
 async def search(request: Request):
     q = request.query_params.get("q", "").strip()[:200]
     kind = request.query_params.get("kind", "")
@@ -1715,8 +1837,25 @@ async def search(request: Request):
     target = direct_target(q)
     if target and not kind:
         return RedirectResponse(target, 302)
-    rows = search_rows(q)
-    named = law_candidates(q)[:6] if len(search_key(q)) >= 3 else []
+
+    active_q = q
+    corrected = ""
+    rows = search_rows(active_q)
+    named = law_candidates(active_q)[:6] if len(search_key(active_q)) >= 3 else []
+    judgment_hits = recent_judgments(4, q=active_q) if (not kind and len(active_q) >= 2) else []
+    principle_hits = search_principles_quick(active_q, 4) if (not kind and len(active_q) >= 2) else []
+
+    if not rows and not named and not judgment_hits and not principle_hits:
+        cand = SITE.correct_query(active_q)
+        if cand:
+            r2 = search_rows(cand)
+            n2 = law_candidates(cand)[:6] if len(search_key(cand)) >= 3 else []
+            j2 = recent_judgments(4, q=cand) if (not kind and len(cand) >= 2) else []
+            p2 = search_principles_quick(cand, 4) if (not kind and len(cand) >= 2) else []
+            if r2 or n2 or j2 or p2:
+                active_q, corrected = cand, cand
+                rows, named, judgment_hits, principle_hits = r2, n2, j2, p2
+
     groups_kind = lambda k: "executive_regulation" if k == "rules" else k
     counts = {"": len(rows)}
     for r in rows:
@@ -1733,12 +1872,12 @@ async def search(request: Request):
     groups_list = list(groups.values())
     # laws before regulations and decisions; in force first; then the best-matching text, not the most hits
     groups_list.sort(key=lambda g: (g["kind"] != "law", g["status"] != "ساري", g["first"]))
-    judgment_hits = recent_judgments(4, q=q) if (not kind and len(q) >= 2) else []
-    if not rows and not named and not judgment_hits:
+    if not rows and not named and not judgment_hits and not principle_hits:
         inbox.log_miss(q)
-    return render(request, "results.html", q=q, kind=kind, groups=groups_list[:25], kcounts=counts,
-                  total=len(rows), capped=len(rows) >= 400 and not kind, named=named,
-                  judgment_hits=judgment_hits, cache=300)
+    return render(request, "results.html", q=q, active_q=active_q, corrected=corrected, kind=kind,
+                  groups=groups_list[:25], kcounts=counts, total=len(rows),
+                  capped=len(rows) >= 400 and not kind, named=named,
+                  judgment_hits=judgment_hits, principle_hits=principle_hits, cache=300)
 
 
 # ---------- static pages ----------

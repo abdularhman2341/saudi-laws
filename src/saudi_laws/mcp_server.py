@@ -16,6 +16,7 @@ from pathlib import Path
 from mcp.server.mcpserver import MCPServer
 
 from . import quality, verify as legal_verify
+from .normalize import fts_match_expr
 from .store import Store
 
 INSTRUCTIONS = """Saudi statutes (الأنظمة السعودية), the regulations and decisions they delegate to,
@@ -109,6 +110,16 @@ def get_precedent(precedent_id: str) -> dict:
     return p
 
 
+def _has_pfts() -> bool:
+    try:
+        db = store().db
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='precedents_fts_docsize'").fetchone():
+            return False
+        return bool(db.execute("SELECT 1 FROM precedents_fts_docsize LIMIT 1").fetchone())
+    except Exception:
+        return False
+
+
 @mcp.tool()
 def search_precedents(
     query: str,
@@ -119,7 +130,7 @@ def search_precedents(
     limit: int = 15,
 ) -> list[dict]:
     """Search across all published judgments, Diwan Al-Mazalim (BOG) decisions, semi-judicial committee
-    decisions (GSTC/CRSD/BFC/IDC), and Supreme principles by Arabic keywords.
+    decisions (GSTC/CRSD/BFC/IDC), and Supreme principles by Arabic keywords (full-text indexed).
     case_type: تجارية | عمالية | إدارية | زكوية وضريبية | جمركية | أوراق مالية | مصرفية وتمويلية | تأمينية | تحكيم | جزائية | عامة.
     level: المحكمة العليا | المحكمة الإدارية العليا | استئناف | ابتدائي | مبدأ قضائي.
     source: moj | bog | bogsup | gstc | crsd | bfc | idc.
@@ -128,13 +139,18 @@ def search_precedents(
     if not q:
         return []
     limit = max(1, min(int(limit), 50))
-    terms = [t for t in q.split() if len(t) >= 2][:6] or [q]
     where = []
     args: list = []
-    for t in terms:
-        like = f"%{t}%"
-        where.append("(coalesce(p.principle,'') LIKE ? OR coalesce(p.summary,'') LIKE ? OR EXISTS (SELECT 1 FROM precedent_cites c WHERE c.precedent=p.id AND c.quote LIKE ?))")
-        args.extend([like, like, like])
+    _, fts_m = fts_match_expr(q)
+    if _has_pfts() and fts_m:
+        where.append("p.rowid IN (SELECT rowid FROM precedents_fts WHERE precedents_fts MATCH ?)")
+        args.append(fts_m)
+    else:
+        terms = [t for t in q.split() if len(t) >= 2][:6] or [q]
+        for t in terms:
+            like = f"%{t}%"
+            where.append("(coalesce(p.principle,'') LIKE ? OR coalesce(p.summary,'') LIKE ? OR EXISTS (SELECT 1 FROM precedent_cites c WHERE c.precedent=p.id AND c.quote LIKE ?))")
+            args.extend([like, like, like])
     if case_type:
         where.append("p.case_type = ?")
         args.append(case_type.strip())
@@ -194,10 +210,15 @@ def search_principles(
     where = [cond]
     args: list = []
     if query and query.strip():
-        for t in [w for w in query.strip().split() if len(w) >= 2][:6]:
-            like = f"%{t}%"
-            where.append("(coalesce(p.principle,'') LIKE ? OR coalesce(p.summary,'') LIKE ?)")
-            args.extend([like, like])
+        _, fts_m = fts_match_expr(query.strip())
+        if _has_pfts() and fts_m:
+            where.append("p.rowid IN (SELECT rowid FROM precedents_fts WHERE precedents_fts MATCH ?)")
+            args.append(fts_m)
+        else:
+            for t in [w for w in query.strip().split() if len(w) >= 2][:6]:
+                like = f"%{t}%"
+                where.append("(coalesce(p.principle,'') LIKE ? OR coalesce(p.summary,'') LIKE ?)")
+                args.extend([like, like])
     if case_type:
         where.append("p.case_type = ?")
         args.append(case_type.strip())

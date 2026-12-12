@@ -5,14 +5,16 @@
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li aria-current="page">نتائج البحث</li></ol></nav>
   <h1>«{{ q }}»</h1>
   <p class="sub">{% if total %}{{ total|mawad }}{% if capped %}+{% endif %} في {{ groups|length|ar }}{% if groups|length >= 25 %}+{% endif %} من الأنظمة واللوائح.{% elif named %}{{ named|length|ar }} بهذا الاسم.{% else %}لم نجد نتائج.{% endif %} البحث يتجاهل التشكيل والهمزات.</p>
+  {% if corrected %}<p class="state ok" role="status" style="margin-top:12px">لم نجد نتائج لـ«{{ q }}» — نعرض نتائج <strong>«{{ corrected }}»</strong>.</p>{% endif %}
   {% if kcounts[''] %}
   <nav class="tabs" aria-label="نوع النتائج">
-    <a href="/search?q={{ q|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل <span>{{ kcounts['']|ar }}</span></a>
-    {% if kcounts.get('law') %}<a href="/search?q={{ q|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ kcounts.law|ar }}</span></a>{% endif %}
-    {% if kcounts.get('executive_regulation') %}<a href="/search?q={{ q|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح <span>{{ kcounts.executive_regulation|ar }}</span></a>{% endif %}
-    {% if kcounts.get('decision') %}<a href="/search?q={{ q|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات <span>{{ kcounts.decision|ar }}</span></a>{% endif %}
-    {% if kcounts.get('agreement') %}<a href="/search?q={{ q|url }}&kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات <span>{{ kcounts.agreement|ar }}</span></a>{% endif %}
-    <a href="/judgments?q={{ q|url }}">في الأحكام</a>
+    <a href="/search?q={{ (active_q or q)|url }}"{% if not kind %} aria-current="true"{% endif %}>الكل <span>{{ kcounts['']|ar }}</span></a>
+    {% if kcounts.get('law') %}<a href="/search?q={{ (active_q or q)|url }}&kind=law"{% if kind=='law' %} aria-current="true"{% endif %}>الأنظمة <span>{{ kcounts.law|ar }}</span></a>{% endif %}
+    {% if kcounts.get('executive_regulation') %}<a href="/search?q={{ (active_q or q)|url }}&kind=executive_regulation"{% if kind=='executive_regulation' %} aria-current="true"{% endif %}>اللوائح <span>{{ kcounts.executive_regulation|ar }}</span></a>{% endif %}
+    {% if kcounts.get('decision') %}<a href="/search?q={{ (active_q or q)|url }}&kind=decision"{% if kind=='decision' %} aria-current="true"{% endif %}>القرارات <span>{{ kcounts.decision|ar }}</span></a>{% endif %}
+    {% if kcounts.get('agreement') %}<a href="/search?q={{ (active_q or q)|url }}&kind=agreement"{% if kind=='agreement' %} aria-current="true"{% endif %}>الاتفاقيات <span>{{ kcounts.agreement|ar }}</span></a>{% endif %}
+    <a href="/principles?q={{ (active_q or q)|url }}">في المبادئ العليا</a>
+    <a href="/judgments?q={{ (active_q or q)|url }}">في الأحكام</a>
   </nav>
   {% else %}<div style="height:28px"></div>{% endif %}
 </div></div>
@@ -29,13 +31,19 @@
     {% if g.n > g.hits|length %}<a class="more" href="/law/{{ g.law|url }}?q={{ q|url }}#h-idx">كل النتائج في {{ g.title }} ({{ g.n|ar }}) ←</a>{% endif %}
   </section>
   {% endfor %}
-  {% if judgment_hits %}
-  <section class="rgroup"><h2><a href="/judgments?q={{ q|url }}">من الأحكام القضائية</a><small class="rgcount">أحدث المطابقات</small></h2>
-    <ul class="jcards" style="margin-top:12px">{% for p in judgment_hits %}<li><a class="jcard" href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{% if p.case_type %}<span class="jtype">{{ p.case_type }}</span>{% endif %}{% if p.level %}<span class="jbadge">{{ p.level }}</span>{% endif %}{{ p.date_hijri|hijri }}</span></span>{% if p.summary %}<span class="jq">{{ p.summary|truncate(200, True, '…') }}</span>{% endif %}</a></li>{% endfor %}</ul>
-    <a class="more" href="/judgments?q={{ q|url }}">كل الأحكام المطابقة لـ«{{ q }}» ←</a>
+  {% if principle_hits %}
+  <section class="rgroup"><h2><a href="/principles?q={{ (active_q or q)|url }}">من المبادئ القضائية العليا</a><small class="rgcount">المحكمة العليا والإدارية العليا</small></h2>
+    <ul class="jcards" style="margin-top:12px">{% for p in principle_hits %}<li><a class="jcard" href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{% if p.case_type %}<span class="jtype">{{ p.case_type }}</span>{% endif %}{{ p.date_hijri|hijri }}</span></span>{% if p.principle or p.summary %}<span class="jq">{{ (p.principle or p.summary)|truncate(220, True, '…') }}</span>{% endif %}</a></li>{% endfor %}</ul>
+    <a class="more" href="/principles?q={{ (active_q or q)|url }}">كل المبادئ العليا المطابقة لـ«{{ active_q or q }}» ←</a>
   </section>
   {% endif %}
-  {% if not groups and not named and not judgment_hits %}
+  {% if judgment_hits %}
+  <section class="rgroup"><h2><a href="/judgments?q={{ (active_q or q)|url }}">من الأحكام القضائية</a><small class="rgcount">بحث في النص الكامل</small></h2>
+    <ul class="jcards" style="margin-top:12px">{% for p in judgment_hits %}<li><a class="jcard" href="/judgment/{{ p.id|url }}"><span class="jh"><b>{{ p.court }}</b><span class="jd">{% if p.case_type %}<span class="jtype">{{ p.case_type }}</span>{% endif %}{% if p.level %}<span class="jbadge">{{ p.level }}</span>{% endif %}{{ p.date_hijri|hijri }}</span></span>{% if p.summary %}<span class="jq">{{ p.summary|truncate(200, True, '…') }}</span>{% endif %}</a></li>{% endfor %}</ul>
+    <a class="more" href="/judgments?q={{ (active_q or q)|url }}">كل الأحكام المطابقة لـ«{{ active_q or q }}» ←</a>
+  </section>
+  {% endif %}
+  {% if not groups and not named and not judgment_hits and not principle_hits %}
     <h2 style="font-size:22px">لم نجد «{{ q }}» في نصوص الأنظمة</h2>
     <ul class="tips" style="margin-top:12px"><li>جرّب كلمة واحدة أو كلمتين، مثل «الإجازة» بدل «كم يوم إجازتي السنوية».</li><li>للوصول إلى مادة بعينها اكتب اسم النظام ورقمها، مثل «نظام العمل ٧٧».</li><li>ابحث عنها <a href="/judgments?q={{ q|url }}">في نصوص الأحكام</a>، أو <a href="/laws">تصفّح كل الأنظمة</a>.</li></ul>
   {% endif %}

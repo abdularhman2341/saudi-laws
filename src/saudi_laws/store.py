@@ -21,7 +21,7 @@ from .amend_ops import added_articles
 from .consolidate import consolidate
 from .kinds import kind_of
 
-from .normalize import index_key, normalize, search_key
+from .normalize import fast_index_terms, fts_match_expr, index_key, normalize, search_key
 from .ordinals import article_key
 
 SCHEMA = """
@@ -62,6 +62,7 @@ CREATE TABLE precedent_texts (
   id TEXT PRIMARY KEY, court_type TEXT, portal_id TEXT,
   judgment BLOB, appeal BLOB           -- zlib-compressed UTF-8, paragraphs separated by newlines
 );
+CREATE VIRTUAL TABLE precedents_fts USING fts5(pid UNINDEXED, key, content='', detail='column');
 CREATE TABLE precedent_cites (
   precedent TEXT NOT NULL REFERENCES precedents(id), law TEXT NOT NULL, num TEXT,
   relation TEXT, quote TEXT
@@ -140,29 +141,52 @@ def build(data_dir: Path, db_path: Path) -> dict:
                     yield json.loads(line)
 
     seen_ids: set[str] = set()
+    rowid_by_id: dict[str, int] = {}
+    meta_text_by_id: dict[str, str] = {}
     for p in _precedents():
         if p["id"] in seen_ids:
             continue
         seen_ids.add(p["id"])
-        db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
-                   (p["id"], p.get("court"), p.get("case_no"), p.get("judgment_no"), p.get("date_hijri"),
-                    p.get("publication"), p.get("principle"), p.get("summary"), p.get("source_url"),
-                    p.get("case_type"), p.get("listed_as"), p.get("level")))
+        cur = db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                         (p["id"], p.get("court"), p.get("case_no"), p.get("judgment_no"), p.get("date_hijri"),
+                          p.get("publication"), p.get("principle"), p.get("summary"), p.get("source_url"),
+                          p.get("case_type"), p.get("listed_as"), p.get("level")))
+        rowid_by_id[p["id"]] = cur.lastrowid
+        meta_parts = " ".join(x for x in (p.get("principle"), p.get("summary")) if x)
+        if meta_parts:
+            meta_text_by_id[p["id"]] = meta_parts
         for c in p.get("cites", []):
             db.execute("INSERT INTO precedent_cites VALUES (?,?,?,?,?)",
                        (p["id"], c["law"], None if c.get("article") is None else str(c["article"]),
                         c.get("relation"), c.get("quote")))
         counts["precedents"] += 1
+    fts_batch: list[tuple[int, str, str]] = []
     for t_file in sorted((data_dir / "precedent-texts").glob("*.jsonl.gz")):
         with gzip.open(t_file, "rt", encoding="utf-8") as f:
             for line in f:
                 t = json.loads(line)
-                if t["id"] in seen_ids:
+                pid = t["id"]
+                if pid in seen_ids:
+                    jtxt = t.get("judgment", "") or ""
+                    atxt = t.get("appeal", "") or ""
                     db.execute("INSERT OR REPLACE INTO precedent_texts VALUES (?,?,?,?,?)",
-                               (t["id"], t.get("court_type"), t.get("portal_id"),
-                                zlib.compress(t.get("judgment", "").encode("utf-8"), 9),
-                                zlib.compress(t.get("appeal", "").encode("utf-8"), 9)))
+                               (pid, t.get("court_type"), t.get("portal_id"),
+                                zlib.compress(jtxt.encode("utf-8"), 9),
+                                zlib.compress(atxt.encode("utf-8"), 9)))
+                    terms = fast_index_terms(" ".join(x for x in (meta_text_by_id.pop(pid, ""), jtxt, atxt) if x))
+                    if terms:
+                        fts_batch.append((rowid_by_id[pid], pid, terms))
+                        if len(fts_batch) >= 2000:
+                            db.executemany("INSERT INTO precedents_fts(rowid, pid, key) VALUES (?,?,?)", fts_batch)
+                            fts_batch.clear()
                     counts["texts"] = counts.get("texts", 0) + 1
+    for pid, meta_parts in meta_text_by_id.items():
+        terms = fast_index_terms(meta_parts)
+        if terms:
+            fts_batch.append((rowid_by_id[pid], pid, terms))
+    if fts_batch:
+        db.executemany("INSERT INTO precedents_fts(rowid, pid, key) VALUES (?,?,?)", fts_batch)
+        fts_batch.clear()
     aliases = data_dir / "precedents" / "_aliases.json"
     if aliases.exists():
         for old, new in json.loads(aliases.read_text(encoding="utf-8")).items():
@@ -176,6 +200,35 @@ def build(data_dir: Path, db_path: Path) -> dict:
     db.commit()
     db.close()
     return counts
+
+
+def rebuild_precedents_fts(db_path: Path) -> int:
+    """Create or rebuild the contentless precedents_fts index in-place on an existing SQLite DB."""
+    db = sqlite3.connect(db_path)
+    try:
+        db.execute("DROP TABLE IF EXISTS precedents_fts")
+        db.execute("CREATE VIRTUAL TABLE precedents_fts USING fts5(pid UNINDEXED, key, content='', detail='column')")
+        batch: list[tuple[int, str, str]] = []
+        n = 0
+        for rowid, pid, prin, summ, jblob, ablob in db.execute("""
+            SELECT p.rowid, p.id, p.principle, p.summary, pt.judgment, pt.appeal
+            FROM precedents p LEFT JOIN precedent_texts pt ON pt.id = p.id
+        """):
+            jtxt = zlib.decompress(jblob).decode("utf-8", "ignore") if jblob else ""
+            atxt = zlib.decompress(ablob).decode("utf-8", "ignore") if ablob else ""
+            terms = fast_index_terms(" ".join(x for x in (prin, summ, jtxt, atxt) if x))
+            if terms:
+                batch.append((rowid, pid, terms))
+                if len(batch) >= 2000:
+                    db.executemany("INSERT INTO precedents_fts(rowid, pid, key) VALUES (?,?,?)", batch)
+                    batch.clear()
+                n += 1
+        if batch:
+            db.executemany("INSERT INTO precedents_fts(rowid, pid, key) VALUES (?,?,?)", batch)
+        db.commit()
+        return n
+    finally:
+        db.close()
 
 
 AMENDED_NOTE = ("text is the wording the source shows; for an amended article this is usually the original. "
@@ -273,10 +326,9 @@ class Store:
         return a
 
     def search(self, query: str, law: str | None = None, limit: int = 10) -> list[dict]:
-        terms = [t for t in search_key(query).split() if t]
-        if not terms:
+        terms, match = fts_match_expr(query)
+        if not match:
             return []
-        match = " AND ".join(f'"{t}"*' for t in terms)
         sql = """SELECT f.law, f.num, l.title AS law_title, a.label, a.status, a.text, a.amendments
                  FROM articles_fts f JOIN articles a ON a.law=f.law AND a.num=f.num JOIN laws l ON l.slug=f.law
                  WHERE articles_fts MATCH ?"""
