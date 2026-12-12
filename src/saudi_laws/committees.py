@@ -202,6 +202,8 @@ def _import_gstc(croot: Path, idx: pr.LawIndex) -> tuple[list[dict], list[dict],
             continue
         stats["total"] += 1
         it = json.loads(ln)
+        if it.get("kind") not in ("decision", "appeal_decision"):
+            continue
         pid = it["id"]
         if pid in seen_ids:
             continue
@@ -221,13 +223,29 @@ def _import_gstc(croot: Path, idx: pr.LawIndex) -> tuple[list[dict], list[dict],
             stats["skipped_quality"] += 1
             continue
 
-        body_name = (it.get("body") or "اللجان الزكوية والضريبية والجمركية").strip()
+        raw_body = (it.get("body") or "").strip()
+        head = txt[:600]
+        if not raw_body or raw_body == "اللجان الزكوية والضريبية والجمركية" or "الأمانة" in raw_body:
+            if "اللجنة الاستئنافية الضريبية" in head or "في الاستئناف رقم" in head[:300]:
+                body_name = "اللجنة الاستئنافية الضريبية"
+            elif "اللجنة الجمركية الاستئنافية" in head:
+                body_name = "اللجنة الجمركية الاستئنافية"
+            else:
+                body_name = raw_body or "اللجان الزكوية والضريبية والجمركية"
+        else:
+            body_name = raw_body
         city = it.get("city") or _infer_city(body_name)
         court = body_name if (not city or city in body_name) else f"{body_name} - {city}"
         is_customs = "الجمرك" in body_name or "جمرك" in body_name or str(it.get("number") or "").startswith(("CA", "CF", "CR"))
         case_type = "جمركية" if is_customs else "زكوية وضريبية"
-        level = "استئناف" if (it.get("kind") == "appeal_decision" or "استئناف" in body_name or "الاستئناف" in body_name) else "ابتدائي"
-        date_h = parse_hijri_date(it.get("date_hijri") or it.get("listed_date_hijri")) or parse_hijri_date(txt[:800])
+        level = "استئناف" if (
+            it.get("kind") == "appeal_decision"
+            or "استئناف" in body_name
+            or "الاستئناف" in body_name
+            or "اجتمعت اللجنة الاستئنافية" in head
+            or "اجتمعت الدائرة الاستئنافية" in head
+        ) else "ابتدائي"
+        date_h = parse_hijri_date(it.get("date_hijri")) or parse_hijri_date(txt[:800]) or parse_hijri_date(it.get("listed_date_hijri"))
         cites = pr.cites_in(txt, idx)
         if cites:
             stats["with_cites"] += 1
@@ -265,6 +283,8 @@ def _import_crsd(croot: Path, idx: pr.LawIndex) -> tuple[list[dict], list[dict],
             continue
         stats["total"] += 1
         it = json.loads(ln)
+        if it.get("kind") not in ("decision", "appeal_decision"):
+            continue
         pid = it["id"]
         if pid in seen_ids:
             continue

@@ -663,6 +663,23 @@ def principle_bucket_counts() -> dict[str, int]:
     return _pcounts
 
 
+def _page_window(page: int, pages: int) -> list[int | None]:
+    """Return compact page numbers with None as ellipsis: e.g. [1, None, 4, 5, 6, None, 20]."""
+    if pages <= 7:
+        return list(range(1, pages + 1))
+    keep = {1, pages, max(1, page - 1), page, min(pages, page + 1)}
+    if page <= 3:
+        keep.update({2, 3, 4})
+    if page >= pages - 2:
+        keep.update({pages - 3, pages - 2, pages - 1})
+    out: list[int | None] = []
+    for n in sorted(keep):
+        if out and n - out[-1] > 1:
+            out.append(None)
+        out.append(n)
+    return out
+
+
 async def principles_index(request: Request):
     raw_bucket = request.query_params.get("court", "").strip()
     if raw_bucket == "bog":
@@ -744,10 +761,12 @@ async def principles_index(request: Request):
         tl["title"] = quality.display_title(tl["title"])
     law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
     page_title = PRINCIPLE_BUCKETS[bucket] if bucket else "المبادئ القضائية العليا"
+    pages = ((filtered_total - 1) // 25 + 1) if filtered_total else 1
     return render(
         request, "principles.html", rows=rows, filtered_total=filtered_total, bucket=bucket,
         bucket_labels=PRINCIPLE_BUCKETS, bcounts=bcounts, tabs=tabs, pfacets=pfacets,
-        kind=kind, law=law, law_title=law_title, year=year, q=q, page=page, top_laws=top_laws,
+        kind=kind, law=law, law_title=law_title, year=year, q=q, page=page,
+        page_nums=_page_window(page, pages), top_laws=top_laws,
         page_title=page_title, page_sub=PRINCIPLE_SUBS[bucket], nav="principles",
     )
 
@@ -770,9 +789,10 @@ def judgment_facets() -> dict:
             "SELECT substr(date_hijri, 1, 4) y, count(*) n FROM precedents WHERE date_hijri GLOB '1[34][0-9][0-9]*' GROUP BY y ORDER BY y DESC LIMIT 20")]
         cities_raw = SITE.rows("SELECT court, count(*) n FROM precedents WHERE court LIKE '% - %' GROUP BY court")
         city_counts: dict[str, int] = {}
+        _non_city = ("المحكمة", "الدائرة", "اللجنة", "الهيئة", "لجنة", "دائرة", "محكمة", "هيئة")
         for r in cities_raw:
             c = r["court"].rsplit(" - ", 1)[1].strip()
-            if c and len(c) <= 24:
+            if c and len(c) <= 24 and not c.startswith(_non_city):
                 city_counts[c] = city_counts.get(c, 0) + r["n"]
         cities = [c for c, _ in sorted(city_counts.items(), key=lambda x: -x[1])[:15]]
         present = {r["pfx"] for r in SITE.rows("SELECT substr(id, 1, instr(id, '-') - 1) pfx FROM precedents GROUP BY pfx")}
@@ -820,9 +840,11 @@ async def judgments_index(request: Request):
     counts = case_type_counts()
     tabs = [("", "كل الأحكام", counts.get("", 0))] + [(t, t, counts[t]) for t in CASE_TYPES if counts.get(t)]
     facets = judgment_facets()
+    pages = ((filtered_total - 1) // 30 + 1) if filtered_total else 1
     return render(request, "judgments_index.html", rows=rows, total=counts[""], filtered_total=filtered_total,
                   kind=kind, law=law, law_title=law_title, level=level, year=year, city=city, source=source, appeal=appeal,
-                  q=q, page=page, top_laws=top_laws, tabs=tabs, facets=facets, source_labels=JUDGMENT_SOURCES, nav="judgments")
+                  q=q, page=page, page_nums=_page_window(page, pages), top_laws=top_laws, tabs=tabs, facets=facets,
+                  source_labels=JUDGMENT_SOURCES, nav="judgments")
 
 
 def _sort_letter(key: str) -> str:
@@ -1379,9 +1401,10 @@ async def judgment_download(request: Request):
         body += "\n\nحكم الاستئناف\n\n" + jud.clean_text(appeal_clean)
     src = _judgment_source(p)
     body += f"\n\n(نُشر هذا الحكم في {src['desc']}. نُقل عن الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
-    name = f"judgment-{p.get('judgment_no') or p['id']}.txt"
+    safe_no = re.sub(r"[\\/]+", "-", str(p.get("judgment_no") or p["id"]))
+    name = f"judgment-{safe_no}.txt"
     return Response(body.encode("utf-8"), media_type="text/plain; charset=utf-8",
-                    headers={"Content-Disposition": f'attachment; filename="{quote(name)}"', "Cache-Control": "public, max-age=600"})
+                    headers={"Content-Disposition": f'attachment; filename="{quote(name, safe=".-_")}"', "Cache-Control": "public, max-age=600"})
 
 
 async def judgment_word(request: Request):
@@ -1399,10 +1422,12 @@ async def judgment_word(request: Request):
     page = str(request.url).rsplit("/word", 1)[0]
     if request.url.hostname not in ("localhost", "127.0.0.1", "testserver"):
         page = page.replace("http://", "https://", 1)
-    name = "حكم " + (p.get("judgment_no") or p["id"]) + ".docx"
+    safe_id = re.sub(r"[\\/]+", "-", str(p["id"]))
+    safe_no = re.sub(r"[\\/]+", "-", str(p.get("judgment_no") or p["id"]))
+    name = "حكم " + safe_no + ".docx"
     return Response(jud.word(p, hijri, page, ar),
                     media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    headers={"Content-Disposition": f"attachment; filename=\"judgment-{quote(p['id'])}.docx\"; filename*=UTF-8''{quote(name)}",
+                    headers={"Content-Disposition": f"attachment; filename=\"judgment-{quote(safe_id, safe='.-_')}.docx\"; filename*=UTF-8''{quote(name, safe='.-_')}",
                              "Cache-Control": "public, max-age=600"})
 
 
@@ -1751,7 +1776,7 @@ def web_routes() -> list:
         Route("/law/{slug}/{num}/judgments", article_judgments),
         Route("/api/article/{slug}/{num}", api_article_preview),
         Route("/api/suggest", api_suggest),
-        Route("/judgment/{pid}", judgment_page), Route("/judgment/{pid}/download", judgment_download), Route("/judgment/{pid}/word", judgment_word), Route("/judgments", judgments_index),
+        Route("/judgment/{pid:path}/download", judgment_download), Route("/judgment/{pid:path}/word", judgment_word), Route("/judgment/{pid:path}", judgment_page), Route("/judgments", judgments_index),
         Route("/principles", principles_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),

@@ -686,6 +686,11 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
                ("bog-1", "محكمة الاستئناف الإدارية - الرياض", "33", "33", "1443-02-01", "ديوان المظالم",
                 "المبدأ: مدونة ديوان المظالم لا تندرج ضمن المحكمة الإدارية العليا.", "ملخص ديوان المظالم.",
                 "https://bog.gov.sa/1", "إدارية", None, "مبدأ قضائي"))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-35/4/5", "المحكمة العليا - الرياض", "35/4/5", "35/4/5", "1441-03-14", "وزارة العدل", None,
+                "قرار الدائرة بالمحكمة العليا رقم 35/4/5.", "https://moj.gov.sa/35", "تجارية", "المحكمة التجارية - الرياض", "المحكمة العليا"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("moj-35/4/5", "1", "35-4-5", zlib.compress("قرار الدائرة بالمحكمة العليا رقم 35/4/5.".encode()), zlib.compress(b"")))
     db.commit()
     db.close()
     os.environ["SAUDI_LAWS_DB"] = str(db_path)
@@ -706,6 +711,19 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
             assert "/judgment/bogsup-1" in h_adm and "/judgment/moj-sup-1" not in h_adm
             r_bog_redir = c2.get("/principles?court=bog", follow_redirects=False)
             assert r_bog_redir.status_code == 302 and r_bog_redir.headers["location"] == "/judgments?source=bog"
+            # Breadcrumb on judgment page includes الرئيسية
+            assert '<li><a href="/">الرئيسية</a></li>' in h_app
+            # City facet excludes non-city circuit/court suffixes while keeping real cities
+            h_jud = c2.get("/judgments").text
+            assert '<option value="الرياض">' in h_jud
+            assert '<option value="الدائرة الأولى">' not in h_jud
+            # Slash-containing judgment IDs (2,115 MOJ judgments like moj-35/4/5) must route cleanly
+            assert c2.get("/judgment/moj-35/4/5").status_code == 200
+            assert c2.get("/judgment/moj-35/4/5/download").status_code == 200
+            assert c2.get("/judgment/moj-35/4/5/word").status_code == 200
+            # CSS defines --brand, --brand-h, --brand-soft so active tiernav pills never render invisible
+            css = c2.get("/static/site.css").text
+            assert "--brand:" in css and "--brand-h:" in css and "--brand-soft:" in css
     finally:
         if old_db is not None:
             os.environ["SAUDI_LAWS_DB"] = old_db

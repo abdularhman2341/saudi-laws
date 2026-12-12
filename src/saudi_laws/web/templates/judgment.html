@@ -4,7 +4,7 @@
 {% block reportq %}?page={{ request.url.path|url }}{% endblock %}
 {% block body %}
 <div class="jhead"><div class="container">
-  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/judgments">الأحكام</a></li>{% if p.case_type %}<li><a href="/judgments?type={{ p.case_type|url }}">قضايا {{ p.case_type }}</a></li>{% endif %}</ol></nav>
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li><li><a href="/judgments">الأحكام</a></li>{% if p.case_type %}<li><a href="/judgments?type={{ p.case_type|url }}">قضايا {{ p.case_type }}</a></li>{% endif %}</ol></nav>
   <h1>{{ dk.noun }} {{ p.court }}</h1>
   <dl class="facts">
     {% if p.case_type %}<div><dt>نوع القضية</dt><dd>{{ p.case_type }}</dd></div>{% endif %}

@@ -20,7 +20,7 @@
     <form role="search" class="bigsearch" action="/search">
       <label for="hq" class="sr">اسم النظام ورقم المادة، أو كلمة</label>
       <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-      <input id="hq" name="q" type="search" placeholder="نظام العمل ٧٧، أو: الإجازة السنوية" autocomplete="off" enterkeyhint="search">
+      <input id="hq" name="q" type="search" placeholder="ابحث: نظام العمل ٧٧، أو الإجازة السنوية" autocomplete="off" enterkeyhint="search">
       <button class="btn" type="submit">ابحث</button>
     </form>
     <p class="examples"><span>جرّب:</span><a href="/search?q=نظام العمل 77">نظام العمل ٧٧</a><a href="/search?q=الإجازة السنوية">الإجازة السنوية</a><a href="/search?q=جدول المحامين">جدول المحامين</a><a href="/search?q=نظام الإثبات 22">نظام الإثبات ٢٢</a></p>
@@ -70,7 +70,7 @@
       </a></li>{% endfor %}</ul>
     </section>
   </div>
-  <section class="mcp" aria-labelledby="h-mcp" style="margin-top:0;margin-bottom:64px"><div><h2 id="h-mcp">اربطها بنموذج الذكاء الاصطناعي</h2><p>المنصة خادم MCP مجاني. يقرأ منها Claude وChatGPT وغيرهما المادة ومصدرها، بدل أن يكتبها من ذاكرته.</p></div><a class="btn navy" href="/connect">طريقة الربط</a></section>
+  <section class="mcp" aria-labelledby="h-mcp" style="margin-top:0;margin-bottom:64px"><div><h2 id="h-mcp">اربطها بنموذج الذكاء الاصطناعي</h2><p>المنصة خادم MCP مجاني. يقرأ منها <bdi>Claude</bdi> و<bdi>ChatGPT</bdi> وغيرهما المادة ومصدرها، بدل أن يكتبها من ذاكرته.</p></div><a class="btn navy" href="/connect">طريقة الربط</a></section>
 </div>
 </main>
 {% endblock %}

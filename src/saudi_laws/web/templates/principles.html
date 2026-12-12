@@ -77,16 +77,9 @@
 
   {% set base = '?court=' ~ (bucket|url) ~ '&type=' ~ (kind|url) ~ '&law=' ~ (law|url) ~ '&year=' ~ (year|url) ~ '&q=' ~ (q|url) %}
   {% set pages = ((filtered_total - 1) // 25 + 1) if filtered_total else 1 %}
-  <nav class="pager" aria-label="الصفحات">{% if page > 1 %}<a class="btn sec" href="/principles{{ base }}&page={{ page-1 }}" rel="prev">→ الصفحة السابقة</a>{% else %}<span></span>{% endif %}{% if pages > 1 %}<span class="pager-info">صفحة {{ page|ar }} من {{ pages|ar }}</span>{% endif %}{% if page * 25 < filtered_total %}<a class="btn sec" href="/principles{{ base }}&page={{ page+1 }}" rel="next">الصفحة التالية ←</a>{% else %}<span></span>{% endif %}</nav>
+  <nav class="pager" aria-label="الصفحات">{% if page > 1 %}<a class="btn sec" href="/principles{{ base }}&page={{ page-1 }}" rel="prev">→ السابقة</a>{% else %}<span></span>{% endif %}{% if pages > 1 %}<span class="pager-nums">{% for n in page_nums %}{% if n is none %}<span class="dots">…</span>{% elif n == page %}<span class="cur" aria-current="page">{{ n|ar }}</span>{% else %}<a href="/principles{{ base }}&page={{ n }}">{{ n|ar }}</a>{% endif %}{% endfor %}</span>{% endif %}{% if page * 25 < filtered_total %}<a class="btn sec" href="/principles{{ base }}&page={{ page+1 }}" rel="next">التالية ←</a>{% else %}<span></span>{% endif %}</nav>
 </main>
 <aside class="aside" aria-label="عن المبادئ العليا">
-  <div class="asidebox">
-    <h2>جهتا القضاء الأعلى</h2>
-    <ul class="chiplist">
-      <li><a href="/principles?court=supreme"{% if bucket == 'supreme' %} aria-current="true"{% endif %}>المحكمة العليا <small>{{ bcounts.get('supreme', 0)|ar }}</small></a></li>
-      <li><a href="/principles?court=admin_supreme"{% if bucket == 'admin_supreme' %} aria-current="true"{% endif %}>المحكمة الإدارية العليا <small>{{ bcounts.get('admin_supreme', 0)|ar }}</small></a></li>
-    </ul>
-  </div>
   {% if top_laws %}
   <div class="asidebox">
     <h2>الأنظمة الأكثر ارتباطًا بالمبادئ</h2>
