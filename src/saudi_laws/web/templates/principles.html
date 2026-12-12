@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}{{ page_title }} · الأنظمة السعودية{% endblock %}
-{% block desc %}المبادئ القضائية العليا والقرارات التوحيدية الصادرة عن المحكمة العليا والمحكمة الإدارية العليا ومدونات ديوان المظالم واللجان شبه القضائية.{% endblock %}
+{% block desc %}المبادئ القضائية والقرارات التوحيدية الصادرة عن المحكمة العليا في القضاء العام والمحكمة الإدارية العليا بديوان المظالم.{% endblock %}
 {% block body %}
 <div class="pagehead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li>{% if bucket %}<li><a href="/principles">المبادئ العليا</a></li><li aria-current="page">{{ page_title }}</li>{% else %}<li aria-current="page">المبادئ القضائية العليا</li>{% endif %}</ol></nav>
@@ -81,12 +81,10 @@
 </main>
 <aside class="aside" aria-label="عن المبادئ العليا">
   <div class="asidebox">
-    <h2>أقسام المبادئ العليا</h2>
+    <h2>جهتا القضاء الأعلى</h2>
     <ul class="chiplist">
       <li><a href="/principles?court=supreme"{% if bucket == 'supreme' %} aria-current="true"{% endif %}>المحكمة العليا <small>{{ bcounts.get('supreme', 0)|ar }}</small></a></li>
       <li><a href="/principles?court=admin_supreme"{% if bucket == 'admin_supreme' %} aria-current="true"{% endif %}>المحكمة الإدارية العليا <small>{{ bcounts.get('admin_supreme', 0)|ar }}</small></a></li>
-      <li><a href="/principles?court=bog"{% if bucket == 'bog' %} aria-current="true"{% endif %}>مبادئ ديوان المظالم <small>{{ bcounts.get('bog', 0)|ar }}</small></a></li>
-      <li><a href="/principles?court=committees"{% if bucket == 'committees' %} aria-current="true"{% endif %}>مبادئ اللجان شبه القضائية <small>{{ bcounts.get('committees', 0)|ar }}</small></a></li>
     </ul>
   </div>
   {% if top_laws %}
@@ -96,8 +94,14 @@
   </div>
   {% endif %}
   <div class="asidebox">
-    <h2>بقية الأحكام القضائية</h2>
-    <p>لتصفّح جميع أحكام محاكم الدرجة الأولى والاستئناف وقرارات اللجان كاملةً، انتقل إلى <a href="/judgments">قسم الأحكام المنشورة</a>.</p>
+    <h2>مدونات ومبادئ أخرى</h2>
+    <p style="margin-bottom:10px">تُعرض مبادئ ومدونات محاكم الاستئناف وديوان المظالم واللجان شبه القضائية ضمن قسم الأحكام المنشورة:</p>
+    <ul class="chiplist">
+      {% if bcounts.get('bog_other') %}<li><a href="/judgments?source=bog">مدونات ديوان المظالم <small>{{ bcounts.get('bog_other', 0)|ar }}</small></a></li>{% endif %}
+      {% if bcounts.get('bfc_other') %}<li><a href="/judgments?source=bfc">مبادئ اللجان المصرفية <small>{{ bcounts.get('bfc_other', 0)|ar }}</small></a></li>{% endif %}
+      {% if bcounts.get('idc_other') %}<li><a href="/judgments?source=idc&level={{ 'مبدأ قضائي'|url }}">مبادئ اللجان التأمينية <small>{{ bcounts.get('idc_other', 0)|ar }}</small></a></li>{% endif %}
+      <li><a href="/judgments">جميع الأحكام المنشورة</a></li>
+    </ul>
   </div>
 </aside>
 </div>

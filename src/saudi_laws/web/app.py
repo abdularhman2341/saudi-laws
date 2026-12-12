@@ -312,8 +312,8 @@ class Site:
         c["articles"] = self.rows("SELECT count(*) n FROM articles")[0]["n"]
         c["precedents"] = self.rows("SELECT count(*) n FROM precedents")[0]["n"]
         c["principles"] = self.rows(
-            "SELECT count(*) n FROM precedents WHERE court LIKE '%العليا%' OR id LIKE 'sup-%' "
-            "OR id LIKE 'bogsup-%' OR level='مبدأ قضائي' OR (principle IS NOT NULL AND length(principle) > 20)"
+            "SELECT count(*) n FROM precedents WHERE id LIKE 'sup-%' OR id LIKE 'bogsup-%' "
+            "OR court LIKE '%المحكمة العليا%' OR court LIKE '%الإدارية العليا%'"
         )[0]["n"]
         return c
 
@@ -630,15 +630,11 @@ _pcounts: dict | None = None
 PRINCIPLE_BUCKETS = {
     "supreme": "المحكمة العليا",
     "admin_supreme": "المحكمة الإدارية العليا",
-    "bog": "مبادئ ديوان المظالم",
-    "committees": "مبادئ اللجان شبه القضائية",
 }
 PRINCIPLE_SUBS = {
-    "": "المبادئ القضائية العليا والقرارات التوحيدية الصادرة عن المحكمة العليا والمحكمة الإدارية العليا ومدونات ديوان المظالم واللجان شبه القضائية.",
-    "supreme": "المبادئ والقرارات الصادرة عن المحكمة العليا والهيئة الدائمة في المملكة العربية السعودية.",
-    "admin_supreme": "المبادئ القضائية التي قررتها المحكمة الإدارية العليا بديوان المظالم في القضاء الإداري.",
-    "bog": "المبادئ القضائية المستخلصة من مدونات الأحكام بديوان المظالم.",
-    "committees": "مدونات المبادئ القضائية الصادرة عن اللجان المصرفية والتمويلية واللجان التأمينية.",
+    "": "المبادئ القضائية والقرارات التوحيدية الصادرة عن قمة الهرم القضائي في المملكة: المحكمة العليا في القضاء العام، والمحكمة الإدارية العليا في القضاء الإداري.",
+    "supreme": "المبادئ والقرارات الصادرة عن المحكمة العليا والهيئة الدائمة في القضاء العام بالمملكة العربية السعودية.",
+    "admin_supreme": "المبادئ القضائية التي قررتها المحكمة الإدارية العليا على قمة القضاء الإداري بديوان المظالم.",
 }
 
 
@@ -647,14 +643,7 @@ def _principle_bucket_sql(bucket: str) -> str:
         return "(p.id LIKE 'sup-%' OR (p.court LIKE '%المحكمة العليا%' AND p.court NOT LIKE '%الإدارية%'))"
     if bucket == "admin_supreme":
         return "(p.id LIKE 'bogsup-%' OR p.court LIKE '%الإدارية العليا%')"
-    if bucket == "bog":
-        return "(p.id LIKE 'bog-%' AND p.principle IS NOT NULL AND length(p.principle) > 20)"
-    if bucket == "committees":
-        return "((p.id LIKE 'bfc-%' OR p.id LIKE 'idc-%') AND (p.level='مبدأ قضائي' OR (p.principle IS NOT NULL AND length(p.principle) > 20)))"
-    return (
-        "(p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' OR p.court LIKE '%العليا%' "
-        "OR p.level='مبدأ قضائي' OR (p.principle IS NOT NULL AND length(p.principle) > 20))"
-    )
+    return "(p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' OR p.court LIKE '%المحكمة العليا%' OR p.court LIKE '%الإدارية العليا%')"
 
 
 def principle_bucket_counts() -> dict[str, int]:
@@ -662,15 +651,25 @@ def principle_bucket_counts() -> dict[str, int]:
     if _pcounts is None:
         _pcounts = {
             b: SITE.rows(f"SELECT count(*) n FROM precedents p WHERE {_principle_bucket_sql(b)}")[0]["n"]
-            for b in ("", "supreme", "admin_supreme", "bog", "committees")
+            for b in ("", "supreme", "admin_supreme")
         }
+        _pcounts["bog_other"] = SITE.rows(
+            "SELECT count(*) n FROM precedents WHERE id LIKE 'bog-%' AND principle IS NOT NULL AND length(principle) > 20"
+        )[0]["n"]
+        _pcounts["bfc_other"] = SITE.rows("SELECT count(*) n FROM precedents WHERE id LIKE 'bfc-%'")[0]["n"]
+        _pcounts["idc_other"] = SITE.rows(
+            "SELECT count(*) n FROM precedents WHERE id LIKE 'idc-%' AND level='مبدأ قضائي'"
+        )[0]["n"]
     return _pcounts
 
 
 async def principles_index(request: Request):
-    bucket = request.query_params.get("court", "").strip()
-    if bucket not in PRINCIPLE_BUCKETS:
-        bucket = ""
+    raw_bucket = request.query_params.get("court", "").strip()
+    if raw_bucket == "bog":
+        return RedirectResponse("/judgments?source=bog", 302)
+    if raw_bucket == "committees":
+        return RedirectResponse("/judgments?level=" + quote("مبدأ قضائي"), 302)
+    bucket = raw_bucket if raw_bucket in PRINCIPLE_BUCKETS else ""
     kind = request.query_params.get("type", "").strip()
     if kind not in CASE_TYPES:
         kind = ""
@@ -721,12 +720,10 @@ async def principles_index(request: Request):
             r["quote"] = quality.clean_display_text(r["quote"])
         if r.get("principle"):
             r["principle"] = quality.clean_display_text(r["principle"])
-        if r.get("summary"):
-            r["summary"] = quality.clean_display_text(r["summary"])
 
     bcounts = principle_bucket_counts()
     tabs = [("", "كل المبادئ العليا", bcounts.get("", 0))] + [
-        (b, PRINCIPLE_BUCKETS[b], bcounts[b]) for b in ("supreme", "admin_supreme", "bog", "committees") if bcounts.get(b)
+        (b, PRINCIPLE_BUCKETS[b], bcounts[b]) for b in ("supreme", "admin_supreme") if bcounts.get(b)
     ]
     base_sql = _principle_bucket_sql(bucket)
     pfacets = {

@@ -667,7 +667,7 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
         if old_db is not None:
             os.environ["SAUDI_LAWS_DB"] = old_db
 
-    # 4. Appeal-only / Supreme Court MOJ judgment (empty judgment_text, full text in appeal_text) must render full text
+    # 4. Appeal-only / Supreme Court MOJ judgment + apex-only /principles verification
     db = sqlite3.connect(db_path)
     db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
                ("moj-app-only", "محكمة الاستئناف - الرياض", "99", "99", "1446-06-01", "وزارة العدل", None,
@@ -675,6 +675,17 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
     db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
                ("moj-app-only", "2", "App99", zlib.compress(b""),
                 zlib.compress("الوقائع:\nعقد امتياز تجاري.\nالأسباب:\nالاختصاص منعقد لدوائر الاستئناف.".encode())))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-sup-1", "المحكمة العليا - الرياض", "11", "11", "1446-05-10", "وزارة العدل", None,
+                "قرار المحكمة العليا في الاختصاص الولائي.", "https://moj.gov.sa/11", "عامة", None, "المحكمة العليا"))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("bogsup-1", "المحكمة الإدارية العليا - الدائرة الأولى", "22", "22", "1444-04-01", "ديوان المظالم",
+                "المبدأ: تلتزم جهة الإدارة بتعليل قراراتها التأديبية.", "مبدأ للمحكمة الإدارية العليا.",
+                "https://bog.gov.sa/sup/1", "إدارية", None, "مبدأ قضائي"))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("bog-1", "محكمة الاستئناف الإدارية - الرياض", "33", "33", "1443-02-01", "ديوان المظالم",
+                "المبدأ: مدونة ديوان المظالم لا تندرج ضمن المحكمة الإدارية العليا.", "ملخص ديوان المظالم.",
+                "https://bog.gov.sa/1", "إدارية", None, "مبدأ قضائي"))
     db.commit()
     db.close()
     os.environ["SAUDI_LAWS_DB"] = str(db_path)
@@ -685,6 +696,16 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
             assert "عقد امتياز تجاري" in h_app and "حكم الاستئناف" in h_app
             assert c2.get("/judgment/moj-app-only/download").status_code == 200
             assert c2.get("/judgment/moj-app-only/word").status_code == 200
+            # /principles strictly includes apex courts (المحكمة العليا + المحكمة الإدارية العليا) and excludes regular BOG/committees
+            h_prin = c2.get("/principles").text
+            assert "/judgment/moj-sup-1" in h_prin and "/judgment/bogsup-1" in h_prin
+            assert "/judgment/bog-1" not in h_prin and "/judgment/gstc-1" not in h_prin
+            h_sup = c2.get("/principles?court=supreme").text
+            assert "/judgment/moj-sup-1" in h_sup and "/judgment/bogsup-1" not in h_sup
+            h_adm = c2.get("/principles?court=admin_supreme").text
+            assert "/judgment/bogsup-1" in h_adm and "/judgment/moj-sup-1" not in h_adm
+            r_bog_redir = c2.get("/principles?court=bog", follow_redirects=False)
+            assert r_bog_redir.status_code == 302 and r_bog_redir.headers["location"] == "/judgments?source=bog"
     finally:
         if old_db is not None:
             os.environ["SAUDI_LAWS_DB"] = old_db
