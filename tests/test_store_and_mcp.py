@@ -43,16 +43,31 @@ def test_law_lists_its_decisions(db):
 
 
 def test_mcp_tools_end_to_end(db, monkeypatch):
+    monkeypatch.setenv("SAUDI_LAWS_DB", str(db))
     monkeypatch.setattr(mcp_server, "_store", Store(db))
 
     async def run():
         tools = {t.name for t in await mcp_server.mcp.list_tools()}
-        assert tools == {"list_laws", "get_law", "get_article", "search_articles", "find_delegations", "find_precedents", "get_precedent", "query"}
-        return await mcp_server.mcp.call_tool("get_article", {"law": "demo-law", "article": "2"})
+        assert tools == {
+            "list_laws", "get_law", "get_article", "search_articles",
+            "find_delegations", "find_precedents", "get_precedent",
+            "search_precedents", "search_principles", "verify_citations", "query",
+        }
+        art = await mcp_server.mcp.call_tool("get_article", {"law": "demo-law", "article": "2"})
+        sp = await mcp_server.mcp.call_tool("search_precedents", {"query": "تجريبي"})
+        vc = await mcp_server.mcp.call_tool(
+            "verify_citations",
+            {"text": "استنادًا إلى المادة (2) من نظام تجريبي والمادة (99) من نظام تجريبي والحكم demo-1 والحكم الوهمي moj-000000."},
+        )
+        return art, sp, vc
 
-    result = asyncio.run(run())
-    text = json.dumps(result, ensure_ascii=False, default=str)
+    art, sp, vc = asyncio.run(run())
+    text = json.dumps(art, ensure_ascii=False, default=str)
     assert "demo-regulation" in text and "demo-1" in text
+    sp_text = json.dumps(sp, ensure_ascii=False, default=str)
+    assert "demo-1" in sp_text
+    vc_text = json.dumps(vc, ensure_ascii=False, default=str)
+    assert "verified_in_force" in vc_text and "article_not_found" in vc_text and "precedent_not_found" in vc_text
 
 
 def test_precedents_from_judgment_text(tmp_path):

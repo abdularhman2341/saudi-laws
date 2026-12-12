@@ -15,12 +15,14 @@ from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
 
-from . import quality
+from . import quality, verify as legal_verify
 from .store import Store
 
 INSTRUCTIONS = """Saudi statutes (الأنظمة السعودية), the regulations and decisions they delegate to,
-and published judgments that apply them. Every article returned carries its source.
-Cite the law title and article label from the result; do not cite text the tools did not return.
+Supreme Judicial Principles (المبادئ القضائية العليا), and 83,500+ published judgments and committee decisions.
+Every article returned carries its source. Cite the law title and article label from the result; do not cite text
+the tools did not return. Use search_precedents / search_principles to find judicial rulings and apex court principles,
+and call verify_citations on legal memos or answers before finalizing to prevent hallucinated or repealed citations.
 Delegation links have a status: only 'verified' links were checked by a person."""
 
 mcp = MCPServer("saudi-laws", instructions=INSTRUCTIONS)
@@ -94,7 +96,145 @@ def find_precedents(law: str, article: str | None = None, court: str | None = No
 def get_precedent(precedent_id: str) -> dict:
     """A published judgment: court, date, the articles it cites, its full text (judgment_text, and appeal_text
     when the appeal ruling was published) and source_url / portal_id for the judgment on its official source."""
-    return store().get_precedent(precedent_id) or {"error": f"no precedent '{precedent_id}'"}
+    p = store().get_precedent(precedent_id)
+    if not p:
+        return {"error": f"no precedent '{precedent_id}'"}
+    for k in ("judgment_text", "appeal_text", "principle", "summary"):
+        if p.get(k):
+            p[k] = quality.clean_display_text(p[k])
+    if not (p.get("judgment_text") or "").strip() and (p.get("appeal_text") or "").strip():
+        p["judgment_text"] = p["appeal_text"]
+        p["appeal_text"] = ""
+        p["appeal_only"] = True
+    return p
+
+
+@mcp.tool()
+def search_precedents(
+    query: str,
+    case_type: str | None = None,
+    level: str | None = None,
+    source: str | None = None,
+    year: str | None = None,
+    limit: int = 15,
+) -> list[dict]:
+    """Search across all published judgments, Diwan Al-Mazalim (BOG) decisions, semi-judicial committee
+    decisions (GSTC/CRSD/BFC/IDC), and Supreme principles by Arabic keywords.
+    case_type: تجارية | عمالية | إدارية | زكوية وضريبية | جمركية | أوراق مالية | مصرفية وتمويلية | تأمينية | تحكيم | جزائية | عامة.
+    level: المحكمة العليا | المحكمة الإدارية العليا | استئناف | ابتدائي | مبدأ قضائي.
+    source: moj | bog | bogsup | gstc | crsd | bfc | idc.
+    year: 4-digit Hijri year (e.g. '1446')."""
+    q = (query or "").strip()
+    if not q:
+        return []
+    limit = max(1, min(int(limit), 50))
+    terms = [t for t in q.split() if len(t) >= 2][:6] or [q]
+    where = []
+    args: list = []
+    for t in terms:
+        like = f"%{t}%"
+        where.append("(coalesce(p.principle,'') LIKE ? OR coalesce(p.summary,'') LIKE ? OR EXISTS (SELECT 1 FROM precedent_cites c WHERE c.precedent=p.id AND c.quote LIKE ?))")
+        args.extend([like, like, like])
+    if case_type:
+        where.append("p.case_type = ?")
+        args.append(case_type.strip())
+    if level:
+        where.append("p.level = ?")
+        args.append(level.strip())
+    if source:
+        src = source.strip().lower()
+        if src == "committees":
+            where.append("(p.id LIKE 'gstc-%' OR p.id LIKE 'crsd-%' OR p.id LIKE 'bfc-%' OR p.id LIKE 'idc-%')")
+        else:
+            where.append("p.id LIKE ?")
+            args.append(f"{src}-%")
+    if year and len(year.strip()) == 4 and year.strip().isdigit():
+        where.append("p.date_hijri LIKE ?")
+        args.append(f"{year.strip()}%")
+    sql = (
+        "SELECT p.id, p.court, p.case_type, p.level, p.date_hijri, p.judgment_no, p.principle, p.summary, p.source_url "
+        f"FROM precedents p WHERE {' AND '.join(where)} "
+        "ORDER BY CASE WHEN p.level IN ('المحكمة العليا','المحكمة الإدارية العليا','مبدأ قضائي') THEN 0 ELSE 1 END, "
+        "p.date_hijri DESC, p.id LIMIT ?"
+    )
+    rows = store().db.execute(sql, (*args, limit)).fetchall()
+    out = []
+    for r in rows:
+        out.append({
+            "id": r[0],
+            "court": r[1],
+            "case_type": r[2],
+            "level": r[3],
+            "date_hijri": r[4],
+            "judgment_no": r[5],
+            "principle": quality.clean_display_text(r[6])[:500] if r[6] else None,
+            "summary": quality.clean_display_text(r[7])[:400] if r[7] else None,
+            "source_url": r[8],
+        })
+    return out
+
+
+@mcp.tool()
+def search_principles(
+    query: str | None = None,
+    court: str | None = None,
+    case_type: str | None = None,
+    limit: int = 15,
+) -> list[dict]:
+    """Search Supreme Judicial Principles (المحكمة العليا + المحكمة الإدارية العليا بديوان المظالم).
+    court: 'supreme' (المحكمة العليا) | 'admin_supreme' (المحكمة الإدارية العليا) | None (both).
+    query: optional Arabic topic keywords (e.g. 'الاختصاص الولائي', 'التقادم', 'طلب النقض')."""
+    limit = max(1, min(int(limit), 50))
+    if court == "supreme":
+        cond = "(p.id LIKE 'sup-%' OR (p.court LIKE '%المحكمة العليا%' AND p.court NOT LIKE '%الإدارية%'))"
+    elif court == "admin_supreme":
+        cond = "(p.id LIKE 'bogsup-%' OR p.court LIKE '%الإدارية العليا%')"
+    else:
+        cond = "(p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' OR p.court LIKE '%المحكمة العليا%' OR p.court LIKE '%الإدارية العليا%')"
+    where = [cond]
+    args: list = []
+    if query and query.strip():
+        for t in [w for w in query.strip().split() if len(w) >= 2][:6]:
+            like = f"%{t}%"
+            where.append("(coalesce(p.principle,'') LIKE ? OR coalesce(p.summary,'') LIKE ?)")
+            args.extend([like, like])
+    if case_type:
+        where.append("p.case_type = ?")
+        args.append(case_type.strip())
+    sql = (
+        "SELECT p.id, p.court, p.case_type, p.level, p.date_hijri, p.judgment_no, p.principle, p.summary, p.source_url "
+        f"FROM precedents p WHERE {' AND '.join(where)} "
+        "ORDER BY CASE WHEN p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' THEN 0 ELSE 1 END, p.date_hijri DESC, p.id LIMIT ?"
+    )
+    rows = store().db.execute(sql, (*args, limit)).fetchall()
+    return [
+        {
+            "id": r[0],
+            "court": r[1],
+            "case_type": r[2],
+            "level": r[3],
+            "date_hijri": r[4],
+            "judgment_no": r[5],
+            "principle": quality.clean_display_text(r[6])[:800] if r[6] else None,
+            "summary": quality.clean_display_text(r[7])[:400] if r[7] else None,
+            "source_url": r[8],
+        }
+        for r in rows
+    ]
+
+
+@mcp.tool()
+def verify_citations(text: str, min_quote_overlap: float = 0.55) -> dict:
+    """Verify every Saudi statutory article citation (e.g. «المادة (77) من نظام العمل», «المادتين (88) و(90) من نظام المحاكم التجارية»)
+    and precedent ID (e.g. «moj-35/4/5», «bogsup-v1-ga-1») inside an Arabic draft or legal memo.
+    Returns passed (bool), verified/warning/failed counts, exact effective_text for each valid article,
+    and flags hallucinated article numbers, unknown laws, repealed articles, not-yet-in-force laws, and quote mismatches."""
+    return legal_verify.verify_citations(
+        store().db,
+        text,
+        withheld=_withheld(),
+        min_quote_overlap=max(0.1, min(float(min_quote_overlap), 1.0)),
+    )
 
 
 SCHEMA = """laws(slug, title, kind law|executive_regulation|rules|decision|agreement, issuer, status, issued_hijri, parent, source_url)
