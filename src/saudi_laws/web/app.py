@@ -1337,6 +1337,13 @@ env.filters["jblocks"] = jblocks
 PORTAL = "https://laws.moj.gov.sa/ar/JudicialDecisionsList/"
 
 
+_STUB_STRIP = re.compile(r"[\s.…()\-–—:،؛\[\]]+")
+
+
+def _has_real_text(s: str | None) -> bool:
+    return len(_STUB_STRIP.sub("", s or "")) >= 10
+
+
 def _precedent(pid: str) -> dict | None:
     p = SITE.store.get_precedent(pid)
     if not p:
@@ -1344,7 +1351,11 @@ def _precedent(pid: str) -> dict | None:
     for k in ("judgment_text", "appeal_text", "principle", "summary"):
         if p.get(k):
             p[k] = quality.clean_display_text(p[k])
-    if not (p.get("judgment_text") or "").strip() and (p.get("appeal_text") or "").strip():
+    if not _has_real_text(p.get("judgment_text")):
+        p["judgment_text"] = ""
+    if not _has_real_text(p.get("appeal_text")):
+        p["appeal_text"] = ""
+    if not p.get("judgment_text") and p.get("appeal_text"):
         p["judgment_text"] = p["appeal_text"]
         p["appeal_text"] = ""
         p["appeal_only"] = True

@@ -763,6 +763,11 @@ def test_gstc_homepage_exclusion_and_pdf_warning(tmp_path):
                ("moj-clean-1", "1", "2",
                 zlib.compress("الوقائع:\nتقدم المدعي بدعوى مطالبة بمستحقات عقد توريد تجاري.\nالأسباب:\nثبت استحقاق المدعي.".encode()),
                 zlib.compress(b"")))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-dots-1", "محكمة الأحوال الشخصية - مكة المكرمة", "3", "3", "1441-07-01", "وزارة العدل", None,
+                None, "https://laws.moj.gov.sa/3", "أحوال شخصية", None, "ابتدائي"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("moj-dots-1", "1", "3", zlib.compress("...".encode()), zlib.compress(b"")))
     db.commit()
     db.close()
 
@@ -781,6 +786,12 @@ def test_gstc_homepage_exclusion_and_pdf_warning(tmp_path):
 
             h_moj = c.get("/judgment/moj-clean-1").text
             assert "تنبيه على الاستخراج الآلي" not in h_moj
+
+            # Dots-only stub text must never render as a real judgment or expose Word/text downloads
+            h_dots = c.get("/judgment/moj-dots-1").text
+            assert "لم نحفظ نص هذا الحكم بعد" in h_dots
+            assert c.get("/judgment/moj-dots-1/download").status_code == 404
+            assert c.get("/judgment/moj-dots-1/word").status_code == 404
 
             h_list = c.get("/judgments?source=gstc").text
             assert "/judgment/gstc-bad-1" in h_list and "استخراج PDF" in h_list
