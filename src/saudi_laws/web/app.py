@@ -194,7 +194,7 @@ def split_paras(text: str | None) -> list[str]:
     """Paragraphs of a text. Lines broken mid-sentence by a PDF (hard wraps) are joined back;
     a new paragraph starts after . : ؛ or at a clause marker («1-»، «أ-»، «(ب)»، «ثانيًا:»)."""
     out: list[str] = []
-    for line in (text or "").split("\n"):
+    for line in quality.clean_display_text(text).split("\n"):
         line = line.strip()
         if not line:
             continue
@@ -1143,18 +1143,32 @@ def _precedent(pid: str) -> dict | None:
     p = SITE.store.get_precedent(pid)
     if not p:
         return None
+    for k in ("judgment_text", "appeal_text", "principle", "summary"):
+        if p.get(k):
+            p[k] = quality.clean_display_text(p[k])
     p["portal_url"] = f"{PORTAL}{p['court_type']}/{p['portal_id']}" if p.get("court_type") and p.get("portal_id") else None
     return p
 
 
+def _judgment_doc_kind(p: dict) -> dict:
+    """Distinguish judicial principles («مبدأ») and committee decisions («قرار») from court judgments («حكم»)."""
+    pid = p.get("id") or ""
+    if (p.get("level") or "") == "مبدأ قضائي":
+        return {"noun": "مبدأ", "def": "المبدأ", "body_head": "نص المبدأ", "date_label": "سنة المبدأ", "no_label": "رقم المبدأ"}
+    if pid.startswith(("gstc-", "crsd-", "idc-", "bfc-")):
+        return {"noun": "قرار", "def": "القرار", "body_head": "نص القرار", "date_label": "تاريخ القرار", "no_label": "رقم القرار"}
+    return {"noun": "حكم", "def": "الحكم", "body_head": "صك الحكم", "date_label": "تاريخ الحكم", "no_label": "رقم الحكم"}
+
+
 def judgment_header(p: dict) -> list[str]:
-    lines = [f"حكم {p['court']}"]
+    dk = _judgment_doc_kind(p)
+    lines = [f"{dk['noun']} {p['court']}"]
     if p.get("case_type"):
         lines.append(f"نوع القضية: {p['case_type']}")
     if p.get("date_hijri"):
-        lines.append(f"تاريخ الحكم: {hijri(p['date_hijri'])}")
+        lines.append(f"{dk['date_label']}: {hijri(p['date_hijri'])}")
     if p.get("judgment_no"):
-        lines.append(f"رقم الحكم: {p['judgment_no']}")
+        lines.append(f"{dk['no_label']}: {p['judgment_no']}")
     if p.get("case_no") and p["case_no"] != p.get("judgment_no"):
         lines.append(f"رقم القضية: {p['case_no']}")
     lines.append(f"المصدر: {p.get('publication') or 'منصة الأحكام القضائية، وزارة العدل'}")
@@ -1285,7 +1299,7 @@ async def judgment_page(request: Request):
     related = _related_judgments(p["id"], p["cites"])
     copy_body = jud.clean_text(p["judgment_text"]) if p.get("judgment_text") else ""
     copy_appeal = jud.clean_text(p["appeal_text"]) if p.get("appeal_text") else ""
-    return render(request, "judgment.html", p=p, copy_head="\n".join(judgment_header(p)),
+    return render(request, "judgment.html", p=p, dk=_judgment_doc_kind(p), copy_head="\n".join(judgment_header(p)),
                   copy_body=copy_body, copy_appeal=copy_appeal, deduped=deduped, src=_judgment_source(p),
                   sections=secs, cite_groups=list(cite_groups_map.values()), related=related, nav="judgments")
 

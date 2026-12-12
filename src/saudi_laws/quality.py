@@ -25,16 +25,71 @@ _BAD = re.compile(rf"(?<![{_AR}])[وبفلك]?امل[{_AR}]{{2,}}")
 _GOOD = re.compile(rf"(?<![{_AR}])[وبفلك]?الم[{_AR}]{{2,}}")
 _PLACEHOLDER = re.compile(r"to verify|\(includes|نسخة PDF|^SOCPA file", re.I)
 
+_DIAC_STRIP = str.maketrans("", "", "\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0653\u0654\u0655\u0656\u0657\u0658\u0659\u065a\u065b\u065c\u065d\u065e\u065f\u0670\u0640")
+# Non-Word PUA / binary control / replacement chars (excludes Word Symbol/Wingdings U+F000..F0FF & MOJ Riyal U+E900)
+_PUA_GARBAGE = re.compile(r"[\ufffd\x00-\x08\x0b\x0e-\x1f\ue000-\ue8ff\ue901-\uefff\uf100-\uf8ff]")
+_REV_ARABIC = re.compile(r"(?:^|\s)(?:ةحئاللا|ماظن|ةداملا|مكحلا|ةمكحملا|عئاقولا|بابسألا|ةيذيفنتلا)(?=\s|$)")
+_INIT_TA_HAMZA = re.compile(r"(?:^|[\s،.:؛(«\"])[ةئؤ]")
+_SPLIT_WORDS = re.compile(
+    r"تأي\s+د|تار\s+خ|الاس\s+ئناف|الاست\s+ناف|القض\s+ة|مدن\s+ة|المال\s+ة|الإدار\s+ة|الادار\s+ة|"
+    r"التأم\s+ن|إ\s+ى|(?:^|\s)ن\s+ع(?:\s|$)|(?:^|\s)ف\s+ي(?:\s|$)"
+)
+_GLUED_24 = re.compile(r"[\u0621-\u064A]{24,}")
+# Raw Arabic Presentation Forms (excluding Quranic/Islamic glyphs ﷺ ﷻ ﴿ ﴾ ﷲ)
+_PRES_FORMS = re.compile(r"[\ufb50-\ufd3d\ufd40-\ufdf1\ufdf3-\ufdf9\ufdfc-\ufdff\ufe70-\ufefc]+")
+_WORD_BULLETS = re.compile(r"[\uf097\uf0a7\uf0b7\uf0d8\uf0fc]")
+_WORD_SYMBOL = re.compile(r"[\uf020\uf02d\uf097\uf0a7\uf0b7\uf0d8\uf0fc]")
+_RIYAL_GLYPH = re.compile(r"\s*\ue900\s*")
+
 REASONS = {
     "garbled": "النص المستخرج من هذه الوثيقة قيد المعالجة الفنية والتحقق، ولا يُعرض حتى استكمال مراجعته.",
     "placeholder": "تخضع هذه الوثيقة للتحقق من بياناتها ونصها قبل إتاحتها للعرض.",
 }
 
 
+def clean_display_text(text: str | None) -> str:
+    """Normalize cleanable font artifacts without changing legal meaning:
+    - MOJ Saudi Riyal custom glyph (U+E900) → «ريال»
+    - Word Symbol/Wingdings bullets & dashes → standard «•» / «-»
+    - Raw Arabic Presentation Forms → standard Arabic (NFKC, preserving ﷺ ﷻ ﴿ ﴾ ﷲ)
+    - Lossless Lam-Alef transposition («األ»→«الأ», «اإل»→«الإ», «اآل»→«الآ»)
+    """
+    if not text:
+        return ""
+    s = text
+    if "\ue900" in s:
+        s = _RIYAL_GLYPH.sub(" ريال ", s)
+    if _WORD_SYMBOL.search(s):
+        s = _WORD_BULLETS.sub("• ", s).replace("\uf02d", "-").replace("\uf020", " ")
+    if _PRES_FORMS.search(s):
+        s = _PRES_FORMS.sub(lambda m: unicodedata.normalize("NFKC", m.group(0)), s)
+    if "األ" in s or "اإل" in s or "اآل" in s:
+        s = s.replace("األ", "الأ").replace("اإل", "الإ").replace("اآل", "الآ")
+    return s
+
+
 def garbled(texts: list[str]) -> bool:
     bad = sum(len(_BAD.findall(t)) for t in texts)
     good = sum(len(_GOOD.findall(t)) for t in texts)
-    return bad >= 5 and bad > 0.3 * good
+    if bad >= 5 and bad > 0.3 * good:
+        return True
+    joined = "\n".join(t for t in texts if t)
+    if not joined:
+        return False
+    if len(_PUA_GARBAGE.findall(joined)) >= 25:
+        return True
+    nd = joined.translate(_DIAC_STRIP)
+    if len(_REV_ARABIC.findall(nd)) >= 4:
+        return True
+    inits = len(_INIT_TA_HAMZA.findall(nd))
+    if inits >= 25 and (inits * 1000 / max(len(joined), 1)) >= 1.2:
+        return True
+    if len(_SPLIT_WORDS.findall(nd)) >= 8:
+        return True
+    glued = [w for w in set(_GLUED_24.findall(nd)) if "ثانيةدقيقة" not in w and "مقدمةتعريفات" not in w]
+    if len(glued) >= 4:
+        return True
+    return False
 
 
 def placeholder(title: str) -> bool:
@@ -86,8 +141,9 @@ def withheld_for(db_path: str) -> dict[str, str]:
 
 
 def display_title(title: str) -> str:
-    """Drop fetcher suffixes such as « |HRSD» or trailing «|», normalize NFC and whitespace."""
-    t = unicodedata.normalize("NFC", title or "")
+    """Drop fetcher suffixes such as « |HRSD» or trailing «|», normalize Presentation Forms and whitespace."""
+    t = clean_display_text(title or "")
+    t = unicodedata.normalize("NFC", t)
     t = re.sub(r"\s*\|\s*(?:[A-Za-z0-9 _-]{0,30})?$", "", t)
     return re.sub(r"\s+", " ", t).strip()
 

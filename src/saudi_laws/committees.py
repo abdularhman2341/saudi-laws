@@ -45,7 +45,19 @@ _BAD_HIJRI_YR = re.compile(
 _BAD_GREG_YR = re.compile(
     r"(?:^|[\s/(\-])(?:(1[0-8]\d\d|[3-9]\d{3})(?:\s*/\s*\d{1,2}\s*/\s*\d{1,2})?\s*م(?:\b|[\s،.]))"
 )
-_REV_LIG = re.compile(r"(?:^|\s)(?:يف|ف)(?:\s|$)|ال\s?رش|المد\s?يع|ال\s?ر\s?ين|ال\s?رت")
+_REV_LIG = re.compile(r"(?:^|\s)(?:يف|ف)(?:\s|$)|ال\s+رش|المد\s+يع|ال\s+ر\s+ين|ال\s+رت")
+_DIAC_STRIP = str.maketrans("", "", "\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0653\u0654\u0655\u0656\u0657\u0658\u0659\u065a\u065b\u065c\u065d\u065e\u065f\u0670\u0640")
+_PUA_BAD = re.compile(r"[\ufffd\x00-\x08\x0b\x0e-\x1f\u25a0\u25a1\u25fb\u25fc\ue000-\ue8ff\ue901-\uefff\uf100-\uf8ff]")
+_INIT_TA_HAMZA = re.compile(r"(?:^|[\s،.:؛(«\"])[ةئؤ]")
+_HEH_TATWEEL = re.compile(r"ههه|ضهريب|ضهه|عقهار|مكلهف|مهكلف|الاهستئناف|الاستهئناف|خاضهه|جيات")
+_VALID_MAQSURA_3 = frozenset({"على", "إلى", "لدى", "مدى", "متى", "حتى", "سوى", "أدى", "أتى", "نفي", "بنى", "رأى", "رمى", "قضى", "مضى", "وفى", "أبى"})
+_CORRUPT_MID_TA_MAQSURA = re.compile(r"(?:^|[\s،.:؛(«\"])([\u0621-\u064A]{1,2}[ةى])[\u0621-\u064A]")
+_GLUED_INTERLEAVED = re.compile(r"[\u0621-\u064A]{18,}")
+_SPLIT_BROKEN = re.compile(
+    r"تأي\s+د|تار\s+خ|الاس\s+ئناف|الاست\s+ناف|القض\s+ة|مدن\s+ة|المال\s+ة|المرتب\s+ة|اتفاق\s+ة|"
+    r"اس\s+ثمار|ال\s+كة|ب\s+برام|(?:^|\s)ن\s+ع(?:\s|$)|(?:^|\s)ف\s+ي(?:\s|$)"
+)
+_GLUED_TA_SPACE = re.compile(r"(?<=[\u0621-\u064A]{2}ة)(?=[\u0621-\u064A]{2})")
 _HIJRI_NUM_RE = re.compile(r"\b(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(1[34]\d\d)\s*هـ?|\b(1[34]\d\d)\s*/\s*(\d{1,2})\s*/\s*(\d{1,2})\s*هـ?")
 
 
@@ -89,13 +101,16 @@ def parse_hijri_date(raw: str | None) -> str | None:
 
 def clean_committee_text(raw: str) -> str:
     """Normalize extracted PDF text from committee decisions without altering legal meaning."""
-    s = unicodedata.normalize("NFKC", raw or "")
+    s = quality.clean_display_text(raw or "")
+    s = unicodedata.normalize("NFKC", s)
     s = s.replace("\r\n", "\n").replace("\r", "\n").replace("\xa0", " ")
     s = s.replace("\u200e", "").replace("\u200f", "").replace("\ufeff", "")
     # Strip typographic kashida/tatweel inside Arabic words while preserving Hijri «هـ»
     s = re.sub(r"\u0640+(?=[\u0621-\u064A])", "", s)
     # Remove spaces inserted right before Arabic combining diacritics («المستأ ِنفة» → «المستأنِفة»)
     s = re.sub(r"\s+([\u064b-\u065f\u0670])", r"\1", s)
+    # Insert missing space after word-final «ة» glued to next word («اللجنةمصدرة» → «اللجنة مصدرة»)
+    s = _GLUED_TA_SPACE.sub(" ", s)
     # Fix common CRSD PDF split-glyph words
     s = s.replace("تاري خ", "تاريخ").replace("القضائ ي", "القضائي").replace("الستئناف", "الاستئناف")
     # Fix empty-parens before code («()Z-48952» → «(Z-48952)»)
@@ -130,10 +145,24 @@ def is_clean_committee_text(text: str, min_len: int = 250) -> bool:
         return False
     if quality.garbled([text]):
         return False
-    # Reject broken PDF glyphs (U+FFFD replacement char) and Adobe reversed-ligature PDFs («يف أن المد يع», «ال رشكة»)
-    if "\ufffd" in text:
+    # Reject broken PDF glyphs (U+FFFD, non-Word PUA like \uf220, control chars, □ boxes)
+    if _PUA_BAD.search(text):
         return False
     if len(_REV_LIG.findall(text)) >= 3:
+        return False
+    nd = text.translate(_DIAC_STRIP)
+    # Reject broken dropped-letter words («تأي د», «الاس ئناف», «مدن ة», «القض ة», «المرتب ة»)
+    if len(_INIT_TA_HAMZA.findall(nd)) >= 2:
+        return False
+    if _SPLIT_BROKEN.search(nd):
+        return False
+    # Reject tatweel-as-heh / taa-marbuta / alef-maqsura font substitution («الضههههريبة», «فىي», «مىا», «قةدرلا»)
+    if len(_HEH_TATWEEL.findall(nd)) >= 2:
+        return False
+    if sum(1 for m in _CORRUPT_MID_TA_MAQSURA.findall(nd) if m not in _VALID_MAQSURA_3) >= 4:
+        return False
+    # Reject interleaved two-column PDF gibberish (22+ glued Arabic letters)
+    if _GLUED_INTERLEAVED.search(nd):
         return False
     # Reject shifted-digit PDF fonts (impossible Hijri/Gregorian years in header/body)
     head = text[:2000].translate(_DIG)
@@ -311,6 +340,8 @@ def _import_bfc(croot: Path, idx: pr.LawIndex) -> tuple[list[dict], list[dict], 
         body = re.sub(r"رقم\s*القرار\s*\)\s*([^()]+?)\s*\(\s*:?", r"رقم القرار (\1).", body)
         if pnum in seen_nums or len(body) < 45 or "......" in body:
             continue
+        if _PUA_BAD.search(body) or _GLUED_INTERLEAVED.search(body.translate(_DIAC_STRIP)):
+            continue
         seen_nums.add(pnum)
         stats["total"] += 1
         pid = f"bfc-{pnum}"
@@ -410,6 +441,8 @@ def _import_idc(croot: Path, idx: pr.LawIndex) -> tuple[list[dict], list[dict], 
                 chunk = txt[start:end].strip()
                 # Only keep full precedents (the summary section entries are short < 600 chars without الأسباب/الوقائع)
                 if len(chunk) < 700 or ("الأسباب" not in chunk and "الوقائع" not in chunk):
+                    continue
+                if _PUA_BAD.search(chunk) or _GLUED_INTERLEAVED.search(chunk.translate(_DIAC_STRIP)):
                     continue
                 if len(chunk) > 35000:
                     chunk = chunk[:35000]

@@ -1,17 +1,17 @@
 {% extends "base.html" %}
-{% block title %}حكم {{ p.court }} {{ p.date_hijri|hijri }} · الأنظمة السعودية{% endblock %}
-{% block desc %}حكم {{ p.court }} الصادر {{ p.date_hijri|hijri }}، بنصه الكامل ورابط مصدره في {{ src.desc }}، والمواد التي استشهد بها.{% endblock %}
+{% block title %}{{ dk.noun }} {{ p.court }} {{ p.date_hijri|hijri }} · الأنظمة السعودية{% endblock %}
+{% block desc %}{{ dk.noun }} {{ p.court }} الصادر {{ p.date_hijri|hijri }}، بنصه الكامل ورابط مصدره في {{ src.desc }}، والمواد التي استشهد بها.{% endblock %}
 {% block reportq %}?page={{ request.url.path|url }}{% endblock %}
 {% block body %}
 <div class="jhead"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/judgments">الأحكام</a></li>{% if p.case_type %}<li><a href="/judgments?type={{ p.case_type|url }}">قضايا {{ p.case_type }}</a></li>{% endif %}</ol></nav>
-  <h1>حكم {{ p.court }}</h1>
+  <h1>{{ dk.noun }} {{ p.court }}</h1>
   <dl class="facts">
     {% if p.case_type %}<div><dt>نوع القضية</dt><dd>{{ p.case_type }}</dd></div>{% endif %}
-    {% if p.date_hijri %}<div><dt>تاريخ الحكم</dt><dd>{{ p.date_hijri|hijri }}</dd></div>{% endif %}
-    {% if p.judgment_no %}<div><dt>رقم الحكم</dt><dd>{{ p.judgment_no|ar }}</dd></div>{% endif %}
+    {% if p.date_hijri %}<div><dt>{{ dk.date_label }}</dt><dd>{{ p.date_hijri|hijri }}</dd></div>{% endif %}
+    {% if p.judgment_no %}<div><dt>{{ dk.no_label }}</dt><dd>{{ p.judgment_no|ar }}</dd></div>{% endif %}
     {% if p.case_no and p.case_no != p.judgment_no %}<div><dt>رقم القضية</dt><dd>{{ p.case_no|ar }}</dd></div>{% endif %}
-    <div><dt>الاستئناف</dt><dd>{% if p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>
+    {% if dk.noun == 'حكم' %}<div><dt>الاستئناف</dt><dd>{% if p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>{% elif p.level %}<div><dt>الدرجة</dt><dd>{{ p.level }}</dd></div>{% endif %}
     <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }}</a>{% else %}{{ src.org }}{% endif %}</dd></div>
   </dl>
   {% if deduped %}<p class="state" style="margin-top:12px">أُزيل تكرار وارد في نص المصدر لتسهيل القراءة، والنص الأصلي متاح في رابط المصدر.</p>{% endif %}
@@ -37,7 +37,7 @@
           <button type="button" class="jfocusbtn" id="jfocus" aria-pressed="false" title="توسيع مساحة القراءة" hidden>تركيز</button>
         </div>
       </div>
-      <h2 class="jpart">{% if p.appeal_text %}الحكم الابتدائي{% else %}صك الحكم{% endif %}</h2>
+      <h2 class="jpart">{% if p.appeal_text %}الحكم الابتدائي{% else %}{{ dk.body_head }}{% endif %}</h2>
       <div class="sheet"><div class="text" id="jbody">{{ p.judgment_text|jblocks(p.cites) }}</div></div>
       {% if p.appeal_text %}<h2 class="jpart" id="sec-appeal">حكم الاستئناف</h2><div class="sheet"><div class="text" id="jappeal">{{ p.appeal_text|jblocks(p.cites, 'app') }}</div></div>{% endif %}
       <p class="lawmeta" style="margin-top:16px">اضغط على أي مادة مظللة لمعاينة نصها مباشرة. المصدر: {{ src.desc }} (بأسماء أطراف محجوبة في الأصل).</p>

@@ -583,8 +583,28 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
     assert not is_clean_committee_text(bad_fffd)
     bad_lig = "تتلخص وقائع هذه الدعوى يف أن المد يع تقدم ضد ال رشكة يف منازعات الأوراق المالية " + ("وتقدمت ال رشكة بمذكرة جوابية " * 12)
     assert not is_clean_committee_text(bad_lig)
+    # Reject PUA boxes + dropped letters (exact crsd-a-3590 regression from screenshot)
+    bad_crsd = "\uf220\uf220 تأي د لجنة الاس ئناف لقرار لجنة الفصل تار خ صدور القرار 1446/05/02هـ ن ع الدعوى مدن ة رقم القض ة " + ("الوقائع تتلخص في أن المدعي " * 10)
+    assert not is_clean_committee_text(bad_crsd)
+    # Reject GSTC tatweel-as-heh font corruption («الضههههريبة المرتب ة»)
+    bad_gstc_heh = "الدائرة الاستئنافية الأولى الضههههريبة المرتب ة بتوريهدات عقهاريهة خاضهه " + ("قررت الدائرة قبول الاستئناف " * 10)
+    assert not is_clean_committee_text(bad_gstc_heh)
+    # Reject CRSD tatweel-as-maqsura / taa-marbuta («فىي مىا قةدرلا عشةرون ألفةا»)
+    bad_crsd_mid = "عليه جاء فيهىا مىا قةدرلا عشةرون ألفةا بةىاء على إعىا فىي أحىهم " + ("تتلخص وقائع هذه الدعوى " * 10)
+    assert not is_clean_committee_text(bad_crsd_mid)
+    # Reject interleaved two-column gibberish (bfc-8289)
+    bad_interleaved = "المبدأ رقم 8289 إثبذاوكتانتتسلالمعاللماقديةنبيالنمقالتبرنضك " + ("تخرج عن اختصاص اللجنة " * 12)
+    assert not is_clean_committee_text(bad_interleaved)
     good_pdf = "تاريخ صدور القرار 1447/01/12هـ الموافق 2025/07/07م " + ("الدائرة الاستئنافية الأولى لمخالفات ومنازعات ضريبة الدخل " * 10)
     assert is_clean_committee_text(good_pdf)
+
+    # 1b. Platform-wide clean_display_text & upgraded quality.garbled
+    from saudi_laws import quality as qmod
+    assert qmod.clean_display_text("ألفان \ue900 سعودي") == "ألفان ريال سعودي"
+    assert qmod.clean_display_text("الباب األول واإلجراءات واآلخر") == "الباب الأول والإجراءات والآخر"
+    assert qmod.display_title("ﻗﺮار وزير الطاقة رﻗﻢ (15)") == "قرار وزير الطاقة رقم (15)"
+    assert qmod.garbled(["ةيذيفنتلا ةحئاللا تايعمجلا ماظن عئاقولا بابسألا"])
+    assert not qmod.garbled(["المادة الأولى: يسمى هذا النظام نظام المعاملات المدنية."])
 
     # 2. Agreement region classification
     assert agreement_region("treaty-arab-abc", "اتفاقية الرياض العربية للتعاون القضائي") == "arab"
@@ -624,7 +644,9 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
         with TestClient(create_app()) as c:
             h_comm = c.get("/judgments?source=committees").text
             assert "/judgment/gstc-1" in h_comm and "/judgment/moj-10" not in h_comm
-            assert "اللجان الزكوية والضريبية والجمركية" in c.get("/judgment/gstc-1").text
+            gstc_html = c.get("/judgment/gstc-1").text
+            assert "اللجان الزكوية والضريبية والجمركية" in gstc_html
+            assert "<h1>قرار الدائرة الاستئنافية لمخالفات ومنازعات ضريبة الدخل</h1>" in gstc_html
             h_arab = c.get("/laws?kind=agreement&region=arab").text
             assert "/law/treaty-arab-1" in h_arab and "/law/agr-ghana" not in h_arab
             h_gcc = c.get("/laws?kind=agreement&region=gcc").text
