@@ -35,11 +35,36 @@ _SPLIT_WORDS = re.compile(
     r"التأم\s+ن|إ\s+ى|(?:^|\s)ن\s+ع(?:\s|$)|(?:^|\s)ف\s+ي(?:\s|$)"
 )
 _GLUED_24 = re.compile(r"[\u0621-\u064A]{24,}")
+_ALONE_AR_LINE = re.compile(r"(?:^|\n)[\u0621-\u064A](?=\n|$)")
 # Raw Arabic Presentation Forms (excluding Quranic/Islamic glyphs ﷺ ﷻ ﴿ ﴾ ﷲ)
 _PRES_FORMS = re.compile(r"[\ufb50-\ufd3d\ufd40-\ufdf1\ufdf3-\ufdf9\ufdfc-\ufdff\ufe70-\ufefc]+")
 _WORD_BULLETS = re.compile(r"[\uf097\uf0a7\uf0b7\uf0d8\uf0fc]")
 _WORD_SYMBOL = re.compile(r"[\uf020\uf02d\uf097\uf0a7\uf0b7\uf0d8\uf0fc]")
 _RIYAL_GLYPH = re.compile(r"\s*\ue900\s*")
+_ALLAH_FIXES: tuple[tuple[re.Pattern, str], ...] = (
+    (re.compile(r"(?<![\u0621-\u064A])القضيةوالهل(?![\u0621-\u064A])"), "القضية والله"),
+    (re.compile(r"(?<![\u0621-\u064A])عبد\s*الهل(?![\u0621-\u064A])"), "عبد الله"),
+    (re.compile(r"(?<![\u0621-\u064A])عبد(?:الهل|لهل|اهلل)(?![\u0621-\u064A])"), "عبدالله"),
+    (re.compile(r"(?<![\u0621-\u064A])ووالهل(?![\u0621-\u064A])"), "والله"),
+    (re.compile(r"(?<![\u0621-\u064A])وبالهل(?![\u0621-\u064A])"), "وبالله"),
+    (re.compile(r"(?<![\u0621-\u064A])بالهل(?![\u0621-\u064A])"), "بالله"),
+    (re.compile(r"(?<![\u0621-\u064A])والهل(?![\u0621-\u064A])"), "والله"),
+    (re.compile(r"(?<![\u0621-\u064A])فالهل(?![\u0621-\u064A])"), "فالله"),
+    (re.compile(r"(?<![\u0621-\u064A])الهل(?![\u0621-\u064A])"), "الله"),
+    (re.compile(r"(?<![\u0621-\u064A])ولهل(?![\u0621-\u064A])"), "ولله"),
+    (re.compile(r"(?<![\u0621-\u064A])(الحمد|إنا|فالحمد|والحمد|شكرا|شكراً)\s+لهل(?![\u0621-\u064A])"), r"\1 لله"),
+    (re.compile(r"(?<![\u0621-\u064A])لهل\s+(الحمد|تعالى|الأمر|سبحانه|عز)(?![\u0621-\u064A])"), r"لله \1"),
+    (re.compile(r"(?<![\u0621-\u064A])واهلل(?![\u0621-\u064A])"), "والله"),
+    (re.compile(r"(?<![\u0621-\u064A])باهلل(?![\u0621-\u064A])"), "بالله"),
+    (re.compile(r"(?<![\u0621-\u064A])اهلل(?![\u0621-\u064A])"), "الله"),
+    (re.compile(r"(?<![\u0621-\u064A])االله(?![\u0621-\u064A])"), "الله"),
+    (re.compile(r"(?<![\u0621-\u064A])الّله(?![\u0621-\u064A])"), "الله"),
+    (re.compile(r"(?<![\u0621-\u064A])وهلل\s+الحمد(?![\u0621-\u064A])"), "ولله الحمد"),
+    (re.compile(r"(?<![\u0621-\u064A])الحمد\s+هلل(?![\u0621-\u064A])"), "الحمد لله"),
+    (re.compile(r"(?<![\u0621-\u064A])لهلؤاء(?![\u0621-\u064A])"), "لهؤلاء"),
+)
+_SPACE_BEFORE_TANWEEN_WORD = re.compile(r"([\u0621-\u064A])\s+([\u064b-\u064d])(?=[\u0621-\u064A])")
+_SPACE_BEFORE_DIAC = re.compile(r"([\u0621-\u064A])\s+([\u064b-\u065f\u0670])")
 
 REASONS = {
     "garbled": "النص المستخرج من هذه الوثيقة قيد المعالجة الفنية والتحقق، ولا يُعرض حتى استكمال مراجعته.",
@@ -52,7 +77,9 @@ def clean_display_text(text: str | None) -> str:
     - MOJ Saudi Riyal custom glyph (U+E900) → «ريال»
     - Word Symbol/Wingdings bullets & dashes → standard «•» / «-»
     - Raw Arabic Presentation Forms → standard Arabic (NFKC, preserving ﷺ ﷻ ﴿ ﴾ ﷲ)
-    - Lossless Lam-Alef transposition («األ»→«الأ», «اإل»→«الإ», «اآل»→«الآ»)
+    - Misspelled/transposed لفظ الجلالة («الهل»/«والهل»/«اهلل»/«االله»/«الّله» → «الله»)
+    - Stray spaces before Arabic diacritics/tanween («ولائيا ًبنظر» → «ولائيًا بنظر»)
+    - Lossless Lam-Alef transposition («األ»→«الأ», «اإل»→«الإ», «اآل»→«الآ», «الالزم»→«اللازم»)
     """
     if not text:
         return ""
@@ -63,8 +90,16 @@ def clean_display_text(text: str | None) -> str:
         s = _WORD_BULLETS.sub("• ", s).replace("\uf02d", "-").replace("\uf020", " ")
     if _PRES_FORMS.search(s):
         s = _PRES_FORMS.sub(lambda m: unicodedata.normalize("NFKC", m.group(0)), s)
-    if "األ" in s or "اإل" in s or "اآل" in s:
-        s = s.replace("األ", "الأ").replace("اإل", "الإ").replace("اآل", "الآ")
+    if "هل" in s or "االله" in s or "الّله" in s:
+        for pat, rep in _ALLAH_FIXES:
+            s = pat.sub(rep, s)
+    if "لاإله" in s:
+        s = s.replace("لاإله", "لا إله")
+    if "األ" in s or "اإل" in s or "اآل" in s or "الالزم" in s:
+        s = s.replace("األ", "الأ").replace("اإل", "الإ").replace("اآل", "الآ").replace("الالزم", "اللازم")
+    if _SPACE_BEFORE_DIAC.search(s):
+        s = _SPACE_BEFORE_TANWEEN_WORD.sub(r"\1\2 ", s)
+        s = _SPACE_BEFORE_DIAC.sub(r"\1\2", s)
     return s
 
 
@@ -88,6 +123,8 @@ def garbled(texts: list[str]) -> bool:
         return True
     glued = [w for w in set(_GLUED_24.findall(nd)) if "ثانيةدقيقة" not in w and "مقدمةتعريفات" not in w]
     if len(glued) >= 4:
+        return True
+    if len(_ALONE_AR_LINE.findall(nd)) >= 16:
         return True
     return False
 

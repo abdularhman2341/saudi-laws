@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}{{ page_title }} · الأنظمة السعودية{% endblock %}
+{% block desc %}المبادئ القضائية العليا والقرارات التوحيدية الصادرة عن المحكمة العليا والمحكمة الإدارية العليا ومدونات ديوان المظالم واللجان شبه القضائية.{% endblock %}
+{% block body %}
+<div class="pagehead"><div class="container">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li>{% if bucket %}<li><a href="/principles">المبادئ العليا</a></li><li aria-current="page">{{ page_title }}</li>{% else %}<li aria-current="page">المبادئ القضائية العليا</li>{% endif %}</ol></nav>
+  <h1>{{ page_title }}</h1>
+  <p class="sub">{{ page_sub }}</p>
+  <nav class="tabs" aria-label="الجهة القضائية">{% for v, t, n in tabs %}<a href="/principles{% if v %}?court={{ v|url }}{% else %}?{% endif %}{% if kind %}&type={{ kind|url }}{% endif %}{% if law %}&law={{ law|url }}{% endif %}{% if year %}&year={{ year|url }}{% endif %}{% if q %}&q={{ q|url }}{% endif %}"{% if bucket == v %} aria-current="true"{% endif %}>{{ t }} <span>{{ n|ar }}</span></a>{% endfor %}</nav>
+</div></div>
+<div class="container listpage">
+<main id="main">
+  <form class="jsearchform" action="/principles" role="search">
+    <div class="filterbox" style="margin-bottom:10px">
+      <label for="pq" class="sr">ابحث في المبادئ القضائية</label>
+      <input id="pq" class="field" name="q" type="search" value="{{ q }}" placeholder="ابحث في القواعد والمبادئ، مثل: الاختصاص الولائي، التقادم، التعويض، الفسخ" enterkeyhint="search">
+      {% if bucket %}<input type="hidden" name="court" value="{{ bucket }}">{% endif %}
+      {% if law %}<input type="hidden" name="law" value="{{ law }}">{% endif %}
+      <button class="btn" type="submit">ابحث</button>
+    </div>
+    <div class="jfacets">
+      {% if pfacets.types %}
+      <label class="jselect-wrap"><span>التصنيف</span>
+        <select name="type" class="jselect" onchange="this.form.submit()">
+          <option value="">كل التصنيفات</option>
+          {% for tp in pfacets.types %}<option value="{{ tp }}"{% if kind == tp %} selected{% endif %}>{{ tp }}</option>{% endfor %}
+        </select>
+      </label>
+      {% endif %}
+      {% if pfacets.years %}
+      <label class="jselect-wrap"><span>السنة</span>
+        <select name="year" class="jselect" onchange="this.form.submit()">
+          <option value="">كل السنوات</option>
+          {% for y in pfacets.years %}<option value="{{ y }}"{% if year == y %} selected{% endif %}>{{ y|ar }} هـ</option>{% endfor %}
+        </select>
+      </label>
+      {% endif %}
+      <noscript><button class="btn sec" type="submit" style="min-height:38px;padding:0 14px;font-size:14px">تطبيق</button></noscript>
+    </div>
+  </form>
+
+  {% set has_filters = bucket or kind or law_title or year or q %}
+  {% if has_filters %}
+  <div class="activefilters" aria-label="التصفية النشطة">
+    <span>النتائج: <strong>{{ filtered_total|ar }}</strong></span>
+    {% if bucket %}<a class="afchip" href="/principles?{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ bucket_labels.get(bucket, bucket) }} <span aria-hidden="true">×</span></a>{% endif %}
+    {% if kind %}<a class="afchip" href="/principles?{% if bucket %}court={{ bucket|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ kind }} <span aria-hidden="true">×</span></a>{% endif %}
+    {% if year %}<a class="afchip" href="/principles?{% if bucket %}court={{ bucket|url }}&{% endif %}{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if q %}q={{ q|url }}{% endif %}">سنة {{ year|ar }} هـ <span aria-hidden="true">×</span></a>{% endif %}
+    {% if law_title %}<a class="afchip" href="/principles?{% if bucket %}court={{ bucket|url }}&{% endif %}{% if kind %}type={{ kind|url }}&{% endif %}{% if year %}year={{ year|url }}&{% endif %}{% if q %}q={{ q|url }}{% endif %}">{{ law_title }} <span aria-hidden="true">×</span></a>{% endif %}
+    {% if q %}<a class="afchip" href="/principles?{% if bucket %}court={{ bucket|url }}&{% endif %}{% if kind %}type={{ kind|url }}&{% endif %}{% if law %}law={{ law|url }}&{% endif %}{% if year %}year={{ year|url }}{% endif %}">«{{ q }}» <span aria-hidden="true">×</span></a>{% endif %}
+    <a class="afclear" href="/principles">مسح الكل</a>
+  </div>
+  {% endif %}
+
+  {% if rows %}
+  <ul class="pcards">
+    {% for p in rows %}
+    <li><a class="pcard" href="/judgment/{{ p.id|url }}">
+      <div class="pcard-top">
+        <span class="pcard-court">{{ p.court }}</span>
+        <span class="pcard-meta">{% if p.case_type %}<span class="jtype">{{ p.case_type }}</span>{% endif %}{% if p.judgment_no %}<span class="jbadge">رقم {{ p.judgment_no|ar }}</span>{% endif %}{% if p.date_hijri %}<span class="jd">{{ p.date_hijri|hijri }}</span>{% endif %}</span>
+      </div>
+      <p class="pcard-rule">{{ (p.principle or p.summary or p.quote or '')|truncate(340, True, '…') }}</p>
+      <div class="pcard-foot">
+        {% if p.law_title %}<span class="jl">استند إلى {{ p|lab }} من {{ p.law_title }}</span>{% else %}<span></span>{% endif %}
+        <span class="pcard-go">عرض النص الكامل ←</span>
+      </div>
+    </a></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <div class="infocard statecard">
+    <h2 style="font-size:21px">لم نجد مبادئ مطابقة لهذه التصفية</h2>
+    <p class="empty" style="margin-top:8px">جرّب كلمات أعمّ أو <a href="/principles">اعرض جميع المبادئ القضائية العليا</a>.</p>
+  </div>
+  {% endif %}
+
+  {% set base = '?court=' ~ (bucket|url) ~ '&type=' ~ (kind|url) ~ '&law=' ~ (law|url) ~ '&year=' ~ (year|url) ~ '&q=' ~ (q|url) %}
+  {% set pages = ((filtered_total - 1) // 25 + 1) if filtered_total else 1 %}
+  <nav class="pager" aria-label="الصفحات">{% if page > 1 %}<a class="btn sec" href="/principles{{ base }}&page={{ page-1 }}" rel="prev">→ الصفحة السابقة</a>{% else %}<span></span>{% endif %}{% if pages > 1 %}<span class="pager-info">صفحة {{ page|ar }} من {{ pages|ar }}</span>{% endif %}{% if page * 25 < filtered_total %}<a class="btn sec" href="/principles{{ base }}&page={{ page+1 }}" rel="next">الصفحة التالية ←</a>{% else %}<span></span>{% endif %}</nav>
+</main>
+<aside class="aside" aria-label="عن المبادئ العليا">
+  <div class="asidebox">
+    <h2>أقسام المبادئ العليا</h2>
+    <ul class="chiplist">
+      <li><a href="/principles?court=supreme"{% if bucket == 'supreme' %} aria-current="true"{% endif %}>المحكمة العليا <small>{{ bcounts.get('supreme', 0)|ar }}</small></a></li>
+      <li><a href="/principles?court=admin_supreme"{% if bucket == 'admin_supreme' %} aria-current="true"{% endif %}>المحكمة الإدارية العليا <small>{{ bcounts.get('admin_supreme', 0)|ar }}</small></a></li>
+      <li><a href="/principles?court=bog"{% if bucket == 'bog' %} aria-current="true"{% endif %}>مبادئ ديوان المظالم <small>{{ bcounts.get('bog', 0)|ar }}</small></a></li>
+      <li><a href="/principles?court=committees"{% if bucket == 'committees' %} aria-current="true"{% endif %}>مبادئ اللجان شبه القضائية <small>{{ bcounts.get('committees', 0)|ar }}</small></a></li>
+    </ul>
+  </div>
+  {% if top_laws %}
+  <div class="asidebox">
+    <h2>الأنظمة الأكثر ارتباطًا بالمبادئ</h2>
+    <ul class="chiplist">{% for t in top_laws %}<li><a href="/principles?law={{ t.law|url }}{% if bucket %}&court={{ bucket|url }}{% endif %}"{% if law == t.law %} aria-current="true"{% endif %}>{{ t.title }} <small>{{ t.n|ar }}</small></a></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+  <div class="asidebox">
+    <h2>بقية الأحكام القضائية</h2>
+    <p>لتصفّح جميع أحكام محاكم الدرجة الأولى والاستئناف وقرارات اللجان كاملةً، انتقل إلى <a href="/judgments">قسم الأحكام المنشورة</a>.</p>
+  </div>
+</aside>
+</div>
+{% endblock %}

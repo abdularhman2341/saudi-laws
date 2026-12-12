@@ -65,8 +65,39 @@ def clean_bog_line(s: str) -> str:
     s = re.sub(r"(?<![0-9])6(?=إس|س)", "", s)
     # Fix ligature-edge «لاإدارية» → «الإدارية», «لاأصل» → «الأصل»
     s = re.sub(r"(?<!\S)لا([إأآ])", r"ال\1", s)
+    s = fix_bog_arabic(s)
     s = re.sub(r"\s+", " ", s).strip()
     return s
+
+
+_BOG_MBA = re.compile(r"مب[\u0640\s]*[\u064b-\u065f]+[\u0640\s]*ا(?![\u0621-\u064A])")
+_BOG_QAILAN = re.compile(r"قائال\s*ً")
+_BOG_PAGE_LINE = re.compile(r"^\s*[0-9٠-٩]{1,6}(?:\s+[0-9٠-٩]{1,4})*\s*$", re.M)
+
+
+def fix_bog_arabic(text: str) -> str:
+    """Fix deterministic BOG Adobe/AxT font ligature bugs across all BOG compendia:
+    - Transposed لفظ الجلالة («الهل»/«والهل»/«بالهل»/«لهل»/«عبدالهل» → «الله»/«والله»/«بالله»/«لله»/«عبدالله»)
+    - Phantom extra alef before hamza («اأن»→«أن», «اإلى»→«إلى», «الاأول»→«الأول», «اآله»→«آله»)
+    - Broken «مبـ ِا» → «ممّا» and «قائال ً» → «قائلًا»
+    - Stray spaces before Arabic combining diacritics/tanween («ولائيا ًبنظر» → «ولائيًا بنظر»)
+    - Stray standalone page-number lines inside judgment text («5 5», «110010»)
+    """
+    if not text:
+        return ""
+    s = text.replace("لاإله", "لا إله")
+    # BOG font emits phantom extra «ا» right before «أ»/«إ»/«آ» (must run BEFORE quality Lam-Alef swap)
+    s = re.sub(r"ا([أإآ])", r"\1", s)
+    # Fix broken «مب َِا» / «مبـ ِا» → «ممّا» and «قائال ً» → «قائلًا»
+    s = _BOG_MBA.sub("ممّا", s)
+    s = _BOG_QAILAN.sub("قائلًا", s)
+    # Apply platform-wide Allah, diacritic-spacing, bullet, and NFKC fixes (+ BOG «لهل»→«لله» ligature)
+    s = re.sub(r"(?<![\u0621-\u064A])لهل(?![\u0621-\u064A])", "لله", s)
+    s = quality.clean_display_text(s)
+    # Strip stray standalone page-number lines
+    s = _BOG_PAGE_LINE.sub("", s)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
 
 
 def extract_bog_pdf(path: Path) -> str:

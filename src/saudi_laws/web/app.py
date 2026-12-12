@@ -311,6 +311,10 @@ class Site:
         c = {r["kind"]: r["n"] for r in self.rows("SELECT kind, count(*) n FROM laws GROUP BY kind")}
         c["articles"] = self.rows("SELECT count(*) n FROM articles")[0]["n"]
         c["precedents"] = self.rows("SELECT count(*) n FROM precedents")[0]["n"]
+        c["principles"] = self.rows(
+            "SELECT count(*) n FROM precedents WHERE court LIKE '%العليا%' OR id LIKE 'sup-%' "
+            "OR id LIKE 'bogsup-%' OR level='مبدأ قضائي' OR (principle IS NOT NULL AND length(principle) > 20)"
+        )[0]["n"]
         return c
 
     @lru_cache(maxsize=1)
@@ -584,6 +588,10 @@ def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset:
     for r in rows:
         if r.get("law_title"):
             r["law_title"] = quality.display_title(r["law_title"])
+        if r.get("summary"):
+            r["summary"] = quality.clean_display_text(r["summary"])
+        if r.get("quote"):
+            r["quote"] = quality.clean_display_text(r["quote"])
     return rows
 
 
@@ -617,6 +625,134 @@ _OLD_COURT = {"التجارية": "تجارية", "العامة": "عامة", "�
               "الجزائية": "جزائية", "الإدارية": "إدارية"}
 _type_counts: dict | None = None
 _jfacets: dict | None = None
+_pcounts: dict | None = None
+
+PRINCIPLE_BUCKETS = {
+    "supreme": "المحكمة العليا",
+    "admin_supreme": "المحكمة الإدارية العليا",
+    "bog": "مبادئ ديوان المظالم",
+    "committees": "مبادئ اللجان شبه القضائية",
+}
+PRINCIPLE_SUBS = {
+    "": "المبادئ القضائية العليا والقرارات التوحيدية الصادرة عن المحكمة العليا والمحكمة الإدارية العليا ومدونات ديوان المظالم واللجان شبه القضائية.",
+    "supreme": "المبادئ والقرارات الصادرة عن المحكمة العليا والهيئة الدائمة في المملكة العربية السعودية.",
+    "admin_supreme": "المبادئ القضائية التي قررتها المحكمة الإدارية العليا بديوان المظالم في القضاء الإداري.",
+    "bog": "المبادئ القضائية المستخلصة من مدونات الأحكام بديوان المظالم.",
+    "committees": "مدونات المبادئ القضائية الصادرة عن اللجان المصرفية والتمويلية واللجان التأمينية.",
+}
+
+
+def _principle_bucket_sql(bucket: str) -> str:
+    if bucket == "supreme":
+        return "(p.id LIKE 'sup-%' OR (p.court LIKE '%المحكمة العليا%' AND p.court NOT LIKE '%الإدارية%'))"
+    if bucket == "admin_supreme":
+        return "(p.id LIKE 'bogsup-%' OR p.court LIKE '%الإدارية العليا%')"
+    if bucket == "bog":
+        return "(p.id LIKE 'bog-%' AND p.principle IS NOT NULL AND length(p.principle) > 20)"
+    if bucket == "committees":
+        return "((p.id LIKE 'bfc-%' OR p.id LIKE 'idc-%') AND (p.level='مبدأ قضائي' OR (p.principle IS NOT NULL AND length(p.principle) > 20)))"
+    return (
+        "(p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' OR p.court LIKE '%العليا%' "
+        "OR p.level='مبدأ قضائي' OR (p.principle IS NOT NULL AND length(p.principle) > 20))"
+    )
+
+
+def principle_bucket_counts() -> dict[str, int]:
+    global _pcounts
+    if _pcounts is None:
+        _pcounts = {
+            b: SITE.rows(f"SELECT count(*) n FROM precedents p WHERE {_principle_bucket_sql(b)}")[0]["n"]
+            for b in ("", "supreme", "admin_supreme", "bog", "committees")
+        }
+    return _pcounts
+
+
+async def principles_index(request: Request):
+    bucket = request.query_params.get("court", "").strip()
+    if bucket not in PRINCIPLE_BUCKETS:
+        bucket = ""
+    kind = request.query_params.get("type", "").strip()
+    if kind not in CASE_TYPES:
+        kind = ""
+    law = request.query_params.get("law", "").strip()
+    year = request.query_params.get("year", "").strip()[:4]
+    q = request.query_params.get("q", "").strip()[:100]
+    page = max(1, int(request.query_params.get("page", "1") or 1))
+
+    args: list = []
+    lawf = ""
+    where = f" WHERE {_principle_bucket_sql(bucket)}"
+    if law:
+        lawf = " AND law=?"
+        args.append(law)
+        where += " AND c.law IS NOT NULL"
+    if kind:
+        where += " AND p.case_type=?"
+        args.append(kind)
+    if year and re.fullmatch(r"1[34]\d\d", year):
+        where += " AND p.date_hijri LIKE ?"
+        args.append(f"{year}%")
+    if q:
+        where += " AND (p.principle LIKE ? OR p.summary LIKE ? OR p.id IN (SELECT precedent FROM precedent_cites WHERE quote LIKE ?))"
+        args += [f"%{q}%", f"%{q}%", f"%{q}%"]
+
+    join = f"""LEFT JOIN (SELECT precedent, min(rowid) AS rid FROM precedent_cites WHERE 1=1{lawf} GROUP BY precedent) fc ON fc.precedent=p.id
+               LEFT JOIN precedent_cites c ON c.rowid=fc.rid"""
+    filtered_total = SITE.rows(f"SELECT count(*) n FROM precedents p {join}{where}", tuple(args))[0]["n"]
+    rows = SITE.rows(
+        f"""SELECT p.id, p.court, p.case_type, p.level, p.judgment_no, p.principle, p.summary, p.date_hijri,
+                   c.law, c.num, c.quote, l.title AS law_title, a.label
+            FROM precedents p {join}
+            LEFT JOIN laws l ON l.slug=c.law
+            LEFT JOIN articles a ON a.law=c.law AND a.num=c.num
+            {where}
+            ORDER BY CASE WHEN p.id LIKE 'sup-%' OR p.id LIKE 'bogsup-%' THEN 0
+                          WHEN p.court LIKE '%العليا%' THEN 1 ELSE 2 END,
+                     p.date_hijri DESC, p.id
+            LIMIT 25 OFFSET ?""",
+        (*args, (page - 1) * 25),
+    )
+    for r in rows:
+        if r.get("law_title"):
+            r["law_title"] = quality.display_title(r["law_title"])
+        if r.get("summary"):
+            r["summary"] = quality.clean_display_text(r["summary"])
+        if r.get("quote"):
+            r["quote"] = quality.clean_display_text(r["quote"])
+        if r.get("principle"):
+            r["principle"] = quality.clean_display_text(r["principle"])
+        if r.get("summary"):
+            r["summary"] = quality.clean_display_text(r["summary"])
+
+    bcounts = principle_bucket_counts()
+    tabs = [("", "كل المبادئ العليا", bcounts.get("", 0))] + [
+        (b, PRINCIPLE_BUCKETS[b], bcounts[b]) for b in ("supreme", "admin_supreme", "bog", "committees") if bcounts.get(b)
+    ]
+    base_sql = _principle_bucket_sql(bucket)
+    pfacets = {
+        "types": [r["case_type"] for r in SITE.rows(
+            f"SELECT case_type, count(*) n FROM precedents p WHERE {base_sql} AND case_type IS NOT NULL GROUP BY case_type ORDER BY n DESC"
+        )],
+        "years": [r["y"] for r in SITE.rows(
+            f"SELECT substr(date_hijri,1,4) y, count(*) n FROM precedents p WHERE {base_sql} AND date_hijri GLOB '1[34][0-9][0-9]*' GROUP BY y ORDER BY y DESC LIMIT 20"
+        )],
+    }
+    top_laws = SITE.rows(
+        f"""SELECT c.law, l.title, count(DISTINCT c.precedent) n
+            FROM precedent_cites c JOIN precedents p ON p.id=c.precedent JOIN laws l ON l.slug=c.law
+            WHERE {base_sql}
+            GROUP BY c.law ORDER BY n DESC LIMIT 8"""
+    )
+    for tl in top_laws:
+        tl["title"] = quality.display_title(tl["title"])
+    law_title = next((t["title"] for t in SITE.titles() if t["slug"] == law), "") if law else ""
+    page_title = PRINCIPLE_BUCKETS[bucket] if bucket else "المبادئ القضائية العليا"
+    return render(
+        request, "principles.html", rows=rows, filtered_total=filtered_total, bucket=bucket,
+        bucket_labels=PRINCIPLE_BUCKETS, bcounts=bcounts, tabs=tabs, pfacets=pfacets,
+        kind=kind, law=law, law_title=law_title, year=year, q=q, page=page, top_laws=top_laws,
+        page_title=page_title, page_sub=PRINCIPLE_SUBS[bucket], nav="principles",
+    )
 
 
 def case_type_counts() -> dict[str, int]:
@@ -1180,6 +1316,18 @@ def judgment_header(p: dict) -> list[str]:
 def _judgment_source(p: dict) -> dict:
     pid = p.get("id") or ""
     url = p.get("source_url") or ""
+    if pid.startswith("bogsup-"):
+        return {
+            "org": "المحكمة الإدارية العليا — ديوان المظالم",
+            "btn": "المدونة في بوابة ديوان المظالم",
+            "desc": "مجموعة مبادئ المحكمة الإدارية العليا بديوان المظالم",
+        }
+    if pid.startswith("sup-"):
+        return {
+            "org": "المحكمة العليا",
+            "btn": "المصدر الرسمي في وزارة العدل",
+            "desc": "مجموعة المبادئ والقرارات الصادرة عن المحكمة العليا",
+        }
     if pid.startswith("bog-") or "bog.gov.sa" in url:
         return {
             "org": "ديوان المظالم",
@@ -1578,7 +1726,7 @@ async def robots(request: Request):
 
 async def sitemap(request: Request):
     base = os.environ.get("SITE_URL", "").rstrip("/") or str(request.base_url).rstrip("/")
-    urls = [f"{base}/", f"{base}/laws", f"{base}/connect", f"{base}/about"]
+    urls = [f"{base}/", f"{base}/laws", f"{base}/principles", f"{base}/judgments", f"{base}/connect", f"{base}/about"]
     urls += [f"{base}/law/{quote(t['slug'])}" for t in SITE.titles()]
     body = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     body += "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
@@ -1600,6 +1748,7 @@ def web_routes() -> list:
         Route("/api/article/{slug}/{num}", api_article_preview),
         Route("/api/suggest", api_suggest),
         Route("/judgment/{pid}", judgment_page), Route("/judgment/{pid}/download", judgment_download), Route("/judgment/{pid}/word", judgment_word), Route("/judgments", judgments_index),
+        Route("/principles", principles_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
         Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),
@@ -1609,9 +1758,10 @@ def web_routes() -> list:
 
 def create_app():
     """The site and the MCP endpoint (/mcp) in one Starlette app."""
-    global SITE, _type_counts, _jfacets
+    global SITE, _type_counts, _jfacets, _pcounts
     _type_counts = None
     _jfacets = None
+    _pcounts = None
     from mcp.server.transport_security import TransportSecuritySettings
 
     from .. import mcp_server

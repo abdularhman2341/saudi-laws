@@ -598,13 +598,21 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
     good_pdf = "تاريخ صدور القرار 1447/01/12هـ الموافق 2025/07/07م " + ("الدائرة الاستئنافية الأولى لمخالفات ومنازعات ضريبة الدخل " * 10)
     assert is_clean_committee_text(good_pdf)
 
-    # 1b. Platform-wide clean_display_text & upgraded quality.garbled
+    # 1b. Platform-wide clean_display_text & upgraded quality.garbled & BOG Allah/ligature fixes
     from saudi_laws import quality as qmod
+    from saudi_laws import bog as bogmod
     assert qmod.clean_display_text("ألفان \ue900 سعودي") == "ألفان ريال سعودي"
     assert qmod.clean_display_text("الباب األول واإلجراءات واآلخر") == "الباب الأول والإجراءات والآخر"
     assert qmod.display_title("ﻗﺮار وزير الطاقة رﻗﻢ (15)") == "قرار وزير الطاقة رقم (15)"
     assert qmod.garbled(["ةيذيفنتلا ةحئاللا تايعمجلا ماظن عئاقولا بابسألا"])
     assert not qmod.garbled(["المادة الأولى: يسمى هذا النظام نظام المعاملات المدنية."])
+    bog_fixed = bogmod.fix_bog_arabic(
+        "لذلك حكمت الدائرة بعدم إدانة المتهم مبـ ِا نسب إليه اإلى اأن والهل الموفق وصلى الهل وسلم على نبينا محمد واآله."
+    )
+    assert "والله الموفق وصلى الله وسلم" in bog_fixed
+    assert "ممّا نسب إليه" in bog_fixed
+    assert "إلى أن" in bog_fixed and "وآله" in bog_fixed
+    assert "الهل" not in bog_fixed and "اإلى" not in bog_fixed
 
     # 2. Agreement region classification
     assert agreement_region("treaty-arab-abc", "اتفاقية الرياض العربية للتعاون القضائي") == "arab"
@@ -651,6 +659,9 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
             assert "/law/treaty-arab-1" in h_arab and "/law/agr-ghana" not in h_arab
             h_gcc = c.get("/laws?kind=agreement&region=gcc").text
             assert "/law/treaty-gcc-1" in h_gcc and "/law/treaty-arab-1" not in h_gcc
+            # Supreme Judicial Principles dedicated section (/principles)
+            r_prin = c.get("/principles")
+            assert r_prin.status_code == 200 and "المبادئ القضائية العليا" in r_prin.text
     finally:
         if old_db is not None:
             os.environ["SAUDI_LAWS_DB"] = old_db

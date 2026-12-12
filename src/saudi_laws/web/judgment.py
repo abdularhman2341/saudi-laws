@@ -14,25 +14,46 @@ import re
 from ..normalize import search_key
 
 
-_HEAD = re.compile(r"^[\s.ـ\-–:]*(المرافعة|الوقائع|الأسباب|أسباب الحكم|الحكم|نص الحكم|منطوق الحكم)\s*(?:[:：]\s*(.*)|)$")
+_HEAD = re.compile(
+    r"^[\s.ـ\-–:]*(المرافعة|الوقائع|وقائع الدعوى|الوقائع والإجراءات|ملخص الدعوى|ملخص الوقائع|إجراءات الدعوى|"
+    r"الأسباب|أسباب الحكم|أسباب القرار|حيثيات القرار|التسبيب|"
+    r"الحكم|نص الحكم|منطوق الحكم|منطوق القرار|نص القرار|قرار الدائرة|قرار اللجنة)\s*(?:[:：]\s*(.*)|)$"
+)
 _INLINE_HEAD = re.compile(
-    r"(?<=[\s.،؛:])(المرافعة|الوقائع|الأسباب|أسباب الحكم|نص الحكم|منطوق الحكم)\s*[:：]"
+    r"(?<=[\s.،؛:])(المرافعة|الوقائع|وقائع الدعوى|ملخص الدعوى|الأسباب|أسباب الحكم|أسباب القرار|"
+    r"نص الحكم|منطوق الحكم|منطوق القرار|نص القرار|قرار اللجنة)\s*[:：]"
     r"|(?<=[.])\s*(الحكم)\s*[:：]"
 )
 _INLINE_SESSION = re.compile(
     r"(?<=التوفيق[\s.])\s*(?=وفي جلسة\b|فلدي\s*أنا\b|ففي هذا اليوم\b)"
     r"|(?<=[\s.])(?=وفي جلسة أخرى\b)"
 )
+_LONG_PARA_SPLIT = re.compile(
+    r"(?<=[.؛؟])\s+(?=(?:وحيث إن|وبما أن|ولما كان|ولما كانت|كما أن|وعليه\s+فإن|وبناءً\s+على|واستنادًا\s+إلى|"
+    r"وفي\s+جلسة|ومن\s+حيث\s+إن|أولًا\s*[:\-]|ثانيًا\s*[:\-]|ثالثًا\s*[:\-]|رابعًا\s*[:\-]|أولا\s*[:\-]|ثانيا\s*[:\-]|ثالثا\s*[:\-]))"
+)
 _LABEL = re.compile(r"^([^:：]{2,25})\s*[:：]\s*(.*)$")
 
 _SEC_SLUGS = {
     "المرافعة": "facts",
     "الوقائع": "facts",
+    "وقائع الدعوى": "facts",
+    "الوقائع والإجراءات": "facts",
+    "ملخص الدعوى": "facts",
+    "ملخص الوقائع": "facts",
+    "إجراءات الدعوى": "facts",
     "الأسباب": "reasons",
     "أسباب الحكم": "reasons",
+    "أسباب القرار": "reasons",
+    "حيثيات القرار": "reasons",
+    "التسبيب": "reasons",
     "الحكم": "ruling",
     "نص الحكم": "ruling",
     "منطوق الحكم": "ruling",
+    "منطوق القرار": "ruling",
+    "نص القرار": "ruling",
+    "قرار الدائرة": "ruling",
+    "قرار اللجنة": "ruling",
 }
 
 
@@ -58,12 +79,24 @@ def _split_inline(line: str) -> list[str]:
     if tail:
         chunks.append(tail)
 
-    # 2. Split very long narrative paragraphs at court-session transitions
+    # 2. Split very long narrative paragraphs at court-session transitions & natural Arabic legal breaks
     out: list[str] = []
     for chunk in chunks:
         if len(chunk) > 350:
             parts = [p.strip() for p in _INLINE_SESSION.split(chunk) if p.strip()]
-            out.extend(parts)
+            for pt in parts:
+                if len(pt) > 520:
+                    subparts = [sp.strip() for sp in _LONG_PARA_SPLIT.split(pt) if sp.strip()]
+                    # Merge very tiny fragments (<120 chars) back into previous paragraph so text stays rhythmic
+                    merged: list[str] = []
+                    for sp in subparts:
+                        if merged and len(sp) < 120 and len(merged[-1]) < 480:
+                            merged[-1] += " " + sp
+                        else:
+                            merged.append(sp)
+                    out.extend(merged)
+                else:
+                    out.append(pt)
         else:
             out.append(chunk)
     return out
