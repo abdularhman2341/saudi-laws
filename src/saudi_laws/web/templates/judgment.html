@@ -14,6 +14,12 @@
     {% if dk.noun == 'حكم' %}<div><dt>الاستئناف</dt><dd>{% if p.appeal_only %}حكم استئناف{% elif p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>{% elif p.level %}<div><dt>الدرجة</dt><dd>{{ p.level }}</dd></div>{% endif %}
     <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }}</a>{% else %}{{ src.org }}{% endif %}</dd></div>
   </dl>
+  {% if pdf_warning %}
+  <div class="state warn" role="note" style="margin-top:12px;justify-content:space-between;flex-wrap:wrap;align-items:center">
+    <span><strong>تنبيه على الاستخراج الآلي:</strong> استُخرج هذا النص آليًا من ملف PDF الأصلي لدى {{ src.org }}، وقد تظهر فيه بعض الحروف الساقطة أو المتبدّلة بسبب ترميز خط الملف الأصلي. للتحقق من النص الدقيق، راجع الملف الرسمي.</span>
+    {% if p.portal_url or p.source_url %}<a class="btn sec" href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank" style="min-height:36px;padding:0 14px;font-size:14px;white-space:nowrap">افتح ملف PDF الرسمي ↗</a>{% endif %}
+  </div>
+  {% endif %}
   {% if deduped %}<p class="state" style="margin-top:12px">أُزيل تكرار وارد في نص المصدر لتسهيل القراءة، والنص الأصلي متاح في رابط المصدر.</p>{% endif %}
   {% if p.listed_as %}<p class="lawmeta jlisted">تعرضه منصة وزارة العدل تحت «{{ p.listed_as }}»، ونص الحكم نفسه يدل على أنه قضية {{ p.case_type }}، فصنّفناه بحسب نصه.</p>{% endif %}
 </div></div>

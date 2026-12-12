@@ -47,7 +47,12 @@ class RateLimitMiddleware:
         if scope["type"] != "http" or scope["path"].startswith("/static/") or scope["path"] == "/healthz":
             return await self.app(scope, receive, send)
         path, method = scope["path"], scope["method"]
-        bucket = "mcp" if path.startswith("/mcp") else ("post" if method == "POST" else "page")
+        if path.startswith("/mcp"):
+            bucket = "mcp"
+        elif method == "POST" and path not in ("/admin/inbox/status", "/admin/inbox/logout"):
+            bucket = "post"
+        else:
+            bucket = "page"
         cap, rate = LIMITS[bucket]
         if not self._take((self._ip(scope), bucket), cap, rate):
             if bucket == "mcp":

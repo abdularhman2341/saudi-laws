@@ -729,6 +729,122 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
             os.environ["SAUDI_LAWS_DB"] = old_db
 
 
+def test_gstc_homepage_exclusion_and_pdf_warning(tmp_path):
+    import os, zlib
+    from saudi_laws import quality as qmod
+    from saudi_laws.store import SCHEMA
+    from saudi_laws.web.app import create_app
+
+    # 1. Precision checks on precedent_ocr_warning
+    assert qmod.precedent_ocr_warning("بصتتفته وكيلا عن ال تتركة المستأنفة على قرار الدائرة الثانية للفصتتل في مخالفات")
+    assert qmod.precedent_ocr_warning("هوية وننية رقم 12345 تقدم بالاعتراض على الربن الضريبي لعام 2025م الصادر عن الهيئة")
+    assert not qmod.precedent_ocr_warning(
+        "الوقائع: تقدم المدعي محمد بن يحيى ال رفيع بدعوى تجارية ضد الشركة المدعى عليها وفق المادة الأولى من النظام، أ- الطلب الأول، ب- الطلب الثاني."
+    )
+
+    # 2. Homepage excludes GSTC even when GSTC has a newer Hijri date; judgment page shows PDF notice + official PDF button
+    db_path = tmp_path / "gstc_warn.db"
+    db = sqlite3.connect(db_path)
+    db.executescript(SCHEMA)
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("gstc-bad-1", "الدائرة الاستئنافية لمخالفات ومنازعات ضريبة الدخل", "1", "Z-2026-1", "1448-06-23",
+                "الأمانة العامة للجان الزكوية والضريبية والجمركية", None,
+                "الوقائع بصتتفته وكيلا عن ال تتركة المستأنفة على قرار الدائرة الثانية للفصتتل.",
+                "https://gstc.gov.sa/Z-2026-1.pdf", "زكوية وضريبية", None, "استئناف"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("gstc-bad-1", None, None,
+                zlib.compress("الوقائع: بصتتفته وكيلا عن ال تتركة المستأنفة على قرار الدائرة الثانية للفصتتل في مخالفات ضريبة الدخل.".encode()),
+                zlib.compress(b"")))
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-clean-1", "المحكمة التجارية - الرياض", "2", "2", "1446-05-01", "وزارة العدل", None,
+                "تتلخص وقائع الدعوى في مطالبة بمستحقات عقد توريد تجاري.",
+                "https://laws.moj.gov.sa/2", "تجارية", None, "ابتدائي"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("moj-clean-1", "1", "2",
+                zlib.compress("الوقائع:\nتقدم المدعي بدعوى مطالبة بمستحقات عقد توريد تجاري.\nالأسباب:\nثبت استحقاق المدعي.".encode()),
+                zlib.compress(b"")))
+    db.commit()
+    db.close()
+
+    old_db = os.environ.get("SAUDI_LAWS_DB")
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c:
+            h_home = c.get("/").text
+            assert "/judgment/moj-clean-1" in h_home
+            assert "/judgment/gstc-bad-1" not in h_home
+
+            h_gstc = c.get("/judgment/gstc-bad-1").text
+            assert "تنبيه على الاستخراج الآلي" in h_gstc
+            assert "افتح ملف PDF الرسمي" in h_gstc
+            assert "https://gstc.gov.sa/Z-2026-1.pdf" in h_gstc
+
+            h_moj = c.get("/judgment/moj-clean-1").text
+            assert "تنبيه على الاستخراج الآلي" not in h_moj
+
+            h_list = c.get("/judgments?source=gstc").text
+            assert "/judgment/gstc-bad-1" in h_list and "استخراج PDF" in h_list
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+
+def test_admin_inbox_auth_and_workflow(client, tmp_path, monkeypatch):
+    monkeypatch.setenv("SAUDI_LAWS_INBOX", str(tmp_path / "inbox"))
+    monkeypatch.delenv("ADMIN_TOKEN", raising=False)
+
+    # Disabled (404) when ADMIN_TOKEN is not configured
+    assert client.get("/admin/inbox").status_code == 404
+    assert "Disallow: /admin/" in client.get("/robots.txt").text
+
+    # Submit a report and a contribution with attachment
+    r_rep = client.post("/report", data={"law": "labor-law", "num": "77", "type": "text", "details": "يوجد خطأ مطبعي في الفقرة الثانية.", "email": "u@example.com"})
+    assert r_rep.status_code == 200
+    r_con = client.post("/contribute", data={"type": "judgment", "text": "مساهمة بحكم قضائي منشور."}, files={"file": ("sample.txt", b"hello-legal", "text/plain")})
+    assert r_con.status_code == 200
+
+    # Enable ADMIN_TOKEN
+    monkeypatch.setenv("ADMIN_TOKEN", "s3cr3t-admin-pass")
+    r_login_page = client.get("/admin/inbox")
+    assert r_login_page.status_code == 200
+    assert "تسجيل الدخول للإدارة" in r_login_page.text
+    assert r_login_page.headers.get("x-robots-tag") == "noindex, nofollow"
+    assert "يوجد خطأ مطبعي" not in r_login_page.text
+
+    # Wrong token rejected
+    r_bad = client.post("/admin/inbox", data={"token": "wrong"})
+    assert r_bad.status_code == 200 and "رمز الإدارة غير صحيح" in r_bad.text
+
+    # Correct token sets HttpOnly cookie and unlocks inbox
+    r_ok = client.post("/admin/inbox", data={"token": "s3cr3t-admin-pass"}, follow_redirects=False)
+    assert r_ok.status_code == 303 and "sl_admin=" in r_ok.headers.get("set-cookie", "")
+
+    h_inbox = client.get("/admin/inbox").text
+    assert "يوجد خطأ مطبعي في الفقرة الثانية" in h_inbox
+    assert "مساهمة بحكم قضائي منشور" in h_inbox
+    assert "/admin/inbox/file/" in h_inbox
+
+    # Download attached file & block path traversal
+    import re as _re
+    m = _re.search(r'href="(/admin/inbox/file/[^"]+)"', h_inbox)
+    assert m is not None
+    r_dl = client.get(m.group(1))
+    assert r_dl.status_code == 200 and r_dl.content == b"hello-legal"
+    assert client.get("/admin/inbox/file/..%2Finbox.db").status_code == 404
+
+    # Mark item #1 as done
+    r_done = client.post("/admin/inbox/status", data={"id": "1", "status": "done", "tab": "new"}, follow_redirects=False)
+    assert r_done.status_code == 303
+    assert "يوجد خطأ مطبعي" not in client.get("/admin/inbox?tab=new").text
+    assert "يوجد خطأ مطبعي" in client.get("/admin/inbox?tab=done").text
+
+    # Logout clears cookie
+    r_out = client.post("/admin/inbox/logout", follow_redirects=False)
+    assert r_out.status_code == 303
+    assert "تسجيل الدخول للإدارة" in client.get("/admin/inbox").text
+
+
+
 
 
 

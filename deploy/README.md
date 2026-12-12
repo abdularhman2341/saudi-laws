@@ -17,5 +17,10 @@ pip install -e . && saudi-laws build && saudi-laws-web --port 8000
 ```
 MCP على `http://localhost:8000/mcp`.
 
-## القائمة الأسبوعية للبلاغات
+## استلام البلاغات والمساهمات (3 خيارات جاهزة)
+1. **صفحة إدارة محمية مباشرة في الموقع (الأسرع)**: أضف متغير البيئة `ADMIN_TOKEN` بكلمة سر قوية في Render (Environment)، ثم افتح `https://<your-domain>/admin/inbox` لقراءة البلاغات والمساهمات والمرفقات وعبارات البحث بلا نتائج وتأشير ما تمت مراجعته. (بدون `ADMIN_TOKEN` تُغلق الصفحة تلقائيًا برمز 404).
+2. **الإرسال الفوري للبريد الإلكتروني (Gmail أو غيره)**: اضبط `SMTP_HOST` (مثل `smtp.gmail.com`)، `SMTP_PORT` (`587` أو `465`)، `SMTP_USER`، `SMTP_PASS` (كلمة مرور التطبيق)، و`REPORT_TO`.
+3. **إشعار فوري عبر Webhook (Discord / Slack / n8n / Make)**: أضف `REPORT_WEBHOOK_URL` ليصل إشعار فوري مع كل بلاغ أو مساهمة.
+
+## القائمة الأسبوعية للبلاغات (سطر الأوامر)
 `python -c "from saudi_laws.web.inbox import weekly_list; print(weekly_list())"` مع `SAUDI_LAWS_INBOX` يشير لمجلد البلاغات.

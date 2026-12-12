@@ -66,6 +66,39 @@ _ALLAH_FIXES: tuple[tuple[re.Pattern, str], ...] = (
 _SPACE_BEFORE_TANWEEN_WORD = re.compile(r"([\u0621-\u064A])\s+([\u064b-\u064d])(?=[\u0621-\u064A])")
 _SPACE_BEFORE_DIAC = re.compile(r"([\u0621-\u064A])\s+([\u064b-\u065f\u0670])")
 
+# Precision detectors for dropped-letter / font-substitution PDF extraction artifacts in precedents
+# (notably GSTC and legacy scanned PDFs), tuned for zero false positives on clean MOJ/BOG/Supreme texts.
+_PDF_MID_SINGLE = re.compile(r"[\u0621-\u064A]{2,}\s+(?![وأبجدمهسصع]\s)[\u0621-\u064A]\s+[\u0621-\u064A]{2,}")
+_PDF_SPLIT_TA = re.compile(r"[\u0621-\u064A]\s+ة(?:\s|$|[،.؛:])")
+_PDF_GSTC_TATWEEL = re.compile(
+    r"تتت|بصت+فت|للفصت+ل|الاستت+ئن|ال\s+ت+رك[ةه]|ال\s+ت+ركات|المستت+أنف|الصت+ادر|بمت+وجب|"
+    r"المختصت+ة|المتت+علق|الضت+ريب|الفصت+ل|الشركت+ة|الدائرت+ة|اللجنت+ة|الوكالت+ة|المحامات+ة|"
+    r"قضت+ت|حكمت+ت|رفضت+ت|تأييت+د|الطعنت+ت"
+)
+_PDF_TA_NUN = re.compile(
+    r"هوية\s+وننية|الربن\s+الضريب|الربن\s+الزكو|الربن\b|بربن\b|منالبة|بنلان|النرف\b|نرفي\b|نلب\s+المدع|الوننية\b"
+)
+_PDF_OCR_GARBAGE = re.compile(r"[¡¿¬]|الجلضة|مض¡?وؤلية")
+
+
+def precedent_ocr_warning(text: str | None) -> bool:
+    """Return True when extracted precedent text shows dropped letters or PDF font substitution."""
+    if not text or len(text) < 40:
+        return False
+    s = text[:6000].translate(_DIAC_STRIP)
+    short = len(s) < 450
+    if len(_PDF_GSTC_TATWEEL.findall(s)) >= (1 if short else 2):
+        return True
+    if len(_PDF_TA_NUN.findall(s)) >= (1 if short else 2):
+        return True
+    if len(_PDF_SPLIT_TA.findall(s)) >= (1 if short else 2):
+        return True
+    if len(_PDF_MID_SINGLE.findall(s)) >= (2 if short else 4):
+        return True
+    if len(_PDF_OCR_GARBAGE.findall(s)) >= 2:
+        return True
+    return False
+
 REASONS = {
     "garbled": "النص المستخرج من هذه الوثيقة قيد المعالجة الفنية والتحقق، ولا يُعرض حتى استكمال مراجعته.",
     "placeholder": "تخضع هذه الوثيقة للتحقق من بياناتها ونصها قبل إتاحتها للعرض.",

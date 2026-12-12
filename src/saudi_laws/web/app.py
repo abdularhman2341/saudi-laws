@@ -16,6 +16,8 @@ from __future__ import annotations
 import argparse
 import datetime
 import difflib
+import hashlib
+import hmac
 import json
 import os
 import re
@@ -539,14 +541,17 @@ async def home(request: Request):
     by_slug = {t["slug"]: t for t in SITE.titles() if not t.get("withheld")}
     basic_laws = [dict(by_slug[s], order_tag=BASIC_LAW_META[s]) for s in BASIC_LAW_ORDER if s in by_slug]
     quick_laws = [by_slug[s] for s in _CORE_SLUGS if s in by_slug]
-    return render(request, "home.html", recent=recent_judgments(6), basic_laws=basic_laws, quick_laws=quick_laws)
+    return render(request, "home.html", recent=recent_judgments(6, exclude_gstc=True), basic_laws=basic_laws, quick_laws=quick_laws)
 
 
 def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = "",
-                     year: str = "", city: str = "", appeal: bool = False, source: str = "") -> tuple[str, str, list]:
+                     year: str = "", city: str = "", appeal: bool = False, source: str = "",
+                     exclude_gstc: bool = False) -> tuple[str, str, list]:
     args: list = []
     lawf = ""
     where = " WHERE 1=1"
+    if exclude_gstc:
+        where += " AND p.id NOT LIKE 'gstc-%'"
     if law:
         lawf = " AND law=?"
         where += " AND p.id IN (SELECT precedent FROM precedent_cites WHERE law=?)"
@@ -577,9 +582,10 @@ def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = ""
 
 
 def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset: int = 0,
-                     level: str = "", year: str = "", city: str = "", appeal: bool = False, source: str = "") -> list[dict]:
+                     level: str = "", year: str = "", city: str = "", appeal: bool = False, source: str = "",
+                     exclude_gstc: bool = False) -> list[dict]:
     """Newest judgments, each with the first article it cites (if any), level, appeal flag, and opening facts."""
-    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source)
+    lawf, where, args = _judgments_where(kind, law, q, level, year, city, appeal, source, exclude_gstc=exclude_gstc)
     sql = f"""WITH page_p AS (
                   SELECT p.id, p.court, p.case_type, p.level, p.summary, p.date_hijri
                   FROM precedents p
@@ -604,6 +610,7 @@ def recent_judgments(n: int, kind: str = "", law: str = "", q: str = "", offset:
             r["summary"] = quality.clean_display_text(r["summary"])
         if r.get("quote"):
             r["quote"] = quality.clean_display_text(r["quote"])
+        r["pdf_warning"] = quality.precedent_ocr_warning(r.get("summary") or "")
     return rows
 
 
@@ -1512,9 +1519,11 @@ async def judgment_page(request: Request):
     related = _related_judgments(p["id"], p["cites"])
     copy_body = jud.clean_text(p["judgment_text"]) if p.get("judgment_text") else ""
     copy_appeal = jud.clean_text(p["appeal_text"]) if p.get("appeal_text") else ""
+    pdf_warning = quality.precedent_ocr_warning(p.get("judgment_text") or p.get("summary") or "")
     return render(request, "judgment.html", p=p, dk=_judgment_doc_kind(p), copy_head="\n".join(judgment_header(p)),
-                  copy_body=copy_body, copy_appeal=copy_appeal, deduped=deduped, src=_judgment_source(p),
-                  sections=secs, cite_groups=list(cite_groups_map.values()), related=related, nav="judgments")
+                  copy_body=copy_body, copy_appeal=copy_appeal, deduped=deduped, pdf_warning=pdf_warning,
+                  src=_judgment_source(p), sections=secs, cite_groups=list(cite_groups_map.values()),
+                  related=related, nav="judgments")
 
 
 async def api_article_preview(request: Request):
@@ -1779,11 +1788,108 @@ async def contribute(request: Request):
     return render(request, "contribute.html", form={}, cache=0)
 
 
+# ---------- admin inbox (token-protected) ----------
+
+_ADMIN_COOKIE = "sl_admin"
+
+
+def _admin_expected() -> str:
+    return os.environ.get("ADMIN_TOKEN", "").strip()
+
+
+def _admin_sig(token: str) -> str:
+    return hmac.new(token.encode("utf-8"), b"saudi-laws-admin-v1", hashlib.sha256).hexdigest()
+
+
+def _admin_authed(request: Request, token: str) -> bool:
+    cookie = request.cookies.get(_ADMIN_COOKIE, "")
+    if cookie and hmac.compare_digest(cookie, _admin_sig(token)):
+        return True
+    auth = request.headers.get("authorization", "")
+    if auth.lower().startswith("bearer ") and hmac.compare_digest(auth[7:].strip(), token):
+        return True
+    return False
+
+
+def _noindex(resp: Response) -> Response:
+    resp.headers["Cache-Control"] = "no-store"
+    resp.headers["X-Robots-Tag"] = "noindex, nofollow"
+    return resp
+
+
+async def admin_inbox(request: Request):
+    token = _admin_expected()
+    if not token:
+        return not_found(request, "الصفحة")
+    if request.method == "POST":
+        form = await request.form()
+        cand = str(form.get("token", "")).strip()
+        if cand and hmac.compare_digest(cand, token):
+            resp = RedirectResponse("/admin/inbox", status_code=303)
+            secure = request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https"
+            resp.set_cookie(_ADMIN_COOKIE, _admin_sig(token), httponly=True, samesite="lax", secure=secure, max_age=86400 * 14)
+            return _noindex(resp)
+        return _noindex(render(request, "admin_inbox.html", authed=False, error="رمز الإدارة غير صحيح.", cache=0))
+    if not _admin_authed(request, token):
+        return _noindex(render(request, "admin_inbox.html", authed=False, error="", cache=0))
+    tab = request.query_params.get("tab", "new").strip()
+    if tab not in ("new", "done", "all", "misses"):
+        tab = "new"
+    icounts = inbox.counts()
+    items = [] if tab == "misses" else inbox.list_items(status=tab)
+    misses = inbox.list_misses() if tab == "misses" else []
+    return _noindex(render(request, "admin_inbox.html", authed=True, tab=tab, icounts=icounts, items=items, misses=misses, cache=0))
+
+
+async def admin_inbox_status(request: Request):
+    token = _admin_expected()
+    if not token:
+        return not_found(request, "الصفحة")
+    if not _admin_authed(request, token):
+        return _noindex(RedirectResponse("/admin/inbox", status_code=303))
+    form = await request.form()
+    try:
+        item_id = int(str(form.get("id", "0")))
+    except ValueError:
+        item_id = 0
+    status = str(form.get("status", "")).strip()
+    tab = str(form.get("tab", "new")).strip()
+    if tab not in ("new", "done", "all", "misses"):
+        tab = "new"
+    if item_id > 0 and status in ("new", "done"):
+        inbox.set_status(item_id, status)
+    return _noindex(RedirectResponse(f"/admin/inbox?tab={tab}", status_code=303))
+
+
+async def admin_inbox_file(request: Request):
+    token = _admin_expected()
+    if not token:
+        return not_found(request, "الصفحة")
+    if not _admin_authed(request, token):
+        return _noindex(PlainTextResponse("unauthorized", status_code=403))
+    p = inbox.safe_file_path(request.path_params["name"])
+    if not p:
+        return not_found(request, "الملف")
+    return _noindex(Response(
+        p.read_bytes(), media_type="application/octet-stream",
+        headers={"Content-Disposition": f'attachment; filename="{quote(p.name, safe=".-_")}"'},
+    ))
+
+
+async def admin_inbox_logout(request: Request):
+    token = _admin_expected()
+    if not token:
+        return not_found(request, "الصفحة")
+    resp = RedirectResponse("/admin/inbox", status_code=303)
+    resp.delete_cookie(_ADMIN_COOKIE)
+    return _noindex(resp)
+
+
 # ---------- machine files ----------
 
 async def robots(request: Request):
     base = os.environ.get("SITE_URL", "").rstrip("/")
-    body = "User-agent: *\nAllow: /\nDisallow: /report\nDisallow: /search\n"
+    body = "User-agent: *\nAllow: /\nDisallow: /report\nDisallow: /search\nDisallow: /admin/\n"
     if base:
         body += f"Sitemap: {base}/sitemap.xml\n"
     return PlainTextResponse(body, headers={"Cache-Control": "public, max-age=86400"})
@@ -1816,6 +1922,10 @@ def web_routes() -> list:
         Route("/principles", principles_index),
         Route("/connect", connect_page), Route("/about", about_page),
         Route("/report", report, methods=["GET", "POST"]), Route("/contribute", contribute, methods=["GET", "POST"]),
+        Route("/admin/inbox", admin_inbox, methods=["GET", "POST"]),
+        Route("/admin/inbox/status", admin_inbox_status, methods=["POST"]),
+        Route("/admin/inbox/file/{name}", admin_inbox_file),
+        Route("/admin/inbox/logout", admin_inbox_logout, methods=["POST"]),
         Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),
         Mount("/static", StaticFiles(directory=HERE / "static"), name="static"),
     ]
