@@ -662,6 +662,29 @@ def test_committees_quality_gate_and_arab_agreements_filter(tmp_path):
             # Supreme Judicial Principles dedicated section (/principles)
             r_prin = c.get("/principles")
             assert r_prin.status_code == 200 and "المبادئ القضائية العليا" in r_prin.text
+
+    finally:
+        if old_db is not None:
+            os.environ["SAUDI_LAWS_DB"] = old_db
+
+    # 4. Appeal-only / Supreme Court MOJ judgment (empty judgment_text, full text in appeal_text) must render full text
+    db = sqlite3.connect(db_path)
+    db.execute("INSERT INTO precedents VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+               ("moj-app-only", "محكمة الاستئناف - الرياض", "99", "99", "1446-06-01", "وزارة العدل", None,
+                "تتلخص وقائع الدعوى في عقد امتياز تجاري.", "https://moj.gov.sa/99", "تجارية", None, "استئناف"))
+    db.execute("INSERT INTO precedent_texts VALUES (?,?,?,?,?)",
+               ("moj-app-only", "2", "App99", zlib.compress(b""),
+                zlib.compress("الوقائع:\nعقد امتياز تجاري.\nالأسباب:\nالاختصاص منعقد لدوائر الاستئناف.".encode())))
+    db.commit()
+    db.close()
+    os.environ["SAUDI_LAWS_DB"] = str(db_path)
+    try:
+        with TestClient(create_app()) as c2:
+            h_app = c2.get("/judgment/moj-app-only").text
+            assert "لم نحفظ نص هذا الحكم بعد" not in h_app
+            assert "عقد امتياز تجاري" in h_app and "حكم الاستئناف" in h_app
+            assert c2.get("/judgment/moj-app-only/download").status_code == 200
+            assert c2.get("/judgment/moj-app-only/word").status_code == 200
     finally:
         if old_db is not None:
             os.environ["SAUDI_LAWS_DB"] = old_db

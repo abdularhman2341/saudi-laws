@@ -1282,6 +1282,10 @@ def _precedent(pid: str) -> dict | None:
     for k in ("judgment_text", "appeal_text", "principle", "summary"):
         if p.get(k):
             p[k] = quality.clean_display_text(p[k])
+    if not (p.get("judgment_text") or "").strip() and (p.get("appeal_text") or "").strip():
+        p["judgment_text"] = p["appeal_text"]
+        p["appeal_text"] = ""
+        p["appeal_only"] = True
     p["portal_url"] = f"{PORTAL}{p['court_type']}/{p['portal_id']}" if p.get("court_type") and p.get("portal_id") else None
     return p
 
@@ -1289,10 +1293,13 @@ def _precedent(pid: str) -> dict | None:
 def _judgment_doc_kind(p: dict) -> dict:
     """Distinguish judicial principles («مبدأ») and committee decisions («قرار») from court judgments («حكم»)."""
     pid = p.get("id") or ""
+    court = p.get("court") or ""
     if (p.get("level") or "") == "مبدأ قضائي":
         return {"noun": "مبدأ", "def": "المبدأ", "body_head": "نص المبدأ", "date_label": "سنة المبدأ", "no_label": "رقم المبدأ"}
-    if pid.startswith(("gstc-", "crsd-", "idc-", "bfc-")):
+    if pid.startswith(("gstc-", "crsd-", "idc-", "bfc-", "bogsup-", "sup-")) or "المحكمة العليا" in court:
         return {"noun": "قرار", "def": "القرار", "body_head": "نص القرار", "date_label": "تاريخ القرار", "no_label": "رقم القرار"}
+    if p.get("appeal_only"):
+        return {"noun": "حكم", "def": "الحكم", "body_head": "حكم الاستئناف", "date_label": "تاريخ الحكم", "no_label": "رقم الحكم"}
     return {"noun": "حكم", "def": "الحكم", "body_head": "صك الحكم", "date_label": "تاريخ الحكم", "no_label": "رقم الحكم"}
 
 

@@ -11,7 +11,7 @@
     {% if p.date_hijri %}<div><dt>{{ dk.date_label }}</dt><dd>{{ p.date_hijri|hijri }}</dd></div>{% endif %}
     {% if p.judgment_no %}<div><dt>{{ dk.no_label }}</dt><dd>{{ p.judgment_no|ar }}</dd></div>{% endif %}
     {% if p.case_no and p.case_no != p.judgment_no %}<div><dt>رقم القضية</dt><dd>{{ p.case_no|ar }}</dd></div>{% endif %}
-    {% if dk.noun == 'حكم' %}<div><dt>الاستئناف</dt><dd>{% if p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>{% elif p.level %}<div><dt>الدرجة</dt><dd>{{ p.level }}</dd></div>{% endif %}
+    {% if dk.noun == 'حكم' %}<div><dt>الاستئناف</dt><dd>{% if p.appeal_only %}حكم استئناف{% elif p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>{% elif p.level %}<div><dt>الدرجة</dt><dd>{{ p.level }}</dd></div>{% endif %}
     <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }}</a>{% else %}{{ src.org }}{% endif %}</dd></div>
   </dl>
   {% if deduped %}<p class="state" style="margin-top:12px">أُزيل تكرار وارد في نص المصدر لتسهيل القراءة، والنص الأصلي متاح في رابط المصدر.</p>{% endif %}
