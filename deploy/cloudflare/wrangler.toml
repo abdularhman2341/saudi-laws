@@ -17,6 +17,13 @@ routes = [
   { pattern = "mudawala.qarinaai.com/*", zone_name = "qarinaai.com" }
 ]
 
+# Qarina company website, served on qarinaai.com and www.qarinaai.com only.
+# run_worker_first keeps every host going through the router first.
+[assets]
+directory = "../../../site-deploy/site"
+binding = "ASSETS"
+run_worker_first = true
+
 [observability]
 enabled = true
 
@@ -29,7 +36,7 @@ ROOT_DOMAIN = "qarinaai.com"
 NUSKHA_HOST = "nuskha.qarinaai.com"
 MUDAWALA_HOST = "mudawala.qarinaai.com"
 # Replace with your exact Railway & Render service URLs once created:
-PRIMARY_ORIGIN = ""
+PRIMARY_ORIGIN = "https://saudi-laws-production.up.railway.app"
 STANDBY_ORIGIN = "https://saudi-laws.onrender.com"
 # Set MUDAWALA_ORIGIN later when Mudawala is ready to go live:
 MUDAWALA_ORIGIN = ""
