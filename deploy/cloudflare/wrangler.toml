@@ -1,0 +1,51 @@
+# Cloudflare Worker configuration for the Qarina Ecosystem (qarinaai.com)
+# Routes:
+#   - qarinaai.com / www.qarinaai.com  -> Qarina Hub (coming soon + links to Nuskha & Mudawala)
+#   - nuskha.qarinaai.com              -> Nuskha (saudi-laws) HA Edge Cache + Railway->Render Failover + MCP
+#   - laws.qarinaai.com                -> 301 alias to nuskha.qarinaai.com
+#   - mudawala.qarinaai.com            -> Mudawala (coming soon until MUDAWALA_ORIGIN is set)
+
+name = "qarina-edge-router"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+
+routes = [
+  { pattern = "qarinaai.com/*", zone_name = "qarinaai.com" },
+  { pattern = "www.qarinaai.com/*", zone_name = "qarinaai.com" },
+  { pattern = "nuskha.qarinaai.com/*", zone_name = "qarinaai.com" },
+  { pattern = "laws.qarinaai.com/*", zone_name = "qarinaai.com" },
+  { pattern = "mudawala.qarinaai.com/*", zone_name = "qarinaai.com" }
+]
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 0.1
+
+[vars]
+ROOT_DOMAIN = "qarinaai.com"
+NUSKHA_HOST = "nuskha.qarinaai.com"
+MUDAWALA_HOST = "mudawala.qarinaai.com"
+# Replace with your exact Railway & Render service URLs once created:
+PRIMARY_ORIGIN = ""
+STANDBY_ORIGIN = "https://saudi-laws.onrender.com"
+# Set MUDAWALA_ORIGIN later when Mudawala is ready to go live:
+MUDAWALA_ORIGIN = ""
+# Set QARINA_ORIGIN later when Qarina main platform is ready to go live:
+QARINA_ORIGIN = ""
+PRIMARY_TIMEOUT_MS = "4500"
+MCP_TIMEOUT_MS = "10000"
+
+# Set via: npx wrangler secret put INTERNAL_API_SECRET
+# Shared by Railway and Render for /internal/inbox/*, /internal/reviews/*, and /internal/db/*
+
+[[d1_databases]]
+binding = "QARINA_DB"
+database_name = "qarina-nuskha-inbox"
+database_id = "965af538-38ca-4778-8e8d-77840b42ea65"
+
+[[r2_buckets]]
+binding = "QARINA_R2"
+bucket_name = "qarina-releases"

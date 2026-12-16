@@ -118,6 +118,80 @@
     });
   }
 
+  // معاينة فورية للقرارات واللوائح المرتبطة بعبارات التفويض داخل متن المادة
+  var delScript = document.getElementById('del-data');
+  var delPop = document.getElementById('del-popover');
+  var delBg = document.getElementById('del-backdrop');
+  if (delScript && delPop) {
+    var delMap = {};
+    try {
+      JSON.parse(delScript.textContent || '[]').forEach(function (d) { delMap[d.id] = d; });
+    } catch (e) {}
+    var activeBtn = null;
+    function escHtml(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function closePop() {
+      if (activeBtn) { activeBtn.setAttribute('aria-expanded', 'false'); activeBtn.classList.remove('active'); activeBtn = null; }
+      delPop.hidden = true;
+      if (delBg) delBg.hidden = true;
+    }
+    function openPop(btn, d) {
+      if (activeBtn === btn && !delPop.hidden) { closePop(); return; }
+      closePop();
+      activeBtn = btn;
+      btn.setAttribute('aria-expanded', 'true');
+      btn.classList.add('active');
+      var badge = d.verified
+        ? '<span class="del-badge ok">مُراجع ✓</span>'
+        : '<span class="del-badge auto">ربط آلي</span>';
+      var heading = (d.target_article_label ? escHtml(d.target_article_label) + ' من ' : '') + escHtml(d.target_title);
+      var meta = d.target_issued ? '<span class="del-meta">صدر ' + escHtml(d.target_issued) + '</span>' : '';
+      var ev = d.evidence ? '<p class="del-ev">الدليل: «' + escHtml(d.evidence) + '»</p>' : '';
+      delPop.innerHTML =
+        '<div class="del-pop-head">' +
+          '<div class="del-pop-badges"><span class="pill k">' + escHtml(d.target_kind_label) + '</span>' + badge + meta + '</div>' +
+          '<button type="button" class="del-close" aria-label="إغلاق">×</button>' +
+        '</div>' +
+        '<h3 class="del-pop-title"><a href="' + escHtml(d.target_url) + '">' + heading + '</a></h3>' +
+        (d.excerpt ? '<p class="del-pop-excerpt">' + escHtml(d.excerpt) + '</p>' : '') +
+        ev +
+        '<div class="del-pop-actions">' +
+          '<a class="btn" href="' + escHtml(d.target_url) + '">فتح النص الكامل</a>' +
+          '<a class="btn sec" href="' + escHtml(d.report_url) + '">إبلاغ عن عدم تطابق</a>' +
+        '</div>';
+      delPop.hidden = false;
+      var mobile = window.innerWidth <= 680;
+      if (mobile) {
+        delPop.classList.add('is-sheet');
+        delPop.style.top = ''; delPop.style.left = '';
+        if (delBg) delBg.hidden = false;
+      } else {
+        delPop.classList.remove('is-sheet');
+        if (delBg) delBg.hidden = true;
+        var r = btn.getBoundingClientRect();
+        var pw = Math.min(440, window.innerWidth - 32);
+        var top = r.bottom + window.scrollY + 8;
+        var left = Math.max(16, Math.min(r.right + window.scrollX - pw, window.scrollX + window.innerWidth - pw - 16));
+        delPop.style.top = top + 'px';
+        delPop.style.left = left + 'px';
+      }
+      var closeBtn = delPop.querySelector('.del-close');
+      if (closeBtn) closeBtn.addEventListener('click', closePop);
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.del-ref[data-del-id]');
+      if (b) {
+        var d = delMap[b.getAttribute('data-del-id')];
+        if (d) { e.preventDefault(); openPop(b, d); }
+        return;
+      }
+      if (!delPop.hidden && !delPop.contains(e.target)) closePop();
+    });
+    if (delBg) delBg.addEventListener('click', closePop);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !delPop.hidden) closePop(); });
+  }
+
   var btn = document.getElementById('copy');
   if (!btn) return;
   // نسخ للمذكرات: المادة ونصها بين قوسين ومصدر قصير، بلا روابط ولا علامات اتجاه خفية ولا حواشي الصفحة

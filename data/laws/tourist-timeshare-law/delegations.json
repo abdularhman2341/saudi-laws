@@ -22,9 +22,13 @@
     "sentence": "\"1- لا تجوز مزاولة نشاط المشاركة بالوقت أو التسويق له قبل الحصول على ترخيص من الهيئة، وذلك وفقاً للشروط التي تحددها اللائحة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-tourist-timeshare-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "tourist-timeshare-law/5/1",
@@ -34,9 +38,13 @@
     "sentence": "إضافة عبارة \"على أنه يجوز الاتفاق على أن يتحمل المشتري نسبة تسويق - إذا كان المسوق غير البائع ومرخصاً من الهيئة - لا تتجاوز (1%) أو مبلغاً مقطوعاً لا يتجاوز خمسمائة ريال أيهما أقل وذلك وفقاً لما تحدده اللائحة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-tourist-timeshare-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "tourist-timeshare-law/5/2",
@@ -46,9 +54,13 @@
     "sentence": "إضافة عبارة \"على أنه يجوز الاتفاق على أن يتحمل المشتري نسبة تسويق - إذا كان المسوق غير البائع ومرخصاً من الهيئة - لا تتجاوز (1%) أو مبلغاً مقطوعاً لا يتجاوز خمسمائة ريال أيهما أقل وذلك وفقاً لما تحدده اللائحة\".",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-tourist-timeshare-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "tourist-timeshare-law/7/1",
@@ -58,9 +70,13 @@
     "sentence": "وتحدد اللائحة الأحكام المنظمة لذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-tourist-timeshare-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "tourist-timeshare-law/9/1",
@@ -82,9 +98,13 @@
     "sentence": "وذلك للنظر في مخالفات أحكام هذا النظام، وإيقاع العقوبات المنصوص عليها فيه، ويعتمد قرارات هذه اللجنة أمين عام الهيئة، وتحدد اللائحة كيفية عمل هذه اللجنة ومكافآت أعضائها.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-tourist-timeshare-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "tourist-timeshare-law/12/1",

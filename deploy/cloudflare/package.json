@@ -1,0 +1,12 @@
+{
+  "name": "qarina-edge-router",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.174.0"
+  }
+}

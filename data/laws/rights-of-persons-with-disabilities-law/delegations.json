@@ -172,9 +172,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-e7597f1ef0",
-      "article": null
+      "article": "1"
     },
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
+    "note": "auto: decision-uqn-old-e7597f1ef0 preamble explicitly cites article 27",
+    "method": "preamble_exact"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/28/1",
@@ -187,9 +188,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-85f1bb7d46",
-      "article": null
+      "article": "1"
     },
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
+    "note": "auto: decision-uqn-old-85f1bb7d46 preamble explicitly cites article 28",
+    "method": "preamble_exact"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/28/2",
@@ -202,9 +204,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-85f1bb7d46",
-      "article": null
+      "article": "1"
     },
-    "note": "candidates (not linked): reg-uqn-rights-of-persons-with-disabilities-law-er, reg-ncar-rights-of-persons-with-disabilities-law-er, decision-uqn-old-0360596d8f"
+    "note": "auto: decision-uqn-old-85f1bb7d46 preamble explicitly cites article 28",
+    "method": "preamble_exact"
   },
   {
     "id": "rights-of-persons-with-disabilities-law/31/1",

@@ -187,9 +187,15 @@
     "sentence": "2- الهوية الخارجية للمركبة التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-2f7cf0d773",
+      "article": "16"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.9): النص اللائحي المقترح ينفذ مباشرة حكم المادة 13 فقرة (2) من نظام النقل البري بخصوص تحديد والالتزام بالهوية الخارجية للمركبة.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.9,
+    "evidence": "يلتزم مقدم الخدمة بالهوية الخارجية للمركبة التي تحددها الهيئة -بحسب الحال-."
   },
   {
     "id": "decision-uqn-old-c1fa8878f5/13/3",
@@ -247,9 +253,15 @@
     "sentence": "تحدد الهيئة التجهيزات والاشتراطات والمواصفات الفنية، ومتطلبات الأمن والسلامة اللازمة لأنشطة ومركبات ومرافق النقل البري على الطرق، وفقاً للمواصفات القياسية المعتمدة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-6c1a1c58f1",
+      "article": "15"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.9): النص اللائحي المقترح ينفذ بدقة تفويض المادة (16) بتحديد التجهيزات والمواصفات الفنية ومتطلبات السلامة لمركبات النقل (الحافلات) استناداً إلى المواصفات القياسية المعتمدة.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.9,
+    "evidence": "يعتمد الرئيس بقرار منه المواصفات والشروط والتجهيزات الفنية للحافلة المستخدمة في النشاط، ومتطلبات السلامة اللازمة"
   },
   {
     "id": "decision-uqn-old-c1fa8878f5/17/1",
@@ -355,9 +367,15 @@
     "sentence": "3- تحديد نقاط قياس الأداء لمقدم الخدمة وما يترتب على ذلك من إجراءات تتعلق بالتراخيص وتصنيفها، وذلك وفق الضوابط والمعايير التي تحددها اللوائح.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-6c1a1c58f1",
+      "article": "45"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص اللائحي ينفذ بدقة وبشكل مباشر ما ورد في جملة التفويض، حيث يحدد معايير نقاط قياس الأداء للناقل والإجراء المترتب عليها بالنسبة للترخيص (عدم التجديد).",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "يعتمد الرئيس معايير لاحتساب نقاط قياس الأداء للناقل؛ لقياس مستوى الخدمات المقدمة في النشاط، ومدى الالتزام بأحكام هذه اللائحة، ونظام المرور ولائحته التنفيذية."
   },
   {
     "id": "decision-uqn-old-c1fa8878f5/32/1",

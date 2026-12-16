@@ -7,9 +7,13 @@
     "sentence": "1- تقدم طلبات الحصول على تراخيص مزاولة هذا النشاط ، أو تجديده إلى مديرية الأمن العام، وتحدد اللائحة التنفيذية لهذا النظام الشروط",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cash-and-valuables-transport-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "cash-and-valuables-transport-law/3/2",
@@ -19,9 +23,13 @@
     "sentence": "2 - يدفع طالب الترخيص – عند إصدار الترخيص أو تجديده – رسما قدره ألف ريال عن كل سنة، وتحدد اللائحة التنفيذية شروط ذلك.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cash-and-valuables-transport-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "cash-and-valuables-transport-law/4/1",
@@ -43,9 +51,13 @@
     "sentence": "مع عدم الإخلال بصلاحيات الجهات الأخرى المقررة نظاما، تخضع الجهات المرخص لها فيما يتعلق بهذا النشاط للإشراف المباشر من دوائر الأمن العام المختصة في المناطق وفق ما تحدده اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cash-and-valuables-transport-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "cash-and-valuables-transport-law/11/1",
@@ -67,9 +79,13 @@
     "sentence": "1 - تصدر مديرية الأمن العام ترخيصا مستقلا لكل سيارة، على أن تكون جميع السيارات المخصصة لهذا النشاط سواء المستوردة منها، أو المصنعة محليا، مصفحة ومطابقة للمواصفات التي تحددها اللائحة التنفيذية لهذا النظام.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cash-and-valuables-transport-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "cash-and-valuables-transport-law/13/1",
@@ -79,9 +95,13 @@
     "sentence": "تحدد اللائحة التنفيذية لهذا النظام أشكال التراخيص والبطاقات والملابس والشعارات والألوان المستخدمة لهذا النشاط .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cash-and-valuables-transport-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "cash-and-valuables-transport-law/16/1",
@@ -91,8 +111,12 @@
     "sentence": "يصدر وزير الداخلية اللائحة التنفيذية لهذا النظام خلال تسعين يوما من تاريخ نشره بالجريدة الرسمية، ويعمل بها من تاريخ نفاذه.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-cash-and-valuables-transport-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   }
 ]

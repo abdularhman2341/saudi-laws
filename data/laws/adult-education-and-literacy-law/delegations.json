@@ -31,9 +31,13 @@
     "sentence": "تصدُر اللوائح الخاصة بتنفيذ هذا النِظام بقرار من وزير المعارف .",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-moe-adult-education-and-literacy-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "adult-education-and-literacy-law/23/2",

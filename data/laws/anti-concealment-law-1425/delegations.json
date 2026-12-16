@@ -7,9 +7,13 @@
     "sentence": "ب - يصدر وزير التجارة والصناعة قرارًا بتسمية الموظفين الذين لهم صفة مأموري الضبط، وتتضمن اللائحة التنفيذية ضوابط اختيارهم والإجراءات التي ينبغي عليهم الالتزام بها في أداء أعمالهم.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-concealment-law-1425-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "anti-concealment-law-1425/9/1",
@@ -43,8 +47,12 @@
     "sentence": "يصدر وزير التجارة والصناعة بعد الاتفاق مع وزير الداخلية اللائحة التنفيذية لهذا النظام، خلال مائة وثمانين يومًا من تاريخ صدوره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-anti-concealment-law-1425-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   }
 ]

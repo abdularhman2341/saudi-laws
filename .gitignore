@@ -2,3 +2,6 @@ build/
 __pycache__/
 *.egg-info/
 .venv/
+
+node_modules/
+.wrangler/

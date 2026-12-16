@@ -31,6 +31,27 @@ def is_international_agreement(title: str) -> bool:
     return bool(_HEAD.search(t) or _ACCESSION.search(t) or (_AGREEMENT.search(t) and _FOREIGN.search(t)))
 
 
+_PDF_CARD_RE = re.compile(r"النسخة\s+المصوّرة|نسخة\s+رسمية\s+مصوّرة")
+_RATIF_HEAD_RE = re.compile(r"^(?:الموافقة|المصادقة|التصديق|انضمام|الانضمام)\s+")
+_RATIF_BODY_RE = re.compile(r"إن\s+مجلس\s+الوزراء|بعون\s+الله\s+تعالى|رسمنا\s+بما\s+هو\s+آت|يقرر\s+ما\s+يلي|قرار\s+مجلس\s+الوزراء|مرسوم\s+ملكي")
+
+
+def agreement_doc_role(title: str, n_articles: int, total_chars: int, head_text: str = "") -> str:
+    """Classify an agreement record into:
+    - 'full_text'    : actual treaty/MoU/protocol text (with articles or full clauses)
+    - 'summary_pdf'  : official metadata/summary card pointing to an official PDF
+    - 'ratification' : Cabinet approval decision / Royal Decree / short ratification notice only
+    """
+    head = head_text or ""
+    if _PDF_CARD_RE.search(head) and total_chars < 2600:
+        return "summary_pdf"
+    if n_articles >= 3:
+        return "full_text"
+    if total_chars >= 2600 and not (_RATIF_HEAD_RE.match(title or "") and _RATIF_BODY_RE.search(head[:400]) and total_chars < 3500):
+        return "full_text"
+    return "ratification"
+
+
 def kind_of(law: dict) -> str:
     kind = law.get("kind") or "decision"
     if kind == "decision" and is_international_agreement(law.get("title") or ""):

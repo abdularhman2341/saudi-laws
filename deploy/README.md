@@ -1,26 +1,59 @@
-# النشر
+# النشر الآمن عالي التوافر لمنظومة قرينة (`qarinaai.com`)
 
-## الآن (رابط مؤقت): Render
-1. ادخل render.com بحساب GitHub، واسمح له بمستودع `saudi-laws`.
-2. New → Blueprint → اختر المستودع. يقرأ `render.yaml` وينشئ خدمة Starter (7 دولار/شهر) وقرص 1 GB للبلاغات.
-3. بعد أول بناء (قرابة 5 دقائق) يعطيك رابط `https://saudi-laws-xxxx.onrender.com`.
-4. كل دفعة على `main` تنشر لحالها.
+> المخطط المعماري الكامل لمنظومة قرينة (قرينة + نسخة + مداولة + RAG): انظر [`D:\qarina\QARINA-ARCHITECTURE.md`](../../QARINA-ARCHITECTURE.md).
 
-## بعد شراء النطاق
-- أضف النطاق في Render (Settings → Custom Domains) ثم ضع Cloudflare (مجاني) أمامه للتخزين المؤقت وقياس الزيارات بلا كوكيز.
-- اضبط `SITE_URL` على النطاق، و`CF_BEACON_TOKEN` من Cloudflare Web Analytics.
-- إيميل المنصة: اضبط `SMTP_*` و`REPORT_TO` فيصل كل بلاغ ومساهمة على الإيميل.
+## الترتيب الآمن (Zero-Downtime — لا يتأثر رابط Render الحالي إطلاقًا)
 
-## محليًا
-```bash
-pip install -e . && saudi-laws build && saudi-laws-web --port 8000
+### 1. تجهيز Cloudflare (`R2` + `D1` + `Worker`) قبل أي `git push`
+```powershell
+cd D:\qarina\saudi-laws\deploy\cloudflare
+
+# تسجيل الدخول مرة واحدة
+npx wrangler login
+
+# إنشاء حاوية R2 لتوزيع قاعدة البيانات (10 GB مجانًا بلا رسوم نقل)
+npx wrangler r2 bucket create qarina-releases
+
+# إنشاء قاعدة D1 الموحّدة للبلاغات والمراجعات
+npx wrangler d1 create qarina-nuskha-inbox
+# انسخ database_id الناتج وضعه في wrangler.toml ثم طبّق المخطط:
+npx wrangler d1 execute qarina-nuskha-inbox --remote --file=schema.sql
+
+# ضبط السر الداخلي المشترك (احفظه لـ Railway وRender)
+npx wrangler secret put INTERNAL_API_SECRET
+
+# نشر الـ Worker
+npx wrangler deploy
 ```
-MCP على `http://localhost:8000/mcp`.
 
-## استلام البلاغات والمساهمات (3 خيارات جاهزة)
-1. **صفحة إدارة محمية مباشرة في الموقع (الأسرع)**: أضف متغير البيئة `ADMIN_TOKEN` بكلمة سر قوية في Render (Environment)، ثم افتح `https://<your-domain>/admin/inbox` لقراءة البلاغات والمساهمات والمرفقات وعبارات البحث بلا نتائج وتأشير ما تمت مراجعته. (بدون `ADMIN_TOKEN` تُغلق الصفحة تلقائيًا برمز 404).
-2. **الإرسال الفوري للبريد الإلكتروني (Gmail أو غيره)**: اضبط `SMTP_HOST` (مثل `smtp.gmail.com`)، `SMTP_PORT` (`587` أو `465`)، `SMTP_USER`، `SMTP_PASS` (كلمة مرور التطبيق)، و`REPORT_TO`.
-3. **إشعار فوري عبر Webhook (Discord / Slack / n8n / Make)**: أضف `REPORT_WEBHOOK_URL` ليصل إشعار فوري مع كل بلاغ أو مساهمة.
+### 2. إضافة سجلات DNS في Cloudflare لنطاق `qarinaai.com`
+أضف سجلات `A` مع تفعيل السحابة البرتقالية (**Proxied**) تشير إلى `192.0.2.1`:
+- `@` (`qarinaai.com`)
+- `www`
+- `nuskha`
+- `laws`
+- `mudawala`
 
-## القائمة الأسبوعية للبلاغات (سطر الأوامر)
-`python -c "from saudi_laws.web.inbox import weekly_list; print(weekly_list())"` مع `SAUDI_LAWS_INBOX` يشير لمجلد البلاغات.
+### 3. رفع قاعدة البيانات المضغوطة (`451 MB`) إلى R2
+```powershell
+cd D:\qarina\saudi-laws
+& D:\qarina\saudi-laws\.venv\Scripts\saudi-laws.exe release --skip-build --compress gz --upload-r2 qarina-releases
+```
+
+### 4. إضافة متغيرات البيئة في **Render** أولًا (قبل `git push`) ثم في **Railway**
+
+| المتغير | القيمة |
+|---|---|
+| `SITE_URL` | `https://nuskha.qarinaai.com` |
+| `SAUDI_LAWS_DB_URL` | `https://nuskha.qarinaai.com/internal/db/saudi-laws.db.gz` |
+| `SAUDI_LAWS_QUALITY_URL` | `https://nuskha.qarinaai.com/internal/db/saudi-laws.db.quality.json` |
+| `SAUDI_LAWS_MANIFEST_URL` | `https://nuskha.qarinaai.com/internal/db/manifest.json` |
+| `QARINA_D1_API_URL` | `https://nuskha.qarinaai.com` |
+| `QARINA_INTERNAL_TOKEN` | نفس قيمة `INTERNAL_API_SECRET` في Cloudflare Worker |
+| `SAUDI_LAWS_CACHE_MB` | `128` على Railway، و`16` على Render |
+| `ADMIN_TOKEN` | كلمة سر قوية لـ `/admin/inbox` و`/admin/review` |
+| `REVIEWER_TOKENS` | اختياري للمحامين المتطوعين: `اسم1:رمز1,اسم2:رمز2` |
+
+### 5. رفع الكود على GitHub (`git push`) وتفعيل Railway
+- بعد ضبط المتغيرات في Render، نفّذ `git push origin main` ← يتحدّث Render تلقائيًا بصفر توقف.
+- اربط مستودع `saudi-laws` في **Railway** وضع رابطي Railway وRender الفعليين في `PRIMARY_ORIGIN` و`STANDBY_ORIGIN` داخل `deploy/cloudflare/wrangler.toml` ثم أعد `npx wrangler deploy`.

@@ -47,12 +47,19 @@
   {% endif %}
   {% endif %}
 
-  {% if kind == 'agreement' and not show_withheld and (region_counts.arab or region_counts.gcc) %}
+  {% if kind == 'agreement' and not show_withheld %}
   <nav class="tiernav" aria-label="تصنيف الاتفاقيات">
     <a href="/laws?kind=agreement"{% if not region %} aria-current="true"{% endif %}>كل الاتفاقيات <span>{{ region_counts.all|ar }}</span></a>
     <a href="/laws?kind=agreement&region=arab"{% if region=='arab' %} aria-current="true"{% endif %}>الاتفاقيات العربية <span>{{ region_counts.arab|ar }}</span></a>
     <a href="/laws?kind=agreement&region=gcc"{% if region=='gcc' %} aria-current="true"{% endif %}>اتفاقيات مجلس التعاون <span>{{ region_counts.gcc|ar }}</span></a>
     <a href="/laws?kind=agreement&region=intl"{% if region=='intl' %} aria-current="true"{% endif %}>اتفاقيات دولية أخرى <span>{{ region_counts.intl|ar }}</span></a>
+  </nav>
+  <nav class="tiernav" aria-label="طبيعة الوثيقة" style="margin-top:8px">
+    {% set rq = ('&region=' ~ region) if region else '' %}
+    <a href="/laws?kind=agreement{{ rq }}"{% if not dtype %} aria-current="true"{% endif %}>الكل (النصوص الكاملة أولًا) <span>{{ dtype_counts.all|ar }}</span></a>
+    <a href="/laws?kind=agreement{{ rq }}&dtype=full_text"{% if dtype=='full_text' %} aria-current="true"{% endif %}>نصوص الاتفاقيات الكاملة <span>{{ dtype_counts.full_text|ar }}</span></a>
+    <a href="/laws?kind=agreement{{ rq }}&dtype=ratification"{% if dtype=='ratification' %} aria-current="true"{% endif %}>قرارات ومراسيم الموافقة فقط <span>{{ dtype_counts.ratification|ar }}</span></a>
+    {% if dtype_counts.summary_pdf %}<a href="/laws?kind=agreement{{ rq }}&dtype=summary_pdf"{% if dtype=='summary_pdf' %} aria-current="true"{% endif %}>ملخصات + PDF رسمي <span>{{ dtype_counts.summary_pdf|ar }}</span></a>{% endif %}
   </nav>
   {% endif %}
 
@@ -104,7 +111,7 @@
   {% endif %}
 
   <ul class="rowlist{% if kind in ('law', 'executive_regulation') %} cols2{% endif %}" id="lawlist">
-  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.tier == 'basic' %}<span class="pill basic">نظام أساسي</span>{% endif %}{% if t.status == 'لم ينفذ بعد' %}<span class="pill am">لم ينفذ بعد</span>{% elif t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
+  {% for t in rows %}<li data-inforce="{{ '1' if t.status == 'ساري' else '0' }}" data-hasreg="{{ '1' if t.has_reg else '0' }}" data-letter="{{ t.letter or '' }}"><a href="/law/{{ t.slug|url }}"><span class="rt">{{ t.title }}{% if t.tier == 'basic' %}<span class="pill basic">نظام أساسي</span>{% endif %}{% if kind == 'agreement' %}{% if t.agr_role == 'full_text' %}<span class="jbadge ap">نص كامل</span>{% elif t.agr_role == 'summary_pdf' %}<span class="pill am">ملخص + PDF</span>{% else %}<span class="pill k">أداة موافقة</span>{% endif %}{% endif %}{% if t.status == 'لم ينفذ بعد' %}<span class="pill am">لم ينفذ بعد</span>{% elif t.status != 'ساري' %}<span class="pill rep">{{ t.status|st }}</span>{% endif %}{% if t.has_reg %}<span class="jbadge ap">به لائحة</span>{% endif %}{% if t.withheld %}<span class="pill k">نصه قيد المراجعة</span>{% endif %}</span><span class="meta">{% if t.year_h %}<span class="lyear">{{ t.year_h|ar }} هـ</span>{% endif %}{{ t.n|mawad }}</span></a></li>{% endfor %}
   </ul>
   {% endif %}
 

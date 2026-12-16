@@ -31,8 +31,12 @@
     "sentence": "يصدر وزير التجارة والصناعة اللائحة التنفيذية لهذا النظام خلال تسعين يومًا من تاريخ نشره.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-commercial-pledge-law-1424-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   }
 ]

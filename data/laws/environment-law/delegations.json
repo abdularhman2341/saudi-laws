@@ -529,9 +529,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-eb722d6d20",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-eb722d6d20 preamble explicitly cites article 30",
+    "method": "preamble_exact"
   },
   {
     "id": "environment-law/36/1",

@@ -12,7 +12,8 @@
     {% if p.judgment_no %}<div><dt>{{ dk.no_label }}</dt><dd>{{ p.judgment_no|ar }}</dd></div>{% endif %}
     {% if p.case_no and p.case_no != p.judgment_no %}<div><dt>رقم القضية</dt><dd>{{ p.case_no|ar }}</dd></div>{% endif %}
     {% if dk.noun == 'حكم' %}<div><dt>الاستئناف</dt><dd>{% if p.appeal_only %}حكم استئناف{% elif p.appeal_text %}منشور مع الحكم{% else %}لم يُنشر استئناف{% endif %}</dd></div>{% elif p.level %}<div><dt>الدرجة</dt><dd>{{ p.level }}</dd></div>{% endif %}
-    <div><dt>المصدر</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }}</a>{% else %}{{ src.org }}{% endif %}</dd></div>
+    {% if read_mins %}<div><dt>مدة القراءة</dt><dd>نحو {{ read_mins|ar }} {% if read_mins == 1 %}دقيقة{% elif read_mins == 2 %}دقيقتين{% elif read_mins <= 10 %}دقائق{% else %}دقيقة{% endif %}</dd></div>{% endif %}
+    <div><dt>المصدر الرسمي</dt><dd>{% if p.portal_url or p.source_url %}<a href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.org }} ↗</a>{% else %}{{ src.org }}{% endif %}</dd></div>
   </dl>
   {% if pdf_warning %}
   <div class="state warn" role="note" style="margin-top:12px;justify-content:space-between;flex-wrap:wrap;align-items:center">
@@ -25,7 +26,22 @@
 </div></div>
 <div class="container jlayout" id="jlayout">
   <main id="main" class="jtext">
-    {% if p.principle %}<h2 class="jpart">المبدأ</h2><div class="sheet"><div class="text">{{ p.principle|paras }}</div></div>{% endif %}
+    {% if p.principle %}
+    <section class="jruling-card is-principle" aria-labelledby="h-princ">
+      <div class="jruling-head"><span class="pill">المبدأ القضائي</span><h2 id="h-princ">القاعدة المستخلصة</h2></div>
+      <div class="text">{{ p.principle|paras }}</div>
+    </section>
+    {% endif %}
+    {% if ruling_summary %}
+    <section class="jruling-card" aria-labelledby="h-ruling-quick">
+      <div class="jruling-head">
+        <span class="pill">{% if ruling_is_appeal %}منطوق الاستئناف{% else %}خلاصة المنطوق{% endif %}</span>
+        <h2 id="h-ruling-quick">{% if ruling_is_appeal %}ما انتهت إليه دائرة الاستئناف{% else %}ما انتهى إليه ال{{ dk.noun }}{% endif %}</h2>
+        <a class="jruling-jump" href="{% if ruling_is_appeal %}#sec-appeal{% else %}#sec-ruling{% endif %}">الانتقال للموضع ↓</a>
+      </div>
+      <p class="jruling-body">{{ ruling_summary }}</p>
+    </section>
+    {% endif %}
     {% if p.judgment_text %}
       <div class="jbar" id="jbar" aria-label="أدوات القراءة">
         {% if sections|length > 1 %}
@@ -46,7 +62,16 @@
       <h2 class="jpart">{% if p.appeal_text %}الحكم الابتدائي{% else %}{{ dk.body_head }}{% endif %}</h2>
       <div class="sheet"><div class="text" id="jbody">{{ p.judgment_text|jblocks(p.cites) }}</div></div>
       {% if p.appeal_text %}<h2 class="jpart" id="sec-appeal">حكم الاستئناف</h2><div class="sheet"><div class="text" id="jappeal">{{ p.appeal_text|jblocks(p.cites, 'app') }}</div></div>{% endif %}
-      <p class="lawmeta" style="margin-top:16px">اضغط على أي مادة مظللة لمعاينة نصها مباشرة. المصدر: {{ src.desc }} (بأسماء أطراف محجوبة في الأصل).</p>
+      <section class="jsrc-card" aria-labelledby="h-jsrc">
+        <h2 id="h-jsrc">التوثيق والمصدر الرسمي</h2>
+        <dl class="jsrc-grid">
+          <div><dt>الجهة الناشرة</dt><dd>{{ src.desc }}</dd></div>
+          {% if p.publication and p.publication not in src.desc %}<div><dt>المجموعة / الإصدار</dt><dd>{{ p.publication }}</dd></div>{% endif %}
+          {% if p.level %}<div><dt>الدرجة القضائية</dt><dd>{{ p.level }}</dd></div>{% endif %}
+          <div><dt>خصوصية النص</dt><dd>مُنقّى من أسماء الأطراف في المصدر الرسمي؛ انقر على أي مادة نظامية مظللة لمعاينة نصها الساري.</dd></div>
+        </dl>
+        {% if p.portal_url or p.source_url %}<p style="margin:10px 0 0"><a class="more" href="{{ p.portal_url or p.source_url }}" rel="noopener nofollow" target="_blank">{{ src.btn }} ↗</a></p>{% endif %}
+      </section>
     {% else %}
       <p class="state">لم نحفظ نص هذا الحكم بعد. نعرض المواضع التي يستشهد فيها بمواد الأنظمة، والنص الكامل في مصدره.</p>
       {% for c in p.cites %}{% if c.quote %}<div class="sheet"><p class="lawmeta">{% if c.num %}{{ c|lab }} من {% endif %}{{ c.law_title }}</p><div class="text"><p>…{{ c.quote }}…</p></div></div>{% endif %}{% endfor %}

@@ -37,9 +37,15 @@
     "sentence": "يجوز بقرار من الوزير- بناء على مقتضيات المصلحة العامة- قصر منح الترخيص بمزاولة إحدى المهن المنصوص عليها في هذا النظام على السعوديين دون غيرهم.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-professions-practice-law-er",
+      "article": "4"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): المادة اللائحية المقترحة (الفقرة 1-4) تنفذ مباشرة التفويض النظامي الوارد في المادة (4) وتحدد ضوابط قصر منح الترخيص على السعوديين.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "يجوز قصر الترخيص بمزاولة المهنة على السعوديين الممارسين ألي من المهن الصحية المذكورة بالمادة 1-4"
   },
   {
     "id": "health-professions-practice-law/7/1",
@@ -49,9 +55,15 @@
     "sentence": "أ - يجب على الممارس الصحي أن يعمل على تنمية معلوماته، وأن يتابع التطورات العلمية والاكتشافات الحديثة في مجال تخصصه، وعلى إدارات المنشآت الصحية تسهيل حضوره للندوات والدورات وفقًا للضوابط التي تحددها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-health-professions-practice-law-er",
+      "article": "7"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص اللائحي المقترح ينفذ مباشرة التفويض النظامي الصادر للهيئة في المادة (7/أ) بشأن تحديد ضوابط تنمية المعلومات وساعات التعليم وحضور الدورات والندوات.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "تضع الهيئة للممارس الصحي وإلدارات المنشآت الصحية ضوابط تنمية المعلومات على أن تشمل ساعات التعليم الصحي المستمر"
   },
   {
     "id": "health-professions-practice-law/10/1",
@@ -76,9 +88,15 @@
     "sentence": "أن يبلغ الجهات الأمنية والصحية المختصة، ويصدر الوزير قرارًا بتحديد الأمراض التي يجب التبليغ عنها، والجهة التي تبلغ إليها، والإجراءات الواجب اتباعها في هذا الشأن.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-health-professions-practice-law-er",
+      "article": "11"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): تنص الفقرة (2-11) من اللائحة التنفيذية بشكل صريح ومباشر على تنفيذ التفويض النظامي المتعلق بآلية وإجراءات إصدار قرار الوزير لتحديد الأمراض المعدية الواجب التبليغ عنها والجهة المعنية",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "على الجهة المختصة في الوزارة تحديد األمراض المعدية التي يجب التبليغ ،عنها والجهة التي يبلغ لها ووضع القواعد واإلجراءات الوقائية والعالجية المناسبة ،لها ويصدر بذلك قرار من ،الوزير"
   },
   {
     "id": "health-professions-practice-law/22/1",
@@ -103,9 +121,15 @@
     "sentence": "2 - أن يصرف أي دواء إلا بوصفة طبية صادرة من طبيب مرخص له بمزاولة المهنة في المملكة، ويستثنى من ذلك الأدوية التي تحددها الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
+    "status": "linked",
+    "target": {
+      "law": "reg-moh-health-professions-practice-law-er",
+      "article": "23"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص اللائحي المقترح ينفذ بدقة الاستثناء المفوض لوزارة الصحة في المادة (23/2) من النظام، وذلك بالنص صراحة على استثناء الأدوية اللاوصفية المحددة في الدليل السعودي من شرط الوصفة الطب",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "يستثنى من صرف األدوية بموجب وصفة طبية األدوية الالوصفية التي يحددها الدليل السعودي لألدوية"
   },
   {
     "id": "health-professions-practice-law/23/2",
@@ -259,9 +283,15 @@
     "sentence": "ويمكن أن يشمل هذا التأمين التعاوني الإلزامي فئات أخرى من الممارسين الصحيين، وذلك بقرار من مجلس الوزراء بناءً على اقتراح وزير الصحة.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): reg-ncar-health-professions-practice-law-er, reg-moh-health-professions-practice-law-q1, reg-moh-health-professions-practice-law-er"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-2cbfc2b6bb",
+      "article": "1"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.98): القرار صادر عن مجلس الوزراء بناءً على اقتراح وزير الصحة وينص صراحة على شمول فئات أخرى من الممارسين الصحيين بالتأمين التعاوني الإلزامي تنفيذاً دقيقاً ومباشراً للمادة (41).",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.98,
+    "evidence": "الموافقة على أن يشمل التأمين التعاوني الإلزامي ضد الأخطاء المهنية الطبية الممارسين الصحيين العاملين في التخصصات الآتية: التمريض، والصيدلة، والتخدير"
   },
   {
     "id": "health-professions-practice-law/43/1",

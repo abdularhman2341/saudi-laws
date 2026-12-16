@@ -78,18 +78,41 @@ def cmd_import_dir(src: Path, fetched_at: str | None) -> None:
 
 
 def cmd_link_regulations() -> None:
-    """An executive regulation whose slug is <law>-implementing-regulations belongs to <law>.
-    Each still-unreviewed delegation in <law> that expects an executive regulation is linked
-    to it with status "linked"; a person still has to verify it (and point it at an article)."""
-    for reg_file in sorted((DATA / "laws").glob("*-implementing-regulations/law.json")):
+    """Link every clean executive regulation to its parent law's still-unreviewed regulation delegations.
+    Handles both `<law>-implementing-regulations` and `reg-*-er` instruments that carry `parent`."""
+    from . import quality
+
+    best_by_parent: dict[str, tuple[tuple[int, int, str], dict]] = {}
+    for reg_file in sorted((DATA / "laws").glob("*/law.json")):
         reg = json.loads(reg_file.read_text(encoding="utf-8"))
-        parent = reg["slug"].removesuffix("-implementing-regulations")
-        parent_dir = DATA / "laws" / parent
-        if not (parent_dir / "law.json").exists():
+        slug = reg["slug"]
+        parent = reg.get("parent")
+        if slug.endswith("-implementing-regulations") and not parent:
+            cand_parent = slug.removesuffix("-implementing-regulations")
+            if (DATA / "laws" / cand_parent / "law.json").exists():
+                reg["parent"], reg["kind"] = cand_parent, "executive_regulation"
+                _write(reg_file, reg)
+                parent = cand_parent
+        if not parent or reg.get("kind") != "executive_regulation":
             continue
-        reg["parent"], reg["kind"] = parent, "executive_regulation"
-        _write(reg_file, reg)
-        deleg_file = parent_dir / "delegations.json"
+        if not (DATA / "laws" / parent / "law.json").exists():
+            continue
+        texts = [a.get("text") or "" for a in reg.get("articles", [])]
+        if not texts or quality.placeholder(reg.get("title") or "") or quality.garbled(texts):
+            continue
+        import re as _re
+        ym = _re.search(r"1[34]\d\d", reg.get("issued_hijri") or "")
+        year = int(ym.group(0)) if ym else 0
+        # Prefer official *-implementing-regulations, then newest issued year, then non-draft
+        is_draft = 1 if "draft" in slug or "مشروع" in (reg.get("title") or "") else 0
+        is_boe = 0 if slug.endswith("-implementing-regulations") else 1
+        rank = (is_draft, is_boe, -year, slug)
+        if parent not in best_by_parent or rank < best_by_parent[parent][0]:
+            best_by_parent[parent] = (rank, reg)
+
+    total_linked = 0
+    for parent, (_rank, reg) in sorted(best_by_parent.items()):
+        deleg_file = DATA / "laws" / parent / "delegations.json"
         if not deleg_file.exists():
             continue
         dels = json.loads(deleg_file.read_text(encoding="utf-8"))
@@ -97,9 +120,13 @@ def cmd_link_regulations() -> None:
         for d in dels:
             if d["status"] == "detected" and d["instrument"] == "executive_regulation":
                 d["status"], d["target"] = "linked", {"law": reg["slug"], "article": None}
+                d["method"] = "parent_exec_reg"
                 n += 1
-        _write(deleg_file, dels)
-        print(f"{parent} → {reg['slug']}: {n} linked")
+        if n:
+            _write(deleg_file, dels)
+            total_linked += n
+            print(f"{parent} → {reg['slug']}: {n} linked")
+    print(f"Total executive-regulation delegations newly linked: {total_linked}")
 
 
 def cmd_import_qadha(file: Path, law_slug: str | None) -> None:
@@ -114,6 +141,67 @@ def cmd_import_qadha(file: Path, law_slug: str | None) -> None:
     qadha.write(insts, links, DATA)
     print(f"{file.name}: {len(insts)} instruments, {len(links)} links"
           + (f", {len(skipped)} articles with no BOE law skipped" if skipped else ""))
+
+
+def cmd_sync_reviews(*, data_dir: Path | None = None, auto_strict: bool = False) -> dict:
+    """Apply unsynced delegation review decisions from D1 or local inbox into data/laws/*/delegations.json."""
+    from .web import inbox
+
+    base = data_dir or DATA
+    reviews = inbox.list_reviews(unsynced_only=True, limit=5000)
+    by_law: dict[str, list[dict]] = {}
+    for r in reviews:
+        by_law.setdefault(r["law"], []).append(r)
+
+    applied_ids: list[str] = []
+    laws_updated = 0
+    strict_enabled = 0
+
+    for slug, items in sorted(by_law.items()):
+        deleg_file = base / "laws" / slug / "delegations.json"
+        if not deleg_file.exists():
+            continue
+        dels = json.loads(deleg_file.read_text(encoding="utf-8"))
+        by_id = {d["id"]: d for d in dels}
+        changed = False
+        for r in items:
+            d = by_id.get(r["delegation_id"])
+            if not d:
+                continue
+            dec = r["decision"]
+            if dec == "verified":
+                d["status"] = "verified"
+                d["note"] = f"verified by {r.get('reviewer', 'admin')}" + (f": {r['note']}" if r.get("note") else "")
+            elif dec == "rejected":
+                d["status"] = "rejected"
+                d["target"] = None
+                d["note"] = f"rejected by {r.get('reviewer', 'admin')}" + (f": {r['note']}" if r.get("note") else "")
+            elif dec == "retarget" and r.get("target_law"):
+                d["status"] = "verified"
+                d["target"] = {"law": r["target_law"], "article": r.get("target_article") or None}
+                d["method"] = "manual_review"
+                d["note"] = f"retargeted & verified by {r.get('reviewer', 'admin')}"
+            else:
+                continue
+            applied_ids.append(r["delegation_id"])
+            changed = True
+        if changed:
+            _write(deleg_file, dels)
+            laws_updated += 1
+            if auto_strict:
+                has_verified = any(x.get("status") == "verified" for x in dels)
+                has_unverified_linked = any(x.get("status") == "linked" for x in dels)
+                law_file = base / "laws" / slug / "law.json"
+                if has_verified and not has_unverified_linked and law_file.exists():
+                    law_obj = json.loads(law_file.read_text(encoding="utf-8"))
+                    if not law_obj.get("strict_delegations"):
+                        law_obj["strict_delegations"] = True
+                        _write(law_file, law_obj)
+                        strict_enabled += 1
+
+    if applied_ids:
+        inbox.mark_reviews_synced(applied_ids)
+    return {"fetched": len(reviews), "applied": len(applied_ids), "laws_updated": laws_updated, "strict_enabled": strict_enabled}
 
 
 def main() -> None:
@@ -154,6 +242,21 @@ def main() -> None:
     ib = sub.add_parser("import-bog", help="Board of Grievances (ديوان المظالم) compendia folder → data/precedents/bog-*.jsonl")
     ib.add_argument("dir")
     b = sub.add_parser("build"); b.add_argument("--db", default="build/saudi-laws.db")
+    rel = sub.add_parser("release", help="build DB + quality + optional clean-data export + compressed archive + optional R2 upload")
+    rel.add_argument("--db", default="build/saudi-laws.db")
+    rel.add_argument("--skip-build", action="store_true")
+    rel.add_argument("--export-clean", action="store_true")
+    rel.add_argument("--compress", choices=("auto", "gz", "zst"), default="gz")
+    rel.add_argument("--upload-r2", default=None, help="Cloudflare R2 bucket name to upload archive/quality/manifest")
+    ld = sub.add_parser("link-delegations", help="cross-model LLM delegation linker (Gemini + OpenAI) for top Saudi laws")
+    ld.add_argument("--db", default="build/saudi-laws.db")
+    ld.add_argument("--top-laws", type=int, default=35)
+    ld.add_argument("--max", dest="max_delegations", type=int, default=120)
+    ld.add_argument("--min-conf", type=float, default=0.85)
+    ld.add_argument("--checkpoint", default=None)
+    ld.add_argument("--dry-run", action="store_true")
+    sr = sub.add_parser("sync-reviews", help="pull approved/rejected delegation reviews from D1 or local inbox into data/laws/*/delegations.json")
+    sr.add_argument("--auto-strict", action="store_true", help="enable strict_delegations on laws where 100% of linked delegations are verified")
     a = ap.parse_args()
     if a.cmd == "fetch-boe":
         _save_law(a.boe_id, a.slug, boe.fetch(a.boe_id))
@@ -221,6 +324,24 @@ def main() -> None:
     elif a.cmd == "build":
         db = Path(a.db); db.parent.mkdir(parents=True, exist_ok=True)
         print(build(DATA, db))
+    elif a.cmd == "release":
+        from .publish import build_release
+        m = build_release(
+            DATA,
+            Path(a.db),
+            skip_build=a.skip_build,
+            export_clean=a.export_clean,
+            compress=a.compress,
+            upload_r2_bucket=a.upload_r2,
+        )
+        print(json.dumps(m, ensure_ascii=False, indent=2))
+    elif a.cmd == "link-delegations":
+        from .delegation_linker import run_linker
+        cp = Path(a.checkpoint) if a.checkpoint else None
+        print(run_linker(DATA, Path(a.db), top_laws=a.top_laws, max_delegations=a.max_delegations,
+                         min_confidence=a.min_conf, checkpoint_path=cp, dry_run=a.dry_run))
+    elif a.cmd == "sync-reviews":
+        print(cmd_sync_reviews(auto_strict=a.auto_strict))
 
 
 if __name__ == "__main__":

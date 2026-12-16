@@ -34,6 +34,7 @@ from starlette.staticfiles import StaticFiles
 
 from ..amendrefs import decision_keys, law_issuing_keys, refs as amend_refs, refs_with_spans
 from ..consolidate import CURRENT
+from ..kinds import agreement_doc_role
 from .. import quality
 from ..normalize import fts_match_expr, normalize, normalize_with_map, search_key, strip_ar_prefix
 from ..store import Store, article_num
@@ -235,13 +236,75 @@ def link_instruments_html(text: str, self_slug: str = "", prefer_dec_only: bool 
     return "".join(out)
 
 
-def paras(text: str | None, changed: set | None = None, note: str = "", link_slug: str | None = None) -> Markup:
+def _delegation_spans(text: str, inline_dels: list[dict] | None) -> list[tuple[int, int, dict]]:
+    """Locate linked delegation phrases inside paragraph `text` using normalized matching,
+    so inline clickable highlights work even after diacritic/hamza variations or amendments."""
+    if not text or not inline_dels:
+        return []
+    norm_line, idx_map = normalize_with_map(text)
+    if not norm_line or not idx_map:
+        return []
+    spans: list[tuple[int, int, dict]] = []
+
+    def _add(ns: int, ne: int, d: dict) -> bool:
+        if ns < 0 or ne <= ns or ne > len(idx_map):
+            return False
+        a, b = idx_map[ns], idx_map[ne - 1] + 1
+        if a >= b:
+            return False
+        if any(sa < b and a < sb for sa, sb, _ in spans):
+            return False
+        spans.append((a, b, d))
+        return True
+
+    for d in inline_dels:
+        phrase = normalize(d.get("phrase") or "").strip()
+        if len(phrase) < 4:
+            continue
+        sent = normalize(d.get("sentence") or "").strip()
+        pos = -1
+        if sent and len(sent) >= len(phrase):
+            s_idx = norm_line.find(sent[: min(len(sent), 80)])
+            if s_idx >= 0:
+                pos = norm_line.find(phrase, s_idx, min(len(norm_line), s_idx + len(sent) + 40))
+        if pos < 0:
+            pos = norm_line.find(phrase)
+        if pos >= 0:
+            _add(pos, pos + len(phrase), d)
+
+    spans.sort(key=lambda x: x[0])
+    return spans
+
+
+def _render_inline_text(ptext: str, link_slug: str | None, inline_dels: list[dict] | None) -> str:
+    d_spans = _delegation_spans(ptext, inline_dels)
+    if not d_spans:
+        return link_instruments_html(ptext, self_slug=link_slug) if link_slug is not None else str(escape(ptext))
+    out: list[str] = []
+    pos = 0
+    for a, b, d in d_spans:
+        seg = ptext[pos:a]
+        out.append(link_instruments_html(seg, self_slug=link_slug) if link_slug is not None else str(escape(seg)))
+        cls = "del-ref is-verified" if d.get("verified") else "del-ref"
+        tip = d.get("target_title") or "عرض القرار أو اللائحة المرتبطة"
+        out.append(
+            f'<button type="button" class="{cls}" data-del-id="{escape(d["id"])}" '
+            f'aria-haspopup="dialog" aria-expanded="false" title="{escape(tip)}">{escape(ptext[a:b])}</button>'
+        )
+        pos = b
+    tail = ptext[pos:]
+    out.append(link_instruments_html(tail, self_slug=link_slug) if link_slug is not None else str(escape(tail)))
+    return "".join(out)
+
+
+def paras(text: str | None, changed: set | None = None, note: str = "", link_slug: str | None = None,
+          inline_dels: list[dict] | None = None) -> Markup:
     html = []
     ps = split_paras(text)
     if changed is not None and ps and all(_pkey(x) in changed for x in ps):
         changed = None  # whole article amended: the state line above says it once, no per-paragraph marks
     for ptext in ps:
-        rendered = link_instruments_html(ptext, self_slug=link_slug) if link_slug is not None else str(escape(ptext))
+        rendered = _render_inline_text(ptext, link_slug, inline_dels)
         if changed is not None and _pkey(ptext) in changed:
             html.append(f'<p class="amended">{rendered}{f' <span class="am">{note}</span>' if note else ''}</p>')
         else:
@@ -436,6 +499,15 @@ class Site:
                 "SELECT DISTINCT parent FROM laws WHERE parent IS NOT NULL AND kind IN ('executive_regulation','rules')"
             )
         }
+        agr_info = {
+            r["slug"]: (r["chars"], r["head"])
+            for r in self.rows(
+                """SELECT l.slug, coalesce(sum(length(a.text)), 0) AS chars,
+                          coalesce(min(substr(a.text, 1, 450)), '') AS head
+                   FROM laws l LEFT JOIN articles a ON a.law=l.slug
+                   WHERE l.kind='agreement' GROUP BY l.slug"""
+            )
+        }
         rows = self.rows("SELECT slug, title, kind, status, parent, issued_hijri FROM laws")
         for r in rows:
             r["n"] = art_counts.get(r["slug"], 0)
@@ -445,6 +517,11 @@ class Site:
             m = re.search(r"(1[34]\d\d)", r.get("issued_hijri") or "")
             r["year_h"] = int(m.group(1)) if m else 0
             r["tier"] = law_tier(r["slug"], r["kind"], r["title"])
+            if r["kind"] == "agreement":
+                chars, head = agr_info.get(r["slug"], (0, ""))
+                r["agr_role"] = agreement_doc_role(r["title"], r["n"], chars, head)
+            else:
+                r["agr_role"] = ""
             r["withheld"] = self.withheld.get(r["slug"])
             if r["withheld"] == "placeholder":
                 r["title"] = "وثيقة عنوانها قيد المراجعة"
@@ -496,6 +573,11 @@ class Site:
         if not r:
             return None
         law = r[0]
+        if self.store._has_law_flags:
+            fl = self.rows("SELECT strict_delegations FROM law_flags WHERE slug=?", (slug,))
+            law["strict_delegations"] = int(fl[0]["strict_delegations"]) if fl else 0
+        else:
+            law["strict_delegations"] = int(law.get("strict_delegations") or 0)
         law["title"] = quality.display_title(law["title"])
         law["tier"] = law_tier(slug, law["kind"], law["title"])
         law["tier_label"] = TIER_LABEL.get(law["tier"], "")
@@ -1009,6 +1091,9 @@ async def laws_index(request: Request):
     region = request.query_params.get("region", "") if kind == "agreement" else ""
     if region not in ("", "arab", "gcc", "intl"):
         region = ""
+    dtype = request.query_params.get("dtype", "") if kind == "agreement" else ""
+    if dtype not in ("", "full_text", "ratification", "summary_pdf"):
+        dtype = ""
     sort = request.query_params.get("sort", "")
     if sort not in ("", "newest", "articles", "alpha"):
         sort = ""
@@ -1018,6 +1103,7 @@ async def laws_index(request: Request):
     clean_rows = [t for t in all_rows if not t.get("withheld")]
     tier_counts = {"all": len(clean_rows), "basic": 0, "ordinary": 0, "org": 0}
     region_counts = {"all": len(clean_rows), "arab": 0, "gcc": 0, "intl": 0}
+    dtype_counts = {"all": 0, "full_text": 0, "ratification": 0, "summary_pdf": 0}
     basic_laws: list[dict] = []
     if kind == "law":
         by_slug = {t["slug"]: t for t in clean_rows}
@@ -1039,6 +1125,15 @@ async def laws_index(request: Request):
         rows = [t for t in clean_rows if t.get("region") == region]
     else:
         rows = list(clean_rows)
+    if kind == "agreement" and not show_withheld:
+        dtype_counts["all"] = len(rows)
+        for t in rows:
+            arole = t.get("agr_role") or "ratification"
+            if arole in dtype_counts:
+                dtype_counts[arole] += 1
+        if dtype:
+            rows = [t for t in rows if t.get("agr_role") == dtype]
+    _AGR_ORDER = {"full_text": 0, "summary_pdf": 1, "ratification": 2}
     if sort == "newest":
         rows.sort(key=lambda t: (-t.get("year_h", 0), t["status"] != "ساري", t["key"]))
     elif sort == "articles":
@@ -1048,6 +1143,8 @@ async def laws_index(request: Request):
     elif kind == "law" and tier == "basic":
         order_idx = {s: idx for idx, s in enumerate(BASIC_LAW_ORDER)}
         rows.sort(key=lambda t: order_idx.get(t["slug"], 99))
+    elif kind == "agreement":
+        rows.sort(key=lambda t: (_AGR_ORDER.get(t.get("agr_role", ""), 2), -(t.get("n") or 0), t["key"]))
     else:
         rows.sort(key=lambda t: (t["status"] != "ساري", t["key"]))
     alpha_letters: list[str] = []
@@ -1062,6 +1159,7 @@ async def laws_index(request: Request):
         alpha_letters.sort()
     return render(request, "laws.html", kind=kind, tier=tier, tier_counts=tier_counts, tier_labels=TIER_PLURAL,
                   region=region, region_counts=region_counts, region_labels=REGION_PLURAL,
+                  dtype=dtype, dtype_counts=dtype_counts,
                   basic_laws=basic_laws, sort=sort, rows=rows, withheld_n=len(withheld_rows),
                   show_withheld=show_withheld, alpha_letters=alpha_letters, nav="laws")
 
@@ -1100,8 +1198,13 @@ async def law_page(request: Request):
     as_text = law["kind"] != "law" and len(arts) <= 3
     full = SITE.rows("SELECT num, label, text FROM articles WHERE law=? ORDER BY seq", (slug,)) if as_text else []
     jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
+    agr_role = ""
+    if law["kind"] == "agreement":
+        total_chars = sum(len(a.get("body") or "") for a in arts)
+        head_txt = (arts[0].get("body") or "")[:450] if arts else ""
+        agr_role = agreement_doc_role(law["title"], len(arts), total_chars, head_txt)
     return render(request, "law.html", law=law, arts=arts, seqs=arts, under=under, under_n=len(under), amends=amends, refers=refers, recent=recent, linked=linked, jn=jn,
-                  q=q, hits=hits, as_text=as_text, full=full,
+                  q=q, hits=hits, as_text=as_text, full=full, agr_role=agr_role,
                   amended=sum(1 for a in arts if a["changed"]), repealed=sum(1 for a in arts if a["status"] == "repealed"))
 
 
@@ -1154,13 +1257,16 @@ def issued_under(a: dict, linked: list[dict], pending: list[dict]) -> tuple[list
                                 FROM laws l WHERE l.slug=?""", (d["target_law"],))
             if not meta or SITE.withheld.get(d["target_law"]):
                 continue
-            c = cards[d["target_law"]] = dict(meta[0], article=None, excerpt="", sentence=d["sentence"])
+            c = cards[d["target_law"]] = dict(meta[0], article=None, excerpt="", sentence=d["sentence"],
+                                              verified=(d.get("status") == "verified"))
             row = SITE.rows("SELECT num, label, text FROM articles WHERE law=? AND (? IS NULL OR num=?) ORDER BY seq LIMIT 1",
                             (d["target_law"], d["target_article"], d["target_article"]))
             if row:
                 c["excerpt"] = row[0]["text"]
                 if d["target_article"]:
                     c["article"] = row[0]
+        elif d.get("status") == "verified":
+            c["verified"] = True
         if shown_k and _k(d["sentence"]) in shown_k and _k(c["sentence"]) not in shown_k:
             c["sentence"] = d["sentence"]  # quote the clause of the wording in force
     seen, todo = set(), []
@@ -1264,15 +1370,54 @@ async def article_page(request: Request):
         y = re.search(r"1[34]\d\d", law["issued_hijri"])
         orig_year = ar(y.group(0)) if y else ""
     under_n = SITE.rows("SELECT count(*) n FROM laws WHERE parent=?", (slug,))[0]["n"]
-    linked = [d for d in a["delegations"] if d["target_law"]]
-    pending = [d for d in a["delegations"] if not d["target_law"]]
+    strict_mode = bool(law.get("strict_delegations"))
+    linked = [
+        d for d in a["delegations"]
+        if d["target_law"] and d["status"] != "rejected" and (not strict_mode or d["status"] == "verified")
+    ]
+    pending = [d for d in a["delegations"] if not d["target_law"] and d["status"] != "rejected"]
     issued, pending_now = issued_under(a, linked, pending)
+    inline_dels: list[dict] = []
+    cards_by_slug = {c["slug"]: c for c in issued}
+    for d in linked:
+        c = cards_by_slug.get(d["target_law"])
+        if not c or not (d.get("phrase") or "").strip():
+            continue
+        art_num = d.get("target_article") or (c["article"]["num"] if c.get("article") else None)
+        art_label = ""
+        excerpt = c.get("excerpt") or ""
+        if art_num:
+            arow = SITE.rows("SELECT num, label, coalesce(current_text, text) AS body FROM articles WHERE law=? AND num=?", (d["target_law"], art_num))
+            if arow:
+                art_label = article_label(arow[0])
+                excerpt = arow[0]["body"] or excerpt
+        excerpt_clean = quality.clean_display_text(excerpt)
+        if len(excerpt_clean) > 420:
+            excerpt_clean = excerpt_clean[:420].rsplit(" ", 1)[0] + "…"
+        t_url = f"/law/{quote(d['target_law'])}" + (f"/{quote(art_num)}" if art_num else "")
+        inline_dels.append({
+            "id": d["id"],
+            "phrase": d["phrase"],
+            "sentence": d["sentence"],
+            "verified": d["status"] == "verified",
+            "status_label": "مُراجع" if d["status"] == "verified" else "ربط آلي",
+            "target_law": d["target_law"],
+            "target_title": quality.display_title(c["title"]),
+            "target_kind_label": KIND_LABEL.get(c["kind"], "وثيقة"),
+            "target_issued": hijri(c.get("issued_hijri")) if c.get("issued_hijri") else "",
+            "target_article_label": art_label,
+            "target_url": t_url,
+            "excerpt": excerpt_clean,
+            "evidence": (d.get("evidence") or "")[:200],
+            "report_url": f"/report?type=link&law={quote(slug)}&num={quote(a['num'])}",
+        })
     jn = SITE.rows("SELECT count(DISTINCT precedent) n FROM precedent_cites WHERE law=?", (slug,))[0]["n"]
     has_cur_diff = bool(a.get("current_text") and a.get("consolidation") in CURRENT and a.get("consolidation") != "added"
                         and a.get("status") != "repealed" and a.get("consolidation") not in ("repealed", "merged"))
     adiff = diff_html(a.get("text"), a.get("current_text")) if has_cur_diff else Markup("")
     return render(request, "article.html", a=a, law=law, seqs=seqs, prev_a=prev_a, next_a=next_a, jn=jn,
                   history=history, linked=linked, pending=pending, under_n=under_n, issued=issued, pending_now=pending_now,
+                  inline_dels=inline_dels,
                   amend_note=amend_note, repeal_note=repeal_note, cur_year=cur_year, orig_year=orig_year, adiff=adiff)
 
 
@@ -1551,7 +1696,9 @@ async def judgment_download(request: Request):
     if appeal_clean:
         body += "\n\nحكم الاستئناف\n\n" + jud.clean_text(appeal_clean)
     src = _judgment_source(p)
-    body += f"\n\n(نُشر هذا الحكم في {src['desc']}. نُقل عن الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
+    dk = _judgment_doc_kind(p)
+    pub_extra = f" ({p['publication']})" if p.get("publication") and p["publication"] not in src["desc"] else ""
+    body += f"\n\n(نُشر هذا ال{dk['noun']} في {src['desc']}{pub_extra}. نُقل عن منصة الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
     safe_no = re.sub(r"[\\/]+", "-", str(p.get("judgment_no") or p["id"]))
     name = f"judgment-{safe_no}.txt"
     return Response(body.encode("utf-8"), media_type="text/plain; charset=utf-8",
@@ -1575,8 +1722,10 @@ async def judgment_word(request: Request):
         page = page.replace("http://", "https://", 1)
     safe_id = re.sub(r"[\\/]+", "-", str(p["id"]))
     safe_no = re.sub(r"[\\/]+", "-", str(p.get("judgment_no") or p["id"]))
-    name = "حكم " + safe_no + ".docx"
-    return Response(jud.word(p, hijri, page, ar),
+    src = _judgment_source(p)
+    dk = _judgment_doc_kind(p)
+    name = f"{dk['noun']} {safe_no}.docx"
+    return Response(jud.word(p, hijri, page, ar, source_desc=src["desc"]),
                     media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
                     headers={"Content-Disposition": f"attachment; filename=\"judgment-{quote(safe_id, safe='.-_')}.docx\"; filename*=UTF-8''{quote(name, safe='.-_')}",
                              "Cache-Control": "public, max-age=600"})
@@ -1628,8 +1777,12 @@ async def judgment_page(request: Request):
     copy_body = jud.clean_text(p["judgment_text"]) if p.get("judgment_text") else ""
     copy_appeal = jud.clean_text(p["appeal_text"]) if p.get("appeal_text") else ""
     pdf_warning = quality.precedent_ocr_warning(p.get("judgment_text") or p.get("summary") or "")
+    ruling_summary = jud.extract_ruling(p.get("appeal_text")) or jud.extract_ruling(p.get("judgment_text"))
+    ruling_is_appeal = bool(p.get("appeal_text") and jud.extract_ruling(p.get("appeal_text")))
+    read_mins = jud.reading_minutes(p.get("judgment_text"), p.get("appeal_text"))
     return render(request, "judgment.html", p=p, dk=_judgment_doc_kind(p), copy_head="\n".join(judgment_header(p)),
                   copy_body=copy_body, copy_appeal=copy_appeal, deduped=deduped, pdf_warning=pdf_warning,
+                  ruling_summary=ruling_summary, ruling_is_appeal=ruling_is_appeal, read_mins=read_mins,
                   src=_judgment_source(p), sections=secs, cite_groups=list(cite_groups_map.values()),
                   related=related, nav="judgments")
 
@@ -2026,6 +2179,205 @@ async def admin_inbox_file(request: Request):
     ))
 
 
+_REVIEW_COOKIE = "sl_reviewer"
+
+
+def _reviewer_tokens() -> dict[str, str]:
+    """Parse REVIEWER_TOKENS env var ('name1:tok1,name2:tok2') plus ADMIN_TOKEN as 'admin'."""
+    out: dict[str, str] = {}
+    adm = _admin_expected()
+    if adm:
+        out["admin"] = adm
+    raw = os.environ.get("REVIEWER_TOKENS", "").strip()
+    for part in raw.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if ":" in part:
+            name, tok = part.split(":", 1)
+            name, tok = name.strip(), tok.strip()
+            if name and tok:
+                out[name] = tok
+        else:
+            out["reviewer"] = part
+    return out
+
+
+def _review_sig(name: str, tok: str) -> str:
+    return hmac.new(tok.encode("utf-8"), f"saudi-laws-review-v1:{name}".encode("utf-8"), hashlib.sha256).hexdigest()
+
+
+def _review_identity(request: Request) -> str | None:
+    tokens = _reviewer_tokens()
+    if not tokens:
+        return None
+    adm = tokens.get("admin")
+    if adm and _admin_authed(request, adm):
+        return "admin"
+    cookie = request.cookies.get(_REVIEW_COOKIE, "")
+    if "|" in cookie:
+        name, sig = cookie.split("|", 1)
+        tok = tokens.get(name)
+        if tok and hmac.compare_digest(sig, _review_sig(name, tok)):
+            return name
+    auth = request.headers.get("authorization", "")
+    if auth.lower().startswith("bearer "):
+        cand = auth[7:].strip()
+        for name, tok in tokens.items():
+            if hmac.compare_digest(cand, tok):
+                return name
+    return None
+
+
+async def admin_review(request: Request):
+    tokens = _reviewer_tokens()
+    if not tokens:
+        return not_found(request, "الصفحة")
+    if request.method == "POST":
+        form = await request.form()
+        cand = str(form.get("token", "")).strip()
+        matched_name = None
+        for name, tok in tokens.items():
+            if cand and hmac.compare_digest(cand, tok):
+                matched_name = name
+                break
+        if matched_name:
+            resp = RedirectResponse("/admin/review", status_code=303)
+            secure = request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https"
+            resp.set_cookie(
+                _REVIEW_COOKIE,
+                f"{matched_name}|{_review_sig(matched_name, tokens[matched_name])}",
+                httponly=True, samesite="lax", secure=secure, max_age=86400 * 14,
+            )
+            return _noindex(resp)
+        return _noindex(render(request, "admin_review.html", authed=False, error="رمز المراجعة غير صحيح.", cache=0))
+
+    reviewer = _review_identity(request)
+    if not reviewer:
+        return _noindex(render(request, "admin_review.html", authed=False, error="", cache=0))
+
+    law_filter = request.query_params.get("law", "").strip()
+    status_filter = request.query_params.get("status", "linked").strip()
+    if status_filter not in ("linked", "verified", "rejected"):
+        status_filter = "linked"
+    method_filter = request.query_params.get("method", "").strip()
+
+    # Overlay latest D1/local unsynced reviews so reviewers immediately see their own decisions
+    saved_reviews = {r["delegation_id"]: r for r in inbox.list_reviews(limit=2000)}
+
+    has_meta = SITE.store._has_deleg_meta
+    has_inline_meta = SITE.store._has_inline_deleg_meta
+    if has_meta:
+        sql = """SELECT d.id, d.law, d.num, d.phrase, d.sentence, d.delegate, d.status,
+                        d.target_law, d.target_article, d.note, m.method, m.confidence, m.evidence,
+                        l1.title AS law_title, l2.title AS target_title
+                 FROM delegations d
+                 JOIN laws l1 ON l1.slug=d.law
+                 LEFT JOIN laws l2 ON l2.slug=d.target_law
+                 LEFT JOIN delegation_meta m ON m.id=d.id
+                 WHERE d.target_law IS NOT NULL"""
+    elif has_inline_meta:
+        sql = """SELECT d.id, d.law, d.num, d.phrase, d.sentence, d.delegate, d.status,
+                        d.target_law, d.target_article, d.note, d.method, d.confidence, d.evidence,
+                        l1.title AS law_title, l2.title AS target_title
+                 FROM delegations d
+                 JOIN laws l1 ON l1.slug=d.law
+                 LEFT JOIN laws l2 ON l2.slug=d.target_law
+                 WHERE d.target_law IS NOT NULL"""
+    else:
+        sql = """SELECT d.id, d.law, d.num, d.phrase, d.sentence, d.delegate, d.status,
+                        d.target_law, d.target_article, d.note, NULL AS method, NULL AS confidence, NULL AS evidence,
+                        l1.title AS law_title, l2.title AS target_title
+                 FROM delegations d
+                 JOIN laws l1 ON l1.slug=d.law
+                 LEFT JOIN laws l2 ON l2.slug=d.target_law
+                 WHERE d.target_law IS NOT NULL"""
+    args: list = []
+    if law_filter:
+        sql += " AND d.law=?"
+        args.append(law_filter)
+    if method_filter and (has_meta or has_inline_meta):
+        sql += " AND m.method=?" if has_meta else " AND d.method=?"
+        args.append(method_filter)
+    sql += " ORDER BY d.law, d.id LIMIT 250"
+    raw_rows = SITE.rows(sql, tuple(args))
+
+    queue: list[dict] = []
+    counts = {"linked": 0, "verified": 0, "rejected": 0, "unsynced": sum(1 for r in saved_reviews.values() if not r.get("synced"))}
+    for r in raw_rows:
+        ov = saved_reviews.get(r["id"])
+        eff_status = ov["decision"] if ov and ov["decision"] in ("verified", "rejected") else r["status"]
+        if ov and ov["decision"] == "retarget":
+            eff_status = "verified"
+            r["target_law"] = ov.get("target_law") or r["target_law"]
+            r["target_article"] = ov.get("target_article")
+        if eff_status in counts:
+            counts[eff_status] += 1
+        if eff_status != status_filter:
+            continue
+        excerpt = ""
+        if r["target_law"]:
+            arow = SITE.rows(
+                "SELECT num, label, coalesce(current_text, text) AS body FROM articles WHERE law=? AND (? IS NULL OR num=?) ORDER BY seq LIMIT 1",
+                (r["target_law"], r["target_article"], r["target_article"]),
+            )
+            if arow:
+                excerpt = quality.clean_display_text(arow[0]["body"] or "")[:500]
+                r["target_article_label"] = article_label(arow[0]) if r["target_article"] else ""
+        r["effective_status"] = eff_status
+        r["excerpt"] = excerpt
+        r["law_title"] = quality.display_title(r["law_title"])
+        r["target_title"] = quality.display_title(r["target_title"] or r["target_law"] or "")
+        r["reviewed_by"] = ov.get("reviewer") if ov else ""
+        queue.append(r)
+
+    top_laws = SITE.rows(
+        """SELECT d.law AS slug, l.title, count(*) AS n
+           FROM delegations d JOIN laws l ON l.slug=d.law
+           WHERE d.target_law IS NOT NULL
+           GROUP BY d.law ORDER BY n DESC LIMIT 40"""
+    )
+    for tl in top_laws:
+        tl["title"] = quality.display_title(tl["title"])
+
+    return _noindex(render(
+        request, "admin_review.html", authed=True, reviewer=reviewer, is_admin=(reviewer == "admin"),
+        queue=queue[:60], counts=counts, status_filter=status_filter, law_filter=law_filter,
+        method_filter=method_filter, top_laws=top_laws, cache=0,
+    ))
+
+
+async def admin_review_decide(request: Request):
+    reviewer = _review_identity(request)
+    if not reviewer:
+        return _noindex(RedirectResponse("/admin/review", status_code=303))
+    form = await request.form()
+    did = str(form.get("delegation_id", "")).strip()
+    law = str(form.get("law", "")).strip()
+    num = str(form.get("num", "")).strip()
+    decision = str(form.get("decision", "")).strip()
+    target_law = str(form.get("target_law", "")).strip() or None
+    target_article = str(form.get("target_article", "")).strip() or None
+    note = str(form.get("note", "")).strip() or None
+    if did and law and decision in ("verified", "rejected", "retarget"):
+        inbox.save_review(
+            did, law, num, decision,
+            target_law=target_law, target_article=target_article,
+            reviewer=reviewer, note=note,
+        )
+    back_law = str(form.get("back_law", "")).strip()
+    back_status = str(form.get("back_status", "linked")).strip()
+    qs = f"?status={quote(back_status)}" + (f"&law={quote(back_law)}" if back_law else "")
+    return _noindex(RedirectResponse(f"/admin/review{qs}", status_code=303))
+
+
+async def admin_review_logout(request: Request):
+    resp = RedirectResponse("/admin/review", status_code=303)
+    resp.delete_cookie(_REVIEW_COOKIE)
+    resp.delete_cookie(_ADMIN_COOKIE)
+    return _noindex(resp)
+
+
 async def admin_inbox_logout(request: Request):
     token = _admin_expected()
     if not token:
@@ -2076,6 +2428,9 @@ def web_routes() -> list:
         Route("/admin/inbox/status", admin_inbox_status, methods=["POST"]),
         Route("/admin/inbox/file/{name}", admin_inbox_file),
         Route("/admin/inbox/logout", admin_inbox_logout, methods=["POST"]),
+        Route("/admin/review", admin_review, methods=["GET", "POST"]),
+        Route("/admin/review/decide", admin_review_decide, methods=["POST"]),
+        Route("/admin/review/logout", admin_review_logout, methods=["POST"]),
         Route("/robots.txt", robots), Route("/sitemap.xml", sitemap), Route("/healthz", health),
         Mount("/static", StaticFiles(directory=HERE / "static"), name="static"),
     ]

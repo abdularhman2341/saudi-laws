@@ -11,18 +11,35 @@ from __future__ import annotations
 import io
 import re
 
+from .. import quality
 from ..normalize import search_key
+
+
+_PUNCT_SPACE_BEFORE = re.compile(r"\s+([،؛:.!؟])")
+_PUNCT_SPACE_AFTER = re.compile(r"([،؛.!؟])(?=[\u0621-\u064A])")
+_MULTI_WS = re.compile(r"[ \t]{2,}")
+
+
+def _polish_line(line: str) -> str:
+    """Clean font/spacing artifacts for comfortable reading without changing a single legal word."""
+    s = quality.clean_display_text(line)
+    s = _PUNCT_SPACE_BEFORE.sub(r"\1", s)
+    s = _PUNCT_SPACE_AFTER.sub(r"\1 ", s)
+    s = _MULTI_WS.sub(" ", s)
+    return s.strip()
 
 
 _HEAD = re.compile(
     r"^[\s.ـ\-–:]*(المرافعة|الوقائع|وقائع الدعوى|الوقائع والإجراءات|ملخص الدعوى|ملخص الوقائع|إجراءات الدعوى|"
+    r"الطلبات|الدفوع|"
     r"الأسباب|أسباب الحكم|أسباب القرار|حيثيات القرار|التسبيب|"
-    r"الحكم|نص الحكم|منطوق الحكم|منطوق القرار|نص القرار|قرار الدائرة|قرار اللجنة)\s*(?:[:：]\s*(.*)|)$"
+    r"الحكم|نص الحكم|منطوق الحكم|منطوق القرار|نص القرار|قرار الدائرة|قرار اللجنة|النتيجة)\s*(?:[:：]\s*(.*)|)$"
 )
 _INLINE_HEAD = re.compile(
     r"(?<=[\s.،؛:])(المرافعة|الوقائع|وقائع الدعوى|ملخص الدعوى|الأسباب|أسباب الحكم|أسباب القرار|"
     r"نص الحكم|منطوق الحكم|منطوق القرار|نص القرار|قرار اللجنة)\s*[:：]"
     r"|(?<=[.])\s*(الحكم)\s*[:：]"
+    r"|(?<=[\s.،؛])(?=فلهذه\s+الأسباب|ولهذه\s+الأسباب)"
 )
 _INLINE_SESSION = re.compile(
     r"(?<=التوفيق[\s.])\s*(?=وفي جلسة\b|فلدي\s*أنا\b|ففي هذا اليوم\b)"
@@ -42,6 +59,8 @@ _SEC_SLUGS = {
     "ملخص الدعوى": "facts",
     "ملخص الوقائع": "facts",
     "إجراءات الدعوى": "facts",
+    "الطلبات": "facts",
+    "الدفوع": "facts",
     "الأسباب": "reasons",
     "أسباب الحكم": "reasons",
     "أسباب القرار": "reasons",
@@ -54,6 +73,7 @@ _SEC_SLUGS = {
     "نص القرار": "ruling",
     "قرار الدائرة": "ruling",
     "قرار اللجنة": "ruling",
+    "النتيجة": "ruling",
 }
 
 
@@ -252,10 +272,10 @@ _LIST_START = re.compile(r"^\s*(?:[0-9٠-٩]+\s*[-.)/ـ]|[(\[][0-9٠-٩]+[)\]]|[
 
 
 def _lines(text: str | None) -> list[str]:
-    """Published lines, with the source's soft line breaks (a sentence cut mid-way) joined back."""
+    """Published lines, polished for readability with source soft line breaks joined back."""
     out: list[str] = []
     for line in (text or "").split("\n"):
-        line = line.strip()
+        line = _polish_line(line)
         if not line:
             continue
         if (out and not _SOFT_END.search(out[-1]) and not _LIST_START.match(line)
@@ -266,6 +286,45 @@ def _lines(text: str | None) -> list[str]:
     return out
 
 
+def extract_ruling(text: str | None, max_chars: int = 520) -> str:
+    """Extract the concise operative holding («منطوق الحكم/القرار») for the top quick-read card."""
+    if not text:
+        return ""
+    blks = blocks(text)
+    in_ruling = False
+    ruling_parts: list[str] = []
+    for kind, label, body in blks:
+        if kind == "head":
+            sk = section_kind(label)
+            if sk == "ruling":
+                in_ruling = True
+                continue
+            if in_ruling:
+                break
+        elif in_ruling:
+            piece = f"{label}: {body}".strip() if kind == "label" else body.strip()
+            if piece:
+                ruling_parts.append(piece)
+    if not ruling_parts:
+        # Fallback: locate explicit operative phrase («حكمت الدائرة» / «قررت الدائرة» / «قررت اللجنة»)
+        full = clean_text(text)
+        m = re.search(r"(?:فلهذه\s+الأسباب|ولهذه\s+الأسباب|حكمت\s+الدائرة|قررت\s+(?:الدائرة|اللجنة)|قضت\s+الدائرة)[^\n]{15,}", full)
+        if m:
+            ruling_parts = [m.group(0).strip()]
+    joined = " ".join(ruling_parts).strip()
+    if len(joined) > max_chars:
+        joined = joined[:max_chars].rsplit(" ", 1)[0] + "…"
+    return joined
+
+
+def reading_minutes(judgment_text: str | None, appeal_text: str | None = None) -> int:
+    """Estimated Arabic reading time in minutes (~180 words/min for legal prose)."""
+    words = len((judgment_text or "").split()) + len((appeal_text or "").split())
+    if words < 40:
+        return 0
+    return max(1, round(words / 180))
+
+
 def blocks(text: str | None) -> list[tuple[str, str, str]]:
     """(kind, label, body) per paragraph: kind is head (a section head), label (a party or field label) or p."""
     blks, _ = blocks_with_info(text)
@@ -273,9 +332,15 @@ def blocks(text: str | None) -> list[tuple[str, str, str]]:
 
 
 def citation(p: dict, hijri, ar=str) -> str:
-    """One line naming the judgment, for copies and the Word file: «حكم المحكمة التجارية في الرياض، رقم …، بتاريخ …»."""
+    """One line naming the precedent accurately: «حكم المحكمة...» or «قرار لجنة...» or «مبدأ المحكمة العليا...»."""
     court = re.sub(r"\s+-\s+", " في ", (p.get("court") or "").strip())
-    head = "قرار" if "العليا" in court else "حكم"
+    pid = (p.get("id") or "").lower()
+    if pid.startswith(("sup-", "bogsup-")):
+        head = "مبدأ"
+    elif pid.startswith(("gstc-", "crsd-", "idc-", "bfc-")) or "لجنة" in court or "العليا" in court:
+        head = "قرار"
+    else:
+        head = "حكم"
     bits = [f"{head} {court}".strip()]
     if p.get("judgment_no"):
         bits.append(f"رقم {ar(p['judgment_no'])}")
@@ -317,7 +382,7 @@ def _rtl(paragraph, size=None, bold=False, color=None):
     return paragraph
 
 
-def word(p: dict, hijri, page_url: str, ar=str) -> bytes:
+def word(p: dict, hijri, page_url: str, ar=str, source_desc: str | None = None) -> bytes:
     """The judgment as a right-to-left Word document, ending with where it was published."""
     from docx import Document
     from docx.oxml import OxmlElement
@@ -356,7 +421,10 @@ def word(p: dict, hijri, page_url: str, ar=str) -> bytes:
         para("المواد التي يستشهد بها الحكم", size=13, bold=True)
         for c in p["cites"]:
             para(("" if not c.get("num") else f"{c.get('label') or 'المادة ' + c['num']} من ") + c.get("law_title", c["law"]), size=12)
-    para("المصدر: " + (p.get("publication") or "منصة الأحكام القضائية، وزارة العدل") + ".", size=11, color="555555")
+    src_line = source_desc or p.get("publication") or "منصة الأحكام القضائية، وزارة العدل"
+    if p.get("publication") and source_desc and p["publication"] not in source_desc:
+        src_line = f"{source_desc} ({p['publication']})"
+    para("المصدر الرسمي: " + src_line + ".", size=11, color="555555")
     if p.get("portal_url") or p.get("source_url"):
         para("الحكم في مصدره: " + (p.get("portal_url") or p["source_url"]), size=10, color="555555")
     para("من منصة الأنظمة السعودية: " + page_url + " — للاطلاع والبحث لا يُغني عن الاستشارة القانونية.", size=10, color="555555")

@@ -151,9 +151,15 @@
     "sentence": "يجوز بقرار من الوزير المختص تكليف الموظف بالقيام بأعمال وظيفة معينة أو بالقيام بمهمة رسمية ، كما يجوز تكليفه بذلك مع قيامه بمهام وظيفته الأصلية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-1da30b39f3"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-58582ef55a",
+      "article": "26"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص المقترح ينص صراحة على تحديد إجراءات وشروط التكليف الواردة في المادة (23) من نظام الخدمة المدنية، مما يشكل ربطاً مباشراً وصحيحاً.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "تحدد إجراءات وشروط تكليف الموظف للقيام بأعمال وظيفة معينة أو بمهمة رسمية حسب المادة (23) من نظام الخدمة المدنية"
   },
   {
     "id": "civil-service-law/24/1",
@@ -235,9 +241,15 @@
     "sentence": "يجوز بقرار من الوزير المختص شغل بعض الوظائف بصفة مؤقته بمكافأة تحدد على أساس العمل بالقطعة أو الإنتاج أو الساعة حسب المعدلات التي يضعها مجلس الخدمة المدنية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-1da30b39f3"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-58582ef55a",
+      "article": "29"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): المادة اللائحية تحيل صراحة إلى المادة (25) من نظام الخدمة المدنية وتضع الضوابط والشروط اللازمة لتنفيذ شغل الوظائف المؤقتة وتحديد مكافآتها.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "يشترط لشغل الوظائف الشاغرة وفق المادة (25) من نظام الخدمة المدنية ما يلي:"
   },
   {
     "id": "civil-service-law/25/2",
@@ -382,9 +394,15 @@
     "sentence": "ح - الفصل بأمر ملكي أو بقرار من مجلس الوزراء.",
     "delegate": "council_of_ministers",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-1da30b39f3"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-14228ddac8",
+      "article": "210"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص المقترح في الفقرة (ح) من المادة (210) من اللائحة التنفيذية يطابق تماماً سبب إنهاء الخدمة الوارد في الفقرة (ح) من المادة (30) من نظام الخدمة المدنية.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "ح- الفصل بأمر ملكي أو بقرار من مجلس الوزراء."
   },
   {
     "id": "civil-service-law/30/2",
@@ -466,9 +484,15 @@
     "sentence": "ويعتمد الوزير المختص هذه الخطط بالتنسيق مع وزارة الخدمة المدنية.",
     "delegate": "minister",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-1da30b39f3"
+    "status": "linked",
+    "target": {
+      "law": "decision-hrsd-14228ddac8",
+      "article": "24"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.88): تنص المادة (24) من اللائحة التنفيذية للموارد البشرية صراحة على وضع خطة التوظيف السنوية واعتماد الوزير المختص لها، وهو ما يمثل التنفيذ الإجرائي المباشر لما فوضت به المادة (36 مكرر) ",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.88,
+    "evidence": "تضع الجهة الحكومية خطة توظيف سنوية استناداً إلى الميزانية السنوية المعتمدة لمواردها البشرية، ويعتمد الوزير المختص الخطة"
   },
   {
     "id": "civil-service-law/37/1",

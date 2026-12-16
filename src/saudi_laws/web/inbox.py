@@ -47,11 +47,38 @@ def folder() -> Path:
     return p
 
 
+def _d1_config() -> tuple[str, str] | None:
+    url = os.environ.get("QARINA_D1_API_URL", "").strip().rstrip("/")
+    tok = (os.environ.get("QARINA_INTERNAL_TOKEN") or os.environ.get("QARINA_D1_API_TOKEN") or "").strip()
+    if url and tok:
+        return url, tok
+    return None
+
+
+def _d1_request(method: str, path: str, payload: dict | None = None) -> dict:
+    cfg = _d1_config()
+    if not cfg:
+        raise RuntimeError("D1 API not configured")
+    base, tok = cfg
+    data = json.dumps(payload, ensure_ascii=False).encode("utf-8") if payload is not None else None
+    headers = {"Authorization": f"Bearer {tok}", "User-Agent": "saudi-laws-inbox/1.0"}
+    if data is not None:
+        headers["Content-Type"] = "application/json; charset=utf-8"
+    req = urllib.request.Request(f"{base}{path}", data=data, headers=headers, method=method)
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
 def _db() -> sqlite3.Connection:
     db = sqlite3.connect(folder() / "inbox.db")
     db.execute("""CREATE TABLE IF NOT EXISTS items (id INTEGER PRIMARY KEY, kind TEXT NOT NULL, at TEXT NOT NULL,
                   data TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'new')""")
     db.execute("CREATE TABLE IF NOT EXISTS misses (q TEXT PRIMARY KEY, n INTEGER NOT NULL, last TEXT NOT NULL)")
+    db.execute("""CREATE TABLE IF NOT EXISTS delegation_reviews (
+                  delegation_id TEXT PRIMARY KEY, law TEXT NOT NULL, num TEXT NOT NULL,
+                  decision TEXT NOT NULL, target_law TEXT, target_article TEXT,
+                  reviewer TEXT NOT NULL DEFAULT 'admin', note TEXT,
+                  updated_at TEXT NOT NULL, synced INTEGER NOT NULL DEFAULT 0)""")
     return db
 
 
@@ -67,12 +94,17 @@ def save(kind: str, data: dict) -> int:
     for k in _FREE_TEXT:
         if data.get(k):
             data[k] = redact(data[k])
-    with _lock:
-        db = _db()
-        cur = db.execute("INSERT INTO items (kind, at, data) VALUES (?,?,?)", (kind, _now(), json.dumps(data, ensure_ascii=False)))
-        db.commit()
-        item_id = cur.lastrowid
-        db.close()
+    now = _now()
+    if _d1_config():
+        res = _d1_request("POST", "/internal/inbox/items", {"kind": kind, "at": now, "data": data})
+        item_id = int(res.get("id", 0))
+    else:
+        with _lock:
+            db = _db()
+            cur = db.execute("INSERT INTO items (kind, at, data) VALUES (?,?,?)", (kind, now, json.dumps(data, ensure_ascii=False)))
+            db.commit()
+            item_id = cur.lastrowid
+            db.close()
     threading.Thread(target=_notify, args=(kind, item_id, data), daemon=True).start()
     return item_id
 
@@ -102,9 +134,16 @@ def log_miss(q: str) -> None:
     q = redact(q.strip())[:200]
     if not q:
         return
+    now = _now()
+    if _d1_config():
+        try:
+            _d1_request("POST", "/internal/inbox/misses", {"q": q, "at": now})
+        except Exception as exc:
+            print(f"[inbox] D1 log_miss failed: {exc}", file=sys.stderr)
+        return
     with _lock:
         db = _db()
-        db.execute("INSERT INTO misses VALUES (?,1,?) ON CONFLICT(q) DO UPDATE SET n=n+1, last=excluded.last", (q, _now()))
+        db.execute("INSERT INTO misses VALUES (?,1,?) ON CONFLICT(q) DO UPDATE SET n=n+1, last=excluded.last", (q, now))
         db.commit()
         db.close()
 
@@ -191,6 +230,10 @@ def _webhook(kind: str, item_id: int, data: dict) -> None:
 
 
 def counts() -> dict[str, int]:
+    if _d1_config():
+        r = _d1_request("GET", "/internal/inbox/counts")
+        return {"new": int(r.get("new", 0)), "done": int(r.get("done", 0)),
+                "all": int(r.get("all", 0)), "misses": int(r.get("misses", 0))}
     with _lock:
         db = _db()
         try:
@@ -204,21 +247,28 @@ def counts() -> dict[str, int]:
 
 
 def list_items(status: str = "new", limit: int = 200) -> list[dict]:
-    with _lock:
-        db = _db()
-        try:
-            if status in ("new", "done"):
-                rows = db.execute(
-                    "SELECT id, kind, at, data, status FROM items WHERE status=? ORDER BY id DESC LIMIT ?",
-                    (status, limit),
-                ).fetchall()
-            else:
-                rows = db.execute(
-                    "SELECT id, kind, at, data, status FROM items ORDER BY id DESC LIMIT ?",
-                    (limit,),
-                ).fetchall()
-        finally:
-            db.close()
+    if _d1_config():
+        qs = f"?status={status}&limit={int(limit)}"
+        rows = [
+            (r["id"], r["kind"], r["at"], r["data"], r["status"])
+            for r in _d1_request("GET", f"/internal/inbox/items{qs}").get("items", [])
+        ]
+    else:
+        with _lock:
+            db = _db()
+            try:
+                if status in ("new", "done"):
+                    rows = db.execute(
+                        "SELECT id, kind, at, data, status FROM items WHERE status=? ORDER BY id DESC LIMIT ?",
+                        (status, limit),
+                    ).fetchall()
+                else:
+                    rows = db.execute(
+                        "SELECT id, kind, at, data, status FROM items ORDER BY id DESC LIMIT ?",
+                        (limit,),
+                    ).fetchall()
+            finally:
+                db.close()
     out: list[dict] = []
     for item_id, kind, at, raw, st in rows:
         try:
@@ -253,6 +303,8 @@ def list_items(status: str = "new", limit: int = 200) -> list[dict]:
 def set_status(item_id: int, status: str) -> bool:
     if status not in ("new", "done"):
         return False
+    if _d1_config():
+        return bool(_d1_request("POST", "/internal/inbox/status", {"id": item_id, "status": status}).get("ok"))
     with _lock:
         db = _db()
         try:
@@ -264,6 +316,8 @@ def set_status(item_id: int, status: str) -> bool:
 
 
 def list_misses(limit: int = 50) -> list[dict]:
+    if _d1_config():
+        return list(_d1_request("GET", f"/internal/inbox/misses?limit={int(limit)}").get("misses", []))
     with _lock:
         db = _db()
         try:
@@ -271,6 +325,102 @@ def list_misses(limit: int = 50) -> list[dict]:
         finally:
             db.close()
     return [{"q": q, "n": n, "last": last} for q, n, last in rows]
+
+
+def save_review(
+    delegation_id: str,
+    law: str,
+    num: str,
+    decision: str,
+    *,
+    target_law: str | None = None,
+    target_article: str | None = None,
+    reviewer: str = "admin",
+    note: str | None = None,
+) -> bool:
+    if decision not in ("verified", "rejected", "retarget"):
+        return False
+    payload = {
+        "delegation_id": delegation_id,
+        "law": law,
+        "num": str(num),
+        "decision": decision,
+        "target_law": target_law or None,
+        "target_article": target_article or None,
+        "reviewer": reviewer or "admin",
+        "note": redact(note) if note else None,
+        "updated_at": _now(),
+    }
+    if _d1_config():
+        return bool(_d1_request("POST", "/internal/reviews", payload).get("ok"))
+    with _lock:
+        db = _db()
+        try:
+            db.execute(
+                """INSERT INTO delegation_reviews
+                   (delegation_id, law, num, decision, target_law, target_article, reviewer, note, updated_at, synced)
+                   VALUES (?,?,?,?,?,?,?,?,?,0)
+                   ON CONFLICT(delegation_id) DO UPDATE SET
+                     decision=excluded.decision,
+                     target_law=excluded.target_law,
+                     target_article=excluded.target_article,
+                     reviewer=excluded.reviewer,
+                     note=excluded.note,
+                     updated_at=excluded.updated_at,
+                     synced=0""",
+                (
+                    payload["delegation_id"], payload["law"], payload["num"], payload["decision"],
+                    payload["target_law"], payload["target_article"], payload["reviewer"],
+                    payload["note"], payload["updated_at"],
+                ),
+            )
+            db.commit()
+            return True
+        finally:
+            db.close()
+
+
+def list_reviews(*, unsynced_only: bool = False, law: str | None = None, limit: int = 1000) -> list[dict]:
+    if _d1_config():
+        qs = f"?limit={int(limit)}"
+        if unsynced_only:
+            qs += "&unsynced=1"
+        if law:
+            from urllib.parse import quote
+            qs += f"&law={quote(law)}"
+        return list(_d1_request("GET", f"/internal/reviews{qs}").get("reviews", []))
+    with _lock:
+        db = _db()
+        db.row_factory = sqlite3.Row
+        try:
+            sql = "SELECT * FROM delegation_reviews WHERE 1=1"
+            args: list = []
+            if unsynced_only:
+                sql += " AND synced=0"
+            if law:
+                sql += " AND law=?"
+                args.append(law)
+            sql += " ORDER BY updated_at DESC LIMIT ?"
+            args.append(limit)
+            return [dict(r) for r in db.execute(sql, args).fetchall()]
+        finally:
+            db.close()
+
+
+def mark_reviews_synced(ids: list[str]) -> int:
+    ids = [str(x) for x in ids if x]
+    if not ids:
+        return 0
+    if _d1_config():
+        return int(_d1_request("POST", "/internal/reviews/mark-synced", {"ids": ids}).get("updated", 0))
+    with _lock:
+        db = _db()
+        try:
+            db.executemany("UPDATE delegation_reviews SET synced=1 WHERE delegation_id=?", [(i,) for i in ids])
+            db.commit()
+            return len(ids)
+        finally:
+            db.close()
 
 
 def weekly_list(since_days: int = 7) -> str:

@@ -49,7 +49,7 @@ class RateLimitMiddleware:
         path, method = scope["path"], scope["method"]
         if path.startswith("/mcp"):
             bucket = "mcp"
-        elif method == "POST" and path not in ("/admin/inbox/status", "/admin/inbox/logout"):
+        elif method == "POST" and not path.startswith("/admin/"):
             bucket = "post"
         else:
             bucket = "page"

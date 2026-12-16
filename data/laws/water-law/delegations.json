@@ -304,9 +304,15 @@
     "sentence": "تعتمد الهيئة التعريفات المتعلقة بأنشطة تقديم الخدمة، ومراجعتها بشكل دوري، وعليها أثناء مراجعتها لهذه التعريفات مراعاة الآتي:",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-346ddf158b",
+      "article": "6"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): تنص الفقرة (8) من المادة السادسة صراحة على اختصاص المجلس باعتماد تعريفات أنشطة تقديم الخدمة وتعديلها، وهو ما يطابق موضوع التفويض المنصوص عليه في المادة (33) من نظام المياه.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "اعتماد تعريفات أنشطة تقديم الخدمة، وتعديلها بجميع مكوناتها ولجميع فئات المستهلكين"
   },
   {
     "id": "water-law/34/1",
@@ -376,9 +382,15 @@
     "sentence": "عند استخدام المياه لأغراض الري في الأنشطة الحضرية أو الزراعية، يجب استخدام أنظمة مرشدة لاستهلاك المياه، وفقًا لما تحدده لوائح الوزارة.",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c948921280",
+      "article": "11"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص اللائحي يجرّم بشكل مباشر عدم استخدام أنظمة الري المرشدة واستخدام منظومات ري غير مرشدة في كل من القطاعين الحضري والزراعي، مما ينفذ تماماً الالتزام المفوض به في المادة 40.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "6- استخدام منظومة ري غير مرشدة.\n7- وجود تسرب من شبكة الري أو شبكة المياه الداخلية.\n8- عدم وضع مواد توعوية بترشيد المياه في المرفق العام بلغات تناسب المستخدمين (لكل مبنى).\nثانيًا: القطاع الزراعي\n1- الإخلال باشتراطات تراخيص المياه فيما يخص ال"
   },
   {
     "id": "water-law/45/1",
@@ -520,9 +532,15 @@
     "sentence": "لا تجوز مزاولة أي من الأنشطة الآتية إلا بعد الحصول على الرخصة اللازمة وفقاً للمقابل المالي للرخصة -الذي تحدده اللجنة الوزارية- والاشتراطات التي تحددها الوزارة:",
     "delegate": "ministry",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-bdbbc72ab3",
+      "article": "1"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.9): النص اللائحي المقترح ينفذ بشكل مباشر وصريح اشتراطات الترخيص لمزاولة أنشطة استخراج وتوزيع المياه التي فوضت بها المادة (58) من نظام المياه.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.9,
+    "evidence": "لا يجوز البدء في مزاولة (نشاط استخراج المياه غير الصالحة للشرب، ونشاط بيع مياه الصرف الصحي المعالجة ثلاثياً، ونشاط توزيع المياه غير الصالحة للشرب) من خلال الأشياب ونقلها بالصهاريج إلا بعد الحصول على الرخصة اللازمة"
   },
   {
     "id": "water-law/58/2",
@@ -817,8 +835,9 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-c595d66e66",
-      "article": null
+      "article": "1"
     },
-    "note": "candidates (not linked): decision-uqn-c948921280, decision-uqn-5557da001a, decision-uqn-old-94deeb728f, decision-uqn-old-c595d66e66"
+    "note": "auto: decision-uqn-old-c595d66e66 preamble explicitly cites article 76",
+    "method": "preamble_exact"
   }
 ]

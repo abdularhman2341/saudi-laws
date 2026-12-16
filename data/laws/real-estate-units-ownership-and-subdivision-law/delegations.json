@@ -7,8 +7,12 @@
     "sentence": "يصدر وزير الشئون البلدية والقروية اللائحة التنفيذية والقرارات اللازمة لتنفيذ هذا النظام.",
     "delegate": "minister",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-real-estate-units-ownership-and-subdivision-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   }
 ]

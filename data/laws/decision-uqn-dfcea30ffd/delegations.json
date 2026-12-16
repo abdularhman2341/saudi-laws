@@ -19,9 +19,15 @@
     "sentence": "النشرة: نشرة دورية تصدرها الهيئة لكل ما يتعلق بالطلبات أو وثائق الحماية، وفقًا لأحكام النظام.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "6"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص اللائحي المقترح ينظم بشكل مباشر ومفصل إصدار النشرة الدورية المنصوص عليها في المادة التعريفية بالنظام، محددًا لغتها ومحتواها وطريقة إصدارها.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "تصدر الهيثة نشرة دورية باللغة العربية تتضمن كل ما ينص النظام على نشره"
   },
   {
     "id": "decision-uqn-dfcea30ffd/6/1",
@@ -67,9 +73,15 @@
     "sentence": "ويجوز لمقدم الطلب تقديم الوصف بأي لغة للحصول على تاريخ الإيداع، على أن يقدم ترجمة معتمدة للوصف خلال مدة تحددها اللائحة من تاريخ الإيداع.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "8"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.9): النص اللائحي المقترح يحدد بشكل مباشر وصريح المدة الزمنية (ثلاثة أشهر من تاريخ تقديم الطلب) لتقديم الترجمة المعتمدة عند الإيداع بلغة غير العربية، وهو تنفيذ دقيق للتفويض الوارد في ال",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.9,
+    "evidence": "ويمكن إيداع الطلب باللغة الإنجليزية على أن يتم تزويد الهيئة بترجمة معتمدة خلال ثلاثة أشهر من تاريخ تقديم الطلب"
   },
   {
     "id": "decision-uqn-dfcea30ffd/13/1",
@@ -91,9 +103,15 @@
     "sentence": "وتحدد اللائحة مدد وشروط تجزئة الطلب.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "35"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.88): المادة اللائحية تنفذ تفويض المادة (15) بشكل مباشر وصريح بتحديد شروط وإجراءات تجزئة طلب براءة الاختراع والآثار المترتبة عليها.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.88,
+    "evidence": "إذا قام مقدم طلب براءة اختراع بتجزئة طلبه إلى عدة طلبات جزئية سواء من تلقاء نفسه أو بناء على طلب الهيئة نتيجة الفحص الموضوعي"
   },
   {
     "id": "decision-uqn-dfcea30ffd/16/1",
@@ -187,9 +205,15 @@
     "sentence": "وإذا لم يسدد المقابل المالي للفحص الموضوعي، تصدر الهيئة قرارًا بسقوط الطلب.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "36"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): المادة السابعة والثلاثون الفقرة (2) الواردة ضمن النص المقترح تنفذ بشكل صريح ومباشر حكم سقوط طلب براءة الاختراع عند عدم سداد المقابل المالي/التكاليف المقررة للفحص الموضوعي.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "وإذا لم يقم بالسداد يسقط الطلب ويسجل ذلك في السجل ويعلن عنه في النشرة."
   },
   {
     "id": "decision-uqn-dfcea30ffd/24/2",
@@ -199,9 +223,15 @@
     "sentence": "2- إذا تبين للهيئة نتيجة تقرير الفحص الموضوعي للطلب حاجته إلى تقديم توضيحات أو تعديلات عليه، فعلى مقدمه تقديمها (بحسب الحال) خلال مدة تحددها اللائحة، وإلا رُفض الطلب.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "44"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): المادة اللائحية المقتبسة تحدد المدة النظامية (ثلاثة أشهر) للرد وتقديم التعديلات المطلوبة على إخطارات الفحص الموضوعي مع الأثر المترتب (رفض الطلب)، وهو عين ما فوضت به الفقرة (2) من ا",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "يتعين على مقدم الطلب الرد على الإخطارات الموجهة له من الهيثة خلال ثلاثة أشهر من تاريخه؛ وفي حال عدم الرد خلال المهلة المحددة يرفض الطلب."
   },
   {
     "id": "decision-uqn-dfcea30ffd/24/3",
@@ -271,9 +301,15 @@
     "sentence": "وتحدد اللائحة الإجراءات المتعلقة بطلبات الأمن الوطني.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "51"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): النص المقترح في المادة الثالثة والخمسون ينظم صراحة الإجراءات الخاصة بالطلبات المتعلقة بالأمن الوطني، تنفيذاً مباشراً ودقيقاً لنص التفويض الوارد في المادة (28).",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "البّاب التاسّع: الطلبّات المتعلقة بِالْأَمَنَ الوطني\n‏المادة الثالثة والخمسون:\n‏تكون الإجراءات للطلبات المتعلقة بالأمن الوطني كما يلي:"
   },
   {
     "id": "decision-uqn-dfcea30ffd/31/1",
@@ -463,9 +499,15 @@
     "sentence": "يُستحَق على الطلب الدولي المعيّن بالحماية في المملكة مقابل مالي سنوي اعتبارًا من تاريخ الإيداع الدولي (وهو التاريخ الذي استوفى فيه الطلب الدولي شروط الإيداع المقررة وفقًا لاتفاقية التعاون بشأن البراءات)، وعلى مقدم الطلب سداد هذا المقابل خلال المدد التي تحددها اللائحة.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-patents-designs-law-er",
+      "article": "65"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): تنص المادة المقترحة من اللائحة التنفيذية مباشرة على تحديد آلية وميعاد سداد المقابل المالي السنوي المستحق على الطلب الدولي المعين بالحماية في المملكة اعتباراً من تاريخ الإيداع الدول",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "يتعين على مقدم الطلب سداد هذا المقابل للسنوات السابقة مع أول مقابل مالي مستحق» وإذا لم يتم سداده ف الفترة المحددة نظامًا يتم استحقاق مقابل مالي سنوي مضاعف"
   },
   {
     "id": "decision-uqn-dfcea30ffd/56/1",

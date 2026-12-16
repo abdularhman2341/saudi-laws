@@ -9,7 +9,10 @@
       <p class="sub">صفحة خاصة للمراجعة الداخلية؛ لا تظهر للزوار ولا تفهرسها محركات البحث.</p>
     </div>
     {% if authed %}
-    <form method="post" action="/admin/inbox/logout"><button class="btn sec" type="submit" style="min-height:38px;padding:0 16px;font-size:14px">تسجيل الخروج</button></form>
+    <div style="display:flex;gap:8px;align-items:center">
+      <a class="btn sec" href="/admin/review" style="min-height:38px;padding:0 14px;font-size:14px">مراجعة الروابط</a>
+      <form method="post" action="/admin/inbox/logout" style="margin:0"><button class="btn sec" type="submit" style="min-height:38px;padding:0 16px;font-size:14px">تسجيل الخروج</button></form>
+    </div>
     {% endif %}
   </div>
   {% if authed %}

@@ -24,6 +24,10 @@
     <div><dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd></div>
   </dl>
   <div class="notes">
+  {% if law.kind == 'agreement' and agr_role == 'ratification' %}
+    {% if law.parent_law %}<p class="state ok">هذه الوثيقة هي أداة الموافقة أو المصادقة الرسمية فقط. <a href="/law/{{ law.parent_law.slug|url }}" style="font-weight:700;margin-inline-start:6px">اقرأ النص الكامل للاتفاقية هنا ←</a></p>
+    {% else %}<p class="state">هذه الوثيقة تمثّل أداة الموافقة أو المصادقة الرسمية (قرار مجلس الوزراء / المرسوم الملكي) ولا تتضمّن متن مواد الاتفاقية بعد. <a href="/contribute" style="margin-inline-start:6px">ساهم بإضافة النص الكامل</a></p>{% endif %}
+  {% endif %}
   {% if law.ocr %}<p class="state warn">نص مستخرج بالتعرف الضوئي (OCR) من نسخة مصوّرة؛ يُرجى مطابقته مع المصدر الرسمي.</p>{% endif %}
   {% if refers %}<p class="state">{% if recent %}صدر هذا النظام حديثًا، وتحيل {{ refers|mawad }} منه إلى لوائح أو قرارات لم تُنشر أو لم تُدرج بعد.{% else %}تحيل {{ refers|mawad }} من هذا النظام إلى لوائح أو قرارات لم تُدرج بعد.{% endif %}</p>{% endif %}
   {% if law.effective_info %}<p class="state warn">صدر {{ law.kind|the }} ولم يدخل حيز النفاذ بعد؛ يبدأ العمل به في {{ law.effective_info.effective }} (بعد {{ law.effective_info.delay_days|ar }} يومًا من نشره في {{ law.effective_info.pub }}).</p>

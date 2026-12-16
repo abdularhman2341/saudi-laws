@@ -58,14 +58,20 @@
       {% if gone %}
         <div class="text" id="art-cur">{{ a.text|paras(none, '', law.slug) }}</div>
       {% elif a.consolidation == 'added' %}
-        <div class="text" id="art-cur">{{ a.current_text|paras(none, '', law.slug) }}</div>
+        <div class="text" id="art-cur">{{ a.current_text|paras(none, '', law.slug, inline_dels) }}</div>
       {% elif has_cur %}
-        <div class="text" id="art-cur">{{ a.current_text|paras(changed_paras(a.current_text, a.text), amend_note, law.slug) }}</div>
+        <div class="text" id="art-cur">{{ a.current_text|paras(changed_paras(a.current_text, a.text), amend_note, law.slug, inline_dels) }}</div>
         <div class="text" id="art-orig" hidden>{{ a.text|paras(none, '', law.slug) }}</div>
         {% if adiff %}<div class="text artdiff" id="art-diff" hidden><p class="diffkey"><span class="dins">مُضاف بعد التعديل</span> <span class="ddel">محذوف من النص الأصلي</span></p>{{ adiff }}</div>{% endif %}
       {% else %}
-        <div class="text" id="art-cur">{{ a.text|paras(none, '', law.slug) }}</div>
+        <div class="text" id="art-cur">{{ a.text|paras(none, '', law.slug, inline_dels) }}</div>
         {% if a.amendments %}<div class="amendbox">{% for h in history %}<h2>{% if h.target %}<a href="/law/{{ h.target.slug|url }}">{{ h.what }}</a>{% else %}{{ h.what }}{% endif %}</h2>{% if h.wording %}<div class="text">{{ h.wording|paras(none, '', law.slug) }}</div>{% endif %}{% endfor %}</div>{% endif %}
+      {% endif %}
+      {% if inline_dels %}
+        <p class="del-hint muted">العبارات المظلّلة داخل النص مرتبطة بقرارات أو مواد لائحية منفّذة؛ انقر عليها لمعاينة النص مباشرة.</p>
+        <script type="application/json" id="del-data">{{ inline_dels|tojson }}</script>
+        <div id="del-backdrop" class="del-backdrop" hidden></div>
+        <div id="del-popover" class="del-pop" role="dialog" aria-modal="false" aria-label="معاينة القرار أو اللائحة المرتبطة" hidden></div>
       {% endif %}
         <div class="sheetbar">
           <button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}" data-year="{{ cur_year if has_cur else '' }}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg>انسخ النص مع مصدره</button>
@@ -85,7 +91,7 @@
       <p class="lawmeta">الربط بين المادة والأدوات الصادرة تنفيذًا لها آلي.</p>
       <ol class="linked">
         {% for k in a.implementing_articles %}<li><div class="tgt"><a class="to" href="/law/{{ k.law|url }}/{{ k.article|url }}">{{ k|lab }} من {{ k.law_title }}</a>{% if k.status != 'verified' %}<span class="flag">غير مراجع</span>{% endif %}</div>{% if k.text %}<p class="quote">{{ k.text|truncate(320, True, '…') }}</p>{% endif %}</li>{% endfor %}
-        {% for c in issued %}<li><div class="tgt"><span class="pill k">{{ c.kind|kind }}</span><a class="to" href="/law/{{ c.slug|url }}{% if c.article %}/{{ c.article.num|url }}{% endif %}">{% if c.article %}{{ c.article|lab }} من {% endif %}{{ c.title }}</a><span class="flag">غير مراجع</span></div>
+        {% for c in issued %}<li><div class="tgt"><span class="pill k">{{ c.kind|kind }}</span><a class="to" href="/law/{{ c.slug|url }}{% if c.article %}/{{ c.article.num|url }}{% endif %}">{% if c.article %}{{ c.article|lab }} من {% endif %}{{ c.title }}</a>{% if c.verified %}<span class="pill">مُراجع ✓</span>{% else %}<span class="flag">ربط آلي</span>{% endif %}</div>
           <p class="imeta">{% if c.issued_hijri %}صدر {{ c.issued_hijri|hijri }}{% if c.n > 1 %}، {{ c.n|mawad }}{% endif %}. {% endif %}بناءً على: <q>{{ c.sentence|truncate(140, True, '…') }}</q></p>
           {% if c.excerpt %}<p class="quote">{{ c.excerpt|truncate(220, True, '…') }}</p>{% endif %}</li>{% endfor %}
         {% for d in pending_now %}<li class="miss"><q>{{ d.sentence|truncate(220, True, '…') }}</q><span class="flag">لم نجد بعد القرار أو اللائحة الصادرة بها</span></li>{% endfor %}

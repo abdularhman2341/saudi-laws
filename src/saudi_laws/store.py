@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import gzip
 import json
+import os
 import re
 import sqlite3
 import zlib
@@ -29,6 +30,10 @@ CREATE TABLE laws (
   slug TEXT PRIMARY KEY, title TEXT NOT NULL, kind TEXT NOT NULL,
   issuer TEXT, status TEXT, issued_hijri TEXT, published_hijri TEXT,
   instruments TEXT, parent TEXT, source_url TEXT, source_sha256 TEXT, fetched_at TEXT, note TEXT
+);
+CREATE TABLE law_flags (
+  slug TEXT PRIMARY KEY REFERENCES laws(slug),
+  strict_delegations INTEGER NOT NULL DEFAULT 0
 );
 CREATE TABLE articles (
   law TEXT NOT NULL REFERENCES laws(slug),
@@ -49,6 +54,10 @@ CREATE TABLE delegations (
   phrase TEXT, sentence TEXT, delegate TEXT, instrument TEXT,
   status TEXT NOT NULL,                -- detected | linked | verified | not_issued | rejected
   target_law TEXT, target_article TEXT, note TEXT
+);
+CREATE TABLE delegation_meta (
+  id TEXT PRIMARY KEY REFERENCES delegations(id),
+  method TEXT, confidence REAL, evidence TEXT
 );
 CREATE TABLE precedents (
   id TEXT PRIMARY KEY, court TEXT, case_no TEXT, judgment_no TEXT, date_hijri TEXT,
@@ -104,6 +113,8 @@ def build(data_dir: Path, db_path: Path) -> dict:
              law.get("issued_hijri"), law.get("published_hijri"), json.dumps(law.get("instruments"), ensure_ascii=False),
              law.get("parent"), src.get("url"), src.get("sha256"), src.get("fetched_at"), law.get("note")),
         )
+        if law.get("strict_delegations"):
+            db.execute("INSERT OR REPLACE INTO law_flags VALUES (?, 1)", (law["slug"],))
         counts["laws"] += 1
         for seq, a in enumerate(added_articles(law["articles"])):
             cur, how = consolidate(a)
@@ -122,6 +133,9 @@ def build(data_dir: Path, db_path: Path) -> dict:
                 db.execute("INSERT INTO delegations VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                            (d["id"], law["slug"], d["num"], d["phrase"], d["sentence"], d["delegate"],
                             d["instrument"], d["status"], t.get("law"), t.get("article"), d.get("note")))
+                if d.get("method") or d.get("confidence") is not None or d.get("evidence"):
+                    db.execute("INSERT OR REPLACE INTO delegation_meta VALUES (?,?,?,?)",
+                               (d["id"], d.get("method"), d.get("confidence"), d.get("evidence")))
                 counts["delegations"] += 1
         links_file = law_file.parent / "links.json"
         if links_file.exists():
@@ -254,6 +268,15 @@ class Store:
     def __init__(self, db_path: Path):
         self.db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True, check_same_thread=False)
         self.db.row_factory = sqlite3.Row
+        cache_mb = os.environ.get("SAUDI_LAWS_CACHE_MB", "").strip()
+        if cache_mb.isdigit() and int(cache_mb) > 0:
+            self.db.execute(f"PRAGMA cache_size = -{int(cache_mb) * 1024}")
+        self.db.execute("PRAGMA temp_store = MEMORY")
+        tbls = {r[0] for r in self.db.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+        dcols = {r[1] for r in self.db.execute("PRAGMA table_info(delegations)").fetchall()}
+        self._has_deleg_meta = "delegation_meta" in tbls
+        self._has_inline_deleg_meta = {"method", "confidence", "evidence"}.issubset(dcols)
+        self._has_law_flags = "law_flags" in tbls
 
     def _rows(self, sql: str, args=()) -> list[dict]:
         return [dict(r) for r in self.db.execute(sql, args)]
@@ -299,11 +322,25 @@ class Store:
                 "SELECT note, kind, number, date, target FROM amendment_refs WHERE law=? AND num=? ORDER BY note", (slug, n))
         a["changed"] = bool(a["changed"])
         a["law_title"] = self._rows("SELECT title FROM laws WHERE slug=?", (slug,))[0]["title"]
-        a["delegations"] = self._rows(
-            """SELECT d.id, d.sentence, d.delegate, d.instrument, d.status, d.target_law, d.target_article,
-                      l.title AS target_title, d.note
-               FROM delegations d LEFT JOIN laws l ON l.slug=d.target_law
-               WHERE d.law=? AND d.num=? ORDER BY d.id""", (slug, n))
+        if self._has_deleg_meta:
+            a["delegations"] = self._rows(
+                """SELECT d.id, d.phrase, d.sentence, d.delegate, d.instrument, d.status, d.target_law, d.target_article,
+                          l.title AS target_title, d.note, m.method, m.confidence, m.evidence
+                   FROM delegations d LEFT JOIN laws l ON l.slug=d.target_law
+                   LEFT JOIN delegation_meta m ON m.id=d.id
+                   WHERE d.law=? AND d.num=? ORDER BY d.id""", (slug, n))
+        elif self._has_inline_deleg_meta:
+            a["delegations"] = self._rows(
+                """SELECT d.id, d.phrase, d.sentence, d.delegate, d.instrument, d.status, d.target_law, d.target_article,
+                          l.title AS target_title, d.note, d.method, d.confidence, d.evidence
+                   FROM delegations d LEFT JOIN laws l ON l.slug=d.target_law
+                   WHERE d.law=? AND d.num=? ORDER BY d.id""", (slug, n))
+        else:
+            a["delegations"] = self._rows(
+                """SELECT d.id, d.phrase, d.sentence, d.delegate, d.instrument, d.status, d.target_law, d.target_article,
+                          l.title AS target_title, d.note, NULL AS method, NULL AS confidence, NULL AS evidence
+                   FROM delegations d LEFT JOIN laws l ON l.slug=d.target_law
+                   WHERE d.law=? AND d.num=? ORDER BY d.id""", (slug, n))
         a["delegated_from"] = self._rows(
             """SELECT d.law, d.num, d.sentence, d.status FROM delegations d
                WHERE d.target_law=? AND (d.target_article IS NULL OR d.target_article=?)""", (slug, n))

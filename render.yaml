@@ -1,6 +1,5 @@
-# Render Blueprint (https://render.com/docs/blueprint-spec): one always-on web service built from the Dockerfile.
-# Plan 0.5c-512mb = 0.5 CPU, 512 MB, $7/mo. Reports and contributions are kept on a 1 GB disk so they survive deploys.
-# Optional settings (SITE_URL, CF_BEACON_TOKEN, SMTP_*, REPORT_TO) are added later in the dashboard: see deploy/README.md.
+# Render Blueprint (Standby Origin behind Cloudflare Worker Failover)
+# Primary origin runs on Railway; Render serves identical prebuilt DB from Cloudflare R2.
 services:
   - type: web
     name: saudi-laws
@@ -10,6 +9,19 @@ services:
     branch: main
     autoDeployTrigger: commit
     healthCheckPath: /healthz
+    envVars:
+      - key: SAUDI_LAWS_CACHE_MB
+        value: "16"
+      - key: SITE_URL
+        value: "https://nuskha.qarinaai.com"
+      # Set these in Render Dashboard (Secret / Environment):
+      # SAUDI_LAWS_DB_URL=https://nuskha.qarinaai.com/internal/db/saudi-laws.db.gz
+      # SAUDI_LAWS_QUALITY_URL=https://nuskha.qarinaai.com/internal/db/saudi-laws.db.quality.json
+      # SAUDI_LAWS_MANIFEST_URL=https://nuskha.qarinaai.com/internal/db/manifest.json
+      # QARINA_D1_API_URL=https://nuskha.qarinaai.com
+      # QARINA_INTERNAL_TOKEN=<same as Worker INTERNAL_API_SECRET>
+      # ADMIN_TOKEN=<strong admin secret>
+      # REVIEWER_TOKENS=<comma-separated reviewer tokens, e.g. lawyer1:tok1,lawyer2:tok2>
     disk:
       name: inbox
       mountPath: /var/inbox

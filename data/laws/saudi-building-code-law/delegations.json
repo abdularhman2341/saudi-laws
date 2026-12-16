@@ -163,8 +163,9 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-13c4fd5c66",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-13c4fd5c66 preamble explicitly cites article 15",
+    "method": "preamble_exact"
   }
 ]

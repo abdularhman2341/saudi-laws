@@ -43,9 +43,13 @@
     "sentence": "ج - تُحدِّد اللوائح الداخلية صلاحيات مُدير المعهد ومسئولياته.",
     "delegate": "executive_regulation",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-institute-of-diplomatic-studies-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   },
   {
     "id": "institute-of-diplomatic-studies-law/8/1",

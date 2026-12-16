@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% block title %}مراجعة روابط التفويضات · الأنظمة السعودية{% endblock %}
+{% block body %}
+<div class="pagehead" style="padding-bottom:24px"><div class="container">
+  <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/">الرئيسية</a></li>{% if is_admin %}<li><a href="/admin/inbox">صندوق البلاغات</a></li>{% endif %}<li aria-current="page">مراجعة روابط التفويضات</li></ol></nav>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>
+      <h1>مراجعة روابط التفويضات والقرارات</h1>
+      <p class="sub">واجهة المراجعة القانونية لترقية الروابط الآلية إلى روابط مُراجَعة صارمة (<code>verified</code>).{% if authed %} · المسجّل: <strong>{{ reviewer }}</strong>{% endif %}</p>
+    </div>
+    {% if authed %}
+    <div style="display:flex;gap:8px;align-items:center">
+      {% if is_admin %}<a class="btn sec" href="/admin/inbox" style="min-height:38px;padding:0 14px;font-size:14px">صندوق البلاغات</a>{% endif %}
+      <form method="post" action="/admin/review/logout" style="margin:0"><button class="btn sec" type="submit" style="min-height:38px;padding:0 14px;font-size:14px">تسجيل الخروج</button></form>
+    </div>
+    {% endif %}
+  </div>
+  {% if authed %}
+  <nav class="tabs" aria-label="حالة المراجعة">
+    <a href="/admin/review?status=linked{% if law_filter %}&law={{ law_filter|url }}{% endif %}"{% if status_filter == 'linked' %} aria-current="true"{% endif %}>بانتظار المراجعة (آلي) <span>{{ counts.linked|ar }}</span></a>
+    <a href="/admin/review?status=verified{% if law_filter %}&law={{ law_filter|url }}{% endif %}"{% if status_filter == 'verified' %} aria-current="true"{% endif %}>مُراجَعة ومعتمدة ✓ <span>{{ counts.verified|ar }}</span></a>
+    <a href="/admin/review?status=rejected{% if law_filter %}&law={{ law_filter|url }}{% endif %}"{% if status_filter == 'rejected' %} aria-current="true"{% endif %}>مرفوضة <span>{{ counts.rejected|ar }}</span></a>
+  </nav>
+  {% endif %}
+</div></div>
+<main id="main" class="container prose" style="padding-top:24px;padding-bottom:64px">
+  {% if not authed %}
+  <section class="formcard" style="max-width:460px;margin:12px auto">
+    <h2 style="font-size:21px;margin-bottom:8px">دخول المراجعين القانونيين</h2>
+    <p class="muted" style="margin-bottom:16px">أدخل رمز الإدارة (<code>ADMIN_TOKEN</code>) أو رمز المراجع المخصص لك (<code>REVIEWER_TOKENS</code>).</p>
+    {% if error %}<p class="state warn" role="alert" style="margin-bottom:14px">{{ error }}</p>{% endif %}
+    <form method="post" action="/admin/review" class="form">
+      <label for="rev-token">رمز الدخول</label>
+      <input id="rev-token" name="token" type="password" autocomplete="current-password" dir="ltr" required>
+      <button class="btn" type="submit" style="margin-top:12px">دخول</button>
+    </form>
+  </section>
+  {% else %}
+  <section class="infocard" style="padding:14px 18px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <form method="get" action="/admin/review" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0">
+      <input type="hidden" name="status" value="{{ status_filter }}">
+      <label for="law-sel" class="muted" style="font-size:14px">تصفية بالنظام:</label>
+      <select id="law-sel" name="law" onchange="this.form.submit()" style="min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--surface);color:var(--ink)">
+        <option value="">كل الأنظمة ({{ top_laws|length|ar }})</option>
+        {% for tl in top_laws %}
+        <option value="{{ tl.slug }}"{% if tl.slug == law_filter %} selected{% endif %}>{{ tl.title|truncate(55, True, '…') }} ({{ tl.n|ar }})</option>
+        {% endfor %}
+      </select>
+      {% if law_filter %}<a class="btn sec" href="/admin/review?status={{ status_filter }}" style="min-height:34px;padding:0 12px;font-size:13px">إلغاء الفلتر</a>{% endif %}
+    </form>
+    <span class="muted" style="font-size:13px">مراجعات بانتظار المزامنة إلى Git: <strong>{{ counts.unsynced|ar }}</strong></span>
+  </section>
+
+  {% if queue %}
+  <div style="display:grid;gap:16px">
+    {% for it in queue %}
+    <article class="infocard review-card" style="padding:18px 20px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <a href="/law/{{ it.law|url }}/{{ it.num|url }}" target="_blank" style="font-weight:700">{{ it.law_title }} — المادة {{ it.num|ar }}</a>
+          {% if it.method %}<span class="jbadge">{{ it.method }}</span>{% endif %}
+          {% if it.confidence %}<span class="jbadge">ثقة {{ (it.confidence * 100)|round|int|ar }}٪</span>{% endif %}
+          {% if it.reviewed_by %}<span class="pill">راجعه: {{ it.reviewed_by }}</span>{% endif %}
+        </div>
+        <span class="muted" style="font-size:12px" dir="ltr">{{ it.id }}</span>
+      </div>
+
+      <div class="review-grid">
+        <div class="review-pane">
+          <div class="review-label">جملة التفويض في النظام</div>
+          <p style="margin:6px 0;line-height:1.85">{{ it.sentence }}</p>
+          <p class="muted" style="font-size:13px;margin:0">العبارة: <strong>«{{ it.phrase }}»</strong></p>
+        </div>
+        <div class="review-pane">
+          <div class="review-label">القرار / اللائحة المقترحة</div>
+          <p style="margin:6px 0;font-weight:600">
+            <a href="/law/{{ it.target_law|url }}{% if it.target_article %}/{{ it.target_article|url }}{% endif %}" target="_blank">
+              {% if it.target_article_label %}{{ it.target_article_label }} من {% endif %}{{ it.target_title }}
+            </a>
+          </p>
+          {% if it.evidence %}<p class="state ok" style="font-size:13px;margin:6px 0">الدليل المقتبس: «{{ it.evidence }}»</p>{% endif %}
+          {% if it.excerpt %}<p class="quote" style="font-size:14px;margin:6px 0">{{ it.excerpt|truncate(340, True, '…') }}</p>{% endif %}
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)">
+        <form method="post" action="/admin/review/decide" style="margin:0">
+          <input type="hidden" name="delegation_id" value="{{ it.id }}">
+          <input type="hidden" name="law" value="{{ it.law }}">
+          <input type="hidden" name="num" value="{{ it.num }}">
+          <input type="hidden" name="decision" value="verified">
+          <input type="hidden" name="back_law" value="{{ law_filter }}">
+          <input type="hidden" name="back_status" value="{{ status_filter }}">
+          <button class="btn" type="submit" style="min-height:36px;padding:0 16px;font-size:14px">اعتماد الرابط ✓</button>
+        </form>
+        <form method="post" action="/admin/review/decide" style="margin:0">
+          <input type="hidden" name="delegation_id" value="{{ it.id }}">
+          <input type="hidden" name="law" value="{{ it.law }}">
+          <input type="hidden" name="num" value="{{ it.num }}">
+          <input type="hidden" name="decision" value="rejected">
+          <input type="hidden" name="back_law" value="{{ law_filter }}">
+          <input type="hidden" name="back_status" value="{{ status_filter }}">
+          <button class="btn sec" type="submit" style="min-height:36px;padding:0 16px;font-size:14px">رفض الرابط ✗</button>
+        </form>
+        <details style="margin-inline-start:auto">
+          <summary class="muted" style="cursor:pointer;font-size:13px">تعديل الهدف يدويًا</summary>
+          <form method="post" action="/admin/review/decide" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center">
+            <input type="hidden" name="delegation_id" value="{{ it.id }}">
+            <input type="hidden" name="law" value="{{ it.law }}">
+            <input type="hidden" name="num" value="{{ it.num }}">
+            <input type="hidden" name="decision" value="retarget">
+            <input type="hidden" name="back_law" value="{{ law_filter }}">
+            <input type="hidden" name="back_status" value="{{ status_filter }}">
+            <input name="target_law" value="{{ it.target_law or '' }}" placeholder="slug القرار/اللائحة" dir="ltr" required style="min-height:34px;padding:4px 8px;border:1px solid var(--line);border-radius:var(--r-s)">
+            <input name="target_article" value="{{ it.target_article or '' }}" placeholder="رقم المادة (اختياري)" dir="ltr" style="width:130px;min-height:34px;padding:4px 8px;border:1px solid var(--line);border-radius:var(--r-s)">
+            <button class="btn sec" type="submit" style="min-height:34px;padding:0 12px;font-size:13px">حفظ واعتماد</button>
+          </form>
+        </details>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="infocard statecard">
+    <h2 style="font-size:20px">لا توجد روابط في هذه القائمة</h2>
+    <p class="empty" style="margin-top:6px">اختر نظامًا آخر أو انتقل لتبويب «مُراجَعة ومعتمدة».</p>
+  </div>
+  {% endif %}
+  {% endif %}
+</main>
+{% endblock %}

@@ -1,10 +1,22 @@
 [
   {
-    "id": "reg-ia-cooperative-insurance-companies-control-law-er/83/1",
-    "num": "83",
+    "id": "reg-ia-cooperative-insurance-companies-control-law-er/14/1",
+    "num": "14",
+    "found_in": "text",
+    "phrase": "تصدر بقرار من المحافظ",
+    "sentence": "تصدر بقرار من المحافظ التعليمات اللازمة لتطبيق المتطلبات الرقابية والإشرافية على قطاع التأمين.",
+    "delegate": "governor",
+    "instrument": "decision",
+    "status": "detected",
+    "target": null,
+    "note": null
+  },
+  {
+    "id": "reg-ia-cooperative-insurance-companies-control-law-er/14/2",
+    "num": "14",
     "found_in": "text",
     "phrase": "بقرار من المحافظ",
-    "sentence": "يجوز بقرار من المحافظ تشكيل لجنة أو لجان فنية لتطوير .",
+    "sentence": "يجوز بقرار من المحافظ تشكيل لجنة أو لجان فنية لتطوير قطاع التأمين.",
     "delegate": "governor",
     "instrument": "decision",
     "status": "detected",

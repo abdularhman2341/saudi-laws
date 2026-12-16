@@ -52,9 +52,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-ab4b8b9e4a",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-ab4b8b9e4a preamble explicitly cites article 2",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/2/2",
@@ -67,9 +68,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-ab4b8b9e4a",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-ab4b8b9e4a preamble explicitly cites article 2",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/2/3",
@@ -82,9 +84,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-ab4b8b9e4a",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-ab4b8b9e4a preamble explicitly cites article 2",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/3/1",
@@ -253,9 +256,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-ab4b8b9e4a",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-ab4b8b9e4a preamble explicitly cites article 11",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/12/1",
@@ -325,9 +329,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-7a3737623e",
-      "article": null
+      "article": "1"
     },
-    "note": "candidates (not linked): reg-mt-tourism-law-er, decision-uqn-old-d9101962e2, decision-uqn-82b58b59c4, decision-uqn-89e8c97f82"
+    "note": "auto: decision-uqn-old-7a3737623e preamble explicitly cites article 15",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/15/2",
@@ -370,9 +375,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-1a60012af3",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-1a60012af3 preamble explicitly cites article 16",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/16/2",
@@ -385,9 +391,10 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-1a60012af3",
-      "article": null
+      "article": "1"
     },
-    "note": null
+    "note": "auto: decision-uqn-1a60012af3 preamble explicitly cites article 16",
+    "method": "preamble_exact"
   },
   {
     "id": "tourism-law/17/1",

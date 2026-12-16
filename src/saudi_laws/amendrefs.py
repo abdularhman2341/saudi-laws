@@ -24,7 +24,7 @@ _CM = re.compile(
     r"قرار\s+مجلس\s+(?:الوزراء|الوزارء|الوزار)\s+(?:</\d+>\s*)?(?:رقم\s*)?[:：]?\s*\(?\s*(\d+)\s*\)?\s*(?:و?تاري?خ|في|بتاريخ)?\s*[:：]?\s*([\d/\s\-]{6,14})"
 )
 _RO = re.compile(
-    r"(?:الأمر|أمر)\s+(?:ال)?ملك[يى]\s+(?:الكريم\s+)?(?:رقم\s*)?[:：]?\s*\(?\s*أ\s*/\s*(\d+)\s*\)?\s*(?:و?تاري?خ|في|بتاريخ)?\s*[:：]?\s*([\d/\s\-]{6,14})"
+    r"(?:الأمر|أمر|الامر|امر)\s+(?:ال)?ملك[يى]\s+(?:الكريم\s+)?(?:رقم\s*)?[:：]?\s*\(?\s*[أا]\s*/\s*(\d+)\s*\)?\s*(?:و?تاري?خ|في|بتاريخ)?\s*[:：]?\s*([\d/\s\-]{6,14})"
 )
 
 _OPEN_CM = re.compile(
@@ -34,7 +34,7 @@ _OPEN_RD = re.compile(
     r"(?:ال)?مرسوم\s+(?:ال)?ملك[يى]\s+(?:رقم\s*)?[:：]?\s*\(?\s*م\s*/\s*(\d+)\s*\)?\s*(?:و?تاري?خ|بتاريخ|في)\s*[:：]?\s*([\d/\s\-]{6,16})"
 )
 _OPEN_RO = re.compile(
-    r"(?:ال)?أمر\s+(?:ال)?ملك[يى]\s+(?:الكريم\s+)?(?:رقم\s*)?[:：]?\s*\(?\s*أ\s*/\s*(\d+)\s*\)?\s*(?:و?تاري?خ|بتاريخ|في)\s*[:：]?\s*([\d/\s\-]{6,16})"
+    r"(?:ال)?(?:أمر|امر)\s+(?:ال)?ملك[يى]\s+(?:الكريم\s+)?(?:رقم\s*)?[:：]?\s*\(?\s*[أا]\s*/\s*(\d+)\s*\)?\s*(?:و?تاري?خ|بتاريخ|في)\s*[:：]?\s*([\d/\s\-]{6,16})"
 )
 _WAS_RO = re.compile(
     r"أمر\s+ملك[يى]\s+(?:كريم\s+)?فيما\s+يلي\s+نصه\s*[:：]?\s*الرقم\s*[:：]?\s*أ\s*/\s*(\d+)\s*التاريخ\s*[:：]?\s*([\d/\s\-]{6,16})"
@@ -239,12 +239,12 @@ def decision_keys(
             y = _year(m_id.group(2))
             if y and "مجلس الوزراء" in head and not _NON_CM_HEAD.search(head[:180]):
                 add(("cm", m_id.group(1), y))
-        # Bare NCAR-style instrument ("رقم 143", "رقم م/134", "رقم أ/240") paired with issued_hijri
-        if hy and slug.startswith("reg-ncar-"):
+        # Bare NCAR/decision-style instrument ("رقم 143", "رقم م/134", "رقم أ/240") paired with issued_hijri
+        if hy and (slug.startswith("reg-ncar-") or slug.startswith("amending-") or slug.startswith("decision-")):
             m_rd_b = re.fullmatch(r"(?:رقم\s*)?م\s*/\s*(\d+)", it)
             if m_rd_b and not re.search(r"(?:إن|ان)\s+مجلس\s+الوزراء", head[:160]):
                 add(("rd", m_rd_b.group(1), hy))
-            m_ro_b = re.fullmatch(r"(?:رقم\s*)?أ\s*/\s*(\d+)", it)
+            m_ro_b = re.fullmatch(r"(?:رقم\s*)?[أا]\s*/\s*(\d+)", it)
             if m_ro_b:
                 add(("ro", m_ro_b.group(1), hy))
             m_cm_b = re.fullmatch(r"رقم\s+(\d+)", it)

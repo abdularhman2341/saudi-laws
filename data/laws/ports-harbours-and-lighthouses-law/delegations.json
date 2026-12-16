@@ -31,8 +31,12 @@
     "sentence": "وتقوم وزارة المواصلات بتحصيل الرسوم المعمول بها عن خدمات الموانئ، حتى يتم اعتماد لائحة الرسوم الجديدة بقرار من مجلس الوزراء .",
     "delegate": "council_of_ministers",
     "instrument": "executive_regulation",
-    "status": "detected",
-    "target": null,
-    "note": null
+    "status": "linked",
+    "target": {
+      "law": "reg-ncar-ports-harbours-and-lighthouses-law-er",
+      "article": null
+    },
+    "note": null,
+    "method": "parent_exec_reg"
   }
 ]

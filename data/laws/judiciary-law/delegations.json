@@ -208,9 +208,15 @@
     "sentence": "لا يجوز نقل أعضاء السلك القضائي أو ندبهم داخل السلك القضائي إلا بقرار من المجلس الأعلى للقضاء .",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-1d4c0dece0"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": "17"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.88): تنص المادة اللائحية بشكل مباشر على تفعيل اختصاص المجلس في تنظيم أحكام نقل القضاة داخل السلك القضائي استناداً إلى المادة (49) من نظام القضاء.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.88,
+    "evidence": "يصدر المجلس قواعد تنظم الأحكام المتعلقة بنقل القاضي داخل السلك القضائي."
   },
   {
     "id": "judiciary-law/49/2",
@@ -220,9 +226,15 @@
     "sentence": "كما لا يجوز نقل أعضاء السلك القضائي أو ندبهم أو إعارتهم خارج السلك القضائي إلا بأمر ملكي بناء على قرار من المجلس الأعلى للقضاء تحدد فيه المكافأة المستحقة للقاضي المندوب أو المعار، وتكون مدة الندب أو الإعارة سنة واحدة قابلة للتجديد لسنة أخرى.",
     "delegate": "board",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-1d4c0dece0"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-1d4c0dece0",
+      "article": "16"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.85): تنظم المادة المقترحة إجراءات نقل القاضي خارج السلك القضائي بإحالة صريحة إلى المادة (49) من نظام القضاء وتفصيل ضوابط موافقة المجلس والجهة المنقول إليها.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.85,
+    "evidence": "دون إخلال بالمادة (التاسعة والأربعين) من النظام، للمجلس نقل القاضي -بناءً على طلبه- إلى خارج السلك القضائي بعد موافقة الجهة المنقول إليها"
   },
   {
     "id": "judiciary-law/55/1",

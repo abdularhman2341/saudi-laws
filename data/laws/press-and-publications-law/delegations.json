@@ -265,8 +265,9 @@
     "status": "linked",
     "target": {
       "law": "decision-uqn-old-858bd3cd25",
-      "article": null
+      "article": "1"
     },
-    "note": "auto: the law's regulation (candidate); other candidates: decision-uqn-old-9df291a6de"
+    "note": "auto: decision-uqn-old-858bd3cd25 preamble explicitly cites article 46",
+    "method": "preamble_exact"
   }
 ]

@@ -31,9 +31,15 @@
     "sentence": "\"8 - الترخيص بتأسيس منشأة ذات أغراض خاصة، وتنظيم ومراقبة أعمالها واستعمالاتها وإصدارها للأوراق المالية، وتسجيلها في السجل الخاص بها الذي تضعه الهيئة وأحكام نظام تأسيسها، وتنظيم أحكام تسجيل الأموال المنقولة إليها، بما في ذلك توثيق الحقوق عليها وحجيتها في مواجهة الغير وإصدار القواعد المنظمة لذلك.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-8b0c6c1709, decision-uqn-b178a31457, decision-uqn-old-9cb6986207, decision-uqn-old-b1c9e66411"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-f21f35816f",
+      "article": "44"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): تنص المادة الرابعة والأربعون من القواعد المنظمة للمنشآت ذات الأغراض الخاصة مباشرة على قيد المنشأة في السجل عند الترخيص لها وآثار ذلك، مما ينفذ اختصاص الهيئة المفوّض في الفقرة 8 من ",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "في حال موافقة الهيئة على طلب الترخيص للمنشأة ذات الأغراض الخاصة، فإنها تقيد هذه المنشأة في السجلّ"
   },
   {
     "id": "capital-market-law/5/2",
@@ -286,9 +292,15 @@
     "sentence": "أ - تقوم الهيئة بمنح الترخيص المشار إليه في المادة الحادية والثلاثين خلال ثلاثين يومًا من تاريخ استلامها من السوق المعلومات والمستندات التي تتطلبها القواعد التي تصدرها الهيئة، والتي تثبت استيفاء مقدم الطلب للشروط والمتطلبات اللازمة للحصول على ترخيص للعمل كوسيط أو وكيل للوسيط.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-8b0c6c1709, decision-uqn-b178a31457, decision-uqn-old-9cb6986207, decision-uqn-old-b1c9e66411"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-8b0c6c1709",
+      "article": "7"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.9): النص اللائحي المقترح ينفذ بدقة حكم التفويض النظامي المتعلق بمهلة البت في طلب الترخيص خلال ثلاثين يوماً بعد استيفاء المعلومات والمستندات المطلوبة، مما يجعله ربطاً مباشراً وصحيحاً.",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.9,
+    "evidence": "تقوم الهيئة -بعد تسلمها لجميع المعلومات والمستندات المطلوبة- بإشعار مقدّم الطلب كتابياً بذلك، وتتخذ أياً من القرارات الآتية خلال مدة لا تتجاوز ثلاثين يوماً من تاريخ الإشعار"
   },
   {
     "id": "capital-market-law/41/1",
@@ -298,9 +310,15 @@
     "sentence": "لا يجوز للمصدر أو تابع المصدر أو متعهد التغطية أن يبيع أوراقًا مالية مملوكة لذلك المصدر قبل أن تعتمد نشرة الإصدار من الهيئة ويبدأ سريان مفعولها، ويشترط أن ترسل نشرة الإصدار المعتمدة إلى المشتري قبل تاريخ البيع وذلك حسب القواعد والتعليمات التي تصدرها الهيئة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-8b0c6c1709, decision-uqn-b178a31457, decision-uqn-old-9cb6986207, decision-uqn-old-b1c9e66411"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-c6744895ac",
+      "article": "31"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.88): المادة اللائحية المقترحة تنظم بشكل مباشر القواعد والتعليمات والمدد المحددة لنشر وإتاحة نشرة الإصدار للمستثمرين قبل بدء الطرح/البيع استناداً إلى التفويض الممنوح للهيئة في المادة (41",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.88,
+    "evidence": "يجب على المُصدر نشر نشرة الإصدار والتأكد من إتاحتها للجمهور خلال فترة لا تقل عن (14) يومًا قبل بداية الطرح."
   },
   {
     "id": "capital-market-law/43/1",
@@ -346,9 +364,15 @@
     "sentence": "ب - تضع الهيئة القواعد التي تحدد الأعمال والتصرفات التي تشكل مخالفات للفقرة (أ) من هذه المادة.",
     "delegate": "authority",
     "instrument": "decision",
-    "status": "detected",
-    "target": null,
-    "note": "candidates (not linked): decision-uqn-old-8b0c6c1709, decision-uqn-b178a31457, decision-uqn-old-9cb6986207, decision-uqn-old-b1c9e66411"
+    "status": "linked",
+    "target": {
+      "law": "decision-uqn-old-b1c9e66411",
+      "article": "3"
+    },
+    "note": "auto (cross_llm_gemini_dual, conf=0.95): تنص المادة الثالثة من لائحة سلوكيات السوق على تحديد تفصيلي للأعمال والتصرفات التي تشكل تلاعباً أو تضليلاً، وهو تنفيذ مباشر وصريح لتفويض الفقرة (ب) من المادة (49) من نظام السوق الما",
+    "method": "cross_llm_gemini_dual",
+    "confidence": 0.95,
+    "evidence": "تدخل في الأعمال والتصرفات التي تعد من أنواع التلاعب أو التضليل التصرفات الآتية:\n1) إجراء صفقة تداول وهمي."
   },
   {
     "id": "capital-market-law/49/2",

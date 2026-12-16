@@ -71,10 +71,41 @@ def _is_exec_reg(reg: dict) -> bool:
     return reg.get("kind") == "executive_regulation" or normalize(reg["title"]).startswith(("اللايحه التنفيذيه", "اللوايح التنفيذيه"))
 
 
+_PREAMBLE_CITE = re.compile(
+    r"(?:بناء[ًًا]?\s+على|استناد[ًًا]?\s+إلى|عمل[ًًا]?\s+ب|تنفيذ[ًًا]?\s+ل|وفق[ًًا]?\s+ل)"
+    r"\s*(?:أحكام\s+)?(?:الفقرة\s*\([^)]+\)\s*من\s+)?(?:ال)?(?:مادة|مادتين|مواد)\s*[)(]?\s*"
+    r"(?P<arts>[^)(]{1,80}?)\s*[)(]?\s*من\s+(?P<law>نظام\s+[^\n،.؛:()]{4,90})"
+)
+
+
+def _preamble_matches(text: str, norm_law_titles: dict[str, str]) -> list[tuple[str, str, str]]:
+    """Extract explicit statutory basis from a decision/rules preamble:
+    «بناءً على المادة (العشرين) من نظام العمل» -> [(law_slug, article_num, matched_quote)]."""
+    head = re.sub(r"[\u0640]", "", re.sub(r"\s+", " ", (text or "")[:1200]))
+    hits: list[tuple[str, str, str]] = []
+    for m in _PREAMBLE_CITE.finditer(head):
+        law_phrase = normalize(m.group("law")).strip()
+        matched_slug = None
+        for nt, slug in norm_law_titles.items():
+            if law_phrase.startswith(nt) or nt in law_phrase:
+                matched_slug = slug
+                break
+        if not matched_slug:
+            continue
+        raw_arts = re.sub(r"\s*[)(]\s*و\s*[)(]\s*", "، ", m.group("arts"))
+        for part in re.split(r"\s*[،,]\s*", raw_arts):
+            part = re.sub(r"^و", "", part.strip())
+            k = article_key(part.translate(_DIG))
+            if k:
+                hits.append((matched_slug, k, m.group(0)[:180]))
+    return hits
+
+
 def build_map(data: Path, skip: set[str] = frozenset()) -> dict[str, dict[str, tuple[str, str, str]]]:
     """parent law → law article → (regulation slug, regulation article, how), best evidence first:
     1. the regulation article says it implements the law article («في تنفيذ أحكام المادة …»), or is numbered
        after it («3/1»); 2. a Qadha consolidated edition prints it under the law article (links.json);
+    3. a ministerial/authority decision explicitly cites the law article in its opening preamble («بناءً على المادة ... من نظام ...»).
     Newest regulation wins within a rank. A regulation article that merely cites a law article by number is not
     enough (tested 2026-12-10: too many wrong links), nor is any regulation OCR'd from a scan."""
     found: dict[str, dict[str, list[tuple]]] = {}
@@ -82,23 +113,39 @@ def build_map(data: Path, skip: set[str] = frozenset()) -> dict[str, dict[str, t
     def add(parent, num, rank, issued, slug, art, how):
         found.setdefault(parent, {}).setdefault(num, []).append((rank, -int(issued), slug, art, how))
 
+    # Build normalized title map for in-force laws (longest titles first to avoid prefix collisions)
+    law_titles_list: list[tuple[str, str]] = []
+    for f in sorted((data / "laws").glob("*/law.json")):
+        obj = json.loads(f.read_text(encoding="utf-8"))
+        if obj.get("kind") == "law" and obj.get("title"):
+            nt = normalize(obj["title"]).strip()
+            if len(nt) >= 8:
+                law_titles_list.append((nt, obj["slug"]))
+    law_titles_list.sort(key=lambda x: -len(x[0]))
+    norm_law_titles = dict(law_titles_list)
+
     for f in sorted((data / "laws").glob("*/law.json")):
         reg = json.loads(f.read_text(encoding="utf-8"))
-        parent = reg.get("parent")
-        if not parent or reg["slug"] in skip or reg.get("kind") == "law":
+        if reg["slug"] in skip or reg.get("kind") == "law":
             continue
         if any(OCR_MARK.search(a.get("text") or "") for a in reg["articles"][:20]):
             continue          # OCR'd from a scanned PDF: its article numbers may be misread
         issued = _issued_key(reg)
-        # regulations numbered «3/1، 3/2» after the law article they implement (المرافعات أمام ديوان المظالم، التنفيذ…)
-        slashed = sum(1 for a in reg["articles"] if _SLASH.match(a["num"])) >= max(4, len(reg["articles"]) // 2)
-        exec_reg = _is_exec_reg(reg)
-        for a in reg["articles"]:
-            nums = implemented(a.get("text") or "")
-            if not nums and slashed and _SLASH.match(a["num"]):
-                nums = [_SLASH.match(a["num"]).group(1)]
-            for num in nums:
-                add(parent, num, 1, issued, reg["slug"], a["num"], "implements")
+        parent = reg.get("parent")
+        if parent:
+            # regulations numbered «3/1، 3/2» after the law article they implement (المرافعات أمام ديوان المظالم، التنفيذ…)
+            slashed = sum(1 for a in reg["articles"] if _SLASH.match(a["num"])) >= max(4, len(reg["articles"]) // 2)
+            for a in reg["articles"]:
+                nums = implemented(a.get("text") or "")
+                if not nums and slashed and _SLASH.match(a["num"]):
+                    nums = [_SLASH.match(a["num"]).group(1)]
+                for num in nums:
+                    add(parent, num, 1, issued, reg["slug"], a["num"], "implements")
+        # Rank 3: explicit statutory basis in opening preamble of ministerial/Council decisions & rules
+        if reg.get("kind") in ("decision", "rules") and reg.get("articles"):
+            first_text = reg["articles"][0].get("text") or ""
+            for p_slug, art_num, _quote in _preamble_matches(first_text, norm_law_titles):
+                add(p_slug, art_num, 3, issued, reg["slug"], reg["articles"][0]["num"], "preamble_exact")
     for f in sorted((data / "laws").glob("*/links.json")):
         for k in json.loads(f.read_text(encoding="utf-8")):
             if k.get("relation") == "implements" and k["to"].get("article") and k["to"]["law"] not in skip:
@@ -134,8 +181,10 @@ def link(data: Path, skip: set[str] = frozenset()) -> dict:
                 continue          # already points at an article, or at another instrument on purpose
             was = d["status"]
             d["status"], d["target"] = "linked", {"law": hit[0], "article": hit[1]}
+            d["method"] = hit[2]
             d["note"] = {"implements": f"auto: {hit[0]} article {hit[1]} says it implements article {d['num']}",
                          "qadha": f"auto: Qadha edition prints {hit[0]} article {hit[1]} under article {d['num']}",
+                         "preamble_exact": f"auto: {hit[0]} preamble explicitly cites article {d['num']}",
                          "cites": f"auto: {hit[0]} article {hit[1]} cites article {d['num']}"}[hit[2]]
             counts[hit[2]] = counts.get(hit[2], 0) + 1
             counts["refined" if was == "linked" else "linked"] += 1
