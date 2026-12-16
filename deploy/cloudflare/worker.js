@@ -1,3 +1,5 @@
+import { EmailMessage } from "cloudflare:email";
+
 /**
  * Qarina Ecosystem Edge Router (qarinaai.com)
  *
@@ -243,7 +245,9 @@ async function handleInternal(request, env, url) {
       .prepare("INSERT INTO inbox_items (kind, at, data, status) VALUES (?, ?, ?, 'new')")
       .bind(String(body.kind || "report"), String(body.at || new Date().toISOString()), JSON.stringify(body.data || {}))
       .run();
-    return jsonResp({ id: res.meta?.last_row_id ?? 0 }, 201);
+    const newId = res.meta?.last_row_id ?? 0;
+    await mailInboxItem(env, String(body.kind || "report"), newId, body.data || {});
+    return jsonResp({ id: newId }, 201);
   }
 
   if (request.method === "GET" && url.pathname === "/internal/inbox/items") {
@@ -386,6 +390,90 @@ async function fetchOrigin(originBase, request, bodyBuffer, timeoutMs) {
   }
 }
 
+// ---- Qarina website contact form: POST /api/contact on qarinaai.com -> email to the owner via Email Routing ----
+const CONTACT_TO_FALLBACK = "info@qarinaai.com";
+const CONTACT_FROM = "site@qarinaai.com";
+function b64utf8(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+}
+function mimeWord(str) { return `=?UTF-8?B?${b64utf8(str)}?=`; }
+function clean(v, max) { return String(v == null ? "" : v).replace(/\r/g, "").trim().slice(0, max); }
+async function handleContact(request, env) {
+  if (request.method !== "POST") return jsonResp({ ok: false, error: "method" }, 405);
+  if (!env.SEND_EMAIL) return jsonResp({ ok: false, error: "email_not_bound" }, 503);
+  let d;
+  try { d = await request.json(); } catch { return jsonResp({ ok: false, error: "bad_json" }, 400); }
+  if (d.website) return jsonResp({ ok: true }); // honeypot: bots fill the hidden field
+  const name = clean(d.name, 120), email = clean(d.email, 200), msg = clean(d.msg, 5000);
+  const type = clean(d.type, 80), org = clean(d.org, 200), role = clean(d.role, 200), product = clean(d.product, 200), lang = clean(d.lang, 5);
+  if (!name || !msg || !/^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/.test(email)) return jsonResp({ ok: false, error: "invalid" }, 400);
+  const lines = [
+    `النوع: ${type}`, `الاسم: ${name}`, `الجهة: ${org}`, `البريد: ${email}`,
+    role ? `الصفة: ${role}` : "", product ? `المنتج: ${product}` : "", `لغة الصفحة: ${lang || "ar"}`, "", msg,
+  ].filter((l, i) => l !== "" || i === 7);
+  const body = b64utf8(lines.join("\n")).replace(/.{1,76}/g, "$&\r\n");
+  const to = env.CONTACT_TO || CONTACT_TO_FALLBACK;
+  const raw = [
+    `From: ${mimeWord("موقع قرينة")} <${CONTACT_FROM}>`,
+    `To: <${to}>`,
+    `Reply-To: <${email}>`,
+    `Subject: ${mimeWord(`تواصل من الموقع: ${type || "رسالة"} — ${name}`)}`,
+    `Date: ${new Date().toUTCString()}`,
+    `Message-ID: <${crypto.randomUUID()}@qarinaai.com>`,
+    "MIME-Version: 1.0",
+    "Content-Type: text/plain; charset=UTF-8",
+    "Content-Transfer-Encoding: base64",
+    "",
+    body,
+  ].join("\r\n");
+  try {
+    await env.SEND_EMAIL.send(new EmailMessage(CONTACT_FROM, to, raw));
+    return jsonResp({ ok: true });
+  } catch (e) {
+    console.error("contact send failed", String(e && e.message || e));
+    return jsonResp({ ok: false, error: "send_failed" }, 502);
+  }
+}
+
+// ---- Nuskha reports/contributions: email each new inbox item to the owner (same Email Routing binding) ----
+const INBOX_TYPE_LABELS = {
+  text: "النص يختلف عن المصدر الرسمي", current: "النص ليس الساري بعد التعديل", link: "رابط لائحة أو قرار خاطئ",
+  judgment: "حكم قضائي / ربط حكم", regulation: "لائحة أو قرار ناقص", correction: "تصحيح", idea: "فكرة أو ملاحظة", other: "غير ذلك",
+};
+async function mailInboxItem(env, kind, id, data) {
+  if (!env.SEND_EMAIL) return;
+  try {
+    const what = kind === "report" ? "بلاغ خطأ" : "مساهمة";
+    const site = `https://${env.NUSKHA_HOST || "nuskha.qarinaai.com"}`;
+    const L = [`${what} رقم #${id} — منصة الأنظمة السعودية`, ""];
+    if (data.type) L.push(`النوع: ${INBOX_TYPE_LABELS[data.type] || data.type}`);
+    if (data.law) L.push(`الموضع: ${site}/law/${data.law}${data.num ? "/" + data.num : ""}`);
+    else if (data.page) L.push(`الصفحة: ${String(data.page).startsWith("/") ? site + data.page : data.page}`);
+    const det = String(data.details || data.text || "").trim();
+    if (det) L.push("", "التفاصيل:", det);
+    if (data.source) L.push("", `رابط المصدر: ${data.source}`);
+    if (data.file && typeof data.file === "object") L.push(`مرفق: ${data.file.name || ""} (${data.file.bytes || 0} بايت)`);
+    if (data.name) L.push(`الاسم: ${data.name}${data.credit ? " (يوافق على ذكر اسمه)" : ""}`);
+    if (data.email) L.push(`البريد: ${data.email}`);
+    L.push("", `صندوق الوارد: ${site}/admin/inbox`);
+    const to = env.CONTACT_TO || CONTACT_TO_FALLBACK;
+    const reply = /^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/.test(String(data.email || "")) ? `Reply-To: <${data.email}>` : "";
+    const raw = [
+      `From: ${mimeWord("الأنظمة السعودية")} <${CONTACT_FROM}>`, `To: <${to}>`, reply,
+      `Subject: ${mimeWord(`[الأنظمة السعودية] ${what} #${id}`)}`,
+      `Date: ${new Date().toUTCString()}`, `Message-ID: <${crypto.randomUUID()}@qarinaai.com>`,
+      "MIME-Version: 1.0", "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "",
+      b64utf8(L.join("\n")).replace(/.{1,76}/g, "$&\r\n"),
+    ].filter((x) => x !== "" || true).filter((x, i, arr) => !(x === "" && i < arr.indexOf("Content-Transfer-Encoding: base64"))).join("\r\n");
+    await env.SEND_EMAIL.send(new EmailMessage(CONTACT_FROM, to, raw));
+  } catch (e) {
+    console.error("inbox mail failed", String(e && e.message || e));
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -403,6 +491,13 @@ export default {
     if (host === rootDomain || host === `www.${rootDomain}`) {
       if (env.QARINA_ORIGIN) {
         return fetchOrigin(env.QARINA_ORIGIN, request, null, 8000);
+      }
+      if (url.pathname === "/api/contact") {
+        return handleContact(request, env);
+      }
+      // Qarina company website (static files from D:\qarina\site-deploy\site)
+      if (env.ASSETS) {
+        return env.ASSETS.fetch(request);
       }
       return renderQarinaHub(nuskhaHost, mudawalaHost);
     }

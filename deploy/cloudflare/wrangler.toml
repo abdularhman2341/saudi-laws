@@ -42,6 +42,7 @@ STANDBY_ORIGIN = "https://saudi-laws.onrender.com"
 MUDAWALA_ORIGIN = ""
 # Set QARINA_ORIGIN later when Qarina main platform is ready to go live:
 QARINA_ORIGIN = ""
+CONTACT_TO = "abdulrhman3334@gmail.com"
 PRIMARY_TIMEOUT_MS = "4500"
 MCP_TIMEOUT_MS = "10000"
 
@@ -56,3 +57,8 @@ database_id = "965af538-38ca-4778-8e8d-77840b42ea65"
 [[r2_buckets]]
 binding = "QARINA_R2"
 bucket_name = "qarina-releases"
+
+# Website contact form -> owner's inbox (destination must be a verified Email Routing address)
+[[send_email]]
+name = "SEND_EMAIL"
+destination_address = "abdulrhman3334@gmail.com"
