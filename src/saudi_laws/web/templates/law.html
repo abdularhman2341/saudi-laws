@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set back = '/laws' ~ ('?kind=' ~ law.kind if law.kind in ('decision', 'agreement') else ('?kind=executive_regulation' if law.kind != 'law' else '')) %}
-{% block title %}{{ law.title }} · الأنظمة السعودية{% endblock %}
+{% block title %}{{ law.title }} · نسخة{% endblock %}
 {% block visit %}<span id="visit" hidden data-title="{{ law.title }}" data-url="/law/{{ law.slug|url }}"></span>{% endblock %}
 {% block scripts %}<script src="/static/filter.js?v=3" defer></script><script src="/static/article.js?v=10" defer></script>{% endblock %}
 {% block desc %}{{ law.title }} بنصه ومصدره الرسمي{% if law.n %}، {{ law.n|mawad }}{% endif %}، مع اللوائح والقرارات المرتبطة به.{% endblock %}

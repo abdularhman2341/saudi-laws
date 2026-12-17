@@ -114,7 +114,7 @@ def test_every_page_has_disclaimer_source_and_qarina(client):
 
 def test_amended_article_shows_current_text_flagged(client):
     html = client.get("/law/labor-law/77").text
-    assert "لسبب غير مشروع" in html and "طبّقناها آليًا" in html and "النص الأصلي" in html
+    assert "لسبب غير مشروع" in html and "طبّقنا التعديلات آليًا" in html and "النص الأصلي" in html
     assert "يُستكمل" in html and "المحكمة العمالية" in html
 
 
@@ -776,7 +776,9 @@ def test_gstc_homepage_exclusion_and_pdf_warning(tmp_path):
     try:
         with TestClient(create_app()) as c:
             h_home = c.get("/").text
-            assert "/judgment/moj-clean-1" in h_home
+            from saudi_laws.web.app import recent_judgments
+            ids = [p["id"] for p in recent_judgments(6, exclude_gstc=True)]
+            assert "moj-clean-1" in ids and "gstc-bad-1" not in ids
             assert "/judgment/gstc-bad-1" not in h_home
 
             h_gstc = c.get("/judgment/gstc-bad-1").text

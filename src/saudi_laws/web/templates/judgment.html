@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}{{ dk.noun }} {{ p.court }} {{ p.date_hijri|hijri }} · الأنظمة السعودية{% endblock %}
+{% block title %}{{ dk.noun }} {{ p.court }} {{ p.date_hijri|hijri }} · نسخة{% endblock %}
 {% block desc %}{{ dk.noun }} {{ p.court }} الصادر {{ p.date_hijri|hijri }}، بنصه الكامل ورابط مصدره في {{ src.desc }}، والمواد التي استشهد بها.{% endblock %}
 {% block reportq %}?page={{ request.url.path|url }}{% endblock %}
 {% block body %}

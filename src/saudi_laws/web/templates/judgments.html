@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}أحكام {{ a|lab }} · {{ law.title }} · الأنظمة السعودية{% endblock %}
+{% block title %}أحكام {{ a|lab }} · {{ law.title }} · نسخة{% endblock %}
 {% block body %}
 <div class="pagehead" style="padding-bottom:28px"><div class="container">
   <nav class="crumbs" aria-label="مسار الصفحة"><ol><li><a href="/law/{{ law.slug|url }}">{{ law.title }}</a></li><li><a href="/law/{{ law.slug|url }}/{{ a.num|url }}">{{ a|lab }}</a></li><li aria-current="page">الأحكام</li></ol></nav>

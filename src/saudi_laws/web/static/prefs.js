@@ -72,6 +72,7 @@
       li.appendChild(a); li.appendChild(rm); ml.appendChild(li);
     });
     ml.hidden = !items.length; me.hidden = !!items.length;
+    var sec = document.getElementById('mine'); if (sec && sec.hasAttribute('data-auto')) sec.hidden = !items.length;
   }
   renderMine();
 

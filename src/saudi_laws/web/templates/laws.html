@@ -4,7 +4,7 @@
 {% set page_name = tier_labels[tier] if (kind == 'law' and tier) else (region_labels[region] if (kind == 'agreement' and region) else names[kind]) %}
 {% set tier_subs = {'basic':'الأنظمة الدستورية الأساسية الخمسة في المملكة العربية السعودية الصادرة بأمر ملكي.','ordinary':'الأنظمة العادية الصادرة بمراسيم ملكية، والسارية أولًا.','org':'تنظيمات الهيئات والمؤسسات العامة والترتيبات التنظيمية الصادرة بقرارات مجلس الوزراء أو أوامر ملكية.'} %}
 {% set region_subs = {'arab':'الاتفاقيات العربية متعددة الأطراف والمواثيق التي المملكة العربية السعودية طرف فيها.','gcc':'الاتفاقيات الموحدة لدول مجلس التعاون لدول الخليج العربية.','intl':'الاتفاقيات ومذكرات التفاهم الثنائية والدولية التي المملكة طرف فيها.'} %}
-{% block title %}{{ page_name }} · الأنظمة السعودية{% endblock %}
+{% block title %}{{ page_name }} · نسخة{% endblock %}
 {% block scripts %}<script src="/static/filter.js?v=4" defer></script>{% endblock %}
 {% block body %}
 <div class="pagehead"><div class="container">

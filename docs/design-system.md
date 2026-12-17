@@ -67,3 +67,23 @@
 - اللون: الكحلي والأزرق صارا أخضر داكنًا رسميًا (الأسماء في CSS بقيت navy/blue لتقليل التغيير).
 - الرئيسية: شريط البطل صار فاتحًا وهادئًا، والعنوان «الأنظمة السعودية ولوائحها، والأحكام التي طبّقتها» بدل «مادةً مادة».
 - حُذف قسم «الأنظمة الأكثر رجوعًا إليها». مكانه «أنظمتي»: يختار القارئ أنظمته بزر «أضف إلى أنظمتي» في صفحة النظام، وتُحفظ في جهازه (localStorage، المفتاح mine)، ويمسحها زر المسح في التذييل.
+
+## «نسخة» (17 Dec 2026)
+
+Ported from the approved Figma file (uqvpQS46uZZcwYfnBdgrH4; reference GOV.UK and legislation.gov.uk). Colours are unchanged. What changed:
+
+- Brand: «نسخة» with «من قرينة» in the header and footer. Page titles end with «· نسخة».
+- Corners: `--r` and `--r-s` are 2px, and every hard-coded radius of 5–19px is now 2px. Pills have no dot.
+- Buttons: one primary button per screen. Buttons have a 2px bottom shadow (GOV.UK style). «بلّغ عن خطأ» is a text link, not a button.
+- Home page, in order:
+  1. Full-green hero: a two-line headline of `clamp(40px, 8.75vw, 126px)`, a square 68px search field with a light-green icon button, the «جرّب» links, and the dictionary definition of «نُسخة».
+  2. «ما في المكتبة»: six arrow links, ending with a 4px green rule.
+  3. «مادة واحدة، وكل ما يتصل بها»: rendered from labor-law/77 in the data.
+  4. A green MCP band with the server URL and three steps.
+- «أنظمتي» and «تابع من حيث وقفت» appear on the home page only when the device has data.
+- Article page:
+  - One status line under the H1, replacing the facts grid; the jump tabs are gone.
+  - The version tabs are underlined tabs.
+  - The amber note has a 4px edge.
+  - The text sheet has a 1px border with a 4px green edge, and the source line and link sit inside it. The actions row sits under the sheet.
+- Footer: a light panel with a 4px green top rule and underlined green links.

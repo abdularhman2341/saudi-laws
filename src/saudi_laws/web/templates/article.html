@@ -3,7 +3,7 @@
 {% set has_cur = a.current_text and a.consolidation in CURRENT and a.consolidation != 'added' %}
 {% set gone = a.status == 'repealed' or a.consolidation in ('repealed', 'merged') %}
 {% set back = '/laws' ~ ('?kind=' ~ law.kind if law.kind in ('decision', 'agreement') else ('?kind=executive_regulation' if law.kind != 'law' else '')) %}
-{% block title %}{{ title }} · {{ law.title }} · الأنظمة السعودية{% endblock %}
+{% block title %}{{ title }} · {{ law.title }} · نسخة{% endblock %}
 {% block desc %}{{ title }} من {{ law.title }}: {{ (a.current_text or a.text)|truncate(140, True, '…') }}{% endblock %}
 {% block reportq %}?law={{ law.slug|url }}&num={{ a.num|url }}{% endblock %}
 {% block body %}
@@ -14,23 +14,16 @@
     <article id="article">
       <a class="lawlabel" href="/law/{{ law.slug|url }}">{{ law.title }}</a>
       <h1 class="doctitle">{{ title }}</h1>
-      <dl class="facts">
-        <div><dt>الحالة</dt><dd>{% if gone %}<span class="pill rep">ملغاة</span>{% elif a.consolidation == 'added' %}<span class="pill am">مضافة بتعديل</span>{% elif history %}<span class="pill am">معدّلة</span>{% else %}<span class="pill">سارية</span>{% endif %}</dd></div>
-        {% if cur_year %}<div><dt>آخر تعديل</dt><dd>{{ cur_year }} هـ</dd></div>{% endif %}
-        <div><dt>الأحكام</dt><dd>{% if a.precedents_total %}<a href="#h-courts">{{ a.precedents_total|ahkam }}</a>{% else %}لم نجد بعد{% endif %}</dd></div>
-        <div><dt>المصدر</dt><dd>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">{{ law.source_url|source_name }}</a>{% else %}{{ law.source_url|source_name }}{% endif %}</dd></div>
-      </dl>
+      <p class="astatus">{% if gone %}<span class="pill rep">ملغاة</span>{% elif a.consolidation == 'added' %}<span class="pill am">مضافة بتعديل</span>{% elif history %}<span class="pill am">معدّلة</span>{% else %}<span class="pill">سارية</span>{% endif %}<span>{% if has_cur and not gone %}النص الساري{% if cur_year %} بعد تعديل {{ cur_year }}هـ{% endif %}{% elif gone %}يُعرض نصها السابق للاطلاع{% else %}النص كما في المصدر{% endif %}{% if a.precedents_total %}، واستشهد بها <a href="#h-courts">{{ a.precedents_total|ahkam }} منشورة</a>{% endif %}.</span></p>
 
-      {% if a.implementing_articles or issued or pending_now or a.precedents_total or history %}
-      <nav class="artjump" aria-label="أقسام الصفحة">
-        <a href="#article" aria-current="true">النص</a>
-        {% if a.implementing_articles or issued or pending_now %}<a href="#issued">ما صدر تنفيذًا لها</a>{% endif %}
-        {% if a.precedents_total %}<a href="#h-courts">طبّقتها المحاكم <span>{{ a.precedents_total|ar }}</span></a>{% endif %}
-        {% if history %}<a href="#h-hist">التعديلات <span>{{ history|length|ar }}</span></a>{% endif %}
-        <a href="#src">المصدر</a>
-      </nav>
+
+      {% if has_cur and not gone %}
+      <div class="vswitch" role="group" aria-label="نسخة النص">
+        <button type="button" class="v" data-v="cur" aria-pressed="true">الساري{% if cur_year %} بعد تعديل {{ cur_year }} هـ{% endif %}</button>
+        <button type="button" class="v" data-v="orig" aria-pressed="false">النص الأصلي{% if orig_year %} {{ orig_year }} هـ{% endif %}</button>
+        {% if adiff %}<button type="button" class="v" data-v="diff" aria-pressed="false">مقارنة التعديل</button>{% endif %}
+      </div>
       {% endif %}
-
       <div class="notes">
       {% if law.ocr %}<p class="state warn">نص مستخرج بالتعرف الضوئي (OCR) من نسخة مصوّرة؛ يُرجى مطابقته مع المصدر الرسمي.</p>{% endif %}
       {% if law.effective_info %}<p class="state warn">صدر {{ law.title }} ولم يدخل حيز النفاذ بعد؛ يبدأ العمل به في {{ law.effective_info.effective }} (بعد {{ law.effective_info.delay_days|ar }} يومًا من نشره في {{ law.effective_info.pub }}).</p>
@@ -40,19 +33,12 @@
       {% elif a.consolidation == 'added' %}
         <p class="state ok">مادة مضافة بتعديل لاحق.</p>
       {% elif has_cur %}
-        {% set note_cur = 'النص الساري وفق الطبعة الموحّدة لمركز قضاء.' if a.consolidation == 'qadha_edition' else ('النص الساري بعد تطبيق آخر تعديل آليًا من نص الأداة المعدِّلة.' if a.consolidation == 'decree_ops' else 'النص الساري بعد التعديلات (طبّقناها آليًا من نصوص التعديل في المصدر).') %}
+        {% set note_cur = 'النص الساري وفق الطبعة الموحّدة لمركز قضاء.' if a.consolidation == 'qadha_edition' else ('النص الساري بعد تطبيق آخر تعديل آليًا من نص الأداة المعدِّلة.' if a.consolidation == 'decree_ops' else 'طبّقنا التعديلات آليًا من نصوص التعديل في المصدر.') %}
         <p class="state warn" id="state" data-cur="{{ note_cur }}" data-orig="النص الأصلي قبل التعديل (وليس النص الساري)." data-diff="مقارنة بين النص الأصلي والساري: الأخضر مُضاف والأحمر محذوف.">{{ note_cur }}</p>
       {% elif a.amendments %}
         <p class="state warn">عُدّلت هذه المادة ولم نستطع دمج التعديل في نصها آليًا؛ يظهر نص التعديل المعتمد أسفل النص الأصلي.</p>
       {% endif %}
       </div>
-      {% if has_cur and not gone %}
-      <div class="vswitch" role="group" aria-label="نسخة النص">
-        <button type="button" class="v" data-v="cur" aria-pressed="true">الساري{% if cur_year %} بعد تعديل {{ cur_year }} هـ{% endif %}</button>
-        <button type="button" class="v" data-v="orig" aria-pressed="false">النص الأصلي{% if orig_year %} {{ orig_year }} هـ{% endif %}</button>
-        {% if adiff %}<button type="button" class="v" data-v="diff" aria-pressed="false">مقارنة التعديل</button>{% endif %}
-      </div>
-      {% endif %}
 
       <div class="sheet">
       {% if gone %}
@@ -73,15 +59,16 @@
         <div id="del-backdrop" class="del-backdrop" hidden></div>
         <div id="del-popover" class="del-pop" role="dialog" aria-modal="false" aria-label="معاينة القرار أو اللائحة المرتبطة" hidden></div>
       {% endif %}
+        <p class="sheetsrc"><span>المصدر: {{ law.source_url|source_name }}</span>{% if law.source_url %}<a href="{{ law.source_url }}" rel="noopener nofollow" target="_blank">افتح المادة في المصدر الرسمي</a>{% endif %}</p>
+      </div>
         <div class="sheetbar">
           <button class="btn" type="button" id="copy" data-law="{{ law.title }}" data-label="{{ title }}" data-src="{{ law.source_url or '' }}" data-srcname="{{ law.source_url|source_name }}" data-year="{{ cur_year if has_cur else '' }}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg>انسخ النص مع مصدره</button>
           <button class="btn sec" type="button" id="copylink" title="انسخ رابط هذه المادة"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>انسخ الرابط</button>
-          <button class="btn sec" type="button" data-print><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>اطبع / PDF</button>
-          <a class="btn sec" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a>
+          <button class="btn sec" type="button" data-print><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>اطبع</button>
+          <a class="reportlink" href="/report?law={{ law.slug|url }}&num={{ a.num|url }}">بلّغ عن خطأ</a>
           <span class="copied" id="copied" role="status" aria-live="polite"></span>
           <div class="tsize" role="group" aria-label="حجم خط النص"><span class="tslab">الخط</span><button type="button" class="tsb" data-ts="-1" aria-label="تصغير الخط"><span aria-hidden="true" class="tsa s">أ</span></button><span class="tsval" aria-live="polite">١٠٠٪</span><button type="button" class="tsb" data-ts="1" aria-label="تكبير الخط"><span aria-hidden="true" class="tsa">أ</span></button></div>
         </div>
-      </div>
       {% if not gone and not a.amendments and a.consolidation != 'added' and law.source_url and 'boe.gov.sa' in law.source_url %}<p class="lawmeta" style="margin-top:12px">لا يذكر المصدر تعديلًا على هذه المادة.</p>{% endif %}
     </article>
 

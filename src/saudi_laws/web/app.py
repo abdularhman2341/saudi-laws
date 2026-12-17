@@ -690,7 +690,33 @@ async def home(request: Request):
     by_slug = {t["slug"]: t for t in SITE.titles() if not t.get("withheld")}
     basic_laws = [dict(by_slug[s], order_tag=BASIC_LAW_META[s]) for s in BASIC_LAW_ORDER if s in by_slug]
     quick_laws = [by_slug[s] for s in _CORE_SLUGS if s in by_slug]
-    return render(request, "home.html", recent=recent_judgments(6, exclude_gstc=True), basic_laws=basic_laws, quick_laws=quick_laws)
+    return render(request, "home.html", basic_laws=basic_laws, quick_laws=quick_laws, example=_home_example())
+
+
+def _home_example(slug: str = "labor-law", num: str = "77") -> dict | None:
+    """The real article shown on the home page under «مادة واحدة، وكل ما يتصل بها», read from the data."""
+    if SITE.withheld.get(slug):
+        return None
+    a = SITE.store.get_article(slug, num)
+    law = SITE.law_meta(slug)
+    if not a or not law:
+        return None
+    gone = a.get("status") == "repealed" or a.get("consolidation") in ("repealed", "merged")
+    has_cur = bool(a.get("current_text") and a.get("consolidation") in CURRENT and a.get("consolidation") != "added" and not gone)
+    years = [y for note in a.get("amendments") or [] for y in re.findall(r"1[34]\d\d", note)]
+    orig = re.search(r"1[34]\d\d", law.get("issued_hijri") or "")
+    newest = (a.get("precedents") or [None])[0]
+    implementing = len(a.get("implementing_articles") or []) + len(
+        {d["target_law"] for d in a.get("delegations") or [] if d.get("target_law") and d.get("status") != "rejected"})
+    return {
+        "a": a, "law": law, "has_cur": has_cur,
+        "text": a["current_text"] if has_cur else a["text"],
+        "cur_year": ar(years[-1]) if has_cur and years else "",
+        "orig_year": ar(orig.group(0)) if orig else "",
+        "first_amend": _split_amend(a["amendments"][0])[0] if a.get("amendments") else "",
+        "n_amend": len(a.get("amendments") or []),
+        "newest": newest, "implementing": implementing,
+    }
 
 
 def _judgments_where(kind: str = "", law: str = "", q: str = "", level: str = "",
@@ -1698,7 +1724,7 @@ async def judgment_download(request: Request):
     src = _judgment_source(p)
     dk = _judgment_doc_kind(p)
     pub_extra = f" ({p['publication']})" if p.get("publication") and p["publication"] not in src["desc"] else ""
-    body += f"\n\n(نُشر هذا ال{dk['noun']} في {src['desc']}{pub_extra}. نُقل عن منصة الأنظمة السعودية للاطلاع، والمرجع هو المصدر الرسمي.)\n"
+    body += f"\n\n(نُشر هذا ال{dk['noun']} في {src['desc']}{pub_extra}. نُقل عن منصة «نسخة» للاطلاع، والمرجع هو المصدر الرسمي.)\n"
     safe_no = re.sub(r"[\\/]+", "-", str(p.get("judgment_no") or p["id"]))
     name = f"judgment-{safe_no}.txt"
     return Response(body.encode("utf-8"), media_type="text/plain; charset=utf-8",
