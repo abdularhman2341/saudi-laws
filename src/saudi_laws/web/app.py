@@ -40,6 +40,7 @@ from ..normalize import fts_match_expr, normalize, normalize_with_map, search_ke
 from ..store import Store, article_num
 from . import inbox
 from . import judgment as jud
+from .botblock import BotBlockMiddleware
 from .ratelimit import RateLimitMiddleware
 
 HERE = Path(__file__).parent
@@ -2391,10 +2392,12 @@ async def admin_inbox_logout(request: Request):
 
 async def robots(request: Request):
     base = os.environ.get("SITE_URL", "").rstrip("/")
-    body = "User-agent: *\nAllow: /\nDisallow: /report\nDisallow: /search\nDisallow: /admin/\n"
+    body = ("# The site is in a trial period; automated crawling by AI training bots is not allowed.\n"
+            "User-agent: GPTBot\nDisallow: /\n\n"
+            "User-agent: *\nAllow: /\nDisallow: /report\nDisallow: /search\nDisallow: /admin/\n")
     if base:
         body += f"Sitemap: {base}/sitemap.xml\n"
-    return PlainTextResponse(body, headers={"Cache-Control": "public, max-age=86400"})
+    return PlainTextResponse(body, headers={"Cache-Control": "public, max-age=3600"})
 
 
 async def sitemap(request: Request):
@@ -2464,6 +2467,7 @@ def create_app():
     app.add_exception_handler(404, _404)
     app.add_middleware(SecurityHeaders)
     app.add_middleware(RateLimitMiddleware)
+    app.add_middleware(BotBlockMiddleware)
     return app
 
 

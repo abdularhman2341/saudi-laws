@@ -919,3 +919,18 @@ def test_fulltext_precedent_search_and_arabic_typo_correction(tmp_path):
 
 
 
+
+
+def test_trial_crawler_block(client):
+    gpt = {"user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)"}
+    r = client.get("/law/labor-law", headers=gpt)
+    assert r.status_code == 403 and "تحت التجربة" in r.text and "trial" in r.text
+    robots = client.get("/robots.txt", headers=gpt)
+    assert robots.status_code == 200
+    assert "User-agent: GPTBot\nDisallow: /" in robots.text and "Disallow: /admin/" in robots.text
+    for ip_headers in ({"cf-connecting-ip": "35.206.120.133"}, {"x-forwarded-for": "35.209.90.187, 10.0.0.1"}):
+        assert client.get("/laws", headers=ip_headers).status_code == 403
+    for ua in ("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+               "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot)",
+               "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1"):
+        assert client.get("/laws", headers={"user-agent": ua, "cf-connecting-ip": "203.0.113.9"}).status_code == 200
